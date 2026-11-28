@@ -1,0 +1,100 @@
+{
+  "id": "shilizheji",
+  "title": "势利者集",
+  "original_title": "The Book of Snobs",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪40年代",
+  "genre": "讽刺文集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "thackeray",
+  "author_name": "威廉·梅克比斯·萨克雷",
+  "year_display": "1848年（Britannica B393：The Book of Snobs (1848)——Punch articles 1846-47）",
+  "year_sort": 1848,
+  "background": [
+    "Britannica（B393）：The Book of Snobs (1848)——Punch 杂志文章 1846-47 集成。",
+    "Britannica（B393）：萨克雷——'narrative skill, subtle characterization, descriptive power'。",
+    "题材（通说待核）：'势利者'的社会类型学——各阶层的 snobbery。"
+  ],
+  "outline": [
+    "（通说待核——B393未载篇目）'势利者'的分类：皇家/城市/文学/乡村等。",
+    "（通说待核）'snob'一词的社会学化（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "势利者群像",
+      "identity": "社会类型",
+      "note": "（通说待核）"
+    }
+  ],
+  "themes": [
+    "'势利'的社会类型学（书名语境——通说待核）。",
+    "维多利亚社会的讽刺（B393 语境）。",
+    "'snob'一词的普及（通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：The Book of Snobs (1848)（B393）。",
+      "source": "B393"
+    },
+    {
+      "text": "Britannica：'narrative skill, subtle characterization'（B393 作者级）。",
+      "source": "B393"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "'势利'的分类系统。",
+      "Punch 杂志的讽刺语境。"
+    ],
+    "editions": [
+      "《势利者集》中译名（《势利者》）待核。",
+      "英文原版（公有领域）。"
+    ],
+    "order": "萨克雷讽刺篇；与《名利场》对读。"
+  },
+  "pending": [
+    "篇目核对（B393未载）。",
+    "1848年出版细节待核。",
+    "'snob'词源待核。"
+  ],
+  "sources": [
+    "B393"
+  ],
+  "year_source": "B393",
+  "author_source": "B393",
+  "related_works": [
+    "minglichang",
+    "balilind",
+    "leiyu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《势利者集》讽刺类型图",
+    "cards": [
+      {
+        "title": "势利者",
+        "text": "社会的类型（书名）",
+        "color": "gold"
+      },
+      {
+        "title": "snob",
+        "text": "词的普及（通说）",
+        "color": "main"
+      },
+      {
+        "title": "讽刺",
+        "text": "维多利亚的社会（B393）",
+        "color": "family"
+      },
+      {
+        "title": "分类",
+        "text": "各阶层的类型（通说）",
+        "color": "antagonist"
+      }
+    ]
+  }
+}

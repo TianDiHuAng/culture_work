@@ -1,0 +1,100 @@
+{
+  "id": "yiwenhedejianyi",
+  "title": "一个温和的建议",
+  "original_title": "A Modest Proposal",
+  "region": "爱尔兰",
+  "era": "近代",
+  "era_detail": "18世纪20年代末",
+  "genre": "讽刺短论",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "swift",
+  "author_name": "乔纳森·斯威夫特",
+  "year_display": "1729年（Britannica B394：'A Modest Proposal' (1729)——讽刺短论）",
+  "year_sort": 1729,
+  "background": [
+    "Britannica（B394）：'suggests living conditions in Ireland could be improved by butchering the children of poor Irish citizens and selling them as food'——极端讽刺。",
+    "Britannica（B394）：'the foremost prose satirist in the English language'。",
+    "题材（通说待核）：1729年爱尔兰饥荒——'温和'的'食婴'建议。"
+  ],
+  "outline": [
+    "（通说待核——B394未载细节）'温和的建议'：极端讽刺批判英格兰剥削。",
+    "（通说待核）数字化的'理性'论证反衬非人道。"
+  ],
+  "characters": [
+    {
+      "name": "Proposer（'我'）",
+      "identity": "假想的'理性'建议者",
+      "note": "（通说待核）"
+    }
+  ],
+  "themes": [
+    "'温和'的极端反讽（B394）。",
+    "英格兰对爱尔兰的剥削（B394：exploitation）。",
+    "'理性'论证的非人道（通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：'suggests...butchering the children...'（B394）。",
+      "source": "B394"
+    },
+    {
+      "text": "Britannica：'foremost prose satirist'（B394 作者级）。",
+      "source": "B394"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "极端讽刺的'严肃'语气。",
+      "1729年爱尔兰饥荒。"
+    ],
+    "editions": [
+      "《一个温和的建议》中译本（《温和的建议》）待核。",
+      "英文原版（公有领域）。"
+    ],
+    "order": "斯威夫特散文巅峰；与《格列佛游记》对读。"
+  },
+  "pending": [
+    "1729年发表细节待核。",
+    "'食婴建议'细节核对（B394已载）。",
+    "'数字统计'的反讽细节待核。"
+  ],
+  "sources": [
+    "B394"
+  ],
+  "year_source": "B394",
+  "author_source": "B394",
+  "related_works": [
+    "geliefo",
+    "yizhongwende",
+    "qiedao"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《一个温和的建议》讽刺结构图",
+    "cards": [
+      {
+        "title": "温和",
+        "text": "极端的反讽（B394）",
+        "color": "gold"
+      },
+      {
+        "title": "食婴",
+        "text": "'理性'的荒谬（通说）",
+        "color": "antagonist"
+      },
+      {
+        "title": "爱尔兰",
+        "text": "饥荒的土地（通说）",
+        "color": "main"
+      },
+      {
+        "title": "讽刺",
+        "text": "最伟大的散文讽刺家（B394）",
+        "color": "family"
+      }
+    ]
+  }
+}

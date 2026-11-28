@@ -1,0 +1,105 @@
+{
+  "id": "gounianyue",
+  "title": "狗年月",
+  "original_title": "Hundejahre",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "grass",
+  "author_name": "君特·格拉斯",
+  "year_display": "1963年（Britannica B417：Hundejahre (1963)——但泽三部曲之三）",
+  "year_sort": 1963,
+  "background": [
+    "Britannica（B417）：但泽三部曲之三。",
+    "Britannica（B417）：'the creeping Nazification of average families'。",
+    "题材（通说待核）：三视角——布劳克塞尔/埃德/瓦尔特——纳粹岁月的狗年月。"
+  ],
+  "outline": [
+    "（通说待核——B417未载剧情）三视角的纳粹岁月编年。",
+    "（通说待核）'狗'与'人'的类比（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "布劳克塞尔",
+      "identity": "交卷厂老板",
+      "note": "（通说待核）"
+    },
+    {
+      "name": "埃德",
+      "identity": "黑人鼓手",
+      "note": "（通说待核）"
+    }
+  ],
+  "themes": [
+    "'狗年月'：纳粹岁月（通说待核）。",
+    "'普通家庭的纳粹化'（B417）。",
+    "三视角的编年结构（通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：但泽三部曲之三（B417）。",
+      "source": "B417"
+    },
+    {
+      "text": "Britannica：1999诺奖（B417交叉）。",
+      "source": "B417"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "三视角结构。",
+      "但泽三部曲的完整叙事。"
+    ],
+    "editions": [
+      "《狗年月》中译本（人民文学等——通说待核）。",
+      "德文原版。"
+    ],
+    "order": "但泽三部曲之三；连读《铁皮鼓》《猫与鼠》。"
+  },
+  "pending": [
+    "布劳克塞尔/埃德人名核对（通说）。",
+    "1963年出版细节待核。",
+    "'狗'意象待核。"
+  ],
+  "sources": [
+    "B417"
+  ],
+  "year_source": "B417",
+  "author_source": "B417",
+  "related_works": [
+    "tiepigu",
+    "maoyushu",
+    "dajie"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《狗年月》纳粹岁月图",
+    "cards": [
+      {
+        "title": "狗年月",
+        "text": "纳粹的岁月（书名）",
+        "color": "antagonist"
+      },
+      {
+        "title": "三视角",
+        "text": "布劳克塞尔/埃德/瓦尔特（通说）",
+        "color": "main"
+      },
+      {
+        "title": "但泽",
+        "text": "三部曲的终点（B417）",
+        "color": "gold"
+      },
+      {
+        "title": "良知",
+        "text": "'一代人的良知'（B417交叉）",
+        "color": "family"
+      }
+    ]
+  }
+}

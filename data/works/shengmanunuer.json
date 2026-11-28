@@ -1,0 +1,100 @@
+{
+  "id": "shengmanunuer",
+  "title": "圣曼努埃尔·布埃诺，殉道者",
+  "original_title": "San Manuel Bueno, mártir",
+  "region": "西班牙",
+  "era": "近代",
+  "era_detail": "20世纪30年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "西班牙语",
+  "author_id": "unamuno",
+  "author_name": "米格尔·德·乌纳穆诺",
+  "year_display": "1933年（Britannica B358：San Manuel Bueno, mártir (1933)——'the story of an unbelieving priest'）",
+  "year_sort": 1933,
+  "background": [
+    "Britannica（B358）：'the story of an unbelieving priest'（一个不信神的教士的故事——B358）。",
+    "Britannica（B358）：乌纳穆诺——'the tension between intellect and emotion, faith and reason'。",
+    "题材（通说待核）：不信神却做神父——'信仰'的表演与村民的幸福。"
+  ],
+  "outline": [
+    "（通说待核——B358未载剧情）圣曼努埃尔：不信神但行善的教士。",
+    "（通说待核）'殉道者'：为村民的幸福而活的谎言。"
+  ],
+  "characters": [
+    {
+      "name": "曼努埃尔",
+      "identity": "教士",
+      "note": "（B358：unbelieving priest——通说待核）"
+    }
+  ],
+  "themes": [
+    "'不信神的教士'（B358：unbelieving priest）。",
+    "'信仰'的表演与'善'的实践（通说待核）。",
+    "殉道者的悖论（书名语境——通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：'the story of an unbelieving priest'（B358）。",
+      "source": "B358"
+    },
+    {
+      "text": "Britannica：'early existentialist'（B358 作者级）。",
+      "source": "B358"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "'信仰'与'真诚'的悖论。",
+      "西班牙乡村天主教。"
+    ],
+    "editions": [
+      "《圣曼努埃尔·布埃诺》中译名（《圣曼努埃尔·布埃诺，殉道者》）待核。",
+      "西班牙文原版。"
+    ],
+    "order": "乌纳穆诺晚期杰作。"
+  },
+  "pending": [
+    "曼努埃尔名核对（B358已载）。",
+    "1933年出版细节待核。",
+    "'殉道者'细节待核。"
+  ],
+  "sources": [
+    "B358"
+  ],
+  "year_source": "B358",
+  "author_source": "B358",
+  "related_works": [
+    "abeiersangchensi",
+    "shengmingdebeiju",
+    "ganshanglvxing"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《圣曼努埃尔》悖论结构图",
+    "cards": [
+      {
+        "title": "曼努埃尔",
+        "text": "不信神的教士（B358）",
+        "color": "main"
+      },
+      {
+        "title": "信仰",
+        "text": "表演的'善'（通说）",
+        "color": "gold"
+      },
+      {
+        "title": "悖论",
+        "text": "殉道者的代价（通说）",
+        "color": "antagonist"
+      },
+      {
+        "title": "村庄",
+        "text": "幸福与真相（通说）",
+        "color": "family"
+      }
+    ]
+  }
+}

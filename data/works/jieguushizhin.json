@@ -1,0 +1,105 @@
+{
+  "id": "jieguushizhin",
+  "title": "接骨师之女",
+  "original_title": "The Bonesetter's Daughter",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "tan",
+  "author_name": "谭恩美",
+  "year_display": "2001年（作者页注记：Britannica 列举——接骨师之女 (2001)）",
+  "year_sort": 2001,
+  "background": [
+    "作者页注记：接骨师之女——'（Britannica 列举）'。",
+    "Britannica：谭恩美——华裔美国作家（作者页交叉——待核）。",
+    "题材（通说待核）：露琳与中国家族三代女性的记忆。"
+  ],
+  "outline": [
+    "（通说待核）露琳与母亲：记忆的传承与阿尔茨海默（通说待核）。",
+    "（通说待核）'接骨师'家族的中国往事（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "露琳",
+      "identity": "华裔美国人",
+      "note": "（通说待核）"
+    },
+    {
+      "name": " Precious Auntie",
+      "identity": "保姆/家族记忆",
+      "note": "（通说待核）"
+    }
+  ],
+  "themes": [
+    "三代女性的记忆（通说待核）。",
+    "华裔美国身份（作者页交叉）。",
+    "'接骨师'的手艺传承（通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：The Bonesetter's Daughter (2001)（作者页注记）。",
+      "source": "B163"
+    },
+    {
+      "text": "Britannica：《喜福会》为成名作（作者页交叉）。",
+      "source": "B163"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "三代叙事的切换。",
+      "中国家族术语。"
+    ],
+    "editions": [
+      "《接骨师之女》中译本（人民文学等——通说待核）。",
+      "英文原版。"
+    ],
+    "order": "谭恩美第二作；先读《喜福会》。"
+  },
+  "pending": [
+    "露琳/Precious Auntie人名核对（通说）。",
+    "2001年出版细节待核。",
+    "'接骨师'背景待核。"
+  ],
+  "sources": [
+    "B163"
+  ],
+  "year_source": "B163",
+  "author_source": "B163",
+  "related_works": [
+    "zhongguolao",
+    "leiyu",
+    "leiyu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《接骨师之女》三代记忆图",
+    "cards": [
+      {
+        "title": "三代",
+        "text": "记忆的传承（通说）",
+        "color": "family"
+      },
+      {
+        "title": "露琳",
+        "text": "华裔的女儿（通说）",
+        "color": "main"
+      },
+      {
+        "title": "接骨师",
+        "text": "手艺的祖先（通说）",
+        "color": "gold"
+      },
+      {
+        "title": "记忆",
+        "text": "阿尔茨海默的边缘（通说）",
+        "color": "antagonist"
+      }
+    ]
+  }
+}

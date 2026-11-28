@@ -82,7 +82,7 @@ works = [
 {"id":"shengmingdebeiju","title":"生命的悲剧意识","original_title":"Del sentimiento trágico de la vida","region":"西班牙","era":"近代","era_detail":"20世纪10年代",
 "genre":"哲学论著","genre_group":"散文","language":"西班牙语","author_id":"unamuno","author_name":"米格尔·德·乌纳穆诺",
 "year_display":"1913年（Britannica B358：Del sentimiento trágico de la vida (1913)——'stressed the vital role spiritual anxiety plays in driving man to live the fullest possible life'）","year_sort":1913,
-"background":["Britannica（B358）：Del sentimiento trágico de la vida——'stressed the vital role spiritual anxiety plays in driving man to live the fullest possible life'（精神焦虑驱动人活到极致——B358）。","Britannica（B358）：'an early existentialist who concerned himself largely with the tension between intellect and emotion, faith and reason'。","题材（通说待核）："生命的悲剧意识"——不朽的渴望与理性的否定。"],
+"background":["Britannica（B358）：Del sentimiento trágico de la vida——'stressed the vital role spiritual anxiety plays in driving man to live the fullest possible life'（精神焦虑驱动人活到极致——B358）。","Britannica（B358）：'an early existentialist who concerned himself largely with the tension between intellect and emotion, faith and reason'。","题材（通说待核）：《生命的悲剧意识》——不朽的渴望与理性的否定。"],
 "outline":["（通说待核——B358未载细节）'不朽的渴望被理性否定，只能靠信仰满足——张力导致无尽的痛苦'（B358）。","（通说待核）'堂吉诃德'作为西班牙的灵魂。"],
 "characters":[{"name":"（哲学论著无人物）","identity":"——","note":"哲学散文"}],
 "themes":["'精神焦虑驱动人活到极致'（B358）。",

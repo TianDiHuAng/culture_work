@@ -1,0 +1,105 @@
+{
+  "id": "maoyushu",
+  "title": "猫与鼠",
+  "original_title": "Katz und Maus",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "grass",
+  "author_name": "君特·格拉斯",
+  "year_display": "1961年（Britannica B417：Katz und Maus (1961)——但泽三部曲之二）",
+  "year_sort": 1961,
+  "background": [
+    "Britannica（B417）：但泽三部曲之二（铁皮鼓/猫与鼠/狗年月）。",
+    "Britannica（B417）：'the literary spokesman for the German generation that grew up in the Nazi era'。",
+    "题材（通说待核）：约阿希姆与'猫与鼠'的游戏——战争中的少年英雄梦。"
+  ],
+  "outline": [
+    "（通说待核——B417未载剧情）约阿希姆的'喉结'崇拜与海军梦。",
+    "（通说待核）'猫与鼠'：追逐与被追逐的少年游戏。"
+  ],
+  "characters": [
+    {
+      "name": "约阿希姆·马尔斯查特",
+      "identity": "少年/海军梦",
+      "note": "（通说待核，B417未载）"
+    },
+    {
+      "name": "皮尔科·马尔斯查特",
+      "identity": "叙述者",
+      "note": "（通说待核）"
+    }
+  ],
+  "themes": [
+    "'猫与鼠'的少年游戏（书名语境——通说待核）。",
+    "'普通家庭的纳粹化'（B417交叉）。",
+    "英雄崇拜的幻灭（通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：但泽三部曲之二（B417）。",
+      "source": "B417"
+    },
+    {
+      "text": "Britannica：'conscience of his generation'（B417交叉）。",
+      "source": "B417"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "但泽三部曲顺序。",
+      "'喉结'的象征。"
+    ],
+    "editions": [
+      "《猫与鼠》中译本（人民文学等——通说待核）。",
+      "德文原版。"
+    ],
+    "order": "但泽三部曲之二；先读《铁皮鼓》。"
+  },
+  "pending": [
+    "约阿希姆/皮尔科人名核对（通说）。",
+    "1961年出版细节待核。",
+    "'喉结'象征待核。"
+  ],
+  "sources": [
+    "B417"
+  ],
+  "year_source": "B417",
+  "author_source": "B417",
+  "related_works": [
+    "tiepigu",
+    "meiguobuqu",
+    "dajie"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《猫与鼠》少年游戏图",
+    "cards": [
+      {
+        "title": "猫与鼠",
+        "text": "追逐的少年（书名）",
+        "color": "gold"
+      },
+      {
+        "title": "约阿希姆",
+        "text": "海军的英雄梦（通说）",
+        "color": "main"
+      },
+      {
+        "title": "纳粹化",
+        "text": "'普通家庭'（B417）",
+        "color": "antagonist"
+      },
+      {
+        "title": "三部曲",
+        "text": "但泽之二（B417）",
+        "color": "family"
+      }
+    ]
+  }
+}

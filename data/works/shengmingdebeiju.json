@@ -1,0 +1,100 @@
+{
+  "id": "shengmingdebeiju",
+  "title": "生命的悲剧意识",
+  "original_title": "Del sentimiento trágico de la vida",
+  "region": "西班牙",
+  "era": "近代",
+  "era_detail": "20世纪10年代",
+  "genre": "哲学论著",
+  "genre_group": "散文",
+  "language": "西班牙语",
+  "author_id": "unamuno",
+  "author_name": "米格尔·德·乌纳穆诺",
+  "year_display": "1913年（Britannica B358：Del sentimiento trágico de la vida (1913)——'stressed the vital role spiritual anxiety plays in driving man to live the fullest possible life'）",
+  "year_sort": 1913,
+  "background": [
+    "Britannica（B358）：Del sentimiento trágico de la vida——'stressed the vital role spiritual anxiety plays in driving man to live the fullest possible life'（精神焦虑驱动人活到极致——B358）。",
+    "Britannica（B358）：'an early existentialist who concerned himself largely with the tension between intellect and emotion, faith and reason'。",
+    "题材（通说待核）：《生命的悲剧意识》——不朽的渴望与理性的否定。"
+  ],
+  "outline": [
+    "（通说待核——B358未载细节）'不朽的渴望被理性否定，只能靠信仰满足——张力导致无尽的痛苦'（B358）。",
+    "（通说待核）'堂吉诃德'作为西班牙的灵魂。"
+  ],
+  "characters": [
+    {
+      "name": "（哲学论著无人物）",
+      "identity": "——",
+      "note": "哲学散文"
+    }
+  ],
+  "themes": [
+    "'精神焦虑驱动人活到极致'（B358）。",
+    "'理性与信仰的张力'（B358：intellect and emotion, faith and reason）。",
+    "'早期存在主义'（B358：an early existentialist）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：'stressed the vital role spiritual anxiety...'（B358）。",
+      "source": "B358"
+    },
+    {
+      "text": "Britannica：'an early existentialist'（B358 作者级）。",
+      "source": "B358"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "'悲剧意识'的哲学概念。",
+      "天主教与理性主义的张力。"
+    ],
+    "editions": [
+      "《生命的悲剧意识》中译本（人民文学等——通说待核）。",
+      "西班牙文原版（公有领域状态待核）。"
+    ],
+    "order": "乌纳穆诺哲学首选；与《阿贝尔·桑切斯》对读。"
+  },
+  "pending": [
+    "1913年出版细节待核。",
+    "'不朽渴望'论细节核对（B358已载）。",
+    "'早期存在主义'评价核对。"
+  ],
+  "sources": [
+    "B358"
+  ],
+  "year_source": "B358",
+  "author_source": "B358",
+  "related_works": [
+    "abeiersangchensi",
+    "ganshanglvxing",
+    "moluoyi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《生命的悲剧意识》张力结构图",
+    "cards": [
+      {
+        "title": "不朽的渴望",
+        "text": "信仰的满足（B358）",
+        "color": "gold"
+      },
+      {
+        "title": "理性",
+        "text": "'否定的力量'（B358）",
+        "color": "antagonist"
+      },
+      {
+        "title": "张力",
+        "text": "无尽的痛苦（B358）",
+        "color": "main"
+      },
+      {
+        "title": "悲剧",
+        "text": "生命的意识（书名）",
+        "color": "family"
+      }
+    ]
+  }
+}

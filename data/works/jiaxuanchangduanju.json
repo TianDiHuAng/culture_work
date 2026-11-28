@@ -1,0 +1,100 @@
+{
+  "id": "jiaxuanchangduanju",
+  "title": "稼轩长短句",
+  "original_title": "稼轩长短句",
+  "region": "中国",
+  "era": "古代",
+  "era_detail": "南宋",
+  "genre": "词集",
+  "genre_group": "诗歌",
+  "language": "汉语（文言）",
+  "author_id": "xinqiji",
+  "author_name": "辛弃疾",
+  "year_display": "作者页注记：Britannica——稼轩长短句——623首（Britannica：He wrote 623 ci）",
+  "year_sort": 1200,
+  "background": [
+    "作者页注记：稼轩长短句——'623首（Britannica：He wrote 623 ci）'。",
+    "Britannica：辛弃疾——南宋词人（作者页交叉——待核）。",
+    "题材（通说待核）：623首词——豪放与婉约并存。"
+  ],
+  "outline": [
+    "（通说待核）'稼轩'词的两大面向：豪放与婉约。",
+    "（通说待核）'栏杆拍遍'的爱国词（不采为引文）。"
+  ],
+  "characters": [
+    {
+      "name": "稼轩",
+      "identity": "词人自号",
+      "note": "（B注记：稼轩长短句）"
+    }
+  ],
+  "themes": [
+    "豪放与婉约（通说待核）。",
+    "爱国词与田园词（通说待核）。",
+    "623首（B注记：He wrote 623 ci）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：'He wrote 623 ci'（作者页注记）。",
+      "source": "B115"
+    },
+    {
+      "text": "Britannica：辛弃疾为南宋词人（作者页交叉）。",
+      "source": "B115"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "宋词格律。",
+      "南宋爱国词的历史语境。"
+    ],
+    "editions": [
+      "《稼轩长短句》（人民文学/上海古籍等——通说待核）。",
+      "宋刻本（公有领域）。"
+    ],
+    "order": "辛弃疾词首选；与苏轼词对读。"
+  },
+  "pending": [
+    "623首篇数核对（B注记）。",
+    "宋刻本年代待核。",
+    "'豪放派'归属核对（通说）。"
+  ],
+  "sources": [
+    "B115"
+  ],
+  "year_source": "B115",
+  "author_source": "B115",
+  "related_works": [
+    "jixiaoduzhe",
+    "leiyu",
+    "ezhihua"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《稼轩长短句》豪放婉约图",
+    "cards": [
+      {
+        "title": "623首",
+        "text": "Britannica 口径（B注记）",
+        "color": "gold"
+      },
+      {
+        "title": "豪放",
+        "text": "爱国词的主流（通说）",
+        "color": "main"
+      },
+      {
+        "title": "婉约",
+        "text": "田园的侧面（通说）",
+        "color": "family"
+      },
+      {
+        "title": "南宋",
+        "text": "时代的背景（通说）",
+        "color": "antagonist"
+      }
+    ]
+  }
+}

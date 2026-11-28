@@ -1,0 +1,100 @@
+{
+  "id": "aluosimisi",
+  "title": "阿罗史密斯",
+  "original_title": "Arrowsmith",
+  "region": "美国",
+  "era": "近代",
+  "era_detail": "20世纪20年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "slewis",
+  "author_name": "辛克莱·刘易斯",
+  "year_display": "1925年（Britannica B416：Arrowsmith (1925)——'satire of the medical profession'）",
+  "year_sort": 1925,
+  "background": [
+    "Britannica（B416）：Arrowsmith——'satire of the medical profession'（医学界的讽刺）。",
+    "Britannica（B416）：刘易斯——1930诺奖——'punctured American complacency'。",
+    "题材（通说待核）：马丁·阿罗史密斯的科学理想与商业妥协。"
+  ],
+  "outline": [
+    "（通说待核——B416未载剧情）医学理想主义与商业社会的冲突。",
+    "（通说待核）'纯粹科学'的追求与'出售'的诱惑。"
+  ],
+  "characters": [
+    {
+      "name": "马丁·阿罗史密斯",
+      "identity": "医生/科学家",
+      "note": "（通说待核，B416未载）"
+    }
+  ],
+  "themes": [
+    "医学界的讽刺（B416：satire of the medical profession）。",
+    "科学理想vs商业现实（通说待核）。",
+    "'纯科学'的追求（通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：'satire of the medical profession'（B416）。",
+      "source": "B416"
+    },
+    {
+      "text": "Britannica：1930诺奖（B416 交叉）。",
+      "source": "B416"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "1920年代美国医学界。",
+      "科学伦理的讽刺。"
+    ],
+    "editions": [
+      "《阿罗史密斯》中译名（《阿罗史密斯》）待核。",
+      "英文原版（公有领域状态待核）。"
+    ],
+    "order": "刘易斯科学篇；与《大街》《巴比特》对读。"
+  },
+  "pending": [
+    "马丁·阿罗史密斯人名核对（通说）。",
+    "1925年出版（Harcourt说）待核。",
+    "普利策奖拒绝说待核（通说）。"
+  ],
+  "sources": [
+    "B416"
+  ],
+  "year_source": "B416",
+  "author_source": "B416",
+  "related_works": [
+    "dajie",
+    "babite",
+    "meiguobuqu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《阿罗史密斯》医学讽刺图",
+    "cards": [
+      {
+        "title": "医学",
+        "text": "'科学'的讽刺（B416）",
+        "color": "gold"
+      },
+      {
+        "title": "阿罗史密斯",
+        "text": "理想的追求（通说）",
+        "color": "main"
+      },
+      {
+        "title": "商业",
+        "text": "妥协的诱惑（通说）",
+        "color": "antagonist"
+      },
+      {
+        "title": "1930诺奖",
+        "text": "B416 交叉",
+        "color": "family"
+      }
+    ]
+  }
+}

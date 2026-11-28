@@ -1,0 +1,100 @@
+{
+  "id": "balilind",
+  "title": "巴里·林登的命运",
+  "original_title": "The Luck of Barry Lyndon",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪40年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "thackeray",
+  "author_name": "威廉·梅克比斯·萨克雷",
+  "year_display": "1844年（Britannica B393：The Luck of Barry Lyndon (1844)——首部全长作品）",
+  "year_sort": 1844,
+  "background": [
+    "Britannica（B393）：The Luck of Barry Lyndon——'his first full-length work'（首部全长作品）。",
+    "Britannica（B393）：萨克雷——'a rival to Dickens'。",
+    "题材（通说待核）：巴里·林登的'运气'——从爱尔兰穷人到贵族的起落。"
+  ],
+  "outline": [
+    "（通说待核——B393未载剧情）巴里·林登的'运气'：从底层到贵族到监狱。",
+    "（通说待核）18世纪欧洲的社会 climbing。"
+  ],
+  "characters": [
+    {
+      "name": "巴里·林登",
+      "identity": "冒险者",
+      "note": "（B393 书名人物）"
+    }
+  ],
+  "themes": [
+    "'运气'的社会 climbing（通说待核）。",
+    "'冒险者'的第一人称不可靠叙述（通说待核）。",
+    "18世纪欧洲贵族（通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：'first full-length work'（B393）。",
+      "source": "B393"
+    },
+    {
+      "text": "Britannica：'a rival to Dickens'（B393 交叉）。",
+      "source": "B393"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "第一人称的不可靠。",
+      "18世纪欧洲史。"
+    ],
+    "editions": [
+      "《巴里·林登的命运》中译名（《巴里·林登》）待核。",
+      "英文原版（公有领域）。"
+    ],
+    "order": "萨克雷早期；与《名利场》对读。"
+  },
+  "pending": [
+    "巴里·林登人名核对（B393书名）。",
+    "1844年出版细节待核。",
+    "1975年库布里克电影说待核（通说）。"
+  ],
+  "sources": [
+    "B393"
+  ],
+  "year_source": "B393",
+  "author_source": "B393",
+  "related_works": [
+    "minglichang",
+    "kasiteqiaoshizhang",
+    "leiyu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《巴里·林登》起落结构图",
+    "cards": [
+      {
+        "title": "运气",
+        "text": "起落的 climb（书名）",
+        "color": "gold"
+      },
+      {
+        "title": "巴里",
+        "text": "冒险的一生（通说）",
+        "color": "main"
+      },
+      {
+        "title": "贵族",
+        "text": "虚假的头衔（通说）",
+        "color": "antagonist"
+      },
+      {
+        "title": "监狱",
+        "text": "最终的坠落（通说）",
+        "color": "family"
+      }
+    ]
+  }
+}
