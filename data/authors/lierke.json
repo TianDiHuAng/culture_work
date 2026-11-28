@@ -1,0 +1,78 @@
+{
+  "id": "lierke",
+  "name": "里尔克",
+  "foreign_name": "Rainer Maria Rilke（莱纳·玛丽亚·里尔克，1875-12-04 — 1926-12-29）",
+  "country": "奥地利",
+  "birth": "1875-12-04",
+  "death": "1926-12-29",
+  "birth_year": 1875,
+  "death_year": 1926,
+  "era": "现当代",
+  "summary": "德语现代主义最重要的抒情诗人之一（通说解读）。1922年2月同时完成《杜伊诺哀歌》与《致奥尔弗斯的十四行诗》两轮巅峰之作（1923年刊出，B427）；《杜伊诺哀歌》被视为其最高成就——“语言与格律实验”（B427）；日记体小说《布里格随笔》被 Britannica 定位为“存在主义写作的出色早期范例”（B427）。1902年起旅居巴黎写罗丹（B427 载记）。",
+  "timeline": [
+    {
+      "year": 1875,
+      "text": "生于布拉格（Britannica：born December 4, 1875, in Prague）。",
+      "src": "B427"
+    },
+    {
+      "year": 1902,
+      "text": "受德国出版商之托写罗丹赴巴黎（B427：commissioned... to write a book about Rodin and went to Paris... in 1902）。",
+      "src": "B427"
+    },
+    {
+      "year": 1910,
+      "text": "《布里格随笔》刊出（B427 语境：存在主义写作的早期范例）。",
+      "src": "B427"
+    },
+    {
+      "year": 1912,
+      "text": "初春在杜伊诺城堡起稿哀歌首两首（B427 载记）。",
+      "src": "B427"
+    },
+    {
+      "year": 1922,
+      "text": "2月完成《杜伊诺哀歌》与《致奥尔弗斯的十四行诗》两轮（B427 载记）。",
+      "src": "B427"
+    },
+    {
+      "year": 1923,
+      "text": "两轮杰作刊出（B427：Duino Elegies (1923) and Sonnets to Orpheus (1923)）。",
+      "src": "B427"
+    },
+    {
+      "year": 1926,
+      "text": "卒于瑞士瓦尔蒙（Britannica：died December 29, 1926, in Valmont, Switzerland）。",
+      "src": "B427"
+    }
+  ],
+  "major_works": [
+    {
+      "work_id": "duyinuo_aigne",
+      "note": "被视为其最高成就（B427 载记）"
+    },
+    {
+      "work_id": "zhiaerfusideshisihangshi",
+      "note": "1923年双联之一（B427 载记）"
+    },
+    {
+      "work_id": "buligesuibi",
+      "note": "存在主义写作早期范例（B427 载记）"
+    }
+  ],
+  "style": [
+    "以“事物诗”（Dinggedicht）写万物之凝视（通说解读）。",
+    "以歌唱与赞美写死亡——哀歌与赞歌的合一（通说解读）。",
+    "格律与语言的实验：B427 载记其 metre and rhyme 实验。"
+  ],
+  "status": "Britannica 载记：《杜伊诺哀歌》被视为其最高成就；两轮 1923 年杰作与其 1902 年巴黎罗丹之行载记（B427）。",
+  "sources": [
+    "B427"
+  ],
+  "dates_source": "B427",
+  "pending": [
+    "哀歌十首的分篇与各稿待核。",
+    "薇拉·库普与十四行诗的灵感关系待核。",
+    "巴黎罗丹时期与《布里格随笔》的对应待核。"
+  ]
+}

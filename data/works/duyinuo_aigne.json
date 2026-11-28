@@ -1,0 +1,107 @@
+{
+  "id": "duyinuo_aigne",
+  "title": "杜伊诺哀歌",
+  "original_title": "Duineser Elegien",
+  "region": "奥地利",
+  "era": "现当代",
+  "era_detail": "20世纪",
+  "genre": "长诗组",
+  "genre_group": "诗歌",
+  "language": "德语",
+  "author_id": "lierke",
+  "author_name": "里尔克",
+  "year_display": "1912—1922年写（1923年刊）",
+  "year_sort": 1923,
+  "background": [
+    "出版背景（B427）：1923年刊出——首两首1912年初起稿于的里雅斯特附近的杜伊诺城堡（B427：while staying at Duino Castle, near Trieste）。",
+    "搁置与完成（B427）：因-cycle 之疑搁置十年，1922年2月同时完成两轮（哀歌与十四行诗，B427 载记）。",
+    "地位（B427）：The Duino Elegies are considered Rilke's finest achievement, notable for their language, experimentation with metre and rhyme（被视为其最高成就：语言与格律实验）。"
+  ],
+  "outline": [
+    "天使之问：以“谁是天使”开卷——存在以哀歌的形式发问。",
+    "众生的挽歌：以少女、恋人、死者写存在的诸形态。",
+    "赞美与哀悼合一：以“赞美正是哀悼”的悖论立诗学（通说解读）。",
+    "终卷：以“超越者”与内在的转向收束（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "天使",
+      "identity": "受话者",
+      "note": "以不可见者立诗的对话（通说解读）。"
+    },
+    {
+      "name": "死去的少女等",
+      "identity": "哀歌的对象",
+      "note": "以众生写存在（通说待核）。"
+    }
+  ],
+  "themes": [
+    "存在的哀歌：以诗承担神学退场后的追问（通说解读）。",
+    "格律的实验：以不规则韵律造咏叹——B427 载记其 metre and rhyme 实验。",
+    "赞美的伦理：以肯定代替哀哭（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Rainer Maria Rilke — Encyclopaedia Britannica》（B427）：该作见于里尔克作者页代表作品载记。",
+      "source": "B427"
+    },
+    {
+      "text": "B427 载记：被视为里尔克最高成就（B427 载记）。",
+      "source": "B427"
+    },
+    {
+      "text": "十首的分篇与各稿差异待核。",
+      "source": "B427"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "德语原诗的音步。",
+      "天使论的语义层。",
+      "与《致奥尔弗斯》连读。"
+    ],
+    "editions": [
+      "通行中译《杜伊诺哀歌》（冯至、绿原等译本）。",
+      "德文原版 Duineser Elegien（1923）。"
+    ],
+    "order": "先读第一与第十首，再通读。"
+  },
+  "pending": [
+    "分篇与版本待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B427"
+  ],
+  "year_source": "B427",
+  "author_source": "B427",
+  "related_works": [],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "十首哀歌的存在之问",
+    "cards": [
+      {
+        "title": "杜伊诺城堡",
+        "text": "1912年初起稿于的里雅斯特附近的杜伊诺（B427 载记）"
+      },
+      {
+        "title": "十首哀歌",
+        "text": "以天使之名询问存在（通说解读）"
+      },
+      {
+        "title": "十年的搁置",
+        "text": "1912—1922年的沉默与爆发（B427 载记）"
+      },
+      {
+        "title": "1922年2月",
+        "text": "两轮杰作同时完成（B427 载记）"
+      },
+      {
+        "title": " finest achievement",
+        "text": "B423：被视为里尔克最高的成就"
+      }
+    ]
+  }
+}

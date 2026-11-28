@@ -1,0 +1,110 @@
+{
+  "id": "buligesuibi",
+  "title": "布里格随笔",
+  "original_title": "Die Aufzeichnungen des Malte Laurids Brigge",
+  "region": "奥地利",
+  "era": "现当代",
+  "era_detail": "20世纪",
+  "genre": "日记体小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "lierke",
+  "author_name": "里尔克",
+  "year_display": "1910年",
+  "year_sort": 1910,
+  "background": [
+    "出版背景（B427 语境）：1910年刊出——B427 载记其1902年赴巴黎（受托写罗丹）后的巴黎经验为此书底色（通说待核）。",
+    "B427：this prose work reads like a brilliant early example of Existentialist writing（读来像存在主义写作的出色早期范例）。",
+    "题材：丹麦青年马尔特·劳里兹·布里格的巴黎笔记——都市的恐惧与家族记忆的碎片（通说解读）。"
+  ],
+  "outline": [
+    "巴黎的恐惧：以医院、贫民与面具写现代都市的死亡面。",
+    "写作的焦虑：以“我该学看”的笔记写存在的不安。",
+    "童年的回溯：以丹麦贵族宅邸的记忆写家族史（通说待核）。",
+    "收束：以未完成的漂泊收束——日记体的开放。"
+  ],
+  "characters": [
+    {
+      "name": "马尔特",
+      "identity": "写笔记的丹麦青年",
+      "note": "以恐惧写现代存在（通说解读）。"
+    },
+    {
+      "name": "巴黎",
+      "identity": "恐惧的舞台",
+      "note": "以都市写死亡可见化（通说解读）。"
+    }
+  ],
+  "themes": [
+    "存在主义的前史：以日记体写焦虑与死亡——B427 的定位。",
+    "都市的死亡书写：以巴黎写现代性的暗面。",
+    "文体杂交：以小说/日记/散文诗的混合（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Rainer Maria Rilke — Encyclopaedia Britannica》（B427）：该作见于里尔克作者页代表作品载记。",
+      "source": "B427"
+    },
+    {
+      "text": "B427 载记：存在主义写作的出色早期范例（B427 载记）。",
+      "source": "B427"
+    },
+    {
+      "text": "家族史情节与丹麦背景待核。",
+      "source": "B427"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "日记体的跳跃。",
+      "死亡意象的密度。",
+      "与杜伊诺哀歌的互文（“死者”主题）。"
+    ],
+    "editions": [
+      "通行中译《布里格随笔》（多家译本）。",
+      "德文原版 Die Aufzeichnungen des Malte Laurids Brigge（1910）。"
+    ],
+    "order": "顺读；与哀歌对照。"
+  },
+  "pending": [
+    "巴黎经验与家族情节待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B427"
+  ],
+  "year_source": "B427",
+  "author_source": "B427",
+  "related_works": [
+    "duyinuo_aigne",
+    "zhiaerfusideshisihangshi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "巴黎日记里的存在主义前史",
+    "cards": [
+      {
+        "title": "巴黎的流亡者",
+        "text": "丹麦青年马尔特在巴黎的独居（通说待核）"
+      },
+      {
+        "title": "恐惧的都市",
+        "text": "以贫穷、病与死写现代都市"
+      },
+      {
+        "title": "童年与贵族史",
+        "text": "以记忆的碎块写家族（通说待核）"
+      },
+      {
+        "title": "“存在的早期范例”",
+        "text": "B427：brilliant early example of Existentialist writing"
+      },
+      {
+        "title": "1902—1910",
+        "text": "B427：1902年赴巴黎（为写罗丹）之后的产物"
+      }
+    ]
+  }
+}
