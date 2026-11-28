@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="100%" role="img" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif">
+<rect x="0" y="0" width="680" height="400" fill="#fdf9f1" rx="10"/>
+<rect x="14" y="40" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="14" y="40" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="114.0" y="66.0" font-size="15" fill="#3a3a3a" text-anchor="middle"> Recanati 的书斋</text>
+<text x="24" y="104.0" font-size="12" fill="#555">生于雷卡纳蒂的贵族书斋（B430 </text>
+<text x="24" y="120.0" font-size="12" fill="#555">载记 born Recanati）</text>
+<rect x="228" y="40" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="228" y="40" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="328.0" y="66.0" font-size="15" fill="#3a3a3a" text-anchor="middle"> idylli 诸歌</text>
+<text x="238" y="104.0" font-size="12" fill="#555">以故乡与回忆写挽歌（通说待核）</text>
+<rect x="442" y="40" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="442" y="40" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="542.0" y="66.0" font-size="15" fill="#3a3a3a" text-anchor="middle">芬妮之恋</text>
+<text x="452" y="104.0" font-size="12" fill="#555">B430：Frustrated love for </text>
+<text x="452" y="120.0" font-size="12" fill="#555">a Florentine beauty, Fanny</text>
+<text x="452" y="136.0" font-size="12" fill="#555"> Targioni-Tozzetti</text>
+<rect x="14" y="174" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="14" y="174" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="114.0" y="200.0" font-size="15" fill="#3a3a3a" text-anchor="middle">〈无限〉</text>
+<text x="24" y="238.0" font-size="12" fill="#555">以一篱之隔写无限（通说解读）</text>
+<rect x="228" y="174" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="228" y="174" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="328.0" y="200.0" font-size="15" fill="#3a3a3a" text-anchor="middle">宇宙的冷</text>
+<text x="238" y="238.0" font-size="12" fill="#555">以自然对人的冷漠写悲观（通说解</text>
+<text x="238" y="254.0" font-size="12" fill="#555">读）</text>
+<text x="340.0" y="390" font-size="12" fill="#8a8378" text-anchor="middle">意大利抒情诗的绝望之歌</text>
+</svg>

@@ -1,0 +1,111 @@
+{
+  "id": "kandi",
+  "title": "坎蒂",
+  "original_title": "I canti",
+  "region": "意大利",
+  "era": "近代",
+  "era_detail": "19世纪",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "意大利语",
+  "author_id": "laiAopaerdi",
+  "author_name": "莱奥帕尔迪",
+  "year_display": "1831年（毕生修订）",
+  "year_sort": 1831,
+  "background": [
+    "出版背景（B430）：1831年结集刊出（I canti）——毕生修订的诗集；其中“对佛罗伦萨美人芬妮·塔尔焦尼-托泽蒂受挫的爱，激发了他最悲哀的抒情诗”（B430）。",
+    "它被视为意大利浪漫主义抒情诗的最高峰之一（通说解读）：以古典形式写现代的悲观意识。",
+    "中译名待核（坎蒂/歌集/诗颂诸说）。"
+  ],
+  "outline": [
+    "〈无限〉：以一道篱笆写无穷的远方——短歌的哲学（通说解读）。",
+    "致西尔维娅：以早逝的少女写希望与幻灭（通说待核）。",
+    "芬妮诸歌：以受挫的爱写最悲哀的抒情（B430 载记）。",
+    "金雀花：以孤崖之花写自然对人的冷漠（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "诗人（书斋的隐士）",
+      "identity": "雷卡纳蒂的病弱学者",
+      "note": "以病躯写宇宙之冷（通说解读）。"
+    },
+    {
+      "name": "西尔维娅与芬妮",
+      "identity": "挽歌的对象",
+      "note": "以幻灭写抒情（通说解读）。"
+    }
+  ],
+  "themes": [
+    "悲观的诗学：以“自然与人作对”写现代意识（通说解读）。",
+    "古典的音调：以贺拉斯式的节拍写现代绝望（通说解读）。",
+    "回忆的诗学：以 idylli（牧歌）写乡愁（通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《Giacomo Leopardi — Encyclopaedia Britannica》（B430）：该作见于莱奥帕尔迪作者页代表作品载记。",
+      "source": "B430"
+    },
+    {
+      "text": "B430 载记：I canti 1831年刊出；芬妮之恋激发最悲哀的抒情（B430 载记）。",
+      "source": "B430"
+    },
+    {
+      "text": "中译名与篇目构成待核。",
+      "source": "B430"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "古典诗体的现代语义。",
+      "〈无限〉的空间哲学。",
+      "悲观论的诗性表达。"
+    ],
+    "editions": [
+      "通行中译《莱奥帕尔迪诗选》（吕同六等译本）。",
+      "意大利文原版 I canti（1831）。"
+    ],
+    "order": "先读〈无限〉与〈致西尔维娅〉，再随读。"
+  },
+  "pending": [
+    "中译名与篇目待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B430"
+  ],
+  "year_source": "B430",
+  "author_source": "B430",
+  "related_works": [
+    "wuguigu",
+    "shuxinji",
+    "jingyu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "意大利抒情诗的绝望之歌",
+    "cards": [
+      {
+        "title": " Recanati 的书斋",
+        "text": "生于雷卡纳蒂的贵族书斋（B430 载记 born Recanati）"
+      },
+      {
+        "title": " idylli 诸歌",
+        "text": "以故乡与回忆写挽歌（通说待核）"
+      },
+      {
+        "title": "芬妮之恋",
+        "text": "B430：Frustrated love for a Florentine beauty, Fanny Targioni-Tozzetti"
+      },
+      {
+        "title": "〈无限〉",
+        "text": "以一篱之隔写无限（通说解读）"
+      },
+      {
+        "title": "宇宙的冷",
+        "text": "以自然对人的冷漠写悲观（通说解读）"
+      }
+    ]
+  }
+}
