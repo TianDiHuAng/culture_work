@@ -1,0 +1,120 @@
+{
+  "id": "shuqinggeyaoji",
+  "title": "抒情歌谣集",
+  "original_title": "Lyrical Ballads",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "18世纪",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "huazihuasi",
+  "author_name": "华兹华斯",
+  "year_display": "1798年",
+  "year_sort": 1798,
+  "background": [
+    "出版背景（B422）：1798年匿名刊出——与柯勒律治合著的《抒情歌谣集》“帮助发起了英国浪漫主义运动”（his Lyrical Ballads (1798), written with Samuel Taylor Coleridge, helped launch the English Romantic movement）。",
+    "结构（B422 载记）：以柯勒律治的长诗《古舟子咏》开卷，以华兹华斯的《丁登寺旁》收束——中间除三首外皆为华兹华斯所作。",
+    "1800年第二版序言（B422）：主张“从平常生活中选取事件与情境……用人们真正使用的语言”描写——被视为浪漫主义的宣言。"
+  ],
+  "outline": [
+    "开卷：柯勒律治《古舟子咏》——以超自然的航海传奇开场。",
+    "华兹华斯的短诗群：以乡村人物、儿童、乞者写“人性的首要法则”。",
+    "收束：《丁登寺旁》——以自然的记忆写心灵的成长。",
+    "1800年序言：为平民语言与普通生活辩护——新古典主义“合式”的终结。",
+    "影响：新风格、新词汇、新题材——预示20世纪的发展（B422：all of them foreshadowing 20th-century developments）。"
+  ],
+  "characters": [
+    {
+      "name": "老水手",
+      "identity": "柯勒律治长诗的主角",
+      "note": "以超自然传奇开场。"
+    },
+    {
+      "name": "乡村人物们",
+      "identity": "华兹华斯短诗的主人",
+      "note": "以平民写人性（B422 语境）。"
+    },
+    {
+      "name": "多萝西",
+      "identity": "诗人的妹妹",
+      "note": "以日记滋养其诗（B422 载记其影响）。"
+    }
+  ],
+  "themes": [
+    "平民语言的诗学：以“人们真正使用的语言”对抗古典雅言（B422 引序言）。",
+    "自然与人性：以乡村生活揭示普遍法则。",
+    "合写的实验：以分工（超自然/日常）立新诗学（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《William Wordsworth — Encyclopaedia Britannica》（B422）：该作见于华兹华斯作者页代表作品载记。",
+      "source": "B422"
+    },
+    {
+      "text": "B422 载记：浪漫主义运动的开山之作；其序言成为英国文学批评的经典文献（通说解读）。",
+      "source": "B422"
+    },
+    {
+      "text": "1800/1805/1815 各版序言的增订史（通说待核）。",
+      "source": "B422"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "序言与诗作连读。",
+      "民谣体与素体诗的交错。",
+      "与《丁登寺旁》连读。"
+    ],
+    "editions": [
+      "通行中译《抒情歌谣集》（杨德豫等译本）。",
+      "英文本 Lyrical Ballads（1798）。"
+    ],
+    "order": "先读序言，再读《古舟子咏》与《丁登寺旁》，最后补短诗群。"
+  },
+  "pending": [
+    "初版匿名细节与各版序言差异待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B422"
+  ],
+  "year_source": "B422",
+  "author_source": "B422",
+  "related_works": [
+    "songge1819",
+    "yiduohonghongdemeigui",
+    "gongdanshipian"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "浪漫主义的开山之作",
+    "root": {
+      "label": "抒情歌谣集（1798）"
+    },
+    "children": [
+      {
+        "label": "古舟子咏",
+        "sub": "柯勒律治长诗开卷"
+      },
+      {
+        "label": "丁登寺旁",
+        "sub": "华兹华斯长诗收束"
+      },
+      {
+        "label": "平民的语言",
+        "sub": "人们真正使用的语言"
+      },
+      {
+        "label": "1800年序言",
+        "sub": "浪漫主义的宣言"
+      },
+      {
+        "label": "自然与人性",
+        "sub": "以乡村写人性"
+      }
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "id": "wogudidemanyun",
+  "title": "我孤独地漫游，像一朵云",
+  "original_title": "I Wandered Lonely as a Cloud",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪",
+  "genre": "短诗",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "huazihuasi",
+  "author_name": "华兹华斯",
+  "year_display": "1807年（1815年修订）",
+  "year_sort": 1807,
+  "background": [
+    "创作背景（B422 载记语境）：诗以妹妹多萝西1802年4月乌斯沃特湖畔水仙的日记为素材（B422：her description in a journal entry in April 1802 of daffodils at Ullswater... was used by William for his poem）；1807年刊出，1815年修订（刊年通说待核）。",
+    "题材：独行山谷遇水仙——以记忆的重现写自然对心灵的馈赠。",
+    "它是英语世界最著名的短诗之一（通说待核）。"
+  ],
+  "outline": [
+    "漫游：孤独如云的山谷漫游者。",
+    "水仙：一片金色的水仙花海——在湖畔的树下摇曳。",
+    "旁观：诗人未及细想——只感到陪伴的欢欣。",
+    "回忆：日后沙发上的孤寂时刻——水仙在“心灵的眼睛”里闪现。",
+    "收束：与水仙一同起舞的心——以回忆作结。"
+  ],
+  "characters": [
+    {
+      "name": "漫游者",
+      "identity": "孤独的诗人",
+      "note": "以漫游写孤独与相遇。"
+    },
+    {
+      "name": "水仙",
+      "identity": "自然的宾客",
+      "note": "以花海写欢欣（通说解读）。"
+    },
+    {
+      "name": "多萝西",
+      "identity": "日记的作者",
+      "note": "B422 载其为素材来源。"
+    }
+  ],
+  "themes": [
+    "记忆的诗学：以“心灵的眼睛”写自然记忆的馈赠。",
+    "平凡的崇高：以最普通的花写浪漫主义的纲领（B422 序言语境）。",
+    "姐妹的合写：以日记入诗——多萝西影响的样本（B422 载记）。"
+  ],
+  "influence": [
+    {
+      "text": "《William Wordsworth — Encyclopaedia Britannica》（B422）：该作见于华兹华斯作者页代表作品载记。",
+      "source": "B422"
+    },
+    {
+      "text": "B422 载记：其名篇；素材来自多萝西的日记（B422 载记）。",
+      "source": "B422"
+    },
+    {
+      "text": "刊年（1807/1815修订）与各版差异待核。",
+      "source": "B422"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "四节韵式（ABABCC）。",
+      "“inner eye”的概念。",
+      "与日记原文对照。"
+    ],
+    "editions": [
+      "通行中译《我孤独地漫游，像一朵云》（黄杲炘等译本，题或作《咏水仙》）。",
+      "英文本见 Poems in Two Volumes（1807）。"
+    ],
+    "order": "朗读式通读；与多萝西日记对照。"
+  },
+  "pending": [
+    "刊年与修订差异待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B422"
+  ],
+  "year_source": "B422",
+  "author_source": "B422",
+  "related_works": [
+    "dingdensipang",
+    "shuqinggeyaoji"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "水仙花的记忆诗学",
+    "cards": [
+      {
+        "title": "孤独的漫游",
+        "text": "山谷独行者的开篇"
+      },
+      {
+        "title": "金色水仙",
+        "text": "湖畔连绵的水仙花海"
+      },
+      {
+        "title": "多萝西的日记",
+        "text": "B422：1802年4月乌斯沃特湖的水仙日记"
+      },
+      {
+        "title": "心灵的富翁",
+        "text": "以回忆写 inner eye"
+      },
+      {
+        "title": "沙发上的闪现",
+        "text": "以孤寂中的记忆作结"
+      }
+    ]
+  }
+}

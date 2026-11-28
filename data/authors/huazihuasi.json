@@ -1,0 +1,77 @@
+{
+  "id": "huazihuasi",
+  "name": "华兹华斯",
+  "foreign_name": "William Wordsworth（威廉·华兹华斯，1770-04-07 — 1850-04-23）",
+  "country": "英国",
+  "birth": "1770-04-07",
+  "death": "1850-04-23",
+  "birth_year": 1770,
+  "death_year": 1850,
+  "era": "近代",
+  "summary": "英国浪漫主义运动的开创者之一（B422：helped launch the English Romantic movement）。以《抒情歌谣集》（1798，与柯勒律治合著）及其1800年序言立“以平民语言写普通生活”的诗学纲领；以《丁登寺旁》《我孤独地漫游，像一朵云》等写自然与记忆的心灵哲学；晚年作品《序曲》（1850年身后出版）以自传长诗写“诗人的成长”。",
+  "timeline": [
+    {
+      "year": 1770,
+      "text": "生于坎伯兰郡科克茅斯（Britannica：born April 7, 1770, Cockermouth, Cumberland）。",
+      "src": "B422"
+    },
+    {
+      "year": 1787,
+      "text": "入剑桥圣约翰学院；1789—92年两度旅法，同情革命，与安妮特·瓦隆相恋，女儿卡罗琳1792年12月生（Britannica 载记）。",
+      "src": "B422"
+    },
+    {
+      "year": 1797,
+      "text": "与妹妹多萝西移居阿尔福克斯登，与柯勒律治结盟（Britannica：the partnership... rooted in one marvelous year (1797–98)）。",
+      "src": "B422"
+    },
+    {
+      "year": 1798,
+      "text": "《抒情歌谣集》匿名刊出：以《古舟子咏》开卷、以《丁登寺旁》收束（Britannica 载记）。",
+      "src": "B422"
+    },
+    {
+      "year": 1800,
+      "text": "《抒情歌谣集》第二版序言立浪漫主义纲领——“人们真正使用的语言”（Britannica 载记）。",
+      "src": "B422"
+    },
+    {
+      "year": 1850,
+      "text": "卒于威斯特摩兰赖德尔山（Britannica：died April 23, 1850, Rydal Mount, Westmorland）。",
+      "src": "B422"
+    }
+  ],
+  "major_works": [
+    {
+      "work_id": "shuqinggeyaoji",
+      "note": "与柯勒律治合著（B422 载记）"
+    },
+    {
+      "work_id": "dingdensipang",
+      "note": "《抒情歌谣集》收束篇（B422 载记）"
+    },
+    {
+      "work_id": "wogudidemanyun",
+      "note": "素材来自多萝西日记（B422 载记）"
+    },
+    {
+      "title": "序曲（1850身后出版）",
+      "note": "自传体长诗（通说待核）"
+    }
+  ],
+  "style": [
+    "以“人们真正使用的语言”写普通生活——对古典雅言的革命（B422 引序言）。",
+    "自然与记忆的心灵哲学：以记忆为精神自救的源泉（通说解读）。",
+    "与妹妹多萝西的“合写”关系：日记滋养诗歌（B422 载记）。"
+  ],
+  "status": "Britannica 定位其为“英国浪漫主义诗歌革命的中心人物”（a central figure in the English Romantic revolution in poetry）；湖畔派领袖与桂冠诗人（1843年获任，通说待核）。",
+  "sources": [
+    "B422"
+  ],
+  "dates_source": "B422",
+  "pending": [
+    "1843年桂冠诗人任命待核。",
+    "《序曲》各版本（1805/1850稿）差异待核。",
+    "安妮特·瓦隆与卡罗琳相关细节待核。"
+  ]
+}

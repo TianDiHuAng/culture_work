@@ -1,0 +1,112 @@
+{
+  "id": "dingdensipang",
+  "title": "丁登寺旁",
+  "original_title": "Lines Composed a Few Miles Above Tintern Abbey",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "18世纪",
+  "genre": "长诗",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "huazihuasi",
+  "author_name": "华兹华斯",
+  "year_display": "1798年",
+  "year_sort": 1798,
+  "background": [
+    "创作背景（B422 载记语境）：1798年作，《抒情歌谣集》的收束篇——写重返怀河峡谷丁登寺一带的五青年（细节：作于1798年7月，通说待核）。",
+    "诗引（B422）：“that Nature never did betray / The heart that loved her”（自然从不背弃那颗爱她的心）。",
+    "它是华兹华斯“记忆—自然—心灵成长”哲学的首次完整陈述（通说解读）。"
+  ],
+  "outline": [
+    "重返：五年后回到怀河两岸——以景物唤起往日。",
+    "自然的抚慰：喧嚣与烦倦之时，是这里的记忆救助了他。",
+    "记忆的力量：在城市与人海中，自然之美成为善行与安宁的源泉。",
+    "妹妹的在场：多萝西站在身旁——自然之爱的传承。",
+    "收束：以静默的祈祷式独白作结。"
+  ],
+  "characters": [
+    {
+      "name": "诗人",
+      "identity": "重游者",
+      "note": "以记忆写自然的救治。"
+    },
+    {
+      "name": "多萝西",
+      "identity": "妹妹",
+      "note": "以在场写传承（B422 载其影响）。"
+    }
+  ],
+  "themes": [
+    "自然的伦理：以“自然从不背弃爱她的心”立自然信仰（B422 引）。",
+    "记忆的哲学：以记忆写心灵的成长——未来《序曲》的雏形（通说解读）。",
+    "素体诗的巅峰：以无韵诗写沉思（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《William Wordsworth — Encyclopaedia Britannica》（B422）：该作见于华兹华斯作者页代表作品载记。",
+      "source": "B422"
+    },
+    {
+      "text": "B422 载记：《抒情歌谣集》的收束篇；英语浪漫主义的核心文本（通说解读）。",
+      "source": "B422"
+    },
+    {
+      "text": "创作日期（1798年7月13日说）待核。",
+      "source": "B422"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "素体诗长行的节奏。",
+      "“三段式”记忆论的层次。",
+      "与《序曲》连读。"
+    ],
+    "editions": [
+      "通行中译《丁登寺旁》（杨德豫译本等）。",
+      "英文本见 Lyrical Ballads（1798）。"
+    ],
+    "order": "朗读式通读；与《抒情歌谣集》序言连读。"
+  },
+  "pending": [
+    "创作日期待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B422"
+  ],
+  "year_source": "B422",
+  "author_source": "B422",
+  "related_works": [
+    "shuqinggeyaoji",
+    "songge1819",
+    "yiduohonghongdemeigui"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "重返怀河峡谷的三段沉思",
+    "steps": [
+      {
+        "title": "五年之后",
+        "text": "重返丁登寺的怀河两岸"
+      },
+      {
+        "title": "自然的抚慰",
+        "text": "“自然从不背弃爱她的心”（B422 引诗行）"
+      },
+      {
+        "title": "记忆的力量",
+        "text": "以城市中的回忆自救"
+      },
+      {
+        "title": "妹妹的在场",
+        "text": "以多萝西写时间的接力"
+      },
+      {
+        "title": "静默的收束",
+        "text": "以祈祷式独白作结"
+      }
+    ]
+  }
+}
