@@ -65,7 +65,14 @@
       "note": "乐府歌行名篇（通说）"
     },
     {
-      "title": "静夜思、望庐山瀑布、早发白帝城",
+      "work_id": "jingyesi",
+      "note": "绝句名篇（通说）"
+    },
+    {
+      "work_id": "zaofabaidicheng"
+    },
+    {
+      "title": "望庐山瀑布",
       "note": "绝句名篇（通说）"
     }
   ],

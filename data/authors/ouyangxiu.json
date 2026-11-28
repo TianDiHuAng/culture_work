@@ -50,7 +50,11 @@
       "note": "散文名篇（通说）"
     },
     {
-      "title": "新五代史、新唐书",
+      "work_id": "xinwudaishi",
+      "note": "史著（Britannica 列举 Xin Wudai shi, Xintangshu）"
+    },
+    {
+      "title": "新唐书",
       "note": "史著（Britannica 列举 Xin Wudai shi, Xintangshu）"
     },
     {

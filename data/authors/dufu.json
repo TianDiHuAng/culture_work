@@ -56,11 +56,15 @@
       "note": "律诗组诗（通说）"
     },
     {
-      "title": "秋兴八首",
+      "work_id": "qiuxingbashou",
       "note": "律诗组诗（通说）"
     },
     {
-      "title": "自京赴奉先县咏怀五百字、北征",
+      "work_id": "beizheng",
+      "note": "长篇（通说）"
+    },
+    {
+      "title": "自京赴奉先县咏怀五百字",
       "note": "长篇（通说）"
     }
   ],
