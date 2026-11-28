@@ -1,0 +1,117 @@
+{
+  "id": "beijiefangdeyelusaleng",
+  "title": "被解放的耶路撒冷",
+  "original_title": "La Gerusalemme liberata",
+  "region": "意大利",
+  "era": "近代",
+  "era_detail": "16世纪",
+  "genre": "史诗",
+  "genre_group": "诗歌",
+  "language": "意大利语",
+  "author_id": "tasuo",
+  "author_name": "塔索",
+  "year_display": "1581年刊行（写作1560s—1575）",
+  "year_sort": 1581,
+  "background": [
+    "出版背景（B432）：1581年刊行——作者是“晚期文艺复兴最伟大的意大利诗人，以英雄史诗《被解放的耶路撒冷》著称”（the greatest Italian poet of the late Renaissance, celebrated for his heroic epic poem Gerusalemme liberata）。",
+    "题材：第一次十字军东征围攻耶路撒冷（通说待核）——以基督教史诗的规范写爱情与信仰的冲突。",
+    "作者的精神危机（B432）：1579—86年因费拉拉公爵之令被禁于圣安娜医院（B432 载记）——史诗的完成与作者的疯癫互为注脚。"
+  ],
+  "outline": [
+    "围城：十字军大军抵达耶路撒冷——史诗的框架。",
+    "里纳尔多的出走：因爱魔法女巫被诱离战场（通说待核）。",
+    "克洛琳达之死：女战士以皈依死于火刑——爱与信仰的悲剧顶点。",
+    "魔法花园与归来：里纳尔多斩断花园的诱惑——重归使命。",
+    "攻陷与收束：以戈弗雷? 以城的解放收束（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "里纳尔多",
+      "identity": "十字军英主",
+      "note": "以出走与归来写史诗的弧线。"
+    },
+    {
+      "name": "克洛琳达",
+      "identity": "女战士",
+      "note": "以皈依与死写爱与信仰的冲突（通说解读）。"
+    },
+    {
+      "name": "阿米达",
+      "identity": "魔法女巫",
+      "note": "以诱惑写爱情的深渊（通说待核）。"
+    }
+  ],
+  "themes": [
+    "反宗教改革的史诗：以规范（合式）重铸骑士传奇（通说解读）。",
+    "爱与使命的冲突：以里纳尔多与阿米达写史诗的内心战争。",
+    "疯狂的影子：作者被禁的岁月使史诗成为精神史的注脚（B432 载记语境）。"
+  ],
+  "influence": [
+    {
+      "text": "《Torquato Tasso — Encyclopaedia Britannica》（B432）：该作见于塔索作者页代表作品载记。",
+      "source": "B432"
+    },
+    {
+      "text": "B432 载记：晚期文艺复兴最伟大的意大利诗人，以 Gerusalemme liberata 著称；1579—86年被禁于圣安娜医院（B432 载记）。",
+      "source": "B432"
+    },
+    {
+      "text": "1581年刊行与早期盗版本待核。",
+      "source": "B432"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "第一次十字军东征的历史背景。",
+      "八行体的节奏。",
+      "与《疯狂的罗兰》对照（规范vs自由）。"
+    ],
+    "editions": [
+      "通行中译《被解放的耶路撒冷》（多家译本）。",
+      "意大利文原版 La Gerusalemme liberata（1581）。"
+    ],
+    "order": "先读克洛琳达之死与魔法花园诸歌。"
+  },
+  "pending": [
+    "刊行史与情节细节待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B432"
+  ],
+  "year_source": "B432",
+  "author_source": "B432",
+  "related_works": [
+    "wuguigu",
+    "shuxinji",
+    "kandi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "第一次十字军的英雄史诗",
+    "cards": [
+      {
+        "title": "耶路撒冷之围",
+        "text": "以第一次十字军围城为幕（通说待核）"
+      },
+      {
+        "title": "里纳尔多",
+        "text": "基督教军队的英主"
+      },
+      {
+        "title": "克洛琳达",
+        "text": "女战士：爱与信仰的悲剧"
+      },
+      {
+        "title": "魔法花园",
+        "text": "以阿玛塔花园写诱惑（通说待核）"
+      },
+      {
+        "title": "塔索的焦虑",
+        "text": "以反宗教改革写史诗规范（通说解读）"
+      }
+    ]
+  }
+}
