@@ -1,0 +1,105 @@
+{
+  "id": "bangjia",
+  "title": "绑架",
+  "original_title": "Kidnapped",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "stevenson",
+  "author_name": "罗伯特·路易斯·史蒂文森",
+  "year_display": "1886年（Britannica B294：Kidnapped (1886)）",
+  "year_sort": 1886,
+  "background": [
+    "Britannica（B294）：Kidnapped (1886)——史蒂文森作品列表（与《化身博士》同年）。",
+    "Britannica（B294）：史蒂文森——'a writer of originality and power who produced brilliant adventure stories with subtle moral overtones'（交叉）。",
+    "题材（通说待核）：1745年起义后——大卫·鲍尔弗与艾伦·布雷克的苏格兰逃亡。"
+  ],
+  "outline": [
+    "（通说待核）大卫被叔父'绑架'上船。",
+    "（通说待核）阿普辛奈的'弑君'嫌疑与高地逃亡。"
+  ],
+  "characters": [
+    {
+      "name": "大卫·鲍尔弗",
+      "identity": "孤少年",
+      "note": "（通说待核，B294未载）"
+    },
+    {
+      "name": "艾伦·布雷克",
+      "identity": "高地人",
+      "note": "（通说待核）"
+    }
+  ],
+  "themes": [
+    "1745年起义余波（通说待核）。",
+    "'绑架'与逃亡（书名语境——通说待核）。",
+    "'微妙道德'的冒险（B294：subtle moral overtones）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：Kidnapped (1886)（B294）。",
+      "source": "B294"
+    },
+    {
+      "text": "Britannica：'brilliant adventure stories with subtle moral overtones'（B294 作者级）。",
+      "source": "B294"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "苏格兰高地史。",
+      "'绑架'的历史底本（Appin murder——通说待核）。"
+    ],
+    "editions": [
+      "《绑架》中译本（人民文学等——通说待核）。",
+      "英文原版（公有领域）。"
+    ],
+    "order": "史蒂文森冒险篇；与《化身博士》对读。"
+  },
+  "pending": [
+    "大卫/艾伦人名核对（通说）。",
+    "1886年出版细节待核。",
+    "'阿普辛奈谋杀'背景待核。"
+  ],
+  "sources": [
+    "B294"
+  ],
+  "year_source": "B294",
+  "author_source": "B294",
+  "related_works": [
+    "huashenboshi",
+    "leiyu",
+    "nongmin"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《绑架》高地逃亡图",
+    "cards": [
+      {
+        "title": "绑架",
+        "text": "叔父的诡计（通说）",
+        "color": "antagonist"
+      },
+      {
+        "title": "高地",
+        "text": "逃亡的苏格兰（通说）",
+        "color": "main"
+      },
+      {
+        "title": "艾伦",
+        "text": "布雷克的义气（通说）",
+        "color": "gold"
+      },
+      {
+        "title": "冒险",
+        "text": "'微妙道德'（B294）",
+        "color": "family"
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "id": "daocao",
+  "title": "道草",
+  "original_title": "道草",
+  "region": "日本",
+  "era": "近代",
+  "era_detail": "20世纪10年代",
+  "genre": "自传小说",
+  "genre_group": "小说",
+  "language": "日语",
+  "author_id": "soseki",
+  "author_name": "夏目漱石",
+  "year_display": "1915年（作者页注记：Britannica 列举——道草 (1915)）",
+  "year_sort": 1915,
+  "background": [
+    "作者页注记：道草——'（Britannica 列举）'。",
+    "Britannica：夏目漱石——日本国民作家（作者页语境——待核）。",
+    "题材（通说待核）：健三的'道草'（路边草）：养父母与金钱的清算。"
+  ],
+  "outline": [
+    "（通说待核）健三的归乡与'道草'：养父母的金钱史。",
+    "（通说待核）' Earn'与'被 Earn'的家族账目（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "健三",
+      "identity": "学者/叙述者",
+      "note": "（通说待核）"
+    },
+    {
+      "name": "养父",
+      "identity": "金钱的讨要者",
+      "note": "（通说待核）"
+    }
+  ],
+  "themes": [
+    "金钱与'恩'的清算（通说待核）。",
+    "自传小说（书名语境——通说待核）。",
+    "'道草'：路边草——迷途的人生（通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：道草 (1915)——Britannica 列举（作者页注记）。",
+      "source": "B166"
+    },
+    {
+      "text": "Britannica：夏目漱石晚年（作者页交叉）。",
+      "source": "B166"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "明治末的自传语境。",
+      "'道草'的隐喻。"
+    ],
+    "editions": [
+      "《道草》中译本（人民文学等——通说待核）。",
+      "日文原版（公有领域状态待核）。"
+    ],
+    "order": "夏目漱石自传篇；与《心》对读。"
+  },
+  "pending": [
+    "1915年发表细节待核。",
+    "健三/养父名核对（通说）。",
+    "'金钱'清算细节待核。"
+  ],
+  "sources": [
+    "B166"
+  ],
+  "year_source": "B166",
+  "author_source": "B166",
+  "related_works": [
+    "geer",
+    "leiyu",
+    "moluoyi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《道草》清算结构图",
+    "cards": [
+      {
+        "title": "道草",
+        "text": "路边草的人生（书名）",
+        "color": "gold"
+      },
+      {
+        "title": "健三",
+        "text": "学者的归乡（通说）",
+        "color": "main"
+      },
+      {
+        "title": "养父",
+        "text": "金钱的讨要（通说）",
+        "color": "antagonist"
+      },
+      {
+        "title": "恩",
+        "text": "家族的清算（通说）",
+        "color": "family"
+      }
+    ]
+  }
+}

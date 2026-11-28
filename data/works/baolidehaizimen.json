@@ -1,0 +1,100 @@
+{
+  "id": "baolidehaizimen",
+  "title": "暴力的孩子们",
+  "original_title": "Children of Violence",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "20世纪50-60年代",
+  "genre": "长篇小说（五部曲）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "lessing",
+  "author_name": "多丽丝·莱辛",
+  "year_display": "1952-69年（Britannica B389：Children of Violence (1952-69)——五部曲——Martha Quest）",
+  "year_sort": 1952,
+  "background": [
+    "Britannica（B389）：Children of Violence——'five-novel sequence centered on Martha Quest'（以玛莎·奎斯特为中心的五部曲）。",
+    "Britannica（B389）：莱辛——2007诺奖；'people involved in the social and political upheavals of the 20th century'。",
+    "题材（通说待核）：玛莎·奎斯特——从南非到英国的五段'暴力'成长。"
+  ],
+  "outline": [
+    "（通说待核）玛莎·奎斯特：罗德西亚→左翼→英国的五段。",
+    "（通说待核）'暴力的孩子们'：时代的定名（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "玛莎·奎斯特",
+      "identity": "五部曲主角",
+      "note": "（B389：Martha Quest）"
+    }
+  ],
+  "themes": [
+    "'五部曲'的成长（B389：five-novel sequence）。",
+    "20世纪的'社会政治动荡'（B389：social and political upheavals）。",
+    "'暴力'的一代（书名语境——通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：Children of Violence (1952-69)——five-novel sequence（B389）。",
+      "source": "B389"
+    },
+    {
+      "text": "Britannica：2007诺奖（B389 交叉）。",
+      "source": "B389"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "五部曲的顺序。",
+      "罗德西亚殖民语境（通说待核）。"
+    ],
+    "editions": [
+      "《暴力的孩子们》中译名（《玛莎·奎斯特》等分册）待核。",
+      "英文原版。"
+    ],
+    "order": "莱辛前期长篇；后接《金色笔记》。"
+  },
+  "pending": [
+    "五部书名核对（通说）。",
+    "1952-69出版细节待核（B389口径）。",
+    "玛莎·奎斯特细节待核。"
+  ],
+  "sources": [
+    "B389"
+  ],
+  "year_source": "B389",
+  "author_source": "B389",
+  "related_works": [
+    "jinsanbiji",
+    "yecaoidgechang",
+    "xiangtianhuhan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《暴力的孩子们》五部曲结构图",
+    "cards": [
+      {
+        "title": "五部曲",
+        "text": "玛莎·奎斯特（B389）",
+        "color": "main"
+      },
+      {
+        "title": "暴力",
+        "text": "时代的定名（书名）",
+        "color": "antagonist"
+      },
+      {
+        "title": "南非",
+        "text": "殖民地的起点（通说）",
+        "color": "family"
+      },
+      {
+        "title": "动荡",
+        "text": "'20世纪的人'（B389）",
+        "color": "gold"
+      }
+    ]
+  }
+}

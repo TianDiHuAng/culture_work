@@ -1,0 +1,100 @@
+{
+  "id": "yiwandenisuoweiqideyitian",
+  "title": "伊万·杰尼索维奇的一天",
+  "original_title": "Один день Ивана Денисовича",
+  "region": "苏联",
+  "era": "近代",
+  "era_detail": "20世纪60年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "solzhenitsyn",
+  "author_name": "亚历山大·索尔仁尼琴",
+  "year_display": "1962年（作者页 B099 注记：伊万·杰尼索维奇的一天 (1962)——'破冰之作（Britannica）'）",
+  "year_sort": 1962,
+  "background": [
+    "作者页（B099）注记：伊万·杰尼索维奇的一天 (1962)——'破冰之作（Britannica）'。",
+    "Britannica：索尔仁尼琴——1970诺奖（作者页交叉——待核）。",
+    "题材（通说待核）：劳改营的一天——伊万·杰尼索维奇·舒霍夫的104天。"
+  ],
+  "outline": [
+    "（通说待核）劳改营的'一天'：从起床到熄灯的编年。",
+    "（通说待核）'感谢'的一天：'满足'的反讽。"
+  ],
+  "characters": [
+    {
+      "name": "伊万·杰尼索维奇·舒霍夫",
+      "identity": "劳改犯",
+      "note": "（通说待核，B099未载）"
+    }
+  ],
+  "themes": [
+    "'破冰之作'（B注记）。",
+    "劳改营的日常编年（通说待核）。",
+    "'满足'的道德反讽（通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：'破冰之作'（作者页 B099 注记）。",
+      "source": "B099"
+    },
+    {
+      "text": "Britannica：索尔仁尼琴1970诺奖（作者页交叉——待核）。",
+      "source": "B099"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "劳改营术语（'基谢'等——通说待核）。",
+      "'一天'的微观编年。"
+    ],
+    "editions": [
+      "《伊万·杰尼索维奇的一天》中译本（人民文学等——通说待核）。",
+      "俄文原版。"
+    ],
+    "order": "索尔仁尼琴首作；后接《第一圈》《癌症楼》。"
+  },
+  "pending": [
+    "舒霍夫人名核对（通说）。",
+    "1962年发表（《新世界》杂志说）待核。",
+    "'104天'细节待核。"
+  ],
+  "sources": [
+    "B099"
+  ],
+  "year_source": "B099",
+  "author_source": "B099",
+  "related_works": [
+    "leiyu",
+    "leiyu",
+    "tuyuzhizideneizi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《伊万·杰尼索维奇的一天》破冰图",
+    "cards": [
+      {
+        "title": "劳改营",
+        "text": "一天的开始（通说）",
+        "color": "antagonist"
+      },
+      {
+        "title": "舒霍夫",
+        "text": "104天的幸存（通说）",
+        "color": "main"
+      },
+      {
+        "title": "破冰",
+        "text": "B注记的定位",
+        "color": "gold"
+      },
+      {
+        "title": "满足",
+        "text": "'感谢'的反讽（通说）",
+        "color": "family"
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "id": "geer",
+  "title": "哥儿",
+  "original_title": "坊っちゃん",
+  "region": "日本",
+  "era": "近代",
+  "era_detail": "20世纪初",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "日语",
+  "author_id": "soseki",
+  "author_name": "夏目漱石",
+  "year_display": "1906年（作者页注记：Britannica 列举——哥儿 (1906)）",
+  "year_sort": 1906,
+  "background": [
+    "作者页注记：哥儿——'（Britannica 列举）'。",
+    "Britannica：夏目漱石——日本国民作家（作者页语境——待核）。",
+    "题材（通说待核）：《哥儿》（少爷）赴松山任教——江户人'率直'的反抗。"
+  ],
+  "outline": [
+    "（通说待核）《哥儿》的乡下教职与'天_parts'的斗争（通说待核）。",
+    "（通说待核）女仆阿清的'忠义'与回东京。"
+  ],
+  "characters": [
+    {
+      "name": "'《哥儿》'",
+      "identity": "江户青年",
+      "note": "（通说待核，B166未载）"
+    },
+    {
+      "name": "阿清",
+      "identity": "女仆",
+      "note": "（通说待核）"
+    }
+  ],
+  "themes": [
+    "'江户儿'的率直与反抗（通说待核）。",
+    "乡小镇教育界的虚伪（通说待核）。",
+    "女仆的'忠义'（通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：哥儿 (1906)——Britannica 列举（作者页注记）。",
+      "source": "B166"
+    },
+    {
+      "text": "Britannica：《我是猫》为成名作（作者页交叉——待核）。",
+      "source": "B166"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "江户口语的'哥儿'腔。",
+      "明治教育界 satire。"
+    ],
+    "editions": [
+      "《哥儿》中译本（人民文学等——通说待核）。",
+      "日文原版（公有领域状态待核）。"
+    ],
+    "order": "夏目漱石大众篇；与《我是猫》《心》对读。"
+  },
+  "pending": [
+    "'《哥儿》'人物名（无名的叙述者）核对（通说）。",
+    "1906年发表（《中央公论》说）待核。",
+    "'松山'背景核对（通说）。"
+  ],
+  "sources": [
+    "B166"
+  ],
+  "year_source": "B166",
+  "author_source": "B166",
+  "related_works": [
+    "leiyu",
+    "leiyu",
+    "luoshengmen"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《哥儿》反抗结构图",
+    "cards": [
+      {
+        "title": "哥儿",
+        "text": "江户的率直（通说）",
+        "color": "main"
+      },
+      {
+        "title": "教职",
+        "text": "乡下的虚伪（通说）",
+        "color": "antagonist"
+      },
+      {
+        "title": "阿清",
+        "text": "忠义的女仆（通说）",
+        "color": "gold"
+      },
+      {
+        "title": "1906",
+        "text": "B注记之年",
+        "color": "family"
+      }
+    ]
+  }
+}

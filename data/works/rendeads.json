@@ -1,0 +1,100 @@
+{
+  "id": "rendeads",
+  "title": "人死了",
+  "original_title": "The Man Died",
+  "region": "尼日利亚",
+  "era": "现当代",
+  "era_detail": "20世纪70年代初",
+  "genre": "狱中记",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "soyinka",
+  "author_name": "沃莱·索因卡",
+  "year_display": "1972年（作者页注记：Britannica——人死了（狱中记）（The Man Died 1972））",
+  "year_sort": 1972,
+  "background": [
+    "作者页注记：人死了——'（Britannica：The Man Died 1972）'。",
+    "Britannica：索因卡——1986诺奖（作者页交叉——待核）。",
+    "题材（通说待核）：1967-69年比夫拉战争期间的狱中记——'人死了'的格言（不采为引文）。"
+  ],
+  "outline": [
+    "（通说待核）狱中的两卷：囚禁与'觉醒'。",
+    "（通说待核）'人死了'：囚禁的哲学（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "索因卡（'我'）",
+      "identity": "囚禁的作家",
+      "note": "（B400 式——作者页交叉）"
+    }
+  ],
+  "themes": [
+    "'人死了'的格言（书名语境——通说待核）。",
+    "狱中书的传统（通说待核）。",
+    "比夫拉战争的见证（通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：The Man Died (1972)（作者页注记）。",
+      "source": "B247"
+    },
+    {
+      "text": "Britannica：1986诺奖（作者页交叉——待核）。",
+      "source": "B247"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "狱中书的文体。",
+      "尼日利亚内战（1967-70说——通说待核）。"
+    ],
+    "editions": [
+      "《人死了》中译本（人民文学等——通说待核）。",
+      "英文原版。"
+    ],
+    "order": "索因卡非虚构首选；与《森林之舞》对读。"
+  },
+  "pending": [
+    "1967-69囚禁细节核对（通说）。",
+    "1972年出版细节待核。",
+    "'格言'细节待核（不采为引文）。"
+  ],
+  "sources": [
+    "B247"
+  ],
+  "year_source": "B247",
+  "author_source": "B247",
+  "related_works": [
+    "leiyu",
+    "xiangtianhuhan",
+    "ganshanglvxing"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《人死了》狱中结构图",
+    "cards": [
+      {
+        "title": "狱中",
+        "text": "囚禁的岁月（通说）",
+        "color": "antagonist"
+      },
+      {
+        "title": "人死了",
+        "text": "格言的书名（通说）",
+        "color": "main"
+      },
+      {
+        "title": "作家",
+        "text": "见证的囚徒（作者页交叉）",
+        "color": "gold"
+      },
+      {
+        "title": "觉醒",
+        "text": "狱中的哲学（通说）",
+        "color": "family"
+      }
+    ]
+  }
+}
