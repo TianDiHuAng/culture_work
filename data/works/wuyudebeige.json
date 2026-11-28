@@ -1,0 +1,114 @@
+{
+  "id": "wuyudebeige",
+  "title": "无欲的悲歌",
+  "original_title": "Wunschloses Unglück",
+  "region": "奥地利",
+  "era": "现当代",
+  "era_detail": "20世纪",
+  "genre": "纪实小说",
+  "genre_group": "散文",
+  "language": "德语",
+  "author_id": "handeke",
+  "author_name": "汉德克",
+  "year_display": "1972年",
+  "year_sort": 1972,
+  "background": [
+    "出版背景（通说待核）：1972年出版——汉德克以其母亲1971年自杀为题材的纪实叙事（母亲自杀背景通说待核）。",
+    "体裁：纪实与虚构的混合——以记者般的冷静重述母亲的一生。",
+    "它与《守门员》同为其语言实验期的重要文本（通说解读）。"
+  ],
+  "outline": [
+    "死讯：以电报开场——死亡立即进入叙事。",
+    "重述的一生：从出生、婚姻到乡下的规训。",
+    "环境的解剖：以纳粹年代与乡村社会写“无欲”的成因。",
+    "叙述的自审：以写作者的位置写对抗遗忘的方式。"
+  ],
+  "characters": [
+    {
+      "name": "母亲",
+      "identity": "叙述的对象",
+      "note": "以一生写社会规训（通说解读）。"
+    },
+    {
+      "name": "叙述者",
+      "identity": "儿子与写作者",
+      "note": "以冷静写哀悼（通说解读）。"
+    }
+  ],
+  "themes": [
+    "无欲的悲剧：以连愿望都没有写生命的被摧毁。",
+    "纪实的伦理：以冷静的重述写哀悼。",
+    "语言的对抗：以精确对抗遗忘（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Peter Handke — Encyclopaedia Britannica》（B435）：该作见于汉德克作者页代表作品载记。",
+      "source": "B435"
+    },
+    {
+      "text": "作者页（B435）语境下的代表作之一（通说待核）。",
+      "source": "B435"
+    },
+    {
+      "text": "母亲自杀与纪实对应关系待核。",
+      "source": "B435"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "纪实的分寸。",
+      "奥地利乡村背景。",
+      "与《守门员》对照。"
+    ],
+    "editions": [
+      "通行中译《无欲的悲歌》（多家译本）。",
+      "德文原版 Wunschloses Unglück（1972）。"
+    ],
+    "order": "一口气读完。"
+  },
+  "pending": [
+    "母亲背景与系年待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B435"
+  ],
+  "year_source": "B435",
+  "author_source": "B435",
+  "related_works": [
+    "shoumenyuanduimianqiuqiu",
+    "renleiqunxing_shanyao",
+    "zuorideshijie"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "母亲自杀的叙事解剖",
+    "root": {
+      "label": "无欲的悲歌（1972）"
+    },
+    "children": [
+      {
+        "label": "自杀的电报",
+        "sub": "以母亲之死开篇（通说待核）"
+      },
+      {
+        "label": "一生的重述",
+        "sub": "以出生到死亡的时间线"
+      },
+      {
+        "label": "环境与自我",
+        "sub": "以纳粹乡下写规训"
+      },
+      {
+        "label": "“无欲”的不幸",
+        "sub": "以连愿望都没有写悲剧"
+      },
+      {
+        "label": "叙述者的自审",
+        "sub": "以写作写对抗遗忘"
+      }
+    ]
+  }
+}

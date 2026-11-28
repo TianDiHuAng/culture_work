@@ -1,0 +1,106 @@
+{
+  "id": "shoumenyuanduimianqiuqiu",
+  "title": "守门员面对点球时的焦虑",
+  "original_title": "Die Angst des Tormanns beim Elfmeter",
+  "region": "奥地利",
+  "era": "现当代",
+  "era_detail": "20世纪",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "handeke",
+  "author_name": "汉德克",
+  "year_display": "1970年",
+  "year_sort": 1970,
+  "background": [
+    "出版背景（B435）：1970年出版——\"His best-known novel, Die Angst des Tormanns beim Elfmeter (1970; The Goalie's Anxiety at the Penalty Kick), is an imaginative thriller\"（其最知名的小说：一部想象性的惊悚作品）。",
+    "题材：前守门员布洛克的知觉漫游——以语言的显微镜写感知的异常（通说解读）。",
+    "它与《无欲的悲歌》构成其60—70年代语言实验的姊妹（通说解读）。"
+  ],
+  "outline": [
+    "解雇：以无缘无故的失业开场。",
+    "杀人：以毫无动机的凶案写知觉的断裂（通说待核）。",
+    "漫游：以边境村野的等待写存在。",
+    "点球：守门员面对射门一动不动——球被射偏? 结局的悬置（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "布洛克",
+      "identity": "前守门员",
+      "note": "以知觉异常写现代疏离（通说解读）。"
+    }
+  ],
+  "themes": [
+    "知觉的病理学：以语言写感知与世界的错位（通说解读）。",
+    "无因之罪：以冷血写道德的悬置。",
+    "守门员的隐喻：以静止写存在的焦虑。"
+  ],
+  "influence": [
+    {
+      "text": "《Peter Handke — Encyclopaedia Britannica》（B435）：该作见于汉德克作者页代表作品载记。",
+      "source": "B435"
+    },
+    {
+      "text": "B435 载记：其最知名的小说——想象性的惊悚作品（B435 载记）。",
+      "source": "B435"
+    },
+    {
+      "text": "1972年文德斯电影改编细节待核。",
+      "source": "B435"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "知觉描写的密度。",
+      "无情节推进的读法。",
+      "与维姆·文德斯电影对照。"
+    ],
+    "editions": [
+      "通行中译《守门员面对点球时的焦虑》（多家译本）。",
+      "德文原版 Die Angst des Tormanns beim Elfmeter（1970）。"
+    ],
+    "order": "一口气读完。"
+  },
+  "pending": [
+    "情节与改编待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B435"
+  ],
+  "year_source": "B435",
+  "author_source": "B435",
+  "related_works": [
+    "moshengnvrendelaixin",
+    "bianxingji",
+    "chengbao"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "一个知觉异常者的漫游",
+    "cards": [
+      {
+        "title": "布洛克的解雇",
+        "text": "建筑工人被解雇（通说待核）"
+      },
+      {
+        "title": "无因的杀人",
+        "text": "以一场冷血的凶案写知觉（通说待核）"
+      },
+      {
+        "title": "边境的漫游",
+        "text": "以村野的漫游写疏离"
+      },
+      {
+        "title": "点球的等待",
+        "text": "以守门员的静止写世界"
+      },
+      {
+        "title": "语言的第一次",
+        "text": "B435 载记其语言实验成名期的样本"
+      }
+    ]
+  }
+}
