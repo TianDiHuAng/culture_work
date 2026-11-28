@@ -1,0 +1,77 @@
+{
+  "id": "kelelüzhi",
+  "name": "柯勒律治",
+  "foreign_name": "Samuel Taylor Coleridge（塞缪尔·泰勒·柯勒律治，1772-10-21 — 1834-07-25）",
+  "country": "英国",
+  "birth": "1772-10-21",
+  "death": "1834-07-25",
+  "birth_year": 1772,
+  "death_year": 1834,
+  "era": "近代",
+  "summary": "英国浪漫主义诗人、批评家与哲学家（B423：English lyrical poet, critic, and philosopher）。与华兹华斯合著的《抒情歌谣集》“宣告了英国浪漫主义运动的到来”（heralded the English Romantic movement）；《文学传记》（1817）是“英国浪漫主义时期最重要的总体文学批评著作”（B423）。其《古舟子咏》以民谣体立超自然诗学，《忽必烈汗》以鸦片之梦写天才（B423 载记）。",
+  "timeline": [
+    {
+      "year": 1772,
+      "text": "生于德文郡奥特里圣玛丽（Britannica：born October 21, 1772, Ottery St. Mary, Devonshire）。",
+      "src": "B423"
+    },
+    {
+      "year": 1791,
+      "text": "入剑桥耶稣学院；因债务一度化名从军（Britannica 载记）。",
+      "src": "B423"
+    },
+    {
+      "year": 1795,
+      "text": "与骚塞构想“平等社”（pantisocracy）；10月娶萨拉·弗里克；同年结识华兹华斯（Britannica 载记）。",
+      "src": "B423"
+    },
+    {
+      "year": 1798,
+      "text": "《抒情歌谣集》刊出：《古舟子咏》开卷；“冬夜冰霜”等对话体诗成（Britannica 载记）。",
+      "src": "B423"
+    },
+    {
+      "year": 1817,
+      "text": "《文学传记》出版（Britannica：Biographia Literaria (1817)）。",
+      "src": "B423"
+    },
+    {
+      "year": 1834,
+      "text": "卒于伦敦附近海盖特（Britannica：died July 25, 1834, Highgate, near London）。",
+      "src": "B423"
+    }
+  ],
+  "major_works": [
+    {
+      "work_id": "guzhouziyong",
+      "note": "《抒情歌谣集》开卷（B423 载记）"
+    },
+    {
+      "work_id": "hubileihan",
+      "note": "鸦片之梦的断章（B423 载记）"
+    },
+    {
+      "work_id": "wenxuechuanji",
+      "note": "浪漫时期最重要的批评著作（B423 载记）"
+    },
+    {
+      "title": "克丽丝特贝尔（未完成）",
+      "note": "哥特歌谣（B423 载记：began a complementary poem）"
+    }
+  ],
+  "style": [
+    "以民谣与对话体造新声：超自然与日常的双轨（B423 载记）。",
+    "“生命意识”（life consciousness）的哲学：万物共鸣的宇宙观（B423 载记）。",
+    "想象的形而上学：批评与哲学的合体（通说解读）。"
+  ],
+  "status": "Britannica 定位其为英国浪漫主义抒情诗人、批评家与哲学家；与华兹华斯的合著“宣告浪漫主义运动到来”，《文学传记》为浪漫时期最重要批评著作（B423）。",
+  "sources": [
+    "B423"
+  ],
+  "dates_source": "B423",
+  "pending": [
+    "《克丽丝特贝尔》未完成稿的刊行史待核。",
+    "与华兹华斯合作的细节（1798分工）待核。",
+    "鸦片依赖与晚年在海盖特的岁月待核。"
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "hubileihan",
+  "title": "忽必烈汗",
+  "original_title": "Kubla Khan",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "18世纪",
+  "genre": "短诗",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "kelelüzhi",
+  "author_name": "柯勒律治",
+  "year_display": "1797年写成（1816年刊行）",
+  "year_sort": 1816,
+  "background": [
+    "创作背景（B423）：1797年退居萨默塞特库尔本附近农舍，“under the influence of laudanum”写成此神秘残篇（B423 载记）；1816年经拜伦劝说刊行（刊年通说待核）。",
+    "解读（B423）：许多批评家以“无意义的幻境”读之——B423 则指出其“complex structure of meaning”，主题是“the nature of human genius”。",
+    "它是英语浪漫主义最著名的“梦的断章”（通说解读）。"
+  ],
+  "outline": [
+    "上都：乐园穹顶与圣河阿尔福——创世的愿景。",
+    "裂谷与预言：哀哭的妇人与战争之声——毁灭的力量（B423：its destructive power in time of turbulence）。",
+    "断章：梦被“波洛克的来访者”打断——只有残篇传世。",
+    "阿比西尼亚少女：若能复现她的歌——“绝对的天才”将以魔力重建穹顶。"
+  ],
+  "characters": [
+    {
+      "name": "忽必烈汗",
+      "identity": "建宫的皇帝",
+      "note": "以创世愿景写创造力。"
+    },
+    {
+      "name": "阿比西尼亚少女",
+      "identity": "梦中的歌者",
+      "note": "以复现之歌写“绝对天才”（B423 载记）。"
+    }
+  ],
+  "themes": [
+    "天才的两面：和平的创造与动乱的毁灭——B423 的解读框架。",
+    "梦的诗学：以鸦片之梦写灵感的神话。",
+    "断章的美学：以未完成传世（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Samuel Taylor Coleridge — Encyclopaedia Britannica》（B423）：该作见于柯勒律治作者页代表作品载记。",
+      "source": "B423"
+    },
+    {
+      "text": "B423 载记：以“人类天才的本质”为主题的神秘残篇（B423 载记）。",
+      "source": "B423"
+    },
+    {
+      "text": "1816年刊行细节与“波洛克的来访者”自序待核。",
+      "source": "B423"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "音韵的咒语感（朗读）。",
+      "“上都/阿尔福”的地名音译。",
+      "天才论的解读框架（B423）。"
+    ],
+    "editions": [
+      "通行中译《忽必烈汗》（杨德豫等译本）。",
+      "英文本首刊于1816年（通说待核）。"
+    ],
+    "order": "朗读式通读；与《古舟子咏》对照。"
+  },
+  "pending": [
+    "刊行年份与自序细节待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B423"
+  ],
+  "year_source": "B423",
+  "author_source": "B423",
+  "related_works": [
+    "guzhouziyong",
+    "songge1819",
+    "yiduohonghongdemeigui"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "鸦片之梦的断章",
+    "cards": [
+      {
+        "title": "上都的乐园",
+        "text": "“忽必烈汗在上都下令建宫”"
+      },
+      {
+        "title": "鸦片的梦",
+        "text": "B423：于萨默塞特农舍服鸦片酊后写成"
+      },
+      {
+        "title": "断章",
+        "text": "以梦中断的残篇传世"
+      },
+      {
+        "title": "阿比西尼亚少女",
+        "text": "以歌者写“绝对的天才”"
+      },
+      {
+        "title": "天才论",
+        "text": "B423：诗的主题是“人类天才的本质”"
+      }
+    ]
+  }
+}

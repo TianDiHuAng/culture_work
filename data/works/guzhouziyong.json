@@ -1,0 +1,117 @@
+{
+  "id": "guzhouziyong",
+  "title": "古舟子咏",
+  "original_title": "The Rime of the Ancient Mariner",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "18世纪",
+  "genre": "长诗",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "kelelüzhi",
+  "author_name": "柯勒律治",
+  "year_display": "1798年",
+  "year_sort": 1798,
+  "background": [
+    "创作背景（B423）：作于1797—98年秋冬——“his most famous poem, he drew upon the ballad form”（民谣体）。",
+    "《抒情歌谣集》的开卷之作（B422/B423 语境）：置于卷首“显然意在为华兹华斯篇目中‘日常生活的惊奇感’提供语境”。",
+    "诗引（B423）：“All in a hot and copper sky, / The bloody Sun, at noon...”——以“血红的太阳”写死的旷。"
+  ],
+  "outline": [
+    "拦客：老水手以目光摄住赴宴的宾客——故事的框架。",
+    "罪行：射杀盘旋于船旁的信天翁——“对生命原则的罪行”（B423：a crime against the life principle）。",
+    "惩罚：船员的死亡、无风的海——“the very deep did rot”。",
+    "转折：黑暗中水蛇如金火闪烁——诗人由衷祝福，创造之链重启。",
+    "告解：获救的水手被无尽地驱使讲述——以讲述作赎罪。"
+  ],
+  "characters": [
+    {
+      "name": "老水手",
+      "identity": "杀鸟者与告解者",
+      "note": "以漂泊写罪与恕（B423 载记）。"
+    },
+    {
+      "name": "信天翁",
+      "identity": "生命的信使",
+      "note": "以杀鸟写对自然的冒犯。"
+    },
+    {
+      "name": "婚宴宾客",
+      "identity": "倾听者",
+      "note": "以打断的婚宴写讲述的强制。"
+    }
+  ],
+  "themes": [
+    "生命之链的神学：以万物共鸣的宇宙观写罪（B423 载记）。",
+    "民谣体的超自然化：以古体造现代神秘。",
+    "讲述即赎罪：以告解写无法完成的救赎。"
+  ],
+  "influence": [
+    {
+      "text": "《Samuel Taylor Coleridge — Encyclopaedia Britannica》（B423）：该作见于柯勒律治作者页代表作品载记。",
+      "source": "B423"
+    },
+    {
+      "text": "B423 载记：其最著名的诗作；《抒情歌谣集》的开卷（B423 语境）。",
+      "source": "B423"
+    },
+    {
+      "text": "各版修订（1817评注版）待核。",
+      "source": "B423"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "古体民谣的节奏。",
+      "超自然意象的象征层。",
+      "与《抒情歌谣集》序言对照。"
+    ],
+    "editions": [
+      "通行中译《古舟子咏》（杨德豫译本）。",
+      "英文本见 Lyrical Ballads（1798）。"
+    ],
+    "order": "朗读式通读；与《抒情歌谣集》连读。"
+  },
+  "pending": [
+    "各版修订与评注细节待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B423"
+  ],
+  "year_source": "B423",
+  "author_source": "B423",
+  "related_works": [
+    "songge1819",
+    "yiduohonghongdemeigui",
+    "dingdensipang"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "杀信天翁者的漂泊与救赎",
+    "steps": [
+      {
+        "title": "婚宴拦客",
+        "text": "以怪翁拦住赴宴的宾客"
+      },
+      {
+        "title": "杀信天翁",
+        "text": "对生命之链的冒犯（B423 载记）"
+      },
+      {
+        "title": "铜色的太阳",
+        "text": "“血红的太阳”与死寂的海（B423 引诗行）"
+      },
+      {
+        "title": "水蛇的祝福",
+        "text": "以爱重启创造之链"
+      },
+      {
+        "title": "婚宴的告解",
+        "text": "以讲述作结——永远的赎罪"
+      }
+    ]
+  }
+}
