@@ -37,8 +37,11 @@
       "note": "中篇（C030：1984《上海文学》）"
     },
     {
-      "title": "树王、孩子王",
+      "work_id": "shuwang",
       "note": "（通说待核——三王）"
+    },
+    {
+      "work_id": "haiziwang"
     },
     {
       "title": "闲话闲说、常识与通识",

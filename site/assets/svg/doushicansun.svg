@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 220" width="100%" role="img" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif">
+<rect x="0" y="0" width="680" height="220" fill="#fdf9f1" rx="10"/>
+<rect x="231.8" y="16" width="162.4" height="36" rx="8" fill="#8c3b3b"/>
+<text x="313.0" y="40.0" font-size="16" fill="#fff" text-anchor="middle">斗士参孙（1671）</text>
+<line x1="313.0" y1="52" x2="79.5" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="119.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="79.5" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">受缚</text>
+<text x="79.5" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">加沙狱中的瞎眼力士</text>
+<line x1="313.0" y1="52" x2="68.5" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="97.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="68.5" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">达利拉</text>
+<text x="68.5" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">出卖者来求宽恕</text>
+<line x1="313.0" y1="52" x2="68.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="96.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="68.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">哈拉法</text>
+<text x="68.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">巨人的挑战</text>
+<line x1="313.0" y1="52" x2="85.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="130.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="85.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">合唱</text>
+<text x="85.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">但掳长老作希腊式歌队</text>
+<line x1="313.0" y1="52" x2="68.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="96.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="68.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">最后一搏</text>
+<text x="68.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">推倒大衮神庙</text>
+<text x="340.0" y="210" font-size="12" fill="#8a8378" text-anchor="middle">盲眼力士的最后一天</text>
+</svg>

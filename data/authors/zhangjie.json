@@ -37,12 +37,18 @@
       "note": "长篇（C024/C012：第六届茅奖）"
     },
     {
-      "title": "沉重的翅膀",
+      "work_id": "chenzhongdechibang",
       "note": "（C024：第二届茅奖）"
     },
     {
-      "title": "爱，是不能忘记的、方舟、祖母绿",
+      "work_id": "ai_shibunengwangji",
       "note": "（C024 语境）"
+    },
+    {
+      "work_id": "fangzhou"
+    },
+    {
+      "work_id": "zumuLü"
     }
   ],
   "style": [

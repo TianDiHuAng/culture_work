@@ -46,8 +46,12 @@
       "note": "（B302：Ars Poetica，约19—18 BC）"
     },
     {
-      "title": "讽刺诗集、书信集",
+      "work_id": "fengshishi",
       "note": "（B302：Satires, Epistles）"
+    },
+    {
+      "title": "书信集",
+      "note": ""
     }
   ],
   "style": [

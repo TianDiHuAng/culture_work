@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="100%" role="img" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif">
+<rect x="0" y="0" width="680" height="400" fill="#fdf9f1" rx="10"/>
+<rect x="14" y="40" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="14" y="40" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="114.0" y="66.0" font-size="15" fill="#3a3a3a" text-anchor="middle">鲍勃·斯洛克姆</text>
+<text x="24" y="104.0" font-size="12" fill="#555">中层经理：升职在望/内心空转</text>
+<rect x="228" y="40" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="228" y="40" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="328.0" y="66.0" font-size="15" fill="#3a3a3a" text-anchor="middle">办公室</text>
+<text x="238" y="104.0" font-size="12" fill="#555">晋升、审计与同事的突然死亡</text>
+<rect x="442" y="40" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="442" y="40" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="542.0" y="66.0" font-size="15" fill="#3a3a3a" text-anchor="middle">妻子凯特</text>
+<text x="452" y="104.0" font-size="12" fill="#555">家庭生活的沉默对账</text>
+<rect x="14" y="174" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="14" y="174" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="114.0" y="200.0" font-size="15" fill="#3a3a3a" text-anchor="middle">儿子</text>
+<text x="24" y="238.0" font-size="12" fill="#555">残疾的孩子：说不出的痛</text>
+<rect x="228" y="174" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="228" y="174" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="328.0" y="200.0" font-size="15" fill="#3a3a3a" text-anchor="middle">女儿</text>
+<text x="238" y="238.0" font-size="12" fill="#555">少女与父亲的隔膜</text>
+<rect x="442" y="174" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="442" y="174" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="542.0" y="200.0" font-size="15" fill="#3a3a3a" text-anchor="middle">独白体</text>
+<text x="452" y="238.0" font-size="12" fill="#555">长句自我盘问：出了什么毛病</text>
+<text x="340.0" y="390" font-size="12" fill="#8a8378" text-anchor="middle">大公司里的慢刀子</text>
+</svg>

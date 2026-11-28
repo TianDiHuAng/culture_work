@@ -42,12 +42,22 @@
       "note": "长篇（C015/C012）"
     },
     {
-      "title": "妻妾成群、红粉",
+      "work_id": "qiqiechengqun",
       "note": "中篇（C015）"
     },
     {
-      "title": "米、我的帝王生涯、河岸",
+      "work_id": "hongfen"
+    },
+    {
+      "work_id": "wodewangdishi",
       "note": "长篇（C015）"
+    },
+    {
+      "work_id": "he'an"
+    },
+    {
+      "title": "米",
+      "note": ""
     }
   ],
   "style": [

@@ -46,8 +46,14 @@
       "note": "短篇，1983年全国优秀短篇小说奖（英文维基）"
     },
     {
-      "title": "命若琴弦、务虚笔记、病隙碎笔",
+      "work_id": "mingruoqinxian",
       "note": "1985/1996/2002（英文维基）"
+    },
+    {
+      "work_id": "wuxubiji"
+    },
+    {
+      "work_id": "bingxishubi"
     }
   ],
   "style": [

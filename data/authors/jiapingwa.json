@@ -42,12 +42,15 @@
       "note": "长篇（英文维基：The Shaanxi Opera (Qin Qiang, 2005)）"
     },
     {
-      "title": "废都",
+      "work_id": "feidu",
       "note": "1993年（英文维基：Ruined City；2016年英译 Ruined City）"
     },
     {
-      "title": "商州三录、月迹",
+      "work_id": "shangzhousanlu",
       "note": "散文（英文维基）"
+    },
+    {
+      "work_id": "yueji"
     }
   ],
   "style": [

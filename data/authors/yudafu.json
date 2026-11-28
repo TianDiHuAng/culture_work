@@ -42,11 +42,14 @@
       "note": "首部小说集（Britannica：Chenlun (1921)）"
     },
     {
-      "title": "日记九种、过去",
+      "work_id": "rijijiuzhong",
       "note": "1927年作品（Britannica：Rijijiuzhong; Guoqu (1927)）"
     },
     {
-      "title": "出奔",
+      "work_id": "guoqu"
+    },
+    {
+      "work_id": "chuben",
       "note": "1935年（Britannica：Chuben (1935; Flight)）"
     }
   ],

@@ -62,8 +62,14 @@
       "note": "1923年短篇小说集，含《狂人日记》《阿Q正传》"
     },
     {
-      "title": "彷徨（1926）、野草（1927）、朝花夕拾",
+      "work_id": "fanghuang",
       "note": "小说、散文诗与回忆散文"
+    },
+    {
+      "work_id": "yecao"
+    },
+    {
+      "work_id": "zhaohuaxishi"
     },
     {
       "work_id": "xiaoshuoshilue",

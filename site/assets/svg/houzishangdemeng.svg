@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 220" width="100%" role="img" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif">
+<rect x="0" y="0" width="680" height="220" fill="#fdf9f1" rx="10"/>
+<rect x="303.3" y="16" width="194.4" height="36" rx="8" fill="#8c3b3b"/>
+<text x="400.5" y="40.0" font-size="16" fill="#fff" text-anchor="middle">猴子山上的梦（1967）</text>
+<line x1="400.5" y1="52" x2="95.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="150.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="95.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">马卡克</text>
+<text x="95.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">烧炭老人（makak＝猴子）</text>
+<line x1="400.5" y1="52" x2="68.5" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="97.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="68.5" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">铁窗与法庭</text>
+<text x="68.5" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">以梦作证的审判</text>
+<line x1="400.5" y1="52" x2="79.5" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="119.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="79.5" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">雪山女王</text>
+<text x="79.5" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">梦中白肤女神的召唤</text>
+<line x1="400.5" y1="52" x2="74.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="108.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="74.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">黑衣军曹</text>
+<text x="74.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">殖民秩序的执行者</text>
+<line x1="400.5" y1="52" x2="79.5" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="119.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="79.5" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">森林之舞</text>
+<text x="79.5" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">身份在舞蹈中的还魂</text>
+<line x1="400.5" y1="52" x2="74.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="108.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="74.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">归乡</text>
+<text x="74.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">梦醒与刈喉的结局</text>
+<text x="340.0" y="210" font-size="12" fill="#8a8378" text-anchor="middle">殖民者内心的猴子山</text>
+</svg>

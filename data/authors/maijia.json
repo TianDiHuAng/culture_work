@@ -37,8 +37,14 @@
       "note": "长篇（C026/C012：第七届茅奖）"
     },
     {
-      "title": "解密、风声、人生海海",
+      "work_id": "jiemi",
       "note": "（C026）"
+    },
+    {
+      "work_id": "fengsheng"
+    },
+    {
+      "work_id": "renshenghaihai"
     }
   ],
   "style": [

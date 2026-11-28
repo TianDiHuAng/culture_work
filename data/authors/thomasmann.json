@@ -42,12 +42,16 @@
       "note": "长篇（Britannica 语境）"
     },
     {
-      "title": "布登勃洛克一家",
+      "work_id": "budengbuluoke",
       "note": "（Britannica：Buddenbrooks）"
     },
     {
-      "title": "魂断威尼斯、浮士德博士",
+      "work_id": "huandiaowweini",
       "note": "（通说待核）"
+    },
+    {
+      "title": "浮士德博士",
+      "note": ""
     },
     {
       "work_id": "budengbuluoke",

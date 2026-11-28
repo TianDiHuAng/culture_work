@@ -32,12 +32,22 @@
       "note": "长篇（C022/C012：第八届茅奖）"
     },
     {
-      "title": "玉米、青衣、平原",
+      "work_id": "yumi",
       "note": "（C022）"
     },
     {
-      "title": "哺乳期的女人、地球上的王家庄",
+      "work_id": "qingyi"
+    },
+    {
+      "work_id": "pingyuan"
+    },
+    {
+      "work_id": "burunv",
       "note": "短篇（C022）"
+    },
+    {
+      "title": "地球上的王家庄",
+      "note": ""
     }
   ],
   "style": [

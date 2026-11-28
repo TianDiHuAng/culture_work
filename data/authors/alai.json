@@ -32,8 +32,11 @@
       "note": "长篇（C012：第五届茅奖）"
     },
     {
-      "title": "空山、格萨尔王",
+      "work_id": "kongshan",
       "note": "长篇（通说待核）"
+    },
+    {
+      "work_id": "gesaerwanging"
     },
     {
       "title": "旧年的血迹、月光下的银匠",

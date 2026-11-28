@@ -57,8 +57,11 @@
       "note": "通行选集（本库立目）"
     },
     {
-      "title": "海鸥（1896）、三姊妹（1901）",
+      "work_id": "haiou",
       "note": "戏剧双峰（Britannica 列举）"
+    },
+    {
+      "work_id": "sanzimei"
     },
     {
       "work_id": "sahalindao",

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 220" width="100%" role="img" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif">
+<rect x="0" y="0" width="680" height="220" fill="#fdf9f1" rx="10"/>
+<rect x="230.9" y="16" width="178.4" height="36" rx="8" fill="#8c3b3b"/>
+<text x="320.1" y="40.0" font-size="16" fill="#fff" text-anchor="middle">我弥留之际（1930）</text>
+<line x1="320.1" y1="52" x2="68.5" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="97.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="68.5" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">本德仑一家</text>
+<text x="68.5" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">送葬的家族队伍</text>
+<line x1="320.1" y1="52" x2="69.6" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="99.2" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="69.6" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">多声部独白</text>
+<text x="69.6" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">59节碎片化叙述</text>
+<line x1="320.1" y1="52" x2="85.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="130.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="85.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">河流与火</text>
+<text x="85.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">渡河与焚棺的双重灾难</text>
+<line x1="320.1" y1="52" x2="85.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="130.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="85.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">达尔的崩溃</text>
+<text x="85.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">被送进疯人院的视角者</text>
+<line x1="320.1" y1="52" x2="68.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="96.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="68.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">安斯的报酬</text>
+<text x="68.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">假牙与新太太</text>
+<text x="340.0" y="210" font-size="12" fill="#8a8378" text-anchor="middle">十五个声音送一次葬</text>
+</svg>
