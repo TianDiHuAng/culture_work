@@ -1,0 +1,110 @@
+{
+  "id": "andeluomake",
+  "title": "安德罗玛克",
+  "original_title": "Andromaque",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "17世纪",
+  "genre": "悲剧",
+  "genre_group": "戏剧",
+  "language": "法语",
+  "author_id": "laxin",
+  "author_name": "拉辛",
+  "year_display": "1667年",
+  "year_sort": 1667,
+  "background": [
+    "出版背景（B443）：1667年首演——“Racine followed up his first masterpiece, Andromaque”（其首部杰作《安德罗玛克》，B443 载记）。",
+    "题材：特洛伊亡后的安德罗玛克——四个人的单恋链与连环清算。",
+    "它确立了拉辛式悲剧的模板：激情的单向性与毁灭的必然（通说解读）。"
+  ],
+  "outline": [
+    "单恋链：皮吕斯爱安德罗玛克；她守节拒婚；埃尔米奥娜爱皮吕斯；俄瑞斯忒斯爱埃尔米奥娜。",
+    "要挟：以婚姻与死亡互相要挟——人人手里握着刀。",
+    "婚礼的清算：以连环杀收束（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "安德罗玛克",
+      "identity": "亡国寡后",
+      "note": "以守节写母性的坚忍。"
+    },
+    {
+      "name": "皮吕斯",
+      "identity": "爱洛伊的国王",
+      "note": "以背叛写激情。"
+    }
+  ],
+  "themes": [
+    "激情的几何学：以单向单恋链写毁灭的传递。",
+    "亡国之痛：以特洛伊遗孀写失败者的政治。",
+    "古典规范的完美实现：以三一律写悲剧（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Jean Racine — Encyclopaedia Britannica》（B443）：该作见于拉辛作者页代表作品载记。",
+      "source": "B443"
+    },
+    {
+      "text": "B443 载记：首部杰作 Andromaque（B443 载记）。",
+      "source": "B443"
+    },
+    {
+      "text": "1667年首演细节与人物姓氏译法待核。",
+      "source": "B443"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "四人单恋链的图谱。",
+      "特洛伊战争后史。",
+      "与《费德尔》对照。"
+    ],
+    "editions": [
+      "通行中译《安德罗玛克》（多家译本）。",
+      "法文原版 Andromaque（1667）。"
+    ],
+    "order": "先画单恋链再顺读。"
+  },
+  "pending": [
+    "人物译法待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B443"
+  ],
+  "year_source": "B443",
+  "author_source": "B443",
+  "related_works": [
+    "feideer",
+    "weijunzi",
+    "yinduzhige"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "四个人的单恋链条",
+    "steps": [
+      {
+        "title": "安德罗玛克",
+        "text": "亡国寡后：以守节保子"
+      },
+      {
+        "title": "皮吕斯",
+        "text": "爱她的俘虏主：以拒婚要挟"
+      },
+      {
+        "title": "埃尔米奥娜",
+        "text": "被弃的未婚妻：以嫉妒要挟俄瑞斯忒斯"
+      },
+      {
+        "title": "俄瑞斯忒斯",
+        "text": "爱她的使节：以血写忠诚"
+      },
+      {
+        "title": "三重崩塌",
+        "text": "以婚礼上的连环杀收束"
+      }
+    ]
+  }
+}
