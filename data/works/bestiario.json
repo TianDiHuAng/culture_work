@@ -1,0 +1,100 @@
+{
+  "id": "bestiario",
+  "title": "动物寓言集",
+  "original_title": "Bestiario",
+  "region": "阿根廷",
+  "era": "近代",
+  "era_detail": "20世纪50年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "西班牙语",
+  "author_id": "cortazar",
+  "author_name": "胡利奥·科塔萨尔",
+  "year_display": "1951年（Britannica B415：Bestiario (1951)——首部短篇集——同年移居巴黎）",
+  "year_sort": 1951,
+  "background": [
+    "Britannica（B415）：Bestiario (1951)——'first short-story collection'——同年移居巴黎。",
+    "Britannica（B415）：科塔萨尔——'existential questioning with experimental writing'。",
+    "题材（通说待核）：八篇的'动物'与'家宅'：蚂蚁、房子吞人等（篇目通说待核）。"
+  ],
+  "outline": [
+    "（通说待核）'被占的家'：吞没主人的房子（通说待核）。",
+    "（通说待核）'给乐器上弦'等篇（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "众篇人物",
+      "identity": "——",
+      "note": "（通说待核）"
+    }
+  ],
+  "themes": [
+    "'动物寓言'的变形（书名语境——通说待核）。",
+    "家宅的吞噬（通说待核）。",
+    "存在主义+实验（B415）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：'first short-story collection'（B415）。",
+      "source": "B415"
+    },
+    {
+      "text": "Britannica：'existential questioning with experimental writing'（B415 作者级）。",
+      "source": "B415"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "短篇的'变形'逻辑。",
+      "'家宅'的哥特化。"
+    ],
+    "editions": [
+      "《动物寓言集》中译本（人民文学等——通说待核）。",
+      "西班牙文原版。"
+    ],
+    "order": "科塔萨尔起点；后接《跳房子》。"
+  },
+  "pending": [
+    "篇目（《被占的家》说——通说）核对。",
+    "1951年出版细节待核。",
+    "'移居巴黎'年份核对（B415已载同年）。"
+  ],
+  "sources": [
+    "B415"
+  ],
+  "year_source": "B415",
+  "author_source": "B415",
+  "related_works": [
+    "tiaofangzi",
+    "wuzhizidezi",
+    "luoshengmen"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《动物寓言集》变形结构图",
+    "cards": [
+      {
+        "title": "寓言",
+        "text": "动物的变形（书名）",
+        "color": "gold"
+      },
+      {
+        "title": "房子",
+        "text": "吞噬的家宅（通说）",
+        "color": "antagonist"
+      },
+      {
+        "title": "巴黎",
+        "text": "1951年的移居（B415）",
+        "color": "family"
+      },
+      {
+        "title": "实验",
+        "text": "'存在+实验'（B415）",
+        "color": "main"
+      }
+    ]
+  }
+}

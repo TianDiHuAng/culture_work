@@ -1,0 +1,105 @@
+{
+  "id": "dajie",
+  "title": "大街",
+  "original_title": "Main Street",
+  "region": "美国",
+  "era": "近代",
+  "era_detail": "20世纪20年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "slewis",
+  "author_name": "辛克莱·刘易斯",
+  "year_display": "1920年（Britannica B416：Main Street (1920)——'made his literary reputation'——'the textbook on American provincialism'）",
+  "year_sort": 1920,
+  "background": [
+    "Britannica（B416）：'made his literary reputation'——'the textbook on American provincialism'（美国乡土主义的教科书）。",
+    "Britannica（B416）：Carol Kennicott——东部女子嫁中西部医生，居 Gopher Prairie, Minnesota（基于Sauk Centre）。",
+    "Britannica（B416）：'The satire is double-edged—directed against both the townspeople and the superficial intellectualism'。"
+  ],
+  "outline": [
+    "（通说待核——B416未载剧情）卡罗尔改革小镇的'失败'。",
+    "（通说待核）'大街'：小镇的同化力。"
+  ],
+  "characters": [
+    {
+      "name": "卡罗尔·肯尼科特",
+      "identity": "东部女子",
+      "note": "（B416：Carol Kennicott）"
+    },
+    {
+      "name": "威尔·肯尼科特",
+      "identity": "中西部医生",
+      "note": "（B416：a Midwestern doctor）"
+    }
+  ],
+  "themes": [
+    "'美国乡土主义的教科书'（B416）。",
+    "'双刃讽刺'（B416：double-edged）。",
+    "'改革者'的同化（通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：'made his literary reputation'（B416）。",
+      "source": "B416"
+    },
+    {
+      "text": "Britannica：1930诺奖——'first given to an American'（B416 交叉）。",
+      "source": "B416"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "'乡土主义'的讽刺。",
+      "明尼苏达小镇社会。"
+    ],
+    "editions": [
+      "《大街》中译本（人民文学等——通说待核）。",
+      "英文原版（公有领域状态待核）。"
+    ],
+    "order": "刘易斯成名作；后接《巴比特》。"
+  },
+  "pending": [
+    "卡罗尔/威尔人名核对（B416已载Carol Kennicott）。",
+    "1920年出版（Harcourt说）待核。",
+    "'Gopher Prairie'地名核对（B416已载）。"
+  ],
+  "sources": [
+    "B416"
+  ],
+  "year_source": "B416",
+  "author_source": "B416",
+  "related_works": [
+    "minglichang",
+    "leiyu",
+    "salemwunv"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《大街》乡土教科书图",
+    "cards": [
+      {
+        "title": "大街",
+        "text": "'乡土主义的教科书'（B416）",
+        "color": "gold"
+      },
+      {
+        "title": "卡罗尔",
+        "text": "东部改革者（B416）",
+        "color": "main"
+      },
+      {
+        "title": "小镇",
+        "text": "同化的力（通说）",
+        "color": "antagonist"
+      },
+      {
+        "title": "双刃",
+        "text": "讽刺的两面（B416）",
+        "color": "family"
+      }
+    ]
+  }
+}
