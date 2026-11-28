@@ -1,0 +1,109 @@
+{
+  "id": "baicaiyuHuangdi",
+  "title": "白菜与皇帝",
+  "original_title": "Cabbages and Kings",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪",
+  "genre": "短篇小说集",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "ohenry",
+  "author_name": "欧·亨利",
+  "year_display": "1904年",
+  "year_sort": 1904,
+  "background": [
+    "出版背景（作者页 Britannica 条目语境；通说待核）：1904年出版——欧·亨利以中美洲流亡岁月写成的短篇小说集。",
+    "题材：虚构的珊瑚洛共和国——以总统携巨款出逃的线索串联各篇；书名出典《奥玛尔·海亚姆》的诗句（通说待核）。",
+    "“香蕉共和国”（Banana Republic）一词由此书而流行（通说待核）。"
+  ],
+  "outline": [
+    "逃亡的总统：第一篇以总统出逃开场。",
+    "串钱的线索：各篇人物围绕那笔巨款。",
+    "流亡者群像：以美国的逃犯与冒险家写热带的荒诞。"
+  ],
+  "characters": [
+    {
+      "name": "总统",
+      "identity": "携款出逃者",
+      "note": "以逃亡串起全书（通说解读）。"
+    },
+    {
+      "name": "流亡者们",
+      "identity": "群像",
+      "note": "以冒险写热带。"
+    }
+  ],
+  "themes": [
+    "连环故事的早期样本：以一笔钱串联。",
+    "热带的讽刺：以共和国写大国对小国的操纵。",
+    "欧·亨利式结局的群发。"
+  ],
+  "influence": [
+    {
+      "text": "《O. Henry — Encyclopaedia Britannica》（B273）：该作见于欧·亨利作者页代表作品载记，为进入欧·亨利文学版图的标准入口之一。",
+      "source": "B273"
+    },
+    {
+      "text": "欧·亨利作者页（Britannica 条目）语境下的早期集子；与短篇名篇连读（通说解读）。",
+      "source": "B273"
+    },
+    {
+      "text": "出版年份与书名出典待核。",
+      "source": "B273"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "篇目结构（连环程度）。",
+      "中美洲背景。",
+      "与短篇选本对照。"
+    ],
+    "editions": [
+      "通行中译《白菜与皇帝》（多家译本）。",
+      "英文本 Cabbages and Kings（1904 McClure）。"
+    ],
+    "order": "随读。"
+  },
+  "pending": [
+    "出版年份（1904）与结构待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B273"
+  ],
+  "year_source": "B273",
+  "author_source": "B273",
+  "related_works": [
+    "ouhengliduanpianxuan",
+    "zuihouyipianyezi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "香蕉共和国的连环故事",
+    "cards": [
+      {
+        "title": "珊瑚洛",
+        "text": "虚构的热带共和国（通说待核）"
+      },
+      {
+        "title": "总统米拉福洛雷斯",
+        "text": "携巨款出逃的总统"
+      },
+      {
+        "title": "连环的结构",
+        "text": "以逃亡的巨款串起各篇（通说待核）"
+      },
+      {
+        "title": "香蕉共和国",
+        "text": "一词由此书流行（通说待核）"
+      },
+      {
+        "title": "流亡者群像",
+        "text": "美国逃犯与冒险家"
+      }
+    ]
+  }
+}

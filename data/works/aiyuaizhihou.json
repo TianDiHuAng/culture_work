@@ -1,0 +1,105 @@
+{
+  "id": "aiyuaizhihou",
+  "title": "爱与爱之后",
+  "original_title": "Love After Love",
+  "region": "圣卢西亚",
+  "era": "现当代",
+  "era_detail": "20世纪",
+  "genre": "诗歌",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "walcott",
+  "author_name": "德里克·沃尔科特",
+  "year_display": "1976年（诗集《海葡萄》内）",
+  "year_sort": 1976,
+  "background": [
+    "发表背景（B420 沃尔科特作者页载 Sea Grapes 1976——含 Love After Love）：1976年——名篇《爱与爱之后》见于诗集《海葡萄》（中译名待核）。",
+    "题材：分手多年后回到自己——以日常的宴席与镜子写自我和解。",
+    "它是英语世界被引用最多的和解诗之一（通说待核）。"
+  ],
+  "outline": [
+    "时间的到来：这样的时刻终会到来——你将带着欢喜迎接自己。",
+    "镜像：在门口、在镜中认出陌生客的笑脸。",
+    "宴席的重设：以面包与酒——重新招待自己。",
+    "收束：剥去信中的自像——把白页? 把写给自己的信收好（细节待核）。"
+  ],
+  "characters": [
+    {
+      "name": "重逢的自我",
+      "identity": "诗中的“你”",
+      "note": "以自我为爱人的重逢（通说解读）。"
+    }
+  ],
+  "themes": [
+    "和解的诗学：以日常仪式写自我接纳。",
+    "加勒比的平静：以从容写晚期风格的萌芽。",
+    "意象的家常性：以面包、酒、镜写深刻。"
+  ],
+  "influence": [
+    {
+      "text": "《Derek Walcott — Encyclopaedia Britannica》（B420）：该作见于德里克·沃尔科特作者页代表作品载记，为进入德里克·沃尔科特文学版图的标准入口之一。",
+      "source": "B420"
+    },
+    {
+      "text": "B420 载记：出自《海葡萄》诗集；其名篇地位（通说待核）。",
+      "source": "B420"
+    },
+    {
+      "text": "篇目与中译待核。",
+      "source": "B420"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "第二人称的对话感。",
+      "意象的日常性。",
+      "与《奥梅罗斯》对照。"
+    ],
+    "editions": [
+      "通行中译见沃尔科特诗选（待核）。",
+      "英文本见 Sea Grapes（1976）。"
+    ],
+    "order": "朗读式通读。"
+  },
+  "pending": [
+    "篇目归属与中译待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B420"
+  ],
+  "year_source": "B420",
+  "author_source": "B420",
+  "related_works": [
+    "aomeilusi",
+    "houzishangdemeng"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "回到自我的一首诗",
+    "cards": [
+      {
+        "title": "《海葡萄》",
+        "text": "1976年诗集（B420：Sea Grapes）"
+      },
+      {
+        "title": "爱与爱之后",
+        "text": "书中名篇——自我的重逢"
+      },
+      {
+        "title": "宴席的重设",
+        "text": "以日常写宽恕"
+      },
+      {
+        "title": "镜像与陌生客",
+        "text": "以镜与人像写自认"
+      },
+      {
+        "title": "加勒比的日常",
+        "text": "以平静写疗愈"
+      }
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "leidingjianyuzhige",
+  "title": "雷丁监狱之歌",
+  "original_title": "The Ballad of Reading Gaol",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪",
+  "genre": "长诗",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "wilde",
+  "author_name": "王尔德",
+  "year_display": "1898年",
+  "year_sort": 1898,
+  "background": [
+    "发表背景（作者页 Britannica 条目语境）：1898年以笔名“C.3.3.”（雷丁监狱囚号）刊出——王尔德出狱后唯一的叙事长诗。",
+    "题材：雷丁监狱处死杀妻士兵——以同监者的眼睛写死刑与赦免的缺席。",
+    "“人人皆杀其所爱”的复句成为其晚年判词（通说解读）。"
+  ],
+  "outline": [
+    "死囚的行军：以苦役与等待写监狱的日常。",
+    "复句的回旋：Yet each man kills the thing he loves——每段的重唱。",
+    "绞刑的清晨：以绞架写制度的残忍。",
+    "收束：以赦免的缺席写人间。"
+  ],
+  "characters": [
+    {
+      "name": "死囚",
+      "identity": "杀妻的士兵",
+      "note": "以死刑写罪与恕。"
+    },
+    {
+      "name": "诗中的“我”",
+      "identity": "同监者",
+      "note": "以旁观写共罪（通说解读）。"
+    }
+  ],
+  "themes": [
+    "谣曲的复沓：以民谣体写死刑。",
+    "共罪的主题：以“人人皆杀其所爱”宽泛罪责。",
+    "晚年的自审：与《深渊书简》互证。"
+  ],
+  "influence": [
+    {
+      "text": "《Oscar Wilde — Encyclopaedia Britannica》（B132）：该作见于王尔德作者页代表作品载记，为进入王尔德文学版图的标准入口之一。",
+      "source": "B132"
+    },
+    {
+      "text": "王尔德作者页（Britannica 条目）列举；刊行与版本（笔名/真名）细节待核（通说待核）。",
+      "source": "B132"
+    },
+    {
+      "text": "死囚史实（伍德里奇案）待核。",
+      "source": "B132"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "谣曲的节奏与复句。",
+      "监狱制度背景。",
+      "与《深渊书简》连读。"
+    ],
+    "editions": [
+      "通行中译《雷丁监狱之歌》（多家译本）。",
+      "英文本 The Ballad of Reading Gaol（1898）。"
+    ],
+    "order": "朗读式通读。"
+  },
+  "pending": [
+    "刊行年份（1898）与史实待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B132"
+  ],
+  "year_source": "B132",
+  "author_source": "B132",
+  "related_works": [
+    "bukeerxi",
+    "daolian",
+    "shenyuanshujian"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "为死囚而唱的叙事谣曲",
+    "steps": [
+      {
+        "title": "死囚",
+        "text": "以杀妻罪处决的士兵"
+      },
+      {
+        "title": "同监的诗人",
+        "text": "以旁观者身份写绞刑"
+      },
+      {
+        "title": "人人皆杀其所爱",
+        "text": "反复的对句"
+      },
+      {
+        "title": "监狱的日常",
+        "text": "以苦役写监禁"
+      },
+      {
+        "title": "赦免的缺席",
+        "text": "以绞架收束"
+      }
+    ]
+  }
+}

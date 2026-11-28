@@ -1,0 +1,111 @@
+{
+  "id": "shenyuanshujian",
+  "title": "深渊书简",
+  "original_title": "De Profundis",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪",
+  "genre": "书信",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "wilde",
+  "author_name": "王尔德",
+  "year_display": "1897年写（1905年身后节刊）",
+  "year_sort": 1897,
+  "background": [
+    "创作背景（作者页 Britannica 条目列举）：1897年狱中所写的长信——致情人波西·道格拉斯：从控诉走向自省（刊行细节待核）。",
+    "书名出典《诗篇》第130篇：De profundis（从深渊中）。",
+    "它以信写信仰：以耶稣的比喻重构爱（通说解读）。"
+  ],
+  "outline": [
+    "控诉段：以波西的挥霍与背叛写两年的毁灭——从判决书到监狱。",
+    "转折：从怨恨到“自己才是悲剧的罪人”——狱中的自省。",
+    "基督的比喻：以浪子与罪人重释福音——艺术家的宗教观（通说解读）。",
+    "刊行史：1905年以节本刊行（删波西之名），1962年足本刊出（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "王尔德",
+      "identity": "写信人",
+      "note": "以深渊写重生。"
+    },
+    {
+      "name": "波西",
+      "identity": "收信人",
+      "note": "以缺席主导全书。"
+    }
+  ],
+  "themes": [
+    "信体的文学：以私人信件完成自我审判。",
+    "宗教的重写：以艺术家的眼光读福音。",
+    "深渊与重生：从恨到爱的弧线。"
+  ],
+  "influence": [
+    {
+      "text": "《Oscar Wilde — Encyclopaedia Britannica》（B132）：该作见于王尔德作者页代表作品载记，为进入王尔德文学版图的标准入口之一。",
+      "source": "B132"
+    },
+    {
+      "text": "王尔德作者页（Britannica 条目）列举；与《雷丁监狱之歌》构成狱中双作（通说解读）。",
+      "source": "B132"
+    },
+    {
+      "text": "刊行细节（1905/1962）待核。",
+      "source": "B132"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "两人的关系史。",
+      "宗教段的神学语汇。",
+      "版本的删改史。"
+    ],
+    "editions": [
+      "通行中译《深渊书简》（多家译本）。",
+      "英文本 De Profundis（1905 Methuen 节本）。"
+    ],
+    "order": "顺读两遍：第一遍跟控诉，第二遍跟自省。"
+  },
+  "pending": [
+    "写作/刊行年份待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B132"
+  ],
+  "year_source": "B132",
+  "author_source": "B132",
+  "related_works": [
+    "bukeerxi",
+    "daolian",
+    "wendemiererfudefansizi"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "狱中写给波西的长信",
+    "steps": [
+      {
+        "title": "雷丁监狱",
+        "text": "1897年1—3月的狱中写作"
+      },
+      {
+        "title": "致波西",
+        "text": "致艾尔弗雷德·道格拉斯的长信"
+      },
+      {
+        "title": "控诉与自省",
+        "text": "从怨恨到忏悔的两段"
+      },
+      {
+        "title": "耶稣的比喻",
+        "text": "以“浪子”重释基督"
+      },
+      {
+        "title": "刊行史",
+        "text": "1905年节刊/1962年足本（通说待核）"
+      }
+    ]
+  }
+}

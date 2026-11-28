@@ -32,8 +32,11 @@
       "note": "中篇/小说集（C036：'王小波最重要的作品'）"
     },
     {
-      "title": "青铜时代、白银时代",
+      "work_id": "qingtongshidai",
       "note": "（时代三部曲——通说待核）"
+    },
+    {
+      "work_id": "baiyinshidai"
     },
     {
       "work_id": "chenmodedaduoshu",
