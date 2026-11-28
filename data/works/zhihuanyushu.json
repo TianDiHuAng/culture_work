@@ -1,0 +1,117 @@
+{
+  "id": "zhihuanyushu",
+  "title": "指环与书",
+  "original_title": "The Ring and the Book",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪",
+  "genre": "长诗",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "bolangning",
+  "author_name": "勃朗宁",
+  "year_display": "1868—1869年",
+  "year_sort": 1868,
+  "background": [
+    "出版背景（B424）：1868—69年出版——“his most noted work... the story of a Roman murder trial in 12 books”（其最著名的作品，十二卷讲一桩罗马谋杀案审理）。",
+    "素材：1698年罗马旧案卷（B424 载记 based on the proceedings in a murder trial in Rome in 1698）——勃朗宁据一份购得的案卷写成。",
+    "它以戏剧独白的连环：让每个当事人轮流开口——维多利亚诗歌的结构巅峰（通说解读）。"
+  ],
+  "outline": [
+    "案卷的发现：诗人在佛罗伦萨购得旧案卷——半真半假（真伪自述待核）。",
+    "卷一：诗人的自述——以“戒指与合金”喻诗法（通说待核）。",
+    "中间各卷：丈夫、妻子、双方的辩护词——同一事实的多声部。",
+    "圭多的陈述：凶手的自辩——戏剧独白的极峰。",
+    "教皇的裁定与行刑：以道德的重估收束。"
+  ],
+  "characters": [
+    {
+      "name": "圭多",
+      "identity": "凶手",
+      "note": "以自辩写恶的修辞（通说解读）。"
+    },
+    {
+      "name": "彭佩拉",
+      "identity": "被害的妻子（通说待核）",
+      "note": "以受害者的声音进入叙事。"
+    },
+    {
+      "name": "教皇",
+      "identity": "裁定的老人",
+      "note": "以道德的终审收束（通说解读）。"
+    }
+  ],
+  "themes": [
+    "多声部的真实：以十二卷写“真相”的相对性（通说解读）。",
+    "戏剧独白的集大成：以法庭结构组织独白。",
+    "诗与合金的比喻：以“加金”的艺术观自辩（通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《Robert Browning — Encyclopaedia Britannica》（B424）：该作见于勃朗宁作者页代表作品载记。",
+      "source": "B424"
+    },
+    {
+      "text": "B424 载记：其最著名的作品；出版后“received with enthusiasm”，确立其文坛地位（B424 载记）。",
+      "source": "B424"
+    },
+    {
+      "text": "案卷真伪与各卷人物对应待核。",
+      "source": "B424"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "十二卷的人物视角切换。",
+      "法律与神学语汇。",
+      "与《男男女女》对照。"
+    ],
+    "editions": [
+      "通行中译暂缺或以选译为主（待核）。",
+      "英文本 The Ring and the Book（1868–69）。"
+    ],
+    "order": "先读卷一与圭多卷，再选读。"
+  },
+  "pending": [
+    "人物姓名译法与案卷细节待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B424"
+  ],
+  "year_source": "B424",
+  "author_source": "B424",
+  "related_works": [
+    "songge1819",
+    "yiduohonghongdemeigui",
+    "dingdensipang"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "十二卷的罗马谋杀案",
+    "cards": [
+      {
+        "title": "案卷的原型",
+        "text": "1698年罗马谋杀案的卷宗（B424 载记）"
+      },
+      {
+        "title": "十二本书",
+        "text": "以十二卷从各方视角重述一桩罪案"
+      },
+      {
+        "title": "老 SPDX? 波姆佩尼",
+        "text": "受害者弗朗切斯齐尼一家（人物待核）"
+      },
+      {
+        "title": "圭多·弗朗切斯齐尼",
+        "text": "凶手：贵族的弑妻者"
+      },
+      {
+        "title": "教皇的裁定",
+        "text": "以道德审判收束"
+      }
+    ]
+  }
+}

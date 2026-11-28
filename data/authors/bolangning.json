@@ -1,0 +1,78 @@
+{
+  "id": "bolangning",
+  "name": "勃朗宁",
+  "foreign_name": "Robert Browning（罗伯特·勃朗宁，1812-05-07 — 1889-12-12）",
+  "country": "英国",
+  "birth": "1812-05-07",
+  "death": "1889-12-12",
+  "birth_year": 1812,
+  "death_year": 1889,
+  "era": "近代",
+  "summary": "维多利亚时代的主要英国诗人（B424：a major English poet of the Victorian age），以戏剧独白与心理肖像的 mastery 著称；代表作《指环与书》（1868—69）以十二卷重述一桩罗马谋杀案（B424 载记）。1846年与诗人伊丽莎白·巴雷特秘密成婚，移居意大利；1861年妻子逝后返回伦敦，晚年葬于威斯敏斯特教堂（B424 载记）。",
+  "timeline": [
+    {
+      "year": 1812,
+      "text": "生于伦敦（Britannica：born May 7, 1812, London）。",
+      "src": "B424"
+    },
+    {
+      "year": 1833,
+      "text": "匿名出版首作《波琳》；被密尔批评“病态的自我意识”后转向客观写作（Britannica 载记）。",
+      "src": "B424"
+    },
+    {
+      "year": 1845,
+      "text": "结识伊丽莎白·巴雷特；1846年9月秘密成婚，移居意大利（Britannica 载记）。",
+      "src": "B424"
+    },
+    {
+      "year": 1855,
+      "text": "《男男女女》出版：51首，含其最伟大的独白（Britannica 载记）。",
+      "src": "B424"
+    },
+    {
+      "year": 1861,
+      "text": "妻子逝于其怀中（6月29日）；携幼子返伦敦（Britannica 载记）。",
+      "src": "B424"
+    },
+    {
+      "year": 1868,
+      "text": "《指环与书》出版（1868—69），声望确立（Britannica 载记）。",
+      "src": "B424"
+    },
+    {
+      "year": 1889,
+      "text": "卒于威尼斯，葬威斯敏斯特教堂（Britannica：died Dec. 12, 1889, Venice... buried in Westminster Abbey）。",
+      "src": "B424"
+    }
+  ],
+  "major_works": [
+    {
+      "work_id": "zhihuanyushu",
+      "note": "最著名的作品（B424 载记）"
+    },
+    {
+      "work_id": "nannannv",
+      "note": "51首合集（B424 载记）"
+    },
+    {
+      "title": "剧中人（1864）",
+      "note": "声望转折之作（B424 载记）"
+    }
+  ],
+  "style": [
+    "戏剧独白的大师：以角色说话、以心理肖像立人（B424：mastery of dramatic monologue and psychological portraiture）。",
+    "以案卷与历史入诗：多声部的真相（通说解读）。",
+    "“性格中的行动”胜于舞台行动——其诗剧观的总结（B424 引其自述）。"
+  ],
+  "status": "Britannica 定位其为维多利亚时代主要诗人、戏剧独白大师；《指环与书》使其成为“当日最重要的文学人物之一”（B424 载记）。",
+  "sources": [
+    "B424"
+  ],
+  "dates_source": "B424",
+  "pending": [
+    "《指环与书》案卷真伪与人物对应待核。",
+    "与伊丽莎白·巴雷特的爱情通信史待核。",
+    "《剧中人》（1864）篇目待核。"
+  ]
+}
