@@ -1,0 +1,105 @@
+{
+  "id": "keluonuopi",
+  "title": "克罗诺皮奥与法玛的故事",
+  "original_title": "Historias de cronopios y de famas",
+  "region": "阿根廷",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "微型小说集",
+  "genre_group": "故事集",
+  "language": "西班牙语",
+  "author_id": "cortazar",
+  "author_name": "胡利奥·科塔萨尔",
+  "year_display": "1962年（Britannica B415：Historias de cronopios y de famas (1962)——中译名待核）",
+  "year_sort": 1962,
+  "background": [
+    "Britannica（B415）：Historias de cronopios y de famas (1962)——作品列表。",
+    "Britannica（B415）：科塔萨尔——'existential questioning with experimental writing'。",
+    "题材（通说待核）：'克罗诺皮奥'与'法玛'——'缓慢者'与'急速者'的微型寓言。"
+  ],
+  "outline": [
+    "（通说待核——B415未载篇目）'克罗诺皮奥'与'法玛'的微型寓言。",
+    "（通说待核）'希望'的' pointless'行为（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "克罗诺皮奥",
+      "identity": "缓慢者",
+      "note": "（通说待核）"
+    },
+    {
+      "name": "法玛",
+      "identity": "急速者",
+      "note": "（通说待核）"
+    }
+  ],
+  "themes": [
+    "'克罗诺皮奥'与'法玛'的寓言（通说待核）。",
+    "'存在主义追问+实验写作'（B415）。",
+    "微型小说的'pointless'（通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：Historias de cronopios y de famas (1962)（B415）。",
+      "source": "B415"
+    },
+    {
+      "text": "Britannica：'existential questioning with experimental writing'（B415 作者级）。",
+      "source": "B415"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "'寓言'的逻辑。",
+      "微型小说的'pointless'。"
+    ],
+    "editions": [
+      "《克罗诺皮奥与法玛的故事》中译本（人民文学等——通说待核）。",
+      "西班牙文原版。"
+    ],
+    "order": "科塔萨尔微型篇；与《跳房子》《动物寓言集》对读。"
+  },
+  "pending": [
+    "篇目核对（B415未载）。",
+    "1962年出版细节待核。",
+    "'克罗诺皮奥'的定义待核。"
+  ],
+  "sources": [
+    "B415"
+  ],
+  "year_source": "B415",
+  "author_source": "B415",
+  "related_works": [
+    "tiaofangzi",
+    "bestiario",
+    "leiyu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《克罗诺皮奥》微型寓言图",
+    "cards": [
+      {
+        "title": "克罗诺皮奥",
+        "text": "'缓慢者'（通说）",
+        "color": "main"
+      },
+      {
+        "title": "法玛",
+        "text": "'急速者'（通说）",
+        "color": "antagonist"
+      },
+      {
+        "title": "寓言",
+        "text": "微型小说（B415）",
+        "color": "gold"
+      },
+      {
+        "title": "实验",
+        "text": "'存在+实验'（B415）",
+        "color": "family"
+      }
+    ]
+  }
+}

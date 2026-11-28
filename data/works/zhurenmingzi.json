@@ -1,0 +1,100 @@
+{
+  "id": "zhurenmingzi",
+  "title": "准时",
+  "original_title": "En el tiempo de las mariposas",
+  "region": "多米尼加",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "西班牙语",
+  "author_id": "tan",
+  "author_name": "谭恩美",
+  "year_display": "作者页注记：Britannica 列举（年份通说待核）",
+  "year_sort": 1994,
+  "background": [
+    "作者页注记：准时——'（Britannica 列举——年份通说待核）'。",
+    "Britannica：谭恩美——华裔美国作家（作者页交叉——待核）。",
+    "题材（通说待核）：'蝴蝶姐妹'——多米尼加的谋杀与蝴蝶。"
+  ],
+  "outline": [
+    "（通说待核）'蝴蝶姐妹'与多米尼加的谋杀。",
+    "（通说待核）'准时'的蝴蝶（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "蝴蝶姐妹",
+      "identity": "——",
+      "note": "（通说待核）"
+    }
+  ],
+  "themes": [
+    "'蝴蝶姐妹'的谋杀（通说待核）。",
+    "多米尼加（通说待核）。",
+    "女性的声音（通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：Tan 作品列表（作者页注记——待核）。",
+      "source": "B163"
+    },
+    {
+      "text": "Britannica：谭恩美《喜福会》为代表作（作者页交叉——待核）。",
+      "source": "B163"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "多米尼加政治史（通说待核）。",
+      "'蝴蝶'的意象。"
+    ],
+    "editions": [
+      "《准时》中译名（《蝴蝶时间》）待核。",
+      "英文原版。"
+    ],
+    "order": "谭恩美进阶；与《喜福会》对读。"
+  },
+  "pending": [
+    "1994年出版细节待核。",
+    "人物名核对（通说）。",
+    "'蝴蝶'意象待核。"
+  ],
+  "sources": [
+    "B163"
+  ],
+  "year_source": "B163",
+  "author_source": "B163",
+  "related_works": [
+    "zhongguolao",
+    "xiangtianhuhan",
+    "leiyu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《准时》蝴蝶结构图",
+    "cards": [
+      {
+        "title": "蝴蝶",
+        "text": "姐妹的翅膀（通说）",
+        "color": "gold"
+      },
+      {
+        "title": "多米尼加",
+        "text": "谋杀的国（通说）",
+        "color": "antagonist"
+      },
+      {
+        "title": "准时",
+        "text": "时间的名（书名）",
+        "color": "main"
+      },
+      {
+        "title": "女性",
+        "text": "声音的书写（通说）",
+        "color": "family"
+      }
+    ]
+  }
+}

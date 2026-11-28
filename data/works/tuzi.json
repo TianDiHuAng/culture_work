@@ -1,0 +1,105 @@
+{
+  "id": "tuzi",
+  "title": "兔子回家",
+  "original_title": "Rabbit Redux",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "updike",
+  "author_name": "约翰·厄普代克",
+  "year_display": "作者页注记：Britannica 列举——兔子回家（年份通说待核——1971说）",
+  "year_sort": 1971,
+  "background": [
+    "作者页注记：兔子回家——'（Britannica：兔子五书）'。",
+    "Britannica：厄普代克——'兔子'系列（作者页交叉——待核）。",
+    "题材（通说待核）：《兔子》安斯特罗姆——十年后的'回归'：越战、黑人权利与毒品。"
+  ],
+  "outline": [
+    "（通说待核）'兔子'回家：越战与'六十年代'。",
+    "（通说待核）妻子珍妮丝的'出走'与黑人斯基特的入住。"
+  ],
+  "characters": [
+    {
+      "name": "哈里·《兔子》·安斯特罗姆",
+      "identity": "打印工",
+      "note": "（通说待核）"
+    },
+    {
+      "name": "斯基特",
+      "identity": "黑人激进者",
+      "note": "（通说待核）"
+    }
+  ],
+  "themes": [
+    "'兔子'的'回家'（书名语境——通说待核）。",
+    "越战与美国'六十年代'（通说待核）。",
+    "'兔子'系列的第二部（B注记：兔子五书）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：'兔子五书'（作者页注记）。",
+      "source": "B256"
+    },
+    {
+      "text": "Britannica：厄普代克为美国作家（作者页交叉）。",
+      "source": "B256"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "'兔子'系列顺序。",
+      "1960年代末美国（通说待核）。"
+    ],
+    "editions": [
+      "《兔子回家》中译名（《兔子回来了》）待核。",
+      "英文原版。"
+    ],
+    "order": "兔子系列第二部；先读《兔子，跑吧》。"
+  },
+  "pending": [
+    "1971年出版细节待核。",
+    "斯基特名核对（通说）。",
+    "'兔子五书'清单核对。"
+  ],
+  "sources": [
+    "B256"
+  ],
+  "year_source": "B256",
+  "author_source": "B256",
+  "related_works": [
+    "meiguobuqu",
+    "wuhhaotuchang",
+    "niuyuesanbuqu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《兔子回家》回归结构图",
+    "cards": [
+      {
+        "title": "兔子回家",
+        "text": "十年的'回归'（书名）",
+        "color": "gold"
+      },
+      {
+        "title": "越战",
+        "text": "'六十年代'的阴影（通说）",
+        "color": "antagonist"
+      },
+      {
+        "title": "斯基特",
+        "text": "黑人的入住（通说）",
+        "color": "family"
+      },
+      {
+        "title": "五书",
+        "text": "B注记的序列",
+        "color": "main"
+      }
+    ]
+  }
+}

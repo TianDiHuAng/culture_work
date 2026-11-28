@@ -1,0 +1,100 @@
+{
+  "id": "zhixiao",
+  "title": "论公民的不服从",
+  "original_title": "Civil Disobedience",
+  "region": "美国",
+  "era": "近代",
+  "era_detail": "19世纪40年代",
+  "genre": "演讲文",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "thoreau",
+  "author_name": "亨利·大卫·梭罗",
+  "year_display": "1849年（作者页注记：Britannica——论公民的不服从 (1849)——'statement on conscience and resisting unjust government'）",
+  "year_sort": 1849,
+  "background": [
+    "作者页注记：论公民的不服从 (1849)——'statement on conscience and resisting unjust government'（良心与抵抗不义政府的声明——Britannica）。",
+    "Britannica：梭罗——美国作家与哲学家（作者页交叉——待核）。",
+    "题材（通说待核）：拒绝纳税入狱——'不服从'的个人伦理。"
+  ],
+  "outline": [
+    "（通说待核）'我拒绝纳税'：一夜的监狱。",
+    "（通说待核）'不服从'的个人伦理宣言。"
+  ],
+  "characters": [
+    {
+      "name": "梭罗（'我'）",
+      "identity": "拒绝纳税者",
+      "note": "（通说待核）"
+    }
+  ],
+  "themes": [
+    "'公民不服从'的哲学（B注记：conscience and resisting unjust government）。",
+    "个人对政府的抵抗（通说待核）。",
+    "甘地/马丁·路德·金的先声（通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：Civil Disobedience (1849)——'statement on conscience and resisting unjust government'（作者页注记）。",
+      "source": "B048"
+    },
+    {
+      "text": "Britannica：梭罗《瓦尔登湖》为代表作（作者页交叉）。",
+      "source": "B048"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "'不服从'的政治哲学。",
+      "1846年抗税事件的背景（通说待核）。"
+    ],
+    "editions": [
+      "《论公民的不服从》中译本（人民文学等——通说待核）。",
+      "英文原版（公有领域）。"
+    ],
+    "order": "梭罗政论文；与《瓦尔登湖》对读。"
+  },
+  "pending": [
+    "1846年抗税事件核对（通说）。",
+    "1849年发表细节待核。",
+    "'甘地/马丁·路德·金'的先声说核对（通说）。"
+  ],
+  "sources": [
+    "B048"
+  ],
+  "year_source": "B048",
+  "author_source": "B048",
+  "related_works": [
+    "renminda",
+    "leiyu",
+    "salemwunv"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《论公民的不服从》抵抗结构图",
+    "cards": [
+      {
+        "title": "不服从",
+        "text": "公民的抵抗（书名）",
+        "color": "gold"
+      },
+      {
+        "title": "良心",
+        "text": "'抵抗不义政府'（B注记）",
+        "color": "main"
+      },
+      {
+        "title": "监狱",
+        "text": "一夜的代价（通说）",
+        "color": "family"
+      },
+      {
+        "title": "瓦尔登",
+        "text": "湖畔的邻居（作者页交叉）",
+        "color": "antagonist"
+      }
+    ]
+  }
+}
