@@ -1,0 +1,126 @@
+{
+  "id": "aifanhe",
+  "title": "艾凡赫",
+  "original_title": "Ivanhoe",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "sigete",
+  "author_name": "司各特",
+  "year_display": "1819年",
+  "year_sort": 1819,
+  "background": [
+    "出版背景（B426）：1819年出版——“He thus wrote Ivanhoe (1819), a novel set in 12th-century England and one that remains his most popular book”（十二世纪英格兰背景，至今仍为其最流行的书）。",
+    "题材：狮心王理查归来后的英格兰——撒克逊与诺曼的冲突、十字军与圣殿骑士、犹太人的处境。",
+    "它把司各特从苏格兰题材转向中世纪骑士传奇（通说解读）。"
+  ],
+  "outline": [
+    "归来的骑士：艾凡赫自圣地归来——被父放逐的撒克逊人。",
+    " tournament 与决斗：以比武场写骑士制度——丽贝卡治疗其伤。",
+    "丽贝卡的审判：以宗教迫害写犹太人的处境——以决斗裁判。",
+    "绿林与王：罗宾汉与狮心王交织——秩序的恢复（通说待核）。",
+    "收束：以丽贝卡的离开写全书最深的余韵（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "艾凡赫",
+      "identity": "撒克逊骑士",
+      "note": "以忠诚写新旧和解。"
+    },
+    {
+      "name": "丽贝卡",
+      "identity": "犹太女郎",
+      "note": "以尊严写被迫害的少数者——全书最受赞美的形象（通说解读）。"
+    },
+    {
+      "name": "布里昂",
+      "identity": "圣殿骑士",
+      "note": "以骄傲写骑士制度的暗面。"
+    },
+    {
+      "name": "罗宾汉",
+      "identity": "绿林之王",
+      "note": "以传说人物的嵌入写英格兰想象（通说待核）。"
+    }
+  ],
+  "themes": [
+    "历史的浪漫化：以十二世纪写民族融合的寓言（通说解读）。",
+    "少数者的尊严：以丽贝卡写宗教迫害——司各特最人道的一笔（通说解读）。",
+    "骑士制度的挽歌：以比武与决斗写旧秩序。"
+  ],
+  "influence": [
+    {
+      "text": "《Sir Walter Scott, 1st Baronet — Encyclopaedia Britannica》（B426）：该作见于司各特作者页代表作品载记。",
+      "source": "B426"
+    },
+    {
+      "text": "B426 载记：其最流行的作品（remains his most popular book）。",
+      "source": "B426"
+    },
+    {
+      "text": "人物与情节细节（丽贝卡审判等）待核。",
+      "source": "B426"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "十二世纪英格兰的族群背景（撒克逊/诺曼/犹太）。",
+      "骑士制度语汇。",
+      "丽贝卡线的细读。"
+    ],
+    "editions": [
+      "通行中译《艾凡赫》（多家译本，或作《撒克逊劫后英雄略》）。",
+      "英文本 Ivanhoe（1819）。"
+    ],
+    "order": "顺读；重点读比武与审判两场。"
+  },
+  "pending": [
+    "情节细节待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B426"
+  ],
+  "year_source": "B426",
+  "author_source": "B426",
+  "related_works": [
+    "weifuli",
+    "shizhangshijieshi",
+    "yijiubasi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "十二世纪英格兰的骑士传奇",
+    "cards": [
+      {
+        "title": "狮心王归来",
+        "text": "理查一世微服归国（通说待核）"
+      },
+      {
+        "title": "艾凡赫",
+        "text": "被放逐的撒克逊骑士"
+      },
+      {
+        "title": "丽贝卡",
+        "text": "犹太女郎：全书的光与伤"
+      },
+      {
+        "title": "罗宾汉",
+        "text": "绿林英雄的登场（通说待核）"
+      },
+      {
+        "title": "圣殿骑士",
+        "text": "布里昂的决斗与败亡"
+      },
+      {
+        "title": "最流行的书",
+        "text": "B426：remains his most popular book"
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "id": "hushangfuren",
+  "title": "湖上夫人",
+  "original_title": "The Lady of the Lake",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪",
+  "genre": "长诗",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "sigete",
+  "author_name": "司各特",
+  "year_display": "1810年",
+  "year_sort": 1810,
+  "background": [
+    "出版背景（B426）：1810年出版——“The Lady of the Lake (1810), which was the most successful of these pieces”（其诗体罗曼司中最成功的一部）。",
+    "题材：苏格兰高地的国王微服游猎与氏族纷争（通说待核）——以爱情与忠诚织成传奇。",
+    "其诗节与风景描写使苏格兰湖山成为欧洲的浪漫地标（通说解读）。"
+  ],
+  "outline": [
+    "游猎的国王：化名 Fitz-James 的国王迷路高地——遇埃伦（通说待核）。",
+    "氏族的誓言：道格拉斯家族与氏族的恩怨。",
+    "战争与决斗：以高地冲锋写荣誉的代价。",
+    "真相与宽恕：以国王的身份揭晓收束（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "埃伦",
+      "identity": "湖上夫人",
+      "note": "以避难写温柔与坚贞（通说待核）。"
+    },
+    {
+      "name": "罗德里克",
+      "identity": "高地首领",
+      "note": "以氏族的骄傲写失败。"
+    }
+  ],
+  "themes": [
+    "风景的诗化：以特罗萨克斯的湖山写浪漫主义地理。",
+    "歌谣的嵌入：以插入歌（如“圣歌”）丰富叙事（通说待核）。",
+    "从诗到小说：其叙事诗为随后的历史小说铺路（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sir Walter Scott, 1st Baronet — Encyclopaedia Britannica》（B426）：该作见于司各特作者页代表作品载记。",
+      "source": "B426"
+    },
+    {
+      "text": "B426 载记：其诗体罗曼司中最成功的一部（B426 载记）。",
+      "source": "B426"
+    },
+    {
+      "text": "情节细节与插入歌篇目待核。",
+      "source": "B426"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "六行诗节的韵式。",
+      "苏格兰氏族背景。",
+      "与《威弗利》对照其体裁转换。"
+    ],
+    "editions": [
+      "通行中译《湖上夫人》（多家译本）。",
+      "英文本 The Lady of the Lake（1810）。"
+    ],
+    "order": "朗读式通读；配高地地图。"
+  },
+  "pending": [
+    "情节与歌谣篇目待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B426"
+  ],
+  "year_source": "B426",
+  "author_source": "B426",
+  "related_works": [
+    "aifanhe",
+    "weifuli"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "苏格兰高地的传奇罗曼司",
+    "cards": [
+      {
+        "title": "六步诗节",
+        "text": "以圆熟的诗节写高地风物"
+      },
+      {
+        "title": "扮装的国王",
+        "text": "詹姆斯五世微服游猎（通说待核）"
+      },
+      {
+        "title": "埃伦·道格拉斯",
+        "text": "湖上夫人：避难的贵族之女"
+      },
+      {
+        "title": "氏族之战",
+        "text": "以高地氏族写忠诚与荣誉"
+      },
+      {
+        "title": "最成功的罗曼司",
+        "text": "B426：the most successful of these pieces"
+      }
+    ]
+  }
+}
