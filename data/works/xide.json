@@ -1,0 +1,111 @@
+{
+  "id": "xide",
+  "title": "熙德",
+  "original_title": "Le Cid",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "17世纪",
+  "genre": "悲剧",
+  "genre_group": "戏剧",
+  "language": "法语",
+  "author_id": "gaonaiyi",
+  "author_name": "高乃依",
+  "year_display": "1637年",
+  "year_sort": 1637,
+  "background": [
+    "出版背景（B444）：1637年首演——《熙德》\"sparked off a literary controversy\"（引发文学论战，由对手剧作家马雷特与斯库代里主导），终致法兰西学院出面评判（B444 载记）。",
+    "题材：西班牙传奇英雄熙德——荣誉（为父决斗）与爱情（施曼娜）的两难。",
+    "它被视为法国古典悲剧的开端之作（通说解读）。"
+  ],
+  "outline": [
+    "决斗：为父雪耻杀死施曼娜之父——荣誉的起点。",
+    "两难：施曼娜要求处死爱人——荣誉与爱情的绞索。",
+    "战功：罗德里克出征摩尔人，赢回“熙德”之名——荣誉的重建。",
+    "收束：以国王的裁定与一年后的婚姻许诺收束。"
+  ],
+  "characters": [
+    {
+      "name": "罗德里克",
+      "identity": "荣誉之子",
+      "note": "以决斗与战功写英雄。"
+    },
+    {
+      "name": "施曼娜",
+      "identity": "荣誉的女儿",
+      "note": "以告发写爱情的撕裂。"
+    }
+  ],
+  "themes": [
+    "荣誉的辩证法：以家庭荣誉对抗王国荣誉——高乃依式意志悲剧（通说解读）。",
+    "论战的文学史：以“熙德论战”催生古典戏剧规范（B444 载记语境）。",
+    "意志的颂歌：与拉辛的激情悲剧对读（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Pierre Corneille — Encyclopaedia Britannica》（B444）：该作见于高乃依作者页代表作品载记。",
+      "source": "B444"
+    },
+    {
+      "text": "B444 载记：引发文学论战与学院裁定（B444 载记）。",
+      "source": "B444"
+    },
+    {
+      "text": "论战始末与学院裁定（1638《学院对熙德的意见》）待核。",
+      "source": "B444"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "西班牙熙德传奇背景。",
+      "荣誉语汇（point dhonneur）。",
+      "与《勒熙德》? 与拉辛对照。"
+    ],
+    "editions": [
+      "通行中译《熙德》（多家译本）。",
+      "法文原版 Le Cid（1637）。"
+    ],
+    "order": "一口气读完。"
+  },
+  "pending": [
+    "论战细节待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B444"
+  ],
+  "year_source": "B444",
+  "author_source": "B444",
+  "related_works": [
+    "weijunzi",
+    "yinduzhige",
+    "linsegui"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "荣誉与爱情的世纪之争",
+    "cards": [
+      {
+        "title": "罗德里克",
+        "text": "以决斗为父雪耻"
+      },
+      {
+        "title": "施曼娜",
+        "text": "爱人即仇人之子"
+      },
+      {
+        "title": "熙德之名",
+        "text": "以战功写荣誉的重建"
+      },
+      {
+        "title": "论战",
+        "text": "B444：sparked off a literary controversy——对手Mairet与Scudéry发起"
+      },
+      {
+        "title": "王家裁定",
+        "text": "以法兰西学院评判收束"
+      }
+    ]
+  }
+}
