@@ -1,0 +1,105 @@
+{
+  "id": "huolunSitan",
+  "title": "华伦斯坦",
+  "original_title": "Wallenstein",
+  "region": "德国",
+  "era": "近代",
+  "era_detail": "19世纪初",
+  "genre": "戏剧三部曲",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "schiller",
+  "author_name": "弗里德里希·席勒",
+  "year_display": "1800-01年（Britannica B366：Wallenstein 三部曲 (1800-01)）",
+  "year_sort": 1800,
+  "background": [
+    "Britannica（B366）：Wallenstein 三部曲——席勒代表作列举。",
+    "Britannica（B366）：席勒——1791-93年《三十年战争史》为《华伦斯坦》提供素材。",
+    "题材（通说待核）：三十年战争中的华伦斯坦——权力与背叛的悲剧。"
+  ],
+  "outline": [
+    "（通说待核）华伦斯坦的'野心'与皇帝的猜忌。",
+    "（通说待核）皮柯罗米尼父子的抉择。"
+  ],
+  "characters": [
+    {
+      "name": "华伦斯坦",
+      "identity": "帝国统帅",
+      "note": "（B366 书名人物——通说待核）"
+    },
+    {
+      "name": "皮柯罗米尼",
+      "identity": "父与子",
+      "note": "（通说待核）"
+    }
+  ],
+  "themes": [
+    "三十年战争的悲剧（B366 语境）。",
+    "权力与忠诚（通说待核）。",
+    "'历史剧'的巅峰（B366 交叉：Geschichte des dreissigjährigen Krieges）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：Wallenstein 三部曲（B366）。",
+      "source": "B366"
+    },
+    {
+      "text": "Britannica：《三十年战争史》(1791-93)——素材来源（B366）。",
+      "source": "B366"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "三十年战争史。",
+      "三部曲的结构（皮柯罗米尼/华伦斯坦之死/华伦斯坦的营帐——通说待核）。"
+    ],
+    "editions": [
+      "《华伦斯坦》中译本（人民文学等——通说待核）。",
+      "德文原版（公有领域）。"
+    ],
+    "order": "席勒历史剧；与《威廉·退尔》对读。"
+  },
+  "pending": [
+    "三部曲卷名核对（通说：Lager/Die Piccolomini/Wallensteins Tod）。",
+    "1800-01年首演（Weimar说）待核。",
+    "华伦斯坦人物史实核对。"
+  ],
+  "sources": [
+    "B366"
+  ],
+  "year_source": "B366",
+  "author_source": "B366",
+  "related_works": [
+    "weimateer",
+    "tangkaluosi",
+    "fulandegonglu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《华伦斯坦》三部曲结构图",
+    "cards": [
+      {
+        "title": "华伦斯坦",
+        "text": "统帅的野心（通说）",
+        "color": "main"
+      },
+      {
+        "title": "三部曲",
+        "text": "B366：1800-01",
+        "color": "gold"
+      },
+      {
+        "title": "三十年战争",
+        "text": "历史的舞台（B366）",
+        "color": "antagonist"
+      },
+      {
+        "title": "背叛",
+        "text": "皇帝的猜忌（通说）",
+        "color": "family"
+      }
+    ]
+  }
+}

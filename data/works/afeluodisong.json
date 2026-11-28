@@ -1,0 +1,105 @@
+{
+  "id": "afeluodisong",
+  "title": "阿佛洛狄忒颂",
+  "original_title": "Ode to Aphrodite",
+  "region": "希腊",
+  "era": "古代",
+  "era_detail": "公元前7-6世纪",
+  "genre": "颂歌（唯一完整诗）",
+  "genre_group": "诗歌",
+  "language": "希腊语（爱奥利亚方言）",
+  "author_id": "sappho",
+  "author_name": "萨福",
+  "year_display": "约前7-6世纪（Britannica B364：'Only the ode to Aphrodite, 28 lines long, is complete'）",
+  "year_sort": -600,
+  "background": [
+    "Britannica（B364）：'Only the ode to Aphrodite, 28 lines long, is complete'（唯一完整的28行诗）。",
+    "Britannica（B364）：'In the ode to Aphrodite, the poet invokes the goddess...to be her ally in persuading a girl she desires to love her.'",
+    "Britannica（B364）：萨福——'greatly admired in all ages for the beauty of her writing style'。"
+  ],
+  "outline": [
+    "（B364）'我'呼求阿佛洛狄忒降临——'如从前一样'做'我'的说服同盟。",
+    "（通说待核）女神的'金色马车'从天而降（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "阿佛洛狄忒",
+      "identity": "爱与美之神",
+      "note": "（B364：tutelary divinity）"
+    },
+    {
+      "name": "抒情'我'",
+      "identity": "呼唤者",
+      "note": "（B364）"
+    }
+  ],
+  "themes": [
+    "'求爱'的呼求（B364：persuading a girl she desires to love her）。",
+    "女神作为'同盟'（B364：ally）。",
+    "'唯一的完整诗'（B364：28 lines complete）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：'Only the ode to Aphrodite, 28 lines long, is complete'（B364）。",
+      "source": "B364"
+    },
+    {
+      "text": "Britannica：萨福为希腊抒情诗巅峰（B364 作者级）。",
+      "source": "B364"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "爱奥利亚方言（读译本）。",
+      "'萨福体'诗节。"
+    ],
+    "editions": [
+      "《阿佛洛狄忒颂》中译名（《致阿佛洛狄忒》）待核。",
+      "希腊语原版（公有领域）。"
+    ],
+    "order": "萨福唯一完整诗；与《萨福诗残篇》对读。"
+  },
+  "pending": [
+    "'金色马车'细节核对（通说）。",
+    "28行完整性核对（B364口径）。",
+    "'萨福体'诗节格式待核（通说）。"
+  ],
+  "sources": [
+    "B364"
+  ],
+  "year_source": "B364",
+  "author_source": "B364",
+  "related_works": [
+    "safucanpian",
+    "jiefangpu",
+    "xilarenzuoba"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《阿佛洛狄忒颂》女神呼求图",
+    "cards": [
+      {
+        "title": "阿佛洛狄忒",
+        "text": "唯一的28行（B364）",
+        "color": "gold"
+      },
+      {
+        "title": "呼求",
+        "text": "'同盟'的祈祷（B364）",
+        "color": "main"
+      },
+      {
+        "title": "金色马车",
+        "text": "天而降的女神（通说）",
+        "color": "family"
+      },
+      {
+        "title": "萨福",
+        "text": "抒情诗的巅峰（B364）",
+        "color": "antagonist"
+      }
+    ]
+  }
+}

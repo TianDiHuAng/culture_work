@@ -1,0 +1,100 @@
+{
+  "id": "yizhongwende",
+  "title": "一只桶的故事",
+  "original_title": "A Tale of a Tub",
+  "region": "爱尔兰",
+  "era": "近代",
+  "era_detail": "18世纪初",
+  "genre": "讽刺散文",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "swift",
+  "author_name": "乔纳森·斯威夫特",
+  "year_display": "1704年（Britannica B394：A Tale of a Tub (1704)——匿名散文讽刺）",
+  "year_sort": 1704,
+  "background": [
+    "Britannica（B394）：A Tale of a Tub——匿名出版的散文讽刺。",
+    "Britannica（B394）：斯威夫特——'the foremost prose satirist in the English language'。",
+    "题材（通说待核）：三兄弟与父亲的'外套'——天主教/英国国教/清教的讽喻。"
+  ],
+  "outline": [
+    "（通说待核——B394未载细节）三兄弟与父亲的'外套'——宗教改革讽喻。",
+    "（通说待核）'疯狂'的'点'（A Tale of a Tub—— Tale 的疯狂风格）。"
+  ],
+  "characters": [
+    {
+      "name": "三兄弟",
+      "identity": " Peter/Martin/Jack",
+      "note": "（通说待核）"
+    }
+  ],
+  "themes": [
+    "宗教改革讽喻（通说待核）。",
+    "'疯狂'的文体实验（通说待核）。",
+    "'讽刺是一面镜子'（B394 引文交叉）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：A Tale of a Tub (1704)——匿名散文讽刺（B394）。",
+      "source": "B394"
+    },
+    {
+      "text": "Britannica：'the foremost prose satirist'（B394 作者级）。",
+      "source": "B394"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "讽喻的宗教层次。",
+      "'疯狂'的文体。"
+    ],
+    "editions": [
+      "《一只桶的故事》中译本（《桶的故事》）待核。",
+      "英文原版（公有领域）。"
+    ],
+    "order": "斯威夫特早期；与《格列佛游记》对读。"
+  },
+  "pending": [
+    "三兄弟名核对（Peter/Martin/Jack——通说）。",
+    "1704年出版细节待核。",
+    "'外套'讽喻细节待核。"
+  ],
+  "sources": [
+    "B394"
+  ],
+  "year_source": "B394",
+  "author_source": "B394",
+  "related_works": [
+    "geliefo",
+    "qiedao",
+    "sangeshouqiangshou"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《一只桶的故事》讽喻结构图",
+    "cards": [
+      {
+        "title": "外套",
+        "text": "宗教的讽喻（通说）",
+        "color": "gold"
+      },
+      {
+        "title": "三兄弟",
+        "text": "教会的分立（通说）",
+        "color": "main"
+      },
+      {
+        "title": "疯狂",
+        "text": "文体的实验（通说）",
+        "color": "antagonist"
+      },
+      {
+        "title": "讽刺",
+        "text": "斯威夫特的起点（B394）",
+        "color": "family"
+      }
+    ]
+  }
+}

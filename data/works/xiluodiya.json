@@ -1,0 +1,105 @@
+{
+  "id": "xiluodiya",
+  "title": "希罗底亚德",
+  "original_title": "Hérodiade",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪60年代",
+  "genre": "戏剧诗（未完成）",
+  "genre_group": "诗歌",
+  "language": "法语",
+  "author_id": "mallarme",
+  "author_name": "斯特凡·马拉美",
+  "year_display": "1864年起写（Britannica B412：Hérodiade——begun 1864——中译名待核）",
+  "year_sort": 1864,
+  "background": [
+    "Britannica（B412）：Hérodiade——1864年起写（未完成——与《牧神午后》同为'两首戏剧诗'）。",
+    "Britannica（B412）：马拉美——'虚无中的完美形式'——'l'absente de tous bouquets'。",
+    "题材（通说待核）：圣经希罗底——'绝对的纯洁'与死亡的美学。"
+  ],
+  "outline": [
+    "（通说待核）希罗底亚德的'独白'：镜子与死亡。",
+    "（通说待核）'绝对的纯洁'——对'美'的极端追求（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "希罗底亚德",
+      "identity": "王后/美学的化身",
+      "note": "（B412 书名人物——通说待核）"
+    },
+    {
+      "name": "奶妈",
+      "identity": "对话者",
+      "note": "（通说待核）"
+    }
+  ],
+  "themes": [
+    "'绝对的纯洁'（通说待核）。",
+    "'死亡的美学'（通说待核）。",
+    "'虚无中的完美形式'（B412 交叉）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：Hérodiade——1864年起写（B412）。",
+      "source": "B412"
+    },
+    {
+      "text": "Britannica：'l'absente de tous bouquets'（B412 交叉）。",
+      "source": "B412"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "'独白'的象征密度。",
+      "圣经希罗底的原型（通说待核）。"
+    ],
+    "editions": [
+      "《希罗底亚德》中译名（《海洛狄亚德》）待核。",
+      "法文原版（公有领域状态待核）。"
+    ],
+    "order": "马拉美起点之一；与《牧神午后》对读。"
+  },
+  "pending": [
+    "'绝对纯洁'论述细节核对（通说）。",
+    "1864年起写与最终版年份待核。",
+    "'未完成'细节核对（通说）。"
+  ],
+  "sources": [
+    "B412"
+  ],
+  "year_source": "B412",
+  "author_source": "B412",
+  "related_works": [
+    "touziyizhi",
+    "mushenwuhou",
+    "xuboliweng"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《希罗底亚德》纯洁美学图",
+    "cards": [
+      {
+        "title": "希罗底亚德",
+        "text": "'绝对的纯洁'（通说）",
+        "color": "main"
+      },
+      {
+        "title": "镜子",
+        "text": "自我的注视（通说）",
+        "color": "gold"
+      },
+      {
+        "title": "虚无",
+        "text": "'完美形式'（B412）",
+        "color": "antagonist"
+      },
+      {
+        "title": "未完成",
+        "text": "1864起（B412）",
+        "color": "family"
+      }
+    ]
+  }
+}

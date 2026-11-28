@@ -1,0 +1,100 @@
+{
+  "id": "zhihuiji",
+  "title": "智慧集",
+  "original_title": "Sagesse",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪80年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "法语",
+  "author_id": "verlaine",
+  "author_name": "保尔·魏尔伦",
+  "year_display": "1880年10月（Britannica B413：Sagesse (1880年10月)——诗多作于1873-78——狱中信仰回归期）",
+  "year_sort": 1880,
+  "background": [
+    "Britannica（B413）：Sagesse——1880年10月——诗多作于1873-78（狱中期）。",
+    "Britannica（B413）：1874夏'sincere return to Roman Catholicism'。",
+    "题材（通说待核）：'智慧'——狱中的宗教忏悔与婚姻悔恨。"
+  ],
+  "outline": [
+    "（通说待核）'智慧'的宗教忏悔（B413：return to Roman Catholicism 交叉）。",
+    "（通说待核）'婚姻悔恨'的忏悔（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "忏悔者'我'",
+      "identity": "狱中的诗人",
+      "note": "（B413 语境）"
+    }
+  ],
+  "themes": [
+    "'智慧'：宗教的回归（B413 交叉：return to Roman Catholicism）。",
+    "狱中与婚姻的悔恨（B413 语系）。",
+    "'诗艺'（Art poétique）的宣言同源（B413 交叉：adopted by young Symbolists 1882）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：Sagesse——1880年10月（B413）。",
+      "source": "B413"
+    },
+    {
+      "text": "Britannica：'Art poétique'——青年象征派的宣言（B413 交叉）。",
+      "source": "B413"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "宗教忏悔诗。",
+      "'智慧'（Sagesse）的悖论。"
+    ],
+    "editions": [
+      "《智慧集》中译名（《智慧》）待核。",
+      "法文原版（公有领域）。"
+    ],
+    "order": "魏尔伦中期；与《无词的浪漫曲》对读。"
+  },
+  "pending": [
+    "1880年10月出版核对（B413已载）。",
+    "诗多作于1873-78（B413口径）核对。",
+    "'忏悔'篇目待核（通说）。"
+  ],
+  "sources": [
+    "B413"
+  ],
+  "year_source": "B413",
+  "author_source": "B413",
+  "related_works": [
+    "wucidelangmanqu",
+    "youlùshipian",
+    "adonisi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《智慧集》忏悔结构图",
+    "cards": [
+      {
+        "title": "智慧",
+        "text": "狱中的忏悔（B413）",
+        "color": "gold"
+      },
+      {
+        "title": "天主教",
+        "text": "'真诚的回归'（B413）",
+        "color": "main"
+      },
+      {
+        "title": "悔恨",
+        "text": "婚姻的罪（通说）",
+        "color": "antagonist"
+      },
+      {
+        "title": "诗艺",
+        "text": "象征派的宣言（B413交叉）",
+        "color": "family"
+      }
+    ]
+  }
+}

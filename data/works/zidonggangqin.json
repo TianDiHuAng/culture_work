@@ -1,0 +1,100 @@
+{
+  "id": "zidonggangqin",
+  "title": "自动钢琴",
+  "original_title": "Player Piano",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "vonnegut",
+  "author_name": "库尔特·冯内古特",
+  "year_display": "1952年（Britannica B390：Player Piano (1952)——首作）",
+  "year_sort": 1952,
+  "background": [
+    "Britannica（B390）：Player Piano (1952)——首作。",
+    "Britannica（B390）：冯内古特——'black humor and postmodern techniques'（交叉）。",
+    "题材（通说待核）：自动化后的美国——工程师与'无用'的多数。"
+  ],
+  "outline": [
+    "（通说待核——B390未载剧情）'自动化'的世界：工程师与'无用人'的分裂。",
+    "（通说待核）'革命'的失败与'回归'。"
+  ],
+  "characters": [
+    {
+      "name": "保罗·普罗透斯",
+      "identity": "工程师",
+      "note": "（通说待核，B390未载）"
+    }
+  ],
+  "themes": [
+    "'自动化'的乌托邦反讽（通说待核）。",
+    "'有用'与'无用'的分裂（通说待核）。",
+    "'黑色幽默'的起点（B390 交叉）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：Player Piano (1952)——首作（B390）。",
+      "source": "B390"
+    },
+    {
+      "text": "Britannica：'black humor and postmodern techniques'（B390 作者级）。",
+      "source": "B390"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "'反乌托邦'的类型。",
+      "'自动化'的时代预言。"
+    ],
+    "editions": [
+      "《自动钢琴》中译名（《自动钢琴》）待核。",
+      "英文原版（公有领域状态待核）。"
+    ],
+    "order": "冯内古特首作；后接《猫的摇篮》。"
+  },
+  "pending": [
+    "保罗·普罗透斯人名核对（通说）。",
+    "1952年出版细节待核。",
+    "'反乌托邦'类型核对（通说）。"
+  ],
+  "sources": [
+    "B390"
+  ],
+  "year_source": "B390",
+  "author_source": "B390",
+  "related_works": [
+    "maodeyaolan",
+    "wuhhaotuchang",
+    "meiguobuqu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《自动钢琴》反乌托邦图",
+    "cards": [
+      {
+        "title": "自动钢琴",
+        "text": "自动化的反讽（书名）",
+        "color": "gold"
+      },
+      {
+        "title": "工程师",
+        "text": "'有用者'的孤独（通说）",
+        "color": "main"
+      },
+      {
+        "title": "革命",
+        "text": "失败的反抗（通说）",
+        "color": "antagonist"
+      },
+      {
+        "title": "黑色幽默",
+        "text": "冯内古特的起点（B390交叉）",
+        "color": "family"
+      }
+    ]
+  }
+}

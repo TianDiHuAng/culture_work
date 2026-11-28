@@ -1,0 +1,100 @@
+{
+  "id": "tianezhendi",
+  "title": "天鹅营地",
+  "original_title": "Лебединый стан",
+  "region": "俄国",
+  "era": "近代",
+  "era_detail": "20世纪10-50年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "俄语",
+  "author_id": "tsvetaeva",
+  "author_name": "玛丽娜·茨维塔耶娃",
+  "year_display": "1917-21写/1957慕尼黑出版（作者页注记：Britannica B311——天鹅营地——通说待核）",
+  "year_sort": 1917,
+  "background": [
+    "作者页注记：天鹅营地——'（B311：Lebediny stan，1917—21写/1957慕尼黑出版——通说待核）'。",
+    "Britannica：茨维塔耶娃——俄国诗人（作者页交叉——待核）。",
+    "题材（通说待核）：白军'天鹅营地'——内战中的诗人立场。"
+  ],
+  "outline": [
+    "（通说待核）白军'天鹅营地'的诗化。",
+    "（通说待核）内战中的'诗人之妻'（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "抒情'我'",
+      "identity": "白军诗人",
+      "note": "（通说待核）"
+    }
+  ],
+  "themes": [
+    "白军'天鹅营地'（通说待核）。",
+    "内战中的立场（通说待核）。",
+    "'诗人与革命'的张力（作者页语境）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：Lebediny stan（作者页注记——通说待核）。",
+      "source": "B311"
+    },
+    {
+      "text": "Britannica：茨维塔耶娃诗歌地位（作者页交叉）。",
+      "source": "B311"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "俄国内战史。",
+      "'白军'诗歌的政治风险。"
+    ],
+    "editions": [
+      "《天鹅营地》中译名（《天鹅队》）待核。",
+      "俄文原版。"
+    ],
+    "order": "茨维塔耶娃政治篇；与《我的普希金》对读。"
+  },
+  "pending": [
+    "1917-21写作年份核对（通说）。",
+    "1957年慕尼黑出版待核。",
+    "'白军'立场细节待核。"
+  ],
+  "sources": [
+    "B311"
+  ],
+  "year_source": "B311",
+  "author_source": "B311",
+  "related_works": [
+    "anhusiqu",
+    "nianzhu",
+    "ezhihua"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《天鹅营地》白军结构图",
+    "cards": [
+      {
+        "title": "天鹅营地",
+        "text": "白军的诗（通说）",
+        "color": "gold"
+      },
+      {
+        "title": "内战",
+        "text": "1917-21（通说）",
+        "color": "antagonist"
+      },
+      {
+        "title": "诗人",
+        "text": "立场的代价（通说）",
+        "color": "main"
+      },
+      {
+        "title": "流亡",
+        "text": "慕尼黑的出版（通说）",
+        "color": "family"
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "deertaxhunli",
+  "title": "德尔塔婚礼",
+  "original_title": "Delta Wedding",
+  "region": "美国",
+  "era": "近代",
+  "era_detail": "20世纪40年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "welty",
+  "author_name": "尤多拉·韦尔蒂",
+  "year_display": "1946年（Britannica B406：Delta Wedding (1946)——'first full-length novel'）",
+  "year_sort": 1946,
+  "background": [
+    "Britannica（B406）：Delta Wedding——'first full-length novel'（首部长篇）。",
+    "Britannica（B406）：韦尔蒂——密西西比州杰克逊。",
+    "题材（通说待核）：德尔塔棉花种植园的费尔柴尔德家族——婚礼前后的南方。"
+  ],
+  "outline": [
+    "（通说待核）费尔柴尔德家的婚礼：南方的'大家族'。",
+    "（通说待核）'德尔塔'：密西西比河三角洲的土地。"
+  ],
+  "characters": [
+    {
+      "name": "费尔柴尔德家族",
+      "identity": "种植园主",
+      "note": "（通说待核）"
+    }
+  ],
+  "themes": [
+    "'德尔塔'的婚礼（书名语境——通说待核）。",
+    "南方种植园社会（通说待核）。",
+    "'首部长篇'（B406：first full-length novel）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：'first full-length novel'（B406）。",
+      "source": "B406"
+    },
+    {
+      "text": "Britannica：韦尔蒂——密西西比（B406 作者级）。",
+      "source": "B406"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "南方种植园社会。",
+      "大家族的群像。"
+    ],
+    "editions": [
+      "《德尔塔婚礼》中译名（《三角洲婚礼》）待核。",
+      "英文原版。"
+    ],
+    "order": "韦尔蒂长篇首选；与《乐观者的女儿》对读。"
+  },
+  "pending": [
+    "费尔柴尔德家族名核对（通说）。",
+    "1946年出版细节待核。",
+    "'德尔塔'地名核对（通说）。"
+  ],
+  "sources": [
+    "B406"
+  ],
+  "year_source": "B406",
+  "author_source": "B406",
+  "related_works": [
+    "leguanzhe",
+    "lümu",
+    "salemwunv"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《德尔塔婚礼》南方家族图",
+    "cards": [
+      {
+        "title": "婚礼",
+        "text": "南方的仪式（书名）",
+        "color": "gold"
+      },
+      {
+        "title": "德尔塔",
+        "text": "种植园的土地（通说）",
+        "color": "main"
+      },
+      {
+        "title": "费尔柴尔德",
+        "text": "大家族（通说）",
+        "color": "antagonist"
+      },
+      {
+        "title": "密西西比",
+        "text": "河的三角洲（通说）",
+        "color": "family"
+      }
+    ]
+  }
+}

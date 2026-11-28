@@ -1,0 +1,100 @@
+{
+  "id": "wodepushijin",
+  "title": "我的普希金",
+  "original_title": "Мой Пушкин",
+  "region": "俄国",
+  "era": "近代",
+  "era_detail": "20世纪30年代",
+  "genre": "散文",
+  "genre_group": "散文",
+  "language": "俄语",
+  "author_id": "tsvetaeva",
+  "author_name": "玛丽娜·茨维塔耶娃",
+  "year_display": "1937年（作者页注记：Britannica B311——我的普希金——散文）",
+  "year_sort": 1937,
+  "background": [
+    "作者页注记：我的普希金——'（B311：Moy Pushkin (1937)——散文）'。",
+    "Britannica：茨维塔耶娃——俄国诗人（作者页交叉）。",
+    "题材（通说待核）：童年的普希金——'第一次'读普希金的记忆。"
+  ],
+  "outline": [
+    "（通说待核）童年的'第一次'读普希金。",
+    "（通说待核）'普希金的黑'（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "茨维塔耶娃（童年）",
+      "identity": "读者",
+      "note": "（通说待核）"
+    }
+  ],
+  "themes": [
+    "'第一次读普希金'（通说待核）。",
+    "童年记忆的散文（B注记：散文）。",
+    "诗人对诗人的回望（通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：Moy Pushkin (1937)——散文（作者页注记）。",
+      "source": "B311"
+    },
+    {
+      "text": "Britannica：茨维塔耶娃诗歌地位（作者页交叉）。",
+      "source": "B311"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "'童年'记忆的散文。",
+      "'普希金'的童年形象。"
+    ],
+    "editions": [
+      "《我的普希金》中译本（人民文学等——通说待核）。",
+      "俄文原版。"
+    ],
+    "order": "茨维塔耶娃散文首选；与《天鹅营地》对读。"
+  },
+  "pending": [
+    "1937年出版细节待核。",
+    "'第一次'细节待核（通说）。",
+    "'普希金'童年形象待核。"
+  ],
+  "sources": [
+    "B311"
+  ],
+  "year_source": "B311",
+  "author_source": "B311",
+  "related_works": [
+    "tianezhendi",
+    "nianzhu",
+    "leiyu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《我的普希金》童年回望图",
+    "cards": [
+      {
+        "title": "普希金",
+        "text": "童年的'第一次'（通说）",
+        "color": "gold"
+      },
+      {
+        "title": "茨维塔耶娃",
+        "text": "诗人的回望（B注记）",
+        "color": "main"
+      },
+      {
+        "title": "童年",
+        "text": "阅读的记忆（通说）",
+        "color": "family"
+      },
+      {
+        "title": "散文",
+        "text": "诗人的文体（B注记）",
+        "color": "antagonist"
+      }
+    ]
+  }
+}

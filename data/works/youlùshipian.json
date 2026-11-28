@@ -1,0 +1,100 @@
+{
+  "id": "youlùshipian",
+  "title": "忧郁诗篇",
+  "original_title": "Poèmes saturniens",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪60年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "法语",
+  "author_id": "verlaine",
+  "author_name": "保尔·魏尔伦",
+  "year_display": "1866年（Britannica B413：Poèmes saturniens (1866)——'virtuoso imitations of Baudelaire and Leconte de Lisle'）",
+  "year_sort": 1866,
+  "background": [
+    "Britannica（B413）：Poèmes saturniens——首卷——'virtuoso imitations of Baudelaire and Leconte de Lisle'+表妹 Élisa 资助出版。",
+    "Britannica（B413）：魏尔伦——'a leader of the Symbolists'。",
+    "题材（通说待核）：'萨图恩的诗篇'——忧郁与爱情的青春集。"
+  ],
+  "outline": [
+    "（通说待核——B413未载篇目）忧郁与爱情的青春短诗。",
+    "（通说待核）'波德莱尔与勒孔特·德·李尔'的模仿（B413：virtuoso imitations）。"
+  ],
+  "characters": [
+    {
+      "name": "抒情'我'",
+      "identity": "忧郁的青年",
+      "note": "（B413 语境）"
+    }
+  ],
+  "themes": [
+    "'忧郁'（Saturniens——土星的——通说待核）。",
+    "'精湛模仿'波德莱尔与勒孔特·德·李尔（B413）。",
+    "表妹 Élisa 的爱情（B413：love/melancholy poems centered on his cousin Élisa）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：'virtuoso imitations of Baudelaire and Leconte de Lisle'（B413）。",
+      "source": "B413"
+    },
+    {
+      "text": "Britannica：'a leader of the Symbolists'（B413 作者级）。",
+      "source": "B413"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "'忧郁'的语体。",
+      "'帕尔纳斯派'的底本。"
+    ],
+    "editions": [
+      "《忧郁诗篇》中译名（《土星之下》）待核。",
+      "法文原版（公有领域）。"
+    ],
+    "order": "魏尔伦首卷；后接《无词的浪漫曲》。"
+  },
+  "pending": [
+    "篇目核对（B413未载）。",
+    "1866年出版细节待核。",
+    "'表妹Élisa'细节核对（B413口径）。"
+  ],
+  "sources": [
+    "B413"
+  ],
+  "year_source": "B413",
+  "author_source": "B413",
+  "related_works": [
+    "wucidelangmanqu",
+    "diyuzhiji",
+    "chunjiuji"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《忧郁诗篇》青春结构图",
+    "cards": [
+      {
+        "title": "忧郁",
+        "text": "土星的诗（书名）",
+        "color": "gold"
+      },
+      {
+        "title": "精湛模仿",
+        "text": "'波德莱尔与李尔'（B413）",
+        "color": "main"
+      },
+      {
+        "title": "Élisa",
+        "text": "表妹的爱情（B413）",
+        "color": "family"
+      },
+      {
+        "title": "象征派",
+        "text": "领袖的起点（B413）",
+        "color": "antagonist"
+      }
+    ]
+  }
+}
