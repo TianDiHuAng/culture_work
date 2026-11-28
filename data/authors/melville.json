@@ -42,11 +42,15 @@
       "note": "长篇（Britannica：masterpiece）"
     },
     {
-      "title": "泰皮、奥穆",
+      "work_id": "taipi",
       "note": "南洋冒险（Britannica：Typee (1846), Omoo (1847)）"
     },
     {
-      "title": "抄写员巴特比",
+      "title": "奥穆",
+      "note": "南洋冒险（Britannica：Typee (1846), Omoo (1847)）"
+    },
+    {
+      "work_id": "chaoxieyuanbatebi",
       "note": "短篇（通说待核）"
     }
   ],

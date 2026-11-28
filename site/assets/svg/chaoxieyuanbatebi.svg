@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="100%" role="img" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif">
+<rect x="0" y="0" width="680" height="400" fill="#fdf9f1" rx="10"/>
+<rect x="14" y="40" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="14" y="40" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="114.0" y="66.0" font-size="15" fill="#3a3a3a" text-anchor="middle">律师叙事者</text>
+<text x="24" y="104.0" font-size="12" fill="#555">“安全的”雇主：良心的账本</text>
+<rect x="228" y="40" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="228" y="40" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="328.0" y="66.0" font-size="15" fill="#3a3a3a" text-anchor="middle">巴特比</text>
+<text x="238" y="104.0" font-size="12" fill="#555">“我宁愿不”的抄写员</text>
+<rect x="442" y="40" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="442" y="40" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="542.0" y="66.0" font-size="15" fill="#3a3a3a" text-anchor="middle">火鸡</text>
+<text x="452" y="104.0" font-size="12" fill="#555">暴躁的老抄写员</text>
+<rect x="14" y="174" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="14" y="174" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="114.0" y="200.0" font-size="15" fill="#3a3a3a" text-anchor="middle">钳子</text>
+<text x="24" y="238.0" font-size="12" fill="#555">贪食的年轻抄写员</text>
+<rect x="228" y="174" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="228" y="174" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="328.0" y="200.0" font-size="15" fill="#3a3a3a" text-anchor="middle">那堵墙</text>
+<text x="238" y="238.0" font-size="12" fill="#555">巴特比面对的墙</text>
+<rect x="442" y="174" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="442" y="174" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="542.0" y="200.0" font-size="15" fill="#3a3a3a" text-anchor="middle">监狱的草地</text>
+<text x="452" y="238.0" font-size="12" fill="#555">结尾的“Ah，人类！”</text>
+<text x="340.0" y="390" font-size="12" fill="#8a8378" text-anchor="middle">华尔街的一间律师所</text>
+</svg>
