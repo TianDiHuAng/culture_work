@@ -1,0 +1,116 @@
+{
+  "id": "fengkuangdeluolan",
+  "title": "疯狂的罗兰",
+  "original_title": "Orlando Furioso",
+  "region": "意大利",
+  "era": "近代",
+  "era_detail": "16世纪",
+  "genre": "长诗",
+  "genre_group": "诗歌",
+  "language": "意大利语",
+  "author_id": "aliaosiduo",
+  "author_name": "阿里奥斯托",
+  "year_display": "1516年初版（1532年定本，46歌）",
+  "year_sort": 1516,
+  "background": [
+    "出版背景（B431）：1516年初版；1532年于费拉拉刊出第三版定本——含46歌，刊行于作者去世前不久（B431 载记）。",
+    "主人公（B431）：Orlando——\"Its hero is Orlando, whose name is the Italian form of Roland\"（其名即法语罗兰的意大利形式）。",
+    "它接续博亚尔多的《热恋的罗兰》（通说待核），以八行体（ottava rima）把骑士传奇写成文艺复兴的百科（通说解读）。"
+  ],
+  "outline": [
+    "战争之幕：查理曼对萨拉森人的围城（通说待核）。",
+    "罗兰之疯：为安杰莉卡的爱而疯——英雄的失去。",
+    "三线交织：罗兰的疯狂、鲁杰罗与布拉达曼提的爱情、宗教战争——多线的织体（通说解读）。",
+    "定本：46歌的环形结构——以作者的自问开场（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "罗兰（Orlando）",
+      "identity": "发疯的英雄",
+      "note": "以疯狂写爱与理智的边界（通说解读）。"
+    },
+    {
+      "name": "安杰莉卡",
+      "identity": "引发疯狂的美人",
+      "note": "以逃逸写欲望（通说解读）。"
+    },
+    {
+      "name": "鲁杰罗与布拉达曼提",
+      "identity": "另一对恋人",
+      "note": "以他们的结合收束史诗（通说待核）。"
+    }
+  ],
+  "themes": [
+    "多线叙事的巅峰：以八行体织三线——文艺复兴叙事诗的典范（通说解读）。",
+    "疯狂的祛魅：以英雄的疯写古典英雄论的终结（通说解读）。",
+    "奇幻的百科：以飞天骏马、魔法岛写想象力的大全（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ludovico Ariosto — Encyclopaedia Britannica》（B431）：该作见于阿里奥斯托作者页代表作品载记。",
+      "source": "B431"
+    },
+    {
+      "text": "B431 载记：1532年定本含46歌，刊行于其去世前不久（B431 载记）。",
+      "source": "B431"
+    },
+    {
+      "text": "1516/1521/1532 三版差异与博亚尔多续作关系待核。",
+      "source": "B431"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "八行体的节奏。",
+      "三线交织的人物谱系。",
+      "与博亚尔多《热恋的罗兰》连读。"
+    ],
+    "editions": [
+      "通行中译《疯狂的罗兰》（王军等译本）。",
+      "意大利文原版 Orlando Furioso（1516/1532）。"
+    ],
+    "order": "先读第1歌与罗兰发疯诸歌。"
+  },
+  "pending": [
+    "三版差异与续作关系待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B431"
+  ],
+  "year_source": "B431",
+  "author_source": "B431",
+  "related_works": [
+    "wuguigu",
+    "shuxinji",
+    "kandi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "文艺复兴骑士史诗的巅峰",
+    "cards": [
+      {
+        "title": "罗兰之疯",
+        "text": "英雄为爱而疯——书名的由来（B431 载记 hero Orlando）"
+      },
+      {
+        "title": "三线交织",
+        "text": "以查理曼对萨拉森的战争为幕（通说待核）"
+      },
+      {
+        "title": "46歌的定本",
+        "text": "B431：1532年第三版含46歌"
+      },
+      {
+        "title": "八行体",
+        "text": "以 ottava rima 唱骑士传奇（通说待核）"
+      },
+      {
+        "title": "博亚尔多续作",
+        "text": "接续《热恋的罗兰》（通说待核）"
+      }
+    ]
+  }
+}
