@@ -1,0 +1,103 @@
+{
+  "id": "afeiliqia",
+  "title": "阿非利加",
+  "original_title": "Africa",
+  "region": "意大利",
+  "era": "古代",
+  "era_detail": "中世纪",
+  "genre": "史诗",
+  "genre_group": "诗歌",
+  "language": "拉丁语",
+  "author_id": "bitelake",
+  "author_name": "彼特拉克",
+  "year_display": "1338年起写（未完成）",
+  "year_sort": 1338,
+  "background": [
+    "创作背景（B429）：在沃克吕兹开始创作——an epic poem on the subject of the Second Punic War（以第二次布匿战争为题材的史诗，B429 载记）。",
+    "体裁：拉丁文九卷? 史诗（卷数待核）——以维吉尔的范本重写罗马史（通说解读）。",
+    "它虽未完成，却使其拉丁学问名动欧洲，为1341年罗马桂冠加冕铺路（通说待核）。"
+  ],
+  "outline": [
+    "布匿战争：以第二次布匿战争写罗马的危机与胜利。",
+    "西庇阿：以罗马名将为主角——美德的英雄（通说解读）。",
+    "未完成：以毕生的修订与搁置流传（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "西庇阿",
+      "identity": "史诗主角",
+      "note": "以罗马名将写美德（通说解读）。"
+    }
+  ],
+  "themes": [
+    "拉丁人文的起点：以史诗复兴古典形式。",
+    "美德的诗学：以罗马英雄写基督教前的人格理想。",
+    "未完成的美学：以残缺传世（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Petrarch — Encyclopaedia Britannica》（B429）：该作见于彼特拉克作者页代表作品载记。",
+      "source": "B429"
+    },
+    {
+      "text": "B429 载记：At Vaucluse he began to work on Africa（B429 载记）。",
+      "source": "B429"
+    },
+    {
+      "text": "卷数与完成度待核。",
+      "source": "B429"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "拉丁史诗的范本（维吉尔）。",
+      "布匿战争历史背景。",
+      "未完成文本的阅读伦理。"
+    ],
+    "editions": [
+      "通行中译暂缺（拉丁文原版 Africa）。"
+    ],
+    "order": "选读；与《歌集》对照其双语人生。"
+  },
+  "pending": [
+    "卷数与桂冠系年待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B429"
+  ],
+  "year_source": "B429",
+  "author_source": "B429",
+  "related_works": [
+    "wuguigu",
+    "shuxinji",
+    "jingyu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "拉丁史诗的雄心",
+    "root": {
+      "label": "阿非利加（1338年起）"
+    },
+    "children": [
+      {
+        "label": "第二次布匿战争",
+        "sub": "拉丁史诗"
+      },
+      {
+        "label": "维吉尔的雄心",
+        "sub": "以维吉尔为范本"
+      },
+      {
+        "label": "未完成的丰碑",
+        "sub": "以未完成流传"
+      },
+      {
+        "label": "桂冠的前奏",
+        "sub": "桂冠的前奏"
+      }
+    ]
+  }
+}
