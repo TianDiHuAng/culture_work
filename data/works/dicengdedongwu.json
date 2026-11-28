@@ -1,0 +1,104 @@
+{
+  "id": "dicengdedongwu",
+  "title": "底层的动物",
+  "original_title": "Animal de fondo",
+  "region": "西班牙",
+  "era": "现当代",
+  "era_detail": "20世纪",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "西班牙语",
+  "author_id": "jrjimenez",
+  "author_name": "胡安·拉蒙·希梅内斯",
+  "year_display": "1949年",
+  "year_sort": 1949,
+  "background": [
+    "出版背景（B401 希梅内斯作者页载 Animal de fondo, 1949）：1949年出版——希梅内斯晚期的诗学纲领之作（中译名待核）。",
+    "书名之喻：底层的动物——居于意识之下的内在自我（B401 语境）。",
+    "它与其《空间》? 诸稿构成其“终极之诗”的体系（通说待核）。"
+  ],
+  "outline": [
+    "底层的动物：以内在自我为诗的真正作者。",
+    "女神与太一：以神秘合一写诗的源泉（通说解读）。",
+    "语言的裸露：以简省与纯粹写终极。"
+  ],
+  "characters": [
+    {
+      "name": "底层的动物",
+      "identity": "内在自我",
+      "note": "以命名写诗学（通说解读）。"
+    }
+  ],
+  "themes": [
+    "终极之诗：以纯粹的简省写神秘。",
+    "自我的分层：以意识与内在自我对位。",
+    "诺奖的铺垫：为其1956年诺贝尔奖的诗学根基（B401 语境）。"
+  ],
+  "influence": [
+    {
+      "text": "《Juan Ramon Jimenez — Encyclopaedia Britannica》（B401）：该作见于胡安·拉蒙·希梅内斯作者页代表作品载记，为进入胡安·拉蒙·希梅内斯文学版图的标准入口之一。",
+      "source": "B401"
+    },
+    {
+      "text": "B401 载记：晚期代表作；1956年诺贝尔文学奖得主的诗学纲领（B401 语境）。",
+      "source": "B401"
+    },
+    {
+      "text": "中译名与篇目待核。",
+      "source": "B401"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "诗学术语的抽象。",
+      "西班牙神秘主义背景。",
+      "与《小银和我》对照其两种声部。"
+    ],
+    "editions": [
+      "通行中译暂缺或以选本为主（待核）。",
+      "西文原版 Animal de fondo。"
+    ],
+    "order": "选读；与《小银和我》对照。"
+  },
+  "pending": [
+    "出版年份（1949）与中译待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B401"
+  ],
+  "year_source": "B401",
+  "author_source": "B401",
+  "related_works": [
+    "xiaoyinhewo",
+    "xinhunshirenriji"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "终极之我的诗学",
+    "cards": [
+      {
+        "title": "Animal de fondo",
+        "text": "“底层的动物”——内在自我的命名（B401）"
+      },
+      {
+        "title": "终极之诗",
+        "text": "poesía desnuda 的方向"
+      },
+      {
+        "title": "女神与太一",
+        "text": "以神秘合一写诗观"
+      },
+      {
+        "title": "后期美学",
+        "text": "B401：其晚期诗学的纲领"
+      },
+      {
+        "title": "中译名待核",
+        "text": "底层的动物/内在动物两说"
+      }
+    ]
+  }
+}

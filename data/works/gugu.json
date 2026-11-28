@@ -1,0 +1,104 @@
+{
+  "id": "gugu",
+  "title": "姑姑",
+  "original_title": "姑姑",
+  "region": "中国",
+  "era": "现当代",
+  "era_detail": "20世纪",
+  "genre": "短篇小说集",
+  "genre_group": "小说",
+  "language": "中文",
+  "author_id": "bingxin",
+  "author_name": "冰心",
+  "year_display": "1932年",
+  "year_sort": 1932,
+  "background": [
+    "出版背景（作者页 Britannica 条目：Gugu (1932)）：1932年出版——冰心以儿童为对象的短篇集（篇目与性质待核）。",
+    "题材：以儿童视角写1930年代的家庭与国难前夜（通说待核）。",
+    "Britannica 将其与《冬儿姑娘》《关于女人》并列为冰心的小说散文序列（B 载记语境）。"
+  ],
+  "outline": [
+    "姑姑的故事：以孩子的眼睛看姑姑——家庭与时代的交错（细节待核）。",
+    "儿童的语调：以童真写严肃。",
+    "时代的背景：国难前夜的家庭日常。"
+  ],
+  "characters": [
+    {
+      "name": "姑姑",
+      "identity": "书名人物",
+      "note": "以成人写童心（待核）。"
+    }
+  ],
+  "themes": [
+    "儿童文学的转向：冰心的三十年代轨迹。",
+    "童心与国难：以纯真对照时代。",
+    "Britannica 载记的可靠性：以作者页为据（B 语境）。"
+  ],
+  "influence": [
+    {
+      "text": "《Bingxin — Encyclopaedia Britannica》（B279）：该作见于冰心作者页代表作品载记，为进入冰心文学版图的标准入口之一。",
+      "source": "B279"
+    },
+    {
+      "text": "冰心作者页（Britannica 条目）列举；与《冬儿姑娘》并读（通说待核）。",
+      "source": "B279"
+    },
+    {
+      "text": "篇目与性质（集/单篇）待核。",
+      "source": "B279"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "篇目信息稀缺——以权威版本为准。",
+      "1930年代背景。",
+      "与《寄小读者》对照。"
+    ],
+    "editions": [
+      "通行中译即中文原版（收入《冰心全集》）。"
+    ],
+    "order": "待核后读。"
+  },
+  "pending": [
+    "出版年份（1932）与篇目性质待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B279"
+  ],
+  "year_source": "B279",
+  "author_source": "B279",
+  "related_works": [
+    "fanxingchunshui",
+    "guanyunvren",
+    "jixiaoduzhe"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "写给孩子的战争年代",
+    "cards": [
+      {
+        "title": "姑姑",
+        "text": "书名篇的主人（待核）"
+      },
+      {
+        "title": "儿童视角",
+        "text": "以孩子写成人世界"
+      },
+      {
+        "title": "1930年代",
+        "text": "国难前夜的背景"
+      },
+      {
+        "title": "冰心的转向",
+        "text": "从诗歌散文到儿童小说（通说待核）"
+      },
+      {
+        "title": "Britannica 载记",
+        "text": "Gugu (1932)——作者页列举"
+      }
+    ]
+  }
+}

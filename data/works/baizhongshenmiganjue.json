@@ -1,0 +1,111 @@
+{
+  "id": "baizhongshenmiganjue",
+  "title": "百种神秘感觉",
+  "original_title": "The Hundred Secret Senses",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "tan",
+  "author_name": "谭恩美",
+  "year_display": "1995年",
+  "year_sort": 1995,
+  "background": [
+    "出版背景（作者页 Britannica 条目列举）：1995年出版——谭恩美的第三部长篇：以姐妹俩的往来写中美两界。",
+    "题材：奥莉维亚与同父异母的姐姐宝姨——姐姐自称有“阴阳眼”，以前世故事（桂城）连接两世。",
+    "它以灵异外壳写姐妹与身份（通说解读）。"
+  ],
+  "outline": [
+    "宝姨的到来：12岁的奥莉维亚迎来中国姐姐——家庭的重组。",
+    "阴界的讲述：宝姨以前世（桂城）的故事写“看见”。",
+    "成年的纠葛：姐妹的疏远与和解。",
+    "桂城之行：两人同回中国——以地理完成认同（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "宝姨",
+      "identity": "“阴阳眼”的姐姐",
+      "note": "以讲述连接两界（通说解读）。"
+    },
+    {
+      "name": "奥莉维亚",
+      "identity": "妹妹",
+      "note": "以怀疑走向相信。"
+    }
+  ],
+  "themes": [
+    "虚实的美学：以灵异写文化差异。",
+    "姐妹的认同：以血亲写族裔。",
+    "讲故事的伦理：前世故事的叙事权。"
+  ],
+  "influence": [
+    {
+      "text": "《Amy Tan — Encyclopaedia Britannica》（B163）：该作见于谭恩美作者页代表作品载记，为进入谭恩美文学版图的标准入口之一。",
+      "source": "B163"
+    },
+    {
+      "text": "谭恩美作者页（Britannica 条目）列举；畅销书榜与读书会经典（通说待核）。",
+      "source": "B163"
+    },
+    {
+      "text": "细节待核。",
+      "source": "B163"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "灵异叙事的接受。",
+      "19世纪中国背景（通说待核）。",
+      "与《喜福会》对照。"
+    ],
+    "editions": [
+      "通行中译《百种神秘感觉》（多家译本）。",
+      "英文本 The Hundred Secret Senses（Putnam）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "出版年份（1995）与情节细节待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B163"
+  ],
+  "year_source": "B163",
+  "author_source": "B163",
+  "related_works": [
+    "jieguushizhin",
+    "xifuhui",
+    "zaoshenzhiqi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "姐妹俩的阴阳两界",
+    "cards": [
+      {
+        "title": "奥莉维亚",
+        "text": "在美国出生的妹妹"
+      },
+      {
+        "title": "宝姨（库克）",
+        "text": "同父异母的中国姐姐"
+      },
+      {
+        "title": "阴阳眼",
+        "text": "以迷信包装的直觉（通说待核）"
+      },
+      {
+        "title": "桂城往事",
+        "text": "19世纪中国的前世故事（通说待核）"
+      },
+      {
+        "title": "虚实之间",
+        "text": "科学与迷信的对照"
+      }
+    ]
+  }
+}

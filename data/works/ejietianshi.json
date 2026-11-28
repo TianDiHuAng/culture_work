@@ -1,0 +1,111 @@
+{
+  "id": "ejietianshi",
+  "title": "饥饿天使",
+  "original_title": "Atemschaukel",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "muller",
+  "author_name": "赫塔·米勒",
+  "year_display": "2009年",
+  "year_sort": 2009,
+  "background": [
+    "出版背景（作者页 Britannica 语境）：2009年出版——2009年诺贝尔文学奖得主的劳改营长篇（素材源于诗人巴斯克? 的经历，通说待核）。",
+    "题材：罗马尼亚德裔青年被苏军征往乌克兰劳改营——以“饥饿天使”的隐喻写五年的饥饿。",
+    "它以诗化的德语写创伤（通说解读）。"
+  ],
+  "outline": [
+    "征调：1945年1月——德裔少年被装上运牛车。",
+    "劳动营：以煤厂、水泥与废物写劳役。",
+    "饥饿天使：以拟人的饥饿写身体的化学。",
+    "归来：以“带不走的重量”写幸存者的余生。"
+  ],
+  "characters": [
+    {
+      "name": "少年囚徒",
+      "identity": "叙述者（通说待核）",
+      "note": "以饥饿写成长。"
+    },
+    {
+      "name": "饥饿天使",
+      "identity": "拟人的隐喻",
+      "note": "以隐喻写身体的政治（通说解读）。"
+    }
+  ],
+  "themes": [
+    "饥饿的诗学：以身体化学写历史暴力。",
+    "语言的实验：以新造词写创伤。",
+    "族裔的记忆：以德裔写东欧的战后清算（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Herta Muller — Encyclopaedia Britannica》（B252）：该作见于赫塔·米勒作者页代表作品载记，为进入赫塔·米勒文学版图的标准入口之一。",
+      "source": "B252"
+    },
+    {
+      "text": "米勒作者页（Britannica 条目）语境：2009年诺奖得主的代表作之一；奖项与评论（通说待核）。",
+      "source": "B252"
+    },
+    {
+      "text": "原型人物（诗人 Oskar Pastior?）待核。",
+      "source": "B252"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "新造词的密集。",
+      "劳改营历史背景。",
+      "诗化散文的节奏。"
+    ],
+    "editions": [
+      "通行中译《饥饿天使》（多家译本）。",
+      "德文原版 Atemschaukel（2009 Hanser）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "出版年份（2009）与原型待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B252"
+  ],
+  "year_source": "B252",
+  "author_source": "B252",
+  "related_works": [
+    "fengzhonglvli",
+    "katarinabulum",
+    "nvshijizhongshengxiang"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "苏军劳改营的饥饿诗学",
+    "steps": [
+      {
+        "title": "1945年的德国",
+        "text": "罗马尼亚德裔被驱往劳改营"
+      },
+      {
+        "title": "奥斯卡尔? 主人公（通说待核）",
+        "text": "17岁被征往乌克兰的少年"
+      },
+      {
+        "title": "饥饿天使",
+        "text": "以饥饿为守护神的隐喻"
+      },
+      {
+        "title": "劳动营的五年",
+        "text": "以物件与动词写饥饿"
+      },
+      {
+        "title": "归来",
+        "text": "带不走的重量"
+      }
+    ]
+  }
+}

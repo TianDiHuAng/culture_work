@@ -1,0 +1,112 @@
+{
+  "id": "yiduohonghongdemeigui",
+  "title": "一朵红红的玫瑰",
+  "original_title": "A Red, Red Rose",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "18世纪",
+  "genre": "诗歌",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "burns",
+  "author_name": "罗伯特·彭斯",
+  "year_display": "1794年",
+  "year_sort": 1794,
+  "background": [
+    "发表背景（B299 彭斯作者页语境；红玫瑰通说待核）：1794年前后写成并配民歌旋律刊出——彭斯以苏格兰民歌传统写就的情歌（刊年待核）。",
+    "体裁：民歌体情诗——以夸张的誓言写爱情。",
+    "它与《致老鼠》并为其名篇双联（B299 语境）。"
+  ],
+  "outline": [
+    "玫瑰之喻：我的爱人像一朵红红的玫瑰，六月里刚开。",
+    "旋律之喻：像一支旋律，奏得合美而新鲜。",
+    "海枯日融：直至大海枯干，岩石融化——夸张的誓言。",
+    "告别与承诺：哪怕千里之别——我会回来的誓言。"
+  ],
+  "characters": [
+    {
+      "name": "歌唱者",
+      "identity": "恋人",
+      "note": "以民歌的夸张写情。"
+    },
+    {
+      "name": "玫瑰",
+      "identity": "爱人的喻体",
+      "note": "以植物与音乐双重设喻。"
+    }
+  ],
+  "themes": [
+    "民歌的传承：以旋律写诗——配乐的传统（通说解读）。",
+    "夸张的誓言：以不可能写永恒。",
+    "方言与英语的交混：苏格兰语汇的美。"
+  ],
+  "influence": [
+    {
+      "text": "《Robert Burns — Encyclopaedia Britannica》（B299）：该作见于罗伯特·彭斯作者页代表作品载记，为进入罗伯特·彭斯文学版图的标准入口之一。",
+      "source": "B299"
+    },
+    {
+      "text": "B299 载记语境：彭斯最流行的情歌之一；经谱曲传唱不衰（通说待核）。",
+      "source": "B299"
+    },
+    {
+      "text": "刊年与配曲细节待核。",
+      "source": "B299"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "苏格兰方言词（bonnie 等）。",
+      "民歌节拍。",
+      "与《致老鼠》对照。"
+    ],
+    "editions": [
+      "通行中译《一朵红红的玫瑰》（袁可嘉等译）。",
+      "英文本见苏格兰民歌集。"
+    ],
+    "order": "朗读式通读。"
+  },
+  "pending": [
+    "写作与刊年待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B299"
+  ],
+  "year_source": "B299",
+  "author_source": "B299",
+  "related_works": [
+    "pengsishixuan",
+    "tangmosangte",
+    "zhilaoshu"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "苏格兰情歌的图腾",
+    "center": {
+      "label": "一朵红红的玫瑰（1794）"
+    },
+    "nodes": [
+      {
+        "label": "六月玫瑰"
+      },
+      {
+        "label": "旋律的新美"
+      },
+      {
+        "label": "到海枯"
+      },
+      {
+        "label": "到日融"
+      },
+      {
+        "label": "千里之别"
+      },
+      {
+        "label": "再会的承诺"
+      }
+    ]
+  }
+}

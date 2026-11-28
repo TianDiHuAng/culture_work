@@ -1,0 +1,112 @@
+{
+  "id": "qieerhaeitan",
+  "title": "切瑟尔海滩",
+  "original_title": "On Chesil Beach",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "mcewan",
+  "author_name": "伊恩·麦克尤恩",
+  "year_display": "2007年",
+  "year_sort": 2007,
+  "background": [
+    "出版背景（作者页 Britannica 条目存目）：2007年出版——麦克尤恩以一个蜜月之夜写1960年代初的性禁锢。",
+    "题材：1962年新婚之夜——失败的初夜与海滩上的分手。",
+    "它以极小的空间与时间写时代的伦理（通说解读）。"
+  ],
+  "outline": [
+    "六小时：从晚餐到卧室——叙事的极简范围。",
+    "羞怯：两人各自的身体焦虑——性的无知。",
+    "崩溃：初夜的失败与争吵。",
+    "海滩：两人沿切瑟尔海滩背向而行——时代的告别。",
+    "尾声：多年后的回望（版本细节待核）。"
+  ],
+  "characters": [
+    {
+      "name": "爱德华",
+      "identity": "乡野出身的丈夫",
+      "note": "以笨拙写禁忌。"
+    },
+    {
+      "name": "弗洛伦斯",
+      "identity": "音乐才女",
+      "note": "以恐惧写禁锢（通说解读）。"
+    }
+  ],
+  "themes": [
+    "时代的解剖：以一晚写一代人的性禁锢。",
+    "极简的结构：以空间（房间/海滩）与时间（六小时）定格。",
+    "误会的悲剧：以沟通失败写分手。"
+  ],
+  "influence": [
+    {
+      "text": "《Ian McEwan — Encyclopaedia Britannica》（B250）：该作见于伊恩·麦克尤恩作者页代表作品载记，为进入伊恩·麦克尤恩文学版图的标准入口之一。",
+      "source": "B250"
+    },
+    {
+      "text": "麦克尤恩作者页（Britannica 条目）存目；2017年改编电影（通说待核）。",
+      "source": "B250"
+    },
+    {
+      "text": "布克奖提名细节待核。",
+      "source": "B250"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "1960年代英国性伦理背景。",
+      "极简结构的张力。",
+      "结尾版本的差异。"
+    ],
+    "editions": [
+      "通行中译《切瑟尔海滩》（多家译本）。",
+      "英文本 On Chesil Beach（Cape）。"
+    ],
+    "order": "一口气读完。"
+  },
+  "pending": [
+    "出版年份（2007）与改编待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B250"
+  ],
+  "year_source": "B250",
+  "author_source": "B250",
+  "related_works": [
+    "amusitedan",
+    "shijianzhongdehaizi",
+    "shuzui"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "新婚之夜的六个小时",
+    "steps": [
+      {
+        "title": "1962年",
+        "text": "性禁忌的年代背景"
+      },
+      {
+        "title": "爱德华与弗洛伦斯",
+        "text": "新婚的年轻夫妇"
+      },
+      {
+        "title": "蜜月酒店",
+        "text": "切瑟尔海滩边的小馆"
+      },
+      {
+        "title": "失败的初夜",
+        "text": "身体的羞怯与性的禁锢"
+      },
+      {
+        "title": "海滩的告别",
+        "text": "以分道写时代"
+      }
+    ]
+  }
+}

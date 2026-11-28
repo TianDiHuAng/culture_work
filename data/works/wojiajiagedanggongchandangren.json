@@ -1,0 +1,116 @@
+{
+  "id": "wojiajiagedanggongchandangren",
+  "title": "我嫁给了一个共产党人",
+  "original_title": "I Married a Communist",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "roth",
+  "author_name": "菲利普·罗斯",
+  "year_display": "1998年",
+  "year_sort": 1998,
+  "background": [
+    "出版背景（B288 罗斯作者页载 American Trilogy series）：1998年出版——“美国三部曲”第二部（通说）。",
+    "题材：广播演员艾恩林被妻子告发为共产党人——以家庭怨恨写麦卡锡年代。",
+    "它以“家事”进入政治史——三部曲的中间卷（通说解读）。"
+  ],
+  "outline": [
+    "少年的偶像：内森的老师艾恩林——正直的化身。",
+    "婚姻：与女演员伊芙的结合。",
+    "告发：伊芙以政治告发复仇——黑名单的绞索。",
+    "崩塌：以广播生涯的毁灭写年代。",
+    "收束：以老年重逢的讲述重构往事。"
+  ],
+  "characters": [
+    {
+      "name": "艾恩林",
+      "identity": "广播演员",
+      "note": "以正直写被时代绞杀（通说解读）。"
+    },
+    {
+      "name": "伊芙",
+      "identity": "背叛的妻子",
+      "note": "以怨恨写告发。"
+    },
+    {
+      "name": "内森",
+      "identity": "叙述者",
+      "note": "以少年视角写偶像的倒掉。"
+    }
+  ],
+  "themes": [
+    "家庭与政治：以婚姻写麦卡锡主义。",
+    "告密的伦理：以怨恨写背叛的动机。",
+    "三部曲的中间：以50年代接续60年代与90年代。"
+  ],
+  "influence": [
+    {
+      "text": "《Philip Roth — Encyclopaedia Britannica》（B288）：该作见于菲利普·罗斯作者页代表作品载记，为进入菲利普·罗斯文学版图的标准入口之一。",
+      "source": "B288"
+    },
+    {
+      "text": "B288 载记：三部曲之二（通说解读）。",
+      "source": "B288"
+    },
+    {
+      "text": "改编与评论待核。",
+      "source": "B288"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "麦卡锡年代背景。",
+      "广播业的历史。",
+      "叙事者的时间层。"
+    ],
+    "editions": [
+      "通行中译《我嫁给了一个共产党人》（多家译本）。",
+      "英文本 I Married a Communist。"
+    ],
+    "order": "接《美国牧歌》顺读。"
+  },
+  "pending": [
+    "出版年份（1998）与人物细节待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B288"
+  ],
+  "year_source": "B288",
+  "author_source": "B288",
+  "related_works": [
+    "meiguomuge",
+    "renxingdewuhui"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "麦卡锡年代的婚姻悲剧",
+    "cards": [
+      {
+        "title": "艾恩林",
+        "text": "广播演员：正直的铁匠? 人物（通说待核）"
+      },
+      {
+        "title": "伊芙",
+        "text": "嫁给他的女演员：背叛者"
+      },
+      {
+        "title": "内森",
+        "text": "少年叙述者：老师与偶像"
+      },
+      {
+        "title": "麦卡锡年代",
+        "text": "黑名单的政治背景"
+      },
+      {
+        "title": "复仇的告发",
+        "text": "以婚姻内怨恨写政治告密"
+      }
+    ]
+  }
+}

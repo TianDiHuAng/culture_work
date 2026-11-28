@@ -1,0 +1,111 @@
+{
+  "id": "botenuoyidekongsu",
+  "title": "波特诺伊的控诉",
+  "original_title": "Portnoy's Complaint",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "roth",
+  "author_name": "菲利普·罗斯",
+  "year_display": "1969年",
+  "year_sort": 1969,
+  "background": [
+    "出版背景（作者页 Britannica 条目语境）：1969年出版——罗斯的成名作与争议之作：整本书是对心理医生的一场独白。",
+    "题材：律师波特诺伊以性反叛对抗犹太家庭的窒息——以色情的自白写身份的困境。",
+    "它把犹太裔美国人写作推向大众（通说解读）。"
+  ],
+  "outline": [
+    "控诉的框架：对医生讲自己的性史——独白体。",
+    "家庭：以犹太母亲的窒息的爱写压抑（通说解读）。",
+    "反叛：以放纵的性写自由——与羞耻的循环。",
+    "收束：以结尾的崩溃写困境的无解。"
+  ],
+  "characters": [
+    {
+      "name": "亚历山大·波特诺伊",
+      "identity": "独白者",
+      "note": "以自白写犹太裔美国人的困境。"
+    },
+    {
+      "name": "索菲·波特诺伊",
+      "identity": "母亲",
+      "note": "以窒息的爱写压抑（通说解读）。"
+    }
+  ],
+  "themes": [
+    "自白的伦理：以色情独白写文化的压抑。",
+    "犹太母亲的神话：以刻板形象写家庭（及其争议）。",
+    "语言的狂欢：以口语的爆发写性（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Philip Roth — Encyclopaedia Britannica》（B288）：该作见于菲利普·罗斯作者页代表作品载记，为进入菲利普·罗斯文学版图的标准入口之一。",
+      "source": "B288"
+    },
+    {
+      "text": "罗斯作者页（Britannica 条目）语境下的成名作；1969年畅销与丑闻并存（通说待核）。",
+      "source": "B288"
+    },
+    {
+      "text": "1972年电影改编信息待核。",
+      "source": "B288"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "独白体（无对话）。",
+      "犹太文化背景。",
+      "色情描写的文学性分寸。"
+    ],
+    "editions": [
+      "通行中译《波特诺伊的控诉》（多家译本）。",
+      "英文本 Portnoy's Complaint（Random House）。"
+    ],
+    "order": "一口气读完。"
+  },
+  "pending": [
+    "出版年份（1969）与改编待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B288"
+  ],
+  "year_source": "B288",
+  "author_source": "B288",
+  "related_works": [
+    "meiguomuge",
+    "renxingdewuhui",
+    "wojiajiagedanggongchandangren"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "对心理医生的黄色独白",
+    "cards": [
+      {
+        "title": "波特诺伊",
+        "text": "对心理医生控诉的律师"
+      },
+      {
+        "title": "独白体",
+        "text": "整本书是对医生的讲述"
+      },
+      {
+        "title": "犹太母亲",
+        "text": "窒息的爱（通说解读）"
+      },
+      {
+        "title": "性反叛",
+        "text": "以放纵对抗家庭"
+      },
+      {
+        "title": "争议",
+        "text": "1969年的畅销与丑闻"
+      }
+    ]
+  }
+}
