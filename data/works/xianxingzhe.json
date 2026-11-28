@@ -1,0 +1,107 @@
+{
+  "id": "xianxingzhe",
+  "title": "先行者",
+  "original_title": "The Forerunner",
+  "region": "黎巴嫩",
+  "era": "现当代",
+  "era_detail": "20世纪",
+  "genre": "寓言集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "jibolan",
+  "author_name": "纪伯伦",
+  "year_display": "1920年",
+  "year_sort": 1920,
+  "background": [
+    "出版背景（作者页 Britannica 条目列举：The Forerunner 1920）：1920年出版——纪伯伦英语期的第二部寓言集（《狂人》之后，《先知》之前）。",
+    "书名自况：以“先行者”写走在时代前面的孤独者。",
+    "体裁：寓言与散文诗二十三则（篇数待核）。"
+  ],
+  "outline": [
+    "先行者的自白：走在众人之前的人被嘲笑——以孤独写前瞻。",
+    "诗与雕像：以艺术写不朽（通说待核篇目）。",
+    "雄狮与蚂蚁：以动物写勇力与勤劳。",
+    "爱与自由：以格言写其核心主题。"
+  ],
+  "characters": [
+    {
+      "name": "先行者",
+      "identity": "叙述者",
+      "note": "以自况写孤独（通说解读）。"
+    }
+  ],
+  "themes": [
+    "前瞻者的孤独：以被嘲笑写先锋。",
+    "寓言的道德：以短篇承担伦理。",
+    "通向《先知》：语调的成熟路径（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Khalil Gibran — Encyclopaedia Britannica》（B264）：该作见于纪伯伦作者页代表作品载记，为进入纪伯伦文学版图的标准入口之一。",
+      "source": "B264"
+    },
+    {
+      "text": "纪伯伦作者页（Britannica 条目）列举；与《狂人》连读（通说解读）。",
+      "source": "B264"
+    },
+    {
+      "text": "篇目待核。",
+      "source": "B264"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "寓言的散点读法。",
+      "与《狂人》对照。",
+      "书名的自况。"
+    ],
+    "editions": [
+      "通行中译《先行者》（收入纪伯伦散文集）。",
+      "英文本 The Forerunner（Knopf）。"
+    ],
+    "order": "随读。"
+  },
+  "pending": [
+    "出版年份（1920）与篇目待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B264"
+  ],
+  "year_source": "B264",
+  "author_source": "B264",
+  "related_works": [
+    "kuangren1918",
+    "shayumo",
+    "xianzhi"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "先行者的二十三则箴言",
+    "center": {
+      "label": "先行者（1920）"
+    },
+    "nodes": [
+      {
+        "label": "先行者之名"
+      },
+      {
+        "label": "被嘲笑的开路者"
+      },
+      {
+        "label": "诗与雕像"
+      },
+      {
+        "label": "雄狮与蚂蚁"
+      },
+      {
+        "label": "爱与自由"
+      },
+      {
+        "label": "先知的谱系"
+      }
+    ]
+  }
+}

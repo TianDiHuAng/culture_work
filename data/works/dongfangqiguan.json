@@ -1,0 +1,109 @@
+{
+  "id": "dongfangqiguan",
+  "title": "东方奇观",
+  "original_title": "Nouvelles orientales",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪",
+  "genre": "短篇集",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "yourcenar",
+  "author_name": "玛格丽特·尤瑟纳尔",
+  "year_display": "1938年",
+  "year_sort": 1938,
+  "background": [
+    "出版背景（作者页 Britannica 条目语境）：1938年出版——尤瑟纳尔以东方题材（中国、印度、巴尔干、希腊）写成的短篇集。",
+    "名篇《王佛脱险记》（Comment Wang-Fo fut sauvé）：中国画家以画技脱险——西方“中国想象”的名篇（通说）。",
+    "它以博学改写与想象结合——东方作为法语文学的空间（通说解读）。"
+  ],
+  "outline": [
+    "王佛脱险记：画家与弟子琳? 弟子琳的传奇——以画入生的中国故事。",
+    "诸篇的世界：印度、巴尔干、希腊——以东方写普遍的人性（篇目待核）。",
+    "死亡与变形：以变形与复活写艺术的救赎。"
+  ],
+  "characters": [
+    {
+      "name": "王佛",
+      "identity": "中国画家",
+      "note": "以画技脱险——艺术高于权力的寓言（通说解读）。"
+    },
+    {
+      "name": "琳",
+      "identity": "弟子",
+      "note": "以忠诚与牺牲写爱（通说待核）。"
+    }
+  ],
+  "themes": [
+    "东方的改写：以博学想象完成文化转译。",
+    "艺术的救赎：以王佛一篇写画即世界。",
+    "短篇的古典法度：以简洁写传奇。"
+  ],
+  "influence": [
+    {
+      "text": "《Marguerite Yourcenar — Encyclopaedia Britannica》（B285）：该作见于玛格丽特·尤瑟纳尔作者页代表作品载记，为进入玛格丽特·尤瑟纳尔文学版图的标准入口之一。",
+      "source": "B285"
+    },
+    {
+      "text": "尤瑟纳尔作者页（Britannica 条目）语境下的名篇集；《王佛脱险记》进入世界文学选本（通说解读）。",
+      "source": "B285"
+    },
+    {
+      "text": "后续增订篇目待核。",
+      "source": "B285"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "东方题材的想象边界。",
+      "中国篇的文化还原度。",
+      "与《哈德良回忆录》对照其笔法。"
+    ],
+    "editions": [
+      "通行中译《东方奇观》（段映虹等译本）。",
+      "法文原版 Nouvelles orientales（Gallimard）。"
+    ],
+    "order": "先读《王佛脱险记》，再随读。"
+  },
+  "pending": [
+    "出版年份（1938）与篇目待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B285"
+  ],
+  "year_source": "B285",
+  "author_source": "B285",
+  "related_works": [
+    "hadilianghuiyilu",
+    "kulian"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "东方故事的法语改写",
+    "cards": [
+      {
+        "title": "王佛脱险记",
+        "text": "画家王佛的传奇（中国）"
+      },
+      {
+        "title": "《科罗诺斯的男孩》? 篇目",
+        "text": "希腊与东方的诸篇（待核）"
+      },
+      {
+        "title": "以西方之笔写东方",
+        "text": "改写与想象的边界"
+      },
+      {
+        "title": "死亡与变形",
+        "text": "诸篇的母题"
+      },
+      {
+        "title": "尤瑟纳尔的博学",
+        "text": "以学养托起的幻想"
+      }
+    ]
+  }
+}

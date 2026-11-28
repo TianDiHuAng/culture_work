@@ -1,0 +1,107 @@
+{
+  "id": "kuangren1918",
+  "title": "狂人",
+  "original_title": "The Madman",
+  "region": "黎巴嫩",
+  "era": "现当代",
+  "era_detail": "20世纪",
+  "genre": "寓言集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "jibolan",
+  "author_name": "纪伯伦",
+  "year_display": "1918年",
+  "year_sort": 1918,
+  "background": [
+    "出版背景（作者页 Britannica 条目列举：The Madman 1918）：1918年出版——纪伯伦英语期的第一部寓言集。",
+    "体裁：寓言与散文诗——以“疯子”的口吻颠倒常识。",
+    "它是《先知》的前奏：以狂人开启其英语写作（通说解读）。"
+  ],
+  "outline": [
+    "“献给疯子”：以狂人戴假面进入城市——觉醒者的自我命名。",
+    "圣袍与面具：以脱袍、弃袍写身份的丢弃。",
+    "青蛙与蛇：以动物寓言写人性。",
+    "七次自我否定：对自我的七次审问（通说待核篇目）。",
+    "收束：以逻辑的颠倒给出新的真。"
+  ],
+  "characters": [
+    {
+      "name": "狂人",
+      "identity": "叙述者",
+      "note": "以疯癫讲真话——纪伯伦的先知前身。"
+    }
+  ],
+  "themes": [
+    "疯癫的智慧：以颠倒的逻辑写觉醒。",
+    "寓言的伦理：以小故事承担大命题。",
+    "英语期的起点：为《先知》铺路（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Khalil Gibran — Encyclopaedia Britannica》（B264）：该作见于纪伯伦作者页代表作品载记，为进入纪伯伦文学版图的标准入口之一。",
+      "source": "B264"
+    },
+    {
+      "text": "纪伯伦作者页（Britannica 条目）列举；与《先行者》《沙与沫》构成其英语期序列（通说解读）。",
+      "source": "B264"
+    },
+    {
+      "text": "篇目与译名待核。",
+      "source": "B264"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "寓言的无语境读法。",
+      "与《先知》对照。",
+      "反讽的层次。"
+    ],
+    "editions": [
+      "通行中译《狂人》（收入纪伯伦散文集多种）。",
+      "英文本 The Madman（Knopf）。"
+    ],
+    "order": "随读；与《先行者》连读。"
+  },
+  "pending": [
+    "出版年份（1918）与篇目待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B264"
+  ],
+  "year_source": "B264",
+  "author_source": "B264",
+  "related_works": [
+    "shayumo",
+    "xianzhi"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "狂人的寓言与诗",
+    "center": {
+      "label": "狂人（1918）"
+    },
+    "nodes": [
+      {
+        "label": "献给疯子"
+      },
+      {
+        "label": "圣袍与面具"
+      },
+      {
+        "label": "青蛙与蛇"
+      },
+      {
+        "label": "七次自我否定"
+      },
+      {
+        "label": "逻辑的颠倒"
+      },
+      {
+        "label": "英语期起点"
+      }
+    ]
+  }
+}

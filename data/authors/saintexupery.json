@@ -42,8 +42,11 @@
       "note": "寓言（Britannica：1943）"
     },
     {
-      "title": "夜航、风沙星辰",
+      "work_id": "yehang",
       "note": "（Britannica 语境）"
+    },
+    {
+      "work_id": "fengshaxingchen"
     },
     {
       "title": "空军飞行员",
