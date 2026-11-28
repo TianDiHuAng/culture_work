@@ -1,0 +1,100 @@
+{
+  "id": "zhuanzhedians",
+  "title": "转折点",
+  "original_title": "Strofí",
+  "region": "希腊",
+  "era": "近代",
+  "era_detail": "20世纪30年代初",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "希腊语",
+  "author_id": "seferis",
+  "author_name": "乔治·塞菲里斯",
+  "year_display": "1931年（Britannica B356：Strofí (1931; Turning Point)——'the poet of the future'之誉）",
+  "year_sort": 1931,
+  "background": [
+    "Britannica（B356）：Strofí——'the poet of the future'之誉——首部诗集。",
+    "Britannica（B356）：塞菲里斯——1963诺奖；'the most distinguished Greek poet of the generation of the 30s'。",
+    "题材（通说待核）：'转折'的诗学——从帕尔纳斯到现代。"
+  ],
+  "outline": [
+    "（通说待核）首部诗集的'转折'宣言。",
+    "（通说待核）神话与个人史的起笔（B356：Mithistórima 前奏）。"
+  ],
+  "characters": [
+    {
+      "name": "抒情'我'",
+      "identity": "年轻诗人",
+      "note": "（B356 语境）"
+    }
+  ],
+  "themes": [
+    "'转折点'的诗学（书名语境——通说待核）。",
+    "'30一代'的起点（B356）。",
+    "'诗人如未来'（B356：the poet of the future）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：'the poet of the future'（B356）。",
+      "source": "B356"
+    },
+    {
+      "text": "Britannica：1963诺奖（B356 交叉）。",
+      "source": "B356"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "'30一代'的语境。",
+      "'转折'的诗学术语。"
+    ],
+    "editions": [
+      "《转折点》中译名（《转折》）待核。",
+      "希腊文原版。"
+    ],
+    "order": "塞菲里斯起点；后接《神话与历史》。"
+  },
+  "pending": [
+    "1931年出版细节待核。",
+    "'the poet of the future'评价出处核对（B356已载）。",
+    "篇目核对（B356未载）。"
+  ],
+  "sources": [
+    "B356"
+  ],
+  "year_source": "B356",
+  "author_source": "B356",
+  "related_works": [
+    "shenhualishi",
+    "yuanhui",
+    "mianbingyujiu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《转折点》诗学宣言图",
+    "cards": [
+      {
+        "title": "转折点",
+        "text": "诗学的宣言（书名）",
+        "color": "gold"
+      },
+      {
+        "title": "'未来诗人'",
+        "text": "B356 之誉",
+        "color": "main"
+      },
+      {
+        "title": "'30一代",
+        "text": "群体的起点（B356）",
+        "color": "family"
+      },
+      {
+        "title": "神话",
+        "text": "后来的编织（B356交叉）",
+        "color": "antagonist"
+      }
+    ]
+  }
+}

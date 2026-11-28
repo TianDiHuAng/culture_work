@@ -1,0 +1,105 @@
+{
+  "id": "xiuchi",
+  "title": "羞耻",
+  "original_title": "Shame",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "rushdie",
+  "author_name": "萨尔曼·鲁西迪",
+  "year_display": "1983年（Britannica B378：Shame (1983)）",
+  "year_sort": 1983,
+  "background": [
+    "Britannica（B378）：Shame (1983)——作品列表（与《午夜之子》《撒旦诗篇》并列）。",
+    "Britannica（B378）：鲁西迪——'a fable about modern India'（午夜之子——交叉）。",
+    "题材（通说待核）：'羞耻'（shame/sharam）——巴基斯坦的虚构。"
+  ],
+  "outline": [
+    "（通说待核）'羞耻'之国：两个女儿与拉沙迪的第三者叙事。",
+    "（通说待核）'不只巴基斯坦'的声明（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "苏菲亚·索恩",
+      "identity": "'羞耻'之女",
+      "note": "（通说待核）"
+    },
+    {
+      "name": "拉沙迪",
+      "identity": "叙述者",
+      "note": "（通说待核）"
+    }
+  ],
+  "themes": [
+    "'羞耻'与'羞辱'的双关（通说待核）。",
+    "巴基斯坦的虚构（书名语境——通说待核）。",
+    "'第三者'的叙事（通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：Shame (1983)（B378）。",
+      "source": "B378"
+    },
+    {
+      "text": "Britannica：《午夜之子》布克奖（B378 交叉）。",
+      "source": "B378"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "'虚构国家'的影射。",
+      "'羞耻/羞辱'的双关。"
+    ],
+    "editions": [
+      "《羞耻》中译本（人民文学等——通说待核）。",
+      "英文原版。"
+    ],
+    "order": "鲁西迪第二作；与《午夜之子》对读。"
+  },
+  "pending": [
+    "苏菲亚名核对（通说）。",
+    "1983年出版细节待核。",
+    "'shame/sharam'双关细节待核。"
+  ],
+  "sources": [
+    "B378"
+  ],
+  "year_source": "B378",
+  "author_source": "B378",
+  "related_works": [
+    "wuzhizidezi",
+    "satanshipian",
+    "huangliang"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《羞耻》双关结构图",
+    "cards": [
+      {
+        "title": "羞耻",
+        "text": "'sharam'的双关（书名）",
+        "color": "gold"
+      },
+      {
+        "title": "女儿",
+        "text": "活着的秘密（通说）",
+        "color": "main"
+      },
+      {
+        "title": "叙述者",
+        "text": "第三者的插话（通说）",
+        "color": "antagonist"
+      },
+      {
+        "title": "虚构国",
+        "text": "'不只巴基斯坦'（通说）",
+        "color": "family"
+      }
+    ]
+  }
+}

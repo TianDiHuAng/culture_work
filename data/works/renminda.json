@@ -1,0 +1,100 @@
+{
+  "id": "renminda",
+  "title": "人民，是的",
+  "original_title": "The People, Yes",
+  "region": "美国",
+  "era": "近代",
+  "era_detail": "20世纪30年代",
+  "genre": "长诗",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "sandburg",
+  "author_name": "卡尔·桑德堡",
+  "year_display": "1936年（Britannica B346：The People, Yes (1936)——'a poetic testament to the power of the people to go forward'）",
+  "year_sort": 1936,
+  "background": [
+    "Britannica（B346）：The People, Yes——'a poetic testament to the power of the people to go forward'（人民向前之力量的诗性见证——大萧条中）。",
+    "Britannica（B346）：桑德堡——林肯传记作者——'Chicago'（交叉）。",
+    "题材（通说待核）：'人民'的口传与谚语集——大萧条的编年。"
+  ],
+  "outline": [
+    "（通说待核）'人民'的谚语与故事集（通说待核）。",
+    "（通说待核）大萧条的'向前'见证（B346）。"
+  ],
+  "characters": [
+    {
+      "name": "'人民'",
+      "identity": "集体主角",
+      "note": "（B346：The People, Yes）"
+    }
+  ],
+  "themes": [
+    "'人民向前之力量的诗性见证'（B346）。",
+    "大萧条的编年（B346 语境）。",
+    "谚语与口传（通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：'a poetic testament to the power of the people to go forward'（B346）。",
+      "source": "B346"
+    },
+    {
+      "text": "Britannica：普利策历史奖（B346 交叉——Lincoln）。",
+      "source": "B346"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "'人民'的复调。",
+      "大萧条口传史。"
+    ],
+    "editions": [
+      "《人民，是的》中译名（《人民，是的》）待核。",
+      "英文原版。"
+    ],
+    "order": "桑德堡大萧条篇；与《钢与烟》对读。"
+  },
+  "pending": [
+    "107节结构核对（通说）。",
+    "1936年出版细节待核。",
+    "'谚语'来源（民间采集说）待核。"
+  ],
+  "sources": [
+    "B346"
+  ],
+  "year_source": "B346",
+  "author_source": "B346",
+  "related_works": [
+    "zhijiage",
+    "gangyuyan",
+    "yexingdehuhuan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《人民，是的》见证结构图",
+    "cards": [
+      {
+        "title": "人民",
+        "text": "向前的力量（B346）",
+        "color": "main"
+      },
+      {
+        "title": "大萧条",
+        "text": "1936年的见证（B346）",
+        "color": "gold"
+      },
+      {
+        "title": "谚语",
+        "text": "口传的集（通说）",
+        "color": "family"
+      },
+      {
+        "title": "林肯",
+        "text": "传记作者的回望（B346交叉）",
+        "color": "antagonist"
+      }
+    ]
+  }
+}

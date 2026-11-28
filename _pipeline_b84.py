@@ -1,0 +1,238 @@
+# -*- coding: utf-8 -*-
+"""批84：零成本 12 部（牧神午后/幸福/序曲/感伤旅行/西风颂/转折点/泪水中的城市/夜幕下的大军/撒旦诗篇/羞耻/钢与烟/人民是的）"""
+import json, pathlib
+
+existing = {p.stem for p in pathlib.Path('data/works').glob('*.json')}
+titles = set()
+for p in pathlib.Path('data/works').glob('*.json'):
+    j = json.loads(p.read_text(encoding='utf-8'))
+    titles.add(j['title'])
+
+def src_of(aid):
+    return json.load(open(f'data/authors/{aid}.json', encoding='utf-8'))['sources'][0]
+
+def G(caption, cards):
+    return {"type": "grid", "width": 680, "height": 340, "caption": caption, "cards": cards}
+
+works = [
+{"id":"mushenwuhou","title":"牧神午后","original_title":"L'Après-midi d'un faune","region":"法国","era":"近代","era_detail":"19世纪60年代",
+"genre":"戏剧诗（ eclogue）","genre_group":"诗歌","language":"法语","author_id":"mallarme","author_name":"斯特凡·马拉美",
+"year_display":"1865年起写（Britannica B412：L'Après-midi d'un faune——'inspired Claude Debussy to compose his celebrated Prélude a quarter of a century later'）","year_sort":1865,
+"background":["Britannica（B412）：L'Après-midi d'un faune——1865年起写——'inspired Claude Debussy to compose his celebrated Prélude a quarter of a century later'（ quarter 世纪后启德彪西名曲《牧神午后前奏曲》）。","Britannica（B412）：马拉美——'a veritable God, creating something from nothing'——'l'absente de tous bouquets'。","题材（通说待核）：牧神的独白——西西里午后的欲望与梦。"],
+"outline":["（通说待核——B412未载诗节）牧神的'独白'：芦笛与仙女。","（通说待核）'吹奏'与'睡去'的选择（通说待核）。"],
+"characters":[{"name":"牧神","identity":"独白者","note":"（B412 书名人物）"}],
+"themes":["'欲望'的独白（通说待核）。",
+ "'纯诗'的起点（B412 语系）。",
+ "德彪西前奏曲的共鸣（B412）。"],
+"influence":[{"text":"Britannica：德彪西前奏曲（B412）。","source":"B412"},{"text":"Britannica：'a veritable God, creating something from nothing'（B412）。","source":"B412"}],
+"reading":{"difficulties":["戏剧诗（eclogue）的形式。","'纯诗'语汇。"],
+ "editions":["《牧神午后》中译名（《牧神的午后》）待核。","法文原版（公有领域）。"],
+ "order":"马拉美起点；与《骰子一掷》对读。"},
+"pending":["1865年起写（B412）与刊出年份核对。","'仙女'数量细节待核（通说）。","德彪西1894年前奏曲首演待核。"],
+"sources":["B412"],"year_source":"B412","author_source":"B412","related_works":["touziyizhi","diyuzhiji","wucidelangmanqu"],
+"svg":G("《牧神午后》欲望独白图",[{"title":"牧神","text":"午后的欲望（书名）","color":"main"},{"title":"芦笛","text":"吹奏的诱惑（通说）","color":"gold"},{"title":"仙女","text":"水中的幻影（通说）","color":"family"},{"title":"德彪西","text":"前奏曲的共鸣（B412）","color":"antagonist"}])},
+{"id":"xingfu","title":"幸福","original_title":"Bliss","region":"新西兰","era":"近代","era_detail":"20世纪20年代",
+"genre":"短篇小说集","genre_group":"故事集","language":"英语","author_id":"mansfield","author_name":"凯瑟琳·曼斯菲尔德",
+"year_display":"1920年（Britannica B411：Bliss (1920)——'secured her reputation and is typical of her art'）","year_sort":1920,
+"background":["Britannica（B411）：Bliss——'secured her reputation and is typical of her art'（确立声誉、其艺术的典型）。","Britannica（B411）：曼斯菲尔德——'a master of the short story whose style had many overtones of poetry'——受契诃夫影响。","题材（通说待核）：同名篇——'幸福'的女主人与梨树（通说待核）。"],
+"outline":["（通说待核）'幸福'的女主人：梨树与背叛的发现。","（通说待核）'作为'（being）的瞬间（通说待核）。"],
+"characters":[{"name":"贝莎","identity":"女主人","note":"（通说待核，B411未载）"}],
+"themes":["'幸福'的反讽（书名语境——通说待核）。",
+ "'诗意回声'的短篇（B411：many overtones of poetry）。",
+ "契诃夫的影响（B411：Chekhov's influence）。"],
+"influence":[{"text":"Britannica：'secured her reputation'（B411）。","source":"B411"},{"text":"Britannica：'typical of her art'（B411）。","source":"B411"}],
+"reading":{"difficulties":["'瞬间'的撷取。","英国中产客厅。"],
+ "editions":["《幸福》中译本（人民文学等——通说待核）。","英文原版（公有领域状态待核）。"],
+ "order":"曼斯菲尔德成名集；与《园会》对读。"},
+"pending":["贝莎人名核对（通说）。","1920年出版细节待核。","'梨树'意象待核。"],
+"sources":["B411"],"year_source":"B411","author_source":"B411","related_works":["yuanhui","xiaoyinhewo","chunjiuji"],
+"svg":G("《幸福》反讽结构图",[{"title":"幸福","text":"反讽的题名（书名）","color":"gold"},{"title":"梨树","text":"瞬间的象征（通说）","color":"main"},{"title":"背叛","text":"客厅的发现（通说）","color":"antagonist"},{"title":"诗意","text":"'回声'的风格（B411）","color":"family"}])},
+{"id":"xuqu","title":"序曲","original_title":"Prelude","region":"新西兰","era":"近代","era_detail":"20世纪10年代末",
+"genre":"短篇系列","genre_group":"小说","language":"英语","author_id":"mansfield","author_name":"凯瑟琳·曼斯菲尔德",
+"year_display":"1918年（Britannica B411：Prelude (1918)——'a series of short stories drawing on family memories of New Zealand'）","year_sort":1918,
+"background":["Britannica（B411）：Prelude——'a series of short stories drawing on family memories of New Zealand'（取材新西兰家族记忆的短篇系列）。","Britannica（B411）：曼斯菲尔德——'shaped the short story's development as a literary form'。","题材（通说待核）：伯纳尔家族的'移居'：卡罗里与孩子。"],
+"outline":["（通说待核）家族迁往卡罗里：孩子的视点。","（通说待核）'火'的烧毁与鸽子的死（通说待核）。"],
+"characters":[{"name":"凯西亚","identity":"孩子视点","note":"（通说待核）"},{"name":"琳达","identity":"母亲","note":"（通说待核）"}],
+"themes":["家族记忆的'序曲'（书名语境——通说待核）。",
+ "孩子视点的'散点'（通说待核）。",
+ "新西兰的家（B411：family memories of New Zealand）。"],
+"influence":[{"text":"Britannica：'drawing on family memories of New Zealand'（B411）。","source":"B411"},{"text":"Britannica：'shaped the short story's development'（B411）。","source":"B411"}],
+"reading":{"difficulties":["散点视点。","新西兰地名（通说待核）。"],
+ "editions":["《序曲》中译本（《在海滩上》前篇说——待核）。","英文原版（公有领域状态待核）。"],
+ "order":"曼斯菲尔德家族篇；与《园会》对读。"},
+"pending":["凯西亚/琳达人名核对（通说）。","1918年发表（Arts & Letters说）待核。","'鸽子'细节待核。"],
+"sources":["B411"],"year_source":"B411","author_source":"B411","related_works":["yuanhui","xingfu","haidenvren"],
+"svg":G("《序曲》家族记忆图",[{"title":"序曲","text":"家族的迁移（书名）","color":"gold"},{"title":"孩子","text":"散点的视点（通说）","color":"main"},{"title":"新西兰","text":"记忆的家（B411）","color":"family"},{"title":"火","text":"毁灭的一天（通说）","color":"antagonist"}])},
+{"id":"ganshanglvxing","title":"感伤旅行","original_title":"A Sentimental Journey Through France and Italy","region":"英国","era":"近代","era_detail":"18世纪60年代末",
+"genre":"游记小说","genre_group":"小说","language":"英语","author_id":"sterne","author_name":"劳伦斯·斯特恩",
+"year_display":"1768年（Britannica B398：A Sentimental Journey (1768)——以'Mr. Yorick'署名——'Defies travel-book conventions'）","year_sort":1768,
+"background":["Britannica（B398）：'Defies travel-book conventions; focuses on meaningful human connection'（打破游记惯例、聚焦有意义的人际连结）——以'Mr. Yorick'署名——意大利部分未完成。","Britannica（B398）：斯特恩——《项狄传》作者——'forerunner of psychological and stream-of-consciousness fiction'（交叉）。","题材（通说待核）：约里克的法国-意大利'感伤'旅行。"],
+"outline":["（通说待核）约里克的'感伤'：小手势的记录。","（通说待核）意大利部分未完成（B398）。"],
+"characters":[{"name":"约里克利克（Yorick）","identity":"旅行者/牧师","note":"（B398：Mr. Yorick）"}],
+"themes":["'感伤旅行'的发明（书名语境——通说待核）。",
+ "'有意义的人际连结'（B398：meaningful human connection）。",
+ "未完成的 Italy（B398）。"],
+"influence":[{"text":"Britannica：'Defies travel-book conventions'（B398）。","source":"B398"},{"text":"Britannica：'meaningful human connection'（B398）。","source":"B398"}],
+"reading":{"difficulties":["'感伤主义'（sentimentalism）的起点（通说待核）。","法语插曲。"],
+ "editions":["《感伤旅行》中译本（《感伤的旅行》）待核。","英文原版（公有领域）。"],
+ "order":"斯特恩收官之作；与《项狄传》对读。"},
+"pending":["1768年初刊细节待核（B398：early 1768）。","'Yorick'与《哈姆雷特》的互文待核。","'未完成'细节核对（B398已载）。"],
+"sources":["B398"],"year_source":"B398","author_source":"B398","related_works":["xiangdizhuan","ganshanglvxing" if False else "leiyu","sangeshibing"],
+"svg":G("《感伤旅行》手势结构图",[{"title":"感伤","text":"手势的记录（书名）","color":"gold"},{"title":"约里克","text":"牧师的旅行（B398）","color":"main"},{"title":"法国-意大利","text":"未完成的终点（B398）","color":"family"},{"title":"连结","text":"'有意义的人际'（B398）","color":"antagonist"}])},
+{"id":"xifengsong","title":"西风颂","original_title":"Ode to the West Wind","region":"英国","era":"近代","era_detail":"19世纪10年代末",
+"genre":"颂歌","genre_group":"诗歌","language":"英语","author_id":"shelley","author_name":"珀西·比希·雪莱",
+"year_display":"1819年（Britannica B396：Ode to the West Wind (1819)——'Ashes and sparks' from 'an unextinguished hearth'）","year_sort":1819,
+"background":["Britannica（B396）：Ode to the West Wind——志在使其词语成为'an unextinguished hearth'的'Ashes and sparks'（灰烬与火星）。","Britannica（B396）：雪莱——1822年海难溺亡，29岁（交叉）。","题材（通说待核）：西风的五节'吹'——'如果冬天来了'（不采为引文）。"],
+"outline":["（通说待核）五节颂：风对叶/云/海的吹动与'我'的祈祷。","（通说待核）'预言的喇叭'（通说待核）。"],
+"characters":[{"name":"西风","identity":"受颂的力","note":"（B396 书名意象）"}],
+"themes":["'灰烬与火星'（B396：Ashes and sparks）。",
+ "'未熄的炉膛'（B396：an unextinguished hearth）。",
+ "革命预言的抒情化（通说待核）。"],
+"influence":[{"text":"Britannica：'Ashes and sparks'（B396）。","source":"B396"},{"text":"Britannica：'an unextinguished hearth'（B396）。","source":"B396"}],
+"reading":{"difficulties":["五节颂歌的'意大利体'（通说待核）。","'风'的拟人层次。"],
+ "editions":["《西风颂》中译本（人民文学等——通说待核）。","英文原版（公有领域）。"],
+ "order":"雪莱抒情首选；与《解放了的普罗米修斯》对读。"},
+"pending":["五节结构核对（通说）。","1819年写作细节待核。","'如果冬天来了'——不采为引文（B396未载）。"],
+"sources":["B396"],"year_source":"B396","author_source":"B396","related_works":["jiefangpu","adonisi","songge1819"],
+"svg":G("《西风颂》预言结构图",[{"title":"西风","text":"毁灭与保存（通说）","color":"gold"},{"title":"灰烬与火星","text":"'未熄的炉膛'（B396）","color":"main"},{"title":"预言","text":"喇叭的唤醒（通说）","color":"family"},{"title":"冬","text":"'春'的预许（通说）","color":"antagonist"}])},
+{"id":"zhuanzhedians","title":"转折点","original_title":"Strofí","region":"希腊","era":"近代","era_detail":"20世纪30年代初",
+"genre":"诗集","genre_group":"诗歌","language":"希腊语","author_id":"seferis","author_name":"乔治·塞菲里斯",
+"year_display":"1931年（Britannica B356：Strofí (1931; Turning Point)——'the poet of the future'之誉）","year_sort":1931,
+"background":["Britannica（B356）：Strofí——'the poet of the future'之誉——首部诗集。","Britannica（B356）：塞菲里斯——1963诺奖；'the most distinguished Greek poet of the generation of the 30s'。","题材（通说待核）：'转折'的诗学——从帕尔纳斯到现代。"],
+"outline":["（通说待核）首部诗集的'转折'宣言。","（通说待核）神话与个人史的起笔（B356：Mithistórima 前奏）。"],
+"characters":[{"name":"抒情'我'","identity":"年轻诗人","note":"（B356 语境）"}],
+"themes":["'转折点'的诗学（书名语境——通说待核）。",
+ "'30一代'的起点（B356）。",
+ "'诗人如未来'（B356：the poet of the future）。"],
+"influence":[{"text":"Britannica：'the poet of the future'（B356）。","source":"B356"},{"text":"Britannica：1963诺奖（B356 交叉）。","source":"B356"}],
+"reading":{"difficulties":["'30一代'的语境。","'转折'的诗学术语。"],
+ "editions":["《转折点》中译名（《转折》）待核。","希腊文原版。"],
+ "order":"塞菲里斯起点；后接《神话与历史》。"},
+"pending":["1931年出版细节待核。","'the poet of the future'评价出处核对（B356已载）。","篇目核对（B356未载）。"],
+"sources":["B356"],"year_source":"B356","author_source":"B356","related_works":["shenhualishi","yuanhui","mianbingyujiu"],
+"svg":G("《转折点》诗学宣言图",[{"title":"转折点","text":"诗学的宣言（书名）","color":"gold"},{"title":"'未来诗人'","text":"B356 之誉","color":"main"},{"title":"'30一代","text":"群体的起点（B356）","color":"family"},{"title":"神话","text":"后来的编织（B356交叉）","color":"antagonist"}])},
+{"id":"leishuizhongdechengshi","title":"泪水中的城市","original_title":"Město v slzách","region":"捷克","era":"近代","era_detail":"20世纪20年代",
+"genre":"诗集","genre_group":"诗歌","language":"捷克语","author_id":"seifert","author_name":"雅罗斯拉夫·塞弗尔特",
+"year_display":"1920年（Britannica B386：Město v slzách (1920)——首部诗集）","year_sort":1920,
+"background":["Britannica（B386）：Město v slzách——首部诗集（1920）。","Britannica（B386）：塞弗尔特——1984诺奖——'the first Czech to win the Nobel Prize'。","题材（通说待核）：无产阶级期的'泪之城'——布拉格的工人与少女。"],
+"outline":["（通说待核）'泪水中的城市'：布拉格的抒情。","（通说待核）'无产阶级诗'的起点（B386：proletarian poetry）。"],
+"characters":[{"name":"抒情'我'","identity":"青年诗人","note":"（B386 语境）"}],
+"themes":["'泪水中的城市'（书名语境——通说待核）。",
+ "'无产阶级诗'的起点（B386）。",
+ "布拉格的日常（通说待核）。"],
+"influence":[{"text":"Britannica：首部诗集（B386）。","source":"B386"},{"text":"Britannica：1984诺奖——'first Czech'（B386 交叉）。","source":"B386"}],
+"reading":{"difficulties":["捷克语（读译本）。","'无产阶级诗'语境（通说待核）。"],
+ "editions":["《泪水中的城市》中译名（《泪城》）待核。","捷克文原版（公有领域状态待核）。"],
+ "order":"塞弗尔特首集；与《披光》对读。"},
+"pending":["1920年出版细节待核。","篇目核对（B386未载）。","'无产阶级诗'归属核对（B386口径）。"],
+"sources":["B386"],"year_source":"B386","author_source":"B386","related_works":["pishangguang","nianzhu","huanghun"],
+"svg":G("《泪水中的城市》起点结构图",[{"title":"泪城","text":"首集的布拉格（书名）","color":"gold"},{"title":"工人","text":"无产阶级诗（B386）","color":"main"},{"title":"少女","text":"抒情的对象（通说）","color":"family"},{"title":"1984","text":"诺奖的回望（B386交叉）","color":"antagonist"}])},
+{"id":"yemuxiadadejun","title":"夜幕下的大军","original_title":"The Armies of the Night","region":"美国","era":"现当代","era_detail":"20世纪60年代末",
+"genre":"非虚构小说","genre_group":"小说","language":"英语","author_id":"mailer","author_name":"诺曼·梅勒",
+"year_display":"1968年（Britannica B409：The Armies of the Night (1968)——普利策+全国图书奖）","year_sort":1968,
+"background":["Britannica（B409）：The Armies of the Night——普利策奖+全国图书奖（1968）。","Britannica（B409）：'New Journalism'——'combines the imaginative subjectivity of literature with the more objective qualities of journalism'。","题材（通说待核）：1967年10月五角大楼反战游行——'作为小说的历史/作为历史的小说'（副题说——通说待核）。"],
+"outline":["（通说待核）五角大楼游行：梅勒的'第三人称自传'。","（通说待核）被捕之夜与'大军'的比喻。"],
+"characters":[{"name":"梅勒（'我'）","identity":"游行参与者/叙述者","note":"（B409 语境）"}],
+"themes":["'新新闻主义'的实践（B409：New Journalism）。",
+ "反战运动的'大军'（通说待核）。",
+ "'作为小说的历史'（副题说——通说待核）。"],
+"influence":[{"text":"Britannica：普利策+全国图书奖（B409）。","source":"B409"},{"text":"Britannica：'New Journalism'（B409 作者级）。","source":"B409"}],
+"reading":{"difficulties":["'新新闻'的第一人称。","1967-68年美国反战运动。"],
+ "editions":["《夜幕下的大军》中译本（人民文学等——通说待核）。","英文原版。"],
+ "order":"梅勒非虚构首选；与《刽子手之歌》对读。"},
+"pending":["副题（'History as a Novel / The Novel as History'说——通说）核对。","1968年出版细节待核。","'五角大楼'细节待核。"],
+"sources":["B409"],"year_source":"B409","author_source":"B409","related_works":["luzhezhezhe","guizishouzhige","sangeshibing"],
+"svg":G("《夜幕下的大军》游行结构图",[{"title":"大军","text":"五角大楼的反战（通说）","color":"main"},{"title":"新新闻","text":"文学×新闻（B409）","color":"gold"},{"title":"被捕","text":"第三人称的自传（通说）","color":"antagonist"},{"title":"1968","text":"双奖之年（B409）","color":"family"}])},
+{"id":"satanshipian","title":"撒旦诗篇","original_title":"The Satanic Verses","region":"英国","era":"现当代","era_detail":"20世纪80年代末",
+"genre":"长篇小说","genre_group":"小说","language":"英语","author_id":"rushdie","author_name":"萨尔曼·鲁西迪",
+"year_display":"1988年（Britannica B378：The Satanic Verses (1988)——1989年霍梅尼'issued a fatwa'）","year_sort":1988,
+"background":["Britannica（B378）：The Satanic Verses——1988年出版——印度1988-10-05禁运——1989年霍梅尼'issued a fatwa (legal opinion) against Rushdie'并悬赏——隐居约十年——1998年伊朗不再执行（B378）。","Britannica（B378）：日译者1991被杀、意译者被刺、挪威出版商被枪击（B378）。","题材（通说待核）：两名幸存者坠落伦敦——吉布拉勒与马洪德的'魔改'。"],
+"outline":["（通说待核）坠落英国的两位'幸存者'：天使/恶魔的变身。","（通说待核）'撒旦诗篇'的嵌套传说（通说待核）。"],
+"characters":[{"name":"吉布拉勒","identity":"影星/天使","note":"（通说待核，B378未载）"},{"name":"马洪德","identity":"移民/恶魔","note":"（通说待核）"}],
+"themes":["'信仰与亵渎'的争辩（书名语境——通说待核）。",
+ "移民的身份变形（通说待核）。",
+ "'法特瓦'的文学代价（B378：fatwa）。"],
+"influence":[{"text":"Britannica：'issued a fatwa'（B378）。","source":"B378"},{"text":"Britannica：译者与出版商的遇害（B378）。","source":"B378"}],
+"reading":{"difficulties":["'撒旦诗篇'传说的宗教底本。","'魔改'的多层叙事。"],
+ "editions":["《撒旦诗篇》中译本（人民文学等——通说待核）。","英文原版。"],
+ "order":"鲁西迪最具争议之作；与《午夜之子》对读。"},
+"pending":["吉布拉勒/马洪德人名核对（通说）。","1988年出版（Viking说）待核。","'法特瓦'细节核对（B378口径）。"],
+"sources":["B378"],"year_source":"B378","author_source":"B378","related_works":["wuzhizidezi","niuyuesanbuqu","aiyuheandegushi"],
+"svg":G("《撒旦诗篇》争辩结构图",[{"title":"撒旦诗篇","text":"嵌套的传说（通说）","color":"gold"},{"title":"变身","text":"天使与恶魔（通说）","color":"main"},{"title":"法特瓦","text":"文学的代价（B378）","color":"antagonist"},{"title":"移民","text":"伦敦的变形（通说）","color":"family"}])},
+{"id":"xiuchi","title":"羞耻","original_title":"Shame","region":"英国","era":"现当代","era_detail":"20世纪80年代初",
+"genre":"长篇小说","genre_group":"小说","language":"英语","author_id":"rushdie","author_name":"萨尔曼·鲁西迪",
+"year_display":"1983年（Britannica B378：Shame (1983)）","year_sort":1983,
+"background":["Britannica（B378）：Shame (1983)——作品列表（与《午夜之子》《撒旦诗篇》并列）。","Britannica（B378）：鲁西迪——'a fable about modern India'（午夜之子——交叉）。","题材（通说待核）：'羞耻'（shame/sharam）——巴基斯坦的虚构。"],
+"outline":["（通说待核）'羞耻'之国：两个女儿与拉沙迪的第三者叙事。","（通说待核）'不只巴基斯坦'的声明（通说待核）。"],
+"characters":[{"name":"苏菲亚·索恩","identity":"'羞耻'之女","note":"（通说待核）"},{"name":"拉沙迪","identity":"叙述者","note":"（通说待核）"}],
+"themes":["'羞耻'与'羞辱'的双关（通说待核）。",
+ "巴基斯坦的虚构（书名语境——通说待核）。",
+ "'第三者'的叙事（通说待核）。"],
+"influence":[{"text":"Britannica：Shame (1983)（B378）。","source":"B378"},{"text":"Britannica：《午夜之子》布克奖（B378 交叉）。","source":"B378"}],
+"reading":{"difficulties":["'虚构国家'的影射。","'羞耻/羞辱'的双关。"],
+ "editions":["《羞耻》中译本（人民文学等——通说待核）。","英文原版。"],
+ "order":"鲁西迪第二作；与《午夜之子》对读。"},
+"pending":["苏菲亚名核对（通说）。","1983年出版细节待核。","'shame/sharam'双关细节待核。"],
+"sources":["B378"],"year_source":"B378","author_source":"B378","related_works":["wuzhizidezi","satanshipian","huangliang"],
+"svg":G("《羞耻》双关结构图",[{"title":"羞耻","text":"'sharam'的双关（书名）","color":"gold"},{"title":"女儿","text":"活着的秘密（通说）","color":"main"},{"title":"叙述者","text":"第三者的插话（通说）","color":"antagonist"},{"title":"虚构国","text":"'不只巴基斯坦'（通说）","color":"family"}])},
+{"id":"gangyuyan","title":"钢与烟","original_title":"Smoke and Steel","region":"美国","era":"近代","era_detail":"20世纪20年代",
+"genre":"诗集","genre_group":"诗歌","language":"英语","author_id":"sandburg","author_name":"卡尔·桑德堡",
+"year_display":"1920年（Britannica B346：Smoke and Steel (1920)——'Pittsburgh, Youngstown, Gary, they make their steel with men'）","year_sort":1920,
+"background":["Britannica（B346）：Smoke and Steel——引文'Pittsburgh, Youngstown, Gary, they make their steel with men'（匹兹堡、扬斯敦、加里——他们用'人'炼钢）。","Britannica（B346）：桑德堡——'Chicago'五重头衔（交叉）。","题材（通说待核）：钢铁与'人'的工业史诗。"],
+"outline":["（通说待核）钢城的'以人炼钢'。","（通说待核）'烟'与'钢'的城市编年。"],
+"characters":[{"name":"工人群像","identity":"炼钢者","note":"（B346 引文语境）"}],
+"themes":["'以人炼钢'（B346：they make their steel with men）。",
+ "工业城市的史诗（B346 语境）。",
+ "'人民'的延续（B346：The People, Yes 交叉）。"],
+"influence":[{"text":"Britannica：'they make their steel with men'（B346）。","source":"B346"},{"text":"Britannica：'Chicago'五重头衔（B346 交叉）。","source":"B346"}],
+"reading":{"difficulties":["自由体的工业节奏。","钢铁工业史。"],
+ "editions":["《钢与烟》中译名（《烟与钢》）待核。","英文原版（公有领域状态待核）。"],
+ "order":"桑德堡工业篇；与《芝加哥诗集》对读。"},
+"pending":["1920年出版细节待核。","篇目核对（B346未载）。","'以人炼钢'引文完整核对（B346已载节选）。"],
+"sources":["B346"],"year_source":"B346","author_source":"B346","related_works":["zhijiage","gangyuyan" if False else "leiyu","tuyuzhizideneizi"],
+"svg":G("《钢与烟》工业史诗图",[{"title":"钢与烟","text":"城市的火（书名）","color":"gold"},{"title":"匹兹堡","text":"'以人炼钢'（B346）","color":"main"},{"title":"人民","text":"史诗的底色（B346交叉）","color":"family"},{"title":"机器","text":"工业的巨兽（通说）","color":"antagonist"}])},
+{"id":"renminda","title":"人民，是的","original_title":"The People, Yes","region":"美国","era":"近代","era_detail":"20世纪30年代",
+"genre":"长诗","genre_group":"诗歌","language":"英语","author_id":"sandburg","author_name":"卡尔·桑德堡",
+"year_display":"1936年（Britannica B346：The People, Yes (1936)——'a poetic testament to the power of the people to go forward'）","year_sort":1936,
+"background":["Britannica（B346）：The People, Yes——'a poetic testament to the power of the people to go forward'（人民向前之力量的诗性见证——大萧条中）。","Britannica（B346）：桑德堡——林肯传记作者——'Chicago'（交叉）。","题材（通说待核）：'人民'的口传与谚语集——大萧条的编年。"],
+"outline":["（通说待核）'人民'的谚语与故事集（通说待核）。","（通说待核）大萧条的'向前'见证（B346）。"],
+"characters":[{"name":"'人民'","identity":"集体主角","note":"（B346：The People, Yes）"}],
+"themes":["'人民向前之力量的诗性见证'（B346）。",
+ "大萧条的编年（B346 语境）。",
+ "谚语与口传（通说待核）。"],
+"influence":[{"text":"Britannica：'a poetic testament to the power of the people to go forward'（B346）。","source":"B346"},{"text":"Britannica：普利策历史奖（B346 交叉——Lincoln）。","source":"B346"}],
+"reading":{"difficulties":["'人民'的复调。","大萧条口传史。"],
+ "editions":["《人民，是的》中译名（《人民，是的》）待核。","英文原版。"],
+ "order":"桑德堡大萧条篇；与《钢与烟》对读。"},
+"pending":["107节结构核对（通说）。","1936年出版细节待核。","'谚语'来源（民间采集说）待核。"],
+"sources":["B346"],"year_source":"B346","author_source":"B346","related_works":["zhijiage","gangyuyan","yexingdehuhuan"],
+"svg":G("《人民，是的》见证结构图",[{"title":"人民","text":"向前的力量（B346）","color":"main"},{"title":"大萧条","text":"1936年的见证（B346）","color":"gold"},{"title":"谚语","text":"口传的集（通说）","color":"family"},{"title":"林肯","text":"传记作者的回望（B346交叉）","color":"antagonist"}])},
+]
+created = []
+for w in works:
+    if w['id'] in existing or w['title'] in titles:
+        print('SKIP (dup):', w['id'], w['title'])
+        continue
+    pathlib.Path(f"data/works/{w['id']}.json").write_text(json.dumps(w, ensure_ascii=False, indent=2), encoding='utf-8')
+    created.append(w['id'])
+    print('work', w['id'])
+
+def link(aid, wid, kw=None):
+    p = pathlib.Path(f'data/authors/{aid}.json')
+    j = json.loads(p.read_text(encoding='utf-8'))
+    if not any(m.get('work_id') == wid for m in j['major_works']):
+        done = False
+        if kw:
+            for i, m in enumerate(j['major_works']):
+                if m.get('title') and kw in m['title']:
+                    j['major_works'][i] = {"work_id": wid, "note": m['note']}
+                    done = True; break
+        if not done:
+            j['major_works'].append({"work_id": wid, "note": "（零成本批84）"})
+    p.write_text(json.dumps(j, ensure_ascii=False, indent=2), encoding='utf-8')
+    print('linked', aid, '->', wid)
+
+for wid, aid, kw in [('mushenwuhou','mallarme','牧神午后'),('xingfu','mansfield','幸福'),('xuqu','mansfield','序曲'),('ganshanglvxing','sterne','感伤旅行'),('xifengsong','shelley','西风颂'),('zhuanzhedians','seferis','转折点'),('leishuizhongdechengshi','seifert','泪水中的城市'),('yemuxiadadejun','mailer','夜幕下的大军'),('satanshipian','rushdie','撒旦诗篇'),('xiuchi','rushdie','羞耻'),('gangyuyan','sandburg','钢与烟'),('renminda','sandburg','人民，是的')]:
+    if wid in created:
+        link(aid, wid, kw)
+print('BATCH84 DONE')

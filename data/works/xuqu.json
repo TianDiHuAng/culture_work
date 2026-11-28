@@ -1,0 +1,105 @@
+{
+  "id": "xuqu",
+  "title": "序曲",
+  "original_title": "Prelude",
+  "region": "新西兰",
+  "era": "近代",
+  "era_detail": "20世纪10年代末",
+  "genre": "短篇系列",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "mansfield",
+  "author_name": "凯瑟琳·曼斯菲尔德",
+  "year_display": "1918年（Britannica B411：Prelude (1918)——'a series of short stories drawing on family memories of New Zealand'）",
+  "year_sort": 1918,
+  "background": [
+    "Britannica（B411）：Prelude——'a series of short stories drawing on family memories of New Zealand'（取材新西兰家族记忆的短篇系列）。",
+    "Britannica（B411）：曼斯菲尔德——'shaped the short story's development as a literary form'。",
+    "题材（通说待核）：伯纳尔家族的'移居'：卡罗里与孩子。"
+  ],
+  "outline": [
+    "（通说待核）家族迁往卡罗里：孩子的视点。",
+    "（通说待核）'火'的烧毁与鸽子的死（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "凯西亚",
+      "identity": "孩子视点",
+      "note": "（通说待核）"
+    },
+    {
+      "name": "琳达",
+      "identity": "母亲",
+      "note": "（通说待核）"
+    }
+  ],
+  "themes": [
+    "家族记忆的'序曲'（书名语境——通说待核）。",
+    "孩子视点的'散点'（通说待核）。",
+    "新西兰的家（B411：family memories of New Zealand）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：'drawing on family memories of New Zealand'（B411）。",
+      "source": "B411"
+    },
+    {
+      "text": "Britannica：'shaped the short story's development'（B411）。",
+      "source": "B411"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "散点视点。",
+      "新西兰地名（通说待核）。"
+    ],
+    "editions": [
+      "《序曲》中译本（《在海滩上》前篇说——待核）。",
+      "英文原版（公有领域状态待核）。"
+    ],
+    "order": "曼斯菲尔德家族篇；与《园会》对读。"
+  },
+  "pending": [
+    "凯西亚/琳达人名核对（通说）。",
+    "1918年发表（Arts & Letters说）待核。",
+    "'鸽子'细节待核。"
+  ],
+  "sources": [
+    "B411"
+  ],
+  "year_source": "B411",
+  "author_source": "B411",
+  "related_works": [
+    "yuanhui",
+    "xingfu",
+    "haidenvren"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《序曲》家族记忆图",
+    "cards": [
+      {
+        "title": "序曲",
+        "text": "家族的迁移（书名）",
+        "color": "gold"
+      },
+      {
+        "title": "孩子",
+        "text": "散点的视点（通说）",
+        "color": "main"
+      },
+      {
+        "title": "新西兰",
+        "text": "记忆的家（B411）",
+        "color": "family"
+      },
+      {
+        "title": "火",
+        "text": "毁灭的一天（通说）",
+        "color": "antagonist"
+      }
+    ]
+  }
+}

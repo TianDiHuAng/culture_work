@@ -1,0 +1,100 @@
+{
+  "id": "leishuizhongdechengshi",
+  "title": "泪水中的城市",
+  "original_title": "Město v slzách",
+  "region": "捷克",
+  "era": "近代",
+  "era_detail": "20世纪20年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "捷克语",
+  "author_id": "seifert",
+  "author_name": "雅罗斯拉夫·塞弗尔特",
+  "year_display": "1920年（Britannica B386：Město v slzách (1920)——首部诗集）",
+  "year_sort": 1920,
+  "background": [
+    "Britannica（B386）：Město v slzách——首部诗集（1920）。",
+    "Britannica（B386）：塞弗尔特——1984诺奖——'the first Czech to win the Nobel Prize'。",
+    "题材（通说待核）：无产阶级期的'泪之城'——布拉格的工人与少女。"
+  ],
+  "outline": [
+    "（通说待核）'泪水中的城市'：布拉格的抒情。",
+    "（通说待核）'无产阶级诗'的起点（B386：proletarian poetry）。"
+  ],
+  "characters": [
+    {
+      "name": "抒情'我'",
+      "identity": "青年诗人",
+      "note": "（B386 语境）"
+    }
+  ],
+  "themes": [
+    "'泪水中的城市'（书名语境——通说待核）。",
+    "'无产阶级诗'的起点（B386）。",
+    "布拉格的日常（通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：首部诗集（B386）。",
+      "source": "B386"
+    },
+    {
+      "text": "Britannica：1984诺奖——'first Czech'（B386 交叉）。",
+      "source": "B386"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "捷克语（读译本）。",
+      "'无产阶级诗'语境（通说待核）。"
+    ],
+    "editions": [
+      "《泪水中的城市》中译名（《泪城》）待核。",
+      "捷克文原版（公有领域状态待核）。"
+    ],
+    "order": "塞弗尔特首集；与《披光》对读。"
+  },
+  "pending": [
+    "1920年出版细节待核。",
+    "篇目核对（B386未载）。",
+    "'无产阶级诗'归属核对（B386口径）。"
+  ],
+  "sources": [
+    "B386"
+  ],
+  "year_source": "B386",
+  "author_source": "B386",
+  "related_works": [
+    "pishangguang",
+    "nianzhu",
+    "huanghun"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《泪水中的城市》起点结构图",
+    "cards": [
+      {
+        "title": "泪城",
+        "text": "首集的布拉格（书名）",
+        "color": "gold"
+      },
+      {
+        "title": "工人",
+        "text": "无产阶级诗（B386）",
+        "color": "main"
+      },
+      {
+        "title": "少女",
+        "text": "抒情的对象（通说）",
+        "color": "family"
+      },
+      {
+        "title": "1984",
+        "text": "诺奖的回望（B386交叉）",
+        "color": "antagonist"
+      }
+    ]
+  }
+}

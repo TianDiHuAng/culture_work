@@ -1,0 +1,100 @@
+{
+  "id": "yemuxiadadejun",
+  "title": "夜幕下的大军",
+  "original_title": "The Armies of the Night",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代末",
+  "genre": "非虚构小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "mailer",
+  "author_name": "诺曼·梅勒",
+  "year_display": "1968年（Britannica B409：The Armies of the Night (1968)——普利策+全国图书奖）",
+  "year_sort": 1968,
+  "background": [
+    "Britannica（B409）：The Armies of the Night——普利策奖+全国图书奖（1968）。",
+    "Britannica（B409）：'New Journalism'——'combines the imaginative subjectivity of literature with the more objective qualities of journalism'。",
+    "题材（通说待核）：1967年10月五角大楼反战游行——'作为小说的历史/作为历史的小说'（副题说——通说待核）。"
+  ],
+  "outline": [
+    "（通说待核）五角大楼游行：梅勒的'第三人称自传'。",
+    "（通说待核）被捕之夜与'大军'的比喻。"
+  ],
+  "characters": [
+    {
+      "name": "梅勒（'我'）",
+      "identity": "游行参与者/叙述者",
+      "note": "（B409 语境）"
+    }
+  ],
+  "themes": [
+    "'新新闻主义'的实践（B409：New Journalism）。",
+    "反战运动的'大军'（通说待核）。",
+    "'作为小说的历史'（副题说——通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：普利策+全国图书奖（B409）。",
+      "source": "B409"
+    },
+    {
+      "text": "Britannica：'New Journalism'（B409 作者级）。",
+      "source": "B409"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "'新新闻'的第一人称。",
+      "1967-68年美国反战运动。"
+    ],
+    "editions": [
+      "《夜幕下的大军》中译本（人民文学等——通说待核）。",
+      "英文原版。"
+    ],
+    "order": "梅勒非虚构首选；与《刽子手之歌》对读。"
+  },
+  "pending": [
+    "副题（'History as a Novel / The Novel as History'说——通说）核对。",
+    "1968年出版细节待核。",
+    "'五角大楼'细节待核。"
+  ],
+  "sources": [
+    "B409"
+  ],
+  "year_source": "B409",
+  "author_source": "B409",
+  "related_works": [
+    "luzhezhezhe",
+    "guizishouzhige",
+    "sangeshibing"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《夜幕下的大军》游行结构图",
+    "cards": [
+      {
+        "title": "大军",
+        "text": "五角大楼的反战（通说）",
+        "color": "main"
+      },
+      {
+        "title": "新新闻",
+        "text": "文学×新闻（B409）",
+        "color": "gold"
+      },
+      {
+        "title": "被捕",
+        "text": "第三人称的自传（通说）",
+        "color": "antagonist"
+      },
+      {
+        "title": "1968",
+        "text": "双奖之年（B409）",
+        "color": "family"
+      }
+    ]
+  }
+}

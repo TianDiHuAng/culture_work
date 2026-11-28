@@ -1,0 +1,100 @@
+{
+  "id": "xifengsong",
+  "title": "西风颂",
+  "original_title": "Ode to the West Wind",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪10年代末",
+  "genre": "颂歌",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "shelley",
+  "author_name": "珀西·比希·雪莱",
+  "year_display": "1819年（Britannica B396：Ode to the West Wind (1819)——'Ashes and sparks' from 'an unextinguished hearth'）",
+  "year_sort": 1819,
+  "background": [
+    "Britannica（B396）：Ode to the West Wind——志在使其词语成为'an unextinguished hearth'的'Ashes and sparks'（灰烬与火星）。",
+    "Britannica（B396）：雪莱——1822年海难溺亡，29岁（交叉）。",
+    "题材（通说待核）：西风的五节'吹'——'如果冬天来了'（不采为引文）。"
+  ],
+  "outline": [
+    "（通说待核）五节颂：风对叶/云/海的吹动与'我'的祈祷。",
+    "（通说待核）'预言的喇叭'（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "西风",
+      "identity": "受颂的力",
+      "note": "（B396 书名意象）"
+    }
+  ],
+  "themes": [
+    "'灰烬与火星'（B396：Ashes and sparks）。",
+    "'未熄的炉膛'（B396：an unextinguished hearth）。",
+    "革命预言的抒情化（通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：'Ashes and sparks'（B396）。",
+      "source": "B396"
+    },
+    {
+      "text": "Britannica：'an unextinguished hearth'（B396）。",
+      "source": "B396"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "五节颂歌的'意大利体'（通说待核）。",
+      "'风'的拟人层次。"
+    ],
+    "editions": [
+      "《西风颂》中译本（人民文学等——通说待核）。",
+      "英文原版（公有领域）。"
+    ],
+    "order": "雪莱抒情首选；与《解放了的普罗米修斯》对读。"
+  },
+  "pending": [
+    "五节结构核对（通说）。",
+    "1819年写作细节待核。",
+    "'如果冬天来了'——不采为引文（B396未载）。"
+  ],
+  "sources": [
+    "B396"
+  ],
+  "year_source": "B396",
+  "author_source": "B396",
+  "related_works": [
+    "jiefangpu",
+    "adonisi",
+    "songge1819"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《西风颂》预言结构图",
+    "cards": [
+      {
+        "title": "西风",
+        "text": "毁灭与保存（通说）",
+        "color": "gold"
+      },
+      {
+        "title": "灰烬与火星",
+        "text": "'未熄的炉膛'（B396）",
+        "color": "main"
+      },
+      {
+        "title": "预言",
+        "text": "喇叭的唤醒（通说）",
+        "color": "family"
+      },
+      {
+        "title": "冬",
+        "text": "'春'的预许（通说）",
+        "color": "antagonist"
+      }
+    ]
+  }
+}

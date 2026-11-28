@@ -1,0 +1,100 @@
+{
+  "id": "gangyuyan",
+  "title": "钢与烟",
+  "original_title": "Smoke and Steel",
+  "region": "美国",
+  "era": "近代",
+  "era_detail": "20世纪20年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "sandburg",
+  "author_name": "卡尔·桑德堡",
+  "year_display": "1920年（Britannica B346：Smoke and Steel (1920)——'Pittsburgh, Youngstown, Gary, they make their steel with men'）",
+  "year_sort": 1920,
+  "background": [
+    "Britannica（B346）：Smoke and Steel——引文'Pittsburgh, Youngstown, Gary, they make their steel with men'（匹兹堡、扬斯敦、加里——他们用'人'炼钢）。",
+    "Britannica（B346）：桑德堡——'Chicago'五重头衔（交叉）。",
+    "题材（通说待核）：钢铁与'人'的工业史诗。"
+  ],
+  "outline": [
+    "（通说待核）钢城的'以人炼钢'。",
+    "（通说待核）'烟'与'钢'的城市编年。"
+  ],
+  "characters": [
+    {
+      "name": "工人群像",
+      "identity": "炼钢者",
+      "note": "（B346 引文语境）"
+    }
+  ],
+  "themes": [
+    "'以人炼钢'（B346：they make their steel with men）。",
+    "工业城市的史诗（B346 语境）。",
+    "'人民'的延续（B346：The People, Yes 交叉）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：'they make their steel with men'（B346）。",
+      "source": "B346"
+    },
+    {
+      "text": "Britannica：'Chicago'五重头衔（B346 交叉）。",
+      "source": "B346"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "自由体的工业节奏。",
+      "钢铁工业史。"
+    ],
+    "editions": [
+      "《钢与烟》中译名（《烟与钢》）待核。",
+      "英文原版（公有领域状态待核）。"
+    ],
+    "order": "桑德堡工业篇；与《芝加哥诗集》对读。"
+  },
+  "pending": [
+    "1920年出版细节待核。",
+    "篇目核对（B346未载）。",
+    "'以人炼钢'引文完整核对（B346已载节选）。"
+  ],
+  "sources": [
+    "B346"
+  ],
+  "year_source": "B346",
+  "author_source": "B346",
+  "related_works": [
+    "zhijiage",
+    "leiyu",
+    "tuyuzhizideneizi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《钢与烟》工业史诗图",
+    "cards": [
+      {
+        "title": "钢与烟",
+        "text": "城市的火（书名）",
+        "color": "gold"
+      },
+      {
+        "title": "匹兹堡",
+        "text": "'以人炼钢'（B346）",
+        "color": "main"
+      },
+      {
+        "title": "人民",
+        "text": "史诗的底色（B346交叉）",
+        "color": "family"
+      },
+      {
+        "title": "机器",
+        "text": "工业的巨兽（通说）",
+        "color": "antagonist"
+      }
+    ]
+  }
+}

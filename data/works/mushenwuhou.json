@@ -1,0 +1,100 @@
+{
+  "id": "mushenwuhou",
+  "title": "牧神午后",
+  "original_title": "L'Après-midi d'un faune",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪60年代",
+  "genre": "戏剧诗（ eclogue）",
+  "genre_group": "诗歌",
+  "language": "法语",
+  "author_id": "mallarme",
+  "author_name": "斯特凡·马拉美",
+  "year_display": "1865年起写（Britannica B412：L'Après-midi d'un faune——'inspired Claude Debussy to compose his celebrated Prélude a quarter of a century later'）",
+  "year_sort": 1865,
+  "background": [
+    "Britannica（B412）：L'Après-midi d'un faune——1865年起写——'inspired Claude Debussy to compose his celebrated Prélude a quarter of a century later'（ quarter 世纪后启德彪西名曲《牧神午后前奏曲》）。",
+    "Britannica（B412）：马拉美——'a veritable God, creating something from nothing'——'l'absente de tous bouquets'。",
+    "题材（通说待核）：牧神的独白——西西里午后的欲望与梦。"
+  ],
+  "outline": [
+    "（通说待核——B412未载诗节）牧神的'独白'：芦笛与仙女。",
+    "（通说待核）'吹奏'与'睡去'的选择（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "牧神",
+      "identity": "独白者",
+      "note": "（B412 书名人物）"
+    }
+  ],
+  "themes": [
+    "'欲望'的独白（通说待核）。",
+    "'纯诗'的起点（B412 语系）。",
+    "德彪西前奏曲的共鸣（B412）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：德彪西前奏曲（B412）。",
+      "source": "B412"
+    },
+    {
+      "text": "Britannica：'a veritable God, creating something from nothing'（B412）。",
+      "source": "B412"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "戏剧诗（eclogue）的形式。",
+      "'纯诗'语汇。"
+    ],
+    "editions": [
+      "《牧神午后》中译名（《牧神的午后》）待核。",
+      "法文原版（公有领域）。"
+    ],
+    "order": "马拉美起点；与《骰子一掷》对读。"
+  },
+  "pending": [
+    "1865年起写（B412）与刊出年份核对。",
+    "'仙女'数量细节待核（通说）。",
+    "德彪西1894年前奏曲首演待核。"
+  ],
+  "sources": [
+    "B412"
+  ],
+  "year_source": "B412",
+  "author_source": "B412",
+  "related_works": [
+    "touziyizhi",
+    "diyuzhiji",
+    "wucidelangmanqu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《牧神午后》欲望独白图",
+    "cards": [
+      {
+        "title": "牧神",
+        "text": "午后的欲望（书名）",
+        "color": "main"
+      },
+      {
+        "title": "芦笛",
+        "text": "吹奏的诱惑（通说）",
+        "color": "gold"
+      },
+      {
+        "title": "仙女",
+        "text": "水中的幻影（通说）",
+        "color": "family"
+      },
+      {
+        "title": "德彪西",
+        "text": "前奏曲的共鸣（B412）",
+        "color": "antagonist"
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "id": "satanshipian",
+  "title": "撒旦诗篇",
+  "original_title": "The Satanic Verses",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代末",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "rushdie",
+  "author_name": "萨尔曼·鲁西迪",
+  "year_display": "1988年（Britannica B378：The Satanic Verses (1988)——1989年霍梅尼'issued a fatwa'）",
+  "year_sort": 1988,
+  "background": [
+    "Britannica（B378）：The Satanic Verses——1988年出版——印度1988-10-05禁运——1989年霍梅尼'issued a fatwa (legal opinion) against Rushdie'并悬赏——隐居约十年——1998年伊朗不再执行（B378）。",
+    "Britannica（B378）：日译者1991被杀、意译者被刺、挪威出版商被枪击（B378）。",
+    "题材（通说待核）：两名幸存者坠落伦敦——吉布拉勒与马洪德的'魔改'。"
+  ],
+  "outline": [
+    "（通说待核）坠落英国的两位'幸存者'：天使/恶魔的变身。",
+    "（通说待核）'撒旦诗篇'的嵌套传说（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "吉布拉勒",
+      "identity": "影星/天使",
+      "note": "（通说待核，B378未载）"
+    },
+    {
+      "name": "马洪德",
+      "identity": "移民/恶魔",
+      "note": "（通说待核）"
+    }
+  ],
+  "themes": [
+    "'信仰与亵渎'的争辩（书名语境——通说待核）。",
+    "移民的身份变形（通说待核）。",
+    "'法特瓦'的文学代价（B378：fatwa）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：'issued a fatwa'（B378）。",
+      "source": "B378"
+    },
+    {
+      "text": "Britannica：译者与出版商的遇害（B378）。",
+      "source": "B378"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "'撒旦诗篇'传说的宗教底本。",
+      "'魔改'的多层叙事。"
+    ],
+    "editions": [
+      "《撒旦诗篇》中译本（人民文学等——通说待核）。",
+      "英文原版。"
+    ],
+    "order": "鲁西迪最具争议之作；与《午夜之子》对读。"
+  },
+  "pending": [
+    "吉布拉勒/马洪德人名核对（通说）。",
+    "1988年出版（Viking说）待核。",
+    "'法特瓦'细节核对（B378口径）。"
+  ],
+  "sources": [
+    "B378"
+  ],
+  "year_source": "B378",
+  "author_source": "B378",
+  "related_works": [
+    "wuzhizidezi",
+    "niuyuesanbuqu",
+    "aiyuheandegushi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《撒旦诗篇》争辩结构图",
+    "cards": [
+      {
+        "title": "撒旦诗篇",
+        "text": "嵌套的传说（通说）",
+        "color": "gold"
+      },
+      {
+        "title": "变身",
+        "text": "天使与恶魔（通说）",
+        "color": "main"
+      },
+      {
+        "title": "法特瓦",
+        "text": "文学的代价（B378）",
+        "color": "antagonist"
+      },
+      {
+        "title": "移民",
+        "text": "伦敦的变形（通说）",
+        "color": "family"
+      }
+    ]
+  }
+}

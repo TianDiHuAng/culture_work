@@ -1,0 +1,100 @@
+{
+  "id": "ganshanglvxing",
+  "title": "感伤旅行",
+  "original_title": "A Sentimental Journey Through France and Italy",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "18世纪60年代末",
+  "genre": "游记小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "sterne",
+  "author_name": "劳伦斯·斯特恩",
+  "year_display": "1768年（Britannica B398：A Sentimental Journey (1768)——以'Mr. Yorick'署名——'Defies travel-book conventions'）",
+  "year_sort": 1768,
+  "background": [
+    "Britannica（B398）：'Defies travel-book conventions; focuses on meaningful human connection'（打破游记惯例、聚焦有意义的人际连结）——以'Mr. Yorick'署名——意大利部分未完成。",
+    "Britannica（B398）：斯特恩——《项狄传》作者——'forerunner of psychological and stream-of-consciousness fiction'（交叉）。",
+    "题材（通说待核）：约里克的法国-意大利'感伤'旅行。"
+  ],
+  "outline": [
+    "（通说待核）约里克的'感伤'：小手势的记录。",
+    "（通说待核）意大利部分未完成（B398）。"
+  ],
+  "characters": [
+    {
+      "name": "约里克利克（Yorick）",
+      "identity": "旅行者/牧师",
+      "note": "（B398：Mr. Yorick）"
+    }
+  ],
+  "themes": [
+    "'感伤旅行'的发明（书名语境——通说待核）。",
+    "'有意义的人际连结'（B398：meaningful human connection）。",
+    "未完成的 Italy（B398）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：'Defies travel-book conventions'（B398）。",
+      "source": "B398"
+    },
+    {
+      "text": "Britannica：'meaningful human connection'（B398）。",
+      "source": "B398"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "'感伤主义'（sentimentalism）的起点（通说待核）。",
+      "法语插曲。"
+    ],
+    "editions": [
+      "《感伤旅行》中译本（《感伤的旅行》）待核。",
+      "英文原版（公有领域）。"
+    ],
+    "order": "斯特恩收官之作；与《项狄传》对读。"
+  },
+  "pending": [
+    "1768年初刊细节待核（B398：early 1768）。",
+    "'Yorick'与《哈姆雷特》的互文待核。",
+    "'未完成'细节核对（B398已载）。"
+  ],
+  "sources": [
+    "B398"
+  ],
+  "year_source": "B398",
+  "author_source": "B398",
+  "related_works": [
+    "xiangdizhuan",
+    "leiyu",
+    "sangeshibing"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《感伤旅行》手势结构图",
+    "cards": [
+      {
+        "title": "感伤",
+        "text": "手势的记录（书名）",
+        "color": "gold"
+      },
+      {
+        "title": "约里克",
+        "text": "牧师的旅行（B398）",
+        "color": "main"
+      },
+      {
+        "title": "法国-意大利",
+        "text": "未完成的终点（B398）",
+        "color": "family"
+      },
+      {
+        "title": "连结",
+        "text": "'有意义的人际'（B398）",
+        "color": "antagonist"
+      }
+    ]
+  }
+}

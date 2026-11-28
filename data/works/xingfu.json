@@ -1,0 +1,100 @@
+{
+  "id": "xingfu",
+  "title": "幸福",
+  "original_title": "Bliss",
+  "region": "新西兰",
+  "era": "近代",
+  "era_detail": "20世纪20年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "英语",
+  "author_id": "mansfield",
+  "author_name": "凯瑟琳·曼斯菲尔德",
+  "year_display": "1920年（Britannica B411：Bliss (1920)——'secured her reputation and is typical of her art'）",
+  "year_sort": 1920,
+  "background": [
+    "Britannica（B411）：Bliss——'secured her reputation and is typical of her art'（确立声誉、其艺术的典型）。",
+    "Britannica（B411）：曼斯菲尔德——'a master of the short story whose style had many overtones of poetry'——受契诃夫影响。",
+    "题材（通说待核）：同名篇——'幸福'的女主人与梨树（通说待核）。"
+  ],
+  "outline": [
+    "（通说待核）'幸福'的女主人：梨树与背叛的发现。",
+    "（通说待核）'作为'（being）的瞬间（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "贝莎",
+      "identity": "女主人",
+      "note": "（通说待核，B411未载）"
+    }
+  ],
+  "themes": [
+    "'幸福'的反讽（书名语境——通说待核）。",
+    "'诗意回声'的短篇（B411：many overtones of poetry）。",
+    "契诃夫的影响（B411：Chekhov's influence）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：'secured her reputation'（B411）。",
+      "source": "B411"
+    },
+    {
+      "text": "Britannica：'typical of her art'（B411）。",
+      "source": "B411"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "'瞬间'的撷取。",
+      "英国中产客厅。"
+    ],
+    "editions": [
+      "《幸福》中译本（人民文学等——通说待核）。",
+      "英文原版（公有领域状态待核）。"
+    ],
+    "order": "曼斯菲尔德成名集；与《园会》对读。"
+  },
+  "pending": [
+    "贝莎人名核对（通说）。",
+    "1920年出版细节待核。",
+    "'梨树'意象待核。"
+  ],
+  "sources": [
+    "B411"
+  ],
+  "year_source": "B411",
+  "author_source": "B411",
+  "related_works": [
+    "yuanhui",
+    "xiaoyinhewo",
+    "chunjiuji"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《幸福》反讽结构图",
+    "cards": [
+      {
+        "title": "幸福",
+        "text": "反讽的题名（书名）",
+        "color": "gold"
+      },
+      {
+        "title": "梨树",
+        "text": "瞬间的象征（通说）",
+        "color": "main"
+      },
+      {
+        "title": "背叛",
+        "text": "客厅的发现（通说）",
+        "color": "antagonist"
+      },
+      {
+        "title": "诗意",
+        "text": "'回声'的风格（B411）",
+        "color": "family"
+      }
+    ]
+  }
+}
