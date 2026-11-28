@@ -1,0 +1,104 @@
+{
+  "id": "lunpiping",
+  "title": "论批评",
+  "original_title": "An Essay on Criticism",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "18世纪",
+  "genre": "诗体论著",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "pope",
+  "author_name": "亚历山大·蒲柏",
+  "year_display": "1711年",
+  "year_sort": 1711,
+  "background": [
+    "出版背景（通说待核）：1711年匿名出版——蒲柏22岁时的成名作。",
+    "B440：其打磨得极亮的格言已成谚语——A little learning is a dangerous thing；To err is human, to forgive, divine；For fools rush in where angels fear to tread（B440 引句）。",
+    "它以诗体接通贺拉斯《诗艺》的批评传统（通说解读）。"
+  ],
+  "outline": [
+    "批评的规则：以自然、古典与得体立批评法。",
+    "名句群：以三人成谚的格言立18世纪的声音。",
+    "批评家的讽刺：以劣质批评的画像收束。"
+  ],
+  "characters": [
+    {
+      "name": "论者（蒲柏）",
+      "identity": "年轻诗人",
+      "note": "以格言立批评学（B440 语境）。"
+    }
+  ],
+  "themes": [
+    "格言的工场：以对偶句立谚语——B440 引三句（B440 载记）。",
+    "古典的规范：以自然与古典立批评标准（通说解读）。",
+    "年轻的天才：以22岁的成名写文学生涯的起点（通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《Alexander Pope — Encyclopaedia Britannica》（B440）：该作见于亚历山大·蒲柏作者页代表作品载记。",
+      "source": "B440"
+    },
+    {
+      "text": "B440 载记：其格言已成谚语——引三句（B440 载记）。",
+      "source": "B440"
+    },
+    {
+      "text": "匿名刊行与致信事件（1711被误读为攻击）待核。",
+      "source": "B440"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "双行体的对偶结构。",
+      "古典批评术语。",
+      "格言的语境还原。"
+    ],
+    "editions": [
+      "通行中译《论批评》（待核）。",
+      "英文本 An Essay on Criticism（1711）。"
+    ],
+    "order": "朗读式通读；摘格言。"
+  },
+  "pending": [
+    "匿名刊行与致信事件待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B440"
+  ],
+  "year_source": "B440",
+  "author_source": "B440",
+  "related_works": [
+    "duofaji",
+    "songge1819",
+    "yiduohonghongdemeigui"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "格言的工场",
+    "root": {
+      "label": "论批评（1711）"
+    },
+    "children": [
+      {
+        "label": "批评的法则",
+        "sub": "以自然为师的古典规范"
+      },
+      {
+        "label": "名句的产地",
+        "sub": "B440：三人成谚的格言群"
+      },
+      {
+        "label": "批评家自嘲",
+        "sub": "以劣质批评的画像写讽刺"
+      },
+      {
+        "label": "贺拉斯的传统",
+        "sub": "以诗体论批评接通古典（通说解读）"
+      }
+    ]
+  }
+}
