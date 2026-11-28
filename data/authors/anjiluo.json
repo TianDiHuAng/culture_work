@@ -1,0 +1,59 @@
+{
+  "id": "anjiluo",
+  "name": "安吉洛",
+  "foreign_name": "Maya Angelou（玛雅·安吉洛，1928-04-04 — 2014-05-28）",
+  "country": "美国",
+  "birth": "1928-04-04",
+  "death": "2014-05-28",
+  "birth_year": 1928,
+  "death_year": 2014,
+  "era": "现当代",
+  "summary": "美国诗人、自传作家与民权活动家（通说解读）。七卷自传之首《我知道笼中鸟为何歌唱》（1969）因直视南方种族隔离下的成长而获评论界盛赞（B434）；1993年为克林顿就职典礼作《晨曦的脉搏》——美国历史上第二位朗诵就职诗的诗人（B434）。",
+  "timeline": [
+    {
+      "year": 1928,
+      "text": "生于密苏里州圣路易斯（Britannica：born April 4, 1928, St. Louis, Missouri）。",
+      "src": "B434"
+    },
+    {
+      "year": 1969,
+      "text": "《我知道笼中鸟为何歌唱》出版（B434 载记语境）。",
+      "src": "B434"
+    },
+    {
+      "year": 1993,
+      "text": "在克林顿就职典礼朗诵《晨曦的脉搏》——美国史上第二位朗诵就职诗的诗人（B434）。",
+      "src": "B434"
+    },
+    {
+      "year": 2014,
+      "text": "卒于北卡罗来纳州温斯顿-塞勒姆，享年86岁（Britannica：died May 28, 2014, Winston-Salem, North Carolina）。",
+      "src": "B434"
+    }
+  ],
+  "major_works": [
+    {
+      "work_id": "wozhidaolengzhongniaoweiheshouge",
+      "note": "七卷自传之首（B434 载记语境）"
+    },
+    {
+      "work_id": "chenxidemaibo",
+      "note": "1993年就职诗（B434 载记）"
+    }
+  ],
+  "style": [
+    "自传的复调：以七卷写黑人生涯的完整弧线（通说解读）。",
+    "朗诵的声音：以口语的节奏立诗歌的公共性（通说解读）。",
+    "创伤与尊严：以直视写不屈（B434 载记 unflinching）。"
+  ],
+  "status": "Britannica 载记：《笼中鸟》获评论界盛赞；美国史上第二位朗诵就职诗的诗人（B434）。",
+  "sources": [
+    "B434"
+  ],
+  "dates_source": "B434",
+  "pending": [
+    "七卷自传的书名序列待核。",
+    "缄默五年的细节待核。",
+    "《晨曦的脉搏》全诗引文与朗诵日期待核。"
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "wozhidaolengzhongniaoweiheshouge",
+  "title": "我知道笼中鸟为何歌唱",
+  "original_title": "I Know Why the Caged Bird Sings",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪",
+  "genre": "回忆录",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "anjiluo",
+  "author_name": "安吉洛",
+  "year_display": "1969年",
+  "year_sort": 1969,
+  "background": [
+    "出版背景（B434）：1969年出版——\"gained critical acclaim for its unflinching portrait of growing up under Jim Crow laws in the South\"（因直视南方种族隔离下成长而获得评论界盛赞）。",
+    "它是其七卷自传的第一卷：以童年创伤与文学的复苏写黑人的自我确立（通说解读）。",
+    "它使自传成为美国黑人女性写作的核心文体（通说解读）。"
+  ],
+  "outline": [
+    "南方童年：以斯坦普斯的杂货铺与教堂写种族隔离的日常（B434 载记 Jim Crow 语境）。",
+    "创伤：童年的侵害与随之而来的缄默（通说待核细节）。",
+    "文学的拯救：以阅读与一位老师的引导写开口（通说待核）。",
+    "歌唱：以毕业典礼、杂货铺与迁徙写不屈服的歌声。"
+  ],
+  "characters": [
+    {
+      "name": "玛雅（小玛格丽特）",
+      "identity": "叙述者",
+      "note": "以创伤与复苏写自我（通说解读）。"
+    },
+    {
+      "name": "亨德森奶奶",
+      "identity": "杂货铺的当家人",
+      "note": "以坚韧写家族的柱石（通说待核）。"
+    }
+  ],
+  "themes": [
+    "创伤书写的伦理：以直视写尊严（B434 载记 unflinching）。",
+    "缄默与歌唱：以文学写自我重建。",
+    "自传的谱系：以七卷自传的首卷立其文学生涯（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Maya Angelou — Encyclopaedia Britannica》（B434）：该作见于安吉洛作者页代表作品载记。",
+      "source": "B434"
+    },
+    {
+      "text": "B434 载记：因直视种族隔离下的成长获评论界盛赞（B434 载记）。",
+      "source": "B434"
+    },
+    {
+      "text": "缄默五年的细节与老师姓名待核。",
+      "source": "B434"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "吉姆·克劳法的历史背景。",
+      "创伤描写的分寸。",
+      "文学典故（《汤姆叔叔的小屋》等）穿插。"
+    ],
+    "editions": [
+      "通行中译《我知道笼中鸟为何歌唱》（多家译本）。",
+      "英文本 I Know Why the Caged Bird Sings（1969 Random House）。"
+    ],
+    "order": "顺读；与其后六卷自传连读。"
+  },
+  "pending": [
+    "创伤细节与缄默年限待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B434"
+  ],
+  "year_source": "B434",
+  "author_source": "B434",
+  "related_works": [
+    "xiayicijiangshiliehuo",
+    "shazichuguoji",
+    "nvvongshi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "南方童年的不屈自传",
+    "cards": [
+      {
+        "title": "斯坦普斯的童年",
+        "text": "以阿肯色的种族隔离小镇开场（B434 载记 Jim Crow）"
+      },
+      {
+        "title": "创伤与缄默",
+        "text": "以童年创伤后的五年缄默写自我重建（通说待核）"
+      },
+      {
+        "title": "奶奶的杂货铺",
+        "text": "以家族的爱写生存（通说待核）"
+      },
+      {
+        "title": "文学的开端",
+        "text": "以阅读与诗歌写复苏"
+      },
+      {
+        "title": "笼中鸟之歌",
+        "text": "以歌唱写自由的可能"
+      }
+    ]
+  }
+}

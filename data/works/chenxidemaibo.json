@@ -1,0 +1,110 @@
+{
+  "id": "chenxidemaibo",
+  "title": "晨曦的脉搏",
+  "original_title": "On the Pulse of Morning",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪",
+  "genre": "长诗",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "anjiluo",
+  "author_name": "安吉洛",
+  "year_display": "1993年",
+  "year_sort": 1993,
+  "background": [
+    "创作背景（B434）：1993年为克林顿就职典礼而作——\"On the Pulse of Morning\"；安吉洛是“美国历史上第二位朗诵就职诗的诗人”（B434 载记）。",
+    "它把就职诗写成对国家的道德呼召：以自然之名邀请美国直面历史、走向晨光（通说解读）。"
+  ],
+  "outline": [
+    "岩石发话：以古老的岩石召集各族裔来到它的面前。",
+    "河与树：以约旦河? 以河流与树写迁徙与生长。",
+    "历史的直面：以“擦去你们的脸”写直面压迫与创伤（通说待核）。",
+    "晨曦：以“起来吧”的召唤收束——希望与责任的合体。"
+  ],
+  "characters": [
+    {
+      "name": "岩石/河/树",
+      "identity": "发话的自然",
+      "note": "以拟人写国家的地平线（通说解读）。"
+    },
+    {
+      "name": "各族裔的美国人",
+      "identity": "被召集者",
+      "note": "以名录写多元（通说解读）。"
+    }
+  ],
+  "themes": [
+    "国家诗的伦理：以就职典礼写道德呼召。",
+    "自然的合唱：以拟人邀请多元共处。",
+    "声音的政治：以朗诵的仪式立诗的公共性（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Maya Angelou — Encyclopaedia Britannica》（B434）：该作见于安吉洛作者页代表作品载记。",
+      "source": "B434"
+    },
+    {
+      "text": "B434 载记：为1993年克林顿就职典礼所作；美国史上第二位朗诵就职诗的诗人（B434 载记）。",
+      "source": "B434"
+    },
+    {
+      "text": "朗诵日期（1993年1月20日）与全诗引文待核。",
+      "source": "B434"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "就职诗的政治语境。",
+      "拟人化三元素的层次。",
+      "与《我知道笼中鸟》连读。"
+    ],
+    "editions": [
+      "通行中译《晨曦的脉搏》（待核）。",
+      "英文本见诗集与就职典礼文集。"
+    ],
+    "order": "朗读式通读。"
+  },
+  "pending": [
+    "朗诵细节与引文待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B434"
+  ],
+  "year_source": "B434",
+  "author_source": "B434",
+  "related_works": [
+    "wozhidaolengzhongniaoweiheshouge",
+    "wuya",
+    "renminda"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "就职典礼上的国家诗",
+    "cards": [
+      {
+        "title": "岩石、河与树",
+        "text": "以三元素发话——自然的邀约"
+      },
+      {
+        "title": "1993年就职典礼",
+        "text": "B434：written for Bill Clinton's 1993 inauguration"
+      },
+      {
+        "title": "第二位诗人",
+        "text": "B434：the second poet in U.S. history to deliver an inaugural poem"
+      },
+      {
+        "title": "多元的美国",
+        "text": "以族群名录写国家的合唱"
+      },
+      {
+        "title": "晨曦的脉搏",
+        "text": "以晨起写希望与责任"
+      }
+    ]
+  }
+}
