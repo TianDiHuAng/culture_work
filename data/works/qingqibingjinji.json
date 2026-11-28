@@ -1,0 +1,110 @@
+{
+  "id": "qingqibingjinji",
+  "title": "轻骑兵进击",
+  "original_title": "The Charge of the Light Brigade",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪",
+  "genre": "短诗",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "dingnisheng",
+  "author_name": "丁尼生",
+  "year_display": "1854年",
+  "year_sort": 1854,
+  "background": [
+    "创作背景（通说待核）：1854年克里米亚战争巴拉克拉瓦战役后，丁尼生据报载战讯写成此诗（细节待核）。",
+    "题材：轻骑兵六百骑因误令冲向严阵以待的俄军炮阵——以诗为败仗立荣耀纪念碑。",
+    "它是英语世界最著名的战争短诗之一（通说待核）。"
+  ],
+  "outline": [
+    "命令的复沓：以命令的回声开场。",
+    "炮阵的三面：以“炮火在左、炮火在右”写绝境。",
+    "冲锋与折返：以六百骑的牺牲写纪律与牺牲。",
+    "自问自答：有人轻率吗？——不。荣耀属于他们。"
+  ],
+  "characters": [
+    {
+      "name": "六百骑",
+      "identity": "冲锋的集体",
+      "note": "以复沓写群像的壮烈。"
+    },
+    {
+      "name": "指挥的错误",
+      "identity": "幕后主角",
+      "note": "以误令写战争的荒诞（通说待核）。"
+    }
+  ],
+  "themes": [
+    "荣耀与荒诞：以颂歌体写一次失误的战役——诗为败仗正名。",
+    "复沓的军乐：以短行与重复造冲锋的节奏。",
+    "媒体时代的诗歌：以报载战讯入诗（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Alfred Lord Tennyson — Encyclopaedia Britannica》（B425）：该作见于丁尼生作者页代表作品载记。",
+      "source": "B425"
+    },
+    {
+      "text": "作者页（B425）语境下的名篇；系年与细节待核（通说）。",
+      "source": "B425"
+    },
+    {
+      "text": "首刊报纸与修订细节待核。",
+      "source": "B425"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "克里米亚战争背景。",
+      "复沓句式的节奏。",
+      "荒诞还是荣耀的读法。"
+    ],
+    "editions": [
+      "通行中译《轻骑兵进击》（多家译本）。",
+      "英文本首刊1854年（待核）。"
+    ],
+    "order": "朗读式通读。"
+  },
+  "pending": [
+    "系年与首刊待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B425"
+  ],
+  "year_source": "B425",
+  "author_source": "B425",
+  "related_works": [
+    "daonianji",
+    "guowangxushishi"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "六百骑的荣耀命令",
+    "steps": [
+      {
+        "title": "巴拉克拉瓦",
+        "text": "1854年克里米亚的误令（通说待核）"
+      },
+      {
+        "title": "六百骑",
+        "text": "前进的复沓"
+      },
+      {
+        "title": "炮火的三面",
+        "text": "以炮阵写绝境"
+      },
+      {
+        "title": "荣耀的疑问",
+        "text": "以自问自答收束"
+      },
+      {
+        "title": "据战讯写成",
+        "text": "以报载战讯入诗（通说待核）"
+      }
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "id": "guowangxushishi",
+  "title": "国王叙事诗",
+  "original_title": "Idylls of the King",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪",
+  "genre": "长诗",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "dingnisheng",
+  "author_name": "丁尼生",
+  "year_display": "1859—1885年分卷",
+  "year_sort": 1859,
+  "background": [
+    "出版背景（B425 载记语境）：Idylls of the King, based on Arthurian legend——以亚瑟王传说写成的长诗组（1859年初卷，1885年完卷，通说待核）。",
+    "它以维多利亚的道德观重写亚瑟传奇：理想与欲望的斗争（通说解读）。",
+    "与其影视与歌剧改编的传统延续（通说待核）。"
+  ],
+  "outline": [
+    "圆桌的理想：以亚瑟立“灵魂的战争”的道德纲领。",
+    "格温妮维尔与兰斯洛特：以情欲写理想的裂缝。",
+    "圣杯的远征：以灵性追寻写时代的渴求（通说解读）。",
+    "解体与终局：以圆桌的崩塌写理想国的挽歌。"
+  ],
+  "characters": [
+    {
+      "name": "亚瑟",
+      "identity": "理想之王",
+      "note": "以道德寓言写王权（通说解读）。"
+    },
+    {
+      "name": "兰斯洛特",
+      "identity": "完美的骑士",
+      "note": "以情欲写理想的破灭。"
+    },
+    {
+      "name": "格温妮维尔",
+      "identity": "王后",
+      "note": "以罪与悔写女性（通说解读）。"
+    }
+  ],
+  "themes": [
+    "传说的重写：以维多利亚伦理重铸中古材料（通说解读）。",
+    "理想国的挽歌：以圆桌解体写时代的幻灭。",
+    "素体诗的音画：以英国风景写卡梅洛特（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Alfred Lord Tennyson — Encyclopaedia Britannica》（B425）：该作见于丁尼生作者页代表作品载记。",
+      "source": "B425"
+    },
+    {
+      "text": "B425 载记：以亚瑟传说为据的长篇作品（B425 载记）。",
+      "source": "B425"
+    },
+    {
+      "text": "分卷年份与篇目顺序待核。",
+      "source": "B425"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "亚瑟传奇的前史。",
+      "寓言读法与叙事读法的平衡。",
+      "与丁尼生其他中世纪题材对照。"
+    ],
+    "editions": [
+      "通行中译《国王叙事诗》（待核）。",
+      "英文本 Idylls of the King（1859—1885）。"
+    ],
+    "order": "先读初卷再选读。"
+  },
+  "pending": [
+    "分卷篇目与年份待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B425"
+  ],
+  "year_source": "B425",
+  "author_source": "B425",
+  "related_works": [
+    "daonianji",
+    "songge1819",
+    "yiduohonghongdemeigui"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "亚瑟王的维多利亚重写",
+    "cards": [
+      {
+        "title": "亚瑟传奇",
+        "text": "据传说写成（B425 载记）"
+      },
+      {
+        "title": "圆桌的理想",
+        "text": "以道德寓言写王权"
+      },
+      {
+        "title": "兰斯洛特与王后",
+        "text": "情与忠的双重崩坏"
+      },
+      {
+        "title": "圣杯的远征",
+        "text": "以追寻写时代渴求（通说解读）"
+      },
+      {
+        "title": "圆桌的解体",
+        "text": "以崩塌写挽歌"
+      }
+    ]
+  }
+}

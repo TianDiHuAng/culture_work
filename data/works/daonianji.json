@@ -1,0 +1,111 @@
+{
+  "id": "daonianji",
+  "title": "悼念集",
+  "original_title": "In Memoriam",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪",
+  "genre": "长诗",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "dingnisheng",
+  "author_name": "丁尼生",
+  "year_display": "1850年",
+  "year_sort": 1850,
+  "background": [
+    "出版背景（B425 载记语境）：1850年出版——In Memoriam, inspired by his grief over the untimely death of a friend, Arthur Hallam（因挚友哈勒姆早逝之痛而作）。",
+    "创作跨度（通说）：哈勒姆1833年猝逝，诗以哀歌组诗的形式写了十七年（133节说，通说待核）。",
+    "它同年助其获桂冠诗人（B425：poet laureate 1850—1892）（通说解读）。"
+  ],
+  "outline": [
+    "哀悼的开端：以挽歌的声调起笔——告别与回忆的仪式。",
+    "怀疑的深谷：以自然的残酷与科学的怀疑写信仰的动摇（通说解读）。",
+    "回忆的节日：以哈勒姆的生平与友谊写死亡的意义。",
+    "信仰的重立：以相信自己终与上帝相见的信念收束（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "哀悼者",
+      "identity": "诗中的“我”",
+      "note": "以多年的哀悼写信仰的挣扎（通说解读）。"
+    },
+    {
+      "name": "哈勒姆",
+      "identity": "逝去的挚友",
+      "note": "以缺席主导全书（B425 载记）。"
+    }
+  ],
+  "themes": [
+    "哀悼的哲学：以组诗写从绝望到信仰的弧线（通说解读）。",
+    "科学与信仰：以维多利亚的怀疑主义写心灵史（通说解读）。",
+    "韵式的发明：以 ABBA 的“悼念节”自成一格（通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《Alfred Lord Tennyson — Encyclopaedia Britannica》（B425）：该作见于丁尼生作者页代表作品载记。",
+      "source": "B425"
+    },
+    {
+      "text": "B425 载记：其最重要的长篇作品之一（His longer works include In Memoriam）；与桂冠任命同年（B425 载记）。",
+      "source": "B425"
+    },
+    {
+      "text": "133节数目与各版增删待核。",
+      "source": "B425"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "组诗的编年结构。",
+      "维多利亚科学语境（赖尔等）。",
+      "ABBA 韵式的节奏。"
+    ],
+    "editions": [
+      "通行中译《悼念集》（多家译本）。",
+      "英文本 In Memoriam（1850）。"
+    ],
+    "order": "选读开头、中间怀疑诸节与结尾三章。"
+  },
+  "pending": [
+    "节数与系年待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B425"
+  ],
+  "year_source": "B425",
+  "author_source": "B425",
+  "related_works": [
+    "songge1819",
+    "yiduohonghongdemeigui",
+    "dingdensipang"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "十七年哀悼的哲学挽歌",
+    "cards": [
+      {
+        "title": "哈勒姆之死",
+        "text": "挚友早逝（B425 载记 grief）"
+      },
+      {
+        "title": "哀歌组诗",
+        "text": "以组诗写多年哀悼（节数待核）"
+      },
+      {
+        "title": "自然与信仰",
+        "text": "以怀疑写挣扎（通说解读）"
+      },
+      {
+        "title": "信仰的重立",
+        "text": "以信念收束（通说解读）"
+      },
+      {
+        "title": "桂冠的引路",
+        "text": "1850年授桂冠（B425 载记）"
+      }
+    ]
+  }
+}
