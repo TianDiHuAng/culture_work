@@ -1,0 +1,100 @@
+{
+  "id": "nongshishi",
+  "title": "农事诗",
+  "original_title": "Les Géorgiques",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "csimon",
+  "author_name": "克洛德·西蒙",
+  "year_display": "1981年（Britannica B391：Les Géorgiques (1981; The Georgics)）",
+  "year_sort": 1981,
+  "background": [
+    "Britannica（B391）：Les Géorgiques——与循环四部并列。",
+    "Britannica（B391）：'lacking all punctuation and heavy with 1,000-word sentences'。",
+    "题材（通说待核）：'农事诗'——维吉尔的农事诗与家族土地史。"
+  ],
+  "outline": [
+    "（通说待核）'农事诗'：家族土地与革命的编年。",
+    "（通说待核）'法国大革命'的遗产。"
+  ],
+  "characters": [
+    {
+      "name": "多代家族",
+      "identity": "土地的主人",
+      "note": "（通说待核）"
+    }
+  ],
+  "themes": [
+    "'农事诗'：维吉尔的对应（书名语境——通说待核）。",
+    "家族土地与革命（通说待核）。",
+    "'千词长句'（B391）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：Les Géorgiques (1981)（B391）。",
+      "source": "B391"
+    },
+    {
+      "text": "Britannica：1985诺奖（B391 交叉）。",
+      "source": "B391"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "维吉尔农事诗底本。",
+      "'无标点'的长句。"
+    ],
+    "editions": [
+      "《农事诗》中译名（《土地》）待核。",
+      "法文原版。"
+    ],
+    "order": "西蒙后期；与《弗兰德公路》对读。"
+  },
+  "pending": [
+    "1981年出版细节待核。",
+    "维吉尔对应待核（通说）。",
+    "'家族'细节待核。"
+  ],
+  "sources": [
+    "B391"
+  ],
+  "year_source": "B391",
+  "author_source": "B391",
+  "related_works": [
+    "fulandegonglu",
+    "lishisimon",
+    "nongmin"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《农事诗》土地编年图",
+    "cards": [
+      {
+        "title": "农事诗",
+        "text": "维吉尔的对应（书名）",
+        "color": "gold"
+      },
+      {
+        "title": "土地",
+        "text": "家族的编年（通说）",
+        "color": "main"
+      },
+      {
+        "title": "革命",
+        "text": "大革命的遗产（通说）",
+        "color": "antagonist"
+      },
+      {
+        "title": "长句",
+        "text": "'千词'（B391）",
+        "color": "family"
+      }
+    ]
+  }
+}

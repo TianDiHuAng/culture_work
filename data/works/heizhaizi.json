@@ -1,0 +1,100 @@
+{
+  "id": "heizhaizi",
+  "title": "黑孩子",
+  "original_title": "Black Boy",
+  "region": "美国",
+  "era": "近代",
+  "era_detail": "20世纪40年代",
+  "genre": "自传",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "wright",
+  "author_name": "理查德·赖特",
+  "year_display": "1945年（Britannica B335：Black Boy (1945)——自传）",
+  "year_sort": 1945,
+  "background": [
+    "Britannica（B335）：Black Boy (1945)——自传。",
+    "Britannica（B335）：'the first African American writer to gain a large white readership'。",
+    "题材（通说待核）：南方童年的饥饿、暴力与识字——北迁的觉醒。"
+  ],
+  "outline": [
+    "（通说待核）密西西比童年：饥饿、暴力与阅读的觉醒。",
+    "（通说待核）北迁芝加哥与'写作'的开始。"
+  ],
+  "characters": [
+    {
+      "name": "理查德（'我'）",
+      "identity": "童年/少年",
+      "note": "（B335 自传）"
+    }
+  ],
+  "themes": [
+    "'饥饿'与'阅读'（通说待核）。",
+    "南方种族主义的童年（B335 语境）。",
+    "'第一非裔美国作家获得大量白人读者'（B335）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：Black Boy (1945)——自传（B335）。",
+      "source": "B335"
+    },
+    {
+      "text": "Britannica：'the first African American writer...'（B335 作者级）。",
+      "source": "B335"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "南方吉姆·克劳法语境。",
+      "自传的叙事结构。"
+    ],
+    "editions": [
+      "《黑孩子》中译本（人民文学等——通说待核）。",
+      "英文原版。"
+    ],
+    "order": "赖特自传篇；与《土生子》对读。"
+  },
+  "pending": [
+    "1945年出版细节待核。",
+    "'饥饿'与'阅读'章节核对（通说）。",
+    "'北迁'时间待核。"
+  ],
+  "sources": [
+    "B335"
+  ],
+  "year_source": "B335",
+  "author_source": "B335",
+  "related_works": [
+    "tuyuzhizideneizi",
+    "kanbujian3",
+    "xiangtianhuhan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《黑孩子》童年觉醒图",
+    "cards": [
+      {
+        "title": "黑孩子",
+        "text": "饥饿的童年（通说）",
+        "color": "main"
+      },
+      {
+        "title": "阅读",
+        "text": "觉醒的种子（通说）",
+        "color": "gold"
+      },
+      {
+        "title": "南方",
+        "text": "吉姆·克劳的世界（B335语境）",
+        "color": "antagonist"
+      },
+      {
+        "title": "自传",
+        "text": "B335：autobiography",
+        "color": "family"
+      }
+    ]
+  }
+}

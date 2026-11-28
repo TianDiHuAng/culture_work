@@ -1,0 +1,100 @@
+{
+  "id": "beishahide_shiren",
+  "title": "被杀害的诗人",
+  "original_title": "Le Poète assassiné",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "20世纪10年代",
+  "genre": "短篇集",
+  "genre_group": "故事集",
+  "language": "法语",
+  "author_id": "apollinaire",
+  "author_name": "纪尧姆·阿波利奈尔",
+  "year_display": "1916年（Britannica B403：Le Poète assassiné (1916)）",
+  "year_sort": 1916,
+  "background": [
+    "Britannica（B403）：Le Poète assassiné——作品列表。",
+    "Britannica（B403）：阿波利奈尔——'helped to direct poetry into unexplored channels'。",
+    "题材（通说待核）：'诗人之死'的隐喻集。"
+  ],
+  "outline": [
+    "（通说待核——B403未载篇目）'诗人之死'的系列隐喻。",
+    "（通说待核）'克罗诺'式的时间与身份实验。"
+  ],
+  "characters": [
+    {
+      "name": "诗人/克罗诺",
+      "identity": "多篇主角",
+      "note": "（通说待核）"
+    }
+  ],
+  "themes": [
+    "'诗人之死'的隐喻（书名语境——通说待核）。",
+    "'未探之诗路'（B403）。",
+    "先锋实验的散文（B403）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：Le Poète assassiné (1916)（B403）。",
+      "source": "B403"
+    },
+    {
+      "text": "Britannica：'helped to direct poetry into unexplored channels'（B403）。",
+      "source": "B403"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "'隐喻'的层次。",
+      "先锋散文诗的边界。"
+    ],
+    "editions": [
+      "《被杀害的诗人》中译名（《被谋杀的诗人》）待核。",
+      "法文原版（公有领域状态待核）。"
+    ],
+    "order": "阿波利奈尔散文篇；与《醇酒集》《图像诗》对读。"
+  },
+  "pending": [
+    "篇目核对（B403未载）。",
+    "1916年出版细节待核。",
+    "'被杀害的诗人'隐喻待核。"
+  ],
+  "sources": [
+    "B403"
+  ],
+  "year_source": "B403",
+  "author_source": "B403",
+  "related_works": [
+    "chunjiuji",
+    "tuxiangshi",
+    "moluoyi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《被杀害的诗人》隐喻结构图",
+    "cards": [
+      {
+        "title": "诗人之死",
+        "text": "'被杀害'的隐喻（书名）",
+        "color": "gold"
+      },
+      {
+        "title": "克罗诺",
+        "text": "时间的实验（通说）",
+        "color": "main"
+      },
+      {
+        "title": "先锋",
+        "text": "'未探之诗路'（B403）",
+        "color": "family"
+      },
+      {
+        "title": "散文",
+        "text": "诗与小说的边界（通说）",
+        "color": "antagonist"
+      }
+    ]
+  }
+}

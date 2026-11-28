@@ -1,0 +1,105 @@
+{
+  "id": "xuonangdingdeyun",
+  "title": "许佩里翁的陨落",
+  "original_title": "The Fall of Hyperion: A Dream",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪10年代末",
+  "genre": "史诗（未完成）",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "keats",
+  "author_name": "约翰·济慈",
+  "year_display": "1819年（Britannica B395：The Fall of Hyperion——Notable Works——未完成两稿之一）",
+  "year_sort": 1819,
+  "background": [
+    "Britannica（B395）：'the two unfinished versions of an epic on Hyperion'——1819年——The Fall of Hyperion 列入 Notable Works。",
+    "Britannica（B395）：济慈——25岁死于肺结核。",
+    "题材（通说待核）：许佩里翁——泰坦的陨落与'梦'的叙事者。"
+  ],
+  "outline": [
+    "（通说待核）'梦'的叙事者进入许佩里翁的宫殿。",
+    "（通说待核）泰坦的'陨落'与Moneta的启示（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "许佩里翁",
+      "identity": "泰坦太阳神",
+      "note": "（B395 书名人物——通说待核）"
+    },
+    {
+      "name": "Moneta",
+      "identity": "女祭司",
+      "note": "（通说待核）"
+    }
+  ],
+  "themes": [
+    "'泰坦的陨落'与'梦'（通说待核）。",
+    "'未完成'的史诗（B395）。",
+    "1819颂歌年（B395 交叉）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：'two unfinished versions of an epic on Hyperion'（B395）。",
+      "source": "B395"
+    },
+    {
+      "text": "Britannica：The Fall of Hyperion——Notable Works（B395）。",
+      "source": "B395"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "'未完成'的两稿。",
+      "Milton式的史诗底本（通说待核）。"
+    ],
+    "editions": [
+      "《许佩里翁的陨落》中译名（《许佩里翁的陷落》）待核。",
+      "英文原版（公有领域）。"
+    ],
+    "order": "济慈史诗篇；与《1819年颂歌》对读。"
+  },
+  "pending": [
+    "两稿结构核对（B395）。",
+    "'Moneta'细节待核（通说）。",
+    "1819年写作年份待核。"
+  ],
+  "sources": [
+    "B395"
+  ],
+  "year_source": "B395",
+  "author_source": "B395",
+  "related_works": [
+    "songge1819",
+    "endimiweng",
+    "milaerdun"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《许佩里翁的陨落》泰坦图",
+    "cards": [
+      {
+        "title": "泰坦",
+        "text": "陨落的神（通说）",
+        "color": "antagonist"
+      },
+      {
+        "title": "梦",
+        "text": "叙事的入口（通说）",
+        "color": "main"
+      },
+      {
+        "title": "未完成",
+        "text": "'两稿'（B395）",
+        "color": "gold"
+      },
+      {
+        "title": "Moneta",
+        "text": "启示的女祭司（通说）",
+        "color": "family"
+      }
+    ]
+  }
+}

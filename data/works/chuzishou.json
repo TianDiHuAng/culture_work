@@ -1,0 +1,100 @@
+{
+  "id": "chuzishou",
+  "title": "刽子手",
+  "original_title": "Bödeln",
+  "region": "瑞典",
+  "era": "近代",
+  "era_detail": "20世纪30年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "瑞典语",
+  "author_id": "lagerkvist",
+  "author_name": "帕尔·拉格克维斯特",
+  "year_display": "1933年（Britannica B387：Bödeln (1933; The Hangman)——'a protest against brutality'）",
+  "year_sort": 1933,
+  "background": [
+    "Britannica（B387）：Bödeln——'a protest against brutality'（对残暴的抗议——1933年纳粹上台年）。",
+    "Britannica（B387）：拉格克维斯特——1951诺奖。",
+    "题材（通说待核）：中世纪的刽子手穿越到现代——'暴力的永恒'。"
+  ],
+  "outline": [
+    "（通说待核）中世纪刽子手'穿越'到现代德国。",
+    "（通说待核）'残暴'的跨时代寓言（B387）。"
+  ],
+  "characters": [
+    {
+      "name": "刽子手",
+      "identity": "穿越者",
+      "note": "（B387 书名人物——通说待核）"
+    }
+  ],
+  "themes": [
+    "'残暴的抗议'（B387）。",
+    "跨时代的寓言（通说待核）。",
+    "1933年纳粹上台（B387 语境）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：'a protest against brutality'（B387）。",
+      "source": "B387"
+    },
+    {
+      "text": "Britannica：1951诺奖（B387 交叉）。",
+      "source": "B387"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "'穿越'的寓言结构。",
+      "1933年纳粹上台。"
+    ],
+    "editions": [
+      "《刽子手》中译名（《刽子手》）待核。",
+      "瑞典文原版。"
+    ],
+    "order": "拉格克维斯特政治篇；与《巴拉巴斯》对读。"
+  },
+  "pending": [
+    "1933年出版细节待核。",
+    "'穿越'结构核对（通说）。",
+    "'抗议'细节待核（B387已载）。"
+  ],
+  "sources": [
+    "B387"
+  ],
+  "year_source": "B387",
+  "author_source": "B387",
+  "related_works": [
+    "balabasi",
+    "zhuru",
+    "salemwunv"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《刽子手》跨时代寓言图",
+    "cards": [
+      {
+        "title": "刽子手",
+        "text": "穿越的暴力（书名）",
+        "color": "antagonist"
+      },
+      {
+        "title": "抗议",
+        "text": "'对残暴的抗议'（B387）",
+        "color": "main"
+      },
+      {
+        "title": "现代",
+        "text": "1933年的纳粹（B387）",
+        "color": "gold"
+      },
+      {
+        "title": "寓言",
+        "text": "中世纪的镜（通说）",
+        "color": "family"
+      }
+    ]
+  }
+}
