@@ -1,0 +1,105 @@
+{
+  "id": "siwangyuruchang",
+  "title": "死亡与入场",
+  "original_title": "Deaths and Entrances",
+  "region": "威尔士",
+  "era": "现当代",
+  "era_detail": "20世纪",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "dylanthomas",
+  "author_name": "狄兰·托马斯",
+  "year_display": "1946年",
+  "year_sort": 1946,
+  "background": [
+    "出版背景（B300 狄兰·托马斯作者页载 Deaths and Entrances）：1946年出版——战争年代写作的诗集，确立其诗名（B300 载记语境）。",
+    "书名以戏剧术语写生死：死亡是退场也是入场（通说解读）。",
+    "它包含其战争年代与哀歌类的名篇（篇目待核）。"
+  ],
+  "outline": [
+    "战争年代：伦敦轰炸与威尔士乡居——死亡成为日常的背景。",
+    "哀歌与赞歌：以死写生的强度。",
+    "戏剧性的结构：以入场/退场组织生死。",
+    "收束：以语言的音乐抵抗死亡。"
+  ],
+  "characters": [
+    {
+      "name": "哀歌者",
+      "identity": "诗中的“我”",
+      "note": "以高强度语言写死亡（通说解读）。"
+    }
+  ],
+  "themes": [
+    "死亡的戏剧化：以剧场术语命名生死。",
+    "战争年代的抒情：以诗应对时代的暴力。",
+    "语言的音乐：朗读性的延续（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Dylan Thomas — Encyclopaedia Britannica》（B300）：该作见于狄兰·托马斯作者页代表作品载记，为进入狄兰·托马斯文学版图的标准入口之一。",
+      "source": "B300"
+    },
+    {
+      "text": "B300 载记：与《18首诗》并为其两大诗集（B300 语境）。",
+      "source": "B300"
+    },
+    {
+      "text": "战后英美诗坛的影响（通说解读）。",
+      "source": "B300"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "篇目归属以权威版本为准。",
+      "战争年代背景。",
+      "朗读式读法。"
+    ],
+    "editions": [
+      "通行中译见《狄兰·托马斯诗选》。",
+      "英文本 Deaths and Entrances（1946 Dent）。"
+    ],
+    "order": "朗读式通读；与《18首诗》连读。"
+  },
+  "pending": [
+    "出版年份（1946）与篇目待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B300"
+  ],
+  "year_source": "B300",
+  "author_source": "B300",
+  "related_works": [
+    "nailinxia",
+    "shibashoucshi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "战争年代的诗集",
+    "cards": [
+      {
+        "title": "战争年代",
+        "text": "1942—1945年的伦敦与威尔士"
+      },
+      {
+        "title": "《拒绝哀悼》",
+        "text": "名篇（篇目待核）"
+      },
+      {
+        "title": "死亡的戏剧",
+        "text": "以“入场/退场”喻生死"
+      },
+      {
+        "title": "威尔士的挽歌",
+        "text": "哀歌与赞歌的混音"
+      },
+      {
+        "title": "声望的确立",
+        "text": "B300：确立其诗名"
+      }
+    ]
+  }
+}

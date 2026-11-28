@@ -1,0 +1,112 @@
+{
+  "id": "sudongpuzhuan",
+  "title": "苏东坡传",
+  "original_title": "The Gay Genius: The Life and Times of Su Tungpo",
+  "region": "中国",
+  "era": "现当代",
+  "era_detail": "20世纪",
+  "genre": "传记",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "linyutang",
+  "author_name": "林语堂",
+  "year_display": "1947年（英文版）",
+  "year_sort": 1947,
+  "background": [
+    "出版背景（作者页 Britannica 条目语境）：1947年英文版出版——林语堂以英语为西方读者立传的东坡全传。",
+    "题材：苏轼的一生——政治、贬谪与艺术的完整心灵史。",
+    "书名 The Gay Genius（快乐的天才）定下其基调：以人格写文豪（通说解读）。"
+  ],
+  "outline": [
+    "眉山的少年与科举：东坡的起点。",
+    "党争的漩涡：与王安石变法的对抗——政治的风险。",
+    "三次贬谪：黄州—惠州—儋州——以地理写心境。",
+    "艺术的巅峰：诗文书画与生活的趣味。",
+    "终章：以人格的天真收束（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "苏东坡",
+      "identity": "传主",
+      "note": "以“快乐的天才”立传。"
+    },
+    {
+      "name": "王安石",
+      "identity": "变法的对手",
+      "note": "被批评浓墨的政治对手（通说解读）。"
+    }
+  ],
+  "themes": [
+    "以人格写传记：林语堂式的人物崇拜与趣味。",
+    "党争的叙事：新旧之争的道德化处理。",
+    "跨文化的书写：以英语向西方输出中国文化（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Lin Yutang — Encyclopaedia Britannica》（B112）：该作见于林语堂作者页代表作品载记，为进入林语堂文学版图的标准入口之一。",
+      "source": "B112"
+    },
+    {
+      "text": "林语堂作者页（Britannica 条目）语境下的代表作；张振玉等中译本使其回流中国读者（通说待核）。",
+      "source": "B112"
+    },
+    {
+      "text": "其对王安石的负面描写的史学争议（通说待核）。",
+      "source": "B112"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "传记的文学化：与史传对照。",
+      "党争背景。",
+      "英文名的含义。"
+    ],
+    "editions": [
+      "通行中译《苏东坡传》（张振玉、宋碧云等译本）。",
+      "英文本 The Gay Genius（1947 John Day）。"
+    ],
+    "order": "顺读；与苏轼作品页连读。"
+  },
+  "pending": [
+    "出版年份（1947）与译者口径待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B112"
+  ],
+  "year_source": "B112",
+  "author_source": "B112",
+  "related_works": [
+    "jinghuayanyun",
+    "shenghuodedesu",
+    "wuguoyuwumin"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "英文写就的东坡心灵史",
+    "cards": [
+      {
+        "title": "The Gay Genius",
+        "text": "书名：快乐的天才"
+      },
+      {
+        "title": "东坡的一生",
+        "text": "从眉山到海南的行程"
+      },
+      {
+        "title": "王安石变法",
+        "text": "新旧党争的政治背景"
+      },
+      {
+        "title": "黄州与惠州儋州",
+        "text": "三次贬谪的地理"
+      },
+      {
+        "title": "中西读者",
+        "text": "以英语向西方介绍苏东坡"
+      }
+    ]
+  }
+}

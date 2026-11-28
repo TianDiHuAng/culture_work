@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 220" width="100%" role="img" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif">
+<rect x="0" y="0" width="680" height="220" fill="#fdf9f1" rx="10"/>
+<rect x="246.5" y="16" width="226.4" height="36" rx="8" fill="#8c3b3b"/>
+<text x="359.7" y="40.0" font-size="16" fill="#fff" text-anchor="middle">人类群星闪耀时（约1927）</text>
+<line x1="359.7" y1="52" x2="76.2" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="112.4" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="76.2" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">拜占庭的陷落</text>
+<text x="76.2" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">1453年的一道小门</text>
+<line x1="359.7" y1="52" x2="75.5" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="111.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="75.5" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">滑铁卢的一分钟</text>
+<text x="75.5" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">格鲁希的迟疑</text>
+<line x1="359.7" y1="52" x2="95.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="150.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="95.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">越洋电缆</text>
+<text x="95.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">菲尔德的执念（篇目待核）</text>
+<line x1="359.7" y1="52" x2="74.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="108.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="74.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">南极的竞赛</text>
+<text x="74.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">斯科特的最后行军</text>
+<line x1="359.7" y1="52" x2="95.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="150.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="95.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">黄金国的发现</text>
+<text x="95.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">苏特尔的悲剧（篇目待核）</text>
+<text x="340.0" y="210" font-size="12" fill="#8a8378" text-anchor="middle">决定历史的十四个瞬间</text>
+</svg>

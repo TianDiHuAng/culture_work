@@ -1,0 +1,106 @@
+{
+  "id": "xiliu",
+  "title": "西流",
+  "original_title": "A Further Range",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "frost",
+  "author_name": "弗罗斯特",
+  "year_display": "1936年",
+  "year_sort": 1936,
+  "background": [
+    "出版背景（作者页 Britannica 条目口径：普利策获奖诗集）：1936年出版，次年获普利策奖（通说待核）——弗罗斯特第三座普利策。",
+    "书名“更远的山脉”：向西流的扩张之喻——个人与国家的前进（通说解读）。",
+    "它在田园诗外加入更多论辩性的诗（通说解读）。"
+  ],
+  "outline": [
+    "田园的延续：新英格兰农场的四季与劳作。",
+    "论辩的诗：以诗参与30年代的公共争论（通说解读）。",
+    "荒芜的自省：Desert Places 之类的内省名篇（篇目待核）。",
+    "收束：以“继续西行”的意志作结。"
+  ],
+  "characters": [
+    {
+      "name": "继续西行的人",
+      "identity": "诗中的“我”",
+      "note": "以地理写精神的前进（通说解读）。"
+    }
+  ],
+  "themes": [
+    "田园与论辩的双声：弗罗斯特的复杂性。",
+    "向西的隐喻：American 前进论的诗歌版。",
+    "年龄的 wisdom：五十岁后的自省。"
+  ],
+  "influence": [
+    {
+      "text": "《Robert Frost — Encyclopaedia Britannica》（B154）：该作见于弗罗斯特作者页代表作品载记，为进入弗罗斯特文学版图的标准入口之一。",
+      "source": "B154"
+    },
+    {
+      "text": "弗罗斯特作者页（Britannica 条目）口径下的普利策诗集（通说待核）。",
+      "source": "B154"
+    },
+    {
+      "text": "与《新罕布什尔》《山间》连读（通说待核）。",
+      "source": "B154"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "篇目归属以权威版本为准。",
+      "30年代政治语境。",
+      "与《新罕布什尔》对照。"
+    ],
+    "editions": [
+      "通行中译见《弗罗斯特诗选》。",
+      "英文本 A Further Range（1936 Holt）。"
+    ],
+    "order": "随读。"
+  },
+  "pending": [
+    "篇目与获奖年份待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B154"
+  ],
+  "year_source": "B154",
+  "author_source": "B154",
+  "related_works": [
+    "bosidunyibei",
+    "frosite",
+    "shaoniandeyizhi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "再向西的田园与论辩",
+    "cards": [
+      {
+        "title": "西流之喻",
+        "text": "向西扩张的 American 梦（通说解读）"
+      },
+      {
+        "title": "《荒芜之地》? 名篇群",
+        "text": "“Desert Places”等（篇目待核）"
+      },
+      {
+        "title": "政治的锋芒",
+        "text": "30年代的诗论战"
+      },
+      {
+        "title": "农场与哲理",
+        "text": "新英格兰的又一圈"
+      },
+      {
+        "title": "普利策",
+        "text": "1937年再获普利策（通说待核）"
+      }
+    ]
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "id": "renleiqunxing_shanyao",
+  "title": "人类群星闪耀时",
+  "original_title": "Sternstunden der Menschheit",
+  "region": "奥地利",
+  "era": "现当代",
+  "era_detail": "20世纪",
+  "genre": "历史特写",
+  "genre_group": "散文",
+  "language": "德语",
+  "author_id": "zweig",
+  "author_name": "斯蒂芬·茨威格",
+  "year_display": "约1927年（后增订）",
+  "year_sort": 1927,
+  "background": [
+    "出版背景（作者页 Britannica 条目语境）：约1927年结集（后多次增订）——茨威格以文学笔法写“决定历史的瞬间”。",
+    "体裁：历史特写集——十四篇（增订后篇数待核）人物与时刻的特写。",
+    "它确立茨威格“心理史学”的通俗范式：以戏剧性瞬间写历史（通说解读）。"
+  ],
+  "outline": [
+    "瞬间的哲学：历史在某一秒转向——茨威格的史观（通说解读）。",
+    "名篇群：拜占庭的陷落、滑铁卢的一分钟、南极之争等（篇目依版本待核）。",
+    "失败者的荣耀：以败者写历史的温度（通说解读）。",
+    "特写的技艺：以小说笔法处理史料。"
+  ],
+  "characters": [
+    {
+      "name": "瞬间的人们",
+      "identity": "特写的对象",
+      "note": "以一分钟定成败的人物群像。"
+    },
+    {
+      "name": "茨威格",
+      "identity": "特写者",
+      "note": "以小说家的心理笔写史。"
+    }
+  ],
+  "themes": [
+    "瞬间的史观：历史由个人的一刻决定——美与偏颇并存。",
+    "失败者的写法：以败者立传。",
+    "文学与史学的边界：特写的文体实验。"
+  ],
+  "influence": [
+    {
+      "text": "《Stefan Zweig — Encyclopaedia Britannica》（B214）：该作见于斯蒂芬·茨威格作者页代表作品载记，为进入斯蒂芬·茨威格文学版图的标准入口之一。",
+      "source": "B214"
+    },
+    {
+      "text": "茨威格作者页（Britannica 条目）语境下的代表作；中文世界流传极广（通说待核）。",
+      "source": "B214"
+    },
+    {
+      "text": "篇目增订史与系年待核。",
+      "source": "B214"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "史实的文学化：区分史与文。",
+      "篇目依版本不同。",
+      "特写的戏剧化读法。"
+    ],
+    "editions": [
+      "通行中译《人类群星闪耀时》（高中甫等译本）。",
+      "德文原版 Sternstunden der Menschheit。"
+    ],
+    "order": "选读名篇；与《昨日的世界》连读。"
+  },
+  "pending": [
+    "结集年份与篇目待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B214"
+  ],
+  "year_source": "B214",
+  "author_source": "B214",
+  "related_works": [
+    "moshengnvrendelaixin",
+    "qunzhongyuquanli",
+    "zhifumuqin"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "决定历史的十四个瞬间",
+    "root": {
+      "label": "人类群星闪耀时（约1927）"
+    },
+    "children": [
+      {
+        "label": "拜占庭的陷落",
+        "sub": "1453年的一道小门"
+      },
+      {
+        "label": "滑铁卢的一分钟",
+        "sub": "格鲁希的迟疑"
+      },
+      {
+        "label": "越洋电缆",
+        "sub": "菲尔德的执念（篇目待核）"
+      },
+      {
+        "label": "南极的竞赛",
+        "sub": "斯科特的最后行军"
+      },
+      {
+        "label": "黄金国的发现",
+        "sub": "苏特尔的悲剧（篇目待核）"
+      }
+    ]
+  }
+}
