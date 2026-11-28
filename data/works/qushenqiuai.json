@@ -1,0 +1,111 @@
+{
+  "id": "qushenqiuai",
+  "title": "屈身求爱",
+  "original_title": "She Stoops to Conquer",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "18世纪",
+  "genre": "喜剧",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "geerdesimisi",
+  "author_name": "哥尔德斯密斯",
+  "year_display": "1773年",
+  "year_sort": 1773,
+  "background": [
+    "出版背景（B433）：1773年首演——This play has outlived almost all other English-language comedies（此剧的寿命超过18世纪初至19世纪末的几乎所有英语喜剧）。",
+    "题材：乡村一夜的错认喜剧——把私宅当旅店的年轻人与“屈身”的女主角。",
+    "它是英语喜剧史上罕见的常演剧目（通说解读）。"
+  ],
+  "outline": [
+    "错认：扬? 杨格们把哈德卡斯尔的宅邸当旅店——闹剧的引擎。",
+    "屈身：凯特以女侍身份接近羞怯的情人——身份的策略。",
+    "假疯与真病：以托尼的恶作剧写乡下的放肆（通说待核）。",
+    "收束：双双成婚——以错认的解除收束。"
+  ],
+  "characters": [
+    {
+      "name": "凯特·哈德卡斯尔",
+      "identity": "屈身的女主角",
+      "note": "以策略写爱情的主动（通说解读）。"
+    },
+    {
+      "name": "马洛",
+      "identity": "羞怯的绅士",
+      "note": "以两面人写欲望与礼貌的分裂。"
+    }
+  ],
+  "themes": [
+    "闹剧的复兴：以错认接续莎翁喜剧的传统（通说解读）。",
+    "阶级与礼貌：以“屈身”写身份的表演。",
+    "常演不衰：以B433的评价立其喜剧史地位（B433 载记）。"
+  ],
+  "influence": [
+    {
+      "text": "《Oliver Goldsmith — Encyclopaedia Britannica》（B433）：该作见于哥尔德斯密斯作者页代表作品载记。",
+      "source": "B433"
+    },
+    {
+      "text": "B433 载记：此剧寿命超过18世纪至19世纪末的几乎所有英语喜剧（B433 载记）。",
+      "source": "B433"
+    },
+    {
+      "text": "首演风波（1773）与演员细节待核。",
+      "source": "B433"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "18世纪乡村客栈背景。",
+      "人物的两面性（马洛）。",
+      "闹剧节奏。"
+    ],
+    "editions": [
+      "通行中译《屈身求爱》（多家译本）。",
+      "英文本 She Stoops to Conquer（1773）。"
+    ],
+    "order": "一口气读完。"
+  },
+  "pending": [
+    "首演细节待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B433"
+  ],
+  "year_source": "B433",
+  "author_source": "B433",
+  "related_works": [
+    "weikefeiererdemushi",
+    "zhongxiayezhimeng",
+    "hamlet"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "一场错认的求爱喜剧",
+    "cards": [
+      {
+        "title": "哈德卡斯尔的宅邸",
+        "text": "乡村客栈被误认为旅店"
+      },
+      {
+        "title": "错误的滑稽",
+        "text": "以错认启动全剧"
+      },
+      {
+        "title": "凯特“,屈身”",
+        "text": "女扮? 以降低身份接近情人（通说待核）"
+      },
+      {
+        "title": "品味派的失败",
+        "text": "以剧院对手的讽刺开场（通说待核）"
+      },
+      {
+        "title": "不朽的喜剧",
+        "text": "B433：has outlived almost all other English-language comedies"
+      }
+    ]
+  }
+}

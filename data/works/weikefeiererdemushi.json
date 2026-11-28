@@ -1,0 +1,112 @@
+{
+  "id": "weikefeiererdemushi",
+  "title": "威克菲尔德的牧师",
+  "original_title": "The Vicar of Wakefield",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "18世纪",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "geerdesimisi",
+  "author_name": "哥尔德斯密斯",
+  "year_display": "1766年",
+  "year_sort": 1766,
+  "background": [
+    "出版背景（B433）：1766年出版——“In 1766 Goldsmith revealed himself as a novelist with The Vicar of Wakefield (written in 1762), a portrait of village life”（1762年写就的乡村生活画卷）。",
+    "体裁：感伤小说的代表作（通说解读）——以牧师第一人称的_FAMILY叙事。",
+    "它是18世纪英国小说中道德温情的典范文本（通说解读）。"
+  ],
+  "outline": [
+    "家庭：牧师与妻子儿女的乡村生活——朴素的开场。",
+    "灾祸：火灾、骗婚、债务、监禁——接连而至。",
+    "诱拐与救出：女儿被乡绅掳走（通说待核）。",
+    "狱中布道：牧师以宽厚讲道——道德的顶点。",
+    "收束：真相揭开，善有善报——以巧合的团圆收束。"
+  ],
+  "characters": [
+    {
+      "name": "普里姆罗斯牧师",
+      "identity": "天真的牧师",
+      "note": "以善良写道德中心（B433 载记语境）。"
+    },
+    {
+      "name": "乡绅恶人",
+      "identity": "土地权力的恶（通说待核）",
+      "note": "以压迫写社会。"
+    }
+  ],
+  "themes": [
+    "感伤小说的道德剧场：以祸福写善的胜利。",
+    "乡村生活的画卷：以牧师家庭写18世纪英国乡村（B433 载记）。",
+    "巧合的诗学：以善的信念支撑叙事的运气。"
+  ],
+  "influence": [
+    {
+      "text": "《Oliver Goldsmith — Encyclopaedia Britannica》（B433）：该作见于哥尔德斯密斯作者页代表作品载记。",
+      "source": "B433"
+    },
+    {
+      "text": "B433 载记：1766年刊出的乡村生活画卷（B433 载记）。",
+      "source": "B433"
+    },
+    {
+      "text": "1762年写作与刊行波折（书商押稿说）待核。",
+      "source": "B433"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "感伤小说的文体（sentimentalism）。",
+      "18世纪乡村社会背景。",
+      "巧合收尾的读法。"
+    ],
+    "editions": [
+      "通行中译《威克菲尔德的牧师》（多家译本）。",
+      "英文本 The Vicar of Wakefield（1766）。"
+    ],
+    "order": "顺读；重点读狱中布道一章。"
+  },
+  "pending": [
+    "写作与刊行波折待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B433"
+  ],
+  "year_source": "B433",
+  "author_source": "B433",
+  "related_works": [
+    "shizhangshijieshi",
+    "yijiubasi",
+    "renxingdejiasuo"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "乡村牧师家庭的祸福记",
+    "cards": [
+      {
+        "title": "普里姆罗斯牧师",
+        "text": "善良天真的乡村牧师（B433 载记）"
+      },
+      {
+        "title": "福祸的循环",
+        "text": "以一连串灾难写道德考验"
+      },
+      {
+        "title": "奥尔温? 女儿们的婚事",
+        "text": "以诱拐与骗婚写乡绅的恶（通说待核）"
+      },
+      {
+        "title": "狱中的布道",
+        "text": "以监禁中的宽厚收束"
+      },
+      {
+        "title": "善有善报",
+        "text": "以巧合的团圆收束"
+      }
+    ]
+  }
+}

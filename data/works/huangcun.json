@@ -1,0 +1,109 @@
+{
+  "id": "huangcun",
+  "title": "荒村",
+  "original_title": "The Deserted Village",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "18世纪",
+  "genre": "长诗",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "geerdesimisi",
+  "author_name": "哥尔德斯密斯",
+  "year_display": "1770年",
+  "year_sort": 1770,
+  "background": [
+    "出版背景（通说待核）：1770年出版——以假想的村庄“甜蜜的奥本”写圈地运动时代的乡村流散（通说待核）。",
+    "体裁：英雄双行体田园挽歌——英国诗歌中怀念乡村的名篇（通说解读）。",
+    "“乡村教师”与“村中传道士”两段画像成为英语诗歌的名段（通说解读）。"
+  ],
+  "outline": [
+    "奥本的回忆：以童年乡村的欢愉开场。",
+    "教师画像：以“灵妙的教师”写知识者的朴素尊严（通说待核）。",
+    "流散：以财富的集中写村庄的荒芜。",
+    "告别：以漂泊美洲的想象收束。"
+  ],
+  "characters": [
+    {
+      "name": "乡村教师",
+      "identity": "画像的人物",
+      "note": "以朴素写尊严（通说解读）。"
+    },
+    {
+      "name": "流散的村民",
+      "identity": "圈地时代的牺牲者",
+      "note": "以流散写经济变革。"
+    }
+  ],
+  "themes": [
+    "田园挽歌的政治性：以怀旧写圈地的批判（通说解读）。",
+    "画像诗的传统：以人物速写丰富叙事诗。",
+    "感伤主义的音调：与《牧师》互证。"
+  ],
+  "influence": [
+    {
+      "text": "《Oliver Goldsmith — Encyclopaedia Britannica》（B433）：该作见于哥尔德斯密斯作者页代表作品载记。",
+      "source": "B433"
+    },
+    {
+      "text": "作者页（B433）语境下的诗歌代表作（通说待核）。",
+      "source": "B433"
+    },
+    {
+      "text": "“奥本”原型的地理争议待核。",
+      "source": "B433"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "英雄双行体的节奏。",
+      "圈地运动背景。",
+      "怀旧与批判的双读。"
+    ],
+    "editions": [
+      "通行中译《荒村》（多家译本）。",
+      "英文本 The Deserted Village（1770）。"
+    ],
+    "order": "朗读式通读。"
+  },
+  "pending": [
+    "原型争议与细节待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B433"
+  ],
+  "year_source": "B433",
+  "author_source": "B433",
+  "related_works": [
+    "qushenqiuai",
+    "weikefeiererdemushi"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": " enclosure 时代的田园挽歌",
+    "root": {
+      "label": "荒村（1770）"
+    },
+    "children": [
+      {
+        "label": "甜蜜的奥本",
+        "sub": "以记忆中的乡村开场"
+      },
+      {
+        "label": "牧师的画像",
+        "sub": "以村庄教师写朴素的尊严"
+      },
+      {
+        "label": "圈地的流散",
+        "sub": "以财富集中写人口流失（通说待核）"
+      },
+      {
+        "label": "漂泊的结束",
+        "sub": "以移民者的告别收束"
+      }
+    ]
+  }
+}

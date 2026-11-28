@@ -1,0 +1,73 @@
+{
+  "id": "geerdesimisi",
+  "name": "哥尔德斯密斯",
+  "foreign_name": "Oliver Goldsmith（奥利弗·哥尔德斯密斯，1730-11-10 — 1774-04-04）",
+  "country": "爱尔兰",
+  "birth": "1730-11-10",
+  "death": "1774-04-04",
+  "birth_year": 1730,
+  "death_year": 1774,
+  "era": "近代",
+  "summary": "爱尔兰裔英国作家——小说《威克菲尔德的牧师》（1766，乡村生活的画卷，B433）、喜剧《屈身求爱》（1773，其寿命超过同期几乎全部英语喜剧，B433）、长诗《荒村》（1770）的作者。兼具小说家、剧作家与诗人身份的18世纪文坛怪杰（通说解读）。",
+  "timeline": [
+    {
+      "year": 1730,
+      "text": "生于爱尔兰西米斯郡（Britannica：born Nov. 10, 1730, in Kilkenny West, County Westmeath, Ireland）。",
+      "src": "B433"
+    },
+    {
+      "year": 1762,
+      "text": "写成《威克菲尔德的牧师》（B433 载记 written in 1762）。",
+      "src": "B433"
+    },
+    {
+      "year": 1766,
+      "text": "小说刊出——以小说家身份亮相（B433）。",
+      "src": "B433"
+    },
+    {
+      "year": 1770,
+      "text": "《荒村》出版（通说待核）。",
+      "src": "B433"
+    },
+    {
+      "year": 1773,
+      "text": "《屈身求爱》首演（B433 载记语境）。",
+      "src": "B433"
+    },
+    {
+      "year": 1774,
+      "text": "卒于伦敦，年仅43岁（Britannica：died April 4, 1774, in London, aged 43）。",
+      "src": "B433"
+    }
+  ],
+  "major_works": [
+    {
+      "work_id": "weikefeiererdemushi",
+      "note": "1766年刊出（B433 载记）"
+    },
+    {
+      "work_id": "qushenqiuai",
+      "note": "常演不衰的喜剧（B433 载记）"
+    },
+    {
+      "work_id": "huangcun",
+      "note": "田园挽歌（通说待核）"
+    }
+  ],
+  "style": [
+    "感伤与幽默的合体：以天真写道德（通说解读）。",
+    "乡村的挽歌：以怀旧写经济变革（通说解读）。",
+    "多体裁的游走：以小说/戏剧/诗歌三栖（B433 载记语境）。"
+  ],
+  "status": "Britannica 载记：1766年以小说家亮相；其喜剧寿命超过同期几乎全部英语喜剧（B433）。",
+  "sources": [
+    "B433"
+  ],
+  "dates_source": "B433",
+  "pending": [
+    "《牧师》刊行波折（书商押稿说）待核。",
+    "《屈身求爱》首演风波待核。",
+    "《荒村》奥本原型争议待核。"
+  ]
+}
