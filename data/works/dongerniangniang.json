@@ -1,0 +1,100 @@
+{
+  "id": "dongerniangniang",
+  "title": "冬儿姑娘",
+  "original_title": "冬儿姑娘",
+  "region": "中国",
+  "era": "现当代",
+  "era_detail": "20世纪",
+  "genre": "短篇小说集",
+  "genre_group": "小说",
+  "language": "中文",
+  "author_id": "bingxin",
+  "author_name": "冰心",
+  "year_display": "1935年",
+  "year_sort": 1935,
+  "background": [
+    "出版背景（作者页 Britannica 条目：Donger guniang (1935)）：1935年出版——冰心三十年代为儿童写作的小说集（篇目待核）。",
+    "题材：北方穷家的女孩冬儿——以倔强与勤劳写底层女孩的成长（通说待核）。",
+    "它接续《姑姑》，延续冰心为儿童与底层写作的轨迹（通说解读）。"
+  ],
+  "outline": [
+    "冬儿的家世：以穷家的孤女开场（通说待核）。",
+    "倔强：以顶嘴与胆大写女孩的锋芒。",
+    "闯世界：以谋生写成长。"
+  ],
+  "characters": [
+    {
+      "name": "冬儿",
+      "identity": "倔强的穷家女孩",
+      "note": "以底层女孩写生命力（通说待核）。"
+    }
+  ],
+  "themes": [
+    "底层的儿童：以穷家女孩写三十年代的儿童文学（通说解读）。",
+    "口述的语调：以母亲讲述串起（通说待核）。",
+    "与《姑姑》《关于女人》连读。"
+  ],
+  "influence": [
+    {
+      "text": "《Bingxin — Encyclopaedia Britannica》（B279）：该作见于冰心作者页代表作品载记。",
+      "source": "B279"
+    },
+    {
+      "text": "冰心作者页（Britannica 条目）列举 Donger guniang (1935)（B 载记）。",
+      "source": "B279"
+    },
+    {
+      "text": "篇目与情节待核。",
+      "source": "B279"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "篇目信息稀缺——以权威版本为准。",
+      "北方口语。",
+      "与《姑姑》对照。"
+    ],
+    "editions": [
+      "通行中译即中文原版（收入《冰心全集》）。"
+    ],
+    "order": "待核后读。"
+  },
+  "pending": [
+    "篇目与情节待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B279"
+  ],
+  "year_source": "B279",
+  "author_source": "B279",
+  "related_works": [
+    "fanxingchunshui",
+    "guanyunvren",
+    "gugu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "北方女孩子的倔强之书",
+    "cards": [
+      {
+        "title": "冬儿",
+        "text": "北方穷家的倔强姑娘"
+      },
+      {
+        "title": "母亲的口吻",
+        "text": "以母亲的讲述串起（通说待核）"
+      },
+      {
+        "title": "闯世界",
+        "text": "以打工与谋生写成长"
+      },
+      {
+        "title": "B 载记",
+        "text": "Britannica：Donger guniang (1935)"
+      }
+    ]
+  }
+}
