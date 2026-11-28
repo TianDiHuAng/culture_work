@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 220" width="100%" role="img" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif">
+<rect x="0" y="0" width="680" height="220" fill="#fdf9f1" rx="10"/>
+<rect x="188.7" y="16" width="162.4" height="36" rx="8" fill="#8c3b3b"/>
+<text x="269.9" y="40.0" font-size="16" fill="#fff" text-anchor="middle">天秤星座（1988）</text>
+<line x1="269.9" y1="52" x2="85.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="130.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="85.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">奥斯瓦尔德</text>
+<text x="85.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">从少年到刺杀者的弧线</text>
+<line x1="269.9" y1="52" x2="83.9" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="127.8" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="83.9" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">档案员布兰奇</text>
+<text x="83.9" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">CIA老档案员的秘密史</text>
+<line x1="269.9" y1="52" x2="74.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="108.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="74.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">阴谋的重构</text>
+<text x="74.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">小说家的历史补笔</text>
+<line x1="269.9" y1="52" x2="69.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="98.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="69.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">天秤座的平衡</text>
+<text x="69.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">偶然与计划的秤</text>
+<text x="340.0" y="210" font-size="12" fill="#8a8378" text-anchor="middle">刺杀案的虚构重演</text>
+</svg>
