@@ -1,0 +1,100 @@
+{
+  "id": "sirende",
+  "title": "死亡的自然主义者",
+  "original_title": "Death of a Naturalist",
+  "region": "爱尔兰",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "heaney",
+  "author_name": "谢默斯·希尼",
+  "year_display": "1966年（Britannica B421：Death of a Naturalist (1966)——'prizewinning first major collection'）",
+  "year_sort": 1966,
+  "background": [
+    "Britannica（B421）：'prizewinning first major collection'——'Digging'与'Mid-Term Break'。",
+    "Britannica（B421）：'Digging'——'Between my finger and my thumb / The squat pen rests. / I'll dig with it.'",
+    "Britannica（B421）：1995诺奖——'lyrical beauty and ethical depth'。"
+  ],
+  "outline": [
+    "（通说待核——B421未载全篇目）'挖掘'：笔如锹的诗人宣言。",
+    "（通说待核）'中期休息'：弟弟之死的哀歌。"
+  ],
+  "characters": [
+    {
+      "name": "抒情'我'",
+      "identity": "挖土者的儿子",
+      "note": "（B421 语境）"
+    }
+  ],
+  "themes": [
+    "'挖掘'：笔如锹（B421：'I'll dig with it.'）。",
+    "乡村生活的死亡与成长（通说待核）。",
+    "'日常奇迹与活着的过去'（B421：everyday miracles）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：'prizewinning first major collection'（B421）。",
+      "source": "B421"
+    },
+    {
+      "text": "Britannica：1995诺奖（B421 交叉）。",
+      "source": "B421"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "北爱尔兰方言。",
+      "'自然主义者'的传统与颠覆。"
+    ],
+    "editions": [
+      "《死亡的自然主义者》中译名（《一位自然主义者之死》）待核。",
+      "英文原版。"
+    ],
+    "order": "希尼首选；后接《北方》。"
+  },
+  "pending": [
+    "篇目核对（B421载Digging/Mid-Term Break）。",
+    "1966年出版（Faber说）待核。",
+    "'挖掘'细节核对（B421已载引文）。"
+  ],
+  "sources": [
+    "B421"
+  ],
+  "year_source": "B421",
+  "author_source": "B421",
+  "related_works": [
+    "songge1819",
+    "nianzhu",
+    "geer"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《死亡的自然主义者》挖掘结构图",
+    "cards": [
+      {
+        "title": "笔",
+        "text": "如锹的挖掘（B421）",
+        "color": "main"
+      },
+      {
+        "title": "自然",
+        "text": "泥炭与土豆（通说）",
+        "color": "gold"
+      },
+      {
+        "title": "死亡",
+        "text": "弟弟的哀歌（通说）",
+        "color": "antagonist"
+      },
+      {
+        "title": "北爱尔兰",
+        "text": "乡村的起点（B421）",
+        "color": "family"
+      }
+    ]
+  }
+}

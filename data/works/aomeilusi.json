@@ -1,0 +1,105 @@
+{
+  "id": "aomeilusi",
+  "title": "奥梅罗斯",
+  "original_title": "Omeros",
+  "region": "圣卢西亚",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "长诗",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "walcott",
+  "author_name": "德里克·沃尔科特",
+  "year_display": "1990年（Britannica B420：Omeros (1990)——诺贝尔前两年）",
+  "year_sort": 1990,
+  "background": [
+    "Britannica（B420）：'retells the dramas of Homer's ancient Greek epics the Iliad and Odyssey'——20世纪加勒比背景，渔民与出租车司机为英雄。",
+    "Britannica（B420）：沃尔科特——1992诺奖——'first Caribbean author to win'。",
+    "Britannica（B420）：'lush in style and incantatory in mood'。"
+  ],
+  "outline": [
+    "（通说待核——B420未载细节）希腊史诗的加勒比重述：渔民/出租车司机/女佣。",
+    "（通说待核）圣卢西亚的'海'与'流浪'。"
+  ],
+  "characters": [
+    {
+      "name": "阿基利",
+      "identity": "渔民（阿基琉斯对应）",
+      "note": "（通说待核，B420未载）"
+    },
+    {
+      "name": "海伦",
+      "identity": "女佣（海伦对应）",
+      "note": "（通说待核）"
+    }
+  ],
+  "themes": [
+    "荷马史诗的加勒比重述（B420）。",
+    "殖民史与流散（通说待核）。",
+    "'风格华丽、咒语般'（B420）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：1992诺奖——'first Caribbean author to win'（B420）。",
+      "source": "B420"
+    },
+    {
+      "text": "Britannica：'lush in style and incantatory in mood'（B420）。",
+      "source": "B420"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "荷马史诗的加勒比映射。",
+      "多线叙事的七卷结构。"
+    ],
+    "editions": [
+      "《奥梅罗斯》中译本（人民文学等——通说待核）。",
+      "英文原版。"
+    ],
+    "order": "沃尔科特代表作；诺奖前两年出版。"
+  },
+  "pending": [
+    "阿基利/海伦人名核对（通说）。",
+    "1990年出版细节待核。",
+    "七卷结构核对。"
+  ],
+  "sources": [
+    "B420"
+  ],
+  "year_source": "B420",
+  "author_source": "B420",
+  "related_works": [
+    "shenglisong",
+    "yuanhui",
+    "jierusalem"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《奥梅罗斯》加勒比重述图",
+    "cards": [
+      {
+        "title": "荷马",
+        "text": "史诗的加勒比重述（B420）",
+        "color": "gold"
+      },
+      {
+        "title": "渔民",
+        "text": "当代的英雄（通说）",
+        "color": "main"
+      },
+      {
+        "title": "圣卢西亚",
+        "text": "加勒比的海（通说）",
+        "color": "family"
+      },
+      {
+        "title": "流散",
+        "text": "殖民的记忆（通说）",
+        "color": "antagonist"
+      }
+    ]
+  }
+}

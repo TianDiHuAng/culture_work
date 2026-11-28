@@ -1,0 +1,63 @@
+{
+  "id": "walcott",
+  "name": "德里克·沃尔科特",
+  "foreign_name": "Derek Walcott（德里克·沃尔科特，1930-01-23—2017-03-17）",
+  "country": "圣卢西亚",
+  "birth": 1930,
+  "death": 2017,
+  "birth_year": 1930,
+  "death_year": 2017,
+  "era": "现当代",
+  "summary": "沃尔科特，圣卢西亚Castries生，诗人与剧作家——1992年诺贝尔文学奖——'first Caribbean author to win'（首位加勒比得主——B420）——'for a poetic oeuvre of great luminosity, sustained by a historical vision'（B420）。Omeros（奥梅罗斯, 1990）——'retells the dramas of Homer's ancient Greek epics the Iliad and Odyssey'——20世纪加勒比背景（B420）。'lush in style and incantatory in mood'（风格华丽、咒语般——B420）。约30部剧——Dream on Monkey Mountain 获 Obie Award（B420）。",
+  "timeline": [
+    {
+      "year": 1930,
+      "text": "1月23日生于圣卢西亚Castries（B420）。",
+      "src": "B420"
+    },
+    {
+      "year": 1990,
+      "text": "Omeros（奥梅罗斯）——诺贝尔前两年（B420）。",
+      "src": "B420"
+    },
+    {
+      "year": 1992,
+      "text": "获诺贝尔文学奖——首位加勒比得主（B420）。",
+      "src": "B420"
+    },
+    {
+      "year": 2017,
+      "text": "3月17日卒于Cap Estate（B420）。",
+      "src": "B420"
+    }
+  ],
+  "major_works": [
+    {
+      "work_id": "aomeilusi",
+      "note": "1990（B420）"
+    },
+    {
+      "title": "爱与爱之后",
+      "note": "（B420：Sea Grapes (1976)——含'Love After Love'——中译名待核）"
+    },
+    {
+      "title": "猴子山上的梦",
+      "note": "（B420：Dream on Monkey Mountain (1967)——Obie Award——中译名待核）"
+    }
+  ],
+  "style": [
+    "'风格华丽、咒语般'（B420：lush in style and incantatory in mood）。",
+    "荷马史诗的加勒比重述（B420：Omeros）。",
+    "'历史视野的光辉'（B420：poetic oeuvre of great luminosity）。"
+  ],
+  "status": "Britannica 定位沃尔科特为1992诺奖得主、首位加勒比诺奖作家（B420）。",
+  "sources": [
+    "B420"
+  ],
+  "dates_source": "B420",
+  "pending": [
+    "Omeros 通行译名（《奥梅罗斯》）待核。",
+    "'Love After Love'通行译名待核。",
+    "'约30部剧'总数核对（B420口径）。"
+  ]
+}
