@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 220" width="100%" role="img" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif">
+<rect x="0" y="0" width="680" height="220" fill="#fdf9f1" rx="10"/>
+<rect x="239.1" y="16" width="146.4" height="36" rx="8" fill="#8c3b3b"/>
+<text x="312.3" y="40.0" font-size="16" fill="#fff" text-anchor="middle">马伯乐（1940）</text>
+<line x1="312.3" y1="52" x2="85.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="130.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="85.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">马伯乐</text>
+<text x="85.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">怕死的知识分子逃难家</text>
+<line x1="312.3" y1="52" x2="76.8" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="113.6" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="76.8" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">青岛—上海—汉口</text>
+<text x="76.8" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">一路难民的路线图</text>
+<line x1="312.3" y1="52" x2="69.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="98.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="69.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">太太与孩子们</text>
+<text x="69.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">逃难队伍的行李</text>
+<line x1="312.3" y1="52" x2="68.5" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="97.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="68.5" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">省钱的艺术</text>
+<text x="68.5" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">抠门的自洽逻辑</text>
+<line x1="312.3" y1="52" x2="69.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="98.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="69.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">未完成的下卷</text>
+<text x="69.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">作者猝逝的断点</text>
+<text x="340.0" y="210" font-size="12" fill="#8a8378" text-anchor="middle">一个逃难者的滑稽史诗</text>
+</svg>

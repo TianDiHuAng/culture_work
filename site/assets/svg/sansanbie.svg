@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="100%" role="img" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif">
+<rect x="0" y="0" width="680" height="400" fill="#fdf9f1" rx="10"/>
+<rect x="14" y="40" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="14" y="40" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="114.0" y="66.0" font-size="15" fill="#3a3a3a" text-anchor="middle">新安吏</text>
+<text x="24" y="104.0" font-size="12" fill="#555">中男绝短小，何以守王城</text>
+<rect x="228" y="40" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="228" y="40" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="328.0" y="66.0" font-size="15" fill="#3a3a3a" text-anchor="middle">石壕吏</text>
+<text x="238" y="104.0" font-size="12" fill="#555">夜捉人的一夜</text>
+<rect x="442" y="40" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="442" y="40" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="542.0" y="66.0" font-size="15" fill="#3a3a3a" text-anchor="middle">潼关吏</text>
+<text x="452" y="104.0" font-size="12" fill="#555">关城的忧思</text>
+<rect x="14" y="174" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="14" y="174" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="114.0" y="200.0" font-size="15" fill="#3a3a3a" text-anchor="middle">新婚别</text>
+<text x="24" y="238.0" font-size="12" fill="#555">暮婚晨告别</text>
+<rect x="228" y="174" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="228" y="174" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="328.0" y="200.0" font-size="15" fill="#3a3a3a" text-anchor="middle">垂老别</text>
+<text x="238" y="238.0" font-size="12" fill="#555">子孙阵亡尽的老者</text>
+<rect x="442" y="174" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="442" y="174" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="542.0" y="200.0" font-size="15" fill="#3a3a3a" text-anchor="middle">无家别</text>
+<text x="452" y="238.0" font-size="12" fill="#555">败卒归而无家</text>
+<text x="340.0" y="390" font-size="12" fill="#8a8378" text-anchor="middle">六首诗里的乱世人民</text>
+</svg>
