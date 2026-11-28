@@ -1,0 +1,95 @@
+{
+  "id": "dangzidingxiang",
+  "title": "当紫丁香在庭院中开放时",
+  "original_title": "When Lilacs Last in the Dooryard Bloom'd",
+  "region": "美国",
+  "era": "近代",
+  "era_detail": "19世纪60年代",
+  "genre": "挽诗",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "whitman",
+  "author_name": "沃尔特·惠特曼",
+  "year_display": "作者页注记：Britannica列举——林肯挽歌",
+  "year_sort": 1865,
+  "background": [
+    "作者页注记：当紫丁香——林肯挽歌（Britannica列举）。",
+    "Britannica：惠特曼草叶集作者。",
+    "题材通说待核：林肯遇刺挽歌。"
+  ],
+  "outline": [
+    "通说待核：林肯挽歌紫丁香星辰画眉鸟。",
+    "通说待核：棺材穿越美国。"
+  ],
+  "characters": [
+    {
+      "name": "林肯隐指",
+      "identity": "被悼者",
+      "note": "通说待核"
+    }
+  ],
+  "themes": [
+    "林肯挽歌B注记。",
+    "三重意象通说待核。",
+    "民主哀悼通说待核。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：林肯挽歌（注记）。",
+      "source": "B386"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "挽歌长结构。",
+      "内战史。"
+    ],
+    "editions": [
+      "当紫丁香中译本待核。"
+    ],
+    "order": "惠特曼挽歌首选。"
+  },
+  "pending": [
+    "1865年发表待核。",
+    "三重意象待核。",
+    "林肯遇刺日期待核。"
+  ],
+  "sources": [
+    "B386"
+  ],
+  "year_source": "B386",
+  "author_source": "B386",
+  "related_works": [
+    "fugugu",
+    "caoyeji",
+    "adonisi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《当紫丁香》挽歌图",
+    "cards": [
+      {
+        "title": "紫丁香",
+        "text": "庭院的花",
+        "color": "gold"
+      },
+      {
+        "title": "星辰",
+        "text": "西方",
+        "color": "main"
+      },
+      {
+        "title": "棺材",
+        "text": "穿越大地",
+        "color": "family"
+      },
+      {
+        "title": "林肯",
+        "text": "被悼总统",
+        "color": "antagonist"
+      }
+    ]
+  }
+}

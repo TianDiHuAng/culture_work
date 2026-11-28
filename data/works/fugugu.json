@@ -1,0 +1,95 @@
+{
+  "id": "fugugu",
+  "title": "桴鼓集",
+  "original_title": "Drum-Taps",
+  "region": "美国",
+  "era": "近代",
+  "era_detail": "19世纪60年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "whitman",
+  "author_name": "沃尔特·惠特曼",
+  "year_display": "1865年（Britannica：桴鼓集1865——内战诗）",
+  "year_sort": 1865,
+  "background": [
+    "作者页注记：桴鼓集——内战诗（Britannica）。",
+    "Britannica：惠特曼草叶集作者。",
+    "题材通说待核：内战诗。"
+  ],
+  "outline": [
+    "通说待核：内战诗战鼓哀悼。",
+    "通说待核：oh captain不采为引文。"
+  ],
+  "characters": [
+    {
+      "name": "抒情我",
+      "identity": "战地护理者",
+      "note": "通说待核"
+    }
+  ],
+  "themes": [
+    "内战诗B注记。",
+    "战地护理通说待核。",
+    "民主哀悼通说待核。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：桴鼓集内战诗。",
+      "source": "B386"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "自由体叙事。",
+      "内战史。"
+    ],
+    "editions": [
+      "桴鼓集中译本待核。"
+    ],
+    "order": "惠特曼战争篇。"
+  },
+  "pending": [
+    "1865年出版待核。",
+    "林肯交叉核对。",
+    "篇目核对。"
+  ],
+  "sources": [
+    "B386"
+  ],
+  "year_source": "B386",
+  "author_source": "B386",
+  "related_works": [
+    "caoyeji",
+    "gangyuyan",
+    "sangeshibing"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《桴鼓集》内战图",
+    "cards": [
+      {
+        "title": "战鼓",
+        "text": "内战节奏",
+        "color": "antagonist"
+      },
+      {
+        "title": "护理",
+        "text": "见证",
+        "color": "main"
+      },
+      {
+        "title": "民主",
+        "text": "哀悼",
+        "color": "gold"
+      },
+      {
+        "title": "草叶",
+        "text": "延续",
+        "color": "family"
+      }
+    ]
+  }
+}

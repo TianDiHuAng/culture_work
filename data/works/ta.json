@@ -1,0 +1,95 @@
+{
+  "id": "ta",
+  "title": "塔",
+  "original_title": "The Tower",
+  "region": "爱尔兰",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "yeats",
+  "author_name": "威廉·巴特勒·叶芝",
+  "year_display": "1928年（Britannica：塔1928——晚年双璧）",
+  "year_sort": 1928,
+  "background": [
+    "作者页注记：塔1928/盘旋的楼梯1929——晚年双璧。",
+    "Britannica：叶芝1923诺奖。",
+    "题材通说待核：老年沉思。"
+  ],
+  "outline": [
+    "通说待核：驶向拜占庭等名篇。",
+    "通说待核：塔精神堡垒。"
+  ],
+  "characters": [
+    {
+      "name": "抒情我",
+      "identity": "老年诗人",
+      "note": "通说待核"
+    }
+  ],
+  "themes": [
+    "老年与艺术通说待核。",
+    "塔精神堡垒书名。",
+    "晚年双璧B注记。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：1923诺奖。",
+      "source": "B386"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "象征主义。",
+      "爱尔兰神话。"
+    ],
+    "editions": [
+      "塔中译本待核。"
+    ],
+    "order": "叶芝晚年首选。"
+  },
+  "pending": [
+    "篇目核对。",
+    "1928年出版待核。",
+    "双璧核对。"
+  ],
+  "sources": [
+    "B386"
+  ],
+  "year_source": "B386",
+  "author_source": "B386",
+  "related_works": [
+    "songge1819",
+    "milaerdun",
+    "jiefangpu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《塔》老年沉思图",
+    "cards": [
+      {
+        "title": "塔",
+        "text": "精神堡垒",
+        "color": "gold"
+      },
+      {
+        "title": "老年",
+        "text": "沉思",
+        "color": "main"
+      },
+      {
+        "title": "拜占庭",
+        "text": "理想",
+        "color": "family"
+      },
+      {
+        "title": "1923",
+        "text": "诺奖",
+        "color": "antagonist"
+      }
+    ]
+  }
+}
