@@ -1,0 +1,100 @@
+{
+  "id": "zhancheshangdechengke",
+  "title": "战车上的乘客",
+  "original_title": "Riders in the Chariot",
+  "region": "澳大利亚",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "white",
+  "author_name": "帕特里克·怀特",
+  "year_display": "1961年（Britannica B359：Riders in the Chariot (1961)——'conception of Australia'之作）",
+  "year_sort": 1961,
+  "background": [
+    "Britannica（B359）：Riders in the Chariot——怀特'conception of Australia'之作之一。",
+    "Britannica（B359）：'His deepest concern is for man's sense of isolation and his search for meaning.'",
+    "题材（通说待核）：四位'异类'共享'战车'的幻觉——犹太人/土著/清洗工/女画家。"
+  ],
+  "outline": [
+    "（通说待核）四位边缘人的'战车'幻象。",
+    "（通说待核）'以赛亚'战车的神秘解读（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "四位'乘客'",
+      "identity": "异类",
+      "note": "（通说待核，B359未载）"
+    }
+  ],
+  "themes": [
+    "'战车'的神秘共享（通说待核）。",
+    "'孤离感与意义追寻'（B359）。",
+    "多元的澳洲边缘（通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：'conception of Australia'之作（B359）。",
+      "source": "B359"
+    },
+    {
+      "text": "Britannica：'dense with myth, symbol, and allegory'（B359）。",
+      "source": "B359"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "'战车'的神秘主义。",
+      "多视角的嵌套。"
+    ],
+    "editions": [
+      "《战车上的乘客》中译名（《战车乘者》）待核。",
+      "英文原版。"
+    ],
+    "order": "怀特进阶；与《人树》对读。"
+  },
+  "pending": [
+    "四位乘客人名核对（通说）。",
+    "1961年出版细节待核。",
+    "'以赛亚'战车细节待核。"
+  ],
+  "sources": [
+    "B359"
+  ],
+  "year_source": "B359",
+  "author_source": "B359",
+  "related_works": [
+    "vosi",
+    "renshu",
+    "xilarenzuoba"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《战车上的乘客》神秘共享图",
+    "cards": [
+      {
+        "title": "战车",
+        "text": "'乘客'的共享（B359）",
+        "color": "gold"
+      },
+      {
+        "title": "四位",
+        "text": "边缘的异类（通说）",
+        "color": "main"
+      },
+      {
+        "title": "孤离",
+        "text": "'意义追寻'（B359）",
+        "color": "family"
+      },
+      {
+        "title": "神话",
+        "text": "密织的象征（B359）",
+        "color": "antagonist"
+      }
+    ]
+  }
+}

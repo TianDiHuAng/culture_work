@@ -1,0 +1,100 @@
+{
+  "id": "muxingdeshi2",
+  "title": "铺满泥土的头盔",
+  "original_title": "Přílba hlíny",
+  "region": "捷克",
+  "era": "近代",
+  "era_detail": "20世纪40年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "捷克语",
+  "author_id": "seifert",
+  "author_name": "雅罗斯拉夫·塞弗尔特",
+  "year_display": "1945年（Britannica B386：Přílba hlíny (1945; A Helmetful of Earth)——诗集列表）",
+  "year_sort": 1945,
+  "background": [
+    "Britannica（B386）：Přílba hlíny (1945; A Helmetful of Earth)——诗集列表。",
+    "Britannica（B386）：塞弗尔特——1984诺奖——'the first Czech'。",
+    "题材（通说待核）：二战刚结束的捷克——'泥土头盔'的战争记忆。"
+  ],
+  "outline": [
+    "（通说待核——B386未载篇目）战争刚结束的'泥土'哀歌。",
+    "（通说待核）布拉格的解放与失落。"
+  ],
+  "characters": [
+    {
+      "name": "抒情'我'",
+      "identity": "战争诗人",
+      "note": "（B386 语系）"
+    }
+  ],
+  "themes": [
+    "'泥土头盔'的战争记忆（书名语境——通说待核）。",
+    "1945年的捷克（B386 语境）。",
+    "'纯诗'与战争的对位（B386 交叉）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：Přílba hlíny (1945)（B386）。",
+      "source": "B386"
+    },
+    {
+      "text": "Britannica：1984诺奖（B386 交叉）。",
+      "source": "B386"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "二战捷克语境。",
+      "'泥土头盔'的隐喻。"
+    ],
+    "editions": [
+      "《铺满泥土的头盔》中译名（《泥土头盔》）待核。",
+      "捷克文原版（公有领域状态待核）。"
+    ],
+    "order": "塞弗尔特战争篇；与《披光》对读。"
+  },
+  "pending": [
+    "1945年出版细节待核。",
+    "篇目核对（B386未载）。",
+    "'泥土头盔'隐喻待核。"
+  ],
+  "sources": [
+    "B386"
+  ],
+  "year_source": "B386",
+  "author_source": "B386",
+  "related_works": [
+    "pishangguang",
+    "leishuizhongdechengshi",
+    "anhusiqu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《铺满泥土的头盔》战争哀歌图",
+    "cards": [
+      {
+        "title": "头盔",
+        "text": "泥土的战争（书名）",
+        "color": "antagonist"
+      },
+      {
+        "title": "1945",
+        "text": "解放与失落（通说）",
+        "color": "main"
+      },
+      {
+        "title": "布拉格",
+        "text": "战后的抒情（通说）",
+        "color": "gold"
+      },
+      {
+        "title": "1984",
+        "text": "诺奖的回望（B386交叉）",
+        "color": "family"
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "id": "renshu",
+  "title": "人树",
+  "original_title": "The Tree of Man",
+  "region": "澳大利亚",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "white",
+  "author_name": "帕特里克·怀特",
+  "year_display": "1955年（Britannica B359：The Tree of Man (1955)——'conception of Australia'之作）",
+  "year_sort": 1955,
+  "background": [
+    "Britannica（B359）：The Tree of Man——与 Voss/Riders in the Chariot 并列——反映怀特的'conception of Australia'。",
+    "Britannica（B359）：'His style is dense with myth, symbol, and allegory.'",
+    "题材（通说待核）：斯坦与艾米的'人树'——澳洲乡村夫妇的一生。"
+  ],
+  "outline": [
+    "（通说待核——B359未载剧情）斯坦与艾米：从垦荒到'树'的成长。",
+    "（通说待核）乡村的日常与'神'的注视。"
+  ],
+  "characters": [
+    {
+      "name": "斯坦·帕克",
+      "identity": "垦荒者",
+      "note": "（通说待核，B359未载）"
+    },
+    {
+      "name": "艾米",
+      "identity": "妻子",
+      "note": "（通说待核）"
+    }
+  ],
+  "themes": [
+    "'澳大利亚的自我定义'（B359：growth and self-definition）。",
+    "'人树'：生命与土地（书名语境——通说待核）。",
+    "'神话、象征与寓言'（B359）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：'conception of Australia'之作（B359）。",
+      "source": "B359"
+    },
+    {
+      "text": "Britannica：1973诺奖（B359 交叉）。",
+      "source": "B359"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "'密织'的文体（B359：dense with myth）。",
+      "澳洲垦荒史。"
+    ],
+    "editions": [
+      "《人树》中译本（人民文学等——通说待核）。",
+      "英文原版。"
+    ],
+    "order": "怀特代表作；与《沃斯》对读。"
+  },
+  "pending": [
+    "斯坦/艾米人名核对（通说）。",
+    "1955年出版细节待核。",
+    "'人树'意象待核。"
+  ],
+  "sources": [
+    "B359"
+  ],
+  "year_source": "B359",
+  "author_source": "B359",
+  "related_works": [
+    "vosi",
+    "dulidemen",
+    "nongmin"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《人树》垦荒成长图",
+    "cards": [
+      {
+        "title": "人树",
+        "text": "生命与土地（书名）",
+        "color": "gold"
+      },
+      {
+        "title": "斯坦",
+        "text": "垦荒的一生（通说）",
+        "color": "main"
+      },
+      {
+        "title": "艾米",
+        "text": "妻子的树（通说）",
+        "color": "family"
+      },
+      {
+        "title": "神话",
+        "text": "'密织'的文体（B359）",
+        "color": "antagonist"
+      }
+    ]
+  }
+}

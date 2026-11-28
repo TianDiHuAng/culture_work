@@ -1,0 +1,105 @@
+{
+  "id": "huandiaowweini",
+  "title": "魂断威尼斯",
+  "original_title": "Der Tod in Venedig",
+  "region": "德国",
+  "era": "近代",
+  "era_detail": "20世纪10年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "tmann",
+  "author_name": "托马斯·曼",
+  "year_display": "1912年（Britannica B418：Death in Venice (1912)——'succumbs to an infatuation and the wish for death'）",
+  "year_sort": 1912,
+  "background": [
+    "Britannica（B418）：Death in Venice——'succumbs to an infatuation and the wish for death' as disease spreads over Venice。",
+    "Britannica（B418）：曼——1929诺奖。",
+    "题材（通说待核）：作家阿申巴赫的威尼斯之旅——对少年塔齐奥的迷恋与霍乱。"
+  ],
+  "outline": [
+    "（通说待核——B418未载剧情）作家阿申巴赫的威尼斯之行。",
+    "（通说待核）霍乱的蔓延与'死亡之愿'。"
+  ],
+  "characters": [
+    {
+      "name": "阿申巴赫",
+      "identity": "作家",
+      "note": "（通说待核，B418未载）"
+    },
+    {
+      "name": "塔齐奥",
+      "identity": "少年",
+      "note": "（通说待核）"
+    }
+  ],
+  "themes": [
+    "'迷恋与死亡之愿'（B418：an infatuation and the wish for death）。",
+    "美与毁灭（通说待核）。",
+    "霍乱作为'时代的病'（通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：'succumbs to an infatuation and the wish for death'（B418）。",
+      "source": "B418"
+    },
+    {
+      "text": "Britannica：曼1929诺奖（B418 交叉）。",
+      "source": "B418"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "'美'的哲学化。",
+      "威尼斯霍乱史（通说待核）。"
+    ],
+    "editions": [
+      "《魂断威尼斯》中译名（《死于威尼斯》）待核。",
+      "德文原版。"
+    ],
+    "order": "曼中篇首选；与《魔山》对读。"
+  },
+  "pending": [
+    "阿申巴赫/塔齐奥人名核对（通说）。",
+    "1912年出版细节待核。",
+    "1971年电影（维斯康蒂说）待核。"
+  ],
+  "sources": [
+    "B418"
+  ],
+  "year_source": "B418",
+  "author_source": "B418",
+  "related_works": [
+    "budengbuluoke",
+    "mohou",
+    "aimaa"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《魂断威尼斯》死亡意愿图",
+    "cards": [
+      {
+        "title": "威尼斯",
+        "text": "瘟疫的美（通说）",
+        "color": "family"
+      },
+      {
+        "title": "迷恋",
+        "text": "'死亡之愿'（B418）",
+        "color": "main"
+      },
+      {
+        "title": "塔齐奥",
+        "text": "美的化身（通说）",
+        "color": "gold"
+      },
+      {
+        "title": "霍乱",
+        "text": "时代的病（通说）",
+        "color": "antagonist"
+      }
+    ]
+  }
+}

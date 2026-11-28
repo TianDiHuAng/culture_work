@@ -1,0 +1,100 @@
+{
+  "id": "boluo",
+  "title": "波罗的海",
+  "original_title": "Östersjöar",
+  "region": "瑞典",
+  "era": "近代",
+  "era_detail": "20世纪70年代",
+  "genre": "组诗",
+  "genre_group": "诗歌",
+  "language": "瑞典语",
+  "author_id": "transtromer",
+  "author_name": "托马斯·特朗斯特罗默",
+  "year_display": "1974年（Britannica B377：Östersjöar (1974; Baltics)——'the Baltic coast...captured Tranströmer's imagination as a boy'）",
+  "year_sort": 1974,
+  "background": [
+    "Britannica（B377）：Östersjöar——波罗的海海岸——'captured Tranströmer's imagination as a boy'——组诗。",
+    "Britannica（B377）：特朗斯特罗默——2011诺奖。",
+    "题材（通说待核）：波罗的海的历史与家族——外祖父的领航员。"
+  ],
+  "outline": [
+    "（通说待核）波罗的海的'散文诗'系列：家族与海岸。",
+    "（通说待核）'外祖父'的领航员岁月（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "抒情'我'",
+      "identity": "海岸的孩子",
+      "note": "（B377 语系）"
+    }
+  ],
+  "themes": [
+    "波罗的海的地理与历史（B377：Baltics）。",
+    "家族史的海岸化（通说待核）。",
+    "'简洁而共鸣'的语言（B377 交叉）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：Östersjöar (1974)（B377）。",
+      "source": "B377"
+    },
+    {
+      "text": "Britannica：2011诺奖（B377 交叉）。",
+      "source": "B377"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "散文诗与组诗的混合。",
+      "波罗的海地理。"
+    ],
+    "editions": [
+      "《波罗的海》中译名（《波罗的海》）待核。",
+      "瑞典文原版。"
+    ],
+    "order": "特朗斯特罗默中期；与《十七首诗》对读。"
+  },
+  "pending": [
+    "篇目结构核对（B377未载）。",
+    "1974年出版细节待核。",
+    "'外祖父'细节待核。"
+  ],
+  "sources": [
+    "B377"
+  ],
+  "year_source": "B377",
+  "author_source": "B377",
+  "related_works": [
+    "shiqishoushi",
+    "wuguigu",
+    "huangliang"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《波罗的海》海岸家族图",
+    "cards": [
+      {
+        "title": "波罗的海",
+        "text": "海岸的记忆（B377）",
+        "color": "gold"
+      },
+      {
+        "title": "组诗",
+        "text": "散文诗的混合（通说）",
+        "color": "main"
+      },
+      {
+        "title": "外祖父",
+        "text": "领航员的岁月（通说）",
+        "color": "family"
+      },
+      {
+        "title": "2011",
+        "text": "诺奖的回望（B377交叉）",
+        "color": "antagonist"
+      }
+    ]
+  }
+}

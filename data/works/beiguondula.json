@@ -1,0 +1,100 @@
+{
+  "id": "beiguondula",
+  "title": "悲伤的贡多拉",
+  "original_title": "Sorgegondolen",
+  "region": "瑞典",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "瑞典语",
+  "author_id": "transtromer",
+  "author_name": "托马斯·特朗斯特罗默",
+  "year_display": "1996年（Britannica B377：Sorgegondolen (1996; Sorrow Gondola)——受李斯特 La lugubre gondola 启发）",
+  "year_sort": 1996,
+  "background": [
+    "Britannica（B377）：Sorgegondolen——'inspired by Liszt's La lugubre gondola'——1990年中风后出版的诗集。",
+    "Britannica（B377）：1990年中风——'robbed him almost entirely of the ability to speak'——仍持续出版。",
+    "题材（通说待核）：中风后的'贡多拉'——语言的缩减与-death 预感。"
+  ],
+  "outline": [
+    "（通说待核）'悲伤贡多拉'：李斯特的同名曲启引。",
+    "（通说待核）中风后的'缩减'诗歌（B377 语境）。"
+  ],
+  "characters": [
+    {
+      "name": "抒情'我'",
+      "identity": "半失语的诗人",
+      "note": "（B377：stroke 语境）"
+    }
+  ],
+  "themes": [
+    "'悲伤贡多拉'（书名——受李斯特启发——B377）。",
+    "'缩减'的语言（B377：spare language 交叉）。",
+    "死亡与记忆（通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：Sorgegondolen (1996)——受李斯特启发（B377）。",
+      "source": "B377"
+    },
+    {
+      "text": "Britannica：2011诺奖（B377 交叉）。",
+      "source": "B377"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "中风后的语言缩减。",
+      "李斯特曲目的互文。"
+    ],
+    "editions": [
+      "《悲伤的贡多拉》中译名待核。",
+      "瑞典文原版。"
+    ],
+    "order": "特朗斯特罗默晚期；与《波罗的海》对读。"
+  },
+  "pending": [
+    "1990中风细节核对（B377已载）。",
+    "1996年出版细节待核。",
+    "'贡多拉'与李斯特互文待核。"
+  ],
+  "sources": [
+    "B377"
+  ],
+  "year_source": "B377",
+  "author_source": "B377",
+  "related_works": [
+    "shiqishoushi",
+    "boluodehai",
+    "ezhihua"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《悲伤的贡多拉》贡多拉结构图",
+    "cards": [
+      {
+        "title": "贡多拉",
+        "text": "悲伤的船（书名）",
+        "color": "gold"
+      },
+      {
+        "title": "中风",
+        "text": "语言的缩减（B377）",
+        "color": "antagonist"
+      },
+      {
+        "title": "李斯特",
+        "text": "音乐的启引（B377）",
+        "color": "family"
+      },
+      {
+        "title": "诗",
+        "text": "'简约'的晚期（B377语系）",
+        "color": "main"
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "id": "budengbuluoke",
+  "title": "布登勃洛克一家",
+  "original_title": "Buddenbrooks",
+  "region": "德国",
+  "era": "近代",
+  "era_detail": "20世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "tmann",
+  "author_name": "托马斯·曼",
+  "year_display": "1900年（Britannica B418：Buddenbrooks (1900)——1929诺奖之作）",
+  "year_sort": 1900,
+  "background": [
+    "Britannica（B418）：四代家族与商号——'an artistic streak undermines later members' fitness for business and their vitality'。",
+    "Britannica（B418）：'a tender elegy for the old bourgeois virtues'（旧资产阶级美德的挽歌）。",
+    "Britannica（B418）：1929诺贝尔文学奖（B418）。"
+  ],
+  "outline": [
+    "（通说待核——B418未载剧情）布登勃洛克家四代的兴衰。",
+    "（通说待核）'艺术气质'对商人家族的侵蚀。"
+  ],
+  "characters": [
+    {
+      "name": "托马斯·布登勃洛克",
+      "identity": "第三代参议员",
+      "note": "（通说待核，B418未载）"
+    },
+    {
+      "name": "汉诺",
+      "identity": "音乐少年",
+      "note": "（通说待核）"
+    }
+  ],
+  "themes": [
+    "'旧资产阶级美德的挽歌'（B418）。",
+    "'艺术气质'的侵蚀（B418：an artistic streak）。",
+    "吕贝克商人社会的编年（通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：1929诺奖（B418）。",
+      "source": "B418"
+    },
+    {
+      "text": "Britannica：'a tender elegy'（B418）。",
+      "source": "B418"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "四代编年的体量。",
+      "吕贝克商人社会。"
+    ],
+    "editions": [
+      "《布登勃洛克一家》中译本（人民文学/译林等——通说待核）。",
+      "德文原版（公有领域状态待核）。"
+    ],
+    "order": "曼成名作；后接《魔山》。"
+  },
+  "pending": [
+    "托马斯/汉诺人名核对（通说）。",
+    "1900年出版细节待核。",
+    "副题（'一个家族的衰落'说）待核。"
+  ],
+  "sources": [
+    "B418"
+  ],
+  "year_source": "B418",
+  "author_source": "B418",
+  "related_works": [
+    "mohou",
+    "fuluosihemofang",
+    "midengmamaqi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《布登勃洛克一家》家族衰亡图",
+    "cards": [
+      {
+        "title": "四代",
+        "text": "家族的兴衰（通说）",
+        "color": "family"
+      },
+      {
+        "title": "挽歌",
+        "text": "'旧资产阶级美德'（B418）",
+        "color": "gold"
+      },
+      {
+        "title": "艺术气质",
+        "text": "侵蚀的种子（B418）",
+        "color": "antagonist"
+      },
+      {
+        "title": "吕贝克",
+        "text": "商号的城（通说）",
+        "color": "main"
+      }
+    ]
+  }
+}

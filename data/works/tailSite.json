@@ -1,0 +1,100 @@
+{
+  "id": "tailSite",
+  "title": "泰斯特先生",
+  "original_title": "Monsieur Teste",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "valery",
+  "author_name": "保尔·瓦雷里",
+  "year_display": "1896年（Britannica B405：La Soirée avec Monsieur Teste (1896)——Monsieur Teste——'an almost disembodied intellect'）",
+  "year_sort": 1896,
+  "background": [
+    "Britannica（B405）：Monsieur Teste——'an almost disembodied intellect who knows but two values, the possible and the impossible'（几乎脱离肉体的智性——只知可能与不可能两值）。",
+    "Britannica（B405）：瓦雷里——'纯诗'理论家——La Jeune Parque 为其最伟大之诗（交叉）。",
+    "题材（通说待核）：泰斯特先生的'智性'肖像——'无肉体'的思想者。"
+  ],
+  "outline": [
+    "（通说待核）'与泰斯特先生夜谈'：纯粹智性的肖像。",
+    "（通说待核）泰斯特的两值：可能与不可能（B405）。"
+  ],
+  "characters": [
+    {
+      "name": "泰斯特先生",
+      "identity": "'无肉体'的智性",
+      "note": "（B405：almost disembodied intellect）"
+    }
+  ],
+  "themes": [
+    "'脱离肉体的智性'（B405：almost disembodied intellect）。",
+    "'可能与不可能'的两值（B405）。",
+    "'纯智性'的虚构（通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：'an almost disembodied intellect...'（B405）。",
+      "source": "B405"
+    },
+    {
+      "text": "Britannica：'纯诗'理论（B405 交叉）。",
+      "source": "B405"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "'智性'的肖像化。",
+      "'纯诗'与'纯智'的交叉。"
+    ],
+    "editions": [
+      "《泰斯特先生》中译名（《与泰斯特先生夜谈》）待核。",
+      "法文原版（公有领域状态待核）。"
+    ],
+    "order": "瓦雷里散文篇；与《海滨墓园》对读。"
+  },
+  "pending": [
+    "1896年初版细节待核。",
+    "'泰斯特'原型说（波德莱尔/爱伦·坡——通说待核）。",
+    "'两值'细节待核。"
+  ],
+  "sources": [
+    "B405"
+  ],
+  "year_source": "B405",
+  "author_source": "B405",
+  "related_works": [
+    "haibinmuyuan",
+    "mingyunvshen",
+    "leiyu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《泰斯特先生》智性结构图",
+    "cards": [
+      {
+        "title": "泰斯特",
+        "text": "'无肉体的智性'（B405）",
+        "color": "main"
+      },
+      {
+        "title": "两值",
+        "text": "'可能与不可能'（B405）",
+        "color": "gold"
+      },
+      {
+        "title": "夜谈",
+        "text": "对话的形式（B405）",
+        "color": "family"
+      },
+      {
+        "title": "纯诗",
+        "text": "理论的散文（B405交叉）",
+        "color": "antagonist"
+      }
+    ]
+  }
+}
