@@ -1,0 +1,106 @@
+{
+  "id": "beiyanqidedeshijian",
+  "title": "被延期的时间",
+  "original_title": "Die gestundete Zeit",
+  "region": "奥地利",
+  "era": "现当代",
+  "era_detail": "20世纪",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "德语",
+  "author_id": "bachehman",
+  "author_name": "巴赫曼",
+  "year_display": "1953年",
+  "year_sort": 1953,
+  "background": [
+    "出版背景（B436）：1953年出版——B436 载记其两部诗集之一：Die gestundete Zeit（Borrowed Time），“关于时间流逝产生的紧迫感”（about the sense of urgency produced by the passage of time）。",
+    "书名之喻：时辰被“延期偿付”——战后的时间是一种欠债（通说解读）。",
+    "它使其成为德语战后诗歌的重要声音（通说解读）。"
+  ],
+  "outline": [
+    "延期的时辰：以标题诗写停摆的时间与未了的罪（通说待核）。",
+    "废墟与旅行：以战后行旅写记忆的重负。",
+    "军语的诗化：以战争词汇入诗——语言的伤口（通说解读）。",
+    "收束：以紧迫感写“时间在催索”。"
+  ],
+  "characters": [
+    {
+      "name": "被抵押的时间",
+      "identity": "贯穿之喻",
+      "note": "以债务写历史（通说解读）。"
+    }
+  ],
+  "themes": [
+    "战后诗歌的伦理：以紧迫感写不得安宁的记忆（B436 载记语境）。",
+    "语言的清创：以冷硬的诗行清理战争余毒（通说解读）。",
+    "诗与散文的双声：与《玛丽娜》连读。"
+  ],
+  "influence": [
+    {
+      "text": "《Ingeborg Bachmann — Encyclopaedia Britannica》（B436）：该作见于巴赫曼作者页代表作品载记。",
+      "source": "B436"
+    },
+    {
+      "text": "B436 载记：两部诗集之一，关于时间流逝产生的紧迫感（B436 载记）。",
+      "source": "B436"
+    },
+    {
+      "text": "篇目构成与第二部诗集（Anrufung des Großen Bären, 1956）待核。",
+      "source": "B436"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "战后德语诗歌语境。",
+      "书名债务隐喻。",
+      "与策兰的通信与互文（通说待核）。"
+    ],
+    "editions": [
+      "通行中译《被延期的时间》（待核）。",
+      "德文原版 Die gestundete Zeit（1953）。"
+    ],
+    "order": "先读标题诗。"
+  },
+  "pending": [
+    "篇目与策兰关系待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B436"
+  ],
+  "year_source": "B436",
+  "author_source": "B436",
+  "related_works": [
+    "malina",
+    "duyinuo_aigne",
+    "zhiaerfusideshisihangshi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "抵押时间的战后诗",
+    "cards": [
+      {
+        "title": "时间被抵押",
+        "text": "书名之喻：时辰被延期偿付（B436 载记 Borrowed Time）"
+      },
+      {
+        "title": "〈延期的时辰〉",
+        "text": "以标题诗写战后（通说待核）"
+      },
+      {
+        "title": "废墟的年代",
+        "text": "以战后奥地利写记忆"
+      },
+      {
+        "title": "赶路的紧迫",
+        "text": "B436：the sense of urgency produced by the passage of time"
+      },
+      {
+        "title": "诗与黑话",
+        "text": "以军语入诗（通说待核）"
+      }
+    ]
+  }
+}
