@@ -1,0 +1,111 @@
+{
+  "id": "bianjiang",
+  "title": "边疆",
+  "original_title": "Frontier",
+  "region": "中国",
+  "era": "现当代",
+  "era_detail": "20世纪",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "中文",
+  "author_id": "canxue",
+  "author_name": "残雪",
+  "year_display": "2008年",
+  "year_sort": 2008,
+  "background": [
+    "出版背景（作者页 Britannica 条目：Frontier (2008)）：2008年出版——残雪后期以“边疆”为舞台的梦境长篇（通说待核）。",
+    "题材：边境小城小模镇——医生、店主与幽灵般的人物们在现实与梦之间穿行。",
+    "它以“边疆”写存在的边缘状态（通说解读）。"
+  ],
+  "outline": [
+    "小模镇：以雾与街道构成灰色的舞台。",
+    "六指医生：以行医之名行通灵之实——人物的枢纽。",
+    "杨柳与惠芳：旅店与故事的中转站。",
+    "身份的漂移：人物在他人叙述中变形。",
+    "收束：边疆即内心的边界（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "六指医生",
+      "identity": "枢纽人物",
+      "note": "以医疗写通灵（通说解读）。"
+    },
+    {
+      "name": "小模镇",
+      "identity": "舞台",
+      "note": "以地理写心理。"
+    }
+  ],
+  "themes": [
+    "边缘的存在论：以边疆写现实的薄壳。",
+    "人物的变形记：以叙述改写身份。",
+    "雾的诗学：可见与不可见的界面。"
+  ],
+  "influence": [
+    {
+      "text": "《Can Xue — Encyclopaedia Britannica》（B266）：该作见于残雪作者页代表作品载记，为进入残雪文学版图的标准入口之一。",
+      "source": "B266"
+    },
+    {
+      "text": "残雪作者页（Britannica 条目）列举；与《新世纪爱情故事》连读为其后期序列（通说解读）。",
+      "source": "B266"
+    },
+    {
+      "text": "细节待核。",
+      "source": "B266"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "人物身份的多变——按“声音”读。",
+      "与残雪早期（山上的小屋）对照。",
+      "梦境逻辑的自洽性。"
+    ],
+    "editions": [
+      "通行中译即中文原版（残雪作品集）。"
+    ],
+    "order": "随读。"
+  },
+  "pending": [
+    "出版年份（2008）与人物细节待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B266"
+  ],
+  "year_source": "B266",
+  "author_source": "B266",
+  "related_works": [
+    "huangnijie",
+    "wuxiangjie",
+    "zuihoudeqianren"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "边境小城的多层现实",
+    "steps": [
+      {
+        "title": "小模镇",
+        "text": "边缘小城的灰色日常"
+      },
+      {
+        "title": "六指医生",
+        "text": "以医疗为业的神秘人物"
+      },
+      {
+        "title": "杨柳与惠芳",
+        "text": "店主与 guest 的幽灵"
+      },
+      {
+        "title": "边疆的雾",
+        "text": "现实与梦的界面"
+      },
+      {
+        "title": "多重身份",
+        "text": "人物在故事间的互换"
+      }
+    ]
+  }
+}

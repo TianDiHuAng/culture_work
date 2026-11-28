@@ -1,0 +1,110 @@
+{
+  "id": "xinshijiaiqinggushi",
+  "title": "新世纪爱情故事",
+  "original_title": "Love in the New Millennium",
+  "region": "中国",
+  "era": "现当代",
+  "era_detail": "20世纪",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "中文",
+  "author_id": "canxue",
+  "author_name": "残雪",
+  "year_display": "2013年",
+  "year_sort": 2013,
+  "background": [
+    "出版背景（作者页 Britannica 条目：Love in the New Millennium (2013)）：2013年出版——残雪后期以“爱情”为题的梦境长篇（通说待核）。",
+    "题材：新千年的人物们在爱与梦之间穿行——以爱情故事为入口写内在世界。",
+    "它曾入围国际奖项视野（通说待核）。"
+  ],
+  "outline": [
+    "翠兰的爱之旅：以寻找情人为线穿过多层现实。",
+    "爱人们：以游走的男性群像写欲望的地形。",
+    "内在的地宫：以身体之下的空间写精神。",
+    "收束：爱情即通往自由的暗道（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "翠兰",
+      "identity": "寻找者",
+      "note": "以爱写存在（通说解读）。"
+    },
+    {
+      "name": "游走的爱人们",
+      "identity": "群像",
+      "note": "以男性群像写欲望。"
+    }
+  ],
+  "themes": [
+    "爱情的形而上化：以爱写存在的通道。",
+    "时代的对撞：消费语境与梦境笔法。",
+    "内在的地理学：以身体写地宫（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Can Xue — Encyclopaedia Britannica》（B266）：该作见于残雪作者页代表作品载记，为进入残雪文学版图的标准入口之一。",
+      "source": "B266"
+    },
+    {
+      "text": "残雪作者页（Britannica 条目）列举；国际评论界的关注（通说待核）。",
+      "source": "B266"
+    },
+    {
+      "text": "细节待核。",
+      "source": "B266"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "人物关系的梦境化——不求线性。",
+      "与《边疆》连读。",
+      "“爱情”一词的反讽使用。"
+    ],
+    "editions": [
+      "通行中译即中文原版（残雪作品集）。"
+    ],
+    "order": "随读。"
+  },
+  "pending": [
+    "出版年份（2013）与细节待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B266"
+  ],
+  "year_source": "B266",
+  "author_source": "B266",
+  "related_works": [
+    "bianjiang",
+    "huangnijie",
+    "wuxiangjie"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "新千年男女的梦之旅",
+    "cards": [
+      {
+        "title": "翠兰",
+        "text": "以爱寻找存在的女主人公（通说待核）"
+      },
+      {
+        "title": "游走的爱人们",
+        "text": "在城市与乡村之间"
+      },
+      {
+        "title": "梦境中的情事",
+        "text": "以爱写通往内在的路"
+      },
+      {
+        "title": "新世纪的背景",
+        "text": "消费时代与残雪笔法的对撞"
+      },
+      {
+        "title": "内在的空间",
+        "text": "身体之下的精神地宫"
+      }
+    ]
+  }
+}

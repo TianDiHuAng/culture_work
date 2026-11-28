@@ -37,8 +37,12 @@
       "note": "长篇（C029 载作品名）"
     },
     {
-      "title": "射雕三部曲（神雕侠侣/倚天屠龙记）",
+      "work_id": "shendiaoxialü",
       "note": "（C029 载神雕侠侣）"
+    },
+    {
+      "title": "倚天屠龙记",
+      "note": "（C029 载作品名——待建页）"
     },
     {
       "work_id": "tianlongbabu",

@@ -36,12 +36,14 @@
       "note": "（Britannica：Five Spice Street (2002), The Last Lover (2005)）"
     },
     {
-      "title": "最后的情人",
-      "note": ""
+      "work_id": "zuihoudeqianren"
     },
     {
-      "title": "边疆、新世纪爱情故事",
+      "work_id": "bianjiang",
       "note": "（Britannica：Frontier (2008), Love in the New Millennium (2013)）"
+    },
+    {
+      "work_id": "xinshijiaiqinggushi"
     }
   ],
   "style": [

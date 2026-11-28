@@ -1,0 +1,110 @@
+{
+  "id": "malakandejizhangjunjishi",
+  "title": "马拉坎德野战军纪实",
+  "original_title": "The Story of the Malakand Field Force",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪",
+  "genre": "战争纪实",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "churchill",
+  "author_name": "温斯顿·丘吉尔",
+  "year_display": "1898年",
+  "year_sort": 1898,
+  "background": [
+    "出版背景（B314 丘吉尔作者页载 1898/1899）：1898年出版——丘吉尔的第一部书：以随军记者与军官双重身份写1897年印度西北边境的马拉坎德远征。",
+    "题材：英属印度西北边境的部落战争——山地、隘口与机枪的殖民军事。",
+    "它以连载通讯扩展成书，是丘吉尔“以笔从政”的起点（通说解读）。"
+  ],
+  "outline": [
+    "远征的展开：马拉坎德山口的战事——部落的夜袭与反扫荡。",
+    "战场细节：以军官视角写山地行军与伤员后送。",
+    "部落与帝国：以帕坦人的抵抗写殖民治理的极限（通说解读）。",
+    "政论的萌芽：对军事指挥与帝国政策的评论。"
+  ],
+  "characters": [
+    {
+      "name": "丘吉尔",
+      "identity": "随军记者兼军官",
+      "note": "以第一本书进入公众视野（B314 语境）。"
+    },
+    {
+      "name": "帕坦部落",
+      "identity": "抵抗者",
+      "note": "以山地战写对手。"
+    }
+  ],
+  "themes": [
+    "殖民战争的地理学：以边境写帝国的边界。",
+    "记者—军官的双重视角：报道与自辩并置。",
+    "写作的起点：为《河流战争》与其政治生涯铺路（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Winston Churchill — Encyclopaedia Britannica》（B314）：该作见于温斯顿·丘吉尔作者页代表作品载记，为进入温斯顿·丘吉尔文学版图的标准入口之一。",
+      "source": "B314"
+    },
+    {
+      "text": "B314 载记：与其后的《河流战争》构成其早期战争写作双联（B314 语境）。",
+      "source": "B314"
+    },
+    {
+      "text": "其印度经历长期影响其帝国观（通说解读）。",
+      "source": "B314"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "印度西北边境地理配地图。",
+      "1897年边境战争的背景。",
+      "纪实与政论的分层。"
+    ],
+    "editions": [
+      "通行中译《马拉坎德野战军纪实》（待核）。",
+      "英文本 The Story of the Malakand Field Force（1898 Longmans）。"
+    ],
+    "order": "重点读战役章与评论章。"
+  },
+  "pending": [
+    "出版年份（1898）与署名细节待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B314"
+  ],
+  "year_source": "B314",
+  "author_source": "B314",
+  "related_works": [
+    "erzhanyihuilu",
+    "heliuzhanzheng"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "印度西北边境的山地战",
+    "cards": [
+      {
+        "title": "马拉坎德山口",
+        "text": "1897年远征的战场"
+      },
+      {
+        "title": "蒂拉赫之战",
+        "text": "镇压与谈判并行的战役"
+      },
+      {
+        "title": "年轻的随军记者",
+        "text": "以“温斯顿·斯宾塞·丘吉尔”署名"
+      },
+      {
+        "title": "山地部落",
+        "text": "帕坦人的抵抗"
+      },
+      {
+        "title": "帝国前线",
+        "text": "英属印度的西北边疆"
+      }
+    ]
+  }
+}
