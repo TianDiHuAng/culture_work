@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="100%" role="img" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif">
+<rect x="0" y="0" width="680" height="400" fill="#fdf9f1" rx="10"/>
+<rect x="14" y="40" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="14" y="40" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="114.0" y="66.0" font-size="15" fill="#3a3a3a" text-anchor="middle">韦小宝</text>
+<text x="24" y="104.0" font-size="12" fill="#555">妓院长大的小混混</text>
+<rect x="228" y="40" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="228" y="40" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="328.0" y="66.0" font-size="15" fill="#3a3a3a" text-anchor="middle">康熙</text>
+<text x="238" y="104.0" font-size="12" fill="#555">少年天子的知己与对手</text>
+<rect x="442" y="40" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="442" y="40" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="542.0" y="66.0" font-size="15" fill="#3a3a3a" text-anchor="middle">天地会</text>
+<text x="452" y="104.0" font-size="12" fill="#555">反清复明的江湖</text>
+<rect x="14" y="174" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="14" y="174" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="114.0" y="200.0" font-size="15" fill="#3a3a3a" text-anchor="middle">神龙教</text>
+<text x="24" y="238.0" font-size="12" fill="#555">权术的寓言岛</text>
+<rect x="228" y="174" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="228" y="174" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="328.0" y="200.0" font-size="15" fill="#3a3a3a" text-anchor="middle">七位夫人</text>
+<text x="238" y="238.0" font-size="12" fill="#555">艳遇的漫画化</text>
+<rect x="442" y="174" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="442" y="174" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="542.0" y="200.0" font-size="15" fill="#3a3a3a" text-anchor="middle">“鹿”与“鼎”</text>
+<text x="452" y="238.0" font-size="12" fill="#555">逐鹿与问鼎的隐喻</text>
+<text x="340.0" y="390" font-size="12" fill="#8a8378" text-anchor="middle">反武侠的江湖终点</text>
+</svg>
