@@ -1,0 +1,111 @@
+{
+  "id": "zhilujiliwusidaoshuxin",
+  "title": "致卢基里乌斯道德书信",
+  "original_title": "Ad Lucilium epistulae morales",
+  "region": "意大利",
+  "era": "古代",
+  "era_detail": "古罗马",
+  "genre": "书信集",
+  "genre_group": "散文",
+  "language": "拉丁语",
+  "author_id": "sainieka",
+  "author_name": "塞涅卡",
+  "year_display": "约64年（124封）",
+  "year_sort": 64,
+  "background": [
+    "出版背景（B441）：约64年前后写成的书信集——“Best written and most compelling are the Ad Lucilium epistulae morales (Moral Letters to Lucilius)”（其写得最好、最动人的作品，B441 载记）。",
+    "体裁：124封道德书信（封数通说待核）——写给西西里友人卢基里乌斯的生活哲学。",
+    "它是斯多亚主义最重要的通俗文本之一，深刻影响文艺复兴与近代伦理写作（通说解读）。"
+  ],
+  "outline": [
+    "时间的贫瘠：以“我们不是活得短，而是浪费得多”写生命观（名句，通说待核）。",
+    "欲望的解剖：以暴富者与旅行者写欲望的无底。",
+    "内在的城堡：以退隐于心灵写真正的自由。",
+    "死亡的预习：以“练习死亡”写斯多亚的生死观（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "塞涅卡",
+      "identity": "写信人",
+      "note": "以导师身份写生活哲学（通说解读）。"
+    },
+    {
+      "name": "卢基里乌斯",
+      "identity": "收信人",
+      "note": "以友人写对话的听众。"
+    }
+  ],
+  "themes": [
+    "书信体的哲学：以私信立公共伦理——蒙田《随笔》的远祖（通说解读）。",
+    "斯多亚的日常化：以生活场景写哲学。",
+    "写作即治疗：以书写写自我修炼（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Lucius Annaeus Seneca — Encyclopaedia Britannica》（B441）：该作见于塞涅卡作者页代表作品载记。",
+      "source": "B441"
+    },
+    {
+      "text": "B441 载记：其写得最好、最动人的作品（B441 载记）。",
+      "source": "B441"
+    },
+    {
+      "text": "124封的数目与写作年代（62—65年说）待核。",
+      "source": "B441"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "斯多亚术语（adynaton 等）。",
+      "书信的非线性读法。",
+      "与蒙田《随笔》对照。"
+    ],
+    "editions": [
+      "通行中译《道德书简》（多家译本）。",
+      "拉丁文原版 Ad Lucilium epistulae morales。"
+    ],
+    "order": "随读；重点读论时间与论死亡诸信。"
+  },
+  "pending": [
+    "封数与系年待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B441"
+  ],
+  "year_source": "B441",
+  "author_source": "B441",
+  "related_works": [
+    "mingnuzhuan",
+    "dizhilun",
+    "xinshengbutan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "斯多亚的生活手册",
+    "cards": [
+      {
+        "title": "124封信",
+        "text": "以写给友人卢基里乌斯的系列书信（B441 载记）"
+      },
+      {
+        "title": "时间与生命",
+        "text": "以“守夜”诸信写生命短促"
+      },
+      {
+        "title": "财富与贫困",
+        "text": "以暴富者的恐惧写欲望"
+      },
+      {
+        "title": "旅行的错觉",
+        "text": "以“换天空不如换自我”写内在"
+      },
+      {
+        "title": "死亡的预习",
+        "text": "以斯多亚写生死观"
+      }
+    ]
+  }
+}
