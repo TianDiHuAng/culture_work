@@ -48,6 +48,14 @@
     {
       "title": "魂断威尼斯、浮士德博士",
       "note": "（通说待核）"
+    },
+    {
+      "work_id": "budengbuluoke",
+      "note": "1900（B418）"
+    },
+    {
+      "work_id": "huandiaowweini",
+      "note": "（B418：Death in Venice (1912)）"
     }
   ],
   "style": [
@@ -57,7 +65,8 @@
   ],
   "status": "Britannica 定位托马斯·曼为德国小说家与散文家、1929年诺奖得主；其流亡生涯与对纳粹的反对使其成为'德国良知的象征'（通说待核，Britannica 记其被剥夺国籍与流亡事实）。",
   "sources": [
-    "B209"
+    "B209",
+    "B418"
   ],
   "dates_source": "B209",
   "pending": [
