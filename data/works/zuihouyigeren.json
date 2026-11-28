@@ -1,0 +1,106 @@
+{
+  "id": "zuihouyigeren",
+  "title": "最后一个人",
+  "original_title": "The Last Man",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "malixuelai",
+  "author_name": "玛丽·雪莱",
+  "year_display": "1826年",
+  "year_sort": 1826,
+  "background": [
+    "出版背景（B437）：1826年出版——an account of the future destruction of the human race by a plague, is often ranked as her best work（以瘟疫写人类灭绝的未来叙事，常被评为其最佳作品）。",
+    "题材：21世纪末大瘟疫毁灭人类—— Lionel 维尔尼作为“最后一个人”的记录（通说待核）。",
+    "它是末日文学/灾难科幻的早期范本（通说解读）。"
+  ],
+  "outline": [
+    "未来框架：以21世纪末的政治与旅行开场。",
+    "瘟疫的降临：以城市的死亡写文明的崩解。",
+    "幸存者的漂泊：以群体依次死去写孤独的阶梯。",
+    "最后一人：以地球的空旷收束。"
+  ],
+  "characters": [
+    {
+      "name": "莱昂内尔·维尔尼",
+      "identity": "最后的记录者",
+      "note": "以幸存写末日（通说待核）。"
+    }
+  ],
+  "themes": [
+    "末世叙事的开创：以瘟疫写人类整体毁灭——灾难文学的起点之一（通说解读）。",
+    "孤独的哲学：以最后一人写人类性。",
+    "以浪漫主义的死亡观写流行病（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Mary Wollstonecraft Shelley — Encyclopaedia Britannica》（B437）：该作见于玛丽·雪莱作者页代表作品载记。",
+      "source": "B437"
+    },
+    {
+      "text": "B437 载记：常被评为其最佳作品（B437 载记）。",
+      "source": "B437"
+    },
+    {
+      "text": "未来设定年份与人物细节待核。",
+      "source": "B437"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "未来框架的设制。",
+      "瘟疫叙事的规模。",
+      "与《弗兰肯斯坦》对照。"
+    ],
+    "editions": [
+      "通行中译《最后一个人》（待核）。",
+      "英文本 The Last Man（1826）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "设定与人物待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B437"
+  ],
+  "year_source": "B437",
+  "author_source": "B437",
+  "related_works": [
+    "fulankensitan",
+    "shizhangshijieshi",
+    "yijiubasi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "瘟疫末日的未来叙事",
+    "cards": [
+      {
+        "title": "21世纪末的想象",
+        "text": "以2080年代的未来框架（通说待核）"
+      },
+      {
+        "title": "大瘟疫",
+        "text": "以 plague 写人类灭绝（B437 载记）"
+      },
+      {
+        "title": " Lionel 维尔尼",
+        "text": "末日的幸存者与记录者"
+      },
+      {
+        "title": "孤独的地球",
+        "text": "以最后一人写文明的空壳"
+      },
+      {
+        "title": "末世叙事的先声",
+        "text": "以末日文学的开创（通说解读）"
+      }
+    ]
+  }
+}

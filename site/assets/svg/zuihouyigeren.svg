@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="100%" role="img" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif">
+<rect x="0" y="0" width="680" height="400" fill="#fdf9f1" rx="10"/>
+<rect x="14" y="40" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="14" y="40" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="114.0" y="66.0" font-size="15" fill="#3a3a3a" text-anchor="middle">21世纪末的想象</text>
+<text x="24" y="104.0" font-size="12" fill="#555">以2080年代的未来框架（通说待核</text>
+<text x="24" y="120.0" font-size="12" fill="#555">）</text>
+<rect x="228" y="40" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="228" y="40" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="328.0" y="66.0" font-size="15" fill="#3a3a3a" text-anchor="middle">大瘟疫</text>
+<text x="238" y="104.0" font-size="12" fill="#555">以 plague 写人类灭绝（B437 </text>
+<text x="238" y="120.0" font-size="12" fill="#555">载记）</text>
+<rect x="442" y="40" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="442" y="40" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="542.0" y="66.0" font-size="15" fill="#3a3a3a" text-anchor="middle"> Lionel 维尔尼</text>
+<text x="452" y="104.0" font-size="12" fill="#555">末日的幸存者与记录者</text>
+<rect x="14" y="174" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="14" y="174" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="114.0" y="200.0" font-size="15" fill="#3a3a3a" text-anchor="middle">孤独的地球</text>
+<text x="24" y="238.0" font-size="12" fill="#555">以最后一人写文明的空壳</text>
+<rect x="228" y="174" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="228" y="174" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="328.0" y="200.0" font-size="15" fill="#3a3a3a" text-anchor="middle">末世叙事的先声</text>
+<text x="238" y="238.0" font-size="12" fill="#555">以末日文学的开创（通说解读）</text>
+<text x="340.0" y="390" font-size="12" fill="#8a8378" text-anchor="middle">瘟疫末日的未来叙事</text>
+</svg>
