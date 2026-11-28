@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 220" width="100%" role="img" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif">
+<rect x="0" y="0" width="680" height="220" fill="#fdf9f1" rx="10"/>
+<rect x="255.3" y="16" width="220.0" height="36" rx="8" fill="#8c3b3b"/>
+<text x="365.3" y="40.0" font-size="16" fill="#fff" text-anchor="middle">康拉德·华伦洛德（1828）</text>
+<line x1="365.3" y1="52" x2="90.5" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="141.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="90.5" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">立陶宛的幼儿</text>
+<text x="90.5" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">被条顿骑士团掳养的孩子</text>
+<line x1="365.3" y1="52" x2="85.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="130.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="85.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">卧底骑士团</text>
+<text x="85.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">以敌人的身份登上高位</text>
+<line x1="365.3" y1="52" x2="83.3" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="126.6" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="83.3" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">沃尔特·冯·施塔登</text>
+<text x="83.3" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">骑士团大师的空位</text>
+<line x1="365.3" y1="52" x2="88.5" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="137.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="88.5" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">意大利歌女阿尔多娜</text>
+<text x="88.5" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">爱情与使命的双重线</text>
+<line x1="365.3" y1="52" x2="74.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="108.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="74.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">饮鸩的结局</text>
+<text x="74.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">复仇完成后的自戕</text>
+<text x="340.0" y="210" font-size="12" fill="#8a8378" text-anchor="middle">潜伏者复仇的悲剧诗</text>
+</svg>
