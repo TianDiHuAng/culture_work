@@ -1,0 +1,118 @@
+{
+  "id": "youzuodemvqin",
+  "title": "有罪的母亲",
+  "original_title": "La mère coupable",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "18世纪",
+  "genre": "喜剧",
+  "genre_group": "戏剧",
+  "language": "法语",
+  "author_id": "beaumarchais",
+  "author_name": "博马舍",
+  "year_display": "1792年",
+  "year_sort": 1792,
+  "background": [
+    "出版背景（作者页 Britannica 条目语境）：1792年首演——费加罗三部曲的第三部（前有《理发师》《婚礼》），写于大革命进行时。",
+    "题材：老年费加罗与忏悔的伯爵——家族秘密（伯爵与费加罗妻子的私生女之嫌，通说待核）与宽恕。",
+    "它是三部曲中最少上演的一部，但完成了人物的道德弧线（通说解读）。"
+  ],
+  "outline": [
+    "费加罗的家事：管家岁月里伯爵夫妇的老年危机。",
+    "秘密的揭出：托莱多小姐的身世——伯爵旧日的罪（细节待核）。",
+    "革命的回声：大革命年代的 France 背景（通说待核）。",
+    "宽恕：伯爵当众忏悔——以宽恕收束三部曲的恩怨。"
+  ],
+  "characters": [
+    {
+      "name": "费加罗",
+      "identity": "老管家",
+      "note": "从斗士到和解者：人物的暮年。"
+    },
+    {
+      "name": "伯爵",
+      "identity": "忏悔者",
+      "note": "以宽恕完成救赎的弧线。"
+    },
+    {
+      "name": "伯爵夫人",
+      "identity": "有罪的母亲（题解）",
+      "note": "秘密的持有者（通说待核）。"
+    }
+  ],
+  "themes": [
+    "三部曲的收束：从反抗到宽恕——阶级喜剧的道德化终点（通说解读）。",
+    "革命的背景音：大革命写作的直接在场。",
+    "宽恕的伦理：以家庭剧的形式处理政治的清算。"
+  ],
+  "influence": [
+    {
+      "text": "《The Barber of Seville (play by Beaumarchais) — Encyclopaedia Britannica》（B305）：该作见于博马舍作者页代表作品载记，为进入博马舍文学版图的标准入口之一。",
+      "source": "B305"
+    },
+    {
+      "text": "博马舍作者页（Britannica 条目）语境：三部曲的终章；莫扎特歌剧未及此部（通说解读）。",
+      "source": "B305"
+    },
+    {
+      "text": "1792年首演的争议与冷遇（通说待核）。",
+      "source": "B305"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "三部曲连读才见其义。",
+      "大革命初年的政治语境。",
+      "秘密结构（身世）的梳理。"
+    ],
+    "editions": [
+      "通行中译《有罪的母亲》（多家译本/选集）。",
+      "法文原版 La mère coupable（1792）。"
+    ],
+    "order": "接《费加罗的婚礼》顺读。"
+  },
+  "pending": [
+    "首演年份（1792）与情节细节待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B305"
+  ],
+  "year_source": "B305",
+  "author_source": "B305",
+  "related_works": [
+    "feijiaoluodehunli",
+    "saiweiliyadelifeishi"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "费加罗三部曲的终章",
+    "root": {
+      "label": "有罪的母亲（1792）"
+    },
+    "children": [
+      {
+        "label": "老年费加罗",
+        "sub": "费加罗家的管家岁月"
+      },
+      {
+        "label": "伯爵的忏悔",
+        "sub": "旧日猎艳者的自责"
+      },
+      {
+        "label": "爱情的债务",
+        "sub": "与托莱多小姐的秘密"
+      },
+      {
+        "label": "革命背景",
+        "sub": "大革命正在上演的法国"
+      },
+      {
+        "label": "宽恕的结局",
+        "sub": "以宽恕收束三部曲"
+      }
+    ]
+  }
+}

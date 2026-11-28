@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 220" width="100%" role="img" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif">
+<rect x="0" y="0" width="680" height="220" fill="#fdf9f1" rx="10"/>
+<rect x="275.3" y="16" width="194.4" height="36" rx="8" fill="#8c3b3b"/>
+<text x="372.5" y="40.0" font-size="16" fill="#fff" text-anchor="middle">路易十四时代（1751）</text>
+<line x1="372.5" y1="52" x2="74.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="108.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="74.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">政治的辉煌</text>
+<text x="74.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">凡尔赛与绝对王权</text>
+<line x1="372.5" y1="52" x2="74.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="108.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="74.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">军事的顶点</text>
+<text x="74.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">尼德兰战争与霸权</text>
+<line x1="372.5" y1="52" x2="95.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="150.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="95.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">文学的黄金</text>
+<text x="95.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">高乃依、拉辛、莫里哀、布瓦洛</text>
+<line x1="372.5" y1="52" x2="90.5" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="141.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="90.5" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">科学与艺术</text>
+<text x="90.5" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">学院与天文（通说待核）</text>
+<line x1="372.5" y1="52" x2="95.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="150.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="95.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">衰落的伏笔</text>
+<text x="95.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">战争的账单与绝对权力的病</text>
+<text x="340.0" y="210" font-size="12" fill="#8a8378" text-anchor="middle">一个伟大世纪的肖像</text>
+</svg>

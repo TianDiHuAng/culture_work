@@ -1,0 +1,111 @@
+{
+  "id": "sweetforeverzhidi",
+  "title": "Sweet Forever之地",
+  "original_title": "The Land of Sweet Forever",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪",
+  "genre": "短篇集",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "lee",
+  "author_name": "哈珀·李",
+  "year_display": "2025年（身后出版）",
+  "year_sort": 2025,
+  "background": [
+    "出版背景（作者页 Britannica 条目：A posthumous collection, The Land of Sweet Forever, was published in 2025）：哈珀·李身后出版的短篇集（2025年）——由遗产执行人整理刊行（编者信息待核）。",
+    "范围：据载收录其早年短篇与未刊之作——写作跨度从阿拉巴马的少女岁月到纽约时期（篇目待核）。",
+    "它是继《守望之心》（2015身后出版）之后又一部改变哈珀·李出版史的作品（通说解读）。"
+  ],
+  "outline": [
+    "少女的阿拉巴马：成长视角的早期短篇——门罗维尔的世界（篇目待核）。",
+    "纽约的岁月：大都市生活的写作练习（待核）。",
+    "与《知更鸟》的谱系：早期短篇被视为成名作的前史（通说待核）。",
+    "身后出版的争论：遗稿整理的伦理——出版自由与作者意愿的张力（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "少女叙述者",
+      "identity": "早期短篇的视角",
+      "note": "以阿拉巴马的小镇看世界（待核）。"
+    },
+    {
+      "name": "遗产执行人",
+      "identity": "编者",
+      "note": "身后出版的操作者（待核）。"
+    }
+  ],
+  "themes": [
+    "身后的文学：遗稿出版使作家生平与作品史重写（通说解读）。",
+    "成长的前史：早期短篇对成名作的溯源价值。",
+    "小镇与都市：两个地理的对照（待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《Harper Lee — Encyclopaedia Britannica》（B151）：该作见于哈珀·李作者页代表作品载记，为进入哈珀·李文学版图的标准入口之一。",
+      "source": "B151"
+    },
+    {
+      "text": "作者页（Britannica 条目）载记：2025年身后出版；与《守望之心》（2015）构成身后出版序列（B 载记语境）。",
+      "source": "B151"
+    },
+    {
+      "text": "2025年出版后的评论与销量（通说待核）。",
+      "source": "B151"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "篇目与编者信息以正式版本为准——本页据 Britannica 存目撰写。",
+      "与《杀死一只知更鸟》《守望之心》连读。",
+      "身后出版的伦理讨论先行了解。"
+    ],
+    "editions": [
+      "英文本 The Land of Sweet Forever（2025，编者与出版社待核）。",
+      "通行中译暂缺（待核）。"
+    ],
+    "order": "待中译与篇目确定后按序读。"
+  },
+  "pending": [
+    "篇目构成与编者待核。",
+    "中译名通说待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B151"
+  ],
+  "year_source": "B151",
+  "author_source": "B151",
+  "related_works": [
+    "shasi",
+    "shelishouwangzhe"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "身后的阿拉巴马短篇",
+    "cards": [
+      {
+        "title": "身后的发现",
+        "text": "2025年出版的遗作集（B 载记）"
+      },
+      {
+        "title": "阿拉巴马的少女",
+        "text": "成长视角的早期短篇（篇目待核）"
+      },
+      {
+        "title": "纽约的岁月",
+        "text": "城市生活的篇目（待核）"
+      },
+      {
+        "title": "《杀死一只知更鸟》前史",
+        "text": "早期写作的谱系"
+      },
+      {
+        "title": "遗产与争议",
+        "text": "身后出版的伦理讨论"
+      }
+    ]
+  }
+}

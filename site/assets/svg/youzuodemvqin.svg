@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 220" width="100%" role="img" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif">
+<rect x="0" y="0" width="680" height="220" fill="#fdf9f1" rx="10"/>
+<rect x="246.8" y="16" width="178.4" height="36" rx="8" fill="#8c3b3b"/>
+<text x="336.0" y="40.0" font-size="16" fill="#fff" text-anchor="middle">有罪的母亲（1792）</text>
+<line x1="336.0" y1="52" x2="79.5" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="119.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="79.5" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">老年费加罗</text>
+<text x="79.5" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">费加罗家的管家岁月</text>
+<line x1="336.0" y1="52" x2="74.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="108.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="74.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">伯爵的忏悔</text>
+<text x="74.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">旧日猎艳者的自责</text>
+<line x1="336.0" y1="52" x2="79.5" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="119.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="79.5" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">爱情的债务</text>
+<text x="79.5" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">与托莱多小姐的秘密</text>
+<line x1="336.0" y1="52" x2="85.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="130.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="85.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">革命背景</text>
+<text x="85.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">大革命正在上演的法国</text>
+<line x1="336.0" y1="52" x2="74.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="108.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="74.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">宽恕的结局</text>
+<text x="74.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">以宽恕收束三部曲</text>
+<text x="340.0" y="210" font-size="12" fill="#8a8378" text-anchor="middle">费加罗三部曲的终章</text>
+</svg>
