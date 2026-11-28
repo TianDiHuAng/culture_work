@@ -1,0 +1,106 @@
+{
+  "id": "suibiAimoseng",
+  "title": "随笔集",
+  "original_title": "Essays (First and Second Series)",
+  "region": "美国",
+  "era": "近代",
+  "era_detail": "19世纪",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "aimoseng",
+  "author_name": "爱默生",
+  "year_display": "1841/1844年两卷",
+  "year_sort": 1841,
+  "background": [
+    "出版背景（B428）：两卷随笔（1841/1844）——“In his first volume of Essays Emerson consolidated his thoughts on moral individualism and preached the ethics of self-reliance”（整合道德个人主义思想，宣讲自助伦理）。",
+    "素材（B428 载记语境）：由其持续的讲演系列结集（通说待核）。",
+    "《自助》《超灵》《经验》成为美国思想的经典名篇（通说解读）。"
+  ],
+  "outline": [
+    "自助：以“相信你自己”开篇——反抗平庸的从众。",
+    "超灵：以普遍心灵写个体与宇宙的合一。",
+    "补偿与爱：以精神法则写生活诸题（通说待核）。",
+    "经验：第二卷以局限与命运的经验写成熟（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "自助者",
+      "identity": "伦理的中心",
+      "note": "以个人主义写美国精神（B428 载记）。"
+    }
+  ],
+  "themes": [
+    "个人主义的伦理学：以自助写道德独立（B428 载记）。",
+    "格言的文体：以短句与悖论造警句传统。",
+    "讲演的文学：以口传的节奏写书面散文（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ralph Waldo Emerson — Encyclopaedia Britannica》（B428）：该作见于爱默生作者页代表作品载记。",
+      "source": "B428"
+    },
+    {
+      "text": "B428 载记：两卷随笔整合其道德个人主义与自助伦理（B428 载记）。",
+      "source": "B428"
+    },
+    {
+      "text": "各篇篇目与两卷分册待核。",
+      "source": "B428"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "随笔的格言密度。",
+      "超验哲学术语。",
+      "与《论自然》连读。"
+    ],
+    "editions": [
+      "通行中译《爱默生随笔》（多家译本）。",
+      "英文本 Essays（1841/1844）。"
+    ],
+    "order": "先读《自助》，再随读。"
+  },
+  "pending": [
+    "篇目与分册待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B428"
+  ],
+  "year_source": "B428",
+  "author_source": "B428",
+  "related_works": [
+    "lunziran",
+    "xiayicijiangshiliehuo",
+    "shazichuguoji"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "自助伦理的百宝箱",
+    "cards": [
+      {
+        "title": "第一卷1841",
+        "text": "《自助》《超灵》等名篇（B428 载记两卷）"
+      },
+      {
+        "title": "第二卷1844",
+        "text": "《经验》《诗人》等（通说待核）"
+      },
+      {
+        "title": "自助",
+        "text": "B428：preached the ethics of self-reliance"
+      },
+      {
+        "title": "道德个人主义",
+        "text": "B428：moral individualism 的思想整理"
+      },
+      {
+        "title": "讲演的结晶",
+        "text": "以巡回讲演的稿本结集（通说待核）"
+      }
+    ]
+  }
+}

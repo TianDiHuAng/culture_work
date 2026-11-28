@@ -1,0 +1,111 @@
+{
+  "id": "lunziran",
+  "title": "论自然",
+  "original_title": "Nature",
+  "region": "美国",
+  "era": "近代",
+  "era_detail": "19世纪",
+  "genre": "散文",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "aimoseng",
+  "author_name": "爱默生",
+  "year_display": "1836年（匿名）",
+  "year_sort": 1836,
+  "background": [
+    "出版背景（B428）：1836年匿名刊于波士顿——“a little book of 95 pages entitled Nature”；Emerson 借此“帮助发起了超验主义”（helped initiate Transcendentalism）。",
+    "它是美国思想史上最重要的哲学小册子之一：以自然为通往精神与自我的门径（通说解读）。",
+    "书尾著名的请求（通说待核）：请给出一个属于美国的诗人与思想家。"
+  ],
+  "outline": [
+    "自然之门：以星空与田野引入——人成为“透明的眼球”，万物之流穿过。",
+    "自然的诸用：以实用、美、语言与纪律四层写自然对人的教育（通说待核分章）。",
+    "唯心的一章：以柏拉图式的质疑写精神的实在。",
+    "收束：以“建造你自己的世界”的命令收束。"
+  ],
+  "characters": [
+    {
+      "name": "透明的眼球",
+      "identity": "自我与自然合一的意象（通说待核）",
+      "note": "以身体隐喻写超验状态。"
+    },
+    {
+      "name": "美国学者（预告）",
+      "identity": "结尾的呼唤",
+      "note": "以文化独立立宣言（通说待核）。"
+    }
+  ],
+  "themes": [
+    "超验主义的奠基：以小册子发起一场运动（B428 载记）。",
+    "自然的精神化：以象征论读自然。",
+    "文化独立的先声：为《美国学者》铺路（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ralph Waldo Emerson — Encyclopaedia Britannica》（B428）：该作见于爱默生作者页代表作品载记。",
+      "source": "B428"
+    },
+    {
+      "text": "B428 载记：超验主义的发起文本（B428 载记）。",
+      "source": "B428"
+    },
+    {
+      "text": "分章结构与匿名细节待核。",
+      "source": "B428"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "象征论与唯心论的层次。",
+      "与《美国学者》连读。",
+      "透明眼球意象的重读。"
+    ],
+    "editions": [
+      "通行中译《论自然》（多家译本）。",
+      "英文本 Nature（1836）。"
+    ],
+    "order": "一口气读完；与《美国学者》连读。"
+  },
+  "pending": [
+    "分章与匿名细节待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B428"
+  ],
+  "year_source": "B428",
+  "author_source": "B428",
+  "related_works": [
+    "xiayicijiangshiliehuo",
+    "shazichuguoji",
+    "nvvongshi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "超验主义的九十五页宣言",
+    "cards": [
+      {
+        "title": "匿名小书",
+        "text": "B428：匿名刊于波士顿，仅95页"
+      },
+      {
+        "title": "超验主义",
+        "text": "B428：helped initiate Transcendentalism"
+      },
+      {
+        "title": "透明眼球",
+        "text": "以“透明的眼球”写自我与自然的合一（通说待核）"
+      },
+      {
+        "title": "自然的四用",
+        "text": "以 commodity/beauty 等分章（通说待核）"
+      },
+      {
+        "title": "美国精神的独立",
+        "text": "以自然立美国文化宣言"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="100%" role="img" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif">
+<rect x="0" y="0" width="680" height="400" fill="#fdf9f1" rx="10"/>
+<rect x="14" y="40" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="14" y="40" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="114.0" y="66.0" font-size="15" fill="#3a3a3a" text-anchor="middle">哈佛讲演</text>
+<text x="24" y="104.0" font-size="12" fill="#555">1837年在哈佛 Phi Beta Kappa</text>
+<text x="24" y="120.0" font-size="12" fill="#555"> 会的讲演（通说待核）</text>
+<rect x="228" y="40" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="228" y="40" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="328.0" y="66.0" font-size="15" fill="#3a3a3a" text-anchor="middle">学者的定义</text>
+<text x="238" y="104.0" font-size="12" fill="#555">以“人的思维”写学者的职责</text>
+<rect x="442" y="40" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="442" y="40" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="542.0" y="66.0" font-size="15" fill="#3a3a3a" text-anchor="middle">文化独立的宣言</text>
+<text x="452" y="104.0" font-size="12" fill="#555">以“不再向欧洲致敬”立论（通说待</text>
+<text x="452" y="120.0" font-size="12" fill="#555">核）</text>
+<rect x="14" y="174" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="14" y="174" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="114.0" y="200.0" font-size="15" fill="#3a3a3a" text-anchor="middle">书的价值</text>
+<text x="24" y="238.0" font-size="12" fill="#555">以书籍写传承与误用的辩证</text>
+<rect x="228" y="174" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="228" y="174" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="328.0" y="200.0" font-size="15" fill="#3a3a3a" text-anchor="middle">影响</text>
+<text x="238" y="238.0" font-size="12" fill="#555">被称为“美国思想独立宣言”（通说</text>
+<text x="238" y="254.0" font-size="12" fill="#555">待核）</text>
+<text x="340.0" y="390" font-size="12" fill="#8a8378" text-anchor="middle">美国文化独立的讲演</text>
+</svg>
