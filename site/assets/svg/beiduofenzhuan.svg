@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 220" width="100%" role="img" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif">
+<rect x="0" y="0" width="680" height="220" fill="#fdf9f1" rx="10"/>
+<rect x="243.3" y="16" width="162.4" height="36" rx="8" fill="#8c3b3b"/>
+<text x="324.5" y="40.0" font-size="16" fill="#fff" text-anchor="middle">贝多芬传（1903）</text>
+<line x1="324.5" y1="52" x2="74.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="108.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="74.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">耳聋</text>
+<text x="74.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">命运的第一次伏击</text>
+<line x1="324.5" y1="52" x2="82.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="124.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="82.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">海利根施塔特遗嘱</text>
+<text x="82.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">自杀念头与重生</text>
+<line x1="324.5" y1="52" x2="68.5" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="97.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="68.5" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">英雄与命运</text>
+<text x="68.5" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">交响曲中的搏斗</text>
+<line x1="324.5" y1="52" x2="74.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="108.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="74.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">最后的岁月</text>
+<text x="74.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">侄子、债务与第九</text>
+<line x1="324.5" y1="52" x2="82.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="124.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="82.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">通过痛苦得到欢乐</text>
+<text x="82.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">全书的铭句</text>
+<text x="340.0" y="210" font-size="12" fill="#8a8378" text-anchor="middle">英雄的痛苦与欢乐</text>
+</svg>
