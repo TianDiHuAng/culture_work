@@ -1,0 +1,107 @@
+{
+  "id": "zhixiuqiideqingren",
+  "title": "致羞怯的情人",
+  "original_title": "To His Coy Mistress",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "17世纪",
+  "genre": "短诗",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "maaweier",
+  "author_name": "马维尔",
+  "year_display": "约1650年代写（1681年身后辑刊）",
+  "year_sort": 1681,
+  "background": [
+    "发表背景（B442）：约1650年代写成，1681年身后辑刊——B442 载其为“英语中最著名的诗篇之一”（one of the most famous poems in the English language）。",
+    "体裁：三段论式的情诗——以假设—转折—结论的推理写及时行乐。",
+    "它是“及时行乐”（carpe diem）传统在英语中的最高样本之一（通说解读）。"
+  ],
+  "outline": [
+    "假设：如果时间与疆域足够——爱可以缓缓铺开（印度的宝石、亨伯涨潮）。",
+    "转折：但在“我背后总听见时间的飞车逼近”——欲望与死亡并置。",
+    "结论：因此趁青春的热血——“让我们把全部力量与甜蜜滚成一个球”（通说待核引文）。"
+  ],
+  "characters": [
+    {
+      "name": "耐心的情人",
+      "identity": "追求者",
+      "note": "以雄辩写欲望（B442 载记 impatient poet）。"
+    },
+    {
+      "name": "羞怯的情人",
+      "identity": "被劝者",
+      "note": "以迟疑引出时间的紧迫。"
+    },
+    {
+      "name": "时间的飞车",
+      "identity": "贯穿意象",
+      "note": "以死亡追赶写及时行乐（通说解读）。"
+    }
+  ],
+  "themes": [
+    "推理的抒情：以三段论组织情诗——玄学派的智性余脉（通说解读）。",
+    "死亡的修辞：以腐朽与坟墓写紧迫。",
+    "被引用的名篇：以英语诗歌的高频引用立其地位（B442 载记）。"
+  ],
+  "influence": [
+    {
+      "text": "《Andrew Marvell — Encyclopaedia Britannica》（B442）：该作见于马维尔作者页代表作品载记。",
+      "source": "B442"
+    },
+    {
+      "text": "B442 载记：英语中最著名的诗篇之一（B442 载记）。",
+      "source": "B442"
+    },
+    {
+      "text": "写作年代与1681年身后辑刊（Miscellaneous Poems）细节待核。",
+      "source": "B442"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "三段论的论证结构。",
+      "17世纪口语与地理典故。",
+      "与多恩的情诗对照。"
+    ],
+    "editions": [
+      "通行中译《致羞怯的情人》（多家译本）。",
+      "英文本见 Miscellaneous Poems（1681）。"
+    ],
+    "order": "朗读式通读。"
+  },
+  "pending": [
+    "写作与辑刊年份待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B442"
+  ],
+  "year_source": "B442",
+  "author_source": "B442",
+  "related_works": [
+    "songge1819",
+    "yiduohonghongdemeigui",
+    "dingdensipang"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "把时间逼进三段论",
+    "steps": [
+      {
+        "title": "假设",
+        "text": "有足够的时间与疆域——爱可以慢慢来"
+      },
+      {
+        "title": "但是",
+        "text": "“在我背后总听见时间的飞车”"
+      },
+      {
+        "title": "因此",
+        "text": "以抓住此刻收束——carpe diem 的雄辩"
+      }
+    ]
+  }
+}

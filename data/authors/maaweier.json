@@ -1,0 +1,59 @@
+{
+  "id": "maaweier",
+  "name": "马维尔",
+  "foreign_name": "Andrew Marvell（安德鲁·马维尔，1621-03-31 — 1678-08-18）",
+  "country": "英国",
+  "birth": "1621-03-31",
+  "death": "1678-08-18",
+  "birth_year": 1621,
+  "death_year": 1678,
+  "era": "近代",
+  "summary": "英国玄学派与古典主义之间的过渡诗人（通说解读）——《致羞怯的情人》被 Britannica 载为“英语中最著名的诗篇之一”（B442）。诗人之外亦为国务秘书弥尔顿的同事与议会成员（通说待核）。身后1681年辑刊诗集（通说待核）。",
+  "timeline": [
+    {
+      "year": 1621,
+      "text": "生于约克郡温斯特德（Britannica：born March 31, 1621, in Winestead, Yorkshire）。",
+      "src": "B442"
+    },
+    {
+      "year": 1653,
+      "text": "约1650年代写下《致羞怯的情人》等名篇（通说待核）。",
+      "src": "B442"
+    },
+    {
+      "year": 1657,
+      "text": "与弥尔顿同任拉丁文秘书（通说待核）。",
+      "src": "B442"
+    },
+    {
+      "year": 1678,
+      "text": "卒于伦敦，享年57岁（Britannica：died August 18, 1678, in London）。",
+      "src": "B442"
+    }
+  ],
+  "major_works": [
+    {
+      "work_id": "zhixiuqiideqingren",
+      "note": "英语最著名诗篇之一（B442 载记）"
+    },
+    {
+      "title": "阿普尔顿宅邸（约1651）",
+      "note": "庄园长诗（通说待核）"
+    }
+  ],
+  "style": [
+    "玄学派与古典的过渡：以奇喻写克制（通说解读）。",
+    "园林与政治的双声：以庄园诗写公共生活（通说解读）。",
+    "时间的修辞：以死亡追赶写及时行乐（通说解读）。"
+  ],
+  "status": "Britannica 载记：《致羞怯的情人》为英语最著名诗篇之一（B442）。",
+  "sources": [
+    "B442"
+  ],
+  "dates_source": "B442",
+  "pending": [
+    "1681年身后辑刊（Miscellaneous Poems）细节待核。",
+    "与弥尔顿同僚关系待核。",
+    "《阿普尔顿宅邸》系年待核。"
+  ]
+}
