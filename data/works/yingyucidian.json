@@ -1,0 +1,105 @@
+{
+  "id": "yingyucidian",
+  "title": "英语词典",
+  "original_title": "A Dictionary of the English Language",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "18世纪",
+  "genre": "辞书",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "saomueyuehanxun",
+  "author_name": "塞缪尔·约翰逊",
+  "year_display": "1755年",
+  "year_sort": 1755,
+  "background": [
+    "出版背景（B438）：1755年出版——“Johnson's famous Dictionary of the English Language, published in 1755, dominated English lexicography for over a century”（统治英语辞书编纂超过一个世纪）。",
+    "体裁：辞书——以词条、引文与按语构成的“文学性词典”（通说解读）。",
+    "它是个人编纂的丰碑：以一人之力完成英语的百科（通说待核规模细节）。"
+  ],
+  "outline": [
+    "立项：以出版商合同与编年计划开场（通说待核）。",
+    "引文的收集：以历代作家引文立义项——语言史的图书馆。",
+    "定义的艺术：以雄辩与幽默写释义。",
+    "收束：以1755年的刊出与“英语的定型”收束。"
+  ],
+  "characters": [
+    {
+      "name": "编者（约翰逊）",
+      "identity": "独力编纂者",
+      "note": "以九年写词典的肉身（通说待核）。"
+    }
+  ],
+  "themes": [
+    "词典的文学性：以引文写一部道德与趣味史（通说解读）。",
+    "语言的规范：以词条立英语的秩序——一个世纪的统治（B438 载记）。",
+    "个人的丰碑：以独力编纂写启蒙时代的壮举（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Samuel Johnson — Encyclopaedia Britannica》（B438）：该作见于塞缪尔·约翰逊作者页代表作品载记。",
+      "source": "B438"
+    },
+    {
+      "text": "B438 载记：词典统治英语辞书编纂超过一个世纪（B438 载记）。",
+      "source": "B438"
+    },
+    {
+      "text": "词条数与引文数（4万词条/11.6万引文说）待核。",
+      "source": "B438"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "18世纪词条体例。",
+      "引文作家的谱系。",
+      "作为“文学”的词典读法。"
+    ],
+    "editions": [
+      "通行中译暂缺（英文本 A Dictionary of the English Language, 1755）。"
+    ],
+    "order": "选读名词条（如 lexicographer 的自嘲释义）。"
+  },
+  "pending": [
+    "词条引文数目待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B438"
+  ],
+  "year_source": "B438",
+  "author_source": "B438",
+  "related_works": [
+    "yijiandezifangjian",
+    "shilizheji",
+    "xiangjiataeluniyazhijing"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "独自完成的词典帝国",
+    "cards": [
+      {
+        "title": "九年之功",
+        "text": "以个人之力编纂（通说待核）"
+      },
+      {
+        "title": "引文之库",
+        "text": "以11.6万条引文立义项（通说待核）"
+      },
+      {
+        "title": "文体并存",
+        "text": "以词条内的雄辩写人格"
+      },
+      {
+        "title": "统治一个世纪",
+        "text": "B438：dominated English lexicography for over a century"
+      },
+      {
+        "title": "词典的文学",
+        "text": "以词典写道德与语言史"
+      }
+    ]
+  }
+}

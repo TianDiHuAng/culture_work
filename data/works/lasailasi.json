@@ -1,0 +1,111 @@
+{
+  "id": "lasailasi",
+  "title": "拉塞拉斯",
+  "original_title": "Rasselas, Prince of Abissinia",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "18世纪",
+  "genre": "哲理小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "saomueyuehanxun",
+  "author_name": "塞缪尔·约翰逊",
+  "year_display": "1759年",
+  "year_sort": 1759,
+  "background": [
+    "出版背景（通说待核）：1759年出版——约翰逊为偿母丧之债而速写的哲理小说（传说一周写成，通说待核）。",
+    "题材：阿比西尼亚王子拉塞拉斯逃出“快乐谷”，遍历各种人生以求幸福之道——结论是没有一劳永逸的选择。",
+    "它是18世纪哲理小说的经典（通说解读）。"
+  ],
+  "outline": [
+    "快乐谷：以被禁锢的完美生活写幸福的悖论。",
+    "出走与漫游：以各种人生方案被逐一检验。",
+    "幻灭：以 pyramid 的空与学者的死写无常。",
+    "收束：以“他们回去了”的悬置收束——幸福无解。"
+  ],
+  "characters": [
+    {
+      "name": "拉塞拉斯",
+      "identity": "寻找幸福的王子",
+      "note": "以漫游写人生选项（通说解读）。"
+    },
+    {
+      "name": "伊姆拉克",
+      "identity": "哲学家向导",
+      "note": "以智者写理性的边界。"
+    }
+  ],
+  "themes": [
+    "幸福的不可选择：以哲理小说写存在论的怀疑。",
+    "东方的想象：以阿比西尼亚写欧洲的镜子。",
+    "速写的力量：以传说的一周写作写格言的密度（通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《Samuel Johnson — Encyclopaedia Britannica》（B438）：该作见于塞缪尔·约翰逊作者页代表作品载记。",
+      "source": "B438"
+    },
+    {
+      "text": "作者页（B438）语境下的文学代表作（通说待核）。",
+      "source": "B438"
+    },
+    {
+      "text": "“一周写成”传说与母丧背景待核。",
+      "source": "B438"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "章节的格言密度。",
+      "东方主义的框架。",
+      "悬置结尾的读法。"
+    ],
+    "editions": [
+      "通行中译《拉塞拉斯》（多家译本）。",
+      "英文本 Rasselas（1759）。"
+    ],
+    "order": "一口气读完。"
+  },
+  "pending": [
+    "写作传说待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B438"
+  ],
+  "year_source": "B438",
+  "author_source": "B438",
+  "related_works": [
+    "yingyucidian",
+    "shizhangshijieshi",
+    "yijiubasi"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "幸福是否可以被选择",
+    "steps": [
+      {
+        "title": "快乐谷",
+        "text": "以囚于乐园的王子开场"
+      },
+      {
+        "title": "出走",
+        "text": "以寻找“如何生活”为课题"
+      },
+      {
+        "title": "旅途的诸种活法",
+        "text": "以隐士、学者、牧羊人写人生选项"
+      },
+      {
+        "title": "幻灭的累积",
+        "text": "以每种活法的缺陷写结论"
+      },
+      {
+        "title": "回到阿比西尼亚",
+        "text": "以“没有答案”收束"
+      }
+    ]
+  }
+}
