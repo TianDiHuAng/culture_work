@@ -1,0 +1,111 @@
+{
+  "id": "shuiyin",
+  "title": "水印",
+  "original_title": "Watermark",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪",
+  "genre": "散文集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "brodsky",
+  "author_name": "约瑟夫·布罗茨基",
+  "year_display": "1992年",
+  "year_sort": 1992,
+  "background": [
+    "出版背景（作者页 Britannica 条目语境）：1992年出版——布罗茨基以散文写威尼斯：流亡诗人与水城十七个冬天的情书。",
+    "体裁：长篇散文（proem+散文）——以水、雾与冬写城市与死亡。",
+    "它是诺奖得主（1987）的绝笔之一（通说待核）。"
+  ],
+  "outline": [
+    "水的哲学：以潮汐写时间——城市在水中的消长。",
+    "流亡者的城市：从俄国侨民到布罗茨基——威尼斯作为流亡者的共同故乡。",
+    "人物的碎片：以偶遇写城市的朋友与客人。",
+    "收束：以死亡与永恒的城市作结。"
+  ],
+  "characters": [
+    {
+      "name": "布罗茨基",
+      "identity": "流亡诗人",
+      "note": "以威尼斯写归宿。"
+    },
+    {
+      "name": "水",
+      "identity": "贯穿意象",
+      "note": "以水写时间（通说解读）。"
+    }
+  ],
+  "themes": [
+    "城市的形而上学：以威尼斯写时间与永恒。",
+    "流亡的地理：以水城写乡愁的替代。",
+    "散文的诗化：以诗人之笔写散文。"
+  ],
+  "influence": [
+    {
+      "text": "《Joseph Brodsky — Encyclopaedia Britannica》（B313）：该作见于约瑟夫·布罗茨基作者页代表作品载记，为进入约瑟夫·布罗茨基文学版图的标准入口之一。",
+      "source": "B313"
+    },
+    {
+      "text": "布罗茨基作者页（Britannica 条目）语境下的散文代表作；诺奖（1987）后期的作品（通说待核）。",
+      "source": "B313"
+    },
+    {
+      "text": "与《小于一》连读（通说待核）。",
+      "source": "B313"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "威尼斯地理与建筑。",
+      "散文的诗化密度。",
+      "人名的碎片化。"
+    ],
+    "editions": [
+      "通行中译《水印》（多家译本）。",
+      "英文本 Watermark（Farrar Straus Giroux）。"
+    ],
+    "order": "一口气读完；与《小于一》连读。"
+  },
+  "pending": [
+    "出版年份（1992）待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B313"
+  ],
+  "year_source": "B313",
+  "author_source": "B313",
+  "related_works": [
+    "xiaoyuyi",
+    "xiayicijiangshiliehuo",
+    "shazichuguoji"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "冬天的威尼斯情书",
+    "cards": [
+      {
+        "title": "威尼斯的冬天",
+        "text": "以十七个冬天写的城市"
+      },
+      {
+        "title": "水的形而上学",
+        "text": "以水写时间与死亡"
+      },
+      {
+        "title": "流亡者的城市",
+        "text": "俄国人与威尼斯的百年情缘"
+      },
+      {
+        "title": "名流的碎片",
+        "text": "以偶遇写城市的人物（通说待核）"
+      },
+      {
+        "title": "绝笔的情书",
+        "text": "诺奖得主的最后一本书"
+      }
+    ]
+  }
+}

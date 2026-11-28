@@ -32,11 +32,19 @@
       "note": "长篇（C012/C016）"
     },
     {
-      "title": "雾月牛栏、清水洗尘",
+      "work_id": "wuyueniulan",
       "note": "短篇（通说待核）"
     },
     {
-      "title": "伪满洲国、群山之巅",
+      "title": "清水洗尘",
+      "note": "短篇（通说待核）"
+    },
+    {
+      "work_id": "weimanzhouguo",
+      "note": "长篇（通说待核）"
+    },
+    {
+      "title": "群山之巅",
       "note": "长篇（通说待核）"
     }
   ],

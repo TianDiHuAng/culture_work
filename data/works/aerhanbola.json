@@ -1,0 +1,110 @@
+{
+  "id": "aerhanbola",
+  "title": "阿尔罕伯拉",
+  "original_title": "Tales of the Alhambra",
+  "region": "美国",
+  "era": "近代",
+  "era_detail": "19世纪",
+  "genre": "游记",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "ouwen",
+  "author_name": "华盛顿·欧文",
+  "year_display": "1832年",
+  "year_sort": 1832,
+  "background": [
+    "出版背景（作者页 Britannica 条目语境）：1832年出版——欧文旅居格拉纳达、以阿尔罕伯拉宫为居所写成的传奇游记。",
+    "体裁：游记与传说合集——以摩尔人的故事串起旧宫的每个厅堂。",
+    "它塑造了英语世界对西班牙摩尔遗产的想象（通说解读）。"
+  ],
+  "outline": [
+    "抵达：以驿路与山口写格拉纳达的远景。",
+    "旧宫的居所：以宫殿的客房写历史的空间。",
+    "传奇群：摩尔人、吉普赛人、宝藏与鬼魂——以故事充实废墟。",
+    "收束：以宫殿的日落与历史的余晖作结。"
+  ],
+  "characters": [
+    {
+      "name": "欧文",
+      "identity": "旅居的作家",
+      "note": "以住客身份写宫殿。"
+    },
+    {
+      "name": "摩尔传说",
+      "identity": "故事的载体",
+      "note": "以传说复活废墟。"
+    }
+  ],
+  "themes": [
+    "浪漫主义的东方：以传奇写伊斯兰西班牙。",
+    "游记与故事的杂糅：以空间组织叙事。",
+    "美国作家的欧洲想象：欧文式的乡愁。"
+  ],
+  "influence": [
+    {
+      "text": "《Washington Irving — Encyclopaedia Britannica》（B318）：该作见于华盛顿·欧文作者页代表作品载记，为进入华盛顿·欧文文学版图的标准入口之一。",
+      "source": "B318"
+    },
+    {
+      "text": "欧文作者页（Britannica 条目）语境下的代表作；与《见闻札记》连读（通说解读）。",
+      "source": "B318"
+    },
+    {
+      "text": "细节待核。",
+      "source": "B318"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "摩尔史与格拉纳达背景。",
+      "传说的虚构性。",
+      "与《见闻札记》对照。"
+    ],
+    "editions": [
+      "通行中译《阿尔罕伯拉》（多家译本）。",
+      "英文本 Tales of the Alhambra（1832）。"
+    ],
+    "order": "随读；重点读传奇篇。"
+  },
+  "pending": [
+    "出版年份（1832）待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B318"
+  ],
+  "year_source": "B318",
+  "author_source": "B318",
+  "related_works": [
+    "jianWenzhaji",
+    "niuyuewaishi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "摩尔人宫殿的传奇游记",
+    "cards": [
+      {
+        "title": "格拉纳达",
+        "text": "1830年代的西班牙南方"
+      },
+      {
+        "title": "阿尔罕伯拉宫",
+        "text": "摩尔人的旧宫与传说"
+      },
+      {
+        "title": "传奇与鬼故事",
+        "text": "以摩尔传说串起的游记"
+      },
+      {
+        "title": "华盛顿·欧文的居所",
+        "text": "以旧宫为客房的作家"
+      },
+      {
+        "title": "浪漫主义的西班牙",
+        "text": "美国视角的东方"
+      }
+    ]
+  }
+}
