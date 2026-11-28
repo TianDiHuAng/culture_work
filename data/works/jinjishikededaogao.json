@@ -1,0 +1,109 @@
+{
+  "id": "jinjishikededaogao",
+  "title": "紧急时刻的祷告",
+  "original_title": "Devotions upon Emergent Occasions",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "17世纪",
+  "genre": "散文",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "yuehanduoen",
+  "author_name": "约翰·多恩",
+  "year_display": "1624年",
+  "year_sort": 1624,
+  "background": [
+    "出版背景（通说待核）：1624年出版——多恩重病（斑疹伤寒说，待核）期间的沉思与祷告二十三则。",
+    "名句（通说）：No man is an island; the bell tolls for thee——没有人是一座孤岛、丧钟为谁而鸣皆出于此（海明威书名出典，通说）。",
+    "B439 载记其布道之力使其成为“当时英格兰最杰出的布道者”（B439）。"
+  ],
+  "outline": [
+    "病榻：以重病的濒死体验写存在的裸露。",
+    "孤岛：以大陆与岬角写人类的联结——任何人的死都是我的损失（通说）。",
+    "丧钟：以钟声写普遍的死。",
+    "痊愈：以感恩写第二次生命——重新献给神职。"
+  ],
+  "characters": [
+    {
+      "name": "病人（多恩）",
+      "identity": "濒死者与沉思者",
+      "note": "以病榻写普遍的人类（通说解读）。"
+    }
+  ],
+  "themes": [
+    "人类的联结：以孤岛之喻立共同体的伦理（通说）。",
+    "病的神学：以濒死写恩典。",
+    "散文的布道体：以复沓与对偶立雄辩（B439 载记语境）。"
+  ],
+  "influence": [
+    {
+      "text": "《John Donne — Encyclopaedia Britannica》（B439）：该作见于约翰·多恩作者页代表作品载记。",
+      "source": "B439"
+    },
+    {
+      "text": "B439 载记：其布道之力使其成为当时英格兰最杰出的布道者（B439 载记）。",
+      "source": "B439"
+    },
+    {
+      "text": "疾病种类（斑疹伤寒说）与二十三则结构待核。",
+      "source": "B439"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "17世纪宗教散文的句法。",
+      "孤岛—丧钟两段的细读。",
+      "与海明威《丧钟为谁而鸣》互文。"
+    ],
+    "editions": [
+      "通行中译《紧急时刻的祷告》（待核）。",
+      "英文本 Devotions upon Emergent Occasions（1624）。"
+    ],
+    "order": "先读第十七则（孤岛/丧钟）。"
+  },
+  "pending": [
+    "疾病与结构待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B439"
+  ],
+  "year_source": "B439",
+  "author_source": "B439",
+  "related_works": [
+    "geyushisihangshi",
+    "yijiandezifangjian",
+    "shilizheji"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "病榻上的二十三则沉思",
+    "root": {
+      "label": "紧急时刻的祷告（1624）"
+    },
+    "children": [
+      {
+        "label": "重病与痊愈",
+        "sub": "以病榻写沉思"
+      },
+      {
+        "label": "第十七则",
+        "sub": "孤岛之喻"
+      },
+      {
+        "label": "丧钟",
+        "sub": "丧钟为谁而鸣"
+      },
+      {
+        "label": "上帝的敲击",
+        "sub": "以钟声写召唤"
+      },
+      {
+        "label": "痊愈的感恩",
+        "sub": "以康复收束"
+      }
+    ]
+  }
+}

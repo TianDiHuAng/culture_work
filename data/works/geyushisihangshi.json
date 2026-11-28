@@ -1,0 +1,111 @@
+{
+  "id": "geyushisihangshi",
+  "title": "歌与十四行诗",
+  "original_title": "Songs and Sonnets",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "17世纪",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "yuehanduoen",
+  "author_name": "约翰·多恩",
+  "year_display": "1633年身后辑刊（写作1590s—1610s）",
+  "year_sort": 1633,
+  "background": [
+    "出版背景（通说待核）：多恩生前未刊诗集，1633年身后辑成《歌与十四行诗》诸编（刊年待核）。",
+    "B439 载记：多恩“常被认为是英语中最伟大的爱情诗人”（the greatest love poet in the English language）。",
+    "其“玄学派”诗学以奇喻（conceit）与智性推理写情欲与死亡（B439 语境；艾略特等的再发现，通说待核）。"
+  ],
+  "outline": [
+    "情欲的雄辩：以跳蚤、圆规等奇喻写爱情的论证。",
+    "离别的形而上学：以“庄严的圆规”写忠贞。",
+    "死亡的凝视：以十四行写死与审判（通说待核）。",
+    "现代的再发现：以20世纪对玄学派的推崇重立其声望（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "圆规中的固定脚",
+      "identity": "忠贞之爱",
+      "note": "以几何写情（通说解读）。"
+    },
+    {
+      "name": "太阳",
+      "identity": "被训斥的旁观者",
+      "note": "以 busy old fool 开场的名篇（通说待核）。"
+    }
+  ],
+  "themes": [
+    "奇喻的诗学：以智性的比喻写情感——玄学派的标志（B439 语境）。",
+    "情与思的合一：以论证写欲望。",
+    "20世纪的重估：以艾略特们的推崇重入正典（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《John Donne — Encyclopaedia Britannica》（B439）：该作见于约翰·多恩作者页代表作品载记。",
+      "source": "B439"
+    },
+    {
+      "text": "B439 载记：常被认为是英语中最伟大的爱情诗人（B439 载记）。",
+      "source": "B439"
+    },
+    {
+      "text": "身后辑刊年份与各首系年待核。",
+      "source": "B439"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "奇喻的逻辑链。",
+      "17世纪口语与神学术语。",
+      "与莎士比亚十四行对照。"
+    ],
+    "editions": [
+      "通行中译《约翰·多恩诗选》（多家译本）。",
+      "英文本 Poems of John Donne（1633 辑）。"
+    ],
+    "order": "先读〈跳蚤〉〈别离赋? 〉〈致太阳〉，再随读。"
+  },
+  "pending": [
+    "辑刊年与篇目系年待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B439"
+  ],
+  "year_source": "B439",
+  "author_source": "B439",
+  "related_works": [
+    "songge1819",
+    "yiduohonghongdemeigui",
+    "dingdensipang"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "玄学情诗的奇喻大全",
+    "cards": [
+      {
+        "title": "跳动的圆规",
+        "text": "以圆规喻离别的爱人（通说待核）"
+      },
+      {
+        "title": "跳蚤的奇喻",
+        "text": "以吸血写交合的辩护（通说待核）"
+      },
+      {
+        "title": "“别问丧钟为谁”?",
+        "text": "以死亡沉思入诗（篇目待核）"
+      },
+      {
+        "title": " greatest love poet",
+        "text": "B439：often considered the greatest love poet in the English language"
+      },
+      {
+        "title": "玄学派",
+        "text": "以奇喻（conceit）立诗学（B439 语境）"
+      }
+    ]
+  }
+}
