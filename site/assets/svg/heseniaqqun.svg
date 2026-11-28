@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="100%" role="img" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif">
+<rect x="0" y="0" width="680" height="400" fill="#fdf9f1" rx="10"/>
+<rect x="14" y="40" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="14" y="40" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="114.0" y="66.0" font-size="15" fill="#3a3a3a" text-anchor="middle">水边的居所</text>
+<text x="24" y="104.0" font-size="12" fill="#555">叙述者的隐居之地（通说待核）</text>
+<rect x="228" y="40" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="228" y="40" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="328.0" y="66.0" font-size="15" fill="#3a3a3a" text-anchor="middle">来访的女人</text>
+<text x="238" y="104.0" font-size="12" fill="#555">以重复的出现写记忆</text>
+<rect x="442" y="40" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="442" y="40" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="542.0" y="66.0" font-size="15" fill="#3a3a3a" text-anchor="middle">雪夜与车祸</text>
+<text x="452" y="104.0" font-size="12" fill="#555">以记忆的自我矛盾写不可靠</text>
+<rect x="14" y="174" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="14" y="174" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="114.0" y="200.0" font-size="15" fill="#3a3a3a" text-anchor="middle">褐色的鸟群</text>
+<text x="24" y="238.0" font-size="12" fill="#555">以候鸟写时间的迁移</text>
+<rect x="228" y="174" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
+<rect x="228" y="174" width="200" height="6" rx="3" fill="#55606b"/>
+<text x="328.0" y="200.0" font-size="15" fill="#3a3a3a" text-anchor="middle">先锋的标本</text>
+<text x="238" y="238.0" font-size="12" fill="#555">以叙事实验写80年代末</text>
+<text x="340.0" y="390" font-size="12" fill="#8a8378" text-anchor="middle">记忆的迷宫实验</text>
+</svg>

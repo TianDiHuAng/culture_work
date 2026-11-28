@@ -42,8 +42,18 @@
       "note": "长篇（C025/C012：第六届茅奖）"
     },
     {
-      "title": "野葫芦引（南渡记/西征记/北归记）",
+      "work_id": "nanduji",
       "note": "（C025）"
+    },
+    {
+      "work_id": "dongcangji"
+    },
+    {
+      "work_id": "xizhengji"
+    },
+    {
+      "title": "北归记",
+      "note": "野葫芦引之四（待建页）"
     },
     {
       "work_id": "hongdou",

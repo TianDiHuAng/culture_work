@@ -1,0 +1,111 @@
+{
+  "id": "wubingshenyin",
+  "title": "无病呻吟",
+  "original_title": "Le Malade imaginaire",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "17世纪",
+  "genre": "喜剧",
+  "genre_group": "戏剧",
+  "language": "法语",
+  "author_id": "moliere",
+  "author_name": "莫里哀",
+  "year_display": "1673年",
+  "year_sort": 1673,
+  "background": [
+    "出版背景（作者页 Britannica 条目语境；通说待核）：1673年首演——莫里哀的最后一部喜剧：作者本人饰演疑病症患者，首演后不久病逝（通说待核）。",
+    "题材：想象病人阿尔冈——被医生、药剂师与贪财的妻子围猎。",
+    "它以喜剧的形态写对医学行业的讽刺与身体的真实（通说解读）。"
+  ],
+  "outline": [
+    "疑病症：阿尔冈以药与医生填满生活。",
+    "骗局的合谋：以第二任妻子的算计写家庭危机（通说待核）。",
+    "假医生：以仆人顶替考试写行医的荒诞。",
+    "收束：以“人人有病”的终场收束。"
+  ],
+  "characters": [
+    {
+      "name": "阿尔冈",
+      "identity": "想象病人",
+      "note": "以疑病写人对死亡的恐惧（通说解读）。"
+    },
+    {
+      "name": "医生们",
+      "identity": "行骗的行业",
+      "note": "以拉丁术语写医学讽刺。"
+    }
+  ],
+  "themes": [
+    "医学的讽刺：以喜剧解剖行业权威。",
+    "身体的真实：作者带病演出——喜剧与死亡同台（通说解读）。",
+    "巴洛克式终场：以歌舞收束。"
+  ],
+  "influence": [
+    {
+      "text": "《Moliere — Encyclopaedia Britannica》（B240）：该作见于莫里哀作者页代表作品载记。",
+      "source": "B240"
+    },
+    {
+      "text": "莫里哀作者页（Britannica 条目）语境下的绝笔之作（通说待核）。",
+      "source": "B240"
+    },
+    {
+      "text": "首演与作者之死的细节待核。",
+      "source": "B240"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "医学拉丁语的滑稽。",
+      "喜剧-芭蕾的形式。",
+      "作者之死的背景读法。"
+    ],
+    "editions": [
+      "通行中译《无病呻吟》（李健吾译本等）。",
+      "法文原版 Le Malade imaginaire（1673）。"
+    ],
+    "order": "一口气读完。"
+  },
+  "pending": [
+    "首演与作者之死待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B240"
+  ],
+  "year_source": "B240",
+  "author_source": "B240",
+  "related_works": [
+    "fenshijisu",
+    "linsegui",
+    "weijunzi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "想象病人的最后喜剧",
+    "cards": [
+      {
+        "title": "阿尔冈",
+        "text": "想象自己有病的富绅"
+      },
+      {
+        "title": "医生们",
+        "text": "以医学行骗的群像"
+      },
+      {
+        "title": "第二任妻子",
+        "text": "贪财的贝莉娜（通说待核）"
+      },
+      {
+        "title": "替身考试",
+        "text": "以假医生考试写讽刺"
+      },
+      {
+        "title": "至死方休",
+        "text": "作者演完即逝的绝笔（通说待核）"
+      }
+    ]
+  }
+}

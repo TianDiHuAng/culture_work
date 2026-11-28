@@ -1,0 +1,110 @@
+{
+  "id": "xiangcunjiaoshi",
+  "title": "乡村教师",
+  "original_title": "乡村教师",
+  "region": "中国",
+  "era": "现当代",
+  "era_detail": "20世纪",
+  "genre": "短篇小说",
+  "genre_group": "小说",
+  "language": "中文",
+  "author_id": "liucixin",
+  "author_name": "刘慈欣",
+  "year_display": "约2000年（系年待核）",
+  "year_sort": 2000,
+  "background": [
+    "发表背景（作者页 Britannica 条目列举 To Hold Up the Sky 语境；系年待核）：刘慈欣早期科幻名篇——后收入短篇集（英文集名 To Hold Up the Sky 即出自本篇意象，通说待核）。",
+    "题材：弥留的乡村教师把牛顿三定律教给孩子们——恰好成为拯救地球的“考试”答案。",
+    "它把最卑微的知识与最宏大的宇宙并置（通说解读）。"
+  ],
+  "outline": [
+    "弥留：病榻上的教师坚持讲完最后一课。",
+    "知识：以牛顿力学写文明的基础。",
+    "考试：碳基联邦以随机抽测判定文明存亡。",
+    "巧合：孩子们的回答恰好通过——地球得救。"
+  ],
+  "characters": [
+    {
+      "name": "乡村教师",
+      "identity": "弥留的教书人",
+      "note": "以个体写文明的火种（通说解读）。"
+    },
+    {
+      "name": "碳基联邦",
+      "identity": "宇宙的考官",
+      "note": "以战争逻辑写筛选。"
+    }
+  ],
+  "themes": [
+    "知识与尊严：以最底层的教师写知识的重量。",
+    "巧合的形而上：以宇宙尺度反观日常。",
+    "科幻的抒情：以理性写浪漫（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Liu Cixin — Encyclopaedia Britannica》（B088）：该作见于刘慈欣作者页代表作品载记。",
+      "source": "B088"
+    },
+    {
+      "text": "刘慈欣作者页（Britannica 条目列举 To Hold Up the Sky 语境）。",
+      "source": "B088"
+    },
+    {
+      "text": "首刊年份与英文集对应待核。",
+      "source": "B088"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "硬科幻设定（碳基/硅基战争）。",
+      "叙事的双线切换。",
+      "结尾巧合的读法。"
+    ],
+    "editions": [
+      "通行中译即中文原版（收入刘慈欣短篇集）。"
+    ],
+    "order": "一口气读完。"
+  },
+  "pending": [
+    "系年与英文集对应待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B088"
+  ],
+  "year_source": "B088",
+  "author_source": "B088",
+  "related_works": [
+    "heiansenlin",
+    "liulangdiqiu",
+    "qiuZhuangShandian"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "一位教师与一场宇宙考试",
+    "steps": [
+      {
+        "title": "弥留的教师",
+        "text": "黄土高原上的临终讲课"
+      },
+      {
+        "title": "牛顿力学",
+        "text": "以课本知识写文明的火种"
+      },
+      {
+        "title": "碳基联邦的考试",
+        "text": "以星际战争后的筛选写奇遇"
+      },
+      {
+        "title": "两万光年的巧合",
+        "text": "以孩子们的答案拯救地球"
+      },
+      {
+        "title": "教师的遗产",
+        "text": "以知识写尊严"
+      }
+    ]
+  }
+}

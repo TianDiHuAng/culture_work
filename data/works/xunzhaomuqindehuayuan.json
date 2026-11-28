@@ -1,0 +1,111 @@
+{
+  "id": "xunzhaomuqindehuayuan",
+  "title": "寻找母亲的花园",
+  "original_title": "In Search of Our Mothers' Gardens",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪",
+  "genre": "散文集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "walker",
+  "author_name": "艾丽斯·沃克",
+  "year_display": "1983年",
+  "year_sort": 1983,
+  "background": [
+    "出版背景（作者页 Britannica 条目存目语境；通说待核）：1983年出版——沃克的散文与评论集：黑人女性创造力的考古。",
+    "标题散文：以母亲（与历代黑人女性）的花园写“被压抑的艺术家”——沃克最著名的散文之一（通说解读）。",
+    "书中提出 Womanist（女人主义者）一词——黑人女性主义的新命名（通说待核）。"
+  ],
+  "outline": [
+    "花园的考古：以母亲的花坛写艺术的变形。",
+    "先驱们：以赫斯顿等写传承（通说待核）。",
+    "创造的谱系：以奴隶史写被压抑的创造力。",
+    "Womanist：以新词立黑人女性主义的身份（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "母亲们",
+      "identity": "花园的园丁",
+      "note": "以无名的创造力写艺术（通说解读）。"
+    },
+    {
+      "name": "赫斯顿",
+      "identity": "文学的先驱",
+      "note": "以寻访写传承（通说待核）。"
+    }
+  ],
+  "themes": [
+    "创造力的考古：以散文写黑人女性的艺术史。",
+    "Womanist 的命名：以新词立身份。",
+    "花园的隐喻：以园艺写被压抑者的美。"
+  ],
+  "influence": [
+    {
+      "text": "《Alice Walker — Encyclopaedia Britannica》（B245）：该作见于艾丽斯·沃克作者页代表作品载记。",
+      "source": "B245"
+    },
+    {
+      "text": "沃克作者页（Britannica 条目）存目语境；Womanist 一词的出处待核（通说待核）。",
+      "source": "B245"
+    },
+    {
+      "text": "篇目与Womanist定义页码待核。",
+      "source": "B245"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "散文的杂糅（自传/评论）。",
+      "美国黑人史背景。",
+      "与《紫色》连读。"
+    ],
+    "editions": [
+      "通行中译《寻找母亲的花园》（待核）。",
+      "英文本 In Search of Our Mothers' Gardens（Harcourt）。"
+    ],
+    "order": "先读标题散文。"
+  },
+  "pending": [
+    "篇目与细节待核。",
+    "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B245"
+  ],
+  "year_source": "B245",
+  "author_source": "B245",
+  "related_works": [
+    "meilidianan",
+    "yongyoukuailedemimi",
+    "zise"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "黑人女性创造力的考古",
+    "cards": [
+      {
+        "title": "标题散文",
+        "text": "以母亲的花园写黑人女性的艺术（通说解读）"
+      },
+      {
+        "title": "佐拉·尼尔·赫斯顿",
+        "text": "以先驱写传承（通说待核）"
+      },
+      {
+        "title": " féminisme? 女性主义",
+        "text": "以 Womanist 一词立新词（通说待核）"
+      },
+      {
+        "title": "创作与压迫",
+        "text": "以奴隶史写创造力被压抑"
+      },
+      {
+        "title": "花园的隐喻",
+        "text": "以园艺写艺术的变形"
+      }
+    ]
+  }
+}
