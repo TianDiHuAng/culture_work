@@ -1,0 +1,68 @@
+{
+  "id": "saramago",
+  "name": "若泽·萨拉马戈",
+  "foreign_name": "José Saramago（若泽·萨拉马戈，1922-11-16—2010-06-18）",
+  "country": "葡萄牙",
+  "birth": 1922,
+  "death": 2010,
+  "birth_year": 1922,
+  "death_year": 2010,
+  "era": "现当代",
+  "summary": "萨拉马戈，葡萄牙Azinhaga生——1998年诺贝尔文学奖——'the first Portuguese-language writer to win the Nobel Prize'（首位葡语诺奖得主——B414）；'The son of rural labourers, Saramago grew up in great poverty in Lisbon.'（B414）；'in his 50s he began writing the novels that would eventually establish his international reputation.'（50多岁才开始写——B414）。Ensaio sobre a cegueira（失明症漫记, 1995；英译 Blindness；电影2008）（B414）；Memorial do convento（修道院纪事, 1982; Baltasar and Blimunda）——'one of his most important novels'（B414）。风格'setting whimsical parables against realistic historical backgrounds in order to comment ironically on human foibles'（B414）。1992年教会阻止《福音》参选——'went into self-imposed exile on the Canary Islands for the remainder of his life'（B414）。",
+  "timeline": [
+    {
+      "year": 1922,
+      "text": "11月16日生于葡萄牙Azinhaga（B414）。",
+      "src": "B414"
+    },
+    {
+      "year": 1982,
+      "text": "《修道院纪事》——'one of his most important novels'（B414）。",
+      "src": "B414"
+    },
+    {
+      "year": 1995,
+      "text": "《失明症漫记》（B414）。",
+      "src": "B414"
+    },
+    {
+      "year": 1998,
+      "text": "获诺贝尔文学奖——首位葡语得主（B414）。",
+      "src": "B414"
+    },
+    {
+      "year": 2010,
+      "text": "6月18日卒于兰萨罗特（B414）。",
+      "src": "B414"
+    }
+  ],
+  "major_works": [
+    {
+      "work_id": "shimingzhengmanji",
+      "note": "1995（B414）"
+    },
+    {
+      "work_id": "xiudaoyuanjishi",
+      "note": "1982（B414）"
+    },
+    {
+      "title": "耶稣基督福音",
+      "note": "（B414：The Gospel According to Jesus Christ (1991)——中译名待核）"
+    }
+  ],
+  "style": [
+    "'异想天开的寓言+写实历史背景'的讽刺（B414：whimsical parables...human foibles）。",
+    "'人类意志驱动的飞行机器'（B414：flying machine powered by human will）。",
+    "无标点长段的'口述'文体（通说待核）。"
+  ],
+  "status": "Britannica 定位萨拉马戈为1998诺奖得主、首位葡语诺奖作家（B414）。",
+  "sources": [
+    "B414"
+  ],
+  "dates_source": "B414",
+  "pending": [
+    "《失明症漫记》通行译名（《 blindness》）待核。",
+    "'无标点'文体说法待核（通说——B414未载）。",
+    "1992年'教会阻止参选'细节核对（B414口径）。"
+  ]
+}

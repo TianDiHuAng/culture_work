@@ -1,0 +1,105 @@
+{
+  "id": "shimingzhengmanji",
+  "title": "失明症漫记",
+  "original_title": "Ensaio sobre a cegueira",
+  "region": "葡萄牙",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "葡萄牙语",
+  "author_id": "saramago",
+  "author_name": "若泽·萨拉马戈",
+  "year_display": "1995年（Britannica B414：Ensaio sobre a cegueira (1995; 英译 Blindness；电影2008)）",
+  "year_sort": 1995,
+  "background": [
+    "Britannica（B414）：Ensaio sobre a cegueira——1995年出版——英译 Blindness——2008年电影改编。",
+    "Britannica（B414）：萨拉马戈——1998诺奖——'the first Portuguese-language writer to win the Nobel Prize'；风格'setting whimsical parables against realistic historical backgrounds'。",
+    "题材（通说待核）：'白色失明'的传染病蔓延——唯一的明眼者是医生的妻子。"
+  ],
+  "outline": [
+    "（通说待核——B414未载剧情）'白色失明'瘟疫：隔离与崩坏的秩序。",
+    "（通说待核）'看见'的妻子：唯一的见证者。"
+  ],
+  "characters": [
+    {
+      "name": "医生的妻子",
+      "identity": "唯一明眼者",
+      "note": "（通说待核，B414未载）"
+    },
+    {
+      "name": "第一盲人",
+      "identity": "失明的起点",
+      "note": "（通说待核）"
+    }
+  ],
+  "themes": [
+    "'看见'的伦理（通说待核）。",
+    "'异想天开的寓言'+现实背景（B414：whimsical parables）。",
+    "秩序崩坏与人性（通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：1998诺奖——'the first Portuguese-language writer'（B414）。",
+      "source": "B414"
+    },
+    {
+      "text": "Britannica：2008年电影改编（B414）。",
+      "source": "B414"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "'无标点'长段的口述文体（通说待核）。",
+      "'白色失明'的寓言层次。"
+    ],
+    "editions": [
+      "《失明症漫记》中译本（人民文学/南海等——通说待核）。",
+      "葡萄牙文原版。"
+    ],
+    "order": "萨拉马戈首选；后接《修道院纪事》。"
+  },
+  "pending": [
+    "'医生的妻子'等人物名核对（通说）。",
+    "1995年出版细节待核。",
+    "'无标点'文体说法核对（通说）。"
+  ],
+  "sources": [
+    "B414"
+  ],
+  "year_source": "B414",
+  "author_source": "B414",
+  "related_works": [
+    "wumingyundesheng",
+    "lu",
+    "gududemigong"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《失明症漫记》白色瘟疫图",
+    "cards": [
+      {
+        "title": "白色失明",
+        "text": "蔓延的瘟疫（通说）",
+        "color": "antagonist"
+      },
+      {
+        "title": "医生的妻子",
+        "text": "唯一的明眼（通说）",
+        "color": "main"
+      },
+      {
+        "title": "寓言",
+        "text": "'异想天开'的讽刺（B414）",
+        "color": "gold"
+      },
+      {
+        "title": "秩序",
+        "text": "崩坏的城市（通说）",
+        "color": "family"
+      }
+    ]
+  }
+}

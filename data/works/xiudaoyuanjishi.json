@@ -1,0 +1,105 @@
+{
+  "id": "xiudaoyuanjishi",
+  "title": "修道院纪事",
+  "original_title": "Memorial do convento",
+  "region": "葡萄牙",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "葡萄牙语",
+  "author_id": "saramago",
+  "author_name": "若泽·萨拉马戈",
+  "year_display": "1982年（Britannica B414：Memorial do convento (1982; Baltasar and Blimunda)——'one of his most important novels'）",
+  "year_sort": 1982,
+  "background": [
+    "Britannica（B414）：'one of his most important novels'——18世纪葡萄牙宗教裁判所背景——'a handicapped war veteran and his lover who try to escape by using a flying machine powered by human will'（残障老兵与爱人以'人类意志'驱动的飞行机器逃离）。",
+    "Britannica（B414）：马夫拉修道院建造的现实场景与幻想交替。",
+    "题材（通说待核）：巴尔塔萨与布里蒙达——'意志'的收集。"
+  ],
+  "outline": [
+    "（通说待核）老兵巴尔塔萨与布里蒙达：'飞行机器'的建造。",
+    "（通说待核）马夫拉修道院的建造史与宗教裁判（B414：the Mafra Convent's construction）。"
+  ],
+  "characters": [
+    {
+      "name": "巴尔塔萨",
+      "identity": "残障老兵",
+      "note": "（B414：a handicapped war veteran）"
+    },
+    {
+      "name": "布里蒙达",
+      "identity": "能看见'意志'的爱人",
+      "note": "（通说待核，B414未载细节）"
+    }
+  ],
+  "themes": [
+    "'人类意志驱动的飞行机器'（B414：powered by human will）。",
+    "宗教裁判所的18世纪（B414）。",
+    "幻想与写实的交替（B414：alternating fantasy with realistic scenes）。"
+  ],
+  "influence": [
+    {
+      "text": "Britannica：'one of his most important novels'（B414）。",
+      "source": "B414"
+    },
+    {
+      "text": "Britannica：1998诺奖（B414 交叉）。",
+      "source": "B414"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "'意志'的形而上设定。",
+      "马夫拉修道院史（通说待核）。"
+    ],
+    "editions": [
+      "《修道院纪事》中译本（人民文学等——通说待核）。",
+      "葡萄牙文原版。"
+    ],
+    "order": "萨拉马戈中期代表作。"
+  },
+  "pending": [
+    "巴尔塔萨/布里蒙达名核对（B414 英译 Baltasar and Blimunda）。",
+    "1982年出版细节待核。",
+    "'飞行机器'细节待核（B414口径）。"
+  ],
+  "sources": [
+    "B414"
+  ],
+  "year_source": "B414",
+  "author_source": "B414",
+  "related_works": [
+    "shimingzhengmanji",
+    "zhegeshijiedewanguo",
+    "leiyu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 340,
+    "caption": "《修道院纪事》飞行意志图",
+    "cards": [
+      {
+        "title": "飞行机器",
+        "text": "'人类意志'驱动（B414）",
+        "color": "gold"
+      },
+      {
+        "title": "巴尔塔萨",
+        "text": "残障的老兵（B414）",
+        "color": "main"
+      },
+      {
+        "title": "修道院",
+        "text": "巨石的现实（B414）",
+        "color": "antagonist"
+      },
+      {
+        "title": "布里蒙达",
+        "text": "看见意志者（通说）",
+        "color": "family"
+      }
+    ]
+  }
+}
