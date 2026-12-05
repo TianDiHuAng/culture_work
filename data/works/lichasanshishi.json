@@ -1,0 +1,104 @@
+{
+  "id": "lichasanshishi",
+  "title": "理查三世史",
+  "original_title": "The History of King Richard III",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "16世纪10年代",
+  "genre": "史书",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "thomasmore",
+  "author_name": "托马斯·莫尔",
+  "year_display": "约1513—1518年写成",
+  "year_sort": 1513,
+  "background": [
+    "成书（B449）：以拉丁文与英文写成于约1513至1518年间。",
+    "地位（B449）：被称为“英国史学的第一部杰作”。",
+    "影响（B449）：莎士比亚对暴君的塑造受惠于莫尔。"
+  ],
+  "outline": [
+    "爱德华四世之死与幼主即位（通说解读）。",
+    "护国公葛罗斯特公爵的野心（通说解读）。",
+    "塔中王子与篡位（通说解读）。",
+    "暴政与罪行——止于加冕的残篇（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "理查三世",
+      "identity": "主人公",
+      "note": "驼背暴君形象的原型（B449）"
+    },
+    {
+      "name": "爱德华四世",
+      "identity": "先王",
+      "note": "其死引发继承危机（通说解读）"
+    }
+  ],
+  "themes": [
+    "暴君的肖像：史传与文学的交汇（B449）。",
+    "都铎正统叙事：史书的立场（通说解读）。",
+    "未竟之作：止于加冕（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Thomas More — Encyclopaedia Britannica》（B449）：约1513—1518年间以拉丁文与英文写成，“英国史学的第一部杰作”。",
+      "source": "B449"
+    },
+    {
+      "text": "B449 载记：莎士比亚对暴君的塑造受惠于莫尔的肖像。",
+      "source": "B449"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "未完成的残稿。",
+      "都铎史学的立场。"
+    ],
+    "editions": [
+      "中译《理查三世史》（待核）。",
+      "英文原版 The History of King Richard III。"
+    ],
+    "order": "可与莎士比亚《理查三世》对读。"
+  },
+  "pending": [
+    "成书年份与版本流传待核。",
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B449"
+  ],
+  "year_source": "B449",
+  "author_source": "B449",
+  "related_works": [
+    "wutuobang"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "暴君肖像的源头",
+    "root": {
+      "label": "理查三世史"
+    },
+    "children": [
+      {
+        "label": "先王",
+        "sub": "爱德华四世之死"
+      },
+      {
+        "label": "护国公",
+        "sub": "野心的萌发"
+      },
+      {
+        "label": "塔中王子",
+        "sub": "篡位"
+      },
+      {
+        "label": "暴政",
+        "sub": "罪行的记录"
+      }
+    ]
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "id": "wutuobang",
+  "title": "乌托邦",
+  "original_title": "Utopia（全名：De optimo rei publicae statu deque nova insula Utopia）",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "16世纪10年代",
+  "genre": "哲学对话（幻想游记）",
+  "genre_group": "散文",
+  "language": "拉丁语",
+  "author_id": "thomasmore",
+  "author_name": "托马斯·莫尔",
+  "year_display": "1516年",
+  "year_sort": 1516,
+  "background": [
+    "刊行（B449）：1516年12月在卢万（Leuven）出版。",
+    "书名（B449）：“Utopia”是莫尔自创的希腊语名称，出自 ou-topos——“乌有之乡”（no place）。",
+    "框架（B449）：对话体——乌托邦的描述“出自一位神秘的旅人拉斐尔·希斯拉德之口”，那是一个“异教徒的、共产主义的城市国家，其制度与政策完全由理性治理”。"
+  ],
+  "outline": [
+    "部一：希斯拉德论英格兰的弊病——圈地与刑罚（通说解读）。",
+    "部二：乌托邦岛的地理、城市与劳动（通说解读）。",
+    "制度：财产公有、宗教宽容与婚姻（B449）。",
+    "结：莫尔称许其制，却疑其可行（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "托马斯·莫尔",
+      "identity": "对话者",
+      "note": "以作者之名出现的记述者（B449）"
+    },
+    {
+      "name": "拉斐尔·希斯拉德",
+      "identity": "航海家",
+      "note": "“神秘的旅人”，乌托邦的讲述者（B449）"
+    },
+    {
+      "name": "彼得·贾尔斯",
+      "identity": "对话者",
+      "note": "引荐希斯拉德的朋友（通说待核）"
+    }
+  ],
+  "themes": [
+    "理性治国：制度与政策“完全由理性治理”（B449）。",
+    "公有与私利：“共产主义是医治公私利己主义的唯一良药”（B449）。",
+    "乌有之乡：理想国的讽世与保留（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Thomas More — Encyclopaedia Britannica》（B449）：1516年12月在卢万出版；书名出自莫尔自创的希腊语 ou-topos（“乌有之乡”）。",
+      "source": "B449"
+    },
+    {
+      "text": "B449 载记：书中论及刑罚学、国家主办的教育、宗教多元、离婚、安乐死与妇女权利。",
+      "source": "B449"
+    },
+    {
+      "text": "通说：“乌托邦”一词由此进入欧洲各语言，成为“理想社会”的通名（待核）。",
+      "source": "B449"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "拉丁语概念的汉译。",
+      "对话体的反讽层次。"
+    ],
+    "editions": [
+      "通行中译《乌托邦》（戴镏龄译，商务印书馆，待核）。",
+      "拉丁文原版 Utopia（1516）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B449"
+  ],
+  "year_source": "B449",
+  "author_source": "B449",
+  "related_works": [
+    "lichasanshishi"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "由理性治理的乌有之乡",
+    "center": {
+      "label": "乌托邦"
+    },
+    "nodes": [
+      {
+        "label": "理性"
+      },
+      {
+        "label": "公有"
+      },
+      {
+        "label": "宽容"
+      },
+      {
+        "label": "劳动"
+      },
+      {
+        "label": "教育"
+      },
+      {
+        "label": "乌有之乡"
+      }
+    ]
+  }
+}
