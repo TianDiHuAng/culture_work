@@ -1,0 +1,101 @@
+{
+  "id": "zuihaodefaguanshiguowang",
+  "title": "最好的法官是国王",
+  "original_title": "El mejor alcalde, el rey",
+  "region": "西班牙",
+  "era": "近代",
+  "era_detail": "17世纪初",
+  "genre": "话剧",
+  "genre_group": "戏剧",
+  "language": "西班牙语",
+  "author_id": "luopedeweijia",
+  "author_name": "洛佩·德·维加",
+  "year_display": "约1600—1620年间（通说，待核；B513 未载年份）",
+  "year_sort": 1610,
+  "background": [
+    "主题（B513）：\"The conception of the crown as fount of justice and bulwark of the humble against oppression inspires some of his finest plays.\"",
+    "\"El mejor alcalde, el rey (The King, the Greatest Alcalde) … are still memorable and highly dramatic vindications of the inalienable rights of the individual\"",
+    "取材（B513）：\"For his historical plays Vega ransacked the medieval chronicle, the romancero, and popular legend and song for heroic themes, chosen for the most part as throwing into relief some aspect either of the national character or of that social solidarity on which contemporary Spain’s greatness rested.\""
+  ],
+  "outline": [
+    "历史剧之一：王权被写成正义之源、保护卑微者免受压迫的壁垒（B513）。",
+    "Britannica 称它至今仍是动人的剧作，有力地维护了个人不可剥夺的权利（B513）。",
+    "英译书名 The King, the Greatest Alcalde（国王是最好的镇长/法官）（B513）。",
+    "剧情梗概与人物姓名据通说，待核（B513 未载）。"
+  ],
+  "characters": [
+    {
+      "name": "国王",
+      "identity": "正义的化身",
+      "note": "书名中的“最好的法官”（据书名与 B513）"
+    }
+  ],
+  "themes": [
+    "王权作为正义之源（B513）。",
+    "保护卑微者免受压迫（B513）。",
+    "个人不可剥夺的权利（B513）。"
+  ],
+  "influence": [
+    {
+      "text": "《Lope de Vega — Encyclopaedia Britannica》（B512）：\"El mejor alcalde, el rey (The King, the Greatest Alcalde)\"——至今仍是维护个人权利的动人剧作",
+      "source": "B512"
+    },
+    {
+      "text": "B513：历史剧的题材多半用以映照“some aspect either of the national character or of that social solidarity on which contemporary Spain’s greatness rested”。",
+      "source": "B512"
+    },
+    {
+      "text": "B513：“The comedia was essentially, therefore, a social drama, ringing a thousand changes on the accepted foundations of society: respect for crown, for church, and for the human personality”。",
+      "source": "B512"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "历史剧的典故与中世纪传说背景。"
+    ],
+    "editions": [
+      "通行中译《最好的法官是国王》。",
+      "西班牙文原版 El mejor alcalde, el rey。"
+    ],
+    "order": "读罢《羊泉村》之后的续读之选（通说建议）。"
+  },
+  "pending": [
+    "写作年份与剧情梗概据通说，待核（B513 未载）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B512",
+    "B513"
+  ],
+  "year_source": "B512",
+  "author_source": "B512",
+  "related_works": [
+    "duoluoteya",
+    "gouzhanmachao",
+    "xiejuxijudexinyishu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "最好的法官是国王",
+    "steps": [
+      {
+        "title": "历史剧",
+        "text": "取材编年史与传说"
+      },
+      {
+        "title": "王权",
+        "text": "正义之源"
+      },
+      {
+        "title": "卑微者",
+        "text": "免受压迫"
+      },
+      {
+        "title": "个人权利",
+        "text": "不可剥夺"
+      }
+    ]
+  }
+}

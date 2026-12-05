@@ -1,0 +1,92 @@
+{
+  "id": "xiangcungushi",
+  "title": "乡村故事",
+  "original_title": "Novelle rusticane",
+  "region": "意大利",
+  "era": "近代",
+  "era_detail": "19世纪80年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "意大利语",
+  "author_id": "weierjia",
+  "author_name": "维尔加",
+  "year_display": "1883年",
+  "year_sort": 1883,
+  "background": [
+    "地位（B514）：\"Eventually he developed the powers that made him prominent among the European novelists of the late 19th century, and within a few years he produced his masterpieces: the short stories of Vita dei campi (1880; “Life in the Fields”) and Novelle rusticane (1883; Little Novels of Sicily), the great novels I malavoglia (1881) and Mastro-don Gesualdo (1889), and Cavalleria rusticana (1884), a play rewritten from a short story, which became immensely popular as an opera (1890) by Pietro Mascagni.\""
+  ],
+  "outline": [
+    "1883 年出版的短篇小说集，英译题名 Little Novels of Sicily（B514）。",
+    "Britannica 把它列为数年间相继问世的杰作之一（B514）。",
+    "所收篇目 B514 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "西西里的农民与渔民",
+      "identity": "笔下的人物",
+      "note": "B514 就其整体题材而言"
+    }
+  ],
+  "themes": [
+    "西西里乡村的生活（B514）。",
+    "简洁准确而富于人类情感的写实（B514）。"
+  ],
+  "influence": [
+    {
+      "text": "《Giovanni Verga — Encyclopaedia Britannica》（B514）：\"Novelle rusticane (1883; Little Novels of Sicily)\"",
+      "source": "B514"
+    },
+    {
+      "text": "B514：“Verga wrote with terse accuracy and an intensity of human feeling that constitute a distinctively lyrical Realism.”",
+      "source": "B514"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "西西里方言色彩与地方风物。"
+    ],
+    "editions": [
+      "通行中译《乡村故事》（另有《西西里小故事》等译名，待核）。",
+      "意大利文原版 Novelle rusticane（1883）。"
+    ],
+    "order": "读罢《田野生活》之后的续读之选（通说建议）。"
+  },
+  "pending": [
+    "中译本书名与所收篇目待核（B514 未载）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B514"
+  ],
+  "year_source": "B514",
+  "author_source": "B514",
+  "related_works": [
+    "jiesuaerduo",
+    "malawoliya",
+    "tianyeshenghuo"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "乡村故事",
+    "cards": [
+      {
+        "title": "1883",
+        "text": "出版"
+      },
+      {
+        "title": "Little Novels of Sicily",
+        "text": "英译题名"
+      },
+      {
+        "title": "短篇小说",
+        "text": "杰作之一"
+      },
+      {
+        "title": "西西里",
+        "text": "农民与渔民"
+      }
+    ]
+  }
+}

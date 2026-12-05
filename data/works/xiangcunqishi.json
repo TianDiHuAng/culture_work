@@ -1,0 +1,93 @@
+{
+  "id": "xiangcunqishi",
+  "title": "乡村骑士",
+  "original_title": "Cavalleria rusticana",
+  "region": "意大利",
+  "era": "近代",
+  "era_detail": "19世纪80年代",
+  "genre": "话剧",
+  "genre_group": "戏剧",
+  "language": "意大利语",
+  "author_id": "weierjia",
+  "author_name": "维尔加",
+  "year_display": "1884年",
+  "year_sort": 1884,
+  "background": [
+    "成书与流传（B514）：\"Cavalleria rusticana (1884), a play rewritten from a short story, which became immensely popular as an opera (1890) by Pietro Mascagni.\"",
+    "译本（B514）：\"D.H. Lawrence translated several of his works into English, including Cavalleria rusticana and Mastro-don Gesualdo.\""
+  ],
+  "outline": [
+    "1884 年的话剧，由一篇短篇小说改写而成（B514）。",
+    "1890 年经彼得罗·马斯卡尼谱成歌剧，广为流传（B514）。",
+    "剧情与人物据通说，待核（B514 未载内容）。"
+  ],
+  "characters": [
+    {
+      "name": "彼得罗·马斯卡尼",
+      "identity": "歌剧作曲者",
+      "note": "1890 年的歌剧使之广为流传（B514）"
+    }
+  ],
+  "themes": [
+    "由短篇故事改写的话剧（B514）。",
+    "西西里的乡村生活（通说解读，待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《Giovanni Verga — Encyclopaedia Britannica》（B514）：\"Cavalleria rusticana (1884), a play rewritten from a short story, which became immensely popular as an opera (1890) by Pietro Mascagni.\"",
+      "source": "B514"
+    },
+    {
+      "text": "B514：D.H.劳伦斯把包括《乡村骑士》在内的多部维尔加作品译成英文。",
+      "source": "B514"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "十九世纪西西里的乡村荣誉观。"
+    ],
+    "editions": [
+      "通行中译《乡村骑士》。",
+      "意大利文原版 Cavalleria rusticana（1884）。"
+    ],
+    "order": "对歌剧原作感兴趣的读者的延伸之选（通说建议）。"
+  },
+  "pending": [
+    "原短篇与话剧的关系、剧情与中译本书名待核（B514 未载内容）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B514"
+  ],
+  "year_source": "B514",
+  "author_source": "B514",
+  "related_works": [
+    "jiesuaerduo",
+    "malawoliya",
+    "tianyeshenghuo"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "乡村骑士",
+    "steps": [
+      {
+        "title": "1884",
+        "text": "话剧上演"
+      },
+      {
+        "title": "由短篇改写",
+        "text": "B514"
+      },
+      {
+        "title": "1890",
+        "text": "马斯卡尼歌剧"
+      },
+      {
+        "title": "广为流传",
+        "text": "immensely popular"
+      }
+    ]
+  }
+}

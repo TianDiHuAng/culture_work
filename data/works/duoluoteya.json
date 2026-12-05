@@ -1,0 +1,102 @@
+{
+  "id": "duoluoteya",
+  "title": "多罗特亚",
+  "original_title": "La Dorotea",
+  "region": "西班牙",
+  "era": "近代",
+  "era_detail": "17世纪30年代",
+  "genre": "对话体散文作品",
+  "genre_group": "散文",
+  "language": "西班牙语",
+  "author_id": "luopedeweijia",
+  "author_name": "洛佩·德·维加",
+  "year_display": "1632年",
+  "year_sort": 1632,
+  "background": [
+    "定位（B512）：\"La Dorotea (1632), a thinly veiled chapter of autobiography cast in dialogue form that grows in critical esteem as the most mature and reflective of his writings;\""
+  ],
+  "outline": [
+    "1632 年出版（B512）。",
+    "以对话形式写成的自传性篇章，掩饰不多（B512）。",
+    "批评界的评价日益提高，被视为他最成熟、最具反思性的作品（B512）。",
+    "人物与情节据通说，待核（B512 未载内容）。"
+  ],
+  "characters": [
+    {
+      "name": "多罗特亚",
+      "identity": "主人公",
+      "note": "以对话形式写成的自传性篇章（B512）；人物原型据通说待核"
+    }
+  ],
+  "themes": [
+    "掩饰不多的自传（B512）。",
+    "最成熟、最具反思性的作品（B512）。"
+  ],
+  "influence": [
+    {
+      "text": "《Lope de Vega — Encyclopaedia Britannica》（B512）：\"La Dorotea (1632), a thinly veiled chapter of autobiography cast in dialogue form that grows in critical esteem as the most mature and reflective of his writings\"",
+      "source": "B512"
+    },
+    {
+      "text": "B512：“His lyric compositions—ballads, elegies, epistles, sonnets (there are 1,587 of these)—are myriad. Formally they rely much on the conceit, and in content they provide a running commentary on the poet’s whole emotional life.”",
+      "source": "B512"
+    },
+    {
+      "text": "B512：与之并举的还有七千行的《阿波罗的桂冠》（Laurel de Apolo，1630），“a guide to the poets and poetasters of the day”。",
+      "source": "B512"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "对话体散文与大量当时的人物影射。"
+    ],
+    "editions": [
+      "通行中译《多罗特亚》（书名待核）。",
+      "西班牙文原版 La Dorotea（1632）。"
+    ],
+    "order": "对其生平与内心感兴趣的读者的延伸之选（通说建议）。"
+  },
+  "pending": [
+    "通行中译本书名与人物原型待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B512",
+    "B513"
+  ],
+  "year_source": "B512",
+  "author_source": "B512",
+  "related_works": [
+    "gouzhanmachao",
+    "xiejuxijudexinyishu",
+    "yangquancun"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "多罗特亚",
+    "cards": [
+      {
+        "title": "1632",
+        "text": "出版"
+      },
+      {
+        "title": "对话体",
+        "text": "形式"
+      },
+      {
+        "title": "自传性",
+        "text": "掩饰不多"
+      },
+      {
+        "title": "最成熟",
+        "text": "反思之作"
+      },
+      {
+        "title": "B512",
+        "text": "载记"
+      }
+    ]
+  }
+}

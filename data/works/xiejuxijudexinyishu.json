@@ -1,0 +1,105 @@
+{
+  "id": "xiejuxijudexinyishu",
+  "title": "编写喜剧的新艺术",
+  "original_title": "Arte nuevo de hacer comedias en este tiempo",
+  "region": "西班牙",
+  "era": "近代",
+  "era_detail": "17世纪初",
+  "genre": "诗体论著",
+  "genre_group": "散文",
+  "language": "西班牙语",
+  "author_id": "luopedeweijia",
+  "author_name": "洛佩·德·维加",
+  "year_display": "1609年",
+  "year_sort": 1609,
+  "background": [
+    "刊行（B512）：\"In 1609 he published Arte nuevo de hacer comedias en este tiempo (“New Art of Writing Plays in This Time”), a poetic treatise in which he defended his own plays with more wit than effectiveness.\"",
+    "主张（B513）：\"The comedia’s manual was Vega’s own poetic treatise, El arte nuevo de hacer comedias en este tiempo, in which he firmly rejected the Classical and Neoclassical “rules,” opted for a blend of comedy and tragedy and for metrical variety, and made public opinion the ultimate arbiter of taste.\"",
+    "原则（B513）：\"This verse apology rested on the sound Aristotelian principle that the dramatist’s first duty is to hold and satisfy his audience\""
+  ],
+  "outline": [
+    "1609 年出版的诗体论著（B512）。",
+    "坚决拒绝古典与新古典的“规则”，选择悲喜混合与格律多样，并把公众舆论作为趣味的最终裁决者（B513）。",
+    "立论的基础是亚里士多德的原则：剧作家的首要职责是抓住并满足观众（B513）。",
+    "Britannica 的评价：他以此为自己的剧作辩护，“with more wit than effectiveness”（B512）。"
+  ],
+  "characters": [
+    {
+      "name": "维加",
+      "identity": "作者",
+      "note": "以论著为自己的剧作辩护（B512）"
+    },
+    {
+      "name": "西班牙公众",
+      "identity": "裁决者",
+      "note": "公众舆论是趣味的最终裁决者（B513）"
+    }
+  ],
+  "themes": [
+    "打破古典规则（B513）。",
+    "观众至上（B513）。"
+  ],
+  "influence": [
+    {
+      "text": "《Lope de Vega — Encyclopaedia Britannica》（B512）：\"In 1609 he published Arte nuevo de hacer comedias en este tiempo (“New Art of Writing Plays in This Time”), a poetic treatise\"",
+      "source": "B512"
+    },
+    {
+      "text": "B513：“The treatise provides a clear picture of the principles and conventions of a drama entitled to be called national in its close identification with the social values and emotional responses of the age.”",
+      "source": "B512"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "诗体论说的形式与当时的戏剧论争背景。"
+    ],
+    "editions": [
+      "通行中译《编写喜剧的新艺术》（书名待核）。",
+      "西班牙文原版 Arte nuevo de hacer comedias en este tiempo（1609）。"
+    ],
+    "order": "理解其剧作程式的钥匙（通说建议）。"
+  },
+  "pending": [
+    "通行中译本书名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B512",
+    "B513"
+  ],
+  "year_source": "B512",
+  "author_source": "B512",
+  "related_works": [
+    "duoluoteya",
+    "gouzhanmachao",
+    "yangquancun"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "编写喜剧的新艺术",
+    "steps": [
+      {
+        "title": "1609",
+        "text": "出版"
+      },
+      {
+        "title": "拒绝古典规则",
+        "text": "B513"
+      },
+      {
+        "title": "悲喜混合",
+        "text": "格律多样"
+      },
+      {
+        "title": "公众舆论",
+        "text": "趣味的裁决者"
+      },
+      {
+        "title": "满足观众",
+        "text": "首要职责"
+      }
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "malawoliya",
+  "title": "马拉沃利亚一家",
+  "original_title": "I malavoglia",
+  "region": "意大利",
+  "era": "近代",
+  "era_detail": "19世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "意大利语",
+  "author_id": "weierjia",
+  "author_name": "维尔加",
+  "year_display": "1881年",
+  "year_sort": 1881,
+  "background": [
+    "地位（B514）：\"Eventually he developed the powers that made him prominent among the European novelists of the late 19th century, and within a few years he produced his masterpieces: the short stories of Vita dei campi (1880; “Life in the Fields”) and Novelle rusticane (1883; Little Novels of Sicily), the great novels I malavoglia (1881) and Mastro-don Gesualdo (1889), and Cavalleria rusticana (1884), a play rewritten from a short story, which became immensely popular as an opera (1890) by Pietro Mascagni.\"",
+    "改编（B514）：\"a landmark film of the Neorealist cinema movement, Luchino Visconti’s Terra trema (1948; The Earth Trembles), was based on Verga’s novel I malavoglia.\"",
+    "译本（B514）：\"Another notable English translation is The House by the Medlar Tree (1953), Eric Mosbacher’s version of I malavoglia.\""
+  ],
+  "outline": [
+    "1881 年出版，Britannica 列为使他跻身十九世纪末欧洲重要小说家之列的杰作之一（B514）。",
+    "英译本书名 The House by the Medlar Tree（1953，Eric Mosbacher 译）（B514）。",
+    "维斯康蒂 1948 年的新现实主义电影里程碑《大地在波动》据此小说改编（B514）。",
+    "情节与人物据通说：西西里渔村一个家庭由兴到衰——待核（B514 未载内容）。"
+  ],
+  "characters": [
+    {
+      "name": "马拉沃利亚一家",
+      "identity": "主人公一家",
+      "note": "据书名与通说，待核（B514 未载）"
+    },
+    {
+      "name": "卢基诺·维斯康蒂",
+      "identity": "电影改编者",
+      "note": "1948 年《大地在波动》（B514）"
+    }
+  ],
+  "themes": [
+    "人为改善物质境遇而挣扎，而作者视之为注定失败（B514）。",
+    "西西里贫苦渔民的生活（B514，就其整体题材而言）。",
+    "抒情性的现实主义（B514）。"
+  ],
+  "influence": [
+    {
+      "text": "《Giovanni Verga — Encyclopaedia Britannica》（B514）：\"the great novels I malavoglia (1881) and Mastro-don Gesualdo (1889)\"；\"a landmark film of the Neorealist cinema movement, Luchino Visconti’s Terra trema (1948; The Earth Trembles), was based on Verga’s novel I malavoglia.\"",
+      "source": "B514"
+    },
+    {
+      "text": "B514：“His influence was particularly marked on the post-World War II generation of Italian authors”。",
+      "source": "B514"
+    },
+    {
+      "text": "B514：\"His stories most commonly treated man’s struggle for material betterment, which Verga saw as foredoomed.\"",
+      "source": "B514"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "西西里方言色彩与地方风物。"
+    ],
+    "editions": [
+      "通行中译《马拉沃利亚一家》（书名待核）。",
+      "意大利文原版 I malavoglia（1881）；英译 The House by the Medlar Tree（1953）。"
+    ],
+    "order": "维尔加的首选。"
+  },
+  "pending": [
+    "中译本书名与情节待核（B514 未载内容）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B514"
+  ],
+  "year_source": "B514",
+  "author_source": "B514",
+  "related_works": [
+    "jiesuaerduo",
+    "tianyeshenghuo",
+    "xiangcungushi"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "马拉沃利亚一家",
+    "root": {
+      "label": "马拉沃利亚一家"
+    },
+    "children": [
+      {
+        "label": "1881",
+        "sub": "出版"
+      },
+      {
+        "label": "英译本",
+        "sub": "The House by the Medlar Tree"
+      },
+      {
+        "label": "维斯康蒂",
+        "sub": "电影改编"
+      },
+      {
+        "label": "新现实主义",
+        "sub": "电影运动"
+      }
+    ]
+  }
+}

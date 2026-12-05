@@ -1,0 +1,102 @@
+{
+  "id": "jiesuaerduo",
+  "title": "杰苏阿尔多老爷",
+  "original_title": "Mastro-don Gesualdo",
+  "region": "意大利",
+  "era": "近代",
+  "era_detail": "19世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "意大利语",
+  "author_id": "weierjia",
+  "author_name": "维尔加",
+  "year_display": "1889年",
+  "year_sort": 1889,
+  "background": [
+    "地位（B514）：\"Eventually he developed the powers that made him prominent among the European novelists of the late 19th century, and within a few years he produced his masterpieces: the short stories of Vita dei campi (1880; “Life in the Fields”) and Novelle rusticane (1883; Little Novels of Sicily), the great novels I malavoglia (1881) and Mastro-don Gesualdo (1889), and Cavalleria rusticana (1884), a play rewritten from a short story, which became immensely popular as an opera (1890) by Pietro Mascagni.\"",
+    "译本（B514）：\"D.H. Lawrence translated several of his works into English, including Cavalleria rusticana and Mastro-don Gesualdo.\""
+  ],
+  "outline": [
+    "1889 年出版，Britannica 列为使他跻身十九世纪末欧洲重要小说家之列的杰作之一（B514）。",
+    "D.H.劳伦斯把它译成了英文（B514）。",
+    "情节据通说：一个由工匠起家而爬进上层的富商的故事——待核（B514 未载内容）。"
+  ],
+  "characters": [
+    {
+      "name": "杰苏阿尔多老爷",
+      "identity": "主人公",
+      "note": "据书名与通说，待核（B514 未载）"
+    },
+    {
+      "name": "D.H.劳伦斯",
+      "identity": "英译者",
+      "note": "翻译了包括此书在内的多部维尔加作品（B514）"
+    }
+  ],
+  "themes": [
+    "人为改善物质境遇而挣扎，注定失败（B514）。",
+    "抒情性的现实主义（B514）。"
+  ],
+  "influence": [
+    {
+      "text": "《Giovanni Verga — Encyclopaedia Britannica》（B514）：\"the great novels I malavoglia (1881) and Mastro-don Gesualdo (1889)\"",
+      "source": "B514"
+    },
+    {
+      "text": "B514：“D.H. Lawrence translated several of his works into English, including Cavalleria rusticana and Mastro-don Gesualdo.”",
+      "source": "B514"
+    },
+    {
+      "text": "B514：“His reputation was slow to develop, but modern critics have assessed him as one of the greatest of all Italian novelists.”",
+      "source": "B514"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "十九世纪西西里的社会等级与风俗。"
+    ],
+    "editions": [
+      "通行中译《杰苏阿尔多老爷》（书名待核）。",
+      "意大利文原版 Mastro-don Gesualdo（1889）。"
+    ],
+    "order": "读罢《马拉沃利亚一家》之后的续读之选（通说建议）。"
+  },
+  "pending": [
+    "中译本书名与情节待核（B514 未载内容）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B514"
+  ],
+  "year_source": "B514",
+  "author_source": "B514",
+  "related_works": [
+    "malawoliya",
+    "tianyeshenghuo",
+    "xiangcungushi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "杰苏阿尔多老爷",
+    "cards": [
+      {
+        "title": "1889",
+        "text": "出版"
+      },
+      {
+        "title": "D.H.劳伦斯",
+        "text": "英译者"
+      },
+      {
+        "title": "两大小说之一",
+        "text": "B514"
+      },
+      {
+        "title": "物质挣扎",
+        "text": "主题"
+      }
+    ]
+  }
+}

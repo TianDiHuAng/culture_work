@@ -1,0 +1,109 @@
+{
+  "id": "gouzhanmachao",
+  "title": "狗占马槽",
+  "original_title": "El perro del hortelano",
+  "region": "西班牙",
+  "era": "近代",
+  "era_detail": "17世纪初",
+  "genre": "话剧",
+  "genre_group": "戏剧",
+  "language": "西班牙语",
+  "author_id": "luopedeweijia",
+  "author_name": "洛佩·德·维加",
+  "year_display": "约1600—1620年间（通说，待核；B513 未载年份）",
+  "year_sort": 1610,
+  "background": [
+    "\"Vega’s cloak and sword plays are all compounded of the same ingredients and feature the same basic situations: gallants and ladies falling endlessly in and out of love, the “point of honour” being sometimes engaged, but very rarely the heart, while servants imitate or parody the main action and one, the gracioso, exercises his wit and common sense in commenting on the follies of his social superiors. El perro del hortelano (The Gardener’s Dog), Por la puente, Juana (Across the Bridge, Joan), La dama boba (The Lady Nit-Wit), La moza de cántaro (The Girl with the Jug), and El villano en su rincón (The Peasant’s House Is His Castle) are reckoned among the best in this minor if still-entertaining kind of play.\""
+  ],
+  "outline": [
+    "披风与剑剧：写当代风尚与阴谋（B513）。",
+    "基本情境：绅士与贵妇们无休止地恋爱又反目，“名誉点”有时被触及，心却很少被触及（B513）。",
+    "仆人模仿或戏仿主人的行动，其中那个“丑角”（gracioso）以机智与常识评点主子们的愚蠢（B513）。",
+    "Britannica 把它列入这类较次要但仍有娱乐性的剧作中的最佳之列（B513）。",
+    "剧情梗概与人物姓名据通说，待核（B513 未载）。"
+  ],
+  "characters": [
+    {
+      "name": "绅士与贵妇",
+      "identity": "主人公",
+      "note": "无休止地恋爱又反目（B513）"
+    },
+    {
+      "name": "丑角（gracioso）",
+      "identity": "评点者",
+      "note": "以机智与常识评论主子们的愚蠢（B513）"
+    }
+  ],
+  "themes": [
+    "爱情与阴谋（B513）。",
+    "名誉点（B513）。",
+    "仆人与主人行动的对照（B513）。"
+  ],
+  "influence": [
+    {
+      "text": "《Lope de Vega — Encyclopaedia Britannica》（B512）：\"El perro del hortelano (The Gardener’s Dog) … are reckoned among the best in this minor if still-entertaining kind of play\"",
+      "source": "B512"
+    },
+    {
+      "text": "B513：“There was, too, a limit to his inventiveness in the recurrence of basic themes and situations, particularly in his cloak and sword plays.”",
+      "source": "B512"
+    },
+    {
+      "text": "B513：“All Vega’s plays suffer from haste of composition … His first acts are commonly his best, with the third a hasty cutting of knots or tying up of loose ends that takes scant account both of probability and of psychology.”",
+      "source": "B512"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "十七世纪西班牙的荣誉观与社交礼法。"
+    ],
+    "editions": [
+      "通行中译《狗占马槽》。",
+      "西班牙文原版 El perro del hortelano。"
+    ],
+    "order": "披风与剑剧的代表之选（通说建议）。"
+  },
+  "pending": [
+    "写作年份与剧情梗概据通说，待核（B513 未载）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B512",
+    "B513"
+  ],
+  "year_source": "B512",
+  "author_source": "B512",
+  "related_works": [
+    "duoluoteya",
+    "xiejuxijudexinyishu",
+    "yangquancun"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "狗占马槽",
+    "cards": [
+      {
+        "title": "披风与剑剧",
+        "text": "类型"
+      },
+      {
+        "title": "绅士与贵妇",
+        "text": "恋爱纠葛"
+      },
+      {
+        "title": "仆人",
+        "text": "模仿与评点"
+      },
+      {
+        "title": "丑角",
+        "text": "机智与常识"
+      },
+      {
+        "title": "名誉点",
+        "text": "有时被触及"
+      }
+    ]
+  }
+}

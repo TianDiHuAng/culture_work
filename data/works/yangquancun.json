@@ -1,0 +1,113 @@
+{
+  "id": "yangquancun",
+  "title": "羊泉村",
+  "original_title": "Fuente Ovejuna",
+  "region": "西班牙",
+  "era": "近代",
+  "era_detail": "17世纪初",
+  "genre": "话剧",
+  "genre_group": "戏剧",
+  "language": "西班牙语",
+  "author_id": "luopedeweijia",
+  "author_name": "洛佩·德·维加",
+  "year_display": "约1612—1614年（通说，待核；B512/B513 未载年份）",
+  "year_sort": 1613,
+  "background": [
+    "\"The conception of the crown as fount of justice and bulwark of the humble against oppression inspires some of his finest plays. Peribáñez y el comendador de Ocaña (Peribáñez and the Commander of Ocaña), El mejor alcalde, el rey (The King, the Greatest Alcalde), and Fuente Ovejuna (All Citizens Are Soldiers) are still memorable and highly dramatic vindications of the inalienable rights of the individual, as is El caballero de Olmedo (The Knight from Olmedo) on a more exalted social plane. In Fuente Ovejuna the entire village assumes responsibility before the king for the slaying of its overlord and wins his exoneration. This experiment in mass psychology, the best known outside Spain of all his plays, evoked a particular response from audiences in tsarist Russia.\""
+  ],
+  "outline": [
+    "全村在国王面前共同承担杀死领主的责任，并获赦免（B513）。",
+    "一次群体心理的实验；在他的剧作中，此剧在西班牙之外最负盛名，在沙皇俄国尤能引起观众共鸣（B513）。",
+    "历史剧的取材：中世纪编年史、罗曼采罗（谣曲）与民间传说（B513）。",
+    "人物姓名与分幕结构据通说，待核（B512/B513 未载）。"
+  ],
+  "characters": [
+    {
+      "name": "羊泉村全体村民",
+      "identity": "主人公群",
+      "note": "在国王面前共同承担杀死领主的责任（B513）"
+    },
+    {
+      "name": "领主",
+      "identity": "对立面",
+      "note": "压迫村民，被杀（B513）"
+    },
+    {
+      "name": "国王",
+      "identity": "裁决者",
+      "note": "赦免了村民（B513）"
+    }
+  ],
+  "themes": [
+    "王权作为正义之源、保护卑微者免受压迫（B513）。",
+    "个人不可剥夺的权利（B513）。",
+    "群体的责任与荣誉（B513）。"
+  ],
+  "influence": [
+    {
+      "text": "《Lope de Vega — Encyclopaedia Britannica》（B512）：\"In Fuente Ovejuna the entire village assumes responsibility before the king for the slaying of its overlord and wins his exoneration\"；\"the best known outside Spain of all his plays\"",
+      "source": "B512"
+    },
+    {
+      "text": "B513：此剧“evoked a particular response from audiences in tsarist Russia”。",
+      "source": "B512"
+    },
+    {
+      "text": "B513：“Because of him the comedia became a vast sounding board for every chord in the Spanish consciousness, a “national” drama in the truest sense.”",
+      "source": "B512"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "十七世纪西班牙的荣誉观与宫廷礼法。"
+    ],
+    "editions": [
+      "通行中译《羊泉村》。",
+      "西班牙文原版 Fuente Ovejuna。"
+    ],
+    "order": "洛佩·德·维加的首选。"
+  },
+  "pending": [
+    "写作年份据通说，待核（B512/B513 未载）。",
+    "人物姓名与中译本书名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B512",
+    "B513"
+  ],
+  "year_source": "B512",
+  "author_source": "B512",
+  "related_works": [
+    "duoluoteya",
+    "gouzhanmachao",
+    "xiejuxijudexinyishu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "羊泉村",
+    "root": {
+      "label": "全村"
+    },
+    "children": [
+      {
+        "label": "领主",
+        "sub": "被杀"
+      },
+      {
+        "label": "国王",
+        "sub": "面陈"
+      },
+      {
+        "label": "集体担责",
+        "sub": "群体心理"
+      },
+      {
+        "label": "俄国观众",
+        "sub": "特别反响"
+      }
+    ]
+  }
+}
