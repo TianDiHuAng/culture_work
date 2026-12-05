@@ -1,0 +1,95 @@
+{
+  "id": "qiefuduanpianxiaoshuoji",
+  "title": "约翰·契弗短篇小说集",
+  "original_title": "The Stories of John Cheever",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "英语",
+  "author_id": "cheever",
+  "author_name": "约翰·契弗",
+  "year_display": "1978年",
+  "year_sort": 1978,
+  "background": [
+    "出版（B489）：《约翰·契弗短篇小说集》（1978）“won the Pulitzer Prize for fiction”。",
+    "阵地（B489）：契弗的名字“与《纽约客》紧密相连”，该刊发表了他许多短篇；作品亦见于《新共和》《科利尔》《故事》与《大西洋》。",
+    "方法（B489）：“A master of the short story, Cheever worked from “the interrupted event,” which he considered the prime source of short stories.”"
+  ],
+  "outline": [
+    "郊区：中产阶级郊区美国的生活、风俗与道德（B489）。",
+    "暗流：显见于无关紧要的事件之下（B489）。",
+    "“被打断的事件”（B489）。",
+    "道德家：以传统道德评判人物（B489）。"
+  ],
+  "characters": [
+    {
+      "name": "契弗",
+      "identity": "作者",
+      "note": "“郊区的契诃夫”（B489）"
+    }
+  ],
+  "themes": [
+    "中产阶级郊区美国（B489）。",
+    "表面琐事之下的暗流（B489）。",
+    "道德家的评判（B489）。"
+  ],
+  "influence": [
+    {
+      "text": "《John Cheever — Encyclopaedia Britannica》（B489）：（1978）“won the Pulitzer Prize for fiction”（B489）。",
+      "source": "B489"
+    },
+    {
+      "text": "B489 载记：此前的短篇集有《有些人的生活方式》（1943）、《巨型收音机与其他故事》（1953）、《准将与高尔夫寡妇》（1964）。",
+      "source": "B489"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "战后世代的礼俗。"
+    ],
+    "editions": [
+      "通行中译《约翰·契弗短篇小说集》。",
+      "英文原版 The Stories of John Cheever（1978）。"
+    ],
+    "order": "通读或选读名篇。"
+  },
+  "pending": [
+    "通行译名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B489"
+  ],
+  "year_source": "B489",
+  "author_source": "B489",
+  "related_works": [
+    "juxingshouyinji",
+    "youyongzhe"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "契弗短篇小说集",
+    "cards": [
+      {
+        "title": "郊区",
+        "text": "生活"
+      },
+      {
+        "title": "暗流",
+        "text": "琐事"
+      },
+      {
+        "title": "道德",
+        "text": "评判"
+      },
+      {
+        "title": "1978",
+        "text": "普利策奖"
+      }
+    ]
+  }
+}

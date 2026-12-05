@@ -1,0 +1,100 @@
+{
+  "id": "youyongzhe",
+  "title": "游泳者",
+  "original_title": "The Swimmer",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "短篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "cheever",
+  "author_name": "约翰·契弗",
+  "year_display": "1964年（1968年改编为电影）",
+  "year_sort": 1964,
+  "background": [
+    "发表（B489）：《游泳者》（1964；1968年改编为电影）是契弗“或许最著名”的两篇之一。",
+    "情节（B489）：“a suburban man decides to swim his way home in the backyard pools of his neighbours and finds on the way that he is a lost soul in several senses.”",
+    "背景（B489）：战后他与妻子从纽约迁往郊区，“此后的小说常以郊区的文化与风尚为题材”。"
+  ],
+  "outline": [
+    "起念：穿过邻居家的泳池“游”回家（B489）。",
+    "途中：一段段泳池与人家（通说解读）。",
+    "幻灭：家宅与友人的真相（通说解读）。",
+    "终局：在好几重意义上“迷途的灵魂”（B489）。"
+  ],
+  "characters": [
+    {
+      "name": "奈迪·梅里尔",
+      "identity": "主人公",
+      "note": "郊区的游泳者（通说解读）"
+    },
+    {
+      "name": "邻居们",
+      "identity": "沿途的人家",
+      "note": "一路款待又疏远（通说解读）"
+    }
+  ],
+  "themes": [
+    "表面琐事之下的暗流（B489）。",
+    "“迷途的灵魂”（B489）。",
+    "幻想与反讽的喜剧（B489）。"
+  ],
+  "influence": [
+    {
+      "text": "《John Cheever — Encyclopaedia Britannica》（B489）：（1964；film 1968）“He is perhaps best-known for the two stories”之一（B489）。",
+      "source": "B489"
+    },
+    {
+      "text": "B489 载记：契弗被称为“郊区的契诃夫”。",
+      "source": "B489"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "表层平静之下的暗示。"
+    ],
+    "editions": [
+      "中译收入契弗短篇集（待核）。",
+      "英文原版 The Swimmer（1964）。"
+    ],
+    "order": "契弗短篇的入口。"
+  },
+  "pending": [
+    "主人公姓名据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B489"
+  ],
+  "year_source": "B489",
+  "author_source": "B489",
+  "related_works": [
+    "juxingshouyinji",
+    "qiefuduanpianxiaoshuoji"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "游泳者",
+    "steps": [
+      {
+        "title": "起念",
+        "text": "泳池"
+      },
+      {
+        "title": "途中",
+        "text": "邻里"
+      },
+      {
+        "title": "幻灭",
+        "text": "真相"
+      },
+      {
+        "title": "终局",
+        "text": "迷途的灵魂"
+      }
+    ]
+  }
+}

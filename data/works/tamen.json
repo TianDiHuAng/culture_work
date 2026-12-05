@@ -1,0 +1,108 @@
+{
+  "id": "tamen",
+  "title": "他们",
+  "original_title": "them",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "oates",
+  "author_name": "乔伊斯·卡罗尔·欧茨",
+  "year_display": "1969年（获美国国家图书奖）",
+  "year_sort": 1969,
+  "background": [
+    "出版（B490）：《他们》（1969）是“美国国家图书奖”得主。",
+    "脉络（B490）：与《人间乐园》（1967）《昂贵的人》（1968）《奇境》（1971）合为“奇境四部曲”。",
+    "风格（B490）：“Particularly effective are her depictions of violence and evil in modern society.”"
+  ],
+  "outline": [
+    "底特律：一个工人家庭的几代人（通说解读）。",
+    "暴力与贫困中的成长（通说解读）。",
+    "出走与幻灭（通说解读）。",
+    "“他们”：被观看、被记录的人（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "莫琳·温德尔",
+      "identity": "女主人公",
+      "note": "工人家庭的少女（通说解读）"
+    },
+    {
+      "name": "朱尔斯·温德尔",
+      "identity": "兄弟",
+      "note": "暴烈的青年（通说解读）"
+    },
+    {
+      "name": "洛雷塔",
+      "identity": "母亲",
+      "note": "逃离过去的女人（通说解读）"
+    }
+  ],
+  "themes": [
+    "现代社会的暴力与邪恶（B490）。",
+    "日常生活与骇人事件的混合（B490）。",
+    "美国哥特（B490）。"
+  ],
+  "influence": [
+    {
+      "text": "《Joyce Carol Oates — Encyclopaedia Britannica》（B490）：（1969）“winner of a National Book Award”（B490）。",
+      "source": "B490"
+    },
+    {
+      "text": "B490 载记：欧茨的书“把对日常生活的写实处理与可怖乃至耸人听闻的暴力描写混合在一起”。",
+      "source": "B490"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "暴力场景与多重视角。"
+    ],
+    "editions": [
+      "通行中译《他们》。",
+      "英文原版 them（1969）。"
+    ],
+    "order": "欧茨长篇的入口。"
+  },
+  "pending": [
+    "获奖年份（据通说为1970）与人物姓名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B490"
+  ],
+  "year_source": "B490",
+  "author_source": "B490",
+  "related_works": [
+    "jinfanvlang",
+    "womenishimuerweiniyijia"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "他们",
+    "root": {
+      "label": "底特律"
+    },
+    "children": [
+      {
+        "label": "洛雷塔",
+        "sub": "母亲"
+      },
+      {
+        "label": "莫琳",
+        "sub": "女儿"
+      },
+      {
+        "label": "朱尔斯",
+        "sub": "儿子"
+      },
+      {
+        "label": "暴力",
+        "sub": "社会"
+      }
+    ]
+  }
+}

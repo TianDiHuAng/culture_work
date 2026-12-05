@@ -1,0 +1,105 @@
+{
+  "id": "womenishimuerweiniyijia",
+  "title": "我们是穆尔韦尼一家",
+  "original_title": "We Were the Mulvaneys",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "oates",
+  "author_name": "乔伊斯·卡罗尔·欧茨",
+  "year_display": "1996年",
+  "year_sort": 1996,
+  "background": [
+    "出版（B490）：《我们是穆尔韦尼一家》（1996）。",
+    "主题（通说解读）：一个农场家庭因女儿遭遇暴行而离散。",
+    "风格（B490）：她的书“把对日常生活的写实处理与可怖乃至耸人听闻的暴力描写混合在一起”。"
+  ],
+  "outline": [
+    "穆尔韦尼一家：令人艳羡的农场家庭（通说解读）。",
+    "变故：女儿遭殃（通说解读）。",
+    "离散：父亲的驱逐与家庭崩解（通说解读）。",
+    "重聚：多年以后（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "玛丽安娜",
+      "identity": "女儿",
+      "note": "遭遇暴行的少女（通说解读）"
+    },
+    {
+      "name": "迈克尔·穆尔韦尼",
+      "identity": "父亲",
+      "note": "拒认女儿的父亲（通说解读）"
+    },
+    {
+      "name": "杰克",
+      "identity": "儿子",
+      "note": "叙述者之一（通说解读）"
+    }
+  ],
+  "themes": [
+    "家庭与暴力（B490）。",
+    "耻辱与宽恕（通说解读）。",
+    "美国哥特（B490）。"
+  ],
+  "influence": [
+    {
+      "text": "《Joyce Carol Oates — Encyclopaedia Britannica》（B490）：（1996）B490 列于其小说之中。",
+      "source": "B490"
+    },
+    {
+      "text": "通说：本书于2001年被“奥普拉读书俱乐部”选中（待核）。",
+      "source": "B490"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "多重视角的叙述。"
+    ],
+    "editions": [
+      "中译（待核）。",
+      "英文原版 We Were the Mulvaneys（1996）。"
+    ],
+    "order": "后于《他们》。"
+  },
+  "pending": [
+    "情节梗概据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B490"
+  ],
+  "year_source": "B490",
+  "author_source": "B490",
+  "related_works": [
+    "jinfanvlang",
+    "tamen"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "我们是穆尔韦尼一家",
+    "cards": [
+      {
+        "title": "一家",
+        "text": "农场"
+      },
+      {
+        "title": "变故",
+        "text": "女儿"
+      },
+      {
+        "title": "离散",
+        "text": "父亲"
+      },
+      {
+        "title": "重聚",
+        "text": "多年后"
+      }
+    ]
+  }
+}

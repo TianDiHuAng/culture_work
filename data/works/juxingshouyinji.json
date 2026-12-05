@@ -1,0 +1,103 @@
+{
+  "id": "juxingshouyinji",
+  "title": "巨型收音机",
+  "original_title": "The Enormous Radio",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "短篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "cheever",
+  "author_name": "约翰·契弗",
+  "year_display": "1947年",
+  "year_sort": 1947,
+  "background": [
+    "发表（B489）：《巨型收音机》（1947）是契弗“或许最著名”的两篇之一；1953年出版了以其为题名的短篇集。",
+    "情节（B489）：“a young couple discovers that their new radio receives the conversations of other people in their apartment building but that this fascinating look into other people’s problems does not solve their own.”",
+    "背景（通说解读）：纽约公寓楼里的中产阶级夫妇。"
+  ],
+  "outline": [
+    "新收音机：粗陋的外壳（通说解读）。",
+    "窃听：邻居们的生活（B489）。",
+    "着迷与不安（B489）。",
+    "照见自身：问题并未解决（B489）。"
+  ],
+  "characters": [
+    {
+      "name": "艾琳·韦斯科特",
+      "identity": "妻子",
+      "note": "年轻夫妇中的一方（通说解读）"
+    },
+    {
+      "name": "吉姆·韦斯科特",
+      "identity": "丈夫",
+      "note": "年轻夫妇中的一方（通说解读）"
+    }
+  ],
+  "themes": [
+    "窥视他人（B489）。",
+    "体面之下的隐情（B489）。",
+    "中产阶级的道德（B489）。"
+  ],
+  "influence": [
+    {
+      "text": "《John Cheever — Encyclopaedia Britannica》（B489）：（1947）“perhaps best-known”的两篇之一；1953年短篇集以之为题（B489）。",
+      "source": "B489"
+    },
+    {
+      "text": "B489 载记：契弗“以清晰优雅的散文与对事件、轶事的精心安排著称”。",
+      "source": "B489"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "战后美国的公寓生活语境。"
+    ],
+    "editions": [
+      "中译收入契弗短篇集（待核）。",
+      "英文原版 The Enormous Radio and Other Stories（1953）。"
+    ],
+    "order": "与《游泳者》并读。"
+  },
+  "pending": [
+    "人物姓名据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B489"
+  ],
+  "year_source": "B489",
+  "author_source": "B489",
+  "related_works": [
+    "qiefuduanpianxiaoshuoji",
+    "youyongzhe"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "巨型收音机",
+    "root": {
+      "label": "收音机"
+    },
+    "children": [
+      {
+        "label": "窃听",
+        "sub": "邻居"
+      },
+      {
+        "label": "着迷",
+        "sub": "他人"
+      },
+      {
+        "label": "照见",
+        "sub": "自身"
+      },
+      {
+        "label": "1947",
+        "sub": "名篇"
+      }
+    ]
+  }
+}

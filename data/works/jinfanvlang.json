@@ -1,0 +1,105 @@
+{
+  "id": "jinfanvlang",
+  "title": "金发女郎",
+  "original_title": "Blonde",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "oates",
+  "author_name": "乔伊斯·卡罗尔·欧茨",
+  "year_display": "2000年",
+  "year_sort": 2000,
+  "background": [
+    "出版（B490）：《金发女郎》（2000）列于其代表作之中，曾“shortlisted for a Pulitzer Prize”。",
+    "题材（通说解读）：以玛丽莲·梦露为原型的虚构生平。",
+    "风格（B490）：她被视为“美国哥特小说的现代大师之一”。"
+  ],
+  "outline": [
+    "诺玛·琼：孤儿院与寄养家庭（通说解读）。",
+    "玛丽莲：成名与婚姻（通说解读）。",
+    "内心：名声之下的自我（通说解读）。",
+    "结局：1962年（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "诺玛·琼·贝克",
+      "identity": "女主人公",
+      "note": "后来的“金发女郎”（通说解读）"
+    },
+    {
+      "name": "“演戏教练”",
+      "identity": "人物",
+      "note": "神秘的分析师（通说解读）"
+    },
+    {
+      "name": "丈夫们",
+      "identity": "人物",
+      "note": "运动员与剧作家（通说解读）"
+    }
+  ],
+  "themes": [
+    "女性的内心生活（通说解读）。",
+    "名声与自我（通说解读）。",
+    "暴力与邪恶（B490）。"
+  ],
+  "influence": [
+    {
+      "text": "《Joyce Carol Oates — Encyclopaedia Britannica》（B490）：（2000）“Her books include them (1969; winner of a National Book Award) and Blonde (2000)”；曾入围普利策奖（B490）。",
+      "source": "B490"
+    },
+    {
+      "text": "B490 载记：欧茨“以多种风格与体裁的巨量产出著称”，年均约出两本书。",
+      "source": "B490"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "篇幅与内心独白。"
+    ],
+    "editions": [
+      "通行中译《金发女郎》（待核）。",
+      "英文原版 Blonde（2000）。"
+    ],
+    "order": "后于《他们》。"
+  },
+  "pending": [
+    "题材与人物据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B490"
+  ],
+  "year_source": "B490",
+  "author_source": "B490",
+  "related_works": [
+    "tamen",
+    "womenishimuerweiniyijia"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "金发女郎",
+    "steps": [
+      {
+        "title": "诺玛·琼",
+        "text": "童年"
+      },
+      {
+        "title": "玛丽莲",
+        "text": "成名"
+      },
+      {
+        "title": "内心",
+        "text": "自我"
+      },
+      {
+        "title": "1962",
+        "text": "结局"
+      }
+    ]
+  }
+}
