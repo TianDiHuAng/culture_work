@@ -1,0 +1,95 @@
+{
+  "id": "shengdesongge",
+  "title": "神圣颂歌",
+  "original_title": "Inni sacri（The Sacred Hymns）",
+  "region": "意大利",
+  "era": "近代",
+  "era_detail": "19世纪10—20年代",
+  "genre": "组诗",
+  "genre_group": "诗歌",
+  "language": "意大利语",
+  "author_id": "manzoni",
+  "author_name": "曼佐尼",
+  "year_display": "1815—1822年",
+  "year_sort": 1815,
+  "background": [
+    "问世（B463）：《神圣颂歌》（Inni sacri，1815起）是一组宗教诗，咏圣诞、耶稣受难日与复活节等教会节日。",
+    "压卷（B463）：其中最好的一首《圣灵降临节》（La pentecoste）发表于1822年。",
+    "语境（B463）：曼佐尼视宗教为人类“最终的慰藉与灵感”。"
+  ],
+  "outline": [
+    "《圣诞》：道成肉身（通说解读）。",
+    "《耶稣受难日》：十字架（通说解读）。",
+    "《复活》：胜利（通说解读）。",
+    "《圣灵降临节》：压卷之作（B463）。"
+  ],
+  "characters": [
+    {
+      "name": "抒情主人公",
+      "identity": "诗人",
+      "note": "以祈祷与颂赞立诗（通说解读）"
+    }
+  ],
+  "themes": [
+    "宗教的慰藉（B463）。",
+    "教会节日的诗（B463）。",
+    "浪漫主义的信仰（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Alessandro Manzoni — Encyclopaedia Britannica》（B463）：宗教组诗（1815起），压卷的《圣灵降临节》作于1822年（B463）。",
+      "source": "B463"
+    },
+    {
+      "text": "通说：这组诗被视为意大利浪漫主义宗教诗的代表作（待核）。",
+      "source": "B463"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "天主教节日与教义。"
+    ],
+    "editions": [
+      "中译《圣歌》（选译，待核）。",
+      "意大利文原版 Inni sacri。"
+    ],
+    "order": "选读《圣灵降临节》。"
+  },
+  "pending": [
+    "中译本书名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B463"
+  ],
+  "year_source": "B463",
+  "author_source": "B463",
+  "related_works": [
+    "wuyuewuri",
+    "yuehunfufu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "神圣颂歌",
+    "cards": [
+      {
+        "title": "圣诞",
+        "text": "道成肉身"
+      },
+      {
+        "title": "受难日",
+        "text": "十字架"
+      },
+      {
+        "title": "复活",
+        "text": "胜利"
+      },
+      {
+        "title": "圣灵降临节",
+        "text": "1822：压卷"
+      }
+    ]
+  }
+}

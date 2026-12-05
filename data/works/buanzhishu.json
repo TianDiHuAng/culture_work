@@ -1,0 +1,101 @@
+{
+  "id": "buanzhishu",
+  "title": "不安之书",
+  "original_title": "Livro do desassossego（The Book of Disquiet）",
+  "region": "葡萄牙",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "散文诗集（片段集）",
+  "genre_group": "散文",
+  "language": "葡萄牙语",
+  "author_id": "pessoa",
+  "author_name": "佩索阿",
+  "year_display": "1982年首次完整出版（写至1935年）",
+  "year_sort": 1982,
+  "background": [
+    "成书（B464）：《不安之书》是一部日记式的诗意片段集，署名贝尔纳多·索亚雷斯，至作者去世“仍未完成”。",
+    "刊行（B464）：1982年首次完整结集出版，“为他带来了世界性的关注”。",
+    "身份（B464）：它是“异名者”的产物——佩索阿“使用了70多个异名”，各有不同的诗风、美学、哲学、个性，甚至性别与语言。"
+  ],
+  "outline": [
+    "片段：日记式的短章（B464）。",
+    "里斯本：街巷与办公室（通说解读）。",
+    "厌倦：“不安”的哲学（通说解读）。",
+    "未竟：至死未成书（B464）。"
+  ],
+  "characters": [
+    {
+      "name": "贝尔纳多·索亚雷斯",
+      "identity": "署名作者",
+      "note": "“半异名者”，里斯本的助理会计（通说解读）"
+    },
+    {
+      "name": "抒情主人公",
+      "identity": "“我”",
+      "note": "在厌倦中书写（通说解读）"
+    }
+  ],
+  "themes": [
+    "异名：多重的自我（B464）。",
+    "不安与厌倦（通说解读）。",
+    "城市的梦境：里斯本（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Fernando Pessoa — Encyclopaedia Britannica》（B464）：日记式的诗意片段集，1982年首次完整出版，“为他带来了世界性的关注”。",
+      "source": "B464"
+    },
+    {
+      "text": "B464 载记：佩索阿是“葡萄牙最伟大的诗人之一”。",
+      "source": "B464"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "无情节的片段体。"
+    ],
+    "editions": [
+      "韩少功译《惶然录》/《不安之书》（待核）。",
+      "葡萄牙文原版 Livro do desassossego。"
+    ],
+    "order": "随手翻读。"
+  },
+  "pending": [
+    "成书年代与版本待核。",
+    "中译本书名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B464"
+  ],
+  "year_source": "B464",
+  "author_source": "B464",
+  "related_works": [
+    "muyangren_pessoa",
+    "shiming_pessoa"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "不安之书",
+    "cards": [
+      {
+        "title": "片段",
+        "text": "日记式短章"
+      },
+      {
+        "title": "里斯本",
+        "text": "城市的梦境"
+      },
+      {
+        "title": "异名",
+        "text": "贝尔纳多·索亚雷斯"
+      },
+      {
+        "title": "未竟",
+        "text": "1982年结集"
+      }
+    ]
+  }
+}

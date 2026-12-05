@@ -1,0 +1,95 @@
+{
+  "id": "muyangren_pessoa",
+  "title": "守羊人",
+  "original_title": "O Guardador de Rebanhos（收入 Poemas de Alberto Caeiro）",
+  "region": "葡萄牙",
+  "era": "现当代",
+  "era_detail": "20世纪10年代",
+  "genre": "组诗",
+  "genre_group": "诗歌",
+  "language": "葡萄牙语",
+  "author_id": "pessoa",
+  "author_name": "佩索阿",
+  "year_display": "1914年（通说）；1946年身后出版",
+  "year_sort": 1914,
+  "background": [
+    "作者（B464）：署名阿尔贝托·卡埃罗——佩索阿的“异名者”之一，“其诗颂赞自然的创造过程”。",
+    "刊行（B464）：《阿尔贝托·卡埃罗诗集》（Poemas de Alberto Caeiro）1946年身后出版。",
+    "系年（通说）：《守羊人》写于1914年（待核）。"
+  ],
+  "outline": [
+    "牧羊人：望着羊群思想（通说解读）。",
+    "反形而上学：只看，不想“意义”（通说解读）。",
+    "自然：没有秘密的秘密（通说解读）。",
+    "目光：事物的本身（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "阿尔贝托·卡埃罗",
+      "identity": "署名作者",
+      "note": "颂赞自然的异名者（B464）"
+    }
+  ],
+  "themes": [
+    "自然的创造（B464）。",
+    "异名：独立的人格（B464）。",
+    "反神秘主义（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Fernando Pessoa — Encyclopaedia Britannica》（B464）：“Alberto Caeiro, whose poems celebrate the creative process of nature”（B464）。",
+      "source": "B464"
+    },
+    {
+      "text": "B464 载记：佩索阿“使用了70多个异名”，各有不同的诗风、美学与哲学。",
+      "source": "B464"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "异名的游戏。"
+    ],
+    "editions": [
+      "中译《阿尔贝托·卡埃罗诗选》（待核）。",
+      "葡萄牙文原版 Poemas de Alberto Caeiro（1946）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "系年与中译本书名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B464"
+  ],
+  "year_source": "B464",
+  "author_source": "B464",
+  "related_works": [
+    "buanzhishu",
+    "shiming_pessoa"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "守羊人",
+    "steps": [
+      {
+        "title": "牧羊人",
+        "text": "看着羊群"
+      },
+      {
+        "title": "反形而上学",
+        "text": "只看不思"
+      },
+      {
+        "title": "自然",
+        "text": "创造的过程"
+      },
+      {
+        "title": "目光",
+        "text": "事物本身"
+      }
+    ]
+  }
+}

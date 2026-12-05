@@ -1,0 +1,98 @@
+{
+  "id": "shiming_pessoa",
+  "title": "使命",
+  "original_title": "Mensagem（Message）",
+  "region": "葡萄牙",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "葡萄牙语",
+  "author_id": "pessoa",
+  "author_name": "佩索阿",
+  "year_display": "1934年",
+  "year_sort": 1934,
+  "background": [
+    "出版（B464）：《使命》（Mensagem）是他第一部用葡萄牙语出版的书，问世于1934年。",
+    "反响（B464）：“几乎未引起注意”，次年诗人“几乎默默无闻地”去世。",
+    "结构（通说解读）：以葡萄牙的历史与神话为纲的短诗组诗。"
+  ],
+  "outline": [
+    "纹章：国王与航海家（通说解读）。",
+    "历史：塞巴斯蒂昂的神话（通说解读）。",
+    "预言：“第五帝国”（通说待核）。",
+    "隐匿：诗人的讯息（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "抒情主人公",
+      "identity": "诗人",
+      "note": "以诗传讯（通说解读）"
+    }
+  ],
+  "themes": [
+    "民族的神话：葡萄牙（通说解读）。",
+    "塞巴斯蒂昂主义与“第五帝国”（通说待核）。",
+    "生前的寂寞（B464）。"
+  ],
+  "influence": [
+    {
+      "text": "《Fernando Pessoa — Encyclopaedia Britannica》（B464）：他第一部用葡萄牙语出版的书（1934），“几乎未引起注意”。",
+      "source": "B464"
+    },
+    {
+      "text": "B464 载记：佩索阿身后才成名——1940年代其诗先在葡萄牙与巴西引起注意。",
+      "source": "B464"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "葡萄牙历史与纹章典故。"
+    ],
+    "editions": [
+      "中译《使命》（待核）。",
+      "葡萄牙文原版 Mensagem（1934）。"
+    ],
+    "order": "选读。"
+  },
+  "pending": [
+    "中译本书名（《讯息》等）待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B464"
+  ],
+  "year_source": "B464",
+  "author_source": "B464",
+  "related_works": [
+    "buanzhishu",
+    "muyangren_pessoa"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "使命",
+    "root": {
+      "label": "Mensagem"
+    },
+    "children": [
+      {
+        "label": "纹章",
+        "sub": "国王与航海家"
+      },
+      {
+        "label": "历史",
+        "sub": "塞巴斯蒂昂"
+      },
+      {
+        "label": "预言",
+        "sub": "第五帝国"
+      },
+      {
+        "label": "隐匿",
+        "sub": "诗人的讯息"
+      }
+    ]
+  }
+}

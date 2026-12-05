@@ -1,0 +1,100 @@
+{
+  "id": "wuyuewuri",
+  "title": "五月五日",
+  "original_title": "Il cinque maggio（The Fifth of May）",
+  "region": "意大利",
+  "era": "近代",
+  "era_detail": "19世纪20年代",
+  "genre": "颂歌",
+  "genre_group": "诗歌",
+  "language": "意大利语",
+  "author_id": "manzoni",
+  "author_name": "曼佐尼",
+  "year_display": "1822年",
+  "year_sort": 1822,
+  "background": [
+    "问世（B463）：《五月五日》（Il cinque maggio，1822）——哀拿破仑之死的颂歌。",
+    "评价（B463）：歌德是最早的德译者之一，认为它是“为纪念此事而写的许多作品中最好的一篇”。",
+    "语境（通说解读）：拿破仑1821年5月5日死于圣赫勒拿。"
+  ],
+  "outline": [
+    "惊闻：拿破仑之死（通说解读）。",
+    "回顾：从科西嘉到滑铁卢的一生（通说解读）。",
+    "对照：天命与凡人的评判（通说解读）。",
+    "收束：真正的荣耀（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "拿破仑",
+      "identity": "哀悼的对象",
+      "note": "1821年死于圣赫勒拿（通说解读）"
+    },
+    {
+      "name": "抒情主人公",
+      "identity": "诗人",
+      "note": "以颂歌衡人论世（通说解读）"
+    }
+  ],
+  "themes": [
+    "天命与伟人（通说解读）。",
+    "哀歌的体式（B463）。",
+    "浪漫主义的历史感（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Alessandro Manzoni — Encyclopaedia Britannica》（B463）：哀拿破仑之死的颂歌，歌德誉之为同类纪念作品中最好的一篇（B463）。",
+      "source": "B463"
+    },
+    {
+      "text": "B463 载记：曼佐尼是“意大利诗人与小说家”。",
+      "source": "B463"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "颂歌的修辞。"
+    ],
+    "editions": [
+      "中译《五月五日》（收入意大利诗选，待核）。",
+      "意大利文原版 Il cinque maggio（1822）。"
+    ],
+    "order": "朗诵。"
+  },
+  "pending": [
+    "中译本书名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B463"
+  ],
+  "year_source": "B463",
+  "author_source": "B463",
+  "related_works": [
+    "shengdesongge",
+    "yuehunfufu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "五月五日",
+    "steps": [
+      {
+        "title": "惊闻",
+        "text": "拿破仑之死"
+      },
+      {
+        "title": "回顾",
+        "text": "一生"
+      },
+      {
+        "title": "对照",
+        "text": "天命"
+      },
+      {
+        "title": "收束",
+        "text": "真正的荣耀"
+      }
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "yuehunfufu",
+  "title": "约婚夫妇",
+  "original_title": "I promessi sposi",
+  "region": "意大利",
+  "era": "近代",
+  "era_detail": "19世纪20年代",
+  "genre": "历史小说",
+  "genre_group": "小说",
+  "language": "意大利语",
+  "author_id": "manzoni",
+  "author_name": "曼佐尼",
+  "year_display": "1825—1827年",
+  "year_sort": 1825,
+  "background": [
+    "出版（B463）：《约婚夫妇》1825至1827年间分三卷出版。",
+    "背景（B463）：17世纪初的伦巴第——米兰的暴动、三十年战争与瘟疫；小说“同情地描绘两个农家恋人结婚的愿望受阻的挣扎”。",
+    "地位（B463）：“跻身世界文学杰作之列”；小说“使曼佐尼立即成名，在意大利内外获得一致的赞誉”。"
+  ],
+  "outline": [
+    "受阻：两个农家恋人的婚事被暴徒阻挠（B463）。",
+    "逃亡：恋人出走（通说解读）。",
+    "援手：怯懦的教区神父与“勇敢的修士”（B463）。",
+    "瘟疫：17世纪30年代的米兰（B463）。"
+  ],
+  "characters": [
+    {
+      "name": "伦佐",
+      "identity": "男主人公",
+      "note": "农家青年（通说解读）"
+    },
+    {
+      "name": "露琪亚",
+      "identity": "女主人公",
+      "note": "农家少女（通说解读）"
+    },
+    {
+      "name": "堂罗德里戈",
+      "identity": "暴徒",
+      "note": "阻挠婚事的地方恶霸（通说解读）"
+    },
+    {
+      "name": "克里斯托福罗神父",
+      "identity": "勇敢的修士",
+      "note": "援助恋人（B463）"
+    },
+    {
+      "name": "堂阿邦迪奥",
+      "identity": "教区神父",
+      "note": "怯懦（B463）"
+    }
+  ],
+  "themes": [
+    "普通人的受难与坚忍（B463）。",
+    "宗教：人类“最终的慰藉与灵感”（B463）。",
+    "民族的语言：意大利语的典范（B463）。"
+  ],
+  "influence": [
+    {
+      "text": "《Alessandro Manzoni — Encyclopaedia Britannica》（B463）：“跻身世界文学杰作之列”，使曼佐尼“立即成名”（B463）。",
+      "source": "B463"
+    },
+    {
+      "text": "B463 载记：小说“对意大利民族复兴时期的意大利人有巨大的爱国感染力”。",
+      "source": "B463"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "历史背景与篇幅。"
+    ],
+    "editions": [
+      "通行中译《约婚夫妇》。",
+      "意大利文原版 I promessi sposi（1825—1827）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B463"
+  ],
+  "year_source": "B463",
+  "author_source": "B463",
+  "related_works": [
+    "shengdesongge",
+    "wuyuewuri"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "约婚夫妇",
+    "center": {
+      "label": "约婚夫妇"
+    },
+    "nodes": [
+      {
+        "label": "伦佐"
+      },
+      {
+        "label": "露琪亚"
+      },
+      {
+        "label": "堂罗德里戈"
+      },
+      {
+        "label": "修士"
+      },
+      {
+        "label": "瘟疫"
+      },
+      {
+        "label": "米兰"
+      }
+    ]
+  }
+}
