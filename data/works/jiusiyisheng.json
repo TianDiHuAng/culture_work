@@ -1,0 +1,100 @@
+{
+  "id": "jiusiyisheng",
+  "title": "九死一生",
+  "original_title": "The Skin of Our Teeth",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "话剧（三幕）",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "wilder",
+  "author_name": "桑顿·怀尔德",
+  "year_display": "1942年",
+  "year_sort": 1942,
+  "background": [
+    "问世（B487）：《九死一生》（1942；普利策奖）。",
+    "手法（B487）：它“有意使用年代错置，并让同样的人物出现在不同的地质与历史时期，以表明无论何时何地人类经验都大体相同”。",
+    "背景（通说解读）：以一个家庭历经冰河期、洪水与战争来写人类的文明史。"
+  ],
+  "outline": [
+    "第一幕：冰河时代（通说解读）。",
+    "第二幕：大洪水（通说解读）。",
+    "第三幕：战争与重建（通说解读）。",
+    "年代错置的喜剧（B487）。"
+  ],
+  "characters": [
+    {
+      "name": "安特罗布斯一家",
+      "identity": "家庭",
+      "note": "象征人类的一家人（通说解读）"
+    },
+    {
+      "name": "萨拜娜",
+      "identity": "女仆",
+      "note": "跨越时代的叙述者（通说解读）"
+    }
+  ],
+  "themes": [
+    "人类经验的恒常（B487）。",
+    "年代错置（B487）。",
+    "文明的劫后余生（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Thornton Wilder — Encyclopaedia Britannica》（B487）：（1942；Pulitzer Prize）“employs deliberate anachronisms and the use of the same characters in various geological and historical periods”（B487）。",
+      "source": "B487"
+    },
+    {
+      "text": "通说：书名取自英语成语“by the skin of our teeth”（侥幸脱险，语出《约伯记》），待核。",
+      "source": "B487"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "寓言与典故。"
+    ],
+    "editions": [
+      "通行中译《九死一生》（译名待核）。",
+      "英文原版 The Skin of Our Teeth（1942）。"
+    ],
+    "order": "后于《我们的小镇》。"
+  },
+  "pending": [
+    "书名的通行译名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B487"
+  ],
+  "year_source": "B487",
+  "author_source": "B487",
+  "related_works": [
+    "shengluyisileidaqiao",
+    "womendexiaozhen"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "九死一生",
+    "steps": [
+      {
+        "title": "冰河",
+        "text": "第一幕"
+      },
+      {
+        "title": "洪水",
+        "text": "第二幕"
+      },
+      {
+        "title": "战争",
+        "text": "第三幕"
+      },
+      {
+        "title": "重建",
+        "text": "幸存"
+      }
+    ]
+  }
+}

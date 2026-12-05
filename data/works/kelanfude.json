@@ -1,0 +1,110 @@
+{
+  "id": "kelanfude",
+  "title": "克兰福德",
+  "original_title": "Cranford",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪50年代",
+  "genre": "长篇小说（风俗小说）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "gaskell",
+  "author_name": "伊丽莎白·盖斯凯尔",
+  "year_display": "1853年（据通说，1851—1853年间在《家常话》连载）",
+  "year_sort": 1853,
+  "background": [
+    "发表（B488）：狄更斯邀她为《家常话》撰稿，其“下一部主要作品《克兰福德》（1853）即在该刊发表”。",
+    "内容（B488）：“This social history of a gentler era, which describes, without sentimentalizing or satirizing, her girlhood village of Knutsford and the efforts of its shabby-genteel inhabitants to keep up appearances, has remained her most popular work.”",
+    "参照（B488）：她幼年由姨母抚养于柴郡的纳茨福德村——“一种当时已属过时的乡村淑女氛围”。"
+  ],
+  "outline": [
+    "“夫人”们：小镇上的淑女社会（通说解读）。",
+    "体面：维持外表的努力（B488）。",
+    "变迁：铁路与新财富的到来（通说解读）。",
+    "笔调：既不感伤也不讽刺（B488）。"
+  ],
+  "characters": [
+    {
+      "name": "玛丽·史密斯",
+      "identity": "叙述者",
+      "note": "来访的年轻女子（通说解读）"
+    },
+    {
+      "name": "德博拉·詹金斯小姐",
+      "identity": "淑女",
+      "note": "小镇的仲裁者（通说解读）"
+    },
+    {
+      "name": "马蒂·詹金斯小姐",
+      "identity": "淑女",
+      "note": "仁慈而困窘（通说解读）"
+    }
+  ],
+  "themes": [
+    "既不感伤也不讽刺（B488）。",
+    "过了时的乡村淑女文化（B488）。",
+    "变化中的外省社会（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Elizabeth Cleghorn Gaskell — Encyclopaedia Britannica》（B488）：（1853）“has remained her most popular work”（B488）。",
+      "source": "B488"
+    },
+    {
+      "text": "通说：本书由一组短篇连缀而成（待核）。",
+      "source": "B488"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "维多利亚时代外省的礼俗。"
+    ],
+    "editions": [
+      "通行中译《克兰福德》。",
+      "英文原版 Cranford（1853）。"
+    ],
+    "order": "最受欢迎的作品，先读。"
+  },
+  "pending": [
+    "连载起讫年份待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B488"
+  ],
+  "year_source": "B488",
+  "author_source": "B488",
+  "related_works": [
+    "malibadun",
+    "xialuotibolangtezhuan"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "克兰福德",
+    "center": {
+      "label": "克兰福德"
+    },
+    "nodes": [
+      {
+        "label": "淑女们"
+      },
+      {
+        "label": "体面"
+      },
+      {
+        "label": "纳茨福德"
+      },
+      {
+        "label": "铁路"
+      },
+      {
+        "label": "玛丽"
+      },
+      {
+        "label": "马蒂"
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "xialuotibolangtezhuan",
+  "title": "夏洛蒂·勃朗特传",
+  "original_title": "The Life of Charlotte Brontë",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪50年代",
+  "genre": "传记",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "gaskell",
+  "author_name": "伊丽莎白·盖斯凯尔",
+  "year_display": "1857年",
+  "year_sort": 1857,
+  "background": [
+    "缘起（B488）：夏洛蒂·勃朗特是她的挚友之一，1855年去世；夏洛蒂之父帕特里克·勃朗特敦促她作传。",
+    "出版（B488）：《夏洛蒂·勃朗特传》（1857）。",
+    "身份（B488）：她是“英国小说家、短篇作家，也是夏洛蒂·勃朗特的第一位传记作者”。"
+  ],
+  "outline": [
+    "哈沃斯：牧师宅中的家庭（通说解读）。",
+    "求学与执教：布鲁塞尔（通说解读）。",
+    "成名：《简·爱》及其后（通说解读）。",
+    "婚姻与去世：1855年（B488）。"
+  ],
+  "characters": [
+    {
+      "name": "夏洛蒂·勃朗特",
+      "identity": "传主",
+      "note": "小说家（B488）"
+    },
+    {
+      "name": "帕特里克·勃朗特",
+      "identity": "传主之父",
+      "note": "敦请作传（B488）"
+    }
+  ],
+  "themes": [
+    "一手材料的处理（B488）。",
+    "热忱的敬爱（B488）。",
+    "传记的艺术（B488）。"
+  ],
+  "influence": [
+    {
+      "text": "《Elizabeth Cleghorn Gaskell — Encyclopaedia Britannica》（B488）：（1857）“written with warmhearted admiration, disposed of a mass of firsthand material with unforced narrative skill. It is at once a work of art and a well-documented interpretation of its subject.”（B488）。",
+      "source": "B488"
+    },
+    {
+      "text": "通说：本书出版后曾引起勃朗特家族友人的争议（待核）。",
+      "source": "B488"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "维多利亚时代传记的保留。"
+    ],
+    "editions": [
+      "通行中译《夏洛蒂·勃朗特传》。",
+      "英文原版 The Life of Charlotte Brontë（1857）。"
+    ],
+    "order": "读勃朗特姐妹前后的参考。"
+  },
+  "pending": [
+    "通行译名与中译本待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B488"
+  ],
+  "year_source": "B488",
+  "author_source": "B488",
+  "related_works": [
+    "kelanfude",
+    "malibadun",
+    "jian"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "夏洛蒂·勃朗特传",
+    "cards": [
+      {
+        "title": "哈沃斯",
+        "text": "家庭"
+      },
+      {
+        "title": "成名",
+        "text": "《简·爱》"
+      },
+      {
+        "title": "材料",
+        "text": "一手"
+      },
+      {
+        "title": "1857",
+        "text": "出版"
+      }
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "womendexiaozhen",
+  "title": "我们的小镇",
+  "original_title": "Our Town",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "话剧（三幕）",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "wilder",
+  "author_name": "桑顿·怀尔德",
+  "year_display": "1938年",
+  "year_sort": 1938,
+  "background": [
+    "问世（B487）：《我们的小镇》（1938）。",
+    "手法（B487）：“怀尔德的戏剧让观众参与假想：让演员直接向观众说话，并丢弃道具与布景”；“《我们的小镇》（1938）中的舞台监督对观众说话”。",
+    "获奖（B487）：“Wilder won a Pulitzer Prize for Our Town, becoming the only person to receive the award in both the fiction and drama categories.”"
+  ],
+  "outline": [
+    "第一幕“日常生活”：小镇的清晨（通说解读）。",
+    "第二幕“爱情与婚姻”（通说解读）。",
+    "第三幕“死亡”：死者与重回一日（通说解读）。",
+    "舞台监督：串场与旁白（B487）。"
+  ],
+  "characters": [
+    {
+      "name": "舞台监督",
+      "identity": "串场者",
+      "note": "直接对观众说话（B487）"
+    },
+    {
+      "name": "乔治·吉布斯",
+      "identity": "少年",
+      "note": "小镇医生之子（通说解读）"
+    },
+    {
+      "name": "艾米莉·韦伯",
+      "identity": "少女",
+      "note": "乔治的邻家女孩（通说解读）"
+    }
+  ],
+  "themes": [
+    "日常每一刻的价值（通说解读）。",
+    "人生的三幕：生、婚、死（通说解读）。",
+    "无布景的假想剧场（B487）。"
+  ],
+  "influence": [
+    {
+      "text": "《Thornton Wilder — Encyclopaedia Britannica》（B487）：（1938）“The Stage Manager in Our Town (1938) talks to the audience”；获普利策奖（B487）。",
+      "source": "B487"
+    },
+    {
+      "text": "B487 载记：怀尔德“大概以其戏剧最为知名”。",
+      "source": "B487"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "极简舞台的读法。"
+    ],
+    "editions": [
+      "通行中译《我们的小镇》。",
+      "英文原版 Our Town（1938）。"
+    ],
+    "order": "怀尔德戏剧的入口。"
+  },
+  "pending": [
+    "人物与各幕标题据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B487"
+  ],
+  "year_source": "B487",
+  "author_source": "B487",
+  "related_works": [
+    "jiusiyisheng",
+    "shengluyisileidaqiao"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "我们的小镇",
+    "root": {
+      "label": "舞台监督"
+    },
+    "children": [
+      {
+        "label": "第一幕",
+        "sub": "日常"
+      },
+      {
+        "label": "第二幕",
+        "sub": "婚姻"
+      },
+      {
+        "label": "第三幕",
+        "sub": "死亡"
+      },
+      {
+        "label": "布景",
+        "sub": "无"
+      }
+    ]
+  }
+}

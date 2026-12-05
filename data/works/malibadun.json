@@ -1,0 +1,110 @@
+{
+  "id": "malibadun",
+  "title": "玛丽·巴顿",
+  "original_title": "Mary Barton",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪40年代",
+  "genre": "长篇小说（社会问题小说）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "gaskell",
+  "author_name": "伊丽莎白·盖斯凯尔",
+  "year_display": "1848年",
+  "year_sort": 1848,
+  "background": [
+    "出版（B488）：第一部小说《玛丽·巴顿》“反映了19世纪30年代末曼彻斯特的风气”；“在革命的1848年及时问世，立刻获得成功，并赢得狄更斯与卡莱尔的称赞”。",
+    "缘起（B488）：她“直到中年才开始文学生涯——独子之死加深了她与穷人的共同体意识，以及为他们‘说出’其‘痛苦’的愿望”。",
+    "背景（B488）：1832年嫁给一神教牧师威廉·盖斯凯尔，定居于“拥挤、问题丛生的工业城市曼彻斯特”。"
+  ],
+  "outline": [
+    "巴顿一家：萧条中的工人家庭（B488）。",
+    "约翰·巴顿：由怨恨而受工会指使杀人（B488）。",
+    "玛丽·巴顿：女儿的爱情与救援（通说解读）。",
+    "结局：坦白与宽恕（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "约翰·巴顿",
+      "identity": "父亲",
+      "note": "“在经济周期的萧条中陷入辛酸的阶级仇恨，受工会之命进行报复性谋杀”（B488）"
+    },
+    {
+      "name": "玛丽·巴顿",
+      "identity": "女主人公",
+      "note": "工人家庭的女儿（通说解读）"
+    },
+    {
+      "name": "杰姆·威尔逊",
+      "identity": "青年工人",
+      "note": "玛丽的追求者（通说解读）"
+    },
+    {
+      "name": "哈里·卡森",
+      "identity": "厂主之子",
+      "note": "被杀者（通说解读）"
+    }
+  ],
+  "themes": [
+    "阶级仇恨与工业萧条（B488）。",
+    "为穷人的“痛苦”发声（B488）。",
+    "1848：革命之年（B488）。"
+  ],
+  "influence": [
+    {
+      "text": "《Elizabeth Cleghorn Gaskell — Encyclopaedia Britannica》（B488）：（1848）“Its timely appearance in the revolutionary year of 1848 brought the novel immediate success, and it won the praise of Charles Dickens and Thomas Carlyle.”（B488）。",
+      "source": "B488"
+    },
+    {
+      "text": "B488 载记：狄更斯由此邀她为《家常话》杂志撰稿。",
+      "source": "B488"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "兰开夏方言与工业背景。"
+    ],
+    "editions": [
+      "通行中译《玛丽·巴顿》。",
+      "英文原版 Mary Barton（1848）。"
+    ],
+    "order": "盖斯凯尔小说的入口。"
+  },
+  "pending": [
+    "次要人物据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B488"
+  ],
+  "year_source": "B488",
+  "author_source": "B488",
+  "related_works": [
+    "kelanfude",
+    "xialuotibolangtezhuan"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "玛丽·巴顿",
+    "steps": [
+      {
+        "title": "萧条",
+        "text": "工人家庭"
+      },
+      {
+        "title": "仇恨",
+        "text": "工会"
+      },
+      {
+        "title": "谋杀",
+        "text": "报复"
+      },
+      {
+        "title": "宽恕",
+        "text": "结局"
+      }
+    ]
+  }
+}

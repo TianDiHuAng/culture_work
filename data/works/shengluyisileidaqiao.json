@@ -1,0 +1,110 @@
+{
+  "id": "shengluyisileidaqiao",
+  "title": "圣路易斯雷大桥",
+  "original_title": "The Bridge of San Luis Rey",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "wilder",
+  "author_name": "桑顿·怀尔德",
+  "year_display": "1927年",
+  "year_sort": 1927,
+  "background": [
+    "出版（B487）：《圣路易斯雷大桥》（1927；普利策奖）“是他最受欢迎的小说”，曾改编为电影与电视。",
+    "情节（B487）：“examines the lives of five people who died in the collapse of a bridge in 18th-century Peru”。",
+    "脉络（B487）：处女作《卡巴拉》（1926）以20世纪的罗马为背景，“基本上是关于异教诸神之死的幻想”。"
+  ],
+  "outline": [
+    "坠桥：18世纪秘鲁的一座桥断裂（B487）。",
+    "五人：五位遇难者各自的生平（B487）。",
+    "修士：追问这场灾难的缘由（通说解读）。",
+    "结语：爱与重逢（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "朱尼珀修士",
+      "identity": "方济各会修士",
+      "note": "追问坠桥之因（通说解读）"
+    },
+    {
+      "name": "侯爵夫人",
+      "identity": "遇难者",
+      "note": "五人之一（通说解读）"
+    },
+    {
+      "name": "皮奥大叔",
+      "identity": "遇难者",
+      "note": "五人之一（通说解读）"
+    }
+  ],
+  "themes": [
+    "偶然与天意（通说解读）。",
+    "爱与死亡（通说解读）。",
+    "人性中普遍的真理（B487）。"
+  ],
+  "influence": [
+    {
+      "text": "《Thornton Wilder — Encyclopaedia Britannica》（B487）：（1927；Pulitzer Prize）“His most popular novel”（B487）。",
+      "source": "B487"
+    },
+    {
+      "text": "B487 载记：怀尔德的小说与戏剧“反映他对人性中普遍真理的看法”。",
+      "source": "B487"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "18世纪的秘鲁背景。"
+    ],
+    "editions": [
+      "通行中译《圣路易斯雷大桥》。",
+      "英文原版 The Bridge of San Luis Rey（1927）。"
+    ],
+    "order": "怀尔德小说的入口。"
+  },
+  "pending": [
+    "遇难者的人名与结局据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B487"
+  ],
+  "year_source": "B487",
+  "author_source": "B487",
+  "related_works": [
+    "jiusiyisheng",
+    "womendexiaozhen"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "圣路易斯雷大桥",
+    "center": {
+      "label": "圣路易斯雷大桥"
+    },
+    "nodes": [
+      {
+        "label": "坠桥"
+      },
+      {
+        "label": "五人"
+      },
+      {
+        "label": "修士"
+      },
+      {
+        "label": "天意"
+      },
+      {
+        "label": "爱"
+      },
+      {
+        "label": "秘鲁"
+      }
+    ]
+  }
+}
