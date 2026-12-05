@@ -1,0 +1,104 @@
+{
+  "id": "feihuangtadadenongmin",
+  "title": "飞黄腾达的农民",
+  "original_title": "Le Paysan parvenu",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "18世纪30年代",
+  "genre": "长篇小说（未完成）",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "marivaux",
+  "author_name": "马利沃",
+  "year_display": "1734—1735年",
+  "year_sort": 1734,
+  "background": [
+    "刊行（B450）：《飞黄腾达的农民》1734至1735年出版，未完成。",
+    "主角（B450）：写“一个英俊而投机取巧的年轻农民”。",
+    "对照（B450）：与《玛丽安娜的生活》同为未完成的言情小说，是其人类心理学表现得最充分之处。"
+  ],
+  "outline": [
+    "巴黎：外省青年雅各布初到巴黎（通说解读）。",
+    "发迹：借婚姻与女人步步高升（通说解读）。",
+    "投机：道德的暧昧（通说解读）。",
+    "未竟：发迹途中戛然而止（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "雅各布",
+      "identity": "主人公",
+      "note": "英俊而投机的年轻农民（B450）"
+    },
+    {
+      "name": "于贝尔太太",
+      "identity": "寡妇",
+      "note": "雅各布的第一个庇护者（通说待核）"
+    }
+  ],
+  "themes": [
+    "发迹与投机：野心家的雏形（通说解读）。",
+    "农民与城市：18世纪的社会流动（通说解读）。",
+    "心理的细腻：感觉的分析（B450）。"
+  ],
+  "influence": [
+    {
+      "text": "《Pierre Marivaux — Encyclopaedia Britannica》（B450）：Le Paysan parvenu (1734–35)，写“a handsome opportunistic young peasant”，未完成。",
+      "source": "B450"
+    },
+    {
+      "text": "B450 载记：马利沃的言情小说“both unfinished”，其人类心理学于此表现得最充分。",
+      "source": "B450"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "未完成。",
+      "18世纪风俗背景。"
+    ],
+    "editions": [
+      "中译《飞黄腾达的农民》（待核）。",
+      "法文原版 Le Paysan parvenu（1734—1735）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本书名（《得志的农民》等）与版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B450"
+  ],
+  "year_source": "B450",
+  "author_source": "B450",
+  "related_works": [
+    "aiqingyuourandeyouxi",
+    "maliannnadeshenghuo"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "农民的发迹",
+    "root": {
+      "label": "雅各布"
+    },
+    "children": [
+      {
+        "label": "巴黎",
+        "sub": "初来乍到"
+      },
+      {
+        "label": "婚姻",
+        "sub": "步步高升"
+      },
+      {
+        "label": "投机",
+        "sub": "道德的暧昧"
+      },
+      {
+        "label": "未竟",
+        "sub": "发迹中止"
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "foreign_name": "Pierre Marivaux（皮埃尔·马利沃，1688-02-04 — 1763-02-12）",
+  "country": "法国",
+  "birth": "1688-02-04",
+  "death": "1763-02-12",
+  "birth_year": 1688,
+  "death_year": 1763,
+  "era": "近代",
+  "summary": "法国戏剧家、小说家与记者（B450）。著有三十余部剧作，以《爱情与偶然的游戏》（1730）为代表——其爱情喜剧有“浪漫的背景”与“对细微差别和更细腻情感的敏锐感觉”（B450）。其“灵巧而机智的文字游戏”至今仍被称为 marivaudage（B450）。两部言情小说《玛丽安娜的生活》（1731—1741）与《飞黄腾达的农民》（1734—1735）均未完成，却是其人类心理学表现得最充分之处，前者“预示了感伤小说”（B450）。Britannica 评：马利沃“此后被视为理性时代与浪漫主义时代之间的重要纽带”（B450）。",
+  "timeline": [
+    {
+      "year": 1688,
+      "text": "2月4日生于巴黎（B450）。",
+      "src": "B450"
+    },
+    {
+      "year": 1723,
+      "text": "《被爱情磨砺的阿尔勒干》（Arlequin poli par l’amour，B450）。",
+      "src": "B450"
+    },
+    {
+      "year": 1725,
+      "text": "《奴隶岛》（L’Île des esclaves）——以《格列佛游记》的方式嘲讽欧洲社会（B450）。",
+      "src": "B450"
+    },
+    {
+      "year": 1730,
+      "text": "《爱情与偶然的游戏》问世（B450）。",
+      "src": "B450"
+    },
+    {
+      "year": 1731,
+      "text": "《玛丽安娜的生活》开始刊行（1731—1741，B450）。",
+      "src": "B450"
+    },
+    {
+      "year": 1734,
+      "text": "《飞黄腾达的农民》刊行（1734—1735，B450）。",
+      "src": "B450"
+    },
+    {
+      "year": 1763,
+      "text": "2月12日卒于巴黎（B450）。",
+      "src": "B450"
+    }
+  ],
+  "major_works": [
+    {
+      "work_id": "aiqingyuourandeyouxi",
+      "note": "爱情喜剧代表（1730，B450）"
+    },
+    {
+      "work_id": "maliannnadeshenghuo",
+      "note": "未完成，“预示了感伤小说”（1731—1741，B450）"
+    },
+    {
+      "work_id": "feihuangtadadenongmin",
+      "note": "未完成（1734—1735，B450）"
+    },
+    {
+      "title": "奴隶岛（1725）",
+      "note": "以《格列佛游记》的方式嘲讽欧洲社会（B450 载记）"
+    },
+    {
+      "title": "Les Fausses Confidences",
+      "note": "（B450 载记；系年与中译名待核）"
+    }
+  ],
+  "style": [
+    "马利沃式风格（marivaudage）：灵巧机智的文字游戏（B450）。",
+    "感觉的分析：对细微差别与细腻情感的敏锐（B450）。",
+    "身份的互换：主仆易装的喜剧（通说解读）。"
+  ],
+  "status": "Britannica 载记：“Marivaux has since been regarded as an important link between the Age of Reason and the Age of Romanticism.”（B450）。",
+  "sources": [
+    "B450"
+  ],
+  "dates_source": "B450",
+  "pending": [
+    "Les Fausses Confidences 的系年与中译名待核。",
+    "两部长篇小说的中译本书名待核。"
+  ],
+  "id": "marivaux",
+  "name": "马利沃"
+}

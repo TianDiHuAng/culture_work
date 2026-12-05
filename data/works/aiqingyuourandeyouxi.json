@@ -1,0 +1,116 @@
+{
+  "id": "aiqingyuourandeyouxi",
+  "title": "爱情与偶然的游戏",
+  "original_title": "Le Jeu de l'amour et du hasard",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "18世纪30年代",
+  "genre": "喜剧",
+  "genre_group": "戏剧",
+  "language": "法语",
+  "author_id": "marivaux",
+  "author_name": "马利沃",
+  "year_display": "1730年",
+  "year_sort": 1730,
+  "background": [
+    "问世（B450）：《爱情与偶然的游戏》写于1730年，是马利沃爱情喜剧的代表。",
+    "特征（B450）：其爱情喜剧有“浪漫的背景”与“对细微差别和更细腻情感的敏锐感觉”。",
+    "语言（B450）：“灵巧而机智的文字游戏”——这种“文字的珍玩”至今仍被称为 marivaudage（马利沃式风格）。"
+  ],
+  "outline": [
+    "互换：西尔维娅与女仆莉丝特互换身份（通说解读）。",
+    "镜像：多尔昂特与仆人阿尔勒甘也互换了身份（通说解读）。",
+    "试探：两位主人各自爱上了对方的“仆人”（通说解读）。",
+    "揭示：身份揭穿，真心经受住考验（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "西尔维娅",
+      "identity": "女主人公",
+      "note": "不愿盲婚的少女，乔装为女仆（通说解读）"
+    },
+    {
+      "name": "多尔昂特",
+      "identity": "男主人公",
+      "note": "乔装为仆人的求婚者（通说解读）"
+    },
+    {
+      "name": "莉丝特",
+      "identity": "女仆",
+      "note": "乔装为小姐（通说解读）"
+    },
+    {
+      "name": "阿尔勒甘",
+      "identity": "男仆",
+      "note": "多尔昂特的仆人，乔装为主人（通说解读）"
+    }
+  ],
+  "themes": [
+    "爱情与偶然：面具之下的真心（通说解读）。",
+    "感觉的分析：马利沃式的“细腻情感”（B450）。",
+    "身份与阶级：主仆互换的喜剧（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Pierre Marivaux — Encyclopaedia Britannica》（B450）：写于1730年的爱情喜剧，具“浪漫的背景”与“对细微差别和更细腻情感的敏锐感觉”。",
+      "source": "B450"
+    },
+    {
+      "text": "B450 载记：马利沃此后被视为“理性时代与浪漫主义时代之间的重要纽带”。",
+      "source": "B450"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "18世纪法国喜剧的惯例。",
+      "意大利即兴喜剧的仆人角色。"
+    ],
+    "editions": [
+      "中译《爱情与偶然的游戏》（待核）。",
+      "法文原版 Le Jeu de l'amour et du hasard（1730）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本书名（“机遇的游戏”等）与版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B450"
+  ],
+  "year_source": "B450",
+  "author_source": "B450",
+  "related_works": [
+    "feihuangtadadenongmin",
+    "maliannnadeshenghuo"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "主仆互换的爱情喜剧",
+    "center": {
+      "label": "爱情与偶然的游戏"
+    },
+    "nodes": [
+      {
+        "label": "西尔维娅"
+      },
+      {
+        "label": "多尔昂特"
+      },
+      {
+        "label": "莉丝特"
+      },
+      {
+        "label": "阿尔勒甘"
+      },
+      {
+        "label": "互换"
+      },
+      {
+        "label": "真心"
+      }
+    ]
+  }
+}

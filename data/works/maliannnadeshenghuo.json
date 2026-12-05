@@ -1,0 +1,101 @@
+{
+  "id": "maliannnadeshenghuo",
+  "title": "玛丽安娜的生活",
+  "original_title": "La Vie de Marianne",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "18世纪30—40年代",
+  "genre": "长篇小说（未完成）",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "marivaux",
+  "author_name": "马利沃",
+  "year_display": "1731—1741年",
+  "year_sort": 1731,
+  "background": [
+    "刊行（B450）：《玛丽安娜的生活》1731至1741年分期出版，未完成。",
+    "地位（B450）：马利沃的人类心理学在其（均未完成的）言情小说中表现得最充分——本书“预示了感伤小说”。",
+    "形式（通说解读）：以第一人称回忆写少女玛丽安娜的身世与际遇。"
+  ],
+  "outline": [
+    "身世：海难遗孤，身世成谜（通说解读）。",
+    "寄居：被善心人收留，进入巴黎社交界（通说解读）。",
+    "际遇：几段感情与阴谋（通说解读）。",
+    "未竟：故事在回忆中途戛然而止（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "玛丽安娜",
+      "identity": "女主人公",
+      "note": "身世不明的少女，追忆一生（通说解读）"
+    },
+    {
+      "name": "瓦尔维勒小姐",
+      "identity": "恩人",
+      "note": "收留她的贵族妇女（通说待核）"
+    }
+  ],
+  "themes": [
+    "感伤小说的先声（B450）。",
+    "身世与身份：遗孤的自我塑造（通说解读）。",
+    "心理的细腻：感觉的分析（B450）。"
+  ],
+  "influence": [
+    {
+      "text": "《Pierre Marivaux — Encyclopaedia Britannica》（B450）：La Vie de Marianne (1731–41)，作者未完成的言情小说之一，“anticipates the novel of sensibility”。",
+      "source": "B450"
+    },
+    {
+      "text": "B450 载记：马利沃的人类心理学在其言情小说中表现得最充分。",
+      "source": "B450"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "未完成。",
+      "18世纪小说的冗长铺陈。"
+    ],
+    "editions": [
+      "中译《玛丽安娜的生活》（待核）。",
+      "法文原版 La Vie de Marianne（1731—1741）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本书名与版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B450"
+  ],
+  "year_source": "B450",
+  "author_source": "B450",
+  "related_works": [
+    "aiqingyuourandeyouxi",
+    "feihuangtadadenongmin"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "遗孤的回忆",
+    "steps": [
+      {
+        "title": "海难",
+        "text": "身世成谜"
+      },
+      {
+        "title": "收留",
+        "text": "进入社交界"
+      },
+      {
+        "title": "际遇",
+        "text": "感情与阴谋"
+      },
+      {
+        "title": "未竟",
+        "text": "回忆中止"
+      }
+    ]
+  }
+}
