@@ -1,0 +1,101 @@
+{
+  "id": "jieer",
+  "title": "吉尔",
+  "original_title": "Jill",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "larkin",
+  "author_name": "菲利普·拉金",
+  "year_display": "1946年（1964年修订版）",
+  "year_sort": 1946,
+  "background": [
+    "出版（B474）：牛津的奖学金“为他的第一部小说《吉尔》（1946；1964年修订版）提供了素材”。",
+    "背景（通说解读）：以牛津的大学生活为背景。",
+    "续作（B474）：“另一部小说《冬天里的姑娘》于1947年问世”。"
+  ],
+  "outline": [
+    "入校：北方贫寒的奖学金学生约翰·坎普（通说解读）。",
+    "虚构：为赢得谈资而想象出妹妹“吉尔”（通说解读）。",
+    "现实：富家同学之妹吉尔的出现（通说解读）。",
+    "幻灭：想象与现实相撞（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "约翰·坎普",
+      "identity": "主人公",
+      "note": "来自北方的奖学金学生（通说解读）"
+    },
+    {
+      "name": "吉尔",
+      "identity": "少女",
+      "note": "真实与虚构之间（通说解读）"
+    }
+  ],
+  "themes": [
+    "阶级与大学的自卑（通说解读）。",
+    "想象作为逃避（通说解读）。",
+    "“简练、反浪漫的感性”（B474）。"
+  ],
+  "influence": [
+    {
+      "text": "《Philip Larkin — Encyclopaedia Britannica》（B474）：（1946；1964年修订版）牛津奖学金为其提供了素材（B474）。",
+      "source": "B474"
+    },
+    {
+      "text": "B474 载记：拉金属于50年代英国诗坛“简练、反浪漫的感性”一派。",
+      "source": "B474"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "英国大学生活的用语。"
+    ],
+    "editions": [
+      "中译《吉尔》（待核）。",
+      "英文原版 Jill（1946；修订版1964）。"
+    ],
+    "order": "先于《冬天里的姑娘》。"
+  },
+  "pending": [
+    "人物与情节据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B474"
+  ],
+  "year_source": "B474",
+  "author_source": "B474",
+  "related_works": [
+    "dongtianlideguniang",
+    "gaochuang",
+    "jianglingjiehunli"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "吉尔",
+    "cards": [
+      {
+        "title": "入校",
+        "text": "奖学金学生"
+      },
+      {
+        "title": "虚构",
+        "text": "妹妹吉尔"
+      },
+      {
+        "title": "现实",
+        "text": "吉尔的到来"
+      },
+      {
+        "title": "幻灭",
+        "text": "相撞"
+      }
+    ]
+  }
+}

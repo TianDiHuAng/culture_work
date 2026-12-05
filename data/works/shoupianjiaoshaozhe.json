@@ -1,0 +1,98 @@
+{
+  "id": "shoupianjiaoshaozhe",
+  "title": "受骗较少者",
+  "original_title": "The Less Deceived",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "larkin",
+  "author_name": "菲利普·拉金",
+  "year_display": "1955年",
+  "year_sort": 1955,
+  "background": [
+    "出版（B474）：拉金“以《受骗较少者》（1955）成名”。",
+    "题意（B474）：书名反映他那一代人对“30年代政治狂热”与“40年代诗歌滥情”的反动。",
+    "风格（B474）：他自己的诗“并非没有感情，但趋于克制”。"
+  ],
+  "outline": [
+    "观察：日常生活的片段（通说解读）。",
+    "反浪漫：对滥情的疏离（B474）。",
+    "克制的抒情（B474）。"
+  ],
+  "characters": [
+    {
+      "name": "抒情主体",
+      "identity": "旁观者",
+      "note": "日常生活的观察者（通说解读）"
+    }
+  ],
+  "themes": [
+    "对政治狂热的反动（B474）。",
+    "对诗歌滥情的反动（B474）。",
+    "克制的情感（B474）。"
+  ],
+  "influence": [
+    {
+      "text": "《Philip Larkin — Encyclopaedia Britannica》（B474）：“became well known with The Less Deceived (1955)”。",
+      "source": "B474"
+    },
+    {
+      "text": "B474 载记：拉金是50年代英国诗坛“简练、反浪漫的感性”一派中“最具代表性、最受推崇的诗人”。",
+      "source": "B474"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "英国地方生活的语汇。"
+    ],
+    "editions": [
+      "中译本（待核）。",
+      "英文原版 The Less Deceived（1955）。"
+    ],
+    "order": "拉金诗歌的起点。"
+  },
+  "pending": [
+    "通行译名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B474"
+  ],
+  "year_source": "B474",
+  "author_source": "B474",
+  "related_works": [
+    "dongtianlideguniang",
+    "gaochuang",
+    "jianglingjiehunli"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "受骗较少者",
+    "root": {
+      "label": "1955"
+    },
+    "children": [
+      {
+        "label": "成名",
+        "sub": "well known"
+      },
+      {
+        "label": "反浪漫",
+        "sub": "反滥情"
+      },
+      {
+        "label": "反狂热",
+        "sub": "30年代"
+      },
+      {
+        "label": "克制",
+        "sub": "情感"
+      }
+    ]
+  }
+}

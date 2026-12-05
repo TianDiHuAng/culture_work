@@ -1,0 +1,95 @@
+{
+  "id": "gaochuang",
+  "title": "高窗",
+  "original_title": "High Windows",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "larkin",
+  "author_name": "菲利普·拉金",
+  "year_display": "1974年",
+  "year_sort": 1974,
+  "background": [
+    "出版（B474）：“The Whitsun Weddings (1964) and High Windows (1974) are his later volumes of poetry.”",
+    "背景（通说解读）：拉金生前出版的最后一部诗集。",
+    "题诗（通说解读）：以“高窗”喻超越与释然。"
+  ],
+  "outline": [
+    "题诗《高窗》：无语的超越（通说解读）。",
+    "各篇：衰老、死亡与日常（通说解读）。",
+    "语调：讥诮与悲悯并存（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "抒情主体",
+      "identity": "旁观者",
+      "note": "望着高窗的老人（通说解读）"
+    }
+  ],
+  "themes": [
+    "衰老与死亡（通说解读）。",
+    "超越的渴望（通说解读）。",
+    "克制的抒情（B474）。"
+  ],
+  "influence": [
+    {
+      "text": "《Philip Larkin — Encyclopaedia Britannica》（B474）：（1974）后期诗集之一（B474）。",
+      "source": "B474"
+    },
+    {
+      "text": "通说：本书为拉金生前出版的最后一部诗集（待核）。",
+      "source": "B474"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "俚语与粗话的语域。"
+    ],
+    "editions": [
+      "中译《高窗》（待核）。",
+      "英文原版 High Windows（1974）。"
+    ],
+    "order": "后于《降灵节婚礼》。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B474"
+  ],
+  "year_source": "B474",
+  "author_source": "B474",
+  "related_works": [
+    "dongtianlideguniang",
+    "jianglingjiehunli",
+    "jieer"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "高窗",
+    "cards": [
+      {
+        "title": "题诗",
+        "text": "超越"
+      },
+      {
+        "title": "各篇",
+        "text": "衰老"
+      },
+      {
+        "title": "语调",
+        "text": "讥诮与悲悯"
+      },
+      {
+        "title": "1974",
+        "text": "最后一部"
+      }
+    ]
+  }
+}

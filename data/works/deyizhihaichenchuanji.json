@@ -1,0 +1,105 @@
+{
+  "id": "deyizhihaichenchuanji",
+  "title": "德意志号沉船记",
+  "original_title": "The Wreck of the Deutschland",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪70年代",
+  "genre": "颂诗（长诗）",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "hopkins",
+  "author_name": "杰拉尔德·曼利·霍普金斯",
+  "year_display": "1875年（1918年首次刊行）",
+  "year_sort": 1875,
+  "background": [
+    "缘起（B473）：“Moved by the death of five Franciscan nuns in a shipwreck in 1875, he broke his seven-year silence”而作此长诗。",
+    "遭遇（B473）：诗稿“却被耶稣会杂志《月份》拒刊”。",
+    "刊行（B473）：他的作品“直到1918年才以结集形式出版”。"
+  ],
+  "outline": [
+    "第一部分（通说解读）：诗人自述的内心风暴。",
+    "第二部分（通说解读）：海难经过与高个修女的呼告。",
+    "结尾（通说解读）：对殉道者的赞颂与祈祷。"
+  ],
+  "characters": [
+    {
+      "name": "高个修女",
+      "identity": "呼号者",
+      "note": "海难中呼求基督的方济各会修女（通说解读）"
+    },
+    {
+      "name": "五位修女",
+      "identity": "遇难者",
+      "note": "1875年海难中丧生（B473）"
+    },
+    {
+      "name": "叙事者",
+      "identity": "诗人",
+      "note": "以自身的风暴起篇（通说解读）"
+    }
+  ],
+  "themes": [
+    "信仰与灾难的叩问（通说解读）。",
+    "跳跃节奏的首次运用（通说解读）。",
+    "沉默七年后的爆发（B473）。"
+  ],
+  "influence": [
+    {
+      "text": "《Gerard Manley Hopkins — Encyclopaedia Britannica》（B473）：1875年为海难中丧生的五位方济各会修女而作，打破七年的沉默；被《月份》拒刊（B473）。",
+      "source": "B473"
+    },
+    {
+      "text": "B473 载记：霍普金斯是“最具个性的维多利亚作家之一”。",
+      "source": "B473"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "跳跃节奏与生造的复合词。"
+    ],
+    "editions": [
+      "中译《德意志号沉船记》（待核）。",
+      "原文：1918年第一版诗集。"
+    ],
+    "order": "先读短诗再读长诗。"
+  },
+  "pending": [
+    "通行译名待核；分节结构据通说。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B473"
+  ],
+  "year_source": "B473",
+  "author_source": "B473",
+  "related_works": [
+    "banbozhimei",
+    "fengying",
+    "shangdiderongyao"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "德意志号沉船记",
+    "steps": [
+      {
+        "title": "1875",
+        "text": "海难"
+      },
+      {
+        "title": "沉默七年",
+        "text": "破戒"
+      },
+      {
+        "title": "长诗",
+        "text": "被拒刊"
+      },
+      {
+        "title": "1918",
+        "text": "刊行"
+      }
+    ]
+  }
+}

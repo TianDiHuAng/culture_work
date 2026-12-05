@@ -1,0 +1,95 @@
+{
+  "id": "banbozhimei",
+  "title": "斑驳之美",
+  "original_title": "Pied Beauty",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪70年代",
+  "genre": "短诗",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "hopkins",
+  "author_name": "杰拉尔德·曼利·霍普金斯",
+  "year_display": "1877年（据通说作于此年，待核；1918年首次刊行）",
+  "year_sort": 1877,
+  "background": [
+    "地位（B473）：霍普金斯“以《斑驳之美》《上帝的荣耀》《风鹰》等诗著称”。",
+    "作年（通说待核）：通说作于1877年。",
+    "形式（通说解读）：以“荣耀归于上帝”起讫的赞美诗。"
+  ],
+  "outline": [
+    "起：荣耀归于上帝，因“斑驳之物”（通说解读）。",
+    "铺陈：各种双色的、多变的事物（通说解读）。",
+    "结：他是“不变者”，荣耀归于他（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "上帝",
+      "identity": "赞美对象",
+      "note": "不改变而创造万变者（通说解读）"
+    }
+  ],
+  "themes": [
+    "“内景”：每一自然物的个体性（B473）。",
+    "多样与不变（通说解读）。",
+    "对立与并列的修辞（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Gerard Manley Hopkins — Encyclopaedia Britannica》（B473）：（B473）“celebrated for such poems as Pied Beauty...”（著称诗作之一）。",
+      "source": "B473"
+    },
+    {
+      "text": "通说：通行译名另作《杂色美》《五彩之美》（待核）。",
+      "source": "B473"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "生造复合词。"
+    ],
+    "editions": [
+      "中译收入霍普金斯诗选（待核）。",
+      "原文：1918年第一版诗集。"
+    ],
+    "order": "首读之作。"
+  },
+  "pending": [
+    "作年与通行译名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B473"
+  ],
+  "year_source": "B473",
+  "author_source": "B473",
+  "related_works": [
+    "deyizhihaichenchuanji",
+    "fengying",
+    "shangdiderongyao"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "斑驳之美",
+    "cards": [
+      {
+        "title": "荣耀归于上帝",
+        "text": "起"
+      },
+      {
+        "title": "斑驳之物",
+        "text": "铺陈"
+      },
+      {
+        "title": "不变者",
+        "text": "结"
+      },
+      {
+        "title": "赞美",
+        "text": "讫"
+      }
+    ]
+  }
+}

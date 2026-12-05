@@ -1,0 +1,101 @@
+{
+  "id": "dongtianlideguniang",
+  "title": "冬天里的姑娘",
+  "original_title": "A Girl in Winter",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "larkin",
+  "author_name": "菲利普·拉金",
+  "year_display": "1947年",
+  "year_sort": 1947,
+  "background": [
+    "出版（B474）：“Another novel, A Girl in Winter, followed in 1947.”",
+    "背景（通说解读）：战争阴影下的英国外省小镇。",
+    "地位（通说解读）：拉金两部小说中的第二部。"
+  ],
+  "outline": [
+    "现在：冬日小镇的图书馆（通说解读）。",
+    "回忆：战前的异国与一段情愫（通说解读）。",
+    "病痛与照料：同事的善意（通说解读）。",
+    "冬日的心境：孤独与和缓（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "阿兰达",
+      "identity": "主人公",
+      "note": "流寓英国的外国姑娘（通说，待核）"
+    },
+    {
+      "name": "蒂尔",
+      "identity": "图书馆同事",
+      "note": "在她病中伸出援手（通说，待核）"
+    }
+  ],
+  "themes": [
+    "异乡人的孤独（通说解读）。",
+    "战争阴影下的日常（通说解读）。",
+    "克制的情感（B474）。"
+  ],
+  "influence": [
+    {
+      "text": "《Philip Larkin — Encyclopaedia Britannica》（B474）：（1947）“Another novel, A Girl in Winter, followed in 1947.”",
+      "source": "B474"
+    },
+    {
+      "text": "通说：拉金此后未再出版小说（待核）。",
+      "source": "B474"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "时序交错的叙述。"
+    ],
+    "editions": [
+      "中译《冬天里的姑娘》（待核）。",
+      "英文原版 A Girl in Winter（1947）。"
+    ],
+    "order": "后于《吉尔》。"
+  },
+  "pending": [
+    "人物与情节据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B474"
+  ],
+  "year_source": "B474",
+  "author_source": "B474",
+  "related_works": [
+    "gaochuang",
+    "jianglingjiehunli",
+    "jieer"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "冬天里的姑娘",
+    "steps": [
+      {
+        "title": "现在",
+        "text": "图书馆"
+      },
+      {
+        "title": "回忆",
+        "text": "战前"
+      },
+      {
+        "title": "照料",
+        "text": "同事"
+      },
+      {
+        "title": "和解",
+        "text": "冬日"
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "fengying",
+  "title": "风鹰",
+  "original_title": "The Windhover",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪70年代",
+  "genre": "十四行诗",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "hopkins",
+  "author_name": "杰拉尔德·曼利·霍普金斯",
+  "year_display": "1877年（据通说作于此年，待核；1918年首次刊行）",
+  "year_sort": 1877,
+  "background": [
+    "地位（B473）：霍普金斯“以《斑驳之美》《上帝的荣耀》《风鹰》等诗著称”。",
+    "评论（B473）：《风鹰》是“英语中最常被分析的诗作之一”。",
+    "作年（通说待核）：通说作于1877年。"
+  ],
+  "outline": [
+    "起：悬停的茶隼（通说解读）。",
+    "承：飞行之美（通说解读）。",
+    "转：以骑手与马为喻（通说解读）。",
+    "合：平凡中的荣耀（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "风鹰",
+      "identity": "茶隼",
+      "note": "盘旋的猎鸟（通说解读）"
+    },
+    {
+      "name": "抒情主体",
+      "identity": "旁观者",
+      "note": "晨间观鸟的诗人（通说解读）"
+    }
+  ],
+  "themes": [
+    "自然物的“内景”（B473：inscape）。",
+    "荣耀与谦卑（通说解读）。",
+    "跳跃节奏（B473）。"
+  ],
+  "influence": [
+    {
+      "text": "《Gerard Manley Hopkins — Encyclopaedia Britannica》（B473）：“one of the most frequently analyzed poems in the English language”（B473）。",
+      "source": "B473"
+    },
+    {
+      "text": "通说：本诗通行译名另作《茶隼》（待核）。",
+      "source": "B473"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "跳跃节奏与自造词语。"
+    ],
+    "editions": [
+      "中译收入霍普金斯诗选（待核）。",
+      "原文：1918年第一版诗集。"
+    ],
+    "order": "首读之作。"
+  },
+  "pending": [
+    "作年与通行译名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B473"
+  ],
+  "year_source": "B473",
+  "author_source": "B473",
+  "related_works": [
+    "banbozhimei",
+    "deyizhihaichenchuanji",
+    "shangdiderongyao"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "风鹰",
+    "center": {
+      "label": "风鹰"
+    },
+    "nodes": [
+      {
+        "label": "悬停"
+      },
+      {
+        "label": "飞行之美"
+      },
+      {
+        "label": "骑手与马"
+      },
+      {
+        "label": "荣耀"
+      }
+    ]
+  }
+}
