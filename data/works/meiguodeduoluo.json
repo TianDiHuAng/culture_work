@@ -1,0 +1,94 @@
+{
+  "id": "meiguodeduoluo",
+  "title": "美国的堕落",
+  "original_title": "The Fall of America: Poems of These States, 1965–1971",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "ginsberg",
+  "author_name": "艾伦·金斯堡",
+  "year_display": "1972年",
+  "year_sort": 1972,
+  "background": [
+    "出版（B483）：《美国的堕落：这些州的诗，1965—1971》（1972），“won the National Book Award”。",
+    "背景（B483）：60年代初起他“开始了不停的旅行生活，在校园与咖啡馆朗诵诗歌……参与左翼政治活动”。",
+    "宗教（B483）：他“更深入地了解佛教，作品中日益渗入对一切有情众生的宗教性之爱”。"
+  ],
+  "outline": [
+    "这些州：1965—1971年的美国（B483 书名副题）。",
+    "旅行与朗诵的诗（B483）。",
+    "佛教与对一切有情众生的爱（B483）。"
+  ],
+  "characters": [
+    {
+      "name": "抒情主体",
+      "identity": "旅人",
+      "note": "在全国朗诵的诗人（B483）"
+    }
+  ],
+  "themes": [
+    "1965—1971年的美国（B483 书名副题）。",
+    "对一切有情众生的爱（B483）。",
+    "获国家图书奖（B483）。"
+  ],
+  "influence": [
+    {
+      "text": "《Allen Ginsberg — Encyclopaedia Britannica》（B483）：（1972）“which won the National Book Award”（B483）。",
+      "source": "B483"
+    },
+    {
+      "text": "B483 载记：60年代末金斯堡“成为美国青年反文化中一位有影响的精神导师”。",
+      "source": "B483"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "政治与新闻的指涉。"
+    ],
+    "editions": [
+      "中译（待核）。",
+      "英文原版 The Fall of America（1972）。"
+    ],
+    "order": "后于《卡迪什》。"
+  },
+  "pending": [
+    "国家图书奖获奖年份（1974）B483 未载，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B483"
+  ],
+  "year_source": "B483",
+  "author_source": "B483",
+  "related_works": [
+    "haojiao",
+    "kadishi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "美国的堕落",
+    "cards": [
+      {
+        "title": "这些州",
+        "text": "1965—1971"
+      },
+      {
+        "title": "旅行",
+        "text": "朗诵"
+      },
+      {
+        "title": "佛教",
+        "text": "众生"
+      },
+      {
+        "title": "获奖",
+        "text": "国家图书奖"
+      }
+    ]
+  }
+}

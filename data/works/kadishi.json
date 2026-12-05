@@ -1,0 +1,103 @@
+{
+  "id": "kadishi",
+  "title": "卡迪什",
+  "original_title": "Kaddish",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长诗",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "ginsberg",
+  "author_name": "艾伦·金斯堡",
+  "year_display": "1961年",
+  "year_sort": 1961,
+  "background": [
+    "出版（B483）：《卡迪什及其他诗歌》于1961年问世，同年出版早年诗集《空镜子》。",
+    "对象（B483）：他哀悼的母亲“多年被关在精神病院里”。",
+    "性质（B483）：“金斯堡最重要的作品之一，是一首长篇自白诗，诗人在其中哀叹母亲的精神失常，并试图正视他与她的关系和她的死亡”。"
+  ],
+  "outline": [
+    "哀悼：为亡母念诵的“卡迪什”（通说解读）。",
+    "母亲：病史与苦难（B483）。",
+    "自白：儿子与母亲的关系（B483）。",
+    "接受：与她的死亡和解（B483）。"
+  ],
+  "characters": [
+    {
+      "name": "母亲",
+      "identity": "娜阿米·金斯堡",
+      "note": "被关在精神病院多年的母亲（B483）"
+    },
+    {
+      "name": "抒情主体",
+      "identity": "儿子",
+      "note": "哀悼者的自白（B483）"
+    }
+  ],
+  "themes": [
+    "母亲的精神失常（B483）。",
+    "自白（B483）。",
+    "哀悼与和解（B483）。"
+  ],
+  "influence": [
+    {
+      "text": "《Allen Ginsberg — Encyclopaedia Britannica》（B483）：（1961）“one of Ginsberg’s most important works... a long confessional poem”（B483）。",
+      "source": "B483"
+    },
+    {
+      "text": "通说：“卡迪什”为犹太教的悼亡祈祷，书名由此而来（待核）。",
+      "source": "B483"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "私人化的人名与犹太语汇。"
+    ],
+    "editions": [
+      "通行中译《卡迪什》。",
+      "英文原版 Kaddish and Other Poems（1961）。"
+    ],
+    "order": "后于《嚎叫》。"
+  },
+  "pending": [
+    "母亲的名字据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B483"
+  ],
+  "year_source": "B483",
+  "author_source": "B483",
+  "related_works": [
+    "haojiao",
+    "meiguodeduoluo"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "卡迪什",
+    "root": {
+      "label": "母亲"
+    },
+    "children": [
+      {
+        "label": "哀悼",
+        "sub": "祈祷"
+      },
+      {
+        "label": "病史",
+        "sub": "精神病院"
+      },
+      {
+        "label": "自白",
+        "sub": "儿子"
+      },
+      {
+        "label": "和解",
+        "sub": "死亡"
+      }
+    ]
+  }
+}

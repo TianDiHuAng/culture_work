@@ -1,0 +1,111 @@
+{
+  "id": "zailushang",
+  "title": "在路上",
+  "original_title": "On the Road",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "kerouac",
+  "author_name": "杰克·凯鲁亚克",
+  "year_display": "1957年（1951年成稿）",
+  "year_sort": 1957,
+  "background": [
+    "写作（B484）：原稿“是1951年三个星期的爆发中写成的一卷卷轴”——约120英尺（37米）长的纸粘接而成。",
+    "出版（B484）：“起初被拒绝出版，直到1957年才以书的形式印行”。",
+    "地位（B484）：《在路上》“捕捉了时代精神，为20世纪其他作品所未见，自菲茨杰拉德《了不起的盖茨比》（1925）以来仅此一部”。"
+  ],
+  "outline": [
+    "萨尔·帕拉迪斯：叙述者与迪安·莫里亚蒂的相识（通说解读）。",
+    "横穿大陆：纽约—丹佛—旧金山—墨西哥（通说解读）。",
+    "“IT”：疾驰与爵士乐中的高度体验（B484）。",
+    "告别：路上的最后一夜（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "萨尔·帕拉迪斯",
+      "identity": "叙述者",
+      "note": "读者常把凯鲁亚克与他混同（B484）"
+    },
+    {
+      "name": "迪安·莫里亚蒂",
+      "identity": "主人公",
+      "note": "以尼尔·卡萨迪为原型（B484）"
+    },
+    {
+      "name": "卡洛·马克思",
+      "identity": "朋友",
+      "note": "以金斯堡为原型（通说，待核）"
+    },
+    {
+      "name": "老牛·李",
+      "identity": "朋友",
+      "note": "以伯勒斯为原型（通说，待核）"
+    }
+  ],
+  "themes": [
+    "“IT”：强化的体验（B484）。",
+    "爵士、性爱与不停的运动（B484）。",
+    "“炉边理想”：对家与家庭的追求（B484）。"
+  ],
+  "influence": [
+    {
+      "text": "《Jack Kerouac — Encyclopaedia Britannica》（B484）：（1957）“had broad cultural influence before it was recognized for its literary merits”（B484）。",
+      "source": "B484"
+    },
+    {
+      "text": "B484 载记：金斯堡后来把这种写法称为“自发的波普韵文”（spontaneous bop prosody）。",
+      "source": "B484"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "俚语与爵士乐术语。"
+    ],
+    "editions": [
+      "通行中译《在路上》。",
+      "英文原版 On the Road（1957）。"
+    ],
+    "order": "凯鲁亚克的入口。"
+  },
+  "pending": [
+    "次要人物的原型据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B484"
+  ],
+  "year_source": "B484",
+  "author_source": "B484",
+  "related_works": [
+    "xiaozhenyudacheng",
+    "gaicibi",
+    "haojiao"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "在路上",
+    "steps": [
+      {
+        "title": "萨尔",
+        "text": "叙述者"
+      },
+      {
+        "title": "迪安",
+        "text": "莫里亚蒂"
+      },
+      {
+        "title": "横穿大陆",
+        "text": "爵士"
+      },
+      {
+        "title": "IT",
+        "text": "体验"
+      }
+    ]
+  }
+}

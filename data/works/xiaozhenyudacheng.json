@@ -1,0 +1,94 @@
+{
+  "id": "xiaozhenyudacheng",
+  "title": "小镇与大城",
+  "original_title": "The Town & the City",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "kerouac",
+  "author_name": "杰克·凯鲁亚克",
+  "year_display": "1950年",
+  "year_sort": 1950,
+  "background": [
+    "出版（B484）：第一部出版的小说《小镇与大城》（1950）“获得好评，但被认为有托马斯·沃尔夫小说的痕迹”。",
+    "主题（B484）：他在此书中表达了“一切都正在崩塌”的“新幻象”。",
+    "整体（B484）：凯鲁亚克设想把全部作品合为“一部大书”——《杜洛兹传奇》。"
+  ],
+  "outline": [
+    "小镇：洛厄尔的法裔家庭（通说解读）。",
+    "大城：纽约的青年与友人（通说解读）。",
+    "崩塌：“新幻象”（B484）。",
+    "归家：沃尔夫式的主题（B484）。"
+  ],
+  "characters": [
+    {
+      "name": "马丁一家人",
+      "identity": "家庭",
+      "note": "以凯鲁亚克一家为原型（通说，待核）"
+    }
+  ],
+  "themes": [
+    "家与离家（通说解读）。",
+    "托马斯·沃尔夫的影响（B484）。",
+    "“一切都正在崩塌”（B484）。"
+  ],
+  "influence": [
+    {
+      "text": "《Jack Kerouac — Encyclopaedia Britannica》（B484）：（1950）第一部出版的小说（B484）。",
+      "source": "B484"
+    },
+    {
+      "text": "B484 载记：凯鲁亚克少年时的抱负是写“伟大的美国小说”。",
+      "source": "B484"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "传统长篇的篇幅。"
+    ],
+    "editions": [
+      "通行中译《小镇与大城》。",
+      "英文原版 The Town & the City（1950）。"
+    ],
+    "order": "先于《在路上》读。"
+  },
+  "pending": [
+    "人物与情节据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B484"
+  ],
+  "year_source": "B484",
+  "author_source": "B484",
+  "related_works": [
+    "zailushang"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "小镇与大城",
+    "cards": [
+      {
+        "title": "小镇",
+        "text": "洛厄尔"
+      },
+      {
+        "title": "大城",
+        "text": "纽约"
+      },
+      {
+        "title": "新幻象",
+        "text": "崩塌"
+      },
+      {
+        "title": "1950",
+        "text": "第一部"
+      }
+    ]
+  }
+}

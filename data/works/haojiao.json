@@ -1,0 +1,110 @@
+{
+  "id": "haojiao",
+  "title": "嚎叫",
+  "original_title": "Howl",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长诗",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "ginsberg",
+  "author_name": "艾伦·金斯堡",
+  "year_display": "1956年",
+  "year_sort": 1956,
+  "background": [
+    "出版（B483）：《嚎叫》是金斯堡“第一部出版的书”。",
+    "地位（B483）：它“被认为是‘垮掉派’运动最重要的产物之一”。",
+    "风格（B483）：“酒神颂式的、预言式的，多少得益于惠特曼的浪漫波希米亚主义”。"
+  ],
+  "outline": [
+    "第一部分：“最好心智”的一代被疯狂所毁（B483）。",
+    "第二部分：莫洛克——压抑一切的机器（通说解读）。",
+    "第三部分：“我与你同在”——对同伴的认同（通说解读）。",
+    "脚注：万物神圣（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "抒情主体",
+      "identity": "“我”",
+      "note": "目睹一代人毁灭的诗人（B483）"
+    },
+    {
+      "name": "“最好心智”的一代",
+      "identity": "哀悼对象",
+      "note": "被疯狂毁掉的同伴（B483）"
+    },
+    {
+      "name": "莫洛克",
+      "identity": "诗中形象",
+      "note": "战后的美国体制（通说解读）"
+    },
+    {
+      "name": "卡尔·所罗门",
+      "identity": "题献对象",
+      "note": "同住精神病院的友人（通说，待核）"
+    }
+  ],
+  "themes": [
+    "同性恋、毒瘾与佛教（B483）。",
+    "对战后美国物质主义的厌恶（B483）。",
+    "惠特曼式的长行（B483）。"
+  ],
+  "influence": [
+    {
+      "text": "《Allen Ginsberg — Encyclopaedia Britannica》（B483）：（1956）“is considered to be one of the most significant products of the Beat movement”（B483）。",
+      "source": "B483"
+    },
+    {
+      "text": "B483 载记：金斯堡受威廉·卡洛斯·威廉斯影响，“趋向于使用自然的说话节奏与对赤裸现实的直接观察”。",
+      "source": "B483"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "奔放的长行与俚语。"
+    ],
+    "editions": [
+      "通行中译《嚎叫》。",
+      "英文原版 Howl and Other Poems（1956）。"
+    ],
+    "order": "垮掉派诗歌的入口。"
+  },
+  "pending": [
+    "1957年淫秽审判一事 B483 未载，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B483"
+  ],
+  "year_source": "B483",
+  "author_source": "B483",
+  "related_works": [
+    "kadishi",
+    "meiguodeduoluo"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "嚎叫",
+    "steps": [
+      {
+        "title": "第一部分",
+        "text": "best minds"
+      },
+      {
+        "title": "第二部分",
+        "text": "莫洛克"
+      },
+      {
+        "title": "第三部分",
+        "text": "同在"
+      },
+      {
+        "title": "脚注",
+        "text": "神圣"
+      }
+    ]
+  }
+}
