@@ -1,0 +1,112 @@
+{
+  "id": "yindianna",
+  "title": "印第安娜",
+  "original_title": "Indiana",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪30年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "georgesand",
+  "author_name": "乔治·桑",
+  "year_display": "1832年",
+  "year_sort": 1832,
+  "background": [
+    "出版（B460）：1832年问世的处女作《印第安娜》“使她一举成名”。",
+    "主题（B460）：抗议“把妻子违背意愿束缚于丈夫的社会习俗”。",
+    "后续（B460）：在《瓦朗蒂娜》（1832）与《蕾莉亚》（1833）中，她自由结合的理想扩展到社会与阶级关系。"
+  ],
+  "outline": [
+    "印第安娜：婚姻不幸的少妇（通说解读）。",
+    "雷蒙：自私的青年军官（通说解读）。",
+    "私奔与幻灭（通说解读）。",
+    "归隐：回到自然的怀抱（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "印第安娜",
+      "identity": "女主人公",
+      "note": "婚姻不幸的少妇（通说解读）"
+    },
+    {
+      "name": "雷蒙",
+      "identity": "恋人",
+      "note": "自私的军官（通说解读）"
+    },
+    {
+      "name": "拉尔夫",
+      "identity": "表兄",
+      "note": "沉默的守护者（通说解读）"
+    },
+    {
+      "name": "德尔马上校",
+      "identity": "丈夫",
+      "note": "年老的军人（通说解读）"
+    }
+  ],
+  "themes": [
+    "婚姻的束缚：妻子的自由（B460）。",
+    "女性写作的成名作（B460）。",
+    "浪漫主义的激情（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Sand — Encyclopaedia Britannica》（B460）：1832年问世，“使她一举成名”，抗议“把妻子违背意愿束缚于丈夫的社会习俗”。",
+      "source": "B460"
+    },
+    {
+      "text": "B460 载记：《瓦朗蒂娜》（1832）与《蕾莉亚》（1833）将自由结合的理想扩展到社会与阶级关系。",
+      "source": "B460"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "浪漫主义的抒情。",
+      "19世纪婚姻法背景。"
+    ],
+    "editions": [
+      "通行中译《印第安娜》。",
+      "法文原版 Indiana（1832）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B460"
+  ],
+  "year_source": "B460",
+  "author_source": "B460",
+  "related_works": [
+    "mozao",
+    "qierfulangsuo",
+    "xiaofadaite"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "印第安娜",
+    "cards": [
+      {
+        "title": "成名作",
+        "text": "1832"
+      },
+      {
+        "title": "主题",
+        "text": "婚姻的束缚"
+      },
+      {
+        "title": "雷蒙",
+        "text": "自私的恋人"
+      },
+      {
+        "title": "拉尔夫",
+        "text": "沉默的守护"
+      }
+    ]
+  }
+}

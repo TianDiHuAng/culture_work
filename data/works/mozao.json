@@ -1,0 +1,111 @@
+{
+  "id": "mozao",
+  "title": "魔沼",
+  "original_title": "La Mare au diable（The Devil’s Pool）",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪40年代",
+  "genre": "中篇小说（田园小说）",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "georgesand",
+  "author_name": "乔治·桑",
+  "year_display": "1846年",
+  "year_sort": 1846,
+  "background": [
+    "出版（B460）：《魔沼》（La Mare au diable，1846）。",
+    "地位（B460）：乔治·桑“以田园小说最为知名”——《魔沼》《弃儿弗朗索瓦》《小法岱特》，这些作品“很可能是她最好的作品”。",
+    "灵感（B460）：它们“主要从她对乡村毕生的热爱与对穷人的同情中汲取灵感”。"
+  ],
+  "outline": [
+    "守鳏：农人热尔曼丧妻四年（通说解读）。",
+    "相亲：带着小皮埃尔去邻村相看（通说解读）。",
+    "迷路：魔沼之夜——牧羊女玛丽（通说解读）。",
+    "归宿：穷苦人的相配（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "热尔曼",
+      "identity": "主人公",
+      "note": "丧妻的农人（通说解读）"
+    },
+    {
+      "name": "玛丽",
+      "identity": "女主人公",
+      "note": "年轻的牧羊女（通说解读）"
+    },
+    {
+      "name": "小皮埃尔",
+      "identity": "热尔曼之子",
+      "note": "随父相亲的孩子（通说解读）"
+    }
+  ],
+  "themes": [
+    "田园的理想：对乡村的毕生热爱（B460）。",
+    "对穷人的同情（B460）。",
+    "质朴的爱情（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Sand — Encyclopaedia Britannica》（B460）：乔治·桑“最知名的田园小说”之一（1846），“很可能是她最好的作品”。",
+      "source": "B460"
+    },
+    {
+      "text": "B460 载记：田园小说“主要从她对乡村毕生的热爱与对穷人的同情中汲取灵感”。",
+      "source": "B460"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "乡村方言与民俗。"
+    ],
+    "editions": [
+      "通行中译《魔沼》。",
+      "法文原版 La Mare au diable（1846）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B460"
+  ],
+  "year_source": "B460",
+  "author_source": "B460",
+  "related_works": [
+    "qierfulangsuo",
+    "xiaofadaite",
+    "yindianna"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "魔沼",
+    "center": {
+      "label": "魔沼"
+    },
+    "nodes": [
+      {
+        "label": "热尔曼"
+      },
+      {
+        "label": "玛丽"
+      },
+      {
+        "label": "小皮埃尔"
+      },
+      {
+        "label": "相亲"
+      },
+      {
+        "label": "迷路"
+      },
+      {
+        "label": "归宿"
+      }
+    ]
+  }
+}

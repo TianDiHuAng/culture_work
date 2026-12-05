@@ -1,0 +1,104 @@
+{
+  "id": "xiaofadaite",
+  "title": "小法岱特",
+  "original_title": "La Petite Fadette",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪40年代",
+  "genre": "中篇小说（田园小说）",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "georgesand",
+  "author_name": "乔治·桑",
+  "year_display": "1849年",
+  "year_sort": 1849,
+  "background": [
+    "出版（B460）：《小法岱特》（La Petite Fadette，1849）。",
+    "地位（B460）：“最知名的田园小说”之一，“很可能是她最好的作品”。",
+    "题材（通说解读）：被唤作“小巫婆”的女孩与自卑的孪生少年。"
+  ],
+  "outline": [
+    "双胞胎：朗德列与西德尼（通说解读）。",
+    "巫婆的孙女：小法岱特（通说解读）。",
+    "医病：草药与善心（通说解读）。",
+    "归宿：自卑少年的爱（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "小法岱特",
+      "identity": "女主人公",
+      "note": "被称为“小巫婆”的女孩（通说解读）"
+    },
+    {
+      "name": "朗德列",
+      "identity": "恋人",
+      "note": "自卑的孪生子（通说解读）"
+    }
+  ],
+  "themes": [
+    "乡间的迷信与善意（通说解读）。",
+    "对穷人的同情（B460）。",
+    "自信与成长（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Sand — Encyclopaedia Britannica》（B460）：“最知名的田园小说”之一（1849，B460）。",
+      "source": "B460"
+    },
+    {
+      "text": "B460 载记：田园小说“主要从她对乡村毕生的热爱与对穷人的同情中汲取灵感”。",
+      "source": "B460"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "乡村习俗。"
+    ],
+    "editions": [
+      "通行中译《小法岱特》。",
+      "法文原版 La Petite Fadette（1849）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B460"
+  ],
+  "year_source": "B460",
+  "author_source": "B460",
+  "related_works": [
+    "mozao",
+    "qierfulangsuo",
+    "yindianna"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "小法岱特",
+    "root": {
+      "label": "法岱特"
+    },
+    "children": [
+      {
+        "label": "双胞胎",
+        "sub": "朗德列"
+      },
+      {
+        "label": "草药",
+        "sub": "医病"
+      },
+      {
+        "label": "流言",
+        "sub": "小巫婆"
+      },
+      {
+        "label": "归宿",
+        "sub": "被接纳"
+      }
+    ]
+  }
+}

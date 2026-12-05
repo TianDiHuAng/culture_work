@@ -1,0 +1,101 @@
+{
+  "id": "qierfulangsuo",
+  "title": "弃儿弗朗索瓦",
+  "original_title": "François le Champi",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪40年代",
+  "genre": "中篇小说（田园小说）",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "georgesand",
+  "author_name": "乔治·桑",
+  "year_display": "1848年",
+  "year_sort": 1848,
+  "background": [
+    "出版（B460）：《弃儿弗朗索瓦》（François le Champi，1848）。",
+    "地位（B460）：“最知名的田园小说”之一，“很可能是她最好的作品”。",
+    "题材（通说解读）：贝里乡间磨坊的收养与成长。"
+  ],
+  "outline": [
+    "弃婴：弗朗索瓦被磨坊女主收养（通说解读）。",
+    "成长：孤儿与养母（通说解读）。",
+    "流言：乡邻的闲话（通说解读）。",
+    "成婚：长成后的结合（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "弗朗索瓦",
+      "identity": "主人公",
+      "note": "弃儿，后成为磨坊工（通说解读）"
+    },
+    {
+      "name": "玛德莱娜",
+      "identity": "磨坊女主人",
+      "note": "收养他的寡妇（通说解读）"
+    }
+  ],
+  "themes": [
+    "田园小说的同情（B460）。",
+    "收养与成长（通说解读）。",
+    "乡邻的目光（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Sand — Encyclopaedia Britannica》（B460）：“最知名的田园小说”之一（1848，B460）。",
+      "source": "B460"
+    },
+    {
+      "text": "B460 载记：这些作品“很可能是她最好的作品”。",
+      "source": "B460"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "乡村口语。"
+    ],
+    "editions": [
+      "通行中译《弃儿弗朗索瓦》。",
+      "法文原版 François le Champi（1848）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本书名（《小法岱特》系列译名）待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B460"
+  ],
+  "year_source": "B460",
+  "author_source": "B460",
+  "related_works": [
+    "mozao",
+    "xiaofadaite",
+    "yindianna"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "弃儿弗朗索瓦",
+    "steps": [
+      {
+        "title": "弃婴",
+        "text": "磨坊收养"
+      },
+      {
+        "title": "成长",
+        "text": "孤儿与养母"
+      },
+      {
+        "title": "流言",
+        "text": "乡邻闲话"
+      },
+      {
+        "title": "成婚",
+        "text": "长成后的结合"
+      }
+    ]
+  }
+}
