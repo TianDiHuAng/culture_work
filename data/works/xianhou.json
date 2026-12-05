@@ -1,0 +1,124 @@
+{
+  "id": "xianhou",
+  "title": "仙后",
+  "original_title": "The Faerie Queene",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "16世纪",
+  "genre": "长篇寓言史诗",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "spenser",
+  "author_name": "埃德蒙·斯宾塞",
+  "year_display": "1590—1596年",
+  "year_sort": 1590,
+  "background": [
+    "规模（B447）：长篇寓言诗，原拟十二卷，每卷以一位骑士体现一种道德美德；骑士们侍奉的仙后“兼具荣耀与伊丽莎白一世”。",
+    "渊源（B447）：Britannica 指出，没有维吉尔《埃涅阿斯纪》、阿里奥斯托《疯狂的罗兰》与塔索《被解放的耶路撒冷》，斯宾塞便写不出这首英雄诗（heroic, or epic, poem）。",
+    "完成（B447）：至1580年已动笔，最终在爱尔兰基尔科尔曼庄园的境况下完成——“it was under these conditions that Spenser brought his greatest poetry to completion”。"
+  ],
+  "outline": [
+    "卷一：红十字骑士（圣洁）屠龙救乌娜。",
+    "卷二：居昂骑士（节制）捣毁“极乐之窝”。",
+    "卷三：布里托玛特（贞洁）踏上寻夫之路。",
+    "卷四至卷六：友谊、正义与礼貌的骑士。"
+  ],
+  "characters": [
+    {
+      "name": "红十字骑士",
+      "identity": "圣洁的骑士",
+      "note": "卷一主人公，屠龙救乌娜（通说解读）"
+    },
+    {
+      "name": "乌娜",
+      "identity": "真理的化身",
+      "note": "与红十字骑士同行（通说解读）"
+    },
+    {
+      "name": "布里托玛特",
+      "identity": "贞洁的女骑士",
+      "note": "以女性骑士写贞洁之美德（通说解读）"
+    },
+    {
+      "name": "格罗丽亚娜",
+      "identity": "仙后",
+      "note": "“兼具荣耀与伊丽莎白一世”（B447）"
+    }
+  ],
+  "themes": [
+    "美德的寓言：以骑士的历险写道德生活——探求、朝圣与除恶之战（B447 问答栏概述）。",
+    "都铎的颂歌：以仙后寓指荣耀与女王（B447）。",
+    "新教与天主教之争：诗中反复处理两教的对立（B447）。"
+  ],
+  "influence": [
+    {
+      "text": "《Edmund Spenser — Encyclopaedia Britannica》（B447）：长篇寓言诗，被誉为英语最伟大的作品之一，以“斯宾塞诗节”写成。",
+      "source": "B447"
+    },
+    {
+      "text": "B447 载记：原拟十二卷，每卷聚焦一位体现特定道德美德的骑士。",
+      "source": "B447"
+    },
+    {
+      "text": "B447 载记：拜伦与雪莱欣赏并模仿其感官化的诗风与九行的斯宾塞诗节；弥尔顿称斯宾塞是比司各脱、阿奎那更好的老师。",
+      "source": "B447"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "古奥的英语与仿古拼写。",
+      "寓言的多层对应。",
+      "篇幅与都铎时代背景。"
+    ],
+    "editions": [
+      "通行中译《仙后》（待核）。",
+      "英文原版 The Faerie Queene（1590—1596）。"
+    ],
+    "order": "顺读，可先读卷一。"
+  },
+  "pending": [
+    "刊行年份（1590年三卷、1596年六卷）据通说，Britannica 抓取部分未载，待核。",
+    "《变化篇》残卷细节待核。",
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B447"
+  ],
+  "year_source": "B447",
+  "author_source": "B447",
+  "related_works": [
+    "murenryueli",
+    "zhuhunge",
+    "fengkuangdeluolan"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "六卷骑士与六种美德",
+    "center": {
+      "label": "仙后"
+    },
+    "nodes": [
+      {
+        "label": "圣洁"
+      },
+      {
+        "label": "节制"
+      },
+      {
+        "label": "贞洁"
+      },
+      {
+        "label": "友谊"
+      },
+      {
+        "label": "正义"
+      },
+      {
+        "label": "礼貌"
+      }
+    ]
+  }
+}

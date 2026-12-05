@@ -1,0 +1,103 @@
+{
+  "id": "zhuhunge",
+  "title": "祝婚歌",
+  "original_title": "Epithalamion",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "16世纪",
+  "genre": "婚礼颂",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "spenser",
+  "author_name": "埃德蒙·斯宾塞",
+  "year_display": "1595年",
+  "year_sort": 1595,
+  "background": [
+    "缘起（B447）：1594年斯宾塞娶伊丽莎白·博伊尔，此诗即为其婚礼而作的婚颂；Britannica 称之为斯宾塞“最伟大的抒情诗”。",
+    "渊源（B447）：没有拉丁、意大利、法国的婚颂传统与彼特拉克以来的十四行诗、坎佐纳体，便不会有《祝婚歌》及与之相伴的十四行组诗《小爱神》。",
+    "体式（通说待核）：全诗二十四节，据说对应婚礼当日的二十四个小时。"
+  ],
+  "outline": [
+    "清晨：唤起缪斯与黎明。",
+    "白昼：婚礼的准备与行列。",
+    "入夜：祈求黑夜勿早破晓。",
+    "祝福：以婚颂收束。"
+  ],
+  "characters": [
+    {
+      "name": "新郎",
+      "identity": "歌者",
+      "note": "以第一人称祈愿白昼勿长、黑夜勿短（通说解读）"
+    },
+    {
+      "name": "新娘",
+      "identity": "伊丽莎白·博伊尔",
+      "note": "被赞美的对象（B447）"
+    }
+  ],
+  "themes": [
+    "时间的形式：以一日之时辰写爱的完成（通说解读）。",
+    "婚颂的传统：古典婚歌与基督教婚姻观的结合（B447）。",
+    "光与夜：祈愿白昼短促、黑夜绵长（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Edmund Spenser — Encyclopaedia Britannica》（B447）：被称为斯宾塞“最伟大的抒情诗”，与十四行组诗《小爱神》相伴。",
+      "source": "B447"
+    },
+    {
+      "text": "B447 载记：其婚颂形式取法拉丁、意大利、法国的传统范例与彼特拉克以来的十四行诗、坎佐纳体。",
+      "source": "B447"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "古典神话与节令意象。",
+      "长句的语序。"
+    ],
+    "editions": [
+      "中译《祝婚歌》/《婚礼颂》（待核）。",
+      "英文原版 Epithalamion（1595）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "1595年刊行细节待核。",
+    "二十四节对应二十四小时的说法待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B447"
+  ],
+  "year_source": "B447",
+  "author_source": "B447",
+  "related_works": [
+    "murenryueli",
+    "xianhou",
+    "geti_bitelake"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "婚礼的一日",
+    "steps": [
+      {
+        "title": "黎明",
+        "text": "唤起缪斯"
+      },
+      {
+        "title": "白昼",
+        "text": "婚礼的行列"
+      },
+      {
+        "title": "入夜",
+        "text": "祈愿长夜"
+      },
+      {
+        "title": "祝福",
+        "text": "婚颂收束"
+      }
+    ]
+  }
+}
