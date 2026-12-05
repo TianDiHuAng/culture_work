@@ -1,0 +1,108 @@
+{
+  "id": "ailier",
+  "title": "爱丽尔",
+  "original_title": "Ariel",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "plath",
+  "author_name": "西尔维娅·普拉斯",
+  "year_display": "1965年（身后出版）",
+  "year_sort": 1965,
+  "background": [
+    "出版（B480）：“posthumously published collection of Plath’s later poems”，由休斯编定，“sparked the growth of a much broader following”。",
+    "诗风（B480）：她是“自白诗”的主将，晚期诗作有“赤裸的自我袒露”，“on flashes of incisive wit and irony”。",
+    "名篇（B480）：《爸爸》《拉撒路夫人》。"
+  ],
+  "outline": [
+    "《爸爸》：对亡父的控诉（通说解读）。",
+    "《拉撒路夫人》：死亡与重生的戏拟（通说解读）。",
+    "题诗《爱丽尔》：黎明时分的驰骋（通说解读）。",
+    "后期诗作的赤裸自白（B480）。"
+  ],
+  "characters": [
+    {
+      "name": "爸爸",
+      "identity": "诗中人物",
+      "note": "被控诉的亡父（B480 列其名）"
+    },
+    {
+      "name": "拉撒路夫人",
+      "identity": "诗中人物",
+      "note": "死而复生的女性（通说解读）"
+    },
+    {
+      "name": "抒情主体",
+      "identity": "“我”",
+      "note": "自白的诗人（B480）"
+    }
+  ],
+  "themes": [
+    "自白诗（B480）。",
+    "赤裸的自我袒露（B480）。",
+    "机锋与反讽（B480）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sylvia Plath — Encyclopaedia Britannica》（B480）：（1965）身后出版的晚期诗集，“sparked the growth of a much broader following”（B480）。",
+      "source": "B480"
+    },
+    {
+      "text": "B480 载记：《诗歌全集》（1981）获1982年普利策诗歌奖，“使普拉斯成为第一位身后获此殊荣的诗人”。",
+      "source": "B480"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "密集意象与暴烈的修辞。"
+    ],
+    "editions": [
+      "通行中译《爱丽尔》。",
+      "英文原版 Ariel（1965）。"
+    ],
+    "order": "普拉斯诗歌的首选。"
+  },
+  "pending": [
+    "通行译名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B480"
+  ],
+  "year_source": "B480",
+  "author_source": "B480",
+  "related_works": [
+    "jurenjiqitashige",
+    "zhongxingzhao"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "爱丽尔",
+    "root": {
+      "label": "1965"
+    },
+    "children": [
+      {
+        "label": "爸爸",
+        "sub": "控诉"
+      },
+      {
+        "label": "拉撒路夫人",
+        "sub": "重生"
+      },
+      {
+        "label": "爱丽尔",
+        "sub": "题诗"
+      },
+      {
+        "label": "自白",
+        "sub": "机锋"
+      }
+    ]
+  }
+}

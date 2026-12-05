@@ -1,0 +1,110 @@
+{
+  "id": "zhongxingzhao",
+  "title": "钟形罩",
+  "original_title": "The Bell Jar",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "plath",
+  "author_name": "西尔维娅·普拉斯",
+  "year_display": "1963年（以笔名“维多利亚·卢卡斯”在伦敦出版）",
+  "year_sort": 1963,
+  "background": [
+    "出版（B480）：“Her novel, The Bell Jar, was published in London in January 1963 under the pseudonym Victoria Lucas.”",
+    "性质（B480）：“Strongly autobiographical.”",
+    "主题（B480）：她的名作“以冷峻的笔调表达疏离与自我毁灭之感”。"
+  ],
+  "outline": [
+    "纽约：杂志社的实习（通说解读）。",
+    "郊区：抑郁与自杀未遂（通说解读）。",
+    "医院：精神科治疗（通说解读）。",
+    "归来：“钟形罩”的隐喻（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "埃丝特·格林伍德",
+      "identity": "女主人公",
+      "note": "有志写作的优等生（通说解读）"
+    },
+    {
+      "name": "巴迪·威拉德",
+      "identity": "男友",
+      "note": "医学院学生（通说解读）"
+    },
+    {
+      "name": "琼",
+      "identity": "病友",
+      "note": "同病相怜的女孩（通说解读）"
+    },
+    {
+      "name": "医生",
+      "identity": "治疗者",
+      "note": "使她痛苦的精神科医生（通说解读）"
+    }
+  ],
+  "themes": [
+    "疏离与自我毁灭（B480）。",
+    "压抑的“钟形罩”（通说解读）。",
+    "女性与事业（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sylvia Plath — Encyclopaedia Britannica》（B480）：（1963）以笔名维多利亚·卢卡斯在伦敦出版；“Strongly autobiographical.”（B480）。",
+      "source": "B480"
+    },
+    {
+      "text": "B480 载记：普拉斯是“美国诗人与小说家”。",
+      "source": "B480"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "临床与治疗的描写。"
+    ],
+    "editions": [
+      "通行中译《钟形罩》。",
+      "英文原版 The Bell Jar（1963）。"
+    ],
+    "order": "先读小说再读诗。"
+  },
+  "pending": [
+    "人物与情节据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B480"
+  ],
+  "year_source": "B480",
+  "author_source": "B480",
+  "related_works": [
+    "ailier",
+    "jurenjiqitashige"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "钟形罩",
+    "cards": [
+      {
+        "title": "纽约",
+        "text": "实习"
+      },
+      {
+        "title": "郊区",
+        "text": "抑郁"
+      },
+      {
+        "title": "医院",
+        "text": "治疗"
+      },
+      {
+        "title": "归来",
+        "text": "钟形罩"
+      }
+    ]
+  }
+}

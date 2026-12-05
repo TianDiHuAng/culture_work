@@ -1,0 +1,92 @@
+{
+  "id": "houqiyiliyasuibiji",
+  "title": "后期伊利亚随笔",
+  "original_title": "The Last Essays of Elia",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪30年代",
+  "genre": "散文集（随笔）",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "lamb",
+  "author_name": "查尔斯·兰姆",
+  "year_display": "1833年",
+  "year_sort": 1833,
+  "background": [
+    "出版（B479）：《后期伊利亚随笔》于1833年问世。",
+    "地位（B479）：“伊利亚”随笔的第二辑。",
+    "风格（B479）：其散文“有时简单，但绝不平淡”。"
+  ],
+  "outline": [
+    "续写：伊利亚的晚年随感（通说解读）。",
+    "回忆与告别（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "伊利亚",
+      "identity": "叙述者",
+      "note": "兰姆的笔名与人格（B479）"
+    }
+  ],
+  "themes": [
+    "晚年的哀感（通说解读）。",
+    "“绝不平淡”的散文（B479）。"
+  ],
+  "influence": [
+    {
+      "text": "《Charles Lamb — Encyclopaedia Britannica》（B479）：（1833）The Last Essays of Elia 问世（B479）。",
+      "source": "B479"
+    },
+    {
+      "text": "通说：本辑写于兰姆自东印度公司退休（1825，B479）之后。",
+      "source": "B479"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "古奥的词语。"
+    ],
+    "editions": [
+      "中译多并入《伊利亚随笔选》（待核）。",
+      "英文原版 The Last Essays of Elia（1833）。"
+    ],
+    "order": "后于《伊利亚随笔集》。"
+  },
+  "pending": [
+    "中译本收载情况待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B479"
+  ],
+  "year_source": "B479",
+  "author_source": "B479",
+  "related_works": [
+    "shashibiya_xiju_gushiji",
+    "yiliyasuibiji"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "后期伊利亚随笔",
+    "steps": [
+      {
+        "title": "1833",
+        "text": "第二辑"
+      },
+      {
+        "title": "晚年",
+        "text": "随感"
+      },
+      {
+        "title": "回忆",
+        "text": "哀感"
+      },
+      {
+        "title": "散文",
+        "text": "不平淡"
+      }
+    ]
+  }
+}

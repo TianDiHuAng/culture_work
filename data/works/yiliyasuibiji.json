@@ -1,0 +1,105 @@
+{
+  "id": "yiliyasuibiji",
+  "title": "伊利亚随笔集",
+  "original_title": "Essays of Elia",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪20年代",
+  "genre": "散文集（随笔）",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "lamb",
+  "author_name": "查尔斯·兰姆",
+  "year_display": "1823年结集（1820年起发表于《伦敦杂志》）",
+  "year_sort": 1823,
+  "background": [
+    "发表（B479）：以笔名“伊利亚”为《伦敦杂志》（创刊于1820年）所写的随笔，第一辑于1823年结集。",
+    "笔名（B479）：其风格“极具个人色彩而讲究笔法”，用以塑造“伊利亚”这一人格。",
+    "身份（B479）：兰姆是“以《伊利亚随笔集》最为知名的英国随笔作家与批评家”。"
+  ],
+  "outline": [
+    "市井：伦敦城中的普通人（通说解读）。",
+    "怀旧：旧书、古瓷与儿时回忆（通说解读）。",
+    "谐趣与哀感的交织（B479）。",
+    "批评：《论上个世纪的人造喜剧》（1822，B479）。"
+  ],
+  "characters": [
+    {
+      "name": "伊利亚",
+      "identity": "叙述者",
+      "note": "兰姆的笔名与人格（B479）"
+    },
+    {
+      "name": "布里吉拉",
+      "identity": "虚构人物",
+      "note": "通说中暗指其姊玛丽（待核）"
+    }
+  ],
+  "themes": [
+    "个人化而讲究笔法的文风（B479）。",
+    "谐趣与哀感的交织（B479）。",
+    "浪漫主义运动的表达（B479）。"
+  ],
+  "influence": [
+    {
+      "text": "《Charles Lamb — Encyclopaedia Britannica》（B479）：兰姆“以《伊利亚随笔集》最为知名”（B479）。",
+      "source": "B479"
+    },
+    {
+      "text": "B479 载记：其城市题材“预示着狄更斯的作品”。",
+      "source": "B479"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "古奥的词语与伊丽莎白时代典故。"
+    ],
+    "editions": [
+      "通行中译《伊利亚随笔选》。",
+      "英文原版 Essays of Elia（1823）。"
+    ],
+    "order": "任选名篇起读（通行选本）。"
+  },
+  "pending": [
+    "名篇与通行篇名（如《论烤猪》《梦中的孩子》）待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B479"
+  ],
+  "year_source": "B479",
+  "author_source": "B479",
+  "related_works": [
+    "houqiyiliyasuibiji",
+    "shashibiya_xiju_gushiji"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "伊利亚随笔集",
+    "center": {
+      "label": "伊利亚"
+    },
+    "nodes": [
+      {
+        "label": "伦敦"
+      },
+      {
+        "label": "旧书"
+      },
+      {
+        "label": "古瓷"
+      },
+      {
+        "label": "谐趣"
+      },
+      {
+        "label": "哀感"
+      },
+      {
+        "label": "小人物"
+      }
+    ]
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "id": "shashibiya_xiju_gushiji",
+  "title": "莎士比亚戏剧故事集",
+  "original_title": "Tales from Shakespear",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪头十年",
+  "genre": "故事集（名著改写）",
+  "genre_group": "故事集",
+  "language": "英语",
+  "author_id": "lamb",
+  "author_name": "查尔斯·兰姆",
+  "year_display": "1807年",
+  "year_sort": 1807,
+  "background": [
+    "出版（B479）：1807年与姊姊玛丽·兰姆合写。",
+    "分工（B479）：玛丽写喜剧与历史剧，查尔斯写悲剧。",
+    "背景（B479）：1796年玛丽“在（日后反复发作的）疯病中杀死了他们的母亲”，此后兰姆承担起照料她的责任。"
+  ],
+  "outline": [
+    "悲剧（通说解读）：《哈姆雷特》《李尔王》《麦克白》《奥赛罗》等，查尔斯改写。",
+    "喜剧（通说解读）：《仲夏夜之梦》《威尼斯商人》《皆大欢喜》等，玛丽改写。",
+    "历史剧（通说解读）：玛丽改写。",
+    "文体（通说解读）：以散文重述，保留莎士比亚的部分措辞。"
+  ],
+  "characters": [
+    {
+      "name": "哈姆雷特",
+      "identity": "悲剧人物",
+      "note": "丹麦王子（通说解读）"
+    },
+    {
+      "name": "夏洛克",
+      "identity": "喜剧人物",
+      "note": "威尼斯的犹太人（通说解读）"
+    },
+    {
+      "name": "李尔王",
+      "identity": "悲剧人物",
+      "note": "不列颠的老王（通说解读）"
+    }
+  ],
+  "themes": [
+    "莎士比亚的普及（通说解读）。",
+    "散文重述与原剧措辞（通说解读）。",
+    "姊弟合作（B479）。"
+  ],
+  "influence": [
+    {
+      "text": "《Charles Lamb — Encyclopaedia Britannica》（B479）：（1807）与玛丽合写，“她写喜剧与历史剧，他写悲剧”（B479）。",
+      "source": "B479"
+    },
+    {
+      "text": "通说：本书长期作为莎士比亚的入门读物（待核）。",
+      "source": "B479"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "与原剧对照时的省略。"
+    ],
+    "editions": [
+      "通行中译《莎士比亚戏剧故事集》。",
+      "英文原版 Tales from Shakespear（1807）。"
+    ],
+    "order": "先读，再看原剧。"
+  },
+  "pending": [
+    "与原剧的对应篇目待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B479"
+  ],
+  "year_source": "B479",
+  "author_source": "B479",
+  "related_works": [
+    "houqiyiliyasuibiji",
+    "yiliyasuibiji",
+    "hamlet"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "莎士比亚戏剧故事集",
+    "root": {
+      "label": "莎士比亚"
+    },
+    "children": [
+      {
+        "label": "悲剧",
+        "sub": "查尔斯改写"
+      },
+      {
+        "label": "喜剧",
+        "sub": "玛丽改写"
+      },
+      {
+        "label": "历史剧",
+        "sub": "玛丽改写"
+      },
+      {
+        "label": "1807",
+        "sub": "姊弟合作"
+      }
+    ]
+  }
+}

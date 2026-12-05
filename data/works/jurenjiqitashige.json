@@ -1,0 +1,94 @@
+{
+  "id": "jurenjiqitashige",
+  "title": "巨人及其他诗歌",
+  "original_title": "The Colossus",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "plath",
+  "author_name": "西尔维娅·普拉斯",
+  "year_display": "1960年",
+  "year_sort": 1960,
+  "background": [
+    "出版（B480）：“her first collection of poems appeared as The Colossus, which received good reviews.”",
+    "背景（B480）：此前她在史密斯学院“患严重抑郁，曾自杀未遂，并接受了一段精神病院治疗”。",
+    "风格（通说解读）：早期诗作格律严谨、雕琢精细。"
+  ],
+  "outline": [
+    "精工的抒情诗（通说解读）。",
+    "题诗：巨像脚下的抒情者（通说解读）。",
+    "预示：冷峻的意象（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "抒情主体",
+      "identity": "“我”",
+      "note": "早期较为克制的自白（通说解读）"
+    }
+  ],
+  "themes": [
+    "早期格律诗（通说解读）。",
+    "巨像的意象（通说解读）。",
+    "初获好评（B480）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sylvia Plath — Encyclopaedia Britannica》（B480）：（1960）第一部诗集，“received good reviews”（B480）。",
+      "source": "B480"
+    },
+    {
+      "text": "通说：本集是普拉斯生前出版的唯一一部诗集（待核）。",
+      "source": "B480"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "谜语般的意象。"
+    ],
+    "editions": [
+      "中译多收入《普拉斯诗选》（待核）。",
+      "英文原版 The Colossus（1960）。"
+    ],
+    "order": "后于《爱丽尔》读。"
+  },
+  "pending": [
+    "通行译名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B480"
+  ],
+  "year_source": "B480",
+  "author_source": "B480",
+  "related_works": [
+    "ailier",
+    "zhongxingzhao"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "巨人及其他诗歌",
+    "steps": [
+      {
+        "title": "1960",
+        "text": "第一部"
+      },
+      {
+        "title": "精工",
+        "text": "格律"
+      },
+      {
+        "title": "巨像",
+        "text": "题诗"
+      },
+      {
+        "title": "好评",
+        "text": "初试"
+      }
+    ]
+  }
+}
