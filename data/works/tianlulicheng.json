@@ -1,0 +1,126 @@
+{
+  "id": "tianlulicheng",
+  "title": "天路历程",
+  "original_title": "The Pilgrim's Progress",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "17世纪",
+  "genre": "长篇小说（寓言）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "banyang",
+  "author_name": "约翰·班扬",
+  "year_display": "1678年",
+  "year_sort": 1678,
+  "background": [
+    "刊行（B445）：1678年出版，Britannica 载为“the most characteristic expression of the Puritan religious outlook”（清教宗教观最典型的表达）。",
+    "狱中孕育：班扬1661年起系狱十二年，朝圣者的旅程在此期间成形（通说待核）。",
+    "梦境框架：叙述者在旷野睡着，梦见基督徒背负重担离开毁灭城，一路奔向天城（通说解读）。"
+  ],
+  "outline": [
+    "负罪出逃：基督徒背负罪担逃出将毁之城。",
+    "窄门与十架：经窄门上路，重担在十字架前脱落。",
+    "浮华集市：忠信被处死，盼望接续同行。",
+    "抵达天城：渡过死河，进入锡安。"
+  ],
+  "characters": [
+    {
+      "name": "基督徒",
+      "identity": "朝圣者",
+      "note": "背负重担上路的主人公（通说解读）"
+    },
+    {
+      "name": "忠信",
+      "identity": "殉道者",
+      "note": "在浮华集市被审处死（通说解读）"
+    },
+    {
+      "name": "盼望",
+      "identity": "同路人",
+      "note": "忠信之后接续陪伴基督徒（通说解读）"
+    },
+    {
+      "name": "世智先生",
+      "identity": "引路者",
+      "note": "劝基督徒绕开窄门的伪善智者（通说解读）"
+    }
+  ],
+  "themes": [
+    "罪担与恩典：以重担的脱落写称义（通说解读）。",
+    "道路的寓言：以旅程写信仰的全程（B445：走向天城的寓言）。",
+    "浮华集市：以集市写世界的收买——灵感来自 Stourbridge 集市（B445）。"
+  ],
+  "influence": [
+    {
+      "text": "《John Bunyan — Encyclopaedia Britannica》（B445）：该作见于约翰·班扬作者页代表作品载记。",
+      "source": "B445"
+    },
+    {
+      "text": "B445 载记：1678年刊行，迅速流行于社会各阶层，译本约200种（抓取概述）。",
+      "source": "B445"
+    },
+    {
+      "text": "B445 载记：班扬的散文影响了笛福与理查逊的内省小说（the introspective fiction of Daniel Defoe and Samuel Richardson）。",
+      "source": "B445"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "圣经典故与清教术语。",
+      "寓言式命名：人名即品性。",
+      "第一部（1678）与第二部的对照。"
+    ],
+    "editions": [
+      "通行中译《天路历程》（待核）。",
+      "英文原版 The Pilgrim's Progress（1678）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "第二部（1684）刊行细节待核。",
+    "中译本（西海译本等）信息待核。",
+    "本页为据 Britannica 作者页存目直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B445"
+  ],
+  "year_source": "B445",
+  "author_source": "B445",
+  "related_works": [
+    "erenxianshengzhuan",
+    "zuirenshouenji",
+    "aifanhe"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "从毁灭城到天城的朝圣路",
+    "center": {
+      "label": "天路历程"
+    },
+    "nodes": [
+      {
+        "label": "毁灭城"
+      },
+      {
+        "label": "窄门"
+      },
+      {
+        "label": "十架"
+      },
+      {
+        "label": "艰难山"
+      },
+      {
+        "label": "浮华集市"
+      },
+      {
+        "label": "死河"
+      },
+      {
+        "label": "天城"
+      }
+    ]
+  }
+}

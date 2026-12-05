@@ -1,0 +1,114 @@
+{
+  "id": "erenxianshengzhuan",
+  "title": "恶人先生传",
+  "original_title": "The Life and Death of Mr. Badman",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "17世纪",
+  "genre": "中篇小说（寓言）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "banyang",
+  "author_name": "约翰·班扬",
+  "year_display": "1680年",
+  "year_sort": 1680,
+  "background": [
+    "刊行（B445）：1680年出版，Britannica 将其与《圣战》并列为班扬的寓言作品。",
+    "以智先生与善听先生的对话，讲述恶人先生从出生到死亡的一生（通说解读）。",
+    "没有天路的恶人传记——被视为《天路历程》的镜像续篇（通说待核）。"
+  ],
+  "outline": [
+    "幼年之恶：从说谎、亵渎起步。",
+    "营生之恶：欺诈、赖账与伪善。",
+    "婚姻之恶：两次婚姻皆以恶终。",
+    "恶终：未经悔改而死去。"
+  ],
+  "characters": [
+    {
+      "name": "恶人先生",
+      "identity": "主人公",
+      "note": "作恶一生、无悔而终的市井人物（通说解读）"
+    },
+    {
+      "name": "智先生",
+      "identity": "讲述者",
+      "note": "向邻人逐段评点恶人的一生（通说解读）"
+    },
+    {
+      "name": "善听先生",
+      "identity": "听者",
+      "note": "不断追问，代读者发问（通说解读）"
+    }
+  ],
+  "themes": [
+    "恶的日常：以市井骗局写罪的平铺直叙（通说解读）。",
+    "对话的劝诫：以问答体写道德教训（通说解读）。",
+    "反面朝圣：与《天路历程》互为镜像的下坡路（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《John Bunyan — Encyclopaedia Britannica》（B445）：该作见于约翰·班扬作者页代表作品载记。",
+      "source": "B445"
+    },
+    {
+      "text": "B445 载记：The Life and Death of Mr. Badman（1680）为班扬的寓言作品之一。",
+      "source": "B445"
+    },
+    {
+      "text": "通说：被视为英语中早期以恶人为主角的市井写实传记（待核）。",
+      "source": "B445"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "对话体与17世纪商业用语。",
+      "与《天路历程》的互文。"
+    ],
+    "editions": [
+      "中译《恶人先生传》/《恶人传》（待核）。",
+      "英文原版 The Life and Death of Mr. Badman（1680）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本书名与版本信息待核。",
+    "本页为据 Britannica 作者页存目直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B445"
+  ],
+  "year_source": "B445",
+  "author_source": "B445",
+  "related_works": [
+    "tianlulicheng",
+    "zuirenshouenji",
+    "aifanhe"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "恶人的一生：反面的朝圣",
+    "root": {
+      "label": "恶人先生"
+    },
+    "children": [
+      {
+        "label": "少年",
+        "sub": "说谎与亵渎"
+      },
+      {
+        "label": "营生",
+        "sub": "欺诈与伪善"
+      },
+      {
+        "label": "婚姻",
+        "sub": "两度皆恶"
+      },
+      {
+        "label": "结局",
+        "sub": "恶人的死"
+      }
+    ]
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "id": "zuirenshouenji",
+  "title": "罪人受恩记",
+  "original_title": "Grace Abounding to the Chief of Sinners",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "17世纪",
+  "genre": "灵性自传",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "banyang",
+  "author_name": "约翰·班扬",
+  "year_display": "1666年",
+  "year_sort": 1666,
+  "background": [
+    "成书（B445）：1666年刊行，系狱中所写的灵性自传（spiritual autobiography）。",
+    "以第一人称向读者剖白自己的罪、恐惧与安慰——为《天路历程》的重担意象提供心理底稿（通说解读）。",
+    "书名取自《提摩太前书》“在罪人中我是个罪魁”一语（通说待核）。"
+  ],
+  "outline": [
+    "罪的自述：亵渎、绝望与内心的试炼。",
+    "应许的声音：以圣经经文回应恐惧。",
+    "反复：审判与恩典的拉锯。",
+    "转向：从自我解剖走向布道。"
+  ],
+  "characters": [
+    {
+      "name": "叙述者“我”",
+      "identity": "班扬本人",
+      "note": "以自我解剖写清教良心（通说解读）"
+    },
+    {
+      "name": "妻子",
+      "identity": "第一任妻子",
+      "note": "带来敬虔小书，开启其灵性寻求（通说待核）"
+    },
+    {
+      "name": "读者",
+      "identity": "受话者",
+      "note": "自传面向普通信徒的“安慰”对象（通说解读）"
+    }
+  ],
+  "themes": [
+    "恩典的丰盛：以“罪魁”的蒙恩写清教体验（通说解读）。",
+    "内省的文体：以自传写良心的起伏（通说解读）。",
+    "声音的对话：经文与内心恐惧的往复（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《John Bunyan — Encyclopaedia Britannica》（B445）：该作见于约翰·班扬作者页代表作品载记。",
+      "source": "B445"
+    },
+    {
+      "text": "B445 载记：Grace Abounding（1666）为班扬的灵性自传，写于狱中。",
+      "source": "B445"
+    },
+    {
+      "text": "B445 载记：班扬的散文影响了笛福与理查逊的内省小说。",
+      "source": "B445"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "清教术语与密集的圣经引文。",
+      "17世纪的口语与拼写。"
+    ],
+    "editions": [
+      "中译《罪人受恩记》/《丰盛的恩典》（待核）。",
+      "英文原版 Grace Abounding to the Chief of Sinners（1666）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本书名与版本信息待核。",
+    "本页为据 Britannica 作者页存目直写的导读书目，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B445"
+  ],
+  "year_source": "B445",
+  "author_source": "B445",
+  "related_works": [
+    "erenxianshengzhuan",
+    "tianlulicheng",
+    "erzhanyihuilu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "狱中写成的灵性自传",
+    "steps": [
+      {
+        "title": "罪",
+        "text": "自述亵渎与绝望"
+      },
+      {
+        "title": "经文",
+        "text": "应许的声音"
+      },
+      {
+        "title": "反复",
+        "text": "审判与恩典"
+      },
+      {
+        "title": "见证",
+        "text": "从自述到布道"
+      },
+      {
+        "title": "1666",
+        "text": "狱中所写的自传"
+      }
+    ]
+  }
+}

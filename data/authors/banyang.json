@@ -1,0 +1,82 @@
+{
+  "id": "banyang",
+  "name": "约翰·班扬",
+  "foreign_name": "John Bunyan（约翰·班扬，1628-11 — 1688-08-31）",
+  "country": "英国",
+  "birth": "1628-11",
+  "death": "1688-08-31",
+  "birth_year": 1628,
+  "death_year": 1688,
+  "era": "近代",
+  "summary": "英国清教徒牧师、布道家与寓言作家（B445：a celebrated English minister and preacher）。补锅匠之子，因不奉国教布道而系狱十二年（B445）；狱中写成灵性自传《罪人受恩记》（1666），1678年刊行的《天路历程》被 Britannica 载为“清教宗教观最典型的表达”（B445）。其散文影响了笛福与理查逊的内省小说（B445 载记）。",
+  "timeline": [
+    {
+      "year": 1628,
+      "text": "生于贝德福德郡埃尔斯托（Britannica：born November 1628, Elstow, Bedfordshire, England）。",
+      "src": "B445"
+    },
+    {
+      "year": 1653,
+      "text": "加入贝德福德不奉国教的教会，此前经历漫长的信仰挣扎（通说待核）。",
+      "src": "B445"
+    },
+    {
+      "year": 1660,
+      "text": "11月12日在下萨姆塞尔被控主持不奉国教的聚会（B445）。",
+      "src": "B445"
+    },
+    {
+      "year": 1661,
+      "text": "1月定罪入狱，在郡监狱凡十二年（B445：remained in prison for 12 years）。",
+      "src": "B445"
+    },
+    {
+      "year": 1666,
+      "text": "狱中写成灵性自传《罪人受恩记》（B445）。",
+      "src": "B445"
+    },
+    {
+      "year": 1678,
+      "text": "《天路历程》刊行（B445）。",
+      "src": "B445"
+    },
+    {
+      "year": 1688,
+      "text": "8月31日卒于伦敦（Britannica：died August 31, 1688, London）。",
+      "src": "B445"
+    }
+  ],
+  "major_works": [
+    {
+      "work_id": "tianlulicheng",
+      "note": "清教宗教观最典型的表达（B445 载记）"
+    },
+    {
+      "work_id": "zuirenshouenji",
+      "note": "狱中写成的灵性自传（B445 载记）"
+    },
+    {
+      "work_id": "erenxianshengzhuan",
+      "note": "寓言作品（B445 载记）"
+    },
+    {
+      "title": "圣战（1682）",
+      "note": "寓言（B445 载记）"
+    }
+  ],
+  "style": [
+    "寓言的具象：以人名写品性，以道路写信仰（通说解读）。",
+    "朴素的雄辩：以市井英语写神学，流行于社会各阶层（B445）。",
+    "梦境与对话：以叙事框架承载教义（通说解读）。"
+  ],
+  "status": "Britannica 载记：celebrated English minister and preacher；《天路历程》为清教宗教观最典型的表达（B445）。",
+  "sources": [
+    "B445"
+  ],
+  "dates_source": "B445",
+  "pending": [
+    "受洗日期（通说1628-11-30）待核。",
+    "1672年获释、1677年再度短期系狱的经历待核。",
+    "《天路历程》第二部（1684）与《圣战》（1682）细节待核。"
+  ]
+}
