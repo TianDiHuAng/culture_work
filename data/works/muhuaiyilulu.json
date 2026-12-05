@@ -1,0 +1,97 @@
+{
+  "id": "muhuaiyilulu",
+  "title": "墓畔回忆录",
+  "original_title": "Mémoires d'outre-tombe",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪40年代",
+  "genre": "回忆录",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "chateaubriand",
+  "author_name": "夏多布里昂",
+  "year_display": "1849—1850年（身后刊行）",
+  "year_sort": 1848,
+  "background": [
+    "刊行（B461）：《墓畔回忆录》1849至1850年在作者身后出版。",
+    "性质（B461）：“既是他的生平叙述，也同样是一部他的思想与感受的历史”。",
+    "地位（B461）：“他最为不朽的作品”。"
+  ],
+  "outline": [
+    "圣马洛的童年（通说解读）。",
+    "美国之行：1791年（B461）。",
+    "革命、流亡与伦敦的贫困（B461）。",
+    "政治生涯：从罗马使馆到外交部长（B461）。"
+  ],
+  "characters": [
+    {
+      "name": "作者",
+      "identity": "回忆者",
+      "note": "从“墓外”回望一生（B461）"
+    }
+  ],
+  "themes": [
+    "记忆的建筑：一生的思想史（B461）。",
+    "时代的见证：革命与帝国（B461）。",
+    "身后的声音：“墓外”（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《François-Auguste-René, vicomte de Chateaubriand — Encyclopaedia Britannica》（B461）：身后出版的回忆录（1849—1850），“his most enduring work”。",
+      "source": "B461"
+    },
+    {
+      "text": "B461 载记：他对“当日的青年”有“深远的影响”。",
+      "source": "B461"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "篇幅浩繁。",
+      "19世纪法国政治史背景。"
+    ],
+    "editions": [
+      "中译《墓畔回忆录》（待核）。",
+      "法文原版 Mémoires d'outre-tombe。"
+    ],
+    "order": "选读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B461"
+  ],
+  "year_source": "B461",
+  "author_source": "B461",
+  "related_works": [
+    "adalala",
+    "jidujiaodezhenti",
+    "lenei"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "墓畔回忆录",
+    "cards": [
+      {
+        "title": "圣马洛",
+        "text": "童年的岩岸"
+      },
+      {
+        "title": "美国",
+        "text": "1791年之行"
+      },
+      {
+        "title": "伦敦",
+        "text": "流亡的贫困"
+      },
+      {
+        "title": "政治",
+        "text": "大使与外长"
+      }
+    ]
+  }
+}

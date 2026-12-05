@@ -1,0 +1,111 @@
+{
+  "id": "adalala",
+  "title": "阿达拉",
+  "original_title": "Atala",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪初",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "chateaubriand",
+  "author_name": "夏多布里昂",
+  "year_display": "1801年",
+  "year_sort": 1801,
+  "background": [
+    "出版（B461）：《阿达拉》1801年问世，“立即获得成功，它结合了古典牧歌的质朴”与浪漫主义的元素。",
+    "题材（B461）：故事以美洲为背景，写一个基督教少女在爱情与守贞誓言之间的撕裂。",
+    "背景（B461）：作者1791年4月航往美国，行至尼亚加拉瀑布一带，与印第安人相遇。"
+  ],
+  "outline": [
+    "法兰西移民：夏克塔斯的故事（通说解读）。",
+    "阿达拉：守贞誓言下的爱（B461）。",
+    "出逃：密西西比河上（通说解读）。",
+    "死亡：誓言与爱情的不可两全（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "夏克塔斯",
+      "identity": "叙述者",
+      "note": "印第安青年（通说解读）"
+    },
+    {
+      "name": "阿达拉",
+      "identity": "女主人公",
+      "note": "在爱情与誓言间撕裂的基督教少女（B461）"
+    },
+    {
+      "name": "奥布里神父",
+      "identity": "传教士",
+      "note": "收容者（通说待核）"
+    }
+  ],
+  "themes": [
+    "爱情与宗教誓言（B461）。",
+    "“基督教的天才”：北美的原始风光（B461）。",
+    "浪漫主义的问世（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《François-Auguste-René, vicomte de Chateaubriand — Encyclopaedia Britannica》（B461）：（1801）“immediately successful, it combined the simplicity of a classical idyll”。",
+      "source": "B461"
+    },
+    {
+      "text": "B461 载记：夏多布里昂是“法国最早的浪漫主义作家之一”“19世纪初法国最杰出的文学人物”。",
+      "source": "B461"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "宗教抒情。"
+    ],
+    "editions": [
+      "通行中译《阿达拉》（多与《勒内》合刊）。",
+      "法文原版 Atala（1801）。"
+    ],
+    "order": "与《勒内》对读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B461"
+  ],
+  "year_source": "B461",
+  "author_source": "B461",
+  "related_works": [
+    "jidujiaodezhenti",
+    "lenei",
+    "muhuaiyilulu"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "阿达拉",
+    "center": {
+      "label": "阿达拉"
+    },
+    "nodes": [
+      {
+        "label": "夏克塔斯"
+      },
+      {
+        "label": "守贞誓言"
+      },
+      {
+        "label": "密西西比"
+      },
+      {
+        "label": "爱情"
+      },
+      {
+        "label": "死亡"
+      },
+      {
+        "label": "北美"
+      }
+    ]
+  }
+}

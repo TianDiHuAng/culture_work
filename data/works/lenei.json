@@ -1,0 +1,106 @@
+{
+  "id": "lenei",
+  "title": "勒内",
+  "original_title": "René",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪初",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "chateaubriand",
+  "author_name": "夏多布里昂",
+  "year_display": "1802年（Britannica 作1805）",
+  "year_sort": 1802,
+  "background": [
+    "问世（B461）：《勒内》——一部“几乎不加掩饰的自传性作品”。",
+    "地位（B461）：它“开启了浪漫主义对厌世、忧郁主人公的风尚”。",
+    "系年（通说）：1802年作为《基督教的真谛》的插叙发表，1805年单独刊行（待核）。"
+  ],
+  "outline": [
+    "倾诉：勒内向人自述一生（通说解读）。",
+    "漂泊：欧洲的漫游（通说解读）。",
+    "姐妹：阿美莉的隐修（通说解读）。",
+    "余波：“世纪病”的原型（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "勒内",
+      "identity": "主人公",
+      "note": "厌世忧郁的青年（B461）"
+    },
+    {
+      "name": "阿美莉",
+      "identity": "勒内之姊",
+      "note": "遁入修道院（通说解读）"
+    },
+    {
+      "name": "苏埃尔教士",
+      "identity": "倾听者",
+      "note": "劝导者（通说待核）"
+    }
+  ],
+  "themes": [
+    "世纪病：厌世的英雄（B461）。",
+    "自传的投影（B461）。",
+    "信仰与激情（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《François-Auguste-René, vicomte de Chateaubriand — Encyclopaedia Britannica》（B461）：“a thinly veiled autobiographical work”，“began the Romantic vogue for world-weary, melancholy heroes”。",
+      "source": "B461"
+    },
+    {
+      "text": "通说：缪塞《一个世纪儿的忏悔》中的“世纪病”即承此而来（待核）。",
+      "source": "B461"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "自传与虚构的辨认。"
+    ],
+    "editions": [
+      "通行中译《勒内》。",
+      "法文原版 René。"
+    ],
+    "order": "与《阿达拉》对读。"
+  },
+  "pending": [
+    "系年（1802/1805）待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B461"
+  ],
+  "year_source": "B461",
+  "author_source": "B461",
+  "related_works": [
+    "adalala",
+    "jidujiaodezhenti",
+    "muhuaiyilulu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "勒内",
+    "steps": [
+      {
+        "title": "倾诉",
+        "text": "自述一生"
+      },
+      {
+        "title": "漂泊",
+        "text": "欧洲漫游"
+      },
+      {
+        "title": "姐妹",
+        "text": "阿美莉"
+      },
+      {
+        "title": "世纪病",
+        "text": "厌世的英雄"
+      }
+    ]
+  }
+}

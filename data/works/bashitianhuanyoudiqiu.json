@@ -1,0 +1,113 @@
+{
+  "id": "bashitianhuanyoudiqiu",
+  "title": "八十天环游地球",
+  "original_title": "Le Tour du monde en quatre-vingts jours",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "verne",
+  "author_name": "儒勒·凡尔纳",
+  "year_display": "1873年",
+  "year_sort": 1873,
+  "background": [
+    "出版（B462）：《八十天环游地球》（1873）。",
+    "情节（通说解读）：福格以巨资打赌，携仆人路路通在八十日内环游地球。",
+    "时代（通说解读）：苏伊士运河（1869）与大铁路时代的“地球变小”。"
+  ],
+  "outline": [
+    "打赌：改良俱乐部的八十天之约（通说解读）。",
+    "东行：苏伊士、印度与香港（通说解读）。",
+    "美洲：铁路与野牛（通说解读）。",
+    "归来：赢得一天（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "菲利亚·福格",
+      "identity": "主人公",
+      "note": "精确如钟表的英国绅士（通说解读）"
+    },
+    {
+      "name": "路路通",
+      "identity": "仆人",
+      "note": "忠诚的法国随从（通说解读）"
+    },
+    {
+      "name": "艾娥达夫人",
+      "identity": "被救者",
+      "note": "福格所救的寡妇（通说解读）"
+    },
+    {
+      "name": "费克斯",
+      "identity": "警探",
+      "note": "一路追捕的侦探（通说解读）"
+    }
+  ],
+  "themes": [
+    "时间与速度的竞赛（通说解读）。",
+    "环球的地理奇观（B462）。",
+    "冷静与运气（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Jules Verne — Encyclopaedia Britannica》（B462）：Le Tour du monde en quatre-vingts jours (1873) 见于 Britannica 所列主要作品。",
+      "source": "B462"
+    },
+    {
+      "text": "B462 载记：凡尔纳被公认为科幻小说的“主保圣人”。",
+      "source": "B462"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "地理与时区的计算。"
+    ],
+    "editions": [
+      "通行中译《八十天环游地球》。",
+      "法文原版 Le Tour du monde en quatre-vingts jours（1873）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B462"
+  ],
+  "year_source": "B462",
+  "author_source": "B462",
+  "related_works": [
+    "haidiliangwaili",
+    "qiqiushangdewuxingqi"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "八十天环游地球",
+    "root": {
+      "label": "福格"
+    },
+    "children": [
+      {
+        "label": "打赌",
+        "sub": "八十天之约"
+      },
+      {
+        "label": "东行",
+        "sub": "苏伊士与印度"
+      },
+      {
+        "label": "美洲",
+        "sub": "铁路"
+      },
+      {
+        "label": "归来",
+        "sub": "赢得一天"
+      }
+    ]
+  }
+}

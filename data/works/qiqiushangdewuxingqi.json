@@ -1,0 +1,105 @@
+{
+  "id": "qiqiushangdewuxingqi",
+  "title": "气球上的五星期",
+  "original_title": "Cinq semaines en ballon",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪60年代",
+  "genre": "长篇小说（科幻）",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "verne",
+  "author_name": "儒勒·凡尔纳",
+  "year_display": "1863年",
+  "year_sort": 1863,
+  "background": [
+    "问世（B462）：《气球上的五星期》（1863）是凡尔纳“奇异旅行”系列的第一部。",
+    "出版（B462）：1862年9月凡尔纳结识皮埃尔-儒勒·赫泽尔，后者同意出版其“奇异旅行”的第一种；小说先在赫泽尔的《教育与娱乐杂志》连载，“成为国际畅销书”。",
+    "意义（B462）：这开启了“延续四十余年、极为成功的作家—出版商合作”。"
+  ],
+  "outline": [
+    "出发：桑给巴尔升空（通说解读）。",
+    "非洲：尼罗河源头与撒哈拉（通说解读）。",
+    "险情：热浪、风暴与敌意（通说解读）。",
+    "降落：塞内加尔河（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "弗格森博士",
+      "identity": "主人公",
+      "note": "发明家与探险家（通说解读）"
+    },
+    {
+      "name": "乔",
+      "identity": "仆人",
+      "note": "忠诚的随从（通说解读）"
+    },
+    {
+      "name": "迪克·肯尼迪",
+      "identity": "猎人",
+      "note": "苏格兰朋友（通说解读）"
+    }
+  ],
+  "themes": [
+    "地理探险的想象（B462）。",
+    "科学与勇气（通说解读）。",
+    "非洲的殖民想象（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Jules Verne — Encyclopaedia Britannica》（B462）：先在赫泽尔的《教育与娱乐杂志》连载，“成为国际畅销书”。",
+      "source": "B462"
+    },
+    {
+      "text": "B462 载记：凡尔纳的作品被译成140多种语言，“是世界上被翻译最多的作家之一”。",
+      "source": "B462"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "19世纪的地理知识与殖民视角。"
+    ],
+    "editions": [
+      "通行中译《气球上的五星期》。",
+      "法文原版 Cinq semaines en ballon（1863）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B462"
+  ],
+  "year_source": "B462",
+  "author_source": "B462",
+  "related_works": [
+    "bashitianhuanyoudiqiu",
+    "haidiliangwaili"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "气球上的五星期",
+    "steps": [
+      {
+        "title": "出发",
+        "text": "桑给巴尔"
+      },
+      {
+        "title": "非洲",
+        "text": "尼罗河源头"
+      },
+      {
+        "title": "险情",
+        "text": "热浪与风暴"
+      },
+      {
+        "title": "降落",
+        "text": "塞内加尔河"
+      }
+    ]
+  }
+}

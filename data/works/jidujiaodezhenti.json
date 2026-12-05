@@ -1,0 +1,99 @@
+{
+  "id": "jidujiaodezhenti",
+  "title": "基督教的真谛",
+  "original_title": "Le Génie du christianisme",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪初",
+  "genre": "宗教论著",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "chateaubriand",
+  "author_name": "夏多布里昂",
+  "year_display": "1802年",
+  "year_sort": 1802,
+  "background": [
+    "出版（B461）：《基督教的真谛》（1802）是一部“颂扬基督教的辩护论著”。",
+    "作用（B461）：它以“强调基督教滋养并激发欧洲文化的能力”而为基督教恢复了声誉，赢得保王党与拿破仑双方的好感。",
+    "回响（B461）：本书对基督教魅力的阐发“成了浪漫主义作家取之不尽的源泉”，并引起对哥特式建筑的重新欣赏。"
+  ],
+  "outline": [
+    "第一部：教义与教理的诗意（通说解读）。",
+    "第二部：礼拜与仪式之美（通说解读）。",
+    "第三部：艺术与文学中的基督教（B461）。",
+    "第四部：布道的雄辩（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "作者",
+      "identity": "论者",
+      "note": "为基督教辩护的流亡者（通说解读）"
+    }
+  ],
+  "themes": [
+    "基督教与欧洲文化（B461）。",
+    "哥特式的再发现（B461）。",
+    "美学的护教（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《François-Auguste-René, vicomte de Chateaubriand — Encyclopaedia Britannica》（B461）：（1802）“an apologetic treatise extolling Christianity”。",
+      "source": "B461"
+    },
+    {
+      "text": "B461 载记：本书“proved an inexhaustible sourcebook for Romantic writers”。",
+      "source": "B461"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "神学与美学论证的篇幅。"
+    ],
+    "editions": [
+      "中译《基督教的真谛》（待核）。",
+      "法文原版 Le Génie du christianisme（1802）。"
+    ],
+    "order": "选读《阿达拉》《勒内》所在的插叙。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B461"
+  ],
+  "year_source": "B461",
+  "author_source": "B461",
+  "related_works": [
+    "adalala",
+    "lenei",
+    "muhuaiyilulu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "基督教的真谛",
+    "root": {
+      "label": "真谛"
+    },
+    "children": [
+      {
+        "label": "教义",
+        "sub": "诗意"
+      },
+      {
+        "label": "礼拜",
+        "sub": "仪式之美"
+      },
+      {
+        "label": "艺术",
+        "sub": "哥特式"
+      },
+      {
+        "label": "布道",
+        "sub": "雄辩"
+      }
+    ]
+  }
+}
