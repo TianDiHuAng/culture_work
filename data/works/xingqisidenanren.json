@@ -1,0 +1,105 @@
+{
+  "id": "xingqisidenanren",
+  "title": "星期四的男人",
+  "original_title": "The Man Who Was Thursday",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪头十年",
+  "genre": "长篇小说（寓言）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "chesterton",
+  "author_name": "G.K.切斯特顿",
+  "year_display": "1908年",
+  "year_sort": 1908,
+  "background": [
+    "出版（B485）：“the popular allegorical novel The Man Who Was Thursday”（1908）。",
+    "脉络（B485）：此前有《诺丁山的拿破仑》（1904）——“一部写伦敦郊区内战的传奇”——与短篇集《怪客俱乐部》（1905）。",
+    "背景（通说解读）：以无政府主义阴谋为框架的寓言。"
+  ],
+  "outline": [
+    "两名侦探：加布里埃尔·赛姆潜入无政府主义委员会（通说解读）。",
+    "星期四：以“星期四”之名成为委员会成员（通说解读）。",
+    "逆转：以日为名的成员竟都是卧底（通说解读）。",
+    "对质：与首领“星期日”的最终相见（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "加布里埃尔·赛姆",
+      "identity": "主人公",
+      "note": "苏格兰场的侦探（通说解读）"
+    },
+    {
+      "name": "星期日",
+      "identity": "阴谋首领",
+      "note": "无政府主义委员会的主席（通说解读）"
+    },
+    {
+      "name": "星期四",
+      "identity": "委员会成员",
+      "note": "另一名卧底（通说解读）"
+    }
+  ],
+  "themes": [
+    "寓意小说（B485：allegorical novel）。",
+    "秩序与无政府（通说解读）。",
+    "信仰的悖论（B485）。"
+  ],
+  "influence": [
+    {
+      "text": "《G.K. Chesterton — Encyclopaedia Britannica》（B485）：（1908）“the popular allegorical novel The Man Who Was Thursday”（B485）。",
+      "source": "B485"
+    },
+    {
+      "text": "通说：书名取自“星期四之人”，即以星期命名的委员会成员（待核）。",
+      "source": "B485"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "寓言的多层含义。"
+    ],
+    "editions": [
+      "通行中译《星期四的男人》/《名叫星期四的人》。",
+      "英文原版 The Man Who Was Thursday（1908）。"
+    ],
+    "order": "切斯特顿小说的首选。"
+  },
+  "pending": [
+    "人物与情节据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B485"
+  ],
+  "year_source": "B485",
+  "author_source": "B485",
+  "related_works": [
+    "bulangshenfundechunzhen",
+    "zhengtong"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "星期四的男人",
+    "steps": [
+      {
+        "title": "赛姆",
+        "text": "侦探"
+      },
+      {
+        "title": "星期四",
+        "text": "入伙"
+      },
+      {
+        "title": "逆转",
+        "text": "七日"
+      },
+      {
+        "title": "星期日",
+        "text": "对质"
+      }
+    ]
+  }
+}

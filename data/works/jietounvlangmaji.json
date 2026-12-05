@@ -1,0 +1,113 @@
+{
+  "id": "jietounvlangmaji",
+  "title": "街头女郎玛吉",
+  "original_title": "Maggie: A Girl of the Streets",
+  "region": "美国",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "crane",
+  "author_name": "斯蒂芬·克莱恩",
+  "year_display": "1893年",
+  "year_sort": 1893,
+  "background": [
+    "出版（B486）：《街头女郎玛吉》（1893）——“at that time so shocking that Crane published it under a pseudonym and at his own expense”。",
+    "背景（B486）：写于他出入鲍厄里贫民区之时。",
+    "反响（B486）：此后他仍以穷困的无名记者身份挣扎，直至得到哈姆林·加兰与批评家威廉·迪恩·豪威尔斯的友助。"
+  ],
+  "outline": [
+    "贫民窟：酗酒喧闹的家庭（通说解读）。",
+    "玛吉：在衬衫厂做工（通说解读）。",
+    "堕落：被诱拐、抛弃（B486）。",
+    "结局：沦为娼妓，终至自杀（B486）。"
+  ],
+  "characters": [
+    {
+      "name": "玛吉",
+      "identity": "女主人公",
+      "note": "“innocent and abused slum girl”（B486）"
+    },
+    {
+      "name": "吉姆",
+      "identity": "弟弟",
+      "note": "粗野的少年（通说解读）"
+    },
+    {
+      "name": "母亲",
+      "identity": "酗酒",
+      "note": "虐待女儿（通说解读）"
+    },
+    {
+      "name": "皮特",
+      "identity": "引诱者",
+      "note": "酒吧招待（通说解读）"
+    }
+  ],
+  "themes": [
+    "贫民窟的现实主义（B486）。",
+    "天真者的堕落（B486）。",
+    "环境与命运（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Stephen Crane — Encyclopaedia Britannica》（B486）：（1893）“a sympathetic study of an innocent and abused slum girl’s descent into prostitution and her eventual suicide”（B486）。",
+      "source": "B486"
+    },
+    {
+      "text": "B486 载记：本书“开了新局”，其“不妥协的（当时被视为污秽的）现实主义”开启了后世的社会小说——如弗兰克·诺里斯、西奥多·德莱塞的小说。",
+      "source": "B486"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "19世纪90年代贫民窟的方言。"
+    ],
+    "editions": [
+      "通行中译《街头女郎玛吉》/《街头女郎梅季》。",
+      "英文原版 Maggie: A Girl of the Streets（1893）。"
+    ],
+    "order": "先于《红色英勇勋章》。"
+  },
+  "pending": [
+    "人物与情节据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B486"
+  ],
+  "year_source": "B486",
+  "author_source": "B486",
+  "related_works": [
+    "haishangpianzhou",
+    "hongseyingyongxunzhang"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "街头女郎玛吉",
+    "root": {
+      "label": "玛吉"
+    },
+    "children": [
+      {
+        "label": "贫民窟",
+        "sub": "家庭"
+      },
+      {
+        "label": "工厂",
+        "sub": "做工"
+      },
+      {
+        "label": "堕落",
+        "sub": "被弃"
+      },
+      {
+        "label": "自杀",
+        "sub": "结局"
+      }
+    ]
+  }
+}

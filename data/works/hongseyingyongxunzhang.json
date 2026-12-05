@@ -1,0 +1,105 @@
+{
+  "id": "hongseyingyongxunzhang",
+  "title": "红色英勇勋章",
+  "original_title": "The Red Badge of Courage",
+  "region": "美国",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "长篇小说（战争）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "crane",
+  "author_name": "斯蒂芬·克莱恩",
+  "year_display": "1895年",
+  "year_sort": 1895,
+  "background": [
+    "出版（B486）：“Suddenly in 1895 the publication of The Red Badge of Courage and of his first book of poems, The Black Riders, brought him international fame.”",
+    "题旨（B486）：克莱恩有意把它写成“a psychological portrayal of fear”。",
+    "反响（B486）：“Crane, who had as yet seen no war, was widely praised by veterans for his uncanny power to imagine and reproduce the sense of actual combat.”"
+  ],
+  "outline": [
+    "营地：新兵亨利·弗莱明的恐惧与幻想（B486）。",
+    "溃逃：他在战斗中逃离（通说解读）。",
+    "负伤：同伴的照料与那枚“勋章”（通说解读）。",
+    "归来：战胜自己的恐惧（B486）。"
+  ],
+  "characters": [
+    {
+      "name": "亨利·弗莱明",
+      "identity": "主人公",
+      "note": "“survives his own fear, cowardice, and vainglory and goes on to discover courage, humility, and perhaps wisdom”（B486）"
+    },
+    {
+      "name": "威尔逊",
+      "identity": "战友",
+      "note": "“大嗓门的士兵”（通说解读）"
+    },
+    {
+      "name": "吉姆·康克林",
+      "identity": "战友",
+      "note": "“高个子士兵”（通说解读）"
+    }
+  ],
+  "themes": [
+    "恐惧的心理描绘（B486）。",
+    "印象主义的笔法（B486）。",
+    "幻觉与现实（B486）。"
+  ],
+  "influence": [
+    {
+      "text": "《Stephen Crane — Encyclopaedia Britannica》（B486）：（1895）“a subtle impressionistic study of a young soldier trying to find reality amid the conflict of fierce warfare”（B486）。",
+      "source": "B486"
+    },
+    {
+      "text": "B486 载记：它是“第一部获得广泛欢迎的非浪漫的南北战争小说”，“扭转了当时战争小说的通行惯例”。",
+      "source": "B486"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内战的军旅语汇。"
+    ],
+    "editions": [
+      "通行中译《红色英勇勋章》。",
+      "英文原版 The Red Badge of Courage（1895）。"
+    ],
+    "order": "克莱恩的首选。"
+  },
+  "pending": [
+    "次要人物据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B486"
+  ],
+  "year_source": "B486",
+  "author_source": "B486",
+  "related_works": [
+    "haishangpianzhou",
+    "jietounvlangmaji"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "红色英勇勋章",
+    "steps": [
+      {
+        "title": "营地",
+        "text": "恐惧"
+      },
+      {
+        "title": "溃逃",
+        "text": "逃离"
+      },
+      {
+        "title": "负伤",
+        "text": "勋章"
+      },
+      {
+        "title": "归来",
+        "text": "勇气"
+      }
+    ]
+  }
+}

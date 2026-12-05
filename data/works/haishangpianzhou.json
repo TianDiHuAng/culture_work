@@ -1,0 +1,115 @@
+{
+  "id": "haishangpianzhou",
+  "title": "海上扁舟",
+  "original_title": "The Open Boat",
+  "region": "美国",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "短篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "crane",
+  "author_name": "斯蒂芬·克莱恩",
+  "year_display": "1898年（收入《海上扁舟及其他冒险故事》；取材于1897年的海难）",
+  "year_sort": 1898,
+  "background": [
+    "缘起（B486）：1897年他前往报道古巴起义，所乘“科莫多”号沉没，他与船长、厨师、加油工乘小艇脱险。",
+    "成果（B486）：“The result was one of the world’s great short stories, “The Open Boat.””",
+    "结集（B486）：《海上扁舟及其他冒险故事》（1898）。"
+  ],
+  "outline": [
+    "小艇：四个人与海（通说解读）。",
+    "加油工：力竭（通说解读）。",
+    "幸存：游过危险的浪上岸（B486）。",
+    "寓意：冷漠的自然与人的相濡以沫（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "记者",
+      "identity": "人物",
+      "note": "克莱恩自己的投影（通说解读）"
+    },
+    {
+      "name": "船长",
+      "identity": "人物",
+      "note": "受伤的指挥者（通说解读）"
+    },
+    {
+      "name": "加油工",
+      "identity": "人物",
+      "note": "划桨者（通说解读）"
+    },
+    {
+      "name": "厨师",
+      "identity": "人物",
+      "note": "同艇的幸存者（通说解读）"
+    }
+  ],
+  "themes": [
+    "人与自然（通说解读）。",
+    "反讽与怜悯（B486）。",
+    "幻觉与现实（B486）。"
+  ],
+  "influence": [
+    {
+      "text": "《Stephen Crane — Encyclopaedia Britannica》（B486）：（1897年海难）“The result was one of the world’s great short stories”（B486）。",
+      "source": "B486"
+    },
+    {
+      "text": "B486 载记：克莱恩的短篇“把多彩的背景、戏剧性的行动与敏锐的人物塑造锻造成对人性与命运的探索”。",
+      "source": "B486"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "海上术语。"
+    ],
+    "editions": [
+      "通行中译《海上扁舟》/《敞开的船》。",
+      "英文原版 The Open Boat and Other Tales of Adventure（1898）。"
+    ],
+    "order": "短篇中的首选。"
+  },
+  "pending": [
+    "通行译名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B486"
+  ],
+  "year_source": "B486",
+  "author_source": "B486",
+  "related_works": [
+    "hongseyingyongxunzhang",
+    "jietounvlangmaji"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "海上扁舟",
+    "center": {
+      "label": "海上扁舟"
+    },
+    "nodes": [
+      {
+        "label": "记者"
+      },
+      {
+        "label": "船长"
+      },
+      {
+        "label": "厨师"
+      },
+      {
+        "label": "加油工"
+      },
+      {
+        "label": "海"
+      },
+      {
+        "label": "岸"
+      }
+    ]
+  }
+}

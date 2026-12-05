@@ -1,0 +1,94 @@
+{
+  "id": "zhengtong",
+  "title": "正统",
+  "original_title": "Orthodoxy",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪头十年",
+  "genre": "宗教随笔（护教论）",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "chesterton",
+  "author_name": "G.K.切斯特顿",
+  "year_display": "1909年",
+  "year_sort": 1909,
+  "background": [
+    "出版（B485）：《正统》（1909）写于他1922年由圣公会皈依罗马天主教之前。",
+    "转向（B485）：皈依使他的论战文字更见锋芒——《天主教与皈依》（1926）、《G.K.周刊》文字、《承认与否认》（1934）。",
+    "思想（B485）：他与友人希莱尔·贝洛克同为“分配主义者”，主张分配土地。"
+  ],
+  "outline": [
+    "自传式的护教：为信仰辩护（通说解读）。",
+    "悖论的方法（B485）。",
+    "信仰与理性、冒险与秩序（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "作者",
+      "identity": "护教者",
+      "note": "以“机敏、悖论式的不敬”立论（B485）"
+    }
+  ],
+  "themes": [
+    "基督教信仰的辩护（通说解读）。",
+    "悖论与信仰（B485）。",
+    "通往皈依之路（B485）。"
+  ],
+  "influence": [
+    {
+      "text": "《G.K. Chesterton — Encyclopaedia Britannica》（B485）：（1909）B485 列为其基督教著述之一，早于1922年的皈依。",
+      "source": "B485"
+    },
+    {
+      "text": "B485 载记：切斯特顿认为胡话（nonsense）与信仰是“the two supreme symbolic assertions of truth”。",
+      "source": "B485"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "爱德华时代的论战语境。"
+    ],
+    "editions": [
+      "通行中译《正统》/《回到正统》。",
+      "英文原版 Orthodoxy（1909）。"
+    ],
+    "order": "先读，再读《永恒的人》。"
+  },
+  "pending": [
+    "通行译名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B485"
+  ],
+  "year_source": "B485",
+  "author_source": "B485",
+  "related_works": [
+    "bulangshenfundechunzhen",
+    "xingqisidenanren"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "正统",
+    "cards": [
+      {
+        "title": "1909",
+        "text": "皈依前"
+      },
+      {
+        "title": "悖论",
+        "text": "方法"
+      },
+      {
+        "title": "信经",
+        "text": "辩护"
+      },
+      {
+        "title": "1922",
+        "text": "皈依"
+      }
+    ]
+  }
+}

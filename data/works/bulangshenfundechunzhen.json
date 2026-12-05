@@ -1,0 +1,108 @@
+{
+  "id": "bulangshenfundechunzhen",
+  "title": "布朗神父的纯真",
+  "original_title": "The Innocence of Father Brown",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪头十年",
+  "genre": "短篇小说集（侦探）",
+  "genre_group": "故事集",
+  "language": "英语",
+  "author_id": "chesterton",
+  "author_name": "G.K.切斯特顿",
+  "year_display": "1911年",
+  "year_sort": 1911,
+  "background": [
+    "出版（B485）：《布朗神父的纯真》（1911）是“布朗神父”系列的第一部，其后为《布朗神父的智慧》（1914）《布朗神父的怀疑》（1926）《布朗神父的秘密》（1927）《布朗神父的丑闻》（1935）。",
+    "性质（B485）：“虚构与社会评判最成功的结合”见于“神父侦探布朗神父”系列。",
+    "作者（B485）：切斯特顿是“英国批评家，兼写诗、随笔、小说与短篇故事的作家”，也“以其奔放的个性与圆胖的身影为人所知”。"
+  ],
+  "outline": [
+    "《蓝十字》：神父侦探的登场（通说解读）。",
+    "《断剑》：以悖论破案（通说解读）。",
+    "方法：以对人性的理解破案（通说解读）。",
+    "各篇：罪与宽恕的悖论（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "布朗神父",
+      "identity": "神父侦探",
+      "note": "其貌不扬而洞察人心（通说解读）"
+    },
+    {
+      "name": "弗兰博",
+      "identity": "怪盗",
+      "note": "神父的对手（通说解读）"
+    },
+    {
+      "name": "瓦朗坦",
+      "identity": "巴黎警察局长",
+      "note": "《蓝十字》中的追捕者（通说，待核）"
+    }
+  ],
+  "themes": [
+    "神父侦探：理解与同情（B485）。",
+    "悖论与信仰（B485）。",
+    "社会评判（B485）。"
+  ],
+  "influence": [
+    {
+      "text": "《G.K. Chesterton — Encyclopaedia Britannica》（B485）：（1911）“the priest-sleuth Father Brown”系列的第一部（B485）。",
+      "source": "B485"
+    },
+    {
+      "text": "B485 载记：切斯特顿的随笔把“机敏、悖论式的不敬”发展到“真正严肃的极致”。",
+      "source": "B485"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "爱德华时代的伦敦背景与天主教语汇。"
+    ],
+    "editions": [
+      "通行中译《布朗神父探案》。",
+      "英文原版 The Innocence of Father Brown（1911）。"
+    ],
+    "order": "系列的第一部。"
+  },
+  "pending": [
+    "书名与各篇的通行译名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B485"
+  ],
+  "year_source": "B485",
+  "author_source": "B485",
+  "related_works": [
+    "xingqisidenanren",
+    "zhengtong"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "布朗神父的纯真",
+    "root": {
+      "label": "布朗神父"
+    },
+    "children": [
+      {
+        "label": "蓝十字",
+        "sub": "登场"
+      },
+      {
+        "label": "弗兰博",
+        "sub": "对手"
+      },
+      {
+        "label": "方法",
+        "sub": "人性"
+      },
+      {
+        "label": "信仰",
+        "sub": "悖论"
+      }
+    ]
+  }
+}
