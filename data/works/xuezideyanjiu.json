@@ -1,0 +1,108 @@
+{
+  "id": "xuezideyanjiu",
+  "title": "血字的研究",
+  "original_title": "A Study in Scarlet",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪80年代",
+  "genre": "长篇小说（侦探）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "conandoyle",
+  "author_name": "柯南·道尔",
+  "year_display": "1887年",
+  "year_sort": 1887,
+  "background": [
+    "问世（B468）：夏洛克·福尔摩斯“首次出现于《血字的研究》——一篇发表在1887年《比顿圣诞年刊》上的长篇故事”。",
+    "原型（B468）：柯南·道尔“为其教授约瑟夫·贝尔医生洞察最细微细节的本领所深深折服”；这位“诊断演绎的大师成了夏洛克·福尔摩斯的原型”。",
+    "结构（通说解读）：伦敦案发之前的犹他州回溯。"
+  ],
+  "outline": [
+    "相识：华生与福尔摩斯合租贝克街（通说解读）。",
+    "命案：空屋中的“血字”（通说解读）。",
+    "演绎：福尔摩斯的观察法（B468）。",
+    "回溯：摩门教与复仇（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "夏洛克·福尔摩斯",
+      "identity": "侦探",
+      "note": "咨询侦探（B468）"
+    },
+    {
+      "name": "约翰·H·华生",
+      "identity": "叙述者",
+      "note": "军医出身的室友（通说解读）"
+    },
+    {
+      "name": "杰斐逊·霍普",
+      "identity": "凶手",
+      "note": "复仇者（通说解读）"
+    }
+  ],
+  "themes": [
+    "演绎法的神话（B468）。",
+    "科学对直觉（通说解读）。",
+    "维多利亚伦敦的罪与罚（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Arthur Conan Doyle — Encyclopaedia Britannica》（B468）：福尔摩斯“first appeared in A Study in Scarlet”（1887）。",
+      "source": "B468"
+    },
+    {
+      "text": "B468 载记：柯南·道尔“以创造侦探夏洛克·福尔摩斯而最为知名——英国小说中最生动、最不朽的人物之一”。",
+      "source": "B468"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "双重叙事的结构。"
+    ],
+    "editions": [
+      "通行中译《血字的研究》。",
+      "英文原版 A Study in Scarlet（1887）。"
+    ],
+    "order": "福尔摩斯系列第一部。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B468"
+  ],
+  "year_source": "B468",
+  "author_source": "B468",
+  "related_works": [
+    "baiseliandui",
+    "basikeweierdeliequan"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "血字的研究",
+    "root": {
+      "label": "福尔摩斯"
+    },
+    "children": [
+      {
+        "label": "华生",
+        "sub": "合租贝克街"
+      },
+      {
+        "label": "命案",
+        "sub": "空屋血字"
+      },
+      {
+        "label": "演绎",
+        "sub": "观察法"
+      },
+      {
+        "label": "回溯",
+        "sub": "犹他州"
+      }
+    ]
+  }
+}

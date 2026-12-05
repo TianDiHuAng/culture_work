@@ -1,0 +1,94 @@
+{
+  "id": "shuqingshiji_kamengsi",
+  "title": "抒情诗集",
+  "original_title": "Rimas",
+  "region": "葡萄牙",
+  "era": "近代",
+  "era_detail": "16世纪90年代",
+  "genre": "抒情诗集",
+  "genre_group": "诗歌",
+  "language": "葡萄牙语",
+  "author_id": "camoes",
+  "author_name": "卡蒙斯",
+  "year_display": "1595年（身后出版）",
+  "year_sort": 1595,
+  "background": [
+    "刊行（B467）：抒情诗集《Rimas》1595年在作者身后出版，收十四行诗、六行诗、颂歌与牧歌等多种抒情诗体。",
+    "主题（B467）：常有“彼特拉克式的爱情主题”，置于风格主义的背景之中。",
+    "地位（通说解读）：与史诗并立的葡萄牙语抒情诗典范。"
+  ],
+  "outline": [
+    "十四行诗：爱情与变易（通说解读）。",
+    "颂歌与六行诗（B467）。",
+    "牧歌（B467）。",
+    "风格主义的张力（B467）。"
+  ],
+  "characters": [
+    {
+      "name": "抒情主人公",
+      "identity": "诗人",
+      "note": "以彼特拉克式语汇写爱（B467）"
+    }
+  ],
+  "themes": [
+    "彼特拉克式的爱情（B467）。",
+    "风格主义（B467）。",
+    "失落的帝国与个人（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Luís de Camões — Encyclopaedia Britannica》（B467）：1595年身后出版的抒情诗集，含十四行诗、六行诗、颂歌与牧歌。",
+      "source": "B467"
+    },
+    {
+      "text": "B467 载记：卡蒙斯跻身“16世纪欧洲最伟大的诗人之列”。",
+      "source": "B467"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "古典诗体的格律。"
+    ],
+    "editions": [
+      "中译《卡蒙斯诗选》（待核）。",
+      "葡萄牙文原版 Rimas（1595）。"
+    ],
+    "order": "选读十四行诗。"
+  },
+  "pending": [
+    "中译本书名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B467"
+  ],
+  "year_source": "B467",
+  "author_source": "B467",
+  "related_works": [
+    "luzitaniyarenzhige"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "Rimas",
+    "cards": [
+      {
+        "title": "十四行诗",
+        "text": "爱情"
+      },
+      {
+        "title": "六行诗",
+        "text": "多种诗体"
+      },
+      {
+        "title": "颂歌",
+        "text": "古典"
+      },
+      {
+        "title": "牧歌",
+        "text": "田园"
+      }
+    ]
+  }
+}

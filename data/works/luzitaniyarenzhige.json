@@ -1,0 +1,106 @@
+{
+  "id": "luzitaniyarenzhige",
+  "title": "卢济塔尼亚人之歌",
+  "original_title": "Os Lusíadas",
+  "region": "葡萄牙",
+  "era": "近代",
+  "era_detail": "16世纪70年代",
+  "genre": "史诗",
+  "genre_group": "诗歌",
+  "language": "葡萄牙语",
+  "author_id": "camoes",
+  "author_name": "卡蒙斯",
+  "year_display": "1572年",
+  "year_sort": 1572,
+  "background": [
+    "出版（B467）：《卢济塔尼亚人之歌》（Os Lusíadas）1572年问世。",
+    "题材（B467）：史诗“描写瓦斯科·达·伽马发现通往印度海路的航行”。",
+    "形式（B467）：全诗十歌，以八行体（ottava rima）写成，共1102节。"
+  ],
+  "outline": [
+    "提议：众神会议与葡萄牙的命运（通说解读）。",
+    "航行：达·伽马船队绕过好望角（B467）。",
+    "回溯：葡萄牙的历史与英雄（通说解读）。",
+    "抵达：印度与诗人的自述（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "瓦斯科·达·伽马",
+      "identity": "主人公",
+      "note": "印度航路的发现者（B467）"
+    },
+    {
+      "name": "卡蒙斯",
+      "identity": "诗人",
+      "note": "在诗中自述（通说解读）"
+    }
+  ],
+  "themes": [
+    "民族的史诗：葡萄牙（B467）。",
+    "航海与发现（B467）。",
+    "古典的模型：神话与历史（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Luís de Camões — Encyclopaedia Britannica》（B467）：1572年的民族史诗，“describes Vasco da Gama’s discovery of the sea route to India”，十歌八行体共1102节。",
+      "source": "B467"
+    },
+    {
+      "text": "B467 载记：卡蒙斯“对葡萄牙与巴西文学都有持久而无与伦比的影响”。",
+      "source": "B467"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "十歌的篇幅与古典典故。"
+    ],
+    "editions": [
+      "通行中译《卢济塔尼亚人之歌》。",
+      "葡萄牙文原版 Os Lusíadas（1572）。"
+    ],
+    "order": "选读第一、三歌。"
+  },
+  "pending": [
+    "中译本书名（《葡国魂》等）待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B467"
+  ],
+  "year_source": "B467",
+  "author_source": "B467",
+  "related_works": [
+    "shuqingshiji_kamengsi",
+    "fengkuangdeluolan",
+    "beijiefangdeyelusaleng"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "卢济塔尼亚人之歌",
+    "center": {
+      "label": "卢济塔尼亚人之歌"
+    },
+    "nodes": [
+      {
+        "label": "达·伽马"
+      },
+      {
+        "label": "好望角"
+      },
+      {
+        "label": "十歌"
+      },
+      {
+        "label": "八行体"
+      },
+      {
+        "label": "印度"
+      },
+      {
+        "label": "民族史诗"
+      }
+    ]
+  }
+}

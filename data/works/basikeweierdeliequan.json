@@ -1,0 +1,110 @@
+{
+  "id": "basikeweierdeliequan",
+  "title": "巴斯克维尔的猎犬",
+  "original_title": "The Hound of the Baskervilles",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪初",
+  "genre": "长篇小说（侦探）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "conandoyle",
+  "author_name": "柯南·道尔",
+  "year_display": "1901—1902年连载",
+  "year_sort": 1901,
+  "background": [
+    "刊行（B468）：《巴斯克维尔的猎犬》1901至1902年连载。",
+    "背景（通说解读）：德文郡沼地上的家族诅咒。",
+    "地位（通说解读）：福尔摩斯系列最著名的中长篇之一。"
+  ],
+  "outline": [
+    "传说：雨果·巴斯克维尔与猎犬（通说解读）。",
+    "沼地：查尔兹爵士之死（通说解读）。",
+    "潜伏：福尔摩斯藏身石屋（通说解读）。",
+    "猎犬：火光中的野兽（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "夏洛克·福尔摩斯",
+      "identity": "侦探",
+      "note": "暗中主持调查（通说解读）"
+    },
+    {
+      "name": "华生",
+      "identity": "叙述者",
+      "note": "前往沼地（通说解读）"
+    },
+    {
+      "name": "亨利爵士",
+      "identity": "委托人",
+      "note": "家族的继承人（通说解读）"
+    },
+    {
+      "name": "斯泰普顿",
+      "identity": "凶手",
+      "note": "沼地的邻居（通说解读）"
+    }
+  ],
+  "themes": [
+    "迷信与理性（通说解读）。",
+    "沼地的哥特气氛（通说解读）。",
+    "科学的破除（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Arthur Conan Doyle — Encyclopaedia Britannica》（B468）：（1901—1902年连载）见于 Britannica 所列作品。",
+      "source": "B468"
+    },
+    {
+      "text": "通说：本篇常被评为福尔摩斯系列最佳（待核）。",
+      "source": "B468"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "沼地气氛的铺陈。"
+    ],
+    "editions": [
+      "通行中译《巴斯克维尔的猎犬》。",
+      "英文原版 The Hound of the Baskervilles。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B468"
+  ],
+  "year_source": "B468",
+  "author_source": "B468",
+  "related_works": [
+    "baiseliandui",
+    "xuezideyanjiu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "巴斯克维尔的猎犬",
+    "steps": [
+      {
+        "title": "传说",
+        "text": "家族诅咒"
+      },
+      {
+        "title": "沼地",
+        "text": "爵士之死"
+      },
+      {
+        "title": "潜伏",
+        "text": "石屋"
+      },
+      {
+        "title": "猎犬",
+        "text": "火光中的野兽"
+      }
+    ]
+  }
+}

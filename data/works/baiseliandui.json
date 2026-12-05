@@ -1,0 +1,100 @@
+{
+  "id": "baiseliandui",
+  "title": "白色连队",
+  "original_title": "The White Company",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "历史小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "conandoyle",
+  "author_name": "柯南·道尔",
+  "year_display": "1891年",
+  "year_sort": 1891,
+  "background": [
+    "出版（B468）：《白色连队》（The White Company，1891）。",
+    "性质（B468）：“写14世纪骑士精神的故事”，续篇为《奈杰尔爵士》（Sir Nigel，1906）。",
+    "地位（通说解读）：柯南·道尔最自负的历史小说。"
+  ],
+  "outline": [
+    "招募：三位伙伴加入白色连队（通说解读）。",
+    "法国：百年战争的战场（通说解读）。",
+    "骑士：奈杰尔爵士与他的侍从（通说解读）。",
+    "归乡：英格兰（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "阿莱恩·埃德蒙森",
+      "identity": "主人公",
+      "note": "年轻的侍从（通说待核）"
+    },
+    {
+      "name": "奈杰尔·洛林爵士",
+      "identity": "骑士",
+      "note": "连队的灵魂（通说待核）"
+    }
+  ],
+  "themes": [
+    "14世纪的骑士精神（B468）。",
+    "历史冒险（通说解读）。",
+    "兄弟情谊（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Arthur Conan Doyle — Encyclopaedia Britannica》（B468）：（1891）“his tale of 14th-century chivalry”。",
+      "source": "B468"
+    },
+    {
+      "text": "B468 载记：续篇为《奈杰尔爵士》（1906）。",
+      "source": "B468"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "古旧的英语。"
+    ],
+    "editions": [
+      "中译《白色连队》（待核）。",
+      "英文原版 The White Company（1891）。"
+    ],
+    "order": "选读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B468"
+  ],
+  "year_source": "B468",
+  "author_source": "B468",
+  "related_works": [
+    "basikeweierdeliequan",
+    "xuezideyanjiu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "白色连队",
+    "cards": [
+      {
+        "title": "招募",
+        "text": "三位伙伴"
+      },
+      {
+        "title": "法国",
+        "text": "百年战争"
+      },
+      {
+        "title": "骑士",
+        "text": "奈杰尔爵士"
+      },
+      {
+        "title": "续篇",
+        "text": "1906"
+      }
+    ]
+  }
+}
