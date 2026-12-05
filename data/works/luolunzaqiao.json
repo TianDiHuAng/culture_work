@@ -1,0 +1,103 @@
+{
+  "id": "luolunzaqiao",
+  "title": "罗伦扎奇奥",
+  "original_title": "Lorenzaccio",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪30年代",
+  "genre": "历史悲剧",
+  "genre_group": "戏剧",
+  "language": "法语",
+  "author_id": "musset",
+  "author_name": "缪塞",
+  "year_display": "1834年",
+  "year_sort": 1834,
+  "background": [
+    "问世（B451）：《罗伦扎奇奥》（1834）刊于缪塞持续发表的历史悲剧之列。",
+    "背景（B451）：1830年《威尼斯之夜》演出失败后，缪塞拒绝让自己其他的剧作上演——本剧首先是“书案剧”（通说解读）。",
+    "题材（通说解读）：16世纪的佛罗伦萨，罗伦齐诺刺杀僭主亚历山德罗·德·美第奇。"
+  ],
+  "outline": [
+    "僭主：亚历山德罗治下的佛罗伦萨（通说解读）。",
+    "伪装：罗伦齐诺以放荡自污，接近僭主（通说解读）。",
+    "刺杀：罗伦齐诺手刃亚历山德罗（通说解读）。",
+    "余波：共和未立，刺杀者逃亡被杀（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "罗伦齐诺",
+      "identity": "主人公",
+      "note": "伪装放荡的刺杀者（通说解读）"
+    },
+    {
+      "name": "亚历山德罗·德·美第奇",
+      "identity": "佛罗伦萨公爵",
+      "note": "被刺的僭主（通说解读）"
+    }
+  ],
+  "themes": [
+    "行动与腐化：刺杀者自身的堕落（通说解读）。",
+    "共和的失败：单枪匹马的暗杀（通说解读）。",
+    "浪漫主义的历史悲剧（B451）。"
+  ],
+  "influence": [
+    {
+      "text": "《Alfred de Musset — Encyclopaedia Britannica》（B451）：缪塞持续发表的历史悲剧之一（1834）。",
+      "source": "B451"
+    },
+    {
+      "text": "B451 载记：缪塞是“法国浪漫主义戏剧家与诗人，以剧作最为知名”。",
+      "source": "B451"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "人物众多，佛罗伦萨政治背景。"
+    ],
+    "editions": [
+      "中译《罗伦扎奇奥》（待核）。",
+      "法文原版 Lorenzaccio（1834）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本书名（《罗朗萨丘》等）待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B451"
+  ],
+  "year_source": "B451",
+  "author_source": "B451",
+  "related_works": [
+    "shiyuezhiye",
+    "yigeshijiierdechanhui"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "佛罗伦萨的刺杀",
+    "root": {
+      "label": "罗伦扎奇奥"
+    },
+    "children": [
+      {
+        "label": "僭主",
+        "sub": "亚历山德罗"
+      },
+      {
+        "label": "伪装",
+        "sub": "以放荡自污"
+      },
+      {
+        "label": "刺杀",
+        "sub": "手刃僭主"
+      },
+      {
+        "label": "余波",
+        "sub": "共和未立"
+      }
+    ]
+  }
+}

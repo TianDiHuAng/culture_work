@@ -1,0 +1,101 @@
+{
+  "id": "yigeshijiierdechanhui",
+  "title": "一个世纪儿的忏悔",
+  "original_title": "La Confession d'un enfant du siècle",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪30年代",
+  "genre": "长篇小说（自传性）",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "musset",
+  "author_name": "缪塞",
+  "year_display": "1836年",
+  "year_sort": 1836,
+  "background": [
+    "出版（B451）：《一个世纪儿的忏悔》（1836）是缪塞的自传性小说。",
+    "来历（B451）：1833至1839年间时断时续的与乔治·桑的恋情“激发了他一些最出色的抒情诗”，也在这部《忏悔》中得到了记述。",
+    "书名（通说解读）：“世纪之子”——英雄时代之后迷惘的一代。"
+  ],
+  "outline": [
+    "幻灭：“世纪病”——大时代之后的空虚（通说解读）。",
+    "相爱：奥克塔夫与布里吉特（通说解读）。",
+    "猜疑：嫉妒与自我毁弃（通说解读）。",
+    "出走：忏悔之后的记录（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "奥克塔夫",
+      "identity": "主人公",
+      "note": "“世纪之子”的化身（通说解读）"
+    },
+    {
+      "name": "布里吉特·皮尔逊",
+      "identity": "恋人",
+      "note": "比他年长的女子（通说解读）"
+    }
+  ],
+  "themes": [
+    "世纪病：一代人的幻灭（通说解读）。",
+    "爱情与自毁：猜疑的循环（通说解读）。",
+    "忏悔的体裁：自传与虚构（B451）。"
+  ],
+  "influence": [
+    {
+      "text": "《Alfred de Musset — Encyclopaedia Britannica》（B451）：自传性小说（1836），其中记述了与乔治·桑的恋情。",
+      "source": "B451"
+    },
+    {
+      "text": "B451 载记：与乔治·桑的恋情“激发了他一些最出色的抒情诗”。",
+      "source": "B451"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "浪漫主义的抒情笔调。",
+      "自传人物的对照。"
+    ],
+    "editions": [
+      "通行中译《一个世纪儿的忏悔》（待核）。",
+      "法文原版 La Confession d'un enfant du siècle（1836）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B451"
+  ],
+  "year_source": "B451",
+  "author_source": "B451",
+  "related_works": [
+    "luolunzaqiao",
+    "shiyuezhiye"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "世纪之子的忏悔",
+    "steps": [
+      {
+        "title": "幻灭",
+        "text": "世纪病"
+      },
+      {
+        "title": "相爱",
+        "text": "奥克塔夫与布里吉特"
+      },
+      {
+        "title": "猜疑",
+        "text": "嫉妒与自弃"
+      },
+      {
+        "title": "出走",
+        "text": "忏悔的记录"
+      }
+    ]
+  }
+}

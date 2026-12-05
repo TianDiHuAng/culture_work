@@ -1,0 +1,100 @@
+{
+  "id": "shiyuezhiye",
+  "title": "十月之夜",
+  "original_title": "La Nuit d'octobre",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪30年代",
+  "genre": "抒情诗",
+  "genre_group": "诗歌",
+  "language": "法语",
+  "author_id": "musset",
+  "author_name": "缪塞",
+  "year_display": "1837年",
+  "year_sort": 1837,
+  "background": [
+    "问世（B451）：抒情诗《十月之夜》（1837）。",
+    "背景（B451）：与乔治·桑时断时续的恋情（1833—1839）“激发了他一些最出色的抒情诗”。",
+    "归属（通说解读）：《夜歌集》四首（五月、十二月、八月、十月之夜）的末篇。"
+  ],
+  "outline": [
+    "诗人的痛苦：向缪斯诉说失恋（通说解读）。",
+    "缪斯的回答：以慰藉回响（通说解读）。",
+    "回望：那不勒斯行程后的来信（通说待核）。",
+    "收束：痛苦化为诗（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "诗人",
+      "identity": "抒情主人公",
+      "note": "失恋的缪塞（通说解读）"
+    },
+    {
+      "name": "缪斯",
+      "identity": "对话者",
+      "note": "慰藉者的声音（通说解读）"
+    }
+  ],
+  "themes": [
+    "失恋的抒情：痛苦的诗化（B451）。",
+    "对话体：诗人与缪斯（通说解读）。",
+    "“复杂的情感”（B451）。"
+  ],
+  "influence": [
+    {
+      "text": "《Alfred de Musset — Encyclopaedia Britannica》（B451）：抒情诗（1837），以激情表达其“复杂的情感”。",
+      "source": "B451"
+    },
+    {
+      "text": "B451 载记：缪塞是“一位极其多才多艺的诗人”。",
+      "source": "B451"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "抒情诗的口语节奏。"
+    ],
+    "editions": [
+      "中译《十月之夜》（收入《缪塞诗选》，待核）。",
+      "法文原版 La Nuit d'octobre（1837）。"
+    ],
+    "order": "朗诵。"
+  },
+  "pending": [
+    "《夜歌集》四首的构成与系年待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B451"
+  ],
+  "year_source": "B451",
+  "author_source": "B451",
+  "related_works": [
+    "luolunzaqiao",
+    "yigeshijiierdechanhui"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "夜歌",
+    "cards": [
+      {
+        "title": "诗人",
+        "text": "失恋的诉说"
+      },
+      {
+        "title": "缪斯",
+        "text": "慰藉的回答"
+      },
+      {
+        "title": "十月",
+        "text": "1837年"
+      },
+      {
+        "title": "夜歌集",
+        "text": "四首之夜（通说）"
+      }
+    ]
+  }
+}
