@@ -1,0 +1,94 @@
+{
+  "id": "gushishi_lafengdan",
+  "title": "韵文故事",
+  "original_title": "Contes et nouvelles en vers（Tales and Novels in Verse）",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "17世纪后半叶",
+  "genre": "韵文故事集",
+  "genre_group": "诗歌",
+  "language": "法语",
+  "author_id": "lafontaine",
+  "author_name": "拉封丹",
+  "year_display": "1665—1685年（通说）",
+  "year_sort": 1665,
+  "background": [
+    "成书（B459）：《韵文故事》（Tales and Novels in Verse）见于 Britannica 所列代表作。",
+    "系年（通说）：1665至1685年间陆续刊行（待核）。",
+    "风格（B459）：其语言有“远为精致而抒情的变调——拉封丹自己的声音”。"
+  ],
+  "outline": [
+    "取材：谐趣的旧故事（通说解读）。",
+    "诗体：以韵文讲故事（通说解读）。",
+    "人物：教士、贵妇与市民（通说解读）。",
+    "收束：诙谐之后的道德（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "叙述者",
+      "identity": "讲故事的人",
+      "note": "以谐趣的口吻叙述（通说解读）"
+    }
+  ],
+  "themes": [
+    "谐趣与雅驯（通说解读）。",
+    "韵文的讲法（B459）。",
+    "从故事到寓言（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Jean de La Fontaine — Encyclopaedia Britannica》（B459）：见于 Britannica 所列代表作（Tales and Novels in Verse，B459）。",
+      "source": "B459"
+    },
+    {
+      "text": "B459 载记：其语言有“远为精致而抒情的变调——拉封丹自己的声音”。",
+      "source": "B459"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "17世纪的谐趣与俚俗。"
+    ],
+    "editions": [
+      "中译《拉封丹韵文故事》（选译，待核）。",
+      "法文原版 Contes et nouvelles en vers。"
+    ],
+    "order": "选读。"
+  },
+  "pending": [
+    "系年与中译本待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B459"
+  ],
+  "year_source": "B459",
+  "author_source": "B459",
+  "related_works": [
+    "yuyanshi_lafengdan"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "韵文故事",
+    "steps": [
+      {
+        "title": "取材",
+        "text": "谐趣的旧故事"
+      },
+      {
+        "title": "诗体",
+        "text": "韵文的讲法"
+      },
+      {
+        "title": "声音",
+        "text": "拉封丹自己"
+      },
+      {
+        "title": "影响",
+        "text": "法国的谐趣传统"
+      }
+    ]
+  }
+}

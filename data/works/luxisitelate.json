@@ -1,0 +1,102 @@
+{
+  "id": "luxisitelate",
+  "title": "吕西斯特拉忒",
+  "original_title": "Λυσιστράτη（Lysistrata）",
+  "region": "古希腊",
+  "era": "古代",
+  "era_detail": "公元前5世纪",
+  "genre": "喜剧",
+  "genre_group": "戏剧",
+  "language": "古希腊语",
+  "author_id": "aristophanes",
+  "author_name": "阿里斯托芬",
+  "year_display": "约公元前411年（通说）",
+  "year_sort": -411,
+  "background": [
+    "上演（通说待核）：《吕西斯特拉忒》约前411年上演——B458 仅列目。",
+    "剧情（通说解读）：雅典与斯巴达的妇女以“性罢工”迫使男人结束战争。",
+    "语境（B458）：伯罗奔尼撒战争（前431—前404）后期的和平呼声。"
+  ],
+  "outline": [
+    "结盟：希腊各城妇女起誓（通说解读）。",
+    "罢工：占领卫城（通说解读）。",
+    "对峙：男人的欲望与使节（通说解读）。",
+    "和解：和平的到来（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "吕西斯特拉忒",
+      "identity": "主人公",
+      "note": "发起罢工的雅典妇女（通说解读）"
+    },
+    {
+      "name": "卡洛尼丝",
+      "identity": "斯巴达妇女",
+      "note": "响应者（通说待核）"
+    }
+  ],
+  "themes": [
+    "反战的喜剧（B458 语境）。",
+    "性别与政治：妇女的罢工（通说解读）。",
+    "身体的和平（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Aristophanes — Encyclopaedia Britannica》（B458）：见于 Britannica 所列剧作目录（B458）。",
+      "source": "B458"
+    },
+    {
+      "text": "通说：本剧是后世改编最多的古希腊喜剧之一（待核）。",
+      "source": "B458"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "性隐喻的俚俗。"
+    ],
+    "editions": [
+      "罗念生译《吕西斯特拉忒》（待核）。",
+      "希腊原版 Λυσιστράτη。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "上演年份待核（B458 摘录未载）。",
+    "汉译本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B458"
+  ],
+  "year_source": "B458",
+  "author_source": "B458",
+  "related_works": [
+    "akanairen",
+    "niao_alisituofen",
+    "yun_alisituofen"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "吕西斯特拉忒",
+    "steps": [
+      {
+        "title": "结盟",
+        "text": "妇女起誓"
+      },
+      {
+        "title": "罢工",
+        "text": "占领卫城"
+      },
+      {
+        "title": "对峙",
+        "text": "欲望与使节"
+      },
+      {
+        "title": "和解",
+        "text": "和平"
+      }
+    ]
+  }
+}

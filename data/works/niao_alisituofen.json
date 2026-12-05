@@ -1,0 +1,112 @@
+{
+  "id": "niao_alisituofen",
+  "title": "鸟",
+  "original_title": "Ὄρνιθες（Ornithes / The Birds）",
+  "region": "古希腊",
+  "era": "古代",
+  "era_detail": "公元前5世纪",
+  "genre": "喜剧",
+  "genre_group": "戏剧",
+  "language": "古希腊语",
+  "author_id": "aristophanes",
+  "author_name": "阿里斯托芬",
+  "year_display": "约公元前414年（通说）",
+  "year_sort": -414,
+  "background": [
+    "上演（通说待核）：《鸟》约前414年上演——B458 仅列目，未载年份。",
+    "剧情（通说解读）：两个雅典人说服群鸟在天地之间建立“云中鹁鸪国”。",
+    "地位（通说）：旧喜剧中想象最为恢弘的一部。"
+  ],
+  "outline": [
+    "出走：两个雅典人寻鸟（通说解读）。",
+    "建国：云中鹁鸪国（通说解读）。",
+    "围城：诸神与人类的使节（通说解读）。",
+    "加冕：珀斯特泰洛斯称王（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "珀斯特泰洛斯",
+      "identity": "主人公",
+      "note": "建城的雅典人（通说解读）"
+    },
+    {
+      "name": "欧埃尔庇得斯",
+      "identity": "同伴",
+      "note": "另一个雅典人（通说解读）"
+    },
+    {
+      "name": "戴胜",
+      "identity": "鸟王",
+      "note": "人变的鸟（通说解读）"
+    }
+  ],
+  "themes": [
+    "乌托邦的喜剧（通说解读）。",
+    "人与神之间：鸟国的僭越（通说解读）。",
+    "想象力的飞扬（通说）。"
+  ],
+  "influence": [
+    {
+      "text": "《Aristophanes — Encyclopaedia Britannica》（B458）：见于 Britannica 所列剧作目录（B458）。",
+      "source": "B458"
+    },
+    {
+      "text": "通说：本剧是流传至今的唯一以纯粹幻想为题材的旧喜剧（待核）。",
+      "source": "B458"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "神话与谐拟的典故。"
+    ],
+    "editions": [
+      "罗念生译《鸟》（待核）。",
+      "希腊原版 Ὄρνιθες。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "上演年份待核（B458 摘录未载）。",
+    "汉译本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B458"
+  ],
+  "year_source": "B458",
+  "author_source": "B458",
+  "related_works": [
+    "akanairen",
+    "luxisitelate",
+    "yun_alisituofen"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "云中鹁鸪国",
+    "center": {
+      "label": "鸟"
+    },
+    "nodes": [
+      {
+        "label": "出走"
+      },
+      {
+        "label": "群鸟"
+      },
+      {
+        "label": "建国"
+      },
+      {
+        "label": "诸神"
+      },
+      {
+        "label": "使节"
+      },
+      {
+        "label": "加冕"
+      }
+    ]
+  }
+}

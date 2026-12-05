@@ -1,0 +1,109 @@
+{
+  "id": "yun_alisituofen",
+  "title": "云",
+  "original_title": "Νεφέλαι（Nephelai / The Clouds）",
+  "region": "古希腊",
+  "era": "古代",
+  "era_detail": "公元前5世纪",
+  "genre": "喜剧",
+  "genre_group": "戏剧",
+  "language": "古希腊语",
+  "author_id": "aristophanes",
+  "author_name": "阿里斯托芬",
+  "year_display": "约公元前423年",
+  "year_sort": -423,
+  "background": [
+    "上演（B458）：《云》前423年上演，矛头指向“被称为智术师的激进知识分子”。",
+    "苏格拉底（B458）：剧中的苏格拉底被“有意（且不公地）”赋予智术师的种种标准特征。",
+    "后世（通说解读）：此剧常被视为苏格拉底受审时舆论的背景之一（待核）。"
+  ],
+  "outline": [
+    "斯瑞普西阿得斯：想赖账的农人（通说解读）。",
+    "思想所：拜苏格拉底为师（通说解读）。",
+    "正理与歪理的竞技（通说解读）。",
+    "报复：火烧思想所（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "斯瑞普西阿得斯",
+      "identity": "主人公",
+      "note": "想靠诡辩赖账的农人（通说解读）"
+    },
+    {
+      "name": "苏格拉底",
+      "identity": "被讽刺的对象",
+      "note": "被塑造成智术师（B458）"
+    },
+    {
+      "name": "斐狄庇得斯",
+      "identity": "儿子",
+      "note": "被教坏的孩子（通说解读）"
+    }
+  ],
+  "themes": [
+    "教育的新与旧：正理对歪理（通说解读）。",
+    "对智术师的讽刺（B458）。",
+    "旧喜剧的人身攻击（B458）。"
+  ],
+  "influence": [
+    {
+      "text": "《Aristophanes — Encyclopaedia Britannica》（B458）：前423年上演，矛头指向智术师；苏格拉底被“有意（且不公地）”塑造成智术师。",
+      "source": "B458"
+    },
+    {
+      "text": "通说：柏拉图《申辩篇》中苏格拉底曾提及此剧加于他的污名（待核）。",
+      "source": "B458"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "智术师运动的背景。"
+    ],
+    "editions": [
+      "罗念生译《云》（待核）。",
+      "希腊原版 Νεφέλαι。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "汉译本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B458"
+  ],
+  "year_source": "B458",
+  "author_source": "B458",
+  "related_works": [
+    "akanairen",
+    "luxisitelate",
+    "niao_alisituofen"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "思想所",
+    "root": {
+      "label": "云"
+    },
+    "children": [
+      {
+        "label": "农人",
+        "sub": "赖账"
+      },
+      {
+        "label": "拜师",
+        "sub": "思想所"
+      },
+      {
+        "label": "歪理",
+        "sub": "正理之辩"
+      },
+      {
+        "label": "报复",
+        "sub": "火烧"
+      }
+    ]
+  }
+}

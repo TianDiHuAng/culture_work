@@ -1,0 +1,105 @@
+{
+  "id": "yuyanshi_lafengdan",
+  "title": "寓言诗",
+  "original_title": "Fables",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "17世纪后半叶",
+  "genre": "寓言诗集",
+  "genre_group": "诗歌",
+  "language": "法语",
+  "author_id": "lafontaine",
+  "author_name": "拉封丹",
+  "year_display": "1668—1694年",
+  "year_sort": 1668,
+  "background": [
+    "刊行（B459）：前六卷（“第一辑”）1668年出版，续以五卷（“第二辑”，1678—1679）与第十二卷（1694）。",
+    "题材（B459）：取材“主要来自伊索传统，第二辑则取自东亚”。",
+    "地位（B459）：寓言诗“跻身法国文学最伟大的杰作之列”。"
+  ],
+  "outline": [
+    "第一辑：以动物写人（1668，B459）。",
+    "第二辑：东方题材的引入（1678—1679，B459）。",
+    "第十二卷：晚年的收束（1694，B459）。",
+    "读法：每一则寓言都是一面人性的镜子（B459）。"
+  ],
+  "characters": [
+    {
+      "name": "狐狸",
+      "identity": "寓言人物",
+      "note": "机诈权变的化身（通说解读）"
+    },
+    {
+      "name": "乌鸦",
+      "identity": "寓言人物",
+      "note": "受骗的虚荣（通说解读）"
+    },
+    {
+      "name": "蝉与蚂蚁",
+      "identity": "寓言人物",
+      "note": "享乐与勤劳（通说解读）"
+    }
+  ],
+  "themes": [
+    "人性与兽性：“大同小异”（B459）。",
+    "人类类型的严肃写照（B459）。",
+    "对简单故事的无限丰富（B459）。"
+  ],
+  "influence": [
+    {
+      "text": "《Jean de La Fontaine — Encyclopaedia Britannica》（B459）：寓言诗“跻身法国文学最伟大的杰作之列”（B459）。",
+      "source": "B459"
+    },
+    {
+      "text": "B459 载记：刘易斯·卡罗尔、吉卜林与波特等作家都曾从《寓言诗》中汲取灵感。",
+      "source": "B459"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "17世纪法语的诗体。",
+      "典故与当时的时人影射。"
+    ],
+    "editions": [
+      "通行中译《拉封丹寓言诗》。",
+      "法文原版 Fables（1668—1694）。"
+    ],
+    "order": "选读名篇：《乌鸦与狐狸》《蝉与蚂蚁》《狼与羔羊》。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B459"
+  ],
+  "year_source": "B459",
+  "author_source": "B459",
+  "related_works": [
+    "gushishi_lafengdan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "寓言诗十二卷",
+    "cards": [
+      {
+        "title": "第一辑",
+        "text": "1668：前六卷"
+      },
+      {
+        "title": "第二辑",
+        "text": "1678—1679"
+      },
+      {
+        "title": "第十二卷",
+        "text": "1694"
+      },
+      {
+        "title": "取材",
+        "text": "伊索与东亚"
+      }
+    ]
+  }
+}
