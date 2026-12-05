@@ -1,0 +1,111 @@
+{
+  "id": "tuohuangzhe",
+  "title": "拓荒者",
+  "original_title": "The Pioneers",
+  "region": "美国",
+  "era": "近代",
+  "era_detail": "19世纪20年代",
+  "genre": "长篇小说（边疆冒险）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "cooper",
+  "author_name": "詹姆斯·芬尼莫尔·库柏",
+  "year_display": "1823年",
+  "year_sort": 1823,
+  "background": [
+    "地位（B478）：“《拓荒者》既是美国文学中第一幅、也是最精细的边疆生活图景；它也是第一部真正独创的美国小说”。",
+    "人物（B478）：主角纳蒂·班波（绰号“皮袜子”）无已知原型；坦普尔法官以作者之父威廉·库柏为原型。",
+    "冲突（B478）：“根本的冲突是两种美国伊甸园之间的冲突：皮袜子的‘上帝的荒野’与坦普尔法官的耕作园地”。"
+  ],
+  "outline": [
+    "坦普尔顿：法官与拓荒者的村镇（B478）。",
+    "皮袜子：年老的猎人，无力阻挡“进步的步伐”（B478）。",
+    "猎人与法律的摩擦（通说解读）。",
+    "猎人西去（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "纳蒂·班波",
+      "identity": "猎人",
+      "note": "绰号“皮袜子”，年迈而粗豪（B478）"
+    },
+    {
+      "name": "坦普尔法官",
+      "identity": "法官",
+      "note": "“进步”的代言人（B478）"
+    },
+    {
+      "name": "奥利弗·埃芬厄姆",
+      "identity": "青年",
+      "note": "隐名的求婚者（通说，待核）"
+    },
+    {
+      "name": "印第安人约翰",
+      "identity": "莫希干人",
+      "note": "皮袜子的老友（通说，待核）"
+    }
+  ],
+  "themes": [
+    "荒野与文明的冲突（B478）。",
+    "边疆生活的第一幅图景（B478）。",
+    "挽歌式的人物（B478）。"
+  ],
+  "influence": [
+    {
+      "text": "《James Fenimore Cooper — Encyclopaedia Britannica》（B478）：（1823）“the first truly original American novel”（B478）。",
+      "source": "B478"
+    },
+    {
+      "text": "B478 载记：“皮袜子”故事集是“库柏伟大而不完美的杰作”。",
+      "source": "B478"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "19世纪初的叙述风格。"
+    ],
+    "editions": [
+      "通行中译《拓荒者》。",
+      "英文原版 The Pioneers（1823）。"
+    ],
+    "order": "按出版顺序读。"
+  },
+  "pending": [
+    "次要人物据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B478"
+  ],
+  "year_source": "B478",
+  "author_source": "B478",
+  "related_works": [
+    "dacaoyuan",
+    "jiandie_kubai",
+    "zuihouyigemoxiganren"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "拓荒者",
+    "cards": [
+      {
+        "title": "坦普尔顿",
+        "text": "村镇"
+      },
+      {
+        "title": "皮袜子",
+        "text": "老猎人"
+      },
+      {
+        "title": "两种伊甸",
+        "text": "冲突"
+      },
+      {
+        "title": "西去",
+        "text": "结局"
+      }
+    ]
+  }
+}

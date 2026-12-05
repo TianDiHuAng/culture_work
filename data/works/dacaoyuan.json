@@ -1,0 +1,106 @@
+{
+  "id": "dacaoyuan",
+  "title": "大草原",
+  "original_title": "The Prairie",
+  "region": "美国",
+  "era": "近代",
+  "era_detail": "19世纪20年代",
+  "genre": "长篇小说（边疆冒险）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "cooper",
+  "author_name": "詹姆斯·芬尼莫尔·库柏",
+  "year_display": "1827年",
+  "year_sort": 1827,
+  "background": [
+    "出版（B478）：《大草原》（1827）中，“如今已十分苍老而富于哲思的皮袜子”迎着他久已追随的落日死去。",
+    "顺序（B478）：五部小说“并非按叙事顺序写成”。",
+    "后续（B478）：多年后作者又“使这一人物复活”，写出《探路者》（1840）与《杀鹿人》（1841）。"
+  ],
+  "outline": [
+    "背景：西部草原上的移民队伍（通说解读）。",
+    "老猎人：苍老而富于哲思（B478）。",
+    "草原上的冲突（通说解读）。",
+    "面向落日的死亡（B478）。"
+  ],
+  "characters": [
+    {
+      "name": "纳蒂·班波",
+      "identity": "老猎人",
+      "note": "苍老而哲思（B478）"
+    },
+    {
+      "name": "草原上的移民",
+      "identity": "拓荒者",
+      "note": "向西的队伍（通说解读）"
+    },
+    {
+      "name": "印第安人",
+      "identity": "原住民",
+      "note": "草原的主人（通说解读）"
+    }
+  ],
+  "themes": [
+    "挽歌：无妻无子、忠于失败事业的人物（B478）。",
+    "西进与荒野的消失（通说解读）。",
+    "理想化的荒野（B478）。"
+  ],
+  "influence": [
+    {
+      "text": "《James Fenimore Cooper — Encyclopaedia Britannica》（B478）：（1827）“now very old and philosophical, Leatherstocking dies, facing the westering sun he has so long followed”（B478）。",
+      "source": "B478"
+    },
+    {
+      "text": "通说：按叙事时间顺序，本书是“皮袜子”一生的终卷（待核）。",
+      "source": "B478"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "草原地名的译名。"
+    ],
+    "editions": [
+      "通行中译《大草原》。",
+      "英文原版 The Prairie（1827）。"
+    ],
+    "order": "按叙事顺序是终卷。"
+  },
+  "pending": [
+    "情节梗概据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B478"
+  ],
+  "year_source": "B478",
+  "author_source": "B478",
+  "related_works": [
+    "jiandie_kubai",
+    "tuohuangzhe",
+    "zuihouyigemoxiganren"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "大草原",
+    "steps": [
+      {
+        "title": "草原",
+        "text": "西进"
+      },
+      {
+        "title": "老猎人",
+        "text": "哲思"
+      },
+      {
+        "title": "冲突",
+        "text": "追猎"
+      },
+      {
+        "title": "落日",
+        "text": "死亡"
+      }
+    ]
+  }
+}

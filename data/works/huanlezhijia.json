@@ -1,0 +1,115 @@
+{
+  "id": "huanlezhijia",
+  "title": "欢乐之家",
+  "original_title": "The House of Mirth",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪头十年",
+  "genre": "长篇小说（风俗小说）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "wharton",
+  "author_name": "伊迪丝·华顿",
+  "year_display": "1905年",
+  "year_sort": 1905,
+  "background": [
+    "出版（B477）：《欢乐之家》（1905）“是一部风俗小说，剖析了她自幼生长于其中的等级社会及其对社会变迁的反应”。",
+    "反响（B477）：“该书为她赢得批评界的赞誉与广大的读者”。",
+    "背景（B477）：华顿“以描写她出生于其中的上流社会的故事与小说最为知名”。"
+  ],
+  "outline": [
+    "莉莉·巴特：以美貌与机智周旋于纽约上流社会（通说解读）。",
+    "下坠：赌债与流言（通说解读）。",
+    "塞尔顿：犹豫的爱情（通说解读）。",
+    "结局：贫困中的死亡（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "莉莉·巴特",
+      "identity": "女主人公",
+      "note": "美貌而贫穷的社交名媛（通说解读）"
+    },
+    {
+      "name": "劳伦斯·塞尔顿",
+      "identity": "求婚者",
+      "note": "年轻的律师（通说解读）"
+    },
+    {
+      "name": "伯莎·多塞特",
+      "identity": "上流社会妇女",
+      "note": "莉莉的敌人（通说解读）"
+    },
+    {
+      "name": "格斯·特雷纳",
+      "identity": "富商",
+      "note": "以投资之名控制莉莉（通说解读）"
+    }
+  ],
+  "themes": [
+    "上流社会的等级与排斥（B477）。",
+    "婚姻市场中的女性（通说解读）。",
+    "个人与社会变迁（B477）。"
+  ],
+  "influence": [
+    {
+      "text": "《Edith Wharton — Encyclopaedia Britannica》（B477）：（1905）“won her critical acclaim and a wide audience”（B477）。",
+      "source": "B477"
+    },
+    {
+      "text": "B477 载记：华顿“主要的文学典范是亨利·詹姆斯”，其作品显示詹姆斯“对艺术形式与伦理问题的关注”。",
+      "source": "B477"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "纽约社交界的礼俗语汇。"
+    ],
+    "editions": [
+      "通行中译《欢乐之家》。",
+      "英文原版 The House of Mirth（1905）。"
+    ],
+    "order": "华顿小说的入口。"
+  },
+  "pending": [
+    "人物与情节据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B477"
+  ],
+  "year_source": "B477",
+  "author_source": "B477",
+  "related_works": [
+    "chunzhenniandai",
+    "yitanfuluomei"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "欢乐之家",
+    "center": {
+      "label": "欢乐之家"
+    },
+    "nodes": [
+      {
+        "label": "莉莉·巴特"
+      },
+      {
+        "label": "塞尔顿"
+      },
+      {
+        "label": "社交界"
+      },
+      {
+        "label": "赌债"
+      },
+      {
+        "label": "流言"
+      },
+      {
+        "label": "安眠药"
+      }
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "id": "zuihouyigemoxiganren",
+  "title": "最后一个莫希干人",
+  "original_title": "The Last of the Mohicans",
+  "region": "美国",
+  "era": "近代",
+  "era_detail": "19世纪20年代",
+  "genre": "长篇小说（历史冒险）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "cooper",
+  "author_name": "詹姆斯·芬尼莫尔·库柏",
+  "year_display": "1826年",
+  "year_sort": 1826,
+  "background": [
+    "出版（B478）：《最后一个莫希干人》（1826）“把读者带回纳蒂盛年时期的法国—印第安人战争，此时他正处于力量的顶峰”。",
+    "背景（通说解读）：18世纪50年代的纽约殖民地，英法争夺。",
+    "系列（B478）：五部小说“并非按叙事顺序写成”。"
+  ],
+  "outline": [
+    "护送：芒罗姐妹的旅途（通说解读）。",
+    "背叛：向导马古亚（通说解读）。",
+    "鹰眼与莫希干父子（通说解读）。",
+    "结局：恩卡斯的死（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "纳蒂·班波",
+      "identity": "侦察员",
+      "note": "绰号“鹰眼”（B478）"
+    },
+    {
+      "name": "钦加哥",
+      "identity": "莫希干酋长",
+      "note": "最后的莫希干人之父（通说解读）"
+    },
+    {
+      "name": "恩卡斯",
+      "identity": "莫希干人",
+      "note": "酋长之子（通说解读）"
+    },
+    {
+      "name": "马古亚",
+      "identity": "休伦人",
+      "note": "背叛的向导（通说解读）"
+    },
+    {
+      "name": "科拉与艾丽斯",
+      "identity": "芒罗姐妹",
+      "note": "被护送的军官之女（通说解读）"
+    }
+  ],
+  "themes": [
+    "消失的荒野与原住民（B478）。",
+    "挽歌式的英雄（B478）。",
+    "风格的转向：更理想化的荒野（B478）。"
+  ],
+  "influence": [
+    {
+      "text": "《James Fenimore Cooper — Encyclopaedia Britannica》（B478）：（1826）“takes the reader back to the French and Indian wars of Natty’s middle age, when he is at the height of his powers”（B478）。",
+      "source": "B478"
+    },
+    {
+      "text": "B478 载记：库柏在这些续作中“利用了美洲印第安人与麦克弗森伪史诗《奥西安》中凄凉的凯尔特英雄之间的相似”。",
+      "source": "B478"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "森林战斗的场景描写。"
+    ],
+    "editions": [
+      "通行中译《最后一个莫希干人》。",
+      "英文原版 The Last of the Mohicans（1826）。"
+    ],
+    "order": "先于《大草原》。"
+  },
+  "pending": [
+    "次要人物据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B478"
+  ],
+  "year_source": "B478",
+  "author_source": "B478",
+  "related_works": [
+    "dacaoyuan",
+    "jiandie_kubai",
+    "tuohuangzhe"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "最后一个莫希干人",
+    "root": {
+      "label": "鹰眼"
+    },
+    "children": [
+      {
+        "label": "钦加哥",
+        "sub": "酋长"
+      },
+      {
+        "label": "恩卡斯",
+        "sub": "之子"
+      },
+      {
+        "label": "马古亚",
+        "sub": "背叛"
+      },
+      {
+        "label": "芒罗姐妹",
+        "sub": "护送"
+      }
+    ]
+  }
+}

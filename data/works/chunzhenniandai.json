@@ -1,0 +1,105 @@
+{
+  "id": "chunzhenniandai",
+  "title": "纯真年代",
+  "original_title": "The Age of Innocence",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪10年代",
+  "genre": "长篇小说（风俗小说）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "wharton",
+  "author_name": "伊迪丝·华顿",
+  "year_display": "1920年",
+  "year_sort": 1920,
+  "background": [
+    "出版（B477）：《纯真年代》（1920）“won a Pulitzer Prize.”（年份文中未载，据通说为1921年）。",
+    "画面（B477）：“The Age of Innocence presents a picture of upper-class New York society in the 1870s.”",
+    "人物（B477）：“Both lovers prove too obedient to conventional taboos to break with their upper-class social surroundings...”"
+  ],
+  "outline": [
+    "纽约：1870年代的上流社会（B477）。",
+    "纽兰与梅的订婚，伯爵夫人的到来（通说解读）。",
+    "纽兰与奥兰斯卡伯爵夫人（通说解读）。",
+    "结局：顺从传统禁俗的恋人（B477）。"
+  ],
+  "characters": [
+    {
+      "name": "纽兰·阿切尔",
+      "identity": "主人公",
+      "note": "纽约的年轻律师（通说解读）"
+    },
+    {
+      "name": "梅·韦兰",
+      "identity": "未婚妻",
+      "note": "纽约上流社会的完美代表（通说解读）"
+    },
+    {
+      "name": "埃伦·奥兰斯卡伯爵夫人",
+      "identity": "表姐",
+      "note": "从欧洲归来的叛逆者（通说解读）"
+    }
+  ],
+  "themes": [
+    "1870年代纽约上流社会（B477）。",
+    "传统禁俗与个人幸福（B477）。",
+    "对亨利·詹姆斯的师承（B477）。"
+  ],
+  "influence": [
+    {
+      "text": "《Edith Wharton — Encyclopaedia Britannica》（B477）：（1920）“won a Pulitzer Prize.”（B477）。",
+      "source": "B477"
+    },
+    {
+      "text": "B477 载记：华顿“主要的文学典范是亨利·詹姆斯”，其作品显示詹姆斯“对艺术形式与伦理问题的关注”。",
+      "source": "B477"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "旧纽约的礼俗与称谓。"
+    ],
+    "editions": [
+      "通行中译《纯真年代》。",
+      "英文原版 The Age of Innocence（1920）。"
+    ],
+    "order": "后于《欢乐之家》。"
+  },
+  "pending": [
+    "普利策奖年份（1921）待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B477"
+  ],
+  "year_source": "B477",
+  "author_source": "B477",
+  "related_works": [
+    "huanlezhijia",
+    "yitanfuluomei"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "纯真年代",
+    "cards": [
+      {
+        "title": "1870年代",
+        "text": "纽约上流社会"
+      },
+      {
+        "title": "订婚",
+        "text": "纽兰与梅"
+      },
+      {
+        "title": "伯爵夫人",
+        "text": "禁俗之恋"
+      },
+      {
+        "title": "顺从",
+        "text": "恋人"
+      }
+    ]
+  }
+}

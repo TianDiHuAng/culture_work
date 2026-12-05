@@ -1,0 +1,113 @@
+{
+  "id": "yitanfuluomei",
+  "title": "伊坦·弗洛美",
+  "original_title": "Ethan Frome",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪头十年",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "wharton",
+  "author_name": "伊迪丝·华顿",
+  "year_display": "1911年",
+  "year_sort": 1911,
+  "background": [
+    "地位（B477）：“Wharton’s best-known work is the long tale Ethan Frome (1911), which exploits the grimmer possibilities of the New England farm life...”。",
+    "背景（通说解读）：新英格兰的山区农场，冬天与雪。",
+    "结构（通说解读）：以一个外来叙述者串起的“框架故事”。"
+  ],
+  "outline": [
+    "框架：叙述者来到斯塔克菲尔德（通说解读）。",
+    "倒叙：伊坦、病妻与表妹（通说解读）。",
+    "滑雪：蓄意的相撞（通说解读）。",
+    "尾声：残破的三人（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "伊坦·弗洛美",
+      "identity": "主人公",
+      "note": "困于农场的男子（通说解读）"
+    },
+    {
+      "name": "泽娜",
+      "identity": "妻子",
+      "note": "多病的女人（通说解读）"
+    },
+    {
+      "name": "玛蒂",
+      "identity": "表妹",
+      "note": "年轻活泼（通说解读）"
+    },
+    {
+      "name": "叙述者",
+      "identity": "外来者",
+      "note": "拼凑故事的旁观者（通说解读）"
+    }
+  ],
+  "themes": [
+    "新英格兰农场生活的阴郁可能（B477）。",
+    "责任与欲望（通说解读）。",
+    "雪与隔绝（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Edith Wharton — Encyclopaedia Britannica》（B477）：（1911）“Wharton’s best-known work”（B477）。",
+      "source": "B477"
+    },
+    {
+      "text": "通说：本书因篇幅短、结构严整而常被视为华顿艺术上最完美的作品（待核）。",
+      "source": "B477"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "框架叙述的时间交错。"
+    ],
+    "editions": [
+      "通行中译《伊坦·弗洛美》/《伊桑·弗罗姆》。",
+      "英文原版 Ethan Frome（1911）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "通行译名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B477"
+  ],
+  "year_source": "B477",
+  "author_source": "B477",
+  "related_works": [
+    "chunzhenniandai",
+    "huanlezhijia"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "伊坦·弗洛美",
+    "root": {
+      "label": "雪"
+    },
+    "children": [
+      {
+        "label": "框架",
+        "sub": "叙述者"
+      },
+      {
+        "label": "倒叙",
+        "sub": "伊坦与玛蒂"
+      },
+      {
+        "label": "滑雪",
+        "sub": "相撞"
+      },
+      {
+        "label": "尾声",
+        "sub": "三人"
+      }
+    ]
+  }
+}

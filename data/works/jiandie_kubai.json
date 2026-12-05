@@ -1,0 +1,106 @@
+{
+  "id": "jiandie_kubai",
+  "title": "间谍（库柏）",
+  "original_title": "The Spy",
+  "region": "美国",
+  "era": "近代",
+  "era_detail": "19世纪10年代",
+  "genre": "长篇小说（历史冒险）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "cooper",
+  "author_name": "詹姆斯·芬尼莫尔·库柏",
+  "year_display": "1821年",
+  "year_sort": 1821,
+  "background": [
+    "出版（B478）：第二部小说《间谍》（1821）“以另一部英国范本——瓦尔特·司各特的‘威弗利’小说为蓝本”。",
+    "突破（B478）：库柏“开垦新地，采用了美国独立战争的背景”。",
+    "反响（B478）：“The Spy soon brought him international fame and a certain amount of wealth.”"
+  ],
+  "outline": [
+    "背景：独立战争期间的纽约州（B478）。",
+    "哈维·伯奇：行踪诡秘的小贩（通说解读）。",
+    "冲突的忠诚与利益（B478）。",
+    "间谍身份的揭晓（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "哈维·伯奇",
+      "identity": "间谍",
+      "note": "身份成谜的小贩（通说解读）"
+    },
+    {
+      "name": "沃顿一家",
+      "identity": "保皇派家庭",
+      "note": "家中收容英军军官（通说解读）"
+    },
+    {
+      "name": "华盛顿",
+      "identity": "统帅",
+      "note": "以“哈珀先生”之名出现（通说，待核）"
+    }
+  ],
+  "themes": [
+    "冲突的忠诚（B478）。",
+    "美国独立战争的历史（B478）。",
+    "司各特式的冒险（B478）。"
+  ],
+  "influence": [
+    {
+      "text": "《James Fenimore Cooper — Encyclopaedia Britannica》（B478）：（1821）“soon brought him international fame and a certain amount of wealth”（B478）。",
+      "source": "B478"
+    },
+    {
+      "text": "B478 载记：与司各特写苏格兰的小说一样，《间谍》是“一部冲突的忠诚与利益的戏剧”。",
+      "source": "B478"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "19世纪初的叙述风格。"
+    ],
+    "editions": [
+      "通行中译《间谍》。",
+      "英文原版 The Spy（1821）。"
+    ],
+    "order": "库柏小说的入口。"
+  },
+  "pending": [
+    "与库内另一部《间谍》同名，已加作者后缀；人物据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B478"
+  ],
+  "year_source": "B478",
+  "author_source": "B478",
+  "related_works": [
+    "dacaoyuan",
+    "tuohuangzhe",
+    "zuihouyigemoxiganren"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "间谍",
+    "steps": [
+      {
+        "title": "独立战争",
+        "text": "纽约州"
+      },
+      {
+        "title": "小贩",
+        "text": "伯奇"
+      },
+      {
+        "title": "冲突",
+        "text": "忠诚"
+      },
+      {
+        "title": "揭晓",
+        "text": "身份"
+      }
+    ]
+  }
+}
