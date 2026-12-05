@@ -1,0 +1,101 @@
+{
+  "id": "nuzijiaoyu",
+  "title": "论妇女教育",
+  "original_title": "De l'éducation des femmes",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "18世纪80年代",
+  "genre": "小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "lakeluo",
+  "author_name": "拉克洛",
+  "year_display": "1785年",
+  "year_sort": 1785,
+  "background": [
+    "定位（B509）：“Laclos' second novel, De l'éducation des femmes (1785; \"On the Education of Women\"), is of little importance except for the light it throws on the psychology of the earlier novel.”"
+  ],
+  "outline": [
+    "1785 年出版，Britannica 称之为拉克洛的第二部小说（B509）。",
+    "Britannica 的评价：意义不大，唯一的作用是有助于理解前一部小说的心理（B509）。",
+    "具体内容与成书情况 B509 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "妇女",
+      "identity": "论述对象",
+      "note": "教育的对象（据书名与英译题，B509）"
+    },
+    {
+      "name": "拉克洛",
+      "identity": "作者",
+      "note": "《危险关系》的作者（B509）"
+    }
+  ],
+  "themes": [
+    "妇女的教育（据书名与英译题，B509）。",
+    "与《危险关系》的心理相印证（B509）。"
+  ],
+  "influence": [
+    {
+      "text": "《Pierre Choderlos de Laclos — Encyclopaedia Britannica》（B509）：\"Laclos' second novel, De l'éducation des femmes (1785; \"On the Education of Women\"), is of little importance except for the light it throws on the psychology of the earlier novel.\"",
+      "source": "B509"
+    },
+    {
+      "text": "B509：此书“is of little importance except for the light it throws on the psychology of the earlier novel”。",
+      "source": "B509"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "18 世纪关于教育的论辩背景。"
+    ],
+    "editions": [
+      "通行中译本书名待核。",
+      "法文原版 De l'éducation des femmes（1785）。"
+    ],
+    "order": "读罢《危险关系》之后的延伸之选（通说建议）。"
+  },
+  "pending": [
+    "书名中译与内容待核（B509 未载内容）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B509"
+  ],
+  "year_source": "B509",
+  "author_source": "B509",
+  "related_works": [
+    "weixianguanxi",
+    "zhifalanxiyuanhan",
+    "weixianguanxi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "论妇女教育",
+    "cards": [
+      {
+        "title": "1785",
+        "text": "出版"
+      },
+      {
+        "title": "第二部小说",
+        "text": "B509"
+      },
+      {
+        "title": "妇女的教育",
+        "text": "主题"
+      },
+      {
+        "title": "意义不大",
+        "text": "B509 的评价"
+      },
+      {
+        "title": "照亮前作",
+        "text": "心理"
+      }
+    ]
+  }
+}

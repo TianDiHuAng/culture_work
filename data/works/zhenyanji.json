@@ -1,0 +1,119 @@
+{
+  "id": "zhenyanji",
+  "title": "箴言集",
+  "original_title": "Maximes",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "17世纪后期",
+  "genre": "格言集",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "laroshifuke",
+  "author_name": "拉罗什富科",
+  "year_display": "1665年初版（生前共五版，至1678年）",
+  "year_sort": 1665,
+  "background": [
+    "初版（B508）：\"The first edition of the Maximes, published in 1665, was called Réflexions; ou, sentences et maximes morales and did not contain epigrams exclusively; the most eloquent single item, which appeared only in the first edition and was thereafter removed by the author, is a three-page poetic description of self-interest, a quality he found in all forms of life and in all actions.\"",
+    "成书（B508）：\"The circle was enlivened by a new game that consisted of discussing epigrams on manners and behaviour, expressed in the briefest, most pungent manner possible.\"",
+    "刊行（B508）：\"When the clandestine publication of one of them in Holland forced him to publish under his own name, it was clear that he had satisfied public taste: five editions of the Maximes, each of them revised and enlarged, were to appear within his lifetime.\"",
+    "名句（B508）：“Les vertus se perdent dans l'intérêt comme les fleuves se perdent dans la mer.”（Virtues are lost in self-interest as rivers are lost in the sea.）",
+    "名句（B508）：“La nature fait le mérite et la fortune le met en oeuvre”（Nature gives us our good qualities and chance sets them to work.）",
+    "名句（B508）：“Il y a des héros en mal comme en bien”（Evil as well as good has its heroes.）"
+  ],
+  "outline": [
+    "1665 年初版；荷兰的一版盗印迫使他以真名出版；生前共出五版，每版都经修订扩充（1665—1678，B508）。",
+    "写法：以最简洁、最辛辣的方式讨论关于举止与行为的警句（B508）。",
+    "手稿显示有的箴言是由一串相连的句子一步步删削而成（B508）。",
+    "初版中最雄辩的一篇——三页篇幅对自利的诗意描述——此后被作者删去（B508）。",
+    "通行的分条数目与次序 B508 未载（仅举第 185 条为例），待核。"
+  ],
+  "characters": [
+    {
+      "name": "自利（amour-propre）",
+      "identity": "全书的主角",
+      "note": "作者在一切生活形式与一切行为中都能找到的品质（B508）"
+    },
+    {
+      "name": "读者",
+      "identity": "被警句击中的人",
+      "note": "夸张使人惊觉真理的新的一面（B508）"
+    }
+  ],
+  "themes": [
+    "美德消逝于利益之中，如河流入海（B508 所引箴言）。",
+    "揭露对道德的常规敬意之下隐藏的自利（B508）。",
+    "对自我保存的躁动而不可遏制的渴望（B508：\"a restless and unquenchable thirst for self-preservation\"）。",
+    "投石党乱的经历：历史时刻显露出人的动机最坏的一面（B508）。"
+  ],
+  "influence": [
+    {
+      "text": "《François VI, duc de La Rochefoucauld — Encyclopaedia Britannica》（B508）：\"La Rochefoucauld authorized five editions of the Maximes from 1665 to 1678.\"；五版均经修订扩充；\"of these only the Maximes stand out as a work of genius\"",
+      "source": "B508"
+    },
+    {
+      "text": "B508：其见解“accounted for his fame and influence on his disciples: in England Lord Chesterfield, the orator and man of letters, and the novelist and poet Thomas Hardy; in Germany the philosophers Friedrich Nietzsche and Georg Christoph Lichtenberg; in France the writers and critics Stendhal, Charles Augustin Sainte-Beuve, and André Gide.”",
+      "source": "B508"
+    },
+    {
+      "text": "B508：“Like his younger contemporary, Jean de La Bruyère, La Rochefoucauld was a man of one book.”",
+      "source": "B508"
+    },
+    {
+      "text": "B508：他“made the maxime into a jewel”；“It is not always the truth of the maxim that is so striking but its exaggeration, which can surprise one into a new aspect of the truth.”",
+      "source": "B508"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "17世纪法国宫廷的礼法；今人已难辨认的时事影射（B508）。"
+    ],
+    "editions": [
+      "通行中译《箴言集》（另有《道德箴言录》等译名，待核）。",
+      "法文原版 Maximes（1665 年初版；生前五版）。"
+    ],
+    "order": "拉罗什富科的首选——“a man of one book”（B508）。"
+  },
+  "pending": [
+    "通行中译本书名与分条编号待核（B508 未载条数）。",
+    "书中名句的中译为自译，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B508"
+  ],
+  "year_source": "B508",
+  "author_source": "B508",
+  "related_works": [
+    "luoshifukehuiyilu",
+    "kleifuwangfei"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "箴言集",
+    "center": {
+      "label": "自爱"
+    },
+    "nodes": [
+      {
+        "label": "美德与利益"
+      },
+      {
+        "label": "罪行与英雄"
+      },
+      {
+        "label": "自然与命运"
+      },
+      {
+        "label": "忠告与智慧"
+      },
+      {
+        "label": "勇气与怯懦"
+      },
+      {
+        "label": "自我保存"
+      }
+    ]
+  }
+}

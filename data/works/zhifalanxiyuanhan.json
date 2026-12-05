@@ -1,0 +1,101 @@
+{
+  "id": "zhifalanxiyuanhan",
+  "title": "致法兰西学院函：论沃邦元帅的颂词",
+  "original_title": "Lettre à MM. de l'Académie Française sur l'éloge de M. le Maréchal de Vauban",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "18世纪80年代",
+  "genre": "书信",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "lakeluo",
+  "author_name": "拉克洛",
+  "year_display": "1786年",
+  "year_sort": 1786,
+  "background": [
+    "内容与后果（B509）：“His Lettre à MM. de l'Académie Française sur l'éloge de M. le Maréchal de Vauban (1786) mocked the French army and its hopelessly outdated methods of defense and, as a result, lost him his army commission.”"
+  ],
+  "outline": [
+    "1786 年发表（B509）。",
+    "讽刺法国军队及其无可救药地过时的防御方法（B509）。",
+    "结果：他因此失去了军职（B509）。"
+  ],
+  "characters": [
+    {
+      "name": "拉克洛",
+      "identity": "作者",
+      "note": "当时是军人（B509）"
+    },
+    {
+      "name": "沃邦元帅",
+      "identity": "颂词所论的对象",
+      "note": "据书名（B509）；生平待核"
+    }
+  ],
+  "themes": [
+    "军事制度的落后（B509）。",
+    "批评的代价：军职（B509）。"
+  ],
+  "influence": [
+    {
+      "text": "《Pierre Choderlos de Laclos — Encyclopaedia Britannica》（B509）：mocked the French army and its hopelessly outdated methods of defense and, as a result, lost him his army commission（1786）",
+      "source": "B509"
+    },
+    {
+      "text": "B509：此书与《危险关系》同列于 Britannica 的 Notable Works。",
+      "source": "B509"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "18 世纪法国的军事与学院制度背景。"
+    ],
+    "editions": [
+      "通行中译本书名待核。",
+      "法文原版（1786）。"
+    ],
+    "order": "对拉克洛生平感兴趣的读者的延伸之选（通说建议）。"
+  },
+  "pending": [
+    "中译书名与信的全文内容待核（B509 未载）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B509"
+  ],
+  "year_source": "B509",
+  "author_source": "B509",
+  "related_works": [
+    "nuzijiaoyu",
+    "weixianguanxi",
+    "weixianguanxi"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "致法兰西学院函",
+    "steps": [
+      {
+        "title": "1786",
+        "text": "发表"
+      },
+      {
+        "title": "沃邦元帅的颂词",
+        "text": "缘起"
+      },
+      {
+        "title": "法国军队",
+        "text": "讽刺对象"
+      },
+      {
+        "title": "过时的防御方法",
+        "text": "批评"
+      },
+      {
+        "title": "失去军职",
+        "text": "后果"
+      }
+    ]
+  }
+}

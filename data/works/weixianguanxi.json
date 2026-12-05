@@ -1,0 +1,111 @@
+{
+  "id": "weixianguanxi",
+  "title": "危险关系",
+  "original_title": "Les Liaisons dangereuses",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "18世纪后期",
+  "genre": "书信体小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "lakeluo",
+  "author_name": "拉克洛",
+  "year_display": "1782年",
+  "year_sort": 1782,
+  "background": [
+    "地位（B509）：\"…author of the classic Les Liaisons dangereuses, one of the earliest examples of the psychological novel.\"；\"His first novel, Les Liaisons dangereuses (1782), caused an immediate sensation.\"",
+    "情节（B509）：“Written in epistolary form, the story deals with the seducer Valmont and his accomplice, Mme de Merteuil, who take unscrupulous delight in their victims' misery.”"
+  ],
+  "outline": [
+    "他的第一部小说，1782 年出版，立即引起轰动（B509）。",
+    "书信体：故事围绕诱惑者瓦尔蒙及其同谋梅尔特伊夫人展开，他们以受害者的不幸为乐（B509）。",
+    "被 Britannica 称为心理小说最早的例子之一（B509）。",
+    "书信的往来次序、具体情节与人物全名据通说，B509 未载。"
+  ],
+  "characters": [
+    {
+      "name": "瓦尔蒙",
+      "identity": "诱惑者",
+      "note": "the seducer Valmont（B509）；据通说为子爵——待核"
+    },
+    {
+      "name": "梅尔特伊夫人",
+      "identity": "他的同谋",
+      "note": "his accomplice, Mme de Merteuil（B509）"
+    },
+    {
+      "name": "受害者们",
+      "identity": "他们取乐的对象",
+      "note": "their victims（B509）"
+    }
+  ],
+  "themes": [
+    "诱惑与操纵（B509）。",
+    "心理小说的先声：对人物心理的剖析（B509）。"
+  ],
+  "influence": [
+    {
+      "text": "《Pierre Choderlos de Laclos — Encyclopaedia Britannica》（B509）：\"author of the classic Les Liaisons dangereuses, one of the earliest examples of the psychological novel\"；\"His first novel, Les Liaisons dangereuses (1782), caused an immediate sensation.\"",
+      "source": "B509"
+    },
+    {
+      "text": "B509：“Written in epistolary form, the story deals with the seducer Valmont and his accomplice, Mme de Merteuil, who take unscrupulous delight in their victims' misery.”",
+      "source": "B509"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "书信体叙事与众多写信人。"
+    ],
+    "editions": [
+      "通行中译《危险关系》（另有《危险的关系》等译名，待核）。",
+      "法文原版 Les Liaisons dangereuses（1782）。"
+    ],
+    "order": "拉克洛的首选。"
+  },
+  "pending": [
+    "人物全名、情节与中译本书名待核（B509 未载）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B509"
+  ],
+  "year_source": "B509",
+  "author_source": "B509",
+  "related_works": [
+    "nuzijiaoyu",
+    "zhifalanxiyuanhan",
+    "nuzijiaoyu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "危险关系",
+    "root": {
+      "label": "瓦尔蒙与梅尔特伊夫人"
+    },
+    "children": [
+      {
+        "label": "书信体",
+        "sub": "形式"
+      },
+      {
+        "label": "诱惑者",
+        "sub": "瓦尔蒙"
+      },
+      {
+        "label": "同谋",
+        "sub": "梅尔特伊夫人"
+      },
+      {
+        "label": "受害者",
+        "sub": "以不幸为乐"
+      },
+      {
+        "label": "1782",
+        "sub": "立即轰动"
+      }
+    ]
+  }
+}

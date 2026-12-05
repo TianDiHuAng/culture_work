@@ -1,0 +1,101 @@
+{
+  "id": "luoshifukehuiyilu",
+  "title": "拉罗什富科回忆录",
+  "original_title": "Mémoires",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "17世纪中叶",
+  "genre": "回忆录",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "laroshifuke",
+  "author_name": "拉罗什富科",
+  "year_display": "1662年（初版；通说待核，B508 未载出版年份）",
+  "year_sort": 1662,
+  "background": [
+    "内容（B508）：\"His own account of the weary alternation of plots and campaigns of the mutinous nobles throughout the revolts (1648–53) may be read in his Mémoires.\"",
+    "地位（B508）：\"La Rochefoucauld actually published only two works, the Mémoires and the Maximes.\""
+  ],
+  "outline": [
+    "作者亲历投石党乱（1648—1653 年）的自述（B508）。",
+    "记叛乱贵族之间阴谋与战役令人厌倦的交替（B508）。",
+    "篇幅、版本与出版经过 B508 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "拉罗什富科",
+      "identity": "叙述者",
+      "note": "投石党乱中最活跃的叛逆者之一（B508）"
+    },
+    {
+      "name": "孔代家族",
+      "identity": "他效忠的对象",
+      "note": "孔代亲王是投石党的领袖（B508）"
+    }
+  ],
+  "themes": [
+    "贵族对王室的不信任与恐惧（B508，就投石党的成因而言）。",
+    "个人野心取代改革的初衷（B508）。"
+  ],
+  "influence": [
+    {
+      "text": "《François VI, duc de La Rochefoucauld — Encyclopaedia Britannica》（B508）：\"His own account of the weary alternation of plots and campaigns of the mutinous nobles throughout the revolts (1648–53) may be read in his Mémoires.\"",
+      "source": "B508"
+    },
+    {
+      "text": "B508：“La Rochefoucauld actually published only two works, the Mémoires and the Maximes.”",
+      "source": "B508"
+    },
+    {
+      "text": "B508：“His loyalty to the house of Condé did not increase his popularity with the crown and prevented him from pursuing any single policy for reform of royal or ministerial government.”",
+      "source": "B508"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "投石党乱的人物与派系。"
+    ],
+    "editions": [
+      "通行中译《拉罗什富科回忆录》。",
+      "法文原版 Mémoires（初版年份待核）。"
+    ],
+    "order": "读《箴言集》之前或之后的背景之选（通说建议）。"
+  },
+  "pending": [
+    "初版年份（1662）据通说，B508 未载，待核。",
+    "通行中译本书名与全名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B508"
+  ],
+  "year_source": "B508",
+  "author_source": "B508",
+  "related_works": [
+    "zhenyanji"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "拉罗什富科回忆录",
+    "steps": [
+      {
+        "title": "1648—1653",
+        "text": "投石党乱"
+      },
+      {
+        "title": "阴谋与战役",
+        "text": "令人厌倦的交替"
+      },
+      {
+        "title": "叛乱的贵族",
+        "text": "孔代一方"
+      },
+      {
+        "title": "亲历者自述",
+        "text": "B508"
+      }
+    ]
+  }
+}
