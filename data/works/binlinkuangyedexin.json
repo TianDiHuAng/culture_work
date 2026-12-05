@@ -1,0 +1,102 @@
+{
+  "id": "binlinkuangyedexin",
+  "title": "濒临狂野的心",
+  "original_title": "Perto do coração selvagem",
+  "region": "巴西",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "葡萄牙语",
+  "author_id": "lisipeikeduo",
+  "author_name": "克拉丽丝·李斯佩克朵",
+  "year_display": "1944年",
+  "year_sort": 1944,
+  "background": [
+    "地位（B519）：\"Her first novel, Perto do coração selvagem (1944; Near to the Wild Heart), published when she was 24 years old, won critical acclaim for its sensitive interpretation of adolescence.\"",
+    "译本（B519）：\"In 2011 the publishing company New Directions issued a new translation of A hora da estrela and in 2012 issued new translations of Perto do coração selvagem, Água viva, and A paixão segundo G.H.\""
+  ],
+  "outline": [
+    "她的第一部小说，1944 年出版，时年 24 岁（B519）。",
+    "以对青春期的细腻诠释赢得批评界的赞誉（B519）。",
+    "2012 年出了新的英译本（B519）。",
+    "人物姓名与情节据通说，待核（B519 未载）。"
+  ],
+  "characters": [
+    {
+      "name": "青春期的主人公",
+      "identity": "主人公",
+      "note": "作品以对青春期的细腻诠释著称（B519）；姓名与性别据通说待核"
+    }
+  ],
+  "themes": [
+    "青春期（B519）。",
+    "对生命意义的追寻与自我意识（B519，就其后期作品而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Clarice Lispector — Encyclopaedia Britannica》（B519）：\"won critical acclaim for its sensitive interpretation of adolescence\"",
+      "source": "B519"
+    },
+    {
+      "text": "B519：“In 2012 issued new translations of Perto do coração selvagem, Água viva, and A paixão segundo G.H.”",
+      "source": "B519"
+    },
+    {
+      "text": "B519：“Lispector achieved international fame with works that depict a highly personal, almost existentialist view of the human dilemma”。",
+      "source": "B519"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "省略的句法与内省的叙述。"
+    ],
+    "editions": [
+      "通行中译《濒临狂野的心》（另有《靠近野性的心》等译名，待核）。",
+      "葡萄牙文原版 Perto do coração selvagem（1944）；英译 Near to the Wild Heart。"
+    ],
+    "order": "李斯佩克朵的入门之选。"
+  },
+  "pending": [
+    "中译本书名、人物与情节待核（B519 未载）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B519"
+  ],
+  "year_source": "B519",
+  "author_source": "B519",
+  "related_works": [
+    "gh_deshounan",
+    "huoshui",
+    "jiatingniudai"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "濒临狂野的心",
+    "cards": [
+      {
+        "title": "1944",
+        "text": "出版"
+      },
+      {
+        "title": "24岁",
+        "text": "出版时的年龄"
+      },
+      {
+        "title": "第一部小说",
+        "text": "B519"
+      },
+      {
+        "title": "青春期",
+        "text": "细腻的诠释"
+      },
+      {
+        "title": "批评界的赞誉",
+        "text": "B519"
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "xingchenshike",
+  "title": "星辰时刻",
+  "original_title": "A hora da estrela",
+  "region": "巴西",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "葡萄牙语",
+  "author_id": "lisipeikeduo",
+  "author_name": "克拉丽丝·李斯佩克朵",
+  "year_display": "1977年",
+  "year_sort": 1977,
+  "background": [
+    "定位（B519）：\"In her later works, such as A maçã no escuro (1961; The Apple in the Dark), A paixão segundo G.H. (1964; The Passion According to G.H.), Água viva (1973; The Stream of Life ), A hora da estrela (1977; The Hour of the Star), and Um sopro de vida: pulsações (1978; A Breath of Life), her characters, alienated and searching for meaning in life, gradually gain a sense of awareness of themselves and accept their place in an arbitrary, yet eternal, universe.\"",
+    "译本（B519）：\"In 2011 the publishing company New Directions issued a new translation of A hora da estrela\"。"
+  ],
+  "outline": [
+    "1977 年出版，英译题名 The Hour of the Star（B519）。",
+    "属于她的后期作品：疏离的人物逐渐获得自我意识，接受自己在宇宙中的位置（B519）。",
+    "2011 年出了新的英译本（B519）。",
+    "出版同年她在里约热内卢去世（B519）。",
+    "情节据通说，待核（B519 未载）。"
+  ],
+  "characters": [
+    {
+      "name": "主人公",
+      "identity": "人物",
+      "note": "疏离而追寻生命意义（B519）；姓名与身份据通说待核"
+    }
+  ],
+  "themes": [
+    "疏离的人物对生命意义的追寻（B519）。",
+    "自我意识与人在宇宙中的位置（B519）。"
+  ],
+  "influence": [
+    {
+      "text": "《Clarice Lispector — Encyclopaedia Britannica》（B519）：\"A hora da estrela (1977; The Hour of the Star)\"——列于其后期作品之中",
+      "source": "B519"
+    },
+    {
+      "text": "B519：“her characters, in elemental situations of crisis, are frequently female and only incidentally modern or Brazilian.”",
+      "source": "B519"
+    },
+    {
+      "text": "B519：2011 年 New Directions 出版了此书的新英译本。",
+      "source": "B519"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内省的叙述与省略的句法。"
+    ],
+    "editions": [
+      "通行中译《星辰时刻》（另有《星时》等译名，待核）。",
+      "葡萄牙文原版 A hora da estrela（1977）；英译 The Hour of the Star。"
+    ],
+    "order": "读《濒临狂野的心》之后的续读之选（通说建议）。"
+  },
+  "pending": [
+    "中译本书名与情节待核（B519 未载）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B519"
+  ],
+  "year_source": "B519",
+  "author_source": "B519",
+  "related_works": [
+    "binlinkuangyedexin",
+    "gh_deshounan",
+    "huoshui"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "星辰时刻",
+    "steps": [
+      {
+        "title": "1977",
+        "text": "出版"
+      },
+      {
+        "title": "The Hour of the Star",
+        "text": "英译题名"
+      },
+      {
+        "title": "后期作品",
+        "text": "B519"
+      },
+      {
+        "title": "新的英译",
+        "text": "2011"
+      },
+      {
+        "title": "同年",
+        "text": "作者去世"
+      }
+    ]
+  }
+}

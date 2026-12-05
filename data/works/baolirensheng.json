@@ -1,0 +1,101 @@
+{
+  "id": "baolirensheng",
+  "title": "暴力人生",
+  "original_title": "Una vita violenta",
+  "region": "意大利",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "意大利语",
+  "author_id": "pasuolini",
+  "author_name": "帕索里尼",
+  "year_display": "1959年",
+  "year_sort": 1959,
+  "background": [
+    "\"His poverty-stricken existence in Rome during the 1950s furnished the material for his first two novels, Ragazzi di vita (1955; The Ragazzi) and Una vita violenta (1959; A Violent Life). These brutally realistic depictions of the poverty and squalor of slum life in Rome were similar in character to his first film, Accattone (1961), and all three works dealt with the lives of thieves, prostitutes, and other denizens of the Roman underworld.\""
+  ],
+  "outline": [
+    "他的第二部小说，1959 年出版（B520）。",
+    "素材同样来自他 1950 年代在罗马的生活（B520）。",
+    "对罗马贫民窟生活的冷峻写实（B520）。",
+    "Britannica 的 Quick Facts 把它列为其 Notable Works（B520）。",
+    "人物与情节据通说，待核（B520 未载）。"
+  ],
+  "characters": [
+    {
+      "name": "罗马底层的居民",
+      "identity": "主人公群",
+      "note": "盗贼、妓女与罗马底层社会的其他居民（B520）"
+    }
+  ],
+  "themes": [
+    "罗马贫民窟的贫困与肮脏（B520）。",
+    "底层生活的暴力（据书名与通说，待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《Pier Paolo Pasolini — Encyclopaedia Britannica》（B520）：\"Una vita violenta (1959; A Violent Life)\"——他的第二部小说",
+      "source": "B520"
+    },
+    {
+      "text": "B520：这些描写“were similar in character to his first film, Accattone (1961)”。",
+      "source": "B520"
+    },
+    {
+      "text": "B520：Britannica 的 Quick Facts Notable Works 列有“A Violent Life”。",
+      "source": "B520"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "罗马底层社会的方言与俚语。"
+    ],
+    "editions": [
+      "通行中译《暴力人生》（另有《暴力一生》等译名，待核）。",
+      "意大利文原版 Una vita violenta（1959）；英译 A Violent Life。"
+    ],
+    "order": "读《顽童》之后的续读之选（通说建议）。"
+  },
+  "pending": [
+    "中译本书名、人物与情节待核（B520 未载）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B520"
+  ],
+  "year_source": "B520",
+  "author_source": "B520",
+  "related_works": [
+    "wantong",
+    "wantong"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "暴力人生",
+    "cards": [
+      {
+        "title": "1959",
+        "text": "出版"
+      },
+      {
+        "title": "第二部小说",
+        "text": "B520"
+      },
+      {
+        "title": "罗马",
+        "text": "贫民窟"
+      },
+      {
+        "title": "冷峻写实",
+        "text": "B520"
+      },
+      {
+        "title": "Notable Works",
+        "text": "B520"
+      }
+    ]
+  }
+}

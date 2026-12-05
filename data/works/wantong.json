@@ -1,0 +1,101 @@
+{
+  "id": "wantong",
+  "title": "顽童",
+  "original_title": "Ragazzi di vita",
+  "region": "意大利",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "意大利语",
+  "author_id": "pasuolini",
+  "author_name": "帕索里尼",
+  "year_display": "1955年",
+  "year_sort": 1955,
+  "background": [
+    "\"His poverty-stricken existence in Rome during the 1950s furnished the material for his first two novels, Ragazzi di vita (1955; The Ragazzi) and Una vita violenta (1959; A Violent Life). These brutally realistic depictions of the poverty and squalor of slum life in Rome were similar in character to his first film, Accattone (1961), and all three works dealt with the lives of thieves, prostitutes, and other denizens of the Roman underworld.\""
+  ],
+  "outline": [
+    "他的第一部小说，1955 年出版（B520）。",
+    "素材来自他 1950 年代在罗马贫困潦倒的生活（B520）。",
+    "对罗马贫民窟的贫困与肮脏的冷峻写实，写盗贼、妓女与罗马底层社会的其他居民（B520）。",
+    "与他的第一部影片《乞丐》（1961）气质相近（B520）。",
+    "人物与情节据通说，待核（B520 未载）。"
+  ],
+  "characters": [
+    {
+      "name": "罗马底层的居民",
+      "identity": "主人公群",
+      "note": "盗贼、妓女与罗马底层社会的其他居民（B520）"
+    }
+  ],
+  "themes": [
+    "罗马贫民窟的贫困与肮脏（B520）。",
+    "罗马底层社会的生活（B520）。"
+  ],
+  "influence": [
+    {
+      "text": "《Pier Paolo Pasolini — Encyclopaedia Britannica》（B520）：\"His poverty-stricken existence in Rome during the 1950s furnished the material for his first two novels, Ragazzi di vita (1955; The Ragazzi)\"",
+      "source": "B520"
+    },
+    {
+      "text": "B520：这些描写“were similar in character to his first film, Accattone (1961)”。",
+      "source": "B520"
+    },
+    {
+      "text": "B520：“Pasolini’s stay of refuge among the oppressed peasantry of the Friuli region during World War II led to his later becoming a Marxist, albeit an unorthodox one.”",
+      "source": "B520"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "罗马底层社会的方言与俚语。"
+    ],
+    "editions": [
+      "通行中译《顽童》（另有《生活小子》等译名，待核）。",
+      "意大利文原版 Ragazzi di vita（1955）；英译 The Ragazzi。"
+    ],
+    "order": "帕索里尼小说的首选。"
+  },
+  "pending": [
+    "中译本书名、人物与情节待核（B520 未载）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B520"
+  ],
+  "year_source": "B520",
+  "author_source": "B520",
+  "related_works": [
+    "baolirensheng",
+    "baolirensheng"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "顽童",
+    "steps": [
+      {
+        "title": "1955",
+        "text": "出版"
+      },
+      {
+        "title": "罗马",
+        "text": "1950年代"
+      },
+      {
+        "title": "贫民窟",
+        "text": "贫困与肮脏"
+      },
+      {
+        "title": "盗贼与妓女",
+        "text": "底层社会"
+      },
+      {
+        "title": "冷峻写实",
+        "text": "B520"
+      }
+    ]
+  }
+}

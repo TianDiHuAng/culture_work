@@ -1,0 +1,100 @@
+{
+  "id": "gh_deshounan",
+  "title": "G.H.的受难",
+  "original_title": "A paixão segundo G.H.",
+  "region": "巴西",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "葡萄牙语",
+  "author_id": "lisipeikeduo",
+  "author_name": "克拉丽丝·李斯佩克朵",
+  "year_display": "1964年",
+  "year_sort": 1964,
+  "background": [
+    "定位（B519）：\"In her later works, such as A maçã no escuro (1961; The Apple in the Dark), A paixão segundo G.H. (1964; The Passion According to G.H.), Água viva (1973; The Stream of Life ), A hora da estrela (1977; The Hour of the Star), and Um sopro de vida: pulsações (1978; A Breath of Life), her characters, alienated and searching for meaning in life, gradually gain a sense of awareness of themselves and accept their place in an arbitrary, yet eternal, universe.\""
+  ],
+  "outline": [
+    "1964 年出版，属于她的后期作品（B519）。",
+    "其中疏离而追寻生命意义的人物，逐渐获得自我意识，接受自己在一个任意而永恒的宇宙中的位置（B519）。",
+    "2012 年出了新的英译本（B519）。",
+    "情节据通说，待核（B519 未载）。"
+  ],
+  "characters": [
+    {
+      "name": "G.H.",
+      "identity": "主人公",
+      "note": "据书名（B519）；疏离而追寻生命意义的人物（B519）"
+    }
+  ],
+  "themes": [
+    "疏离的人物对生命意义的追寻（B519）。",
+    "自我意识与人在宇宙中的位置（B519）。"
+  ],
+  "influence": [
+    {
+      "text": "《Clarice Lispector — Encyclopaedia Britannica》（B519）：\"A paixão segundo G.H. (1964; The Passion According to G.H.)\"——列于其后期作品之中",
+      "source": "B519"
+    },
+    {
+      "text": "B519：“She is notoriously difficult to translate.”",
+      "source": "B519"
+    },
+    {
+      "text": "B519：她的作品“depict a highly personal, almost existentialist view of the human dilemma”。",
+      "source": "B519"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内省的叙述与省略的句法。"
+    ],
+    "editions": [
+      "通行中译《G.H.的受难》（书名待核）。",
+      "葡萄牙文原版 A paixão segundo G.H.（1964）；英译 The Passion According to G.H.。"
+    ],
+    "order": "读《濒临狂野的心》之后的续读之选（通说建议）。"
+  },
+  "pending": [
+    "中译本书名与情节待核（B519 未载）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B519"
+  ],
+  "year_source": "B519",
+  "author_source": "B519",
+  "related_works": [
+    "binlinkuangyedexin",
+    "huoshui",
+    "jiatingniudai"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "G.H.的受难",
+    "root": {
+      "label": "G.H."
+    },
+    "children": [
+      {
+        "label": "1964",
+        "sub": "出版"
+      },
+      {
+        "label": "疏离",
+        "sub": "寻找意义"
+      },
+      {
+        "label": "自我意识",
+        "sub": "逐渐获得"
+      },
+      {
+        "label": "任意而永恒",
+        "sub": "宇宙"
+      }
+    ]
+  }
+}

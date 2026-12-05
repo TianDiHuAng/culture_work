@@ -1,0 +1,103 @@
+{
+  "id": "jiatingniudai",
+  "title": "家庭纽带",
+  "original_title": "Laços de família",
+  "region": "巴西",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "葡萄牙语",
+  "author_id": "lisipeikeduo",
+  "author_name": "克拉丽丝·李斯佩克朵",
+  "year_display": "1960年",
+  "year_sort": 1960,
+  "background": [
+    "地位（B519）：\"Lispector’s finest prose is found in her short stories. Collections such as Laços de família (1960; Family Ties) and A legião estrangeira (1964; The Foreign Legion) focus on personal moments of revelation in the everyday lives of the protagonists and the lack of meaningful communication among individuals in a contemporary urban setting.\"",
+    "译本（B519）：\"English translations of her stories were collected as The Complete Stories (2015).\""
+  ],
+  "outline": [
+    "1960 年出版的短篇小说集（B519）。",
+    "Britannica 认为她最好的散文在短篇里（B519）。",
+    "聚焦主人公日常生活中的启示时刻，以及当代都市中人与人之间缺乏有意义的交流（B519）。",
+    "所收篇目 B519 未逐一列举，待核。"
+  ],
+  "characters": [
+    {
+      "name": "都市中的个人",
+      "identity": "主人公们",
+      "note": "在日常生活中经历启示的时刻（B519）"
+    }
+  ],
+  "themes": [
+    "日常生活中的启示时刻（B519）。",
+    "当代都市中人与人之间缺乏有意义的交流（B519）。"
+  ],
+  "influence": [
+    {
+      "text": "《Clarice Lispector — Encyclopaedia Britannica》（B519）：\"Lispector’s finest prose is found in her short stories\"；\"Laços de família (1960; Family Ties)\"",
+      "source": "B519"
+    },
+    {
+      "text": "B519：“English translations of her stories were collected as The Complete Stories (2015).”",
+      "source": "B519"
+    },
+    {
+      "text": "B519：“In contrast to the regional or national social concerns expressed by many of her Brazilian contemporaries, her artistic vision transcends time and place”。",
+      "source": "B519"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "表面平淡的日常情节中的心理转折。"
+    ],
+    "editions": [
+      "通行中译《家庭纽带》（另有《家族关系》等译名，待核）。",
+      "葡萄牙文原版 Laços de família（1960）；英译 Family Ties。"
+    ],
+    "order": "李斯佩克朵短篇的首选。"
+  },
+  "pending": [
+    "中译本书名与所收篇目待核（B519 未载）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B519"
+  ],
+  "year_source": "B519",
+  "author_source": "B519",
+  "related_works": [
+    "binlinkuangyedexin",
+    "gh_deshounan",
+    "huoshui"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "家庭纽带",
+    "center": {
+      "label": "启示"
+    },
+    "nodes": [
+      {
+        "label": "1960"
+      },
+      {
+        "label": "短篇小说"
+      },
+      {
+        "label": "最好的散文"
+      },
+      {
+        "label": "日常生活"
+      },
+      {
+        "label": "当代都市"
+      },
+      {
+        "label": "交流的缺失"
+      }
+    ]
+  }
+}
