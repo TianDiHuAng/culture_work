@@ -1,0 +1,110 @@
+{
+  "id": "jiabuliaila",
+  "title": "加布里埃拉，肉桂与丁香",
+  "original_title": "Gabriela, cravo e canela",
+  "region": "巴西",
+  "era": "现当代",
+  "era_detail": "20世纪50年代末",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "葡萄牙语",
+  "author_id": "amado",
+  "author_name": "若热·亚马多",
+  "year_display": "1958年",
+  "year_sort": 1958,
+  "background": [
+    "出版（B193）：《加布里埃拉，肉桂与丁香》1958年出版，属亚马多后期以幽默笔法写巴伊亚城市生活的小说。",
+    "背景（通说解读）：1925年可可繁荣期的伊列乌斯市——新与旧、风俗与进步的冲突。",
+    "风格（B193）：流浪汉式的群像与狂欢。"
+  ],
+  "outline": [
+    "来到：加布里埃拉进入“巴尔卡乔”酒吧当厨娘（通说解读）。",
+    "相爱：店主纳西布与她草草成婚（通说解读）。",
+    "变化：她从厨娘变作“太太”，也失去光泽（通说解读）。",
+    "归来：婚姻解体，她重回灶台与他身边（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "加布里埃拉",
+      "identity": "女主人公",
+      "note": "散发丁香气味的厨娘（通说解读）"
+    },
+    {
+      "name": "纳西布",
+      "identity": "酒吧店主",
+      "note": "叙利亚移民，娶了加布里埃拉（通说解读）"
+    },
+    {
+      "name": "芒迪尼奥·福尔特",
+      "identity": "出口商",
+      "note": "与旧势力对抗的改革者（通说待核）"
+    }
+  ],
+  "themes": [
+    "风俗小说：一个城市的现代化（通说解读）。",
+    "爱与自由：婚姻对天性的束缚（通说解读）。",
+    "饮食与感官：巴西的狂欢气质（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Jorge Amado — Encyclopaedia Britannica》（B193）：后期代表作之一（1958），写幽默的流浪汉式巴伊亚城市生活。",
+      "source": "B193"
+    },
+    {
+      "text": "通说：本书是亚马多流传最广的作品之一（待核）。",
+      "source": "B193"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "巴西社会与习俗背景。",
+      "群像与插叙。"
+    ],
+    "editions": [
+      "通行中译《加布里埃拉》（待核）。",
+      "葡萄牙文原版 Gabriela, cravo e canela（1958）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B193"
+  ],
+  "year_source": "B193",
+  "author_source": "B193",
+  "related_works": [
+    "fuluoer"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "可可之乡的风俗喜剧",
+    "center": {
+      "label": "加布里埃拉"
+    },
+    "nodes": [
+      {
+        "label": "纳西布"
+      },
+      {
+        "label": "酒吧"
+      },
+      {
+        "label": "可可"
+      },
+      {
+        "label": "婚姻"
+      },
+      {
+        "label": "灶台"
+      },
+      {
+        "label": "伊列乌斯"
+      }
+    ]
+  }
+}

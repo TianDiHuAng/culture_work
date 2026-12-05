@@ -48,14 +48,6 @@
     {
       "work_id": "deertaxhunli",
       "note": "（B406：Delta Wedding (1946)——首部长篇——中译名待核）"
-    },
-    {
-      "work_id": "lümu",
-      "note": "（批90）"
-    },
-    {
-      "work_id": "deertaxhunli",
-      "note": "（批90）"
     }
   ],
   "style": [
@@ -65,7 +57,8 @@
   ],
   "status": "Britannica 定位韦尔蒂为美国短篇作家、普利策奖得主（B406）。",
   "sources": [
-    "B406"
+    "B406",
+    "B181"
   ],
   "dates_source": "B406",
   "pending": [

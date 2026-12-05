@@ -1,0 +1,107 @@
+{
+  "id": "fuluoer",
+  "title": "弗洛尔和她的两个丈夫",
+  "original_title": "Dona Flor e seus dois maridos",
+  "region": "巴西",
+  "era": "现当代",
+  "era_detail": "20世纪60年代中期",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "葡萄牙语",
+  "author_id": "amado",
+  "author_name": "若热·亚马多",
+  "year_display": "1966年",
+  "year_sort": 1966,
+  "background": [
+    "出版（B193）：《弗洛尔与她的两个丈夫》1966年出版。",
+    "框架（通说解读）：以多线并置写巴伊亚萨尔瓦多一位烹饪学校女教师的两段婚姻。",
+    "信仰（通说解读）：围绕卡波耶拉、坎东布莱祭仪与巴西民间信仰展开。"
+  ],
+  "outline": [
+    "瓦迪尼奥：赌徒丈夫的狂欢与猝死（通说解读）。",
+    "守寡：弗洛尔在体面与思念之间（通说解读）。",
+    "再嫁：药剂师特奥多罗的秩序（通说解读）。",
+    "鬼魂：前夫归来，两个丈夫并存（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "弗洛尔",
+      "identity": "女主人公",
+      "note": "烹饪学校教师（通说解读）"
+    },
+    {
+      "name": "瓦迪尼奥",
+      "identity": "前夫",
+      "note": "赌徒、浪子，死于狂欢（通说解读）"
+    },
+    {
+      "name": "特奥多罗",
+      "identity": "后夫",
+      "note": "药剂师，体面而有秩序（通说解读）"
+    }
+  ],
+  "themes": [
+    "情与理：两个丈夫的对称（通说解读）。",
+    "民间信仰：生者与亡灵的共处（通说解读）。",
+    "女性的欲望：体面之下的渴望（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Jorge Amado — Encyclopaedia Britannica》（B193）：后期作品之一（1966）。",
+      "source": "B193"
+    },
+    {
+      "text": "通说：本书曾被改编为电影与电视剧（待核）。",
+      "source": "B193"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "巴西民间宗教名词。"
+    ],
+    "editions": [
+      "中译《弗洛尔和她的两个丈夫》（待核）。",
+      "葡萄牙文原版 Dona Flor e seus dois maridos（1966）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B193"
+  ],
+  "year_source": "B193",
+  "author_source": "B193",
+  "related_works": [
+    "jiabuliaila"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "两个丈夫的对称",
+    "root": {
+      "label": "弗洛尔"
+    },
+    "children": [
+      {
+        "label": "瓦迪尼奥",
+        "sub": "狂欢的浪子"
+      },
+      {
+        "label": "守寡",
+        "sub": "体面与思念"
+      },
+      {
+        "label": "特奥多罗",
+        "sub": "秩序的药剂师"
+      },
+      {
+        "label": "鬼魂",
+        "sub": "前夫归来"
+      }
+    ]
+  }
+}

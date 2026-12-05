@@ -1,0 +1,102 @@
+{
+  "id": "muyuanwange",
+  "title": "墓园挽歌",
+  "original_title": "Elegy Written in a Country Churchyard",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "18世纪50年代初",
+  "genre": "挽歌",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "thomasgray",
+  "author_name": "托马斯·格雷",
+  "year_display": "1751年",
+  "year_sort": 1751,
+  "background": [
+    "出版（B197）：《墓园挽歌》1751年出版，即刻成名。",
+    "题材（B197）：哀悼乡村教堂墓地里的卑微村民，兼写普世的死亡主题。",
+    "写作（通说解读）：据说成篇历时多年；诗人身后所葬的斯托克波吉斯，正是《挽歌》所咏的教堂墓地（B197）。"
+  ],
+  "outline": [
+    "暮色：钟鸣、耕者归家（通说解读）。",
+    "墓地：朴素的无名者之墓（通说解读）。",
+    "同情：贫者中或有夭折的“弥尔顿”与“汉普登”（通说解读）。",
+    "自悼：想象自己在墓中的样子与墓志铭（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "抒情主人公",
+      "identity": "黄昏的漫步者",
+      "note": "独自在墓园沉思（通说解读）"
+    },
+    {
+      "name": "无名村民",
+      "identity": "被悼者",
+      "note": "朴实无闻的一生（B197）"
+    }
+  ],
+  "themes": [
+    "死亡面前人人平等：荣华与贫贱同归尘土（通说解读）。",
+    "被埋没的天才：贫苦中的“弥尔顿”（通说解读）。",
+    "感伤与崇高：浪漫主义的先声（B197）。"
+  ],
+  "influence": [
+    {
+      "text": "《Thomas Gray — Encyclopaedia Britannica》（B197）：《墓园挽歌》1751年出版即成名——哀悼卑微村民兼普世死亡主题。",
+      "source": "B197"
+    },
+    {
+      "text": "B197 载记：格雷为“墓园派”诗人、浪漫主义的先声。",
+      "source": "B197"
+    },
+    {
+      "text": "通说：诗中“Full many a flower is born to blush unseen”等句流传甚广（待核）。",
+      "source": "B197"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "十八世纪英雄双行的句法。",
+      "古典与英国史典故。"
+    ],
+    "editions": [
+      "市之琳、辜正坤等汉译（待核）。",
+      "英文原版 Elegy Written in a Country Churchyard（1751）。"
+    ],
+    "order": "慢读，最好朗读。"
+  },
+  "pending": [
+    "汉译出处待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B197"
+  ],
+  "year_source": "B197",
+  "author_source": "B197",
+  "related_works": [],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "从暮色到墓志铭",
+    "steps": [
+      {
+        "title": "暮色",
+        "text": "钟鸣与归人"
+      },
+      {
+        "title": "墓地",
+        "text": "无名者之墓"
+      },
+      {
+        "title": "同情",
+        "text": "夭折的天才"
+      },
+      {
+        "title": "自悼",
+        "text": "墓志铭"
+      }
+    ]
+  }
+}

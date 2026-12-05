@@ -22,9 +22,21 @@
     "结局：妹妹菲比与旋转木马——霍尔顿看菲比乘木马而'高兴得几乎流泪'（原文意，待核）——精神的微光。"
   ],
   "characters": [
-    {"name": "霍尔顿·考尔菲德", "identity": "16岁学生", "note": "'青春的反叛者'——口语第一人称"},
-    {"name": "菲比", "identity": "妹妹", "note": "纯真的锚"},
-    {"name": "安托利尼先生", "identity": "前英文教师", "note": "'成熟'的暧昧建议（通说待核）"}
+    {
+      "name": "霍尔顿·考尔菲德",
+      "identity": "16岁学生",
+      "note": "'青春的反叛者'——口语第一人称"
+    },
+    {
+      "name": "菲比",
+      "identity": "妹妹",
+      "note": "纯真的锚"
+    },
+    {
+      "name": "安托利尼先生",
+      "identity": "前英文教师",
+      "note": "'成熟'的暧昧建议（通说待核）"
+    }
   ],
   "themes": [
     "'青春期'的 alienation：'成人世界的虚伪'——phonies（通说）。",
@@ -32,9 +44,18 @@
     "艺术特点：口语、重复（'和/该死的'）、未完成的精神分析框架（通说）。"
   ],
   "influence": [
-    {"text": "Britannica（Salinger 条）：The Catcher in the Rye (1951)...'resonated especially with post-WWII college students'。", "source": "B148"},
-    {"text": "Britannica：'Influential on later writers like Plath, Roth, and Updike'。", "source": "B148"},
-    {"text": "中译：施咸荣译本（译林出版社，通说待核）。", "source": "B148"}
+    {
+      "text": "Britannica（Salinger 条）：The Catcher in the Rye (1951)...'resonated especially with post-WWII college students'。",
+      "source": "B148"
+    },
+    {
+      "text": "Britannica：'Influential on later writers like Plath, Roth, and Updike'。",
+      "source": "B148"
+    },
+    {
+      "text": "中译：施咸荣译本（译林出版社，通说待核）。",
+      "source": "B148"
+    }
   ],
   "reading": {
     "difficulties": [
@@ -52,20 +73,43 @@
     "施咸荣译本信息待核。",
     "'catcher'意象出自 Burns 诗（Comin' Thro' the Rye——通说待核）待核。"
   ],
-  "sources": ["B148"],
+  "sources": [
+    "B148",
+    "B319"
+  ],
   "year_source": "B148",
   "author_source": "B148",
-  "related_works": ["wuhao", "chonger", "hakebei"],
+  "related_works": [
+    "wuhao",
+    "chonger",
+    "hakebei"
+  ],
   "svg": {
     "type": "flow",
     "width": 680,
     "height": 240,
     "caption": "《麦田里的守望者》纽约三天结构图",
     "steps": [
-      {"title": "被开除", "text": "彭菲尔德之夜", "color": "plain"},
-      {"title": "纽约", "text": "旅馆·酒吧· Taxi", "color": "gold"},
-      {"title": "约会与失望", "text": "萨莉·修女·安托利尼", "color": "antagonist"},
-      {"title": "回家", "text": "菲比·旋转木马", "color": "main"}
+      {
+        "title": "被开除",
+        "text": "彭菲尔德之夜",
+        "color": "plain"
+      },
+      {
+        "title": "纽约",
+        "text": "旅馆·酒吧· Taxi",
+        "color": "gold"
+      },
+      {
+        "title": "约会与失望",
+        "text": "萨莉·修女·安托利尼",
+        "color": "antagonist"
+      },
+      {
+        "title": "回家",
+        "text": "菲比·旋转木马",
+        "color": "main"
+      }
     ]
   }
 }

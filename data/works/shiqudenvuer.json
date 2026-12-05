@@ -1,0 +1,101 @@
+{
+  "id": "shiqudenvuer",
+  "title": "失去的女儿",
+  "original_title": "La figlia oscura",
+  "region": "意大利",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "意大利语",
+  "author_id": "ferrante",
+  "author_name": "埃莱娜·费兰特",
+  "year_display": "2006年",
+  "year_sort": 2006,
+  "background": [
+    "出版（B192）：《失去的女儿》2006年出版。",
+    "改编（B192）：2021年由吉伦哈尔（Gyllenhaal）改编为电影。",
+    "题名（通说解读）：“昏暗的女儿”——母职中晦暗不明的部分。"
+  ],
+  "outline": [
+    "假期：中年教授莱达独自到海边（通说解读）。",
+    "邻家：卡拉布里亚一家与走失的小女孩（通说解读）。",
+    "往事：莱达自己抛弃女儿又接回的岁月（通说解读）。",
+    "玩偶：被夺走又被归还的旧布娃娃（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "莱达",
+      "identity": "主人公",
+      "note": "离异的中年英国教授（通说解读）"
+    },
+    {
+      "name": "尼娜",
+      "identity": "年轻母亲",
+      "note": "在海滩上向莱达求助（通说待核）"
+    }
+  ],
+  "themes": [
+    "母职的矛盾心理：对女儿的疏离与愧疚（B192）。",
+    "抛弃与回归：离开又回来的母亲（通说解读）。",
+    "女性的传承：玩偶作为象征（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Elena Ferrante — Encyclopaedia Britannica》（B192）：《失去的女儿》（2006），Gyllenhaal 2021年改编电影。",
+      "source": "B192"
+    },
+    {
+      "text": "B192 载记：费兰特的主题包括对母职的矛盾心理与婚姻中保持身份。",
+      "source": "B192"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "叙述的不可靠。",
+      "母职书写的直白。"
+    ],
+    "editions": [
+      "通行中译《暗处的女儿》/《失去的女儿》（待核）。",
+      "意大利文原版 La figlia oscura（2006）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本书名与版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B192"
+  ],
+  "year_source": "B192",
+  "author_source": "B192",
+  "related_works": [
+    "chengnianrendehuayanshenghuo",
+    "wodecaiannvyou"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "失去的女儿",
+    "steps": [
+      {
+        "title": "海滩",
+        "text": "独自度假"
+      },
+      {
+        "title": "邻家",
+        "text": "走失的女孩"
+      },
+      {
+        "title": "往事",
+        "text": "抛弃与接回"
+      },
+      {
+        "title": "玩偶",
+        "text": "归还的旧娃娃"
+      }
+    ]
+  }
+}

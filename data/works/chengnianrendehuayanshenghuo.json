@@ -1,0 +1,108 @@
+{
+  "id": "chengnianrendehuayanshenghuo",
+  "title": "成年人的谎言生活",
+  "original_title": "La vita bugiarda degli adulti",
+  "region": "意大利",
+  "era": "现当代",
+  "era_detail": "21世纪10年代末",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "意大利语",
+  "author_id": "ferrante",
+  "author_name": "埃莱娜·费兰特",
+  "year_display": "2019年",
+  "year_sort": 2019,
+  "background": [
+    "出版（B192）：《成年人的谎言生活》2019年出版，为费兰特晚期作品。",
+    "视角（通说解读）：以少女乔瓦娜的眼睛看那不勒斯成年人世界的体面与虚伪。",
+    "主题（B192）：延续对婚姻与身份的追问。"
+  ],
+  "outline": [
+    "父亲的谎言：一句关于姑姑的话（通说解读）。",
+    "姑姑维多利亚：贫穷而激烈的另一支亲戚（通说解读）。",
+    "那不勒斯的两副面孔：上层与底层（通说解读）。",
+    "成长：谎言之中如何成为自己（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "乔瓦娜",
+      "identity": "少女主人公",
+      "note": "十二三岁到十五岁的成长（通说解读）"
+    },
+    {
+      "name": "维多利亚",
+      "identity": "姑姑",
+      "note": "父亲避而不谈的妹妹（通说解读）"
+    },
+    {
+      "name": "父亲",
+      "identity": "知识分子",
+      "note": "谎话的起点（通说解读）"
+    }
+  ],
+  "themes": [
+    "成年人的谎言：体面之下的虚伪（通说解读）。",
+    "阶级的两城：那不勒斯的上下层（通说解读）。",
+    "少女的成长：身体与身份（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Elena Ferrante — Encyclopaedia Britannica》（B192）：晚期作品（2019）。",
+      "source": "B192"
+    },
+    {
+      "text": "B192 载记：费兰特的主题包括性的乏味与婚姻中保持身份。",
+      "source": "B192"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "那不勒斯社会语境。"
+    ],
+    "editions": [
+      "通行中译《成年人的谎言生活》（待核）。",
+      "意大利文原版 La vita bugiarda degli adulti（2019）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B192"
+  ],
+  "year_source": "B192",
+  "author_source": "B192",
+  "related_works": [
+    "shiqudenvuer",
+    "wodecaiannvyou"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "谎言中的成长",
+    "root": {
+      "label": "乔瓦娜"
+    },
+    "children": [
+      {
+        "label": "父亲",
+        "sub": "谎话的起点"
+      },
+      {
+        "label": "姑姑",
+        "sub": "另一支亲戚"
+      },
+      {
+        "label": "那不勒斯",
+        "sub": "两副面孔"
+      },
+      {
+        "label": "成长",
+        "sub": "成为自己"
+      }
+    ]
+  }
+}

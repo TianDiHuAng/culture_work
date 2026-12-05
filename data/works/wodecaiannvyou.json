@@ -1,0 +1,111 @@
+{
+  "id": "wodecaiannvyou",
+  "title": "我的天才女友",
+  "original_title": "L'amica geniale",
+  "region": "意大利",
+  "era": "现当代",
+  "era_detail": "21世纪10年代初",
+  "genre": "长篇小说（四部曲之一）",
+  "genre_group": "小说",
+  "language": "意大利语",
+  "author_id": "ferrante",
+  "author_name": "埃莱娜·费兰特",
+  "year_display": "2011年",
+  "year_sort": 2011,
+  "background": [
+    "出版（B192）：《我的天才女友》（2011）是“那不勒斯四部曲”（2011—2014）的第一部。",
+    "人物（B192）：埃琳娜·格雷科与莉拉·赛鲁罗——两位女子走出贫困的那不勒斯。",
+    "改编（B192）：2018年改编为电视系列。"
+  ],
+  "outline": [
+    "娃娃：那不勒斯街区的童年与失窃的布娃娃（通说解读）。",
+    "小学：莉拉的天才与埃琳娜的追赶（通说解读）。",
+    "少年：鞋与婚约——莉拉辍学订婚（通说解读）。",
+    "海边：伊斯基亚的夏天与青春的裂变（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "埃琳娜·格雷科",
+      "identity": "叙述者",
+      "note": "“莱农”，以教育走出街区（通说解读）"
+    },
+    {
+      "name": "莉拉·赛鲁罗",
+      "identity": "女友",
+      "note": "天才而暴烈，辍学嫁人（通说解读）"
+    },
+    {
+      "name": "斯特凡诺",
+      "identity": "莉拉的未婚夫",
+      "note": "街区富商之子（通说解读）"
+    }
+  ],
+  "themes": [
+    "女性友谊：相互成就与竞争（B192 主题语境）。",
+    "教育作为出路：知识能否改变命运（通说解读）。",
+    "暴力的街区：战后那不勒斯的贫困（B192）。"
+  ],
+  "influence": [
+    {
+      "text": "《Elena Ferrante — Encyclopaedia Britannica》（B192）：那不勒斯四部曲（2011—2014）始于《我的天才女友》，写埃琳娜·格雷科与莉拉·赛鲁罗走出贫困的那不勒斯。",
+      "source": "B192"
+    },
+    {
+      "text": "B192 载记：2018年改编为电视系列。",
+      "source": "B192"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "人名与昵称繁多。",
+      "那不勒斯方言与社会背景。"
+    ],
+    "editions": [
+      "通行中译《我的天才女友》（“那不勒斯四部曲”之一，待核）。",
+      "意大利文原版 L'amica geniale（2011）。"
+    ],
+    "order": "四部曲之首，顺读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B192"
+  ],
+  "year_source": "B192",
+  "author_source": "B192",
+  "related_works": [
+    "chengnianrendehuayanshenghuo",
+    "shiqudenvuer"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "那不勒斯的两个女孩",
+    "center": {
+      "label": "天才女友"
+    },
+    "nodes": [
+      {
+        "label": "莉拉"
+      },
+      {
+        "label": "埃琳娜"
+      },
+      {
+        "label": "街区"
+      },
+      {
+        "label": "小学"
+      },
+      {
+        "label": "婚约"
+      },
+      {
+        "label": "伊斯基亚"
+      }
+    ]
+  }
+}
