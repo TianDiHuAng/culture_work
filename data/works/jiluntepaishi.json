@@ -1,0 +1,102 @@
+{
+  "id": "jiluntepaishi",
+  "title": "吉伦特派史",
+  "original_title": "Histoire des Girondins",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪40年代",
+  "genre": "史书",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "lamartine",
+  "author_name": "拉马丁",
+  "year_display": "1847年",
+  "year_sort": 1847,
+  "background": [
+    "出版（B453）：《吉伦特派史》（1847）。",
+    "反响（B453）：“使他在左翼党派中赢得了极高的声望”。",
+    "后续（B453）：1848年2月24日后，第二共和国在巴黎宣告成立，拉马丁“实际上成了临时政府的首脑”。"
+  ],
+  "outline": [
+    "革命的爆发：1789年的群像（通说解读）。",
+    "吉伦特派与山岳派：党争（通说解读）。",
+    "倒台：1793年的清洗（通说解读）。",
+    "回声：为1848年的共和张目（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "维尼奥",
+      "identity": "吉伦特派领袖",
+      "note": "演说家（通说待核）"
+    },
+    {
+      "name": "罗兰夫人",
+      "identity": "吉伦特派",
+      "note": "革命中的女性（通说待核）"
+    }
+  ],
+  "themes": [
+    "共和的谱系：为吉伦特派正名（通说解读）。",
+    "史传的文学性（通说解读）。",
+    "左翼的声望（B453）。"
+  ],
+  "influence": [
+    {
+      "text": "《Alphonse de Lamartine — Encyclopaedia Britannica》（B453）：（1847）“使他在左翼党派中赢得了极高的声望”。",
+      "source": "B453"
+    },
+    {
+      "text": "B453 载记：1848年革命后拉马丁“实际上成了临时政府的首脑”。",
+      "source": "B453"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "篇幅浩繁，人物众多。",
+      "法国革命史背景。"
+    ],
+    "editions": [
+      "中译《吉伦特派史》（待核）。",
+      "法文原版 Histoire des Girondins（1847）。"
+    ],
+    "order": "选读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B453"
+  ],
+  "year_source": "B453",
+  "author_source": "B453",
+  "related_works": [
+    "chensiji_lamading",
+    "hu_lamartine",
+    "shiyuzongjiaohejiji"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "吉伦特派史",
+    "cards": [
+      {
+        "title": "1789",
+        "text": "革命的爆发"
+      },
+      {
+        "title": "党争",
+        "text": "吉伦特与山岳"
+      },
+      {
+        "title": "1793",
+        "text": "清洗"
+      },
+      {
+        "title": "1848",
+        "text": "共和的回声"
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "hu_lamartine",
+  "title": "湖",
+  "original_title": "Le Lac",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪10年代末",
+  "genre": "抒情诗",
+  "genre_group": "诗歌",
+  "language": "法语",
+  "author_id": "lamartine",
+  "author_name": "拉马丁",
+  "year_display": "1820年",
+  "year_sort": 1820,
+  "background": [
+    "问世（B453）：《湖》刊于《沉思集》（1820）。",
+    "献诗（B453）：拉马丁已“把许多诗节献给她（尤其是《湖》）”——朱莉·夏尔；她身后又献上新作以志纪念。",
+    "背景（通说解读）：布尔热湖畔的相会，与次年恋人的病逝。"
+  ],
+  "outline": [
+    "重访：诗人再临湖畔（通说解读）。",
+    "吁请：愿时光为幸福停留（通说解读）。",
+    "追问：时光能否归还那湖畔的一日（通说解读）。",
+    "收束：时间将吞没一切，唯余怀念（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "抒情主人公",
+      "identity": "诗人",
+      "note": "重返湖畔的恋人（通说解读）"
+    },
+    {
+      "name": "朱莉·夏尔",
+      "identity": "恋人",
+      "note": "已逝的所爱（B453）"
+    }
+  ],
+  "themes": [
+    "时间的流逝：挽留不住的一日（通说解读）。",
+    "自然与情感的共鸣（B453：亲密而宗教）。",
+    "浪漫主义的语调：感情的真挚（B453）。"
+  ],
+  "influence": [
+    {
+      "text": "《Alphonse de Lamartine — Encyclopaedia Britannica》（B453）：拉马丁“已把许多诗节献给她（尤其是《湖》）”——朱莉·夏尔。",
+      "source": "B453"
+    },
+    {
+      "text": "B453 载记：《沉思集》“因其全新的浪漫主义语调与感情的真挚而大获成功”。",
+      "source": "B453"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "亚历山大体的节奏。"
+    ],
+    "editions": [
+      "中译《湖》（收入法国诗选，待核）。",
+      "法文原版 Le Lac（1820）。"
+    ],
+    "order": "朗诵。"
+  },
+  "pending": [
+    "湖的地名（布尔热湖说）与系年待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B453"
+  ],
+  "year_source": "B453",
+  "author_source": "B453",
+  "related_works": [
+    "chensiji_lamading",
+    "jiluntepaishi",
+    "shiyuzongjiaohejiji"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《湖》",
+    "steps": [
+      {
+        "title": "重访",
+        "text": "再临湖畔"
+      },
+      {
+        "title": "吁请",
+        "text": "时光停留"
+      },
+      {
+        "title": "追问",
+        "text": "归还那一日"
+      },
+      {
+        "title": "收束",
+        "text": "唯余怀念"
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "shiyuzongjiaohejiji",
+  "title": "诗与宗教和谐集",
+  "original_title": "Harmonies poétiques et religieuses",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪30年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "法语",
+  "author_id": "lamartine",
+  "author_name": "拉马丁",
+  "year_display": "1830年",
+  "year_sort": 1830,
+  "background": [
+    "出版（B453）：1830年出版两卷本《诗与宗教和谐集》。",
+    "性质（B453）：“一种‘哈利路亚’，充满自然神论——偶尔是基督教——的热忱”。",
+    "语境（通说解读）：七月革命前夕的个人信仰抒情。"
+  ],
+  "outline": [
+    "自然：神的另一部书（通说解读）。",
+    "信仰：自然神论的虔敬（B453）。",
+    "哀恸：丧女之痛的诗（通说待核）。",
+    "和谐：诗与宗教的合一（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "抒情主人公",
+      "identity": "诗人",
+      "note": "在自然中寻求神意（通说解读）"
+    }
+  ],
+  "themes": [
+    "自然神论的热忱（B453）。",
+    "诗与宗教的“和谐”（B453）。",
+    "亲密与宗教的延续（B453）。"
+  ],
+  "influence": [
+    {
+      "text": "《Alphonse de Lamartine — Encyclopaedia Britannica》（B453）：1830年出版的两卷本诗集——“一种‘哈利路亚’”。",
+      "source": "B453"
+    },
+    {
+      "text": "通说：对后来的法国抒情诗有所影响（待核）。",
+      "source": "B453"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "宗教语汇。"
+    ],
+    "editions": [
+      "中译《诗与宗教和谐集》（待核）。",
+      "法文原版 Harmonies poétiques et religieuses（1830）。"
+    ],
+    "order": "选读。"
+  },
+  "pending": [
+    "中译本书名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B453"
+  ],
+  "year_source": "B453",
+  "author_source": "B453",
+  "related_works": [
+    "chensiji_lamading",
+    "hu_lamartine",
+    "jiluntepaishi"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "诗与宗教的和谐",
+    "root": {
+      "label": "和谐集"
+    },
+    "children": [
+      {
+        "label": "自然",
+        "sub": "神的书"
+      },
+      {
+        "label": "信仰",
+        "sub": "自然神论"
+      },
+      {
+        "label": "哀恸",
+        "sub": "丧女之痛"
+      },
+      {
+        "label": "和谐",
+        "sub": "诗与宗教"
+      }
+    ]
+  }
+}

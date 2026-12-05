@@ -1,0 +1,101 @@
+{
+  "id": "chensiji_lamading",
+  "title": "沉思集",
+  "original_title": "Méditations poétiques",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪10年代末",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "法语",
+  "author_id": "lamartine",
+  "author_name": "拉马丁",
+  "year_display": "1820年",
+  "year_sort": 1820,
+  "background": [
+    "出版（B453）：《沉思集》（1820）“因其全新的浪漫主义语调与感情的真挚而大获成功”。",
+    "革新（B453）：它“给法国诗歌带来了一种新的音乐；主题既是亲密的，又是宗教性的”。",
+    "地位（B453）：拉马丁是“法国文学浪漫主义运动中的关键人物之一”。"
+  ],
+  "outline": [
+    "《湖》：忆湖畔的朱莉·夏尔（B453）。",
+    "《沉思》：以诗省察信仰与死亡（通说解读）。",
+    "《不朽》：灵魂的展望（通说待核）。",
+    "宗教的抒情：亲密与虔敬（B453）。"
+  ],
+  "characters": [
+    {
+      "name": "抒情主人公",
+      "identity": "诗人",
+      "note": "拉马丁的自我（通说解读）"
+    },
+    {
+      "name": "朱莉·夏尔",
+      "identity": "诗中的恋人",
+      "note": "《湖》所献的对象（B453）"
+    }
+  ],
+  "themes": [
+    "新的浪漫主义语调（B453）。",
+    "亲密与宗教（B453）。",
+    "时间的流逝：《湖》的哀歌（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Alphonse de Lamartine — Encyclopaedia Britannica》（B453）：（1820）“因其全新的浪漫主义语调与感情的真挚而大获成功”。",
+      "source": "B453"
+    },
+    {
+      "text": "B453 载记：它“给法国诗歌带来了一种新的音乐”。",
+      "source": "B453"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "19世纪初的法语抒情诗体。"
+    ],
+    "editions": [
+      "中译《沉思集》（待核）。",
+      "法文原版 Méditations poétiques（1820）。"
+    ],
+    "order": "先读《湖》。"
+  },
+  "pending": [
+    "中译本书名（《默想集》等）待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B453"
+  ],
+  "year_source": "B453",
+  "author_source": "B453",
+  "related_works": [
+    "hu_lamartine",
+    "jiluntepaishi",
+    "shiyuzongjiaohejiji"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "新的浪漫主义语调",
+    "cards": [
+      {
+        "title": "湖",
+        "text": "献给朱莉·夏尔"
+      },
+      {
+        "title": "音乐",
+        "text": "法国诗的新声"
+      },
+      {
+        "title": "主题",
+        "text": "亲密与宗教"
+      },
+      {
+        "title": "成功",
+        "text": "感情的真挚"
+      }
+    ]
+  }
+}

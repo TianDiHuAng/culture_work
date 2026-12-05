@@ -1,0 +1,95 @@
+{
+  "id": "huanxiangji_neiwaer",
+  "title": "幻象集",
+  "original_title": "Les Chimères",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪50年代",
+  "genre": "十四行组诗",
+  "genre_group": "诗歌",
+  "language": "法语",
+  "author_id": "nerval",
+  "author_name": "奈瓦尔",
+  "year_display": "1854年",
+  "year_sort": 1854,
+  "background": [
+    "问世（B454）：《幻象集》（Les Chimères，1854）。",
+    "性质（B454）：“一个极其复杂的十四行组诗，最传其作品的音乐性”。",
+    "背景（通说解读）：写于精神病发作的间隙，附于《火之女》之后（待核）。"
+  ],
+  "outline": [
+    "《不幸者》（El Desdichado）：黑暗中孀居的诗人（通说解读）。",
+    "神话的谱系：以秘术织成的象征（通说待核）。",
+    "爱与失落的回环（通说解读）。",
+    "收束：以诗自遣（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "抒情主人公",
+      "identity": "诗人",
+      "note": "“不幸者”，忧郁的孀居者（通说解读）"
+    }
+  ],
+  "themes": [
+    "秘术的想象：神话与象征的融合（B454 语境）。",
+    "音乐性（B454）。",
+    "忧郁与再生（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Gérard de Nerval — Encyclopaedia Britannica》（B454）：（1854）“a sonnet sequence of extraordinary complexity that best conveys the musical quality of his writing”。",
+      "source": "B454"
+    },
+    {
+      "text": "B454 载记：奈瓦尔的主题与关注极大地影响了象征主义者与超现实主义者。",
+      "source": "B454"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "典故与秘术的密度。"
+    ],
+    "editions": [
+      "中译《幻象集》（待核）。",
+      "法文原版 Les Chimères（1854）。"
+    ],
+    "order": "选读《不幸者》等名篇。"
+  },
+  "pending": [
+    "中译本书名（《奇美拉》等）与系年待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B454"
+  ],
+  "year_source": "B454",
+  "author_source": "B454",
+  "related_works": [
+    "aoreiliya",
+    "xierwei"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "幻象集",
+    "steps": [
+      {
+        "title": "不幸者",
+        "text": "孀居的诗人"
+      },
+      {
+        "title": "神话",
+        "text": "秘术的谱系"
+      },
+      {
+        "title": "音乐",
+        "text": "十四行的复杂"
+      },
+      {
+        "title": "影响",
+        "text": "象征与超现实"
+      }
+    ]
+  }
+}

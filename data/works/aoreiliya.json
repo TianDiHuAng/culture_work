@@ -1,0 +1,104 @@
+{
+  "id": "aoreiliya",
+  "title": "奥蕾莉亚",
+  "original_title": "Aurélia",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪50年代",
+  "genre": "自传性散文诗",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "nerval",
+  "author_name": "奈瓦尔",
+  "year_display": "1853—1855年",
+  "year_sort": 1854,
+  "background": [
+    "问世（B454）：《奥蕾莉亚》（1853—1854）。",
+    "性质（B454）：“描述他在精神错乱期间的执念与幻觉”。",
+    "背景（B454）：奈瓦尔“患有严重的精神疾病，至少八次被送入医院”。"
+  ],
+  "outline": [
+    "坠落：所爱的失落与疯狂的开端（通说解读）。",
+    "幻觉：梦与现实的边界消融（B454）。",
+    "诊所：治疗中的日子（通说解读）。",
+    "曙光：以“理智”收束的残篇（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "叙述者",
+      "identity": "“我”",
+      "note": "在幻觉中挣扎的诗人（B454）"
+    },
+    {
+      "name": "奥蕾莉亚",
+      "identity": "幻象中的女性",
+      "note": "亡母与恋人的叠影（通说解读）"
+    }
+  ],
+  "themes": [
+    "疯狂的自述：从内部描述精神错乱（B454）。",
+    "梦的逻辑：超现实主义的先声（B454）。",
+    "母与爱的原型（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Gérard de Nerval — Encyclopaedia Britannica》（B454）：（1853—1854）“describes his obsessions and hallucinations during his periods of mental derangement”。",
+      "source": "B454"
+    },
+    {
+      "text": "B454 载记：1855年1月26日奈瓦尔被发现自缢于巴黎老灯笼街的路灯下。",
+      "source": "B454"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "梦呓般的叙述。",
+      "宜与传记对读。"
+    ],
+    "editions": [
+      "中译《奥蕾莉亚》（待核）。",
+      "法文原版 Aurélia（1853—1855）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "刊行年份（1855）待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B454"
+  ],
+  "year_source": "B454",
+  "author_source": "B454",
+  "related_works": [
+    "huanxiangji_neiwaer",
+    "xierwei"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "疯狂的自述",
+    "root": {
+      "label": "奥蕾莉亚"
+    },
+    "children": [
+      {
+        "label": "坠落",
+        "sub": "疯狂的起点"
+      },
+      {
+        "label": "幻觉",
+        "sub": "梦与现实"
+      },
+      {
+        "label": "诊所",
+        "sub": "八次入院"
+      },
+      {
+        "label": "曙光",
+        "sub": "残篇"
+      }
+    ]
+  }
+}

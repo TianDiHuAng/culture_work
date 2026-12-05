@@ -1,0 +1,116 @@
+{
+  "id": "xierwei",
+  "title": "西尔维",
+  "original_title": "Sylvie",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪50年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "nerval",
+  "author_name": "奈瓦尔",
+  "year_display": "1853年",
+  "year_sort": 1853,
+  "background": [
+    "问世（B454）：《西尔维》写于1853年，收入《火之女》（Des Filles du feu，1854）。",
+    "地位（B454）：被称为奈瓦尔“最好的作品之一”。",
+    "笔法（B454）：他“以清澈而富于音乐性的散文重现了快乐童年的乡野”——瓦卢瓦地区的莫尔特枫丹。"
+  ],
+  "outline": [
+    "剧场：巴黎的幻觉——一个女人的面容（通说解读）。",
+    "回忆：瓦卢瓦的童年与节日（B454）。",
+    "三个女子：奥蕾莉、阿德里安娜与西尔维（通说解读）。",
+    "追寻：记忆中的节庆与失落（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "叙述者",
+      "identity": "“我”",
+      "note": "在记忆中追寻的恋人（通说解读）"
+    },
+    {
+      "name": "西尔维",
+      "identity": "童年伙伴",
+      "note": "瓦卢瓦的农家女（B454）"
+    },
+    {
+      "name": "阿德里安娜",
+      "identity": "少女",
+      "note": "节庆上一闪而过的身影（通说解读）"
+    },
+    {
+      "name": "奥蕾莉",
+      "identity": "女演员",
+      "note": "巴黎的所爱（通说解读）"
+    }
+  ],
+  "themes": [
+    "记忆与失落：时间中的追寻（通说解读）。",
+    "童年的乡野：瓦卢瓦（B454）。",
+    "现实与梦幻的交错（B454 语境）。"
+  ],
+  "influence": [
+    {
+      "text": "《Gérard de Nerval — Encyclopaedia Britannica》（B454）：写于1853年，收入《火之女》（1854），被称为其“最好的作品之一”。",
+      "source": "B454"
+    },
+    {
+      "text": "B454 载记：奈瓦尔的主题与关注“极大地影响了象征主义者与超现实主义者”。",
+      "source": "B454"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "梦境般的时序跳跃。",
+      "瓦卢瓦地方风俗。"
+    ],
+    "editions": [
+      "通行中译《西尔维》（待核）。",
+      "法文原版 Sylvie（1853）。"
+    ],
+    "order": "顺读，宜读两遍。"
+  },
+  "pending": [
+    "中译本书名（《茜尔维》《希尔薇》等）待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B454"
+  ],
+  "year_source": "B454",
+  "author_source": "B454",
+  "related_works": [
+    "aoreiliya",
+    "huanxiangji_neiwaer"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "记忆中的瓦卢瓦",
+    "center": {
+      "label": "西尔维"
+    },
+    "nodes": [
+      {
+        "label": "我"
+      },
+      {
+        "label": "西尔维"
+      },
+      {
+        "label": "阿德里安娜"
+      },
+      {
+        "label": "奥蕾莉"
+      },
+      {
+        "label": "瓦卢瓦"
+      },
+      {
+        "label": "节庆"
+      }
+    ]
+  }
+}
