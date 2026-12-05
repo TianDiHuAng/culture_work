@@ -23,10 +23,26 @@
     "结局：猫喝啤酒醉后落入水缸——'南无阿弥陀佛，南无阿弥陀佛'（结尾原文意，公有领域）——'死的解脱'。"
   ],
   "characters": [
-    {"name": "猫（无名）", "identity": "猫·叙述者", "note": "'非人'视角——人类的讽刺之镜"},
-    {"name": "苦沙弥", "identity": "中学英语教师", "note": "'胃病+假发'的主人——漱石自画像（通说待核）"},
-    {"name": "迷亭", "identity": "美学家", "note": "'瞎扯'的大师"},
-    {"name": "金田夫人", "identity": "资本家夫人", "note": "'鼻子大'——金钱的化身（通说）"}
+    {
+      "name": "猫（无名）",
+      "identity": "猫·叙述者",
+      "note": "'非人'视角——人类的讽刺之镜"
+    },
+    {
+      "name": "苦沙弥",
+      "identity": "中学英语教师",
+      "note": "'胃病+假发'的主人——漱石自画像（通说待核）"
+    },
+    {
+      "name": "迷亭",
+      "identity": "美学家",
+      "note": "'瞎扯'的大师"
+    },
+    {
+      "name": "金田夫人",
+      "identity": "资本家夫人",
+      "note": "'鼻子大'——金钱的化身（通说）"
+    }
   ],
   "themes": [
     "明治知识分子的'无能'：'有学问却无用'（通说）。",
@@ -34,8 +50,14 @@
     "艺术特点：幽默+讽刺+忧郁、文言与口语混合、'猫语'的叙事距离。"
   ],
   "influence": [
-    {"text": "Britannica（Soseki 条）：I Am a Cat (1905–06)——'satirical comic novels'成名作。", "source": "B166"},
-    {"text": "中译：于雷译《我是猫》（人民文学出版社，通说待核）。", "source": "B166"}
+    {
+      "text": "Britannica（Soseki 条）：I Am a Cat (1905–06)——'satirical comic novels'成名作。",
+      "source": "B166"
+    },
+    {
+      "text": "中译：于雷译《我是猫》（人民文学出版社，通说待核）。",
+      "source": "B166"
+    }
   ],
   "reading": {
     "difficulties": [
@@ -53,21 +75,51 @@
     "于雷译本信息待核。",
     "'咱家是猫'原文逐字核对照于雷译本。"
   ],
-  "sources": ["B166"],
+  "sources": [
+    "B166"
+  ],
   "year_source": "B166",
   "author_source": "B166",
-  "related_works": ["xin", "nuoweide", "gogol2"],
+  "related_works": [
+    "xin",
+    "nuoweide"
+  ],
   "svg": {
     "type": "grid",
     "width": 680,
     "height": 400,
     "caption": "《我是猫》'猫眼看人'结构图",
     "cards": [
-      {"title": "猫（无名）", "sub": "叙述者", "text": "'咱家是猫'", "color": "main"},
-      {"title": "苦沙弥", "sub": "教师", "text": "胃病与假发", "color": "family"},
-      {"title": "迷亭", "sub": "美学家", "text": "瞎扯大师", "color": "family"},
-      {"title": "金田夫人", "sub": "资本家", "text": "大鼻子·金钱", "color": "antagonist"},
-      {"title": "水缸", "sub": "结尾", "text": "'南无阿弥陀佛'", "color": "gold"}
+      {
+        "title": "猫（无名）",
+        "sub": "叙述者",
+        "text": "'咱家是猫'",
+        "color": "main"
+      },
+      {
+        "title": "苦沙弥",
+        "sub": "教师",
+        "text": "胃病与假发",
+        "color": "family"
+      },
+      {
+        "title": "迷亭",
+        "sub": "美学家",
+        "text": "瞎扯大师",
+        "color": "family"
+      },
+      {
+        "title": "金田夫人",
+        "sub": "资本家",
+        "text": "大鼻子·金钱",
+        "color": "antagonist"
+      },
+      {
+        "title": "水缸",
+        "sub": "结尾",
+        "text": "'南无阿弥陀佛'",
+        "color": "gold"
+      }
     ]
   }
 }
