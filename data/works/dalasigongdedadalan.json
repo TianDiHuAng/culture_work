@@ -1,0 +1,104 @@
+{
+  "id": "dalasigongdedadalan",
+  "title": "达拉斯贡的达达兰",
+  "original_title": "Les Aventures prodigieuses de Tartarin de Tarascon",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪70年代",
+  "genre": "长篇小说（讽刺喜剧）",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "daude",
+  "author_name": "阿尔丰斯·都德",
+  "year_display": "1872年",
+  "year_sort": 1872,
+  "background": [
+    "出版（B497）：《达拉斯贡的达达兰的奇异历险》（1872）“当时反响不佳，不过其冒险的主人公如今被视为天真与自夸的漫画形象而为人称道”。",
+    "前驱（B497）：《夏帕坦，猎狮者》（1863）的猎狮英雄“可视为作者未来的达达兰的最初草图”——取材于1861至1862年冬的阿尔及利亚之行。",
+    "笔调（B497）：《达拉斯贡的达达兰》的“反浪漫的反讽”。"
+  ],
+  "outline": [
+    "达达兰：塔尔拉斯贡的自夸者（B497）。",
+    "猎狮：远征阿尔及利亚（通说解读）。",
+    "反讽：南方性格的漫画（B497）。",
+    "后来的纠正：《阿莱城的姑娘》的悲调（B497）。"
+  ],
+  "characters": [
+    {
+      "name": "达达兰",
+      "identity": "主人公",
+      "note": "天真与自夸的漫画形象（B497）"
+    },
+    {
+      "name": "夏帕坦",
+      "identity": "猎狮者",
+      "note": "达达兰的前身（B497）"
+    }
+  ],
+  "themes": [
+    "天真与自夸（B497）。",
+    "反浪漫的反讽（B497）。",
+    "南方的神话（B497）。"
+  ],
+  "influence": [
+    {
+      "text": "《Alphonse Daudet — Encyclopaedia Britannica》（B497）：（1872）“its adventurous hero is now celebrated as a caricature of naïveté and boastfulness”（B497）。",
+      "source": "B497"
+    },
+    {
+      "text": "B497 载记：他把南方看作“天生热情、艺术而感性”，与北方的道德和理智的严谨相对。",
+      "source": "B497"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "俚语与南方风俗。"
+    ],
+    "editions": [
+      "通行中译《达拉斯贡的达达兰》/《达拉斯贡城的达达兰》。",
+      "法文原版 Les Aventures prodigieuses de Tartarin de Tarascon（1872）。"
+    ],
+    "order": "都德最广为人知的人物。"
+  },
+  "pending": [
+    "通行译名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B497"
+  ],
+  "year_source": "B497",
+  "author_source": "B497",
+  "related_works": [
+    "mofangxinzha",
+    "xiaodongxi",
+    "xingqiyigushiji"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "达拉斯贡的达达兰",
+    "root": {
+      "label": "达达兰"
+    },
+    "children": [
+      {
+        "label": "自夸",
+        "sub": "天真"
+      },
+      {
+        "label": "猎狮",
+        "sub": "阿尔及利亚"
+      },
+      {
+        "label": "反讽",
+        "sub": "反浪漫"
+      },
+      {
+        "label": "1872",
+        "sub": "出版"
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "xiaodongxi",
+  "title": "小东西",
+  "original_title": "Le Petit Chose",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪60年代",
+  "genre": "长篇小说（半自传）",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "daude",
+  "author_name": "阿尔丰斯·都德",
+  "year_display": "1868年",
+  "year_sort": 1868,
+  "background": [
+    "出版（B497）：半自传体小说《小东西》（1868）。",
+    "素材（B497）：他在阿莱的一所学校任学监六个月，以被解职告终，“后来经过增删点缀，成了这部小说的主题”。",
+    "语调（B497）：“there is more sympathy and anxiety than irony in Le Petit Chose”。"
+  ],
+  "outline": [
+    "南方：丝绸商人之家的破产（B497）。",
+    "学监：阿莱学校的六个月（B497）。",
+    "巴黎：投奔兄长（通说解读）。",
+    "温情：多于反讽的同情（B497）。"
+  ],
+  "characters": [
+    {
+      "name": "丹尼尔·艾赛特",
+      "identity": "主人公",
+      "note": "“小东西”（姓名据通说）"
+    },
+    {
+      "name": "母亲",
+      "identity": "人物",
+      "note": "温柔的保护者（通说解读）"
+    }
+  ],
+  "themes": [
+    "童年与漂泊（通说解读）。",
+    "同情多于反讽（B497）。",
+    "半自传（B497）。"
+  ],
+  "influence": [
+    {
+      "text": "《Alphonse Daudet — Encyclopaedia Britannica》（B497）：（1868）半自传体小说，取材于他任学监的经历（B497）。",
+      "source": "B497"
+    },
+    {
+      "text": "B497 载记：1857年父母破产，他不得不放弃升学的希望。",
+      "source": "B497"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "19世纪中叶的法国外省。"
+    ],
+    "editions": [
+      "通行中译《小东西》。",
+      "法文原版 Le Petit Chose（1868）。"
+    ],
+    "order": "先读。"
+  },
+  "pending": [
+    "人物姓名据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B497"
+  ],
+  "year_source": "B497",
+  "author_source": "B497",
+  "related_works": [
+    "dalasigongdedadalan",
+    "mofangxinzha",
+    "xingqiyigushiji"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "小东西",
+    "steps": [
+      {
+        "title": "破产",
+        "text": "里昂"
+      },
+      {
+        "title": "学监",
+        "text": "阿莱"
+      },
+      {
+        "title": "巴黎",
+        "text": "兄长"
+      },
+      {
+        "title": "同情",
+        "text": "温情"
+      }
+    ]
+  }
+}

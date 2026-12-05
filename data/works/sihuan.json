@@ -1,0 +1,105 @@
+{
+  "id": "sihuan",
+  "title": "死缓",
+  "original_title": "Mort à crédit",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "celine",
+  "author_name": "路易-费迪南·塞利纳",
+  "year_display": "1936年",
+  "year_sort": 1936,
+  "background": [
+    "出版（B498）：《死缓》（1936）——“a similarly bleak portrayal of a world bereft of value, beauty, and decency”。",
+    "脉络（B498）：紧随《长夜行》之后，同属“他两部著名的早期小说”。",
+    "地位（B498）：与《长夜行》并称“他两部著名的早期小说”。"
+  ],
+  "outline": [
+    "童年：巴黎的贫困与幻想（通说解读）。",
+    "父母：小市民的挣扎（通说解读）。",
+    "学徒与漂泊（通说解读）。",
+    "无价值、无美、无体面的世界（B498）。"
+  ],
+  "characters": [
+    {
+      "name": "费迪南",
+      "identity": "主人公",
+      "note": "挣扎的少年（通说解读）"
+    },
+    {
+      "name": "父亲",
+      "identity": "小职员",
+      "note": "保险公司职员（通说解读）"
+    },
+    {
+      "name": "母亲",
+      "identity": "人物",
+      "note": "经营小店（通说解读）"
+    }
+  ],
+  "themes": [
+    "毫无价值、美与体面的世界（B498）。",
+    "贫困与幻想（通说解读）。",
+    "阴郁（B498）。"
+  ],
+  "influence": [
+    {
+      "text": "《Louis-Ferdinand Céline — Encyclopaedia Britannica》（B498）：（1936）“a similarly bleak portrayal of a world bereft of value, beauty, and decency”（B498）。",
+      "source": "B498"
+    },
+    {
+      "text": "通说：英文书名直译为“分期付款的死亡”，点出其反讽（待核）。",
+      "source": "B498"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "回旋往复的口语句法。"
+    ],
+    "editions": [
+      "通行中译《死缓》。",
+      "法文原版 Mort à crédit（1936）。"
+    ],
+    "order": "后于《长夜行》。"
+  },
+  "pending": [
+    "人物与情节据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B498"
+  ],
+  "year_source": "B498",
+  "author_source": "B498",
+  "related_works": [
+    "changyexing",
+    "congyigechengbaodaolingyigechengbao"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "死缓",
+    "steps": [
+      {
+        "title": "童年",
+        "text": "贫困"
+      },
+      {
+        "title": "父母",
+        "text": "挣扎"
+      },
+      {
+        "title": "漂泊",
+        "text": "学徒"
+      },
+      {
+        "title": "世界",
+        "text": "阴郁"
+      }
+    ]
+  }
+}

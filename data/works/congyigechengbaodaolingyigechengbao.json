@@ -1,0 +1,100 @@
+{
+  "id": "congyigechengbaodaolingyigechengbao",
+  "title": "从一个城堡到另一个城堡",
+  "original_title": "D’un château l’autre",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "celine",
+  "author_name": "路易-费迪南·塞利纳",
+  "year_display": "1957年",
+  "year_sort": 1957,
+  "background": [
+    "出版（B498）：晚期三部曲之一——《从一个城堡到另一个城堡》（1957）《北方》（1960）《里戈东》（1969），“depict World War II as seen from within Germany”。",
+    "经历（B498）：他经德国逃往丹麦，在丹麦被囚一年多；1951年巴黎的军事法庭给予特赦后回到法国。",
+    "评价（B498）：“they are viewed by some critics as equal in power and style to his two celebrated early novels”。"
+  ],
+  "outline": [
+    "流亡：战争末期从德国内部所见（B498）。",
+    "城堡：从一座到另一座（通说解读）。",
+    "丹麦：囚禁与引渡的要求（B498）。",
+    "回归：恢复行医并继续写作（B498）。"
+  ],
+  "characters": [
+    {
+      "name": "叙述者",
+      "identity": "主人公",
+      "note": "流亡的医生（通说解读）"
+    },
+    {
+      "name": "同伴",
+      "identity": "人物",
+      "note": "与他一同流亡的人（通说，待核）"
+    }
+  ],
+  "themes": [
+    "从德国内部看到的二战（B498）。",
+    "流亡与囚禁（B498）。",
+    "晚期风格（B498）。"
+  ],
+  "influence": [
+    {
+      "text": "《Louis-Ferdinand Céline — Encyclopaedia Britannica》（B498）：（1957）晚期三部曲之一，“viewed by some critics as equal in power and style to his two celebrated early novels”（B498）。",
+      "source": "B498"
+    },
+    {
+      "text": "B498 载记：他的声誉在战争期间及其后因其“日益恶毒而歇斯底里的厌世”而下降。",
+      "source": "B498"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "跳跃的口语与典故。"
+    ],
+    "editions": [
+      "中译《从一个城堡到另一个城堡》（待核）。",
+      "法文原版 D’un château l’autre（1957）。"
+    ],
+    "order": "后于两部早期小说。"
+  },
+  "pending": [
+    "中译本书名与情节据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B498"
+  ],
+  "year_source": "B498",
+  "author_source": "B498",
+  "related_works": [
+    "changyexing",
+    "sihuan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "从一个城堡到另一个城堡",
+    "cards": [
+      {
+        "title": "三部曲",
+        "text": "晚期"
+      },
+      {
+        "title": "流亡",
+        "text": "德国"
+      },
+      {
+        "title": "丹麦",
+        "text": "囚禁"
+      },
+      {
+        "title": "1951",
+        "text": "特赦"
+      }
+    ]
+  }
+}

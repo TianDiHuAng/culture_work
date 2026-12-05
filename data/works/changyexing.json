@@ -1,0 +1,103 @@
+{
+  "id": "changyexing",
+  "title": "长夜行",
+  "original_title": "Voyage au bout de la nuit",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "celine",
+  "author_name": "路易-费迪南·塞利纳",
+  "year_display": "1932年",
+  "year_sort": 1932,
+  "background": [
+    "出版（B498）：他“以第一部小说《长夜行》（1932）成名——写一个人痛苦而无望地寻找意义，风格激烈而支离，使其作者成为20世纪法国文学的重要革新者”。",
+    "作者（B498）：1928年他在巴黎郊区开业行医，业余写作。",
+    "评价（B498）：“a French writer and physician who, while admired for his talent, is better known for his antisemitism and misanthropy”。"
+  ],
+  "outline": [
+    "主人公：从战场到殖民地的浪游（通说解读）。",
+    "寻求：痛苦而无望地寻找意义（B498）。",
+    "风格：激烈而支离（B498）。",
+    "世界观：绝望与非道德（B498）。"
+  ],
+  "characters": [
+    {
+      "name": "费迪南·巴尔达米",
+      "identity": "主人公",
+      "note": "军人与浪游者（通说解读）"
+    },
+    {
+      "name": "罗班松",
+      "identity": "同伴",
+      "note": "同他一道漂泊的人（通说解读）"
+    }
+  ],
+  "themes": [
+    "无望的寻求（B498）。",
+    "20世纪法国文学的革新（B498）。",
+    "绝望与非道德（B498）。"
+  ],
+  "influence": [
+    {
+      "text": "《Louis-Ferdinand Céline — Encyclopaedia Britannica》（B498）：（1932）“written in a vehement and disjointed style that marked its author as a major innovator of 20th-century French literature”（B498）。",
+      "source": "B498"
+    },
+    {
+      "text": "B498 载记：30年代塞利纳享有很高的声誉。",
+      "source": "B498"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "口语、俚语与断裂的句法。"
+    ],
+    "editions": [
+      "通行中译《长夜行》/《茫茫黑夜漫游》。",
+      "法文原版 Voyage au bout de la nuit（1932）。"
+    ],
+    "order": "塞利纳的首选。"
+  },
+  "pending": [
+    "通行译名与人物姓名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B498"
+  ],
+  "year_source": "B498",
+  "author_source": "B498",
+  "related_works": [
+    "congyigechengbaodaolingyigechengbao",
+    "sihuan"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "长夜行",
+    "root": {
+      "label": "巴尔达米"
+    },
+    "children": [
+      {
+        "label": "战场",
+        "sub": "一战"
+      },
+      {
+        "label": "殖民地",
+        "sub": "非洲"
+      },
+      {
+        "label": "美国",
+        "sub": "底特律"
+      },
+      {
+        "label": "绝望",
+        "sub": "寻求"
+      }
+    ]
+  }
+}

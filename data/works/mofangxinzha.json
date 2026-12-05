@@ -1,0 +1,106 @@
+{
+  "id": "mofangxinzha",
+  "title": "磨坊信札",
+  "original_title": "Lettres de mon moulin",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪60年代",
+  "genre": "短篇故事集",
+  "genre_group": "故事集",
+  "language": "法语",
+  "author_id": "daude",
+  "author_name": "阿尔丰斯·都德",
+  "year_display": "1869年",
+  "year_sort": 1869,
+  "background": [
+    "出版（B497）：《磨坊信札》（1869）的若干篇章回忆了1862年底他在科西嘉度过的冬天。",
+    "风格（B497）：其中“有一种近似点彩派与印象派画家的写实主义”，取代了《达拉斯贡的达达兰》的反浪漫反讽。",
+    "作者（B497）：都德“如今主要作为写法国南方外省生活的感伤故事的作者为人铭记”。"
+  ],
+  "outline": [
+    "普罗旺斯：风车与南方的故事（通说解读）。",
+    "1860年结识菲德利克·米斯特拉尔，唤醒了他对南方生活的热情（B497）。",
+    "写实：外省生活的细节（B497）。",
+    "诗与温情（B497）。"
+  ],
+  "characters": [
+    {
+      "name": "叙述者",
+      "identity": "磨坊主人",
+      "note": "在磨坊里写信的“我”（通说解读）"
+    },
+    {
+      "name": "米斯特拉尔",
+      "identity": "人物",
+      "note": "普罗旺斯语复兴的领袖（B497 提及）"
+    }
+  ],
+  "themes": [
+    "法国南方的生活（B497）。",
+    "印象派式的写实（B497）。",
+    "真相与幻想的调和（B497）。"
+  ],
+  "influence": [
+    {
+      "text": "《Alphonse Daudet — Encyclopaedia Britannica》（B497）：（1869）“His winter in Corsica at the end of 1862 is recalled in passages of his Lettres de mon moulin (1869)”（B497）。",
+      "source": "B497"
+    },
+    {
+      "text": "B497 载记：他认为小说应当是“永不会有历史的人的历史”。",
+      "source": "B497"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "普罗旺斯的风物与方言。"
+    ],
+    "editions": [
+      "通行中译《磨坊信札》/《磨坊书简》。",
+      "法文原版 Lettres de mon moulin（1869）。"
+    ],
+    "order": "都德的入口。"
+  },
+  "pending": [
+    "通行译名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B497"
+  ],
+  "year_source": "B497",
+  "author_source": "B497",
+  "related_works": [
+    "dalasigongdedadalan",
+    "xiaodongxi",
+    "xingqiyigushiji"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "磨坊信札",
+    "center": {
+      "label": "磨坊信札"
+    },
+    "nodes": [
+      {
+        "label": "磨坊"
+      },
+      {
+        "label": "普罗旺斯"
+      },
+      {
+        "label": "米斯特拉尔"
+      },
+      {
+        "label": "科西嘉"
+      },
+      {
+        "label": "写实"
+      },
+      {
+        "label": "诗"
+      }
+    ]
+  }
+}

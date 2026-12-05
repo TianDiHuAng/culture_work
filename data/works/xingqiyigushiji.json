@@ -1,0 +1,95 @@
+{
+  "id": "xingqiyigushiji",
+  "title": "星期一故事集",
+  "original_title": "Les Contes du lundi",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪70年代",
+  "genre": "短篇故事集",
+  "genre_group": "故事集",
+  "language": "法语",
+  "author_id": "daude",
+  "author_name": "阿尔丰斯·都德",
+  "year_display": "1873年",
+  "year_sort": 1873,
+  "background": [
+    "出版（B497）：第二部短篇集《星期一故事集》（1873）——普法战争“对他的写作影响深远，可由此书判断”。",
+    "经历（B497）：战争中他应征入伍，1871年公社的恐怖期间逃离巴黎。",
+    "语调（B497）：“there is more sympathy and anxiety than irony in Le Petit Chose and Contes du lundi”。"
+  ],
+  "outline": [
+    "普法战争：1870年的法国（B497）。",
+    "名篇：《最后一课》《柏林之围》（通说解读）。",
+    "乡土与爱国的温情（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "叙述者",
+      "identity": "讲故事的人",
+      "note": "以乡土故事寄托忧思（通说解读）"
+    }
+  ],
+  "themes": [
+    "普法战争（B497）。",
+    "同情与忧虑（B497）。",
+    "乡土之情（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Alphonse Daudet — Encyclopaedia Britannica》（B497）：（1873）第二部短篇集，见于“普法战争对他的写作影响深远”的评断（B497）。",
+      "source": "B497"
+    },
+    {
+      "text": "通说：《最后一课》以阿尔萨斯割让为题材，长期入选中学语文教材（待核）。",
+      "source": "B497"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "1870年代的政治语境。"
+    ],
+    "editions": [
+      "通行中译《星期一故事集》/《星期一的故事》。",
+      "法文原版 Les Contes du lundi（1873）。"
+    ],
+    "order": "选读名篇。"
+  },
+  "pending": [
+    "名篇篇名据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B497"
+  ],
+  "year_source": "B497",
+  "author_source": "B497",
+  "related_works": [
+    "dalasigongdedadalan",
+    "mofangxinzha",
+    "xiaodongxi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "星期一故事集",
+    "cards": [
+      {
+        "title": "普法战争",
+        "text": "1870"
+      },
+      {
+        "title": "最后一课",
+        "text": "名篇"
+      },
+      {
+        "title": "柏林之围",
+        "text": "名篇"
+      },
+      {
+        "title": "同情",
+        "text": "忧虑"
+      }
+    ]
+  }
+}
