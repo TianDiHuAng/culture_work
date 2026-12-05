@@ -1,0 +1,105 @@
+{
+  "id": "famu",
+  "title": "伐木",
+  "original_title": "Holzfällen",
+  "region": "奥地利",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "bernhard",
+  "author_name": "托马斯·伯恩哈德",
+  "year_display": "1984年",
+  "year_sort": 1984,
+  "background": [
+    "出版（B504）：“After its publication in 1984 his novel Holzfällen (Woodcutters, or Cutting Timber: An Irritation) was seized by police for allegedly criticizing a public figure.”",
+    "性质（B504）：英文题名兼有“An Irritation（一种恼怒）”之义。",
+    "风格（B504）：复杂的叙事结构。"
+  ],
+  "outline": [
+    "艺术家晚宴：一个戏剧晚会的宴席（通说解读）。",
+    "讽刺：对艺术界的揭发（通说解读）。",
+    "风波：被警方扣押（B504）。"
+  ],
+  "characters": [
+    {
+      "name": "叙述者",
+      "identity": "作家",
+      "note": "坐在圈手椅里的旁观者（通说解读）"
+    },
+    {
+      "name": "演员们",
+      "identity": "群像",
+      "note": "宴席上的宾客（通说解读）"
+    }
+  ],
+  "themes": [
+    "对奥地利文化界的讽刺（B504）。",
+    "社会不公（B504）。",
+    "争议与诉讼（B504）。"
+  ],
+  "influence": [
+    {
+      "text": "《Thomas Bernhard — Encyclopaedia Britannica》（B504）：（1984）“was seized by police for allegedly criticizing a public figure”（B504）。",
+      "source": "B504"
+    },
+    {
+      "text": "通说：此书曾因被指影射他人而遭奥地利法院判决停止发行（待核）。",
+      "source": "B504"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "长句与讽刺。"
+    ],
+    "editions": [
+      "通行中译《伐木》。",
+      "德文原版 Holzfällen（1984）。"
+    ],
+    "order": "后于《严寒》。"
+  },
+  "pending": [
+    "情节与诉讼细节据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B504"
+  ],
+  "year_source": "B504",
+  "author_source": "B504",
+  "related_works": [
+    "shihuiyao",
+    "yanhan",
+    "yingxiongguangchang"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "伐木",
+    "center": {
+      "label": "伐木"
+    },
+    "nodes": [
+      {
+        "label": "晚宴"
+      },
+      {
+        "label": "演员"
+      },
+      {
+        "label": "讽刺"
+      },
+      {
+        "label": "扣押"
+      },
+      {
+        "label": "1984"
+      },
+      {
+        "label": "奥地利"
+      }
+    ]
+  }
+}

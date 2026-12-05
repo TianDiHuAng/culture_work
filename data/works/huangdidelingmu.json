@@ -1,0 +1,94 @@
+{
+  "id": "huangdidelingmu",
+  "title": "皇帝的陵墓",
+  "original_title": "Die Kapuzinergruft",
+  "region": "奥地利",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "josephroth",
+  "author_name": "约瑟夫·罗特",
+  "year_display": "1938年",
+  "year_sort": 1938,
+  "background": [
+    "出版（B503）：“Die Kapuzinergruft (1938; “The Capuchin Tomb”) is an example.”——流亡时期所写六部小说之一，体现他“日益增长的怀旧”。",
+    "背景（B503）：1933年他移居巴黎，“在那里度过余生”。",
+    "主题（B503）：“In his final years he viewed the past with increasing nostalgia”。"
+  ],
+  "outline": [
+    "流亡：帝国崩塌后的岁月（通说解读）。",
+    "怀旧：对哈布斯堡时代的追念（B503）。",
+    "嘉布遣会修士的墓穴：皇室的传统葬地（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "特罗塔家的后人",
+      "identity": "主人公",
+      "note": "帝国的遗民（通说解读）"
+    }
+  ],
+  "themes": [
+    "怀旧（B503）。",
+    "帝国的消逝（B503）。",
+    "父子相续（B503）。"
+  ],
+  "influence": [
+    {
+      "text": "《Joseph Roth — Encyclopaedia Britannica》（B503）：（1938）流亡时期六部小说之一（B503）。",
+      "source": "B503"
+    },
+    {
+      "text": "通说：本书是《拉德茨基进行曲》的续篇（待核）。",
+      "source": "B503"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "通说与史实的交织。"
+    ],
+    "editions": [
+      "通行中译《皇帝的陵墓》/《嘉布遣会墓穴》。",
+      "德文原版 Die Kapuzinergruft（1938）。"
+    ],
+    "order": "后于《拉德茨基进行曲》。"
+  },
+  "pending": [
+    "通行译名与人物待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B503"
+  ],
+  "year_source": "B503",
+  "author_source": "B503",
+  "related_works": [
+    "chenmodexianzhi",
+    "ladecijijinxingqu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "皇帝的陵墓",
+    "steps": [
+      {
+        "title": "1933",
+        "text": "流亡"
+      },
+      {
+        "title": "怀旧",
+        "text": "往昔"
+      },
+      {
+        "title": "墓穴",
+        "text": "帝陵"
+      },
+      {
+        "title": "1938",
+        "text": "出版"
+      }
+    ]
+  }
+}

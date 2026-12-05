@@ -1,0 +1,101 @@
+{
+  "id": "yingxiongguangchang",
+  "title": "英雄广场",
+  "original_title": "Heldenplatz",
+  "region": "奥地利",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "话剧",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "bernhard",
+  "author_name": "托马斯·伯恩哈德",
+  "year_display": "1988年（1988年11月首演）",
+  "year_sort": 1988,
+  "background": [
+    "首演（B504）：“Even before its premiere in November 1988, Bernhard’s last play, Heldenplatz (“Heroes’ Square”), a bleak indictment of anti-Semitism in contemporary Austria, provoked violent protests.”",
+    "地位（B504）：他最后一部剧作。",
+    "其他剧作（B504）：《鲍里斯的节日》（1968）《狩猎集会》（1974）《习惯的力量》（1974）《表象骗人》（1983）。"
+  ],
+  "outline": [
+    "教授的自杀（通说解读）。",
+    "遗孀：仿佛听见英雄广场上的欢呼（通说解读）。",
+    "控诉：当代奥地利的反犹主义（B504）。",
+    "首演前的激烈抗议（B504）。"
+  ],
+  "characters": [
+    {
+      "name": "教授",
+      "identity": "死者",
+      "note": "自杀的学者（通说解读）"
+    },
+    {
+      "name": "教授的遗孀",
+      "identity": "人物",
+      "note": "活在往昔的回忆里（通说解读）"
+    }
+  ],
+  "themes": [
+    "反犹主义（B504）。",
+    "对奥地利文化的悲观（B504）。",
+    "争议（B504）。"
+  ],
+  "influence": [
+    {
+      "text": "《Thomas Bernhard — Encyclopaedia Britannica》（B504）：（1988）“a bleak indictment of anti-Semitism in contemporary Austria, provoked violent protests”（B504）。",
+      "source": "B504"
+    },
+    {
+      "text": "B504 载记：1973年他因排演之争把《知名人士》从萨尔茨堡音乐节撤回。",
+      "source": "B504"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "长篇的独白。"
+    ],
+    "editions": [
+      "通行中译《英雄广场》。",
+      "德文原版 Heldenplatz（1988）。"
+    ],
+    "order": "伯恩哈德戏剧的首选。"
+  },
+  "pending": [
+    "人物与情节据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B504"
+  ],
+  "year_source": "B504",
+  "author_source": "B504",
+  "related_works": [
+    "famu",
+    "shihuiyao",
+    "yanhan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "英雄广场",
+    "cards": [
+      {
+        "title": "1988",
+        "text": "最后剧作"
+      },
+      {
+        "title": "教授",
+        "text": "自杀"
+      },
+      {
+        "title": "控诉",
+        "text": "反犹主义"
+      },
+      {
+        "title": "首演",
+        "text": "抗议"
+      }
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "chenmodexianzhi",
+  "title": "沉默的先知",
+  "original_title": "Der stumme Prophet",
+  "region": "奥地利",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "josephroth",
+  "author_name": "约瑟夫·罗特",
+  "year_display": "1966年出版（据 B503 写于1929年）",
+  "year_sort": 1966,
+  "background": [
+    "出版（B503）：“Der stumme Prophet (1966; The Silent Prophet), the story of a failed revolutionary, was written in 1929.”",
+    "记者（B503）：战后他在维也纳与柏林当记者，“1923至1932年为《法兰克福报》的固定撰稿人”。",
+    "时代（B503）：他“关注衰亡与垂死传统的时代里个人道德英雄的困境”。"
+  ],
+  "outline": [
+    "失败的革命者（B503）。",
+    "1929年：写于战间期（B503）。",
+    "1966年：身后出版（B503）。"
+  ],
+  "characters": [
+    {
+      "name": "先知",
+      "identity": "主人公",
+      "note": "失败的革命者（B503）"
+    }
+  ],
+  "themes": [
+    "失败的革命者（B503）。",
+    "个人道德英雄（B503）。"
+  ],
+  "influence": [
+    {
+      "text": "《Joseph Roth — Encyclopaedia Britannica》（B503）：（写于1929年，1966年出版）“the story of a failed revolutionary”（B503）。",
+      "source": "B503"
+    },
+    {
+      "text": "通说：主人公以苏联政治家皮亚塔科夫、拉柯夫斯基等人为原型（待核）。",
+      "source": "B503"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "苏联题材的历史背景。"
+    ],
+    "editions": [
+      "中译（待核）。",
+      "德文原版 Der stumme Prophet（1966）。"
+    ],
+    "order": "后于两部长篇。"
+  },
+  "pending": [
+    "情节据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B503"
+  ],
+  "year_source": "B503",
+  "author_source": "B503",
+  "related_works": [
+    "huangdidelingmu",
+    "ladecijijinxingqu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "沉默的先知",
+    "cards": [
+      {
+        "title": "1929",
+        "text": "写成"
+      },
+      {
+        "title": "1966",
+        "text": "出版"
+      },
+      {
+        "title": "革命者",
+        "text": "失败"
+      },
+      {
+        "title": "道德",
+        "text": "英雄"
+      }
+    ]
+  }
+}

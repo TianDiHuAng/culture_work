@@ -1,0 +1,99 @@
+{
+  "id": "shihuiyao",
+  "title": "石灰窑",
+  "original_title": "Das Kalkwerk",
+  "region": "奥地利",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "bernhard",
+  "author_name": "托马斯·伯恩哈德",
+  "year_display": "1970年",
+  "year_sort": 1970,
+  "background": [
+    "出版（B504）：“In such novels as Verstörung (1967; “Derangement,” Eng. trans. Gargoyles), Das Kalkwerk (1970; The Lime Works), and Korrektur (1975; Corrections), he combined complex narrative structure with an increasingly misanthropic philosophy.”",
+    "地位（B504）：其代表小说之一。",
+    "风格（B504）：复杂的叙事结构。"
+  ],
+  "outline": [
+    "隐居者：废弃石灰窑中的发明家（通说解读）。",
+    "困守：与妹妹的病态关系（通说解读）。",
+    "听觉的执念（通说解读）。",
+    "复杂的叙事结构（B504）。"
+  ],
+  "characters": [
+    {
+      "name": "隐居的发明家",
+      "identity": "主人公",
+      "note": "离群索居（通说解读）"
+    }
+  ],
+  "themes": [
+    "复杂的叙事结构（B504）。",
+    "日益厌世的哲学（B504）。",
+    "孤立（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Thomas Bernhard — Encyclopaedia Britannica》（B504）：（1970）B504 列为结合“复杂的叙事结构与日益厌世的哲学”的小说之一。",
+      "source": "B504"
+    },
+    {
+      "text": "通说：本书于1973年改编为电影（待核）。",
+      "source": "B504"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "单声道的独白。"
+    ],
+    "editions": [
+      "通行中译《石灰窑》（待核）。",
+      "德文原版 Das Kalkwerk（1970）。"
+    ],
+    "order": "后于《严寒》。"
+  },
+  "pending": [
+    "通行译名与人物待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B504"
+  ],
+  "year_source": "B504",
+  "author_source": "B504",
+  "related_works": [
+    "famu",
+    "yanhan",
+    "yingxiongguangchang"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "石灰窑",
+    "root": {
+      "label": "石灰窑"
+    },
+    "children": [
+      {
+        "label": "康拉德",
+        "sub": "隐居"
+      },
+      {
+        "label": "妹妹",
+        "sub": "困守"
+      },
+      {
+        "label": "执念",
+        "sub": "听觉"
+      },
+      {
+        "label": "1970",
+        "sub": "出版"
+      }
+    ]
+  }
+}

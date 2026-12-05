@@ -1,0 +1,100 @@
+{
+  "id": "yanhan",
+  "title": "严寒",
+  "original_title": "Frost",
+  "region": "奥地利",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "bernhard",
+  "author_name": "托马斯·伯恩哈德",
+  "year_display": "1963年",
+  "year_sort": 1963,
+  "background": [
+    "出版（B504）：“Bernhard achieved little success with several collections of poetry in the late 1950s, but in 1963 he gained notoriety with his first novel, Frost (Eng. trans. Frost).”",
+    "作者（B504）：在肺结核疗养院“从威胁生命的昏迷与反复住院（1948—1951）中挺过来之后，他在萨尔茨堡与维也纳学习音乐与戏剧”。",
+    "基调（B504）：“deeply pessimistic about modern civilization in general and Austrian culture in particular”。"
+  ],
+  "outline": [
+    "山中：一次探访（通说解读）。",
+    "严寒：风景与心灵的崩解（通说解读）。",
+    "疾病与死亡（B504 主题）。"
+  ],
+  "characters": [
+    {
+      "name": "隐居的画家",
+      "identity": "人物",
+      "note": "离群索居的艺术家（通说解读）"
+    },
+    {
+      "name": "来访者",
+      "identity": "叙述者",
+      "note": "被派往山中的人（通说解读）"
+    }
+  ],
+  "themes": [
+    "死亡（B504）。",
+    "悲观（B504）。",
+    "以首部小说成名（B504）。"
+  ],
+  "influence": [
+    {
+      "text": "《Thomas Bernhard — Encyclopaedia Britannica》（B504）：（1963）“he gained notoriety with his first novel, Frost”（B504）。",
+      "source": "B504"
+    },
+    {
+      "text": "B504 载记：他“探索死亡、社会不公与人的苦难”。",
+      "source": "B504"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "绵长反复的句法。"
+    ],
+    "editions": [
+      "通行中译《严寒》。",
+      "德文原版 Frost（1963）。"
+    ],
+    "order": "伯恩哈德小说的入口。"
+  },
+  "pending": [
+    "人物与情节据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B504"
+  ],
+  "year_source": "B504",
+  "author_source": "B504",
+  "related_works": [
+    "famu",
+    "shihuiyao",
+    "yingxiongguangchang"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "严寒",
+    "steps": [
+      {
+        "title": "1963",
+        "text": "首部"
+      },
+      {
+        "title": "画家",
+        "text": "隐居"
+      },
+      {
+        "title": "严寒",
+        "text": "崩解"
+      },
+      {
+        "title": "成名",
+        "text": "恶名"
+      }
+    ]
+  }
+}

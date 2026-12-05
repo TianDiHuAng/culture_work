@@ -1,0 +1,103 @@
+{
+  "id": "ladecijijinxingqu",
+  "title": "拉德茨基进行曲",
+  "original_title": "Radetzkymarsch",
+  "region": "奥地利",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "josephroth",
+  "author_name": "约瑟夫·罗特",
+  "year_display": "1932年",
+  "year_sort": 1932,
+  "background": [
+    "地位（B503）：“Radetzkymarsch (1932; Radetzky March), considered his best novel, an excellent portrait of the latter days of the monarchy.”",
+    "主题（B503）：他“尤其在其后期小说中哀悼一个稳定时代的消逝——他视之为哈布斯堡帝国一战前的最后岁月”。",
+    "人物（B503）：“the aged emperor Francis Joseph appears repeatedly as a paternal figure”。"
+  ],
+  "outline": [
+    "特罗塔家族：三代人与帝国（通说解读）。",
+    "老皇帝弗兰茨·约瑟夫：反复出现的父亲形象（B503）。",
+    "父子关系的难题（B503）。",
+    "君主制末日的出色肖像（B503）。"
+  ],
+  "characters": [
+    {
+      "name": "特罗塔家族",
+      "identity": "主人公群",
+      "note": "索尔费里诺英雄的后人（通说解读）"
+    },
+    {
+      "name": "弗兰茨·约瑟夫皇帝",
+      "identity": "皇帝",
+      "note": "反复出现的父亲形象（B503）"
+    }
+  ],
+  "themes": [
+    "君主制末日的肖像（B503）。",
+    "父子关系（B503）。",
+    "个人道德英雄在衰亡时代的困境（B503）。"
+  ],
+  "influence": [
+    {
+      "text": "《Joseph Roth — Encyclopaedia Britannica》（B503）：（1932）“considered his best novel, an excellent portrait of the latter days of the monarchy”（B503）。",
+      "source": "B503"
+    },
+    {
+      "text": "B503 载记：他关注“衰亡与垂死传统的时代里个人道德英雄的困境”。",
+      "source": "B503"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "帝国晚期的人物与地名。"
+    ],
+    "editions": [
+      "通行中译《拉德茨基进行曲》。",
+      "德文原版 Radetzkymarsch（1932）。"
+    ],
+    "order": "约瑟夫·罗特的首选。"
+  },
+  "pending": [
+    "家族人物的姓名据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B503"
+  ],
+  "year_source": "B503",
+  "author_source": "B503",
+  "related_works": [
+    "chenmodexianzhi",
+    "huangdidelingmu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "拉德茨基进行曲",
+    "root": {
+      "label": "特罗塔家族"
+    },
+    "children": [
+      {
+        "label": "老皇帝",
+        "sub": "父亲形象"
+      },
+      {
+        "label": "父子",
+        "sub": "难题"
+      },
+      {
+        "label": "帝国",
+        "sub": "末日"
+      },
+      {
+        "label": "1932",
+        "sub": "杰作"
+      }
+    ]
+  }
+}
