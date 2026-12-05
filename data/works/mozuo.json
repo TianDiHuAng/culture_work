@@ -1,0 +1,118 @@
+{
+  "id": "mozuo",
+  "title": "魔戒",
+  "original_title": "The Lord of the Rings",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说（奇幻）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "tolkien",
+  "author_name": "托尔金",
+  "year_display": "1954—1955年",
+  "year_sort": 1954,
+  "background": [
+    "出版（B469）：《魔戒》1954至1955年出版；它“并非三部曲，尽管常以三部出版”——《护戒同盟》《双塔奇兵》《王者归来》。",
+    "完成（B469）：托尔金把写完此书归功于C.S.刘易斯与“吉光社”（Inklings）的鼓励。",
+    "地位（B469）：“到21世纪之交已以约30种语言售出5000余万册”。"
+  ],
+  "outline": [
+    "护戒同盟：魔戒远征队成立（通说解读）。",
+    "双塔奇兵：洛汗与刚铎之战（通说解读）。",
+    "王者归来：末日火山与王的归来（通说解读）。",
+    "灰港：精灵西去（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "弗罗多·巴金斯",
+      "identity": "主人公",
+      "note": "持戒人（通说解读）"
+    },
+    {
+      "name": "山姆·甘姆吉",
+      "identity": "园丁",
+      "note": "忠实的同伴（通说解读）"
+    },
+    {
+      "name": "甘道夫",
+      "identity": "巫师",
+      "note": "白袍巫师（通说解读）"
+    },
+    {
+      "name": "阿拉贡",
+      "identity": "王位继承人",
+      "note": "刚铎的继承人（通说解读）"
+    },
+    {
+      "name": "咕噜",
+      "identity": "前持戒者",
+      "note": "被魔戒扭曲的生物（通说解读）"
+    }
+  ],
+  "themes": [
+    "权力与腐蚀：魔戒（通说解读）。",
+    "善的坚忍：平凡者的使命（通说解读）。",
+    "高奇幻的开创（B469）。"
+  ],
+  "influence": [
+    {
+      "text": "《J.R.R. Tolkien — Encyclopaedia Britannica》（B469）：1954—1955年出版；到21世纪之交售出5000余万册，“开创了高奇幻类型”（B469）。",
+      "source": "B469"
+    },
+    {
+      "text": "B469 载记：它的成功“使其他作家得以靠写奇幻小说为生”。",
+      "source": "B469"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "篇幅与架空历史。"
+    ],
+    "editions": [
+      "通行中译《魔戒》（译林/文景，待核）。",
+      "英文原版 The Lord of the Rings（1954—1955）。"
+    ],
+    "order": "三部顺读。"
+  },
+  "pending": [
+    "各卷中译书名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B469"
+  ],
+  "year_source": "B469",
+  "author_source": "B469",
+  "related_works": [
+    "huobiteren",
+    "jinglingbaosui"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "魔戒",
+    "root": {
+      "label": "护戒同盟"
+    },
+    "children": [
+      {
+        "label": "弗罗多",
+        "sub": "持戒人"
+      },
+      {
+        "label": "双塔",
+        "sub": "洛汗与刚铎"
+      },
+      {
+        "label": "王者归来",
+        "sub": "末日火山"
+      },
+      {
+        "label": "灰港",
+        "sub": "精灵西去"
+      }
+    ]
+  }
+}

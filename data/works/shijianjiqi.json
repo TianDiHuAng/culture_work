@@ -1,0 +1,101 @@
+{
+  "id": "shijianjiqi",
+  "title": "时间机器",
+  "original_title": "The Time Machine",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "长篇小说（科幻）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "wells",
+  "author_name": "赫伯特·乔治·威尔斯",
+  "year_display": "1895年",
+  "year_sort": 1895,
+  "background": [
+    "出版（B470）：以《时间机器》（1895）为开端，威尔斯“开始了一系列科幻小说，显示他是极具独创性的作家”。",
+    "声誉（B470）：由此赢得“未来预言者”的名声。",
+    "风格（B470）：他的想象力“在最得意处并不像凡尔纳那种相对机械的预言”。"
+  ],
+  "outline": [
+    "晚会：时间旅行者的演示（通说解读）。",
+    "公元802701年：埃洛伊与莫洛克（通说解读）。",
+    "地下：莫洛克的世界（通说解读）。",
+    "归来：无人相信的故事（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "时间旅行者",
+      "identity": "主人公",
+      "note": "维多利亚的科学人（通说解读）"
+    },
+    {
+      "name": "威娜",
+      "identity": "埃洛伊人",
+      "note": "旅行者的朋友（通说解读）"
+    }
+  ],
+  "themes": [
+    "阶级的分化的解剖（通说解读）。",
+    "时间的第四维（通说解读）。",
+    "预言者的想象力（B470）。"
+  ],
+  "influence": [
+    {
+      "text": "《H.G. Wells — Encyclopaedia Britannica》（B470）：（1895）“began a series of science fiction novels that revealed him as a writer of marked originality”。",
+      "source": "B470"
+    },
+    {
+      "text": "B470 载记：威尔斯“以《时间机器》《星际战争》等科幻小说最为知名”。",
+      "source": "B470"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "维多利亚时代的科学语汇。"
+    ],
+    "editions": [
+      "通行中译《时间机器》。",
+      "英文原版 The Time Machine（1895）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B470"
+  ],
+  "year_source": "B470",
+  "author_source": "B470",
+  "related_works": [
+    "tuonuobanggai",
+    "xingjizhanzheng",
+    "haidiliangwaili"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "时间机器",
+    "steps": [
+      {
+        "title": "晚会",
+        "text": "时间旅行者"
+      },
+      {
+        "title": "802701",
+        "text": "埃洛伊"
+      },
+      {
+        "title": "地下",
+        "text": "莫洛克"
+      },
+      {
+        "title": "归来",
+        "text": "无人相信"
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "tuonuobanggai",
+  "title": "托诺-邦盖",
+  "original_title": "Tono-Bungay",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪头十年",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "wells",
+  "author_name": "赫伯特·乔治·威尔斯",
+  "year_display": "1909年",
+  "year_sort": 1909,
+  "background": [
+    "出版（B470）：威尔斯后来“决定放弃科幻，转而写下层中产阶级生活的喜剧小说”——《基普斯》（1905）《托诺-邦盖》（1909）《波利先生的历史》（1910）。",
+    "对象（B470）：这些小说“揭示了职员、店员与低薪教师的希望与挫折”，此前小说中罕有如此同情的处理。",
+    "性质（通说解读）：以第一人称写的“发迹史”。"
+  ],
+  "outline": [
+    "学徒：乔治的出身（通说解读）。",
+    "发迹：万灵药“托诺-邦盖”（通说解读）。",
+    "幻灭：暴发的代价（通说解读）。",
+    "毁灭：炸毁（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "乔治·庞德里弗",
+      "identity": "叙述者",
+      "note": "出身贫寒的化学师（通说解读）"
+    },
+    {
+      "name": "爱德华·庞德里弗",
+      "identity": "叔父",
+      "note": "暴发的推销商（通说解读）"
+    }
+  ],
+  "themes": [
+    "下层中产阶级的希望与挫折（B470）。",
+    "资本与广告的讽刺（通说解读）。",
+    "从科幻到社会喜剧（B470）。"
+  ],
+  "influence": [
+    {
+      "text": "《H.G. Wells — Encyclopaedia Britannica》（B470）：（1909）“comic novels of lower middle-class life”之一。",
+      "source": "B470"
+    },
+    {
+      "text": "通说：本书被视为威尔斯最出色的非科幻小说（待核）。",
+      "source": "B470"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "爱德华时代的商业语汇。"
+    ],
+    "editions": [
+      "中译《托诺-邦盖》（待核）。",
+      "英文原版 Tono-Bungay（1909）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本书名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B470"
+  ],
+  "year_source": "B470",
+  "author_source": "B470",
+  "related_works": [
+    "shijianjiqi",
+    "xingjizhanzheng"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "托诺-邦盖",
+    "cards": [
+      {
+        "title": "学徒",
+        "text": "乔治的出身"
+      },
+      {
+        "title": "发迹",
+        "text": "万灵药"
+      },
+      {
+        "title": "幻灭",
+        "text": "暴发的代价"
+      },
+      {
+        "title": "毁灭",
+        "text": "炸毁"
+      }
+    ]
+  }
+}

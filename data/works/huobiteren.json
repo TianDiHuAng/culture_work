@@ -1,0 +1,115 @@
+{
+  "id": "huobiteren",
+  "title": "霍比特人",
+  "original_title": "The Hobbit",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "长篇童话（奇幻）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "tolkien",
+  "author_name": "托尔金",
+  "year_display": "1937年",
+  "year_sort": 1937,
+  "background": [
+    "出版（B469）：1937年《霍比特人》出版，“附有作者自绘的插图”；这部童书使他成名。",
+    "起源（通说解读）：为子女所讲的“地洞里有一个霍比特人”的故事。",
+    "背景（B469）：托尔金“在写作知名作品之前就开始创造他的精灵语言”。"
+  ],
+  "outline": [
+    "不速之客：甘道夫与十三个矮人（通说解读）。",
+    "旅途：食人妖、精灵与幽暗密林（通说解读）。",
+    "孤山：恶龙斯毛格（通说解读）。",
+    "归来：“那里再回到这里”（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "比尔博·巴金斯",
+      "identity": "主人公",
+      "note": "霍比特人，意外踏上征途（通说解读）"
+    },
+    {
+      "name": "甘道夫",
+      "identity": "巫师",
+      "note": "促成冒险的人（通说解读）"
+    },
+    {
+      "name": "索林·橡木盾",
+      "identity": "矮人首领",
+      "note": "复国的国王（通说解读）"
+    },
+    {
+      "name": "斯毛格",
+      "identity": "恶龙",
+      "note": "孤山的霸主（通说解读）"
+    }
+  ],
+  "themes": [
+    "平凡者的成长（通说解读）。",
+    "贪婪与家园（通说解读）。",
+    "中洲世界的开创（B469）。"
+  ],
+  "influence": [
+    {
+      "text": "《J.R.R. Tolkien — Encyclopaedia Britannica》（B469）：1937年出版，“with pictures by the author”，使作者成名（B469）。",
+      "source": "B469"
+    },
+    {
+      "text": "B469 载记：托尔金是“以其童书《霍比特人》成名的英国作家与学者”。",
+      "source": "B469"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "中古风格的语汇。"
+    ],
+    "editions": [
+      "通行中译《霍比特人》。",
+      "英文原版 The Hobbit（1937）。"
+    ],
+    "order": "先于《魔戒》读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B469"
+  ],
+  "year_source": "B469",
+  "author_source": "B469",
+  "related_works": [
+    "jinglingbaosui",
+    "mozuo"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "霍比特人",
+    "center": {
+      "label": "霍比特人"
+    },
+    "nodes": [
+      {
+        "label": "比尔博"
+      },
+      {
+        "label": "甘道夫"
+      },
+      {
+        "label": "索林"
+      },
+      {
+        "label": "斯毛格"
+      },
+      {
+        "label": "孤山"
+      },
+      {
+        "label": "幽暗密林"
+      }
+    ]
+  }
+}

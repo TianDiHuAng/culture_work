@@ -1,0 +1,105 @@
+{
+  "id": "jinglingbaosui",
+  "title": "精灵宝钻",
+  "original_title": "The Silmarillion",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "神话集（奇幻）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "tolkien",
+  "author_name": "托尔金",
+  "year_display": "1977年（身后出版）",
+  "year_sort": 1977,
+  "background": [
+    "刊行（B469）：《精灵宝钻》1977年出版——托尔金把它留给幼子克里斯托弗整理出版。",
+    "性质（通说解读）：中洲的创世神话与精灵宝钻的传说，是《魔戒》背后的上古史。",
+    "语言（B469）：托尔金“在写作知名作品之前就开始创造他的精灵语言”。"
+  ],
+  "outline": [
+    "埃努的大乐章：创世（通说解读）。",
+    "精灵宝钻：费艾诺与三颗宝石（通说解读）。",
+    "背叛与战争：诺多族的命运（通说解读）。",
+    "终曲：魔戒时代的序（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "费艾诺",
+      "identity": "精灵",
+      "note": "宝钻的铸造者（通说解读）"
+    },
+    {
+      "name": "魔苟斯",
+      "identity": "黑暗魔王",
+      "note": "最初的恶（通说解读）"
+    },
+    {
+      "name": "贝伦与露西恩",
+      "identity": "凡人与精灵",
+      "note": "爱情与宝钻（通说解读）"
+    }
+  ],
+  "themes": [
+    "创世与堕落（通说解读）。",
+    "语言先于作品（B469）。",
+    "神话的营造（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《J.R.R. Tolkien — Encyclopaedia Britannica》（B469）：（1977）由幼子克里斯托弗编辑出版。",
+      "source": "B469"
+    },
+    {
+      "text": "通说：本书是中洲世界神话体系的核心文本（待核）。",
+      "source": "B469"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "经院式的文体与名目繁多。"
+    ],
+    "editions": [
+      "通行中译《精灵宝钻》。",
+      "英文原版 The Silmarillion（1977）。"
+    ],
+    "order": "最后读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B469"
+  ],
+  "year_source": "B469",
+  "author_source": "B469",
+  "related_works": [
+    "huobiteren",
+    "mozuo"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "精灵宝钻",
+    "steps": [
+      {
+        "title": "创世",
+        "text": "大乐章"
+      },
+      {
+        "title": "宝钻",
+        "text": "费艾诺"
+      },
+      {
+        "title": "战争",
+        "text": "诺多族"
+      },
+      {
+        "title": "终曲",
+        "text": "魔戒的序"
+      }
+    ]
+  }
+}
