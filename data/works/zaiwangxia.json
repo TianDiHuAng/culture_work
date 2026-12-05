@@ -1,0 +1,109 @@
+{
+  "id": "zaiwangxia",
+  "title": "在网下",
+  "original_title": "Under the Net",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "murdoch",
+  "author_name": "艾丽丝·默多克",
+  "year_display": "1954年",
+  "year_sort": 1954,
+  "background": [
+    "出版（B492）：最早出版的是论著《萨特：浪漫的理性主义者》（1953），随后是两部小说《在网下》（1954）与《逃离巫师》（1956），“因其智性、机智与高度严肃而受人赞赏”。",
+    "特色（B492）：这些特质“连同丰富的喜剧感与分析复杂的两性关系中张力与复杂性的才能，继续成为她作品的特色”。",
+    "整体（B492）：“Her novels typically have convoluted plots in which innumerable characters representing different philosophical positions undergo kaleidoscopic changes in their relations with each other.”"
+  ],
+  "outline": [
+    "杰克·多纳休：伦敦的穷作家（通说解读）。",
+    "寻找：失联的朋友与恋人（通说解读）。",
+    "网：语言与谎言之网（通说解读）。",
+    "结论：现实的偶然与自由（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "杰克·多纳休",
+      "identity": "主人公",
+      "note": "兼职翻译、作家（通说解读）"
+    },
+    {
+      "name": "安娜·昆顿",
+      "identity": "歌手",
+      "note": "杰克追求的女人（通说解读）"
+    },
+    {
+      "name": "雨果·贝尔丰德",
+      "identity": "朋友",
+      "note": "哲学家般的富人（通说解读）"
+    }
+  ],
+  "themes": [
+    "智性与喜剧（B492）。",
+    "语言与真实（通说解读）。",
+    "代表不同哲学立场的人物（B492）。"
+  ],
+  "influence": [
+    {
+      "text": "《Iris Murdoch — Encyclopaedia Britannica》（B492）：（1954）“admired for their intelligence, wit, and high seriousness”（B492）。",
+      "source": "B492"
+    },
+    {
+      "text": "通说：本书曾入选“20世纪百大英语小说”之类的书单（待核）。",
+      "source": "B492"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "伦敦文人与戏仿的语调。"
+    ],
+    "editions": [
+      "通行中译《在网下》/《网之下》。",
+      "英文原版 Under the Net（1954）。"
+    ],
+    "order": "默多克小说的入口。"
+  },
+  "pending": [
+    "通行译名与人物待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B492"
+  ],
+  "year_source": "B492",
+  "author_source": "B492",
+  "related_works": [
+    "dahaiadahai",
+    "heiwangzi",
+    "zhong_murdoch"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "在网下",
+    "root": {
+      "label": "杰克"
+    },
+    "children": [
+      {
+        "label": "安娜",
+        "sub": "歌手"
+      },
+      {
+        "label": "雨果",
+        "sub": "朋友"
+      },
+      {
+        "label": "网",
+        "sub": "语言"
+      },
+      {
+        "label": "1954",
+        "sub": "首部小说"
+      }
+    ]
+  }
+}

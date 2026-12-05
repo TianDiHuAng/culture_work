@@ -1,0 +1,106 @@
+{
+  "id": "putaoyuan",
+  "title": "葡萄园",
+  "original_title": "Vineland",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "pynchon",
+  "author_name": "托马斯·品钦",
+  "year_display": "1990年",
+  "year_sort": 1990,
+  "background": [
+    "出版（B491）：《葡萄园》1990年出版，“以1984年北加利福尼亚一个虚构的小镇开篇”。",
+    "人物（B491）：主人公佐伊德·惠勒是“一个失意的昔日嬉皮、大麻种植者、14岁的普雷里的单亲父亲，孩子长期不在的母亲曾是激进活动家”。",
+    "题旨（B491）：“The novel’s plot pits the idealism of the 1960s against the materialism and Reagan-era policies of the 1980s.”"
+  ],
+  "outline": [
+    "1984：北加州的小镇（B491）。",
+    "佐伊德与女儿普雷里（B491）。",
+    "缺席的母亲：激进活动家（B491）。",
+    "60年代的理想对80年代的里根时代（B491）。"
+  ],
+  "characters": [
+    {
+      "name": "佐伊德·惠勒",
+      "identity": "主人公",
+      "note": "失意的昔日嬉皮、大麻种植者（B491）"
+    },
+    {
+      "name": "普雷里",
+      "identity": "女儿",
+      "note": "14岁（B491）"
+    },
+    {
+      "name": "母亲",
+      "identity": "缺席者",
+      "note": "长期的激进活动家（B491）"
+    }
+  ],
+  "themes": [
+    "60年代理想主义对80年代物质主义（B491）。",
+    "家庭与政治（B491）。",
+    "黑色幽默（B491）。"
+  ],
+  "influence": [
+    {
+      "text": "《Thomas Pynchon — Encyclopaedia Britannica》（B491）：（1990）“Its main character is Zoyd Wheeler...”（B491）。",
+      "source": "B491"
+    },
+    {
+      "text": "B491 载记：安德森2025年的影片是本书的“松散改编”。",
+      "source": "B491"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "加州反文化的语境。"
+    ],
+    "editions": [
+      "通行中译《葡萄园》（译林，待核）。",
+      "英文原版 Vineland（1990）。"
+    ],
+    "order": "后于《拍卖第四十九批》。"
+  },
+  "pending": [
+    "中译本书名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B491"
+  ],
+  "year_source": "B491",
+  "author_source": "B491",
+  "related_works": [
+    "paimaidishijiupi",
+    "v_pinqin",
+    "wanyouyinlizhihong"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "葡萄园",
+    "cards": [
+      {
+        "title": "1984",
+        "text": "北加州"
+      },
+      {
+        "title": "佐伊德",
+        "text": "嬉皮"
+      },
+      {
+        "title": "普雷里",
+        "text": "女儿"
+      },
+      {
+        "title": "理想",
+        "text": "里根时代"
+      }
+    ]
+  }
+}

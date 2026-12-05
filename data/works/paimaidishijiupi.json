@@ -1,0 +1,106 @@
+{
+  "id": "paimaidishijiupi",
+  "title": "拍卖第四十九批",
+  "original_title": "The Crying of Lot 49",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "pynchon",
+  "author_name": "托马斯·品钦",
+  "year_display": "1966年",
+  "year_sort": 1966,
+  "background": [
+    "出版（B491）：《拍卖第四十九批》（1966）。",
+    "情节（B491）：“Pynchon described a woman’s strange quest to discover the mysterious, conspiratorial Tristero System in a futuristic world of closed societies.”",
+    "题旨（B491）：“The novel serves as a condemnation of modern industrialization.”"
+  ],
+  "outline": [
+    "奇特的探寻：一个女人追寻“特里斯特罗”系统（B491）。",
+    "封闭社会的未来世界（B491）。",
+    "阴谋的诱惑（通说解读）。",
+    "结尾：拍卖的哭喊（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "女主人公",
+      "identity": "探寻者",
+      "note": "追寻“特里斯特罗”系统的女人（B491 未具名）"
+    },
+    {
+      "name": "特里斯特罗系统",
+      "identity": "谜团",
+      "note": "神秘的阴谋性系统（B491）"
+    },
+    {
+      "name": "皮尔斯·英弗拉蒂",
+      "identity": "遗嘱人",
+      "note": "她的前男友、房地产大亨（通说解读）"
+    }
+  ],
+  "themes": [
+    "阴谋与偏执（B491）。",
+    "对现代工业化的谴责（B491）。",
+    "封闭社会中的个人（B491）。"
+  ],
+  "influence": [
+    {
+      "text": "《Thomas Pynchon — Encyclopaedia Britannica》（B491）：（1966）“a woman’s strange quest to discover the mysterious, conspiratorial Tristero System”（B491）。",
+      "source": "B491"
+    },
+    {
+      "text": "通说：本书篇幅短小，是进入品钦世界最便捷的入口（待核）。",
+      "source": "B491"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "邮政史与典故。"
+    ],
+    "editions": [
+      "通行中译《拍卖第四十九批》/《四十九号拍品的哭喊》（待核）。",
+      "英文原版 The Crying of Lot 49（1966）。"
+    ],
+    "order": "品钦的入口。"
+  },
+  "pending": [
+    "通行译名与女主人公姓名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B491"
+  ],
+  "year_source": "B491",
+  "author_source": "B491",
+  "related_works": [
+    "putaoyuan",
+    "v_pinqin",
+    "wanyouyinlizhihong"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "拍卖第四十九批",
+    "steps": [
+      {
+        "title": "探寻",
+        "text": "女人"
+      },
+      {
+        "title": "特里斯特罗",
+        "text": "阴谋"
+      },
+      {
+        "title": "封闭社会",
+        "text": "未来"
+      },
+      {
+        "title": "拍卖",
+        "text": "哭喊"
+      }
+    ]
+  }
+}

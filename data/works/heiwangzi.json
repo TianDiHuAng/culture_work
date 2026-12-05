@@ -1,0 +1,106 @@
+{
+  "id": "heiwangzi",
+  "title": "黑王子",
+  "original_title": "The Black Prince",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "murdoch",
+  "author_name": "艾丽丝·默多克",
+  "year_display": "1973年（获詹姆斯·泰特·布莱克纪念奖）",
+  "year_sort": 1973,
+  "background": [
+    "出版（B492）：《黑王子》（1973）获詹姆斯·泰特·布莱克纪念奖。",
+    "情节（B492）：“centers on a middle-aged Shakespeare critic and failed novelist who begins a sexual relationship with the teenage daughter of his rival and former student, a best-selling writer.”",
+    "题名（B492）：“The title alludes to Hamlet, the complicated Freudian dynamics of which permeate the novel’s plot.”"
+  ],
+  "outline": [
+    "批评家：中年的莎士比亚研究者、失败的小说家（B492）。",
+    "少女：对手兼昔日学生的女儿（B492）。",
+    "关系：一段与少女的恋情（B492）。",
+    "《哈姆雷特》：弗洛伊德式的动力贯穿情节（B492）。"
+  ],
+  "characters": [
+    {
+      "name": "布拉德利·皮尔逊",
+      "identity": "主人公",
+      "note": "中年的莎士比亚批评家、失败的小说家（姓名据通说，B492 未具名）"
+    },
+    {
+      "name": "雷切尔",
+      "identity": "少女",
+      "note": "对手之女（姓名据通说）"
+    },
+    {
+      "name": "对手",
+      "identity": "畅销书作家",
+      "note": "主人公昔日的学生（B492）"
+    }
+  ],
+  "themes": [
+    "艺术与爱（通说解读）。",
+    "《哈姆雷特》式的动力（B492）。",
+    "善与恶（B492）。"
+  ],
+  "influence": [
+    {
+      "text": "《Iris Murdoch — Encyclopaedia Britannica》（B492）：（1973）“received the James Tait Black Memorial Prize”（B492）。",
+      "source": "B492"
+    },
+    {
+      "text": "B492 载记：她的小说说明“人虽自以为能理性地掌控自己的生活与行为，实际上却受制于无意识、整个社会的决定性影响及其他更非人的力量”。",
+      "source": "B492"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "戏剧性的心理纠葛。"
+    ],
+    "editions": [
+      "通行中译《黑王子》。",
+      "英文原版 The Black Prince（1973）。"
+    ],
+    "order": "与《大海啊，大海》对读。"
+  },
+  "pending": [
+    "人物姓名据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B492"
+  ],
+  "year_source": "B492",
+  "author_source": "B492",
+  "related_works": [
+    "dahaiadahai",
+    "zaiwangxia",
+    "zhong_murdoch"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "黑王子",
+    "cards": [
+      {
+        "title": "批评家",
+        "text": "中年"
+      },
+      {
+        "title": "少女",
+        "text": "对手之女"
+      },
+      {
+        "title": "哈姆雷特",
+        "text": "题名"
+      },
+      {
+        "title": "1973",
+        "text": "获奖"
+      }
+    ]
+  }
+}

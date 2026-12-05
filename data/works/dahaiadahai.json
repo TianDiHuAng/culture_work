@@ -1,0 +1,111 @@
+{
+  "id": "dahaiadahai",
+  "title": "大海啊，大海",
+  "original_title": "The Sea, the Sea",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "murdoch",
+  "author_name": "艾丽丝·默多克",
+  "year_display": "1978年（获布克奖）",
+  "year_sort": 1978,
+  "background": [
+    "获奖（B492）：“With The Sea, the Sea (1978), Murdoch won the Booker Prize.”",
+    "情节（B492）：写“一位从伦敦退隐到海边孤屋的电影导演兼剧作家”，想在静思中写回忆录，过去与现在的人物纷至沓来。",
+    "影响（B492）：与《黑王子》一样可见莎士比亚的影响，“这次是《暴风雨》”。"
+  ],
+  "outline": [
+    "退隐：海边的孤屋与回忆录（B492）。",
+    "不速之客：过去与现在的人物（B492）。",
+    "旧爱：执念的追寻（通说解读）。",
+    "《暴风雨》式的主题（B492）。"
+  ],
+  "characters": [
+    {
+      "name": "查尔斯·阿罗比",
+      "identity": "主人公",
+      "note": "退休的电影导演兼剧作家（姓名据通说）"
+    },
+    {
+      "name": "哈特莉",
+      "identity": "旧爱",
+      "note": "他执念追寻的初恋（通说解读）"
+    },
+    {
+      "name": "詹姆斯",
+      "identity": "表亲",
+      "note": "神秘的长者（通说解读）"
+    }
+  ],
+  "themes": [
+    "执念与自欺（通说解读）。",
+    "《暴风雨》的影响（B492）。",
+    "权力与爱（B492）。"
+  ],
+  "influence": [
+    {
+      "text": "《Iris Murdoch — Encyclopaedia Britannica》（B492）：（1978）“won the Booker Prize”（B492）。",
+      "source": "B492"
+    },
+    {
+      "text": "B492 载记：她“几乎每隔一年就出版一部新小说”。",
+      "source": "B492"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "自白者的不可靠。"
+    ],
+    "editions": [
+      "通行中译《大海啊，大海》。",
+      "英文原版 The Sea, the Sea（1978）。"
+    ],
+    "order": "布克奖之作，后读。"
+  },
+  "pending": [
+    "通行译名与人物待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B492"
+  ],
+  "year_source": "B492",
+  "author_source": "B492",
+  "related_works": [
+    "heiwangzi",
+    "zaiwangxia",
+    "zhong_murdoch"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "大海啊，大海",
+    "center": {
+      "label": "大海啊，大海"
+    },
+    "nodes": [
+      {
+        "label": "退隐"
+      },
+      {
+        "label": "孤屋"
+      },
+      {
+        "label": "回忆录"
+      },
+      {
+        "label": "旧爱"
+      },
+      {
+        "label": "暴风雨"
+      },
+      {
+        "label": "布克奖"
+      }
+    ]
+  }
+}

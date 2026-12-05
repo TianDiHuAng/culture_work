@@ -1,0 +1,109 @@
+{
+  "id": "wanyouyinlizhihong",
+  "title": "万有引力之虹",
+  "original_title": "Gravity’s Rainbow",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "pynchon",
+  "author_name": "托马斯·品钦",
+  "year_display": "1973年",
+  "year_sort": 1973,
+  "background": [
+    "出版（B491）：《万有引力之虹》（1973）“被广泛视为美国文学最伟大的作品之一”，是“20世纪文学的一部杰作”。",
+    "舞台（B491）：故事“以战后德国一片称为‘试验区’（the Zone）的地区为背景”。",
+    "获奖（B491）：“For his efforts, Pynchon received the National Book Award”。"
+  ],
+  "outline": [
+    "“试验区”：战后德国的废墟（B491）。",
+    "寻觅：一名美国士兵与许多古怪人物寻找一枚秘密的V-2火箭（B491）。",
+    "叙述：强迫症式的偏执幻想、荒诞怪异的意象与晦涩的数学、科学语言（B491）。",
+    "评价：许多批评家视之为“幻景式的启示录杰作”（B491）。"
+  ],
+  "characters": [
+    {
+      "name": "泰龙·斯洛索普",
+      "identity": "美国士兵",
+      "note": "在“试验区”游荡的主人公（姓名据通说，B491 未具名）"
+    },
+    {
+      "name": "V-2火箭",
+      "identity": "寻觅的目标",
+      "note": "据说发射时能冲破地球的引力屏障（B491）"
+    },
+    {
+      "name": "古怪的人物们",
+      "identity": "群像",
+      "note": "与主人公一同寻找火箭（B491）"
+    }
+  ],
+  "themes": [
+    "现代社会中人的困境（B491）。",
+    "偏执与幻想（B491）。",
+    "黑色幽默与幻想（B491）。"
+  ],
+  "influence": [
+    {
+      "text": "《Thomas Pynchon — Encyclopaedia Britannica》（B491）：（1973）“a tour de force in 20th-century literature”；获美国国家图书奖（B491）。",
+      "source": "B491"
+    },
+    {
+      "text": "B491 载记：德利罗说“仿佛海明威某一天死了，品钦第二天出生，小说就此骤然从纯粹的现实主义变为更宇宙性的东西”。",
+      "source": "B491"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "篇幅、科学与数学语汇。"
+    ],
+    "editions": [
+      "通行中译《万有引力之虹》（译林，待核）。",
+      "英文原版 Gravity’s Rainbow（1973）。"
+    ],
+    "order": "先读《拍卖第四十九批》再读。"
+  },
+  "pending": [
+    "主人公姓名据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B491"
+  ],
+  "year_source": "B491",
+  "author_source": "B491",
+  "related_works": [
+    "paimaidishijiupi",
+    "putaoyuan",
+    "v_pinqin"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "万有引力之虹",
+    "root": {
+      "label": "试验区"
+    },
+    "children": [
+      {
+        "label": "士兵",
+        "sub": "游荡"
+      },
+      {
+        "label": "V-2",
+        "sub": "火箭"
+      },
+      {
+        "label": "偏执",
+        "sub": "幻想"
+      },
+      {
+        "label": "1973",
+        "sub": "国家图书奖"
+      }
+    ]
+  }
+}

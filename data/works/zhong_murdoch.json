@@ -1,0 +1,106 @@
+{
+  "id": "zhong_murdoch",
+  "title": "钟",
+  "original_title": "The Bell",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "murdoch",
+  "author_name": "艾丽丝·默多克",
+  "year_display": "1958年",
+  "year_sort": 1958,
+  "background": [
+    "出版（B492）：“With what is perhaps her finest book, The Bell (1958), Murdoch began to attain wide recognition as a novelist.”",
+    "背景（B492）：“Set among an Anglican lay community attached to a Benedictine convent, the novel examines morality, sex, religion, and the nature of good and evil.”",
+    "作者（B492）：1948年当选牛津圣安妮学院研究员，在那里教哲学至1963年。"
+  ],
+  "outline": [
+    "社区：本笃会修道院附属的圣公会平信徒团体（B492）。",
+    "新钟与旧钟的传说（通说解读）。",
+    "道德与性（B492）。",
+    "善与恶的本质（B492）。"
+  ],
+  "characters": [
+    {
+      "name": "保罗·格林菲尔",
+      "identity": "社区领袖",
+      "note": "平信徒团体的负责人（通说解读）"
+    },
+    {
+      "name": "凯瑟琳",
+      "identity": "见习修女",
+      "note": "与保罗的纠葛（通说解读）"
+    },
+    {
+      "name": "多拉·格林菲尔",
+      "identity": "保罗之妻",
+      "note": "逃离又归来的女人（通说解读）"
+    }
+  ],
+  "themes": [
+    "道德、性、宗教（B492）。",
+    "善与恶的本质（B492）。",
+    "信仰与欲望（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Iris Murdoch — Encyclopaedia Britannica》（B492）：（1958）“perhaps her finest book”（B492）。",
+      "source": "B492"
+    },
+    {
+      "text": "B492 载记：她的小说把对20世纪中产职业人士生活的写实观察与“属于恐怖、怪诞与狂野喜剧的离奇事件”交织在一起。",
+      "source": "B492"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "宗教生活的语境。"
+    ],
+    "editions": [
+      "通行中译《钟》。",
+      "英文原版 The Bell（1958）。"
+    ],
+    "order": "先于《大海啊，大海》。"
+  },
+  "pending": [
+    "人物姓名据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B492"
+  ],
+  "year_source": "B492",
+  "author_source": "B492",
+  "related_works": [
+    "dahaiadahai",
+    "heiwangzi",
+    "zaiwangxia"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "钟",
+    "steps": [
+      {
+        "title": "社区",
+        "text": "平信徒"
+      },
+      {
+        "title": "新钟",
+        "text": "旧钟"
+      },
+      {
+        "title": "道德",
+        "text": "性"
+      },
+      {
+        "title": "善恶",
+        "text": "本质"
+      }
+    ]
+  }
+}

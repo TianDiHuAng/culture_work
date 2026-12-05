@@ -1,0 +1,105 @@
+{
+  "id": "v_pinqin",
+  "title": "V.",
+  "original_title": "V.",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "pynchon",
+  "author_name": "托马斯·品钦",
+  "year_display": "1963年（获福克纳基金会奖）",
+  "year_sort": 1963,
+  "background": [
+    "出版（B491）：1963年以第一部小说《V.》获福克纳基金会奖。",
+    "情节（B491）：“a whimsical, cynically absurd tale of a middle-aged Englishman’s search for “V.,” an elusive supernatural adventuress appearing in various guises at critical periods in European history.”",
+    "背景（B491）：此前他在纽约格林尼治村写短篇并写长篇，1960年起任波音飞机公司的技术写作员，两年后离职专事写作。"
+  ],
+  "outline": [
+    "寻觅：一个中年英国人寻找“V.”（B491）。",
+    "化身：“V.”在欧洲历史的关键时刻以各种面目出现（B491）。",
+    "笔调：离奇而冷嘲荒诞（B491）。"
+  ],
+  "characters": [
+    {
+      "name": "中年英国人",
+      "identity": "寻觅者",
+      "note": "寻找“V.”的主人公（B491）"
+    },
+    {
+      "name": "V.",
+      "identity": "寻觅的对象",
+      "note": "难以捉摸的超自然女冒险家（B491）"
+    }
+  ],
+  "themes": [
+    "寻找与幻灭（通说解读）。",
+    "欧洲历史的关键时刻（B491）。",
+    "冷嘲的荒诞（B491）。"
+  ],
+  "influence": [
+    {
+      "text": "《Thomas Pynchon — Encyclopaedia Britannica》（B491）：（1963）“won the Faulkner Foundation Award for his first novel, V.”（B491）。",
+      "source": "B491"
+    },
+    {
+      "text": "通说：主人公为本杰·普罗费恩，另一条线索是赫伯特·斯坦西尔对“V.”的追索（待核）。",
+      "source": "B491"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "多线叙述与典故。"
+    ],
+    "editions": [
+      "通行中译《V.》（译林，待核）。",
+      "英文原版 V.（1963）。"
+    ],
+    "order": "品钦的第一部长篇。"
+  },
+  "pending": [
+    "中译本书名与人物待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B491"
+  ],
+  "year_source": "B491",
+  "author_source": "B491",
+  "related_works": [
+    "paimaidishijiupi",
+    "putaoyuan",
+    "wanyouyinlizhihong"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "V.",
+    "center": {
+      "label": "V."
+    },
+    "nodes": [
+      {
+        "label": "寻觅"
+      },
+      {
+        "label": "英国人"
+      },
+      {
+        "label": "化身"
+      },
+      {
+        "label": "欧洲历史"
+      },
+      {
+        "label": "荒诞"
+      },
+      {
+        "label": "1963"
+      }
+    ]
+  }
+}
