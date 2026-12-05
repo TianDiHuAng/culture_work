@@ -1,0 +1,101 @@
+{
+  "id": "sitailuo",
+  "title": "斯泰洛",
+  "original_title": "Stello",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪30年代",
+  "genre": "哲理小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "vigny",
+  "author_name": "维尼",
+  "year_display": "1832年",
+  "year_sort": 1832,
+  "background": [
+    "出版（B452）：《斯泰洛》（1832）。",
+    "形式（B452）：以“黑医生”（Doctor Noir——代表维尼自己的理智）与斯泰洛的对话写成。",
+    "问题（B452）：诗人在政治权力面前何以自处。"
+  ],
+  "outline": [
+    "黑医生与诗人斯泰洛对谈（B452）。",
+    "诗人在权力下受难的故事（通说解读）。",
+    "诊断：社会对诗人的敌意（通说解读）。",
+    "药方：退守孤寂（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "斯泰洛",
+      "identity": "诗人",
+      "note": "求诊的年轻诗人（B452）"
+    },
+    {
+      "name": "黑医生",
+      "identity": "对话者",
+      "note": "代表维尼自己的理智（B452）"
+    }
+  ],
+  "themes": [
+    "诗人与权力（B452）。",
+    "纯粹的精神：“象牙塔”的前奏（通说解读）。",
+    "对话体的哲思（B452）。"
+  ],
+  "influence": [
+    {
+      "text": "《Alfred-Victor, comte de Vigny — Encyclopaedia Britannica》（B452）：（1832）——黑医生与斯泰洛的对话，考察诗人与政治权力的关系。",
+      "source": "B452"
+    },
+    {
+      "text": "B452 载记：维尼是“法国浪漫主义作家中最具哲思的一位”。",
+      "source": "B452"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "对话体的议论。"
+    ],
+    "editions": [
+      "中译《斯泰洛》（待核）。",
+      "法文原版 Stello（1832）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B452"
+  ],
+  "year_source": "B452",
+  "author_source": "B452",
+  "related_works": [
+    "chateteng",
+    "junrendenuyiyuweida",
+    "sangmasi"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "诗人与权力",
+    "steps": [
+      {
+        "title": "对谈",
+        "text": "黑医生与斯泰洛"
+      },
+      {
+        "title": "受难",
+        "text": "诗人的故事"
+      },
+      {
+        "title": "诊断",
+        "text": "社会的敌意"
+      },
+      {
+        "title": "药方",
+        "text": "退守孤寂"
+      }
+    ]
+  }
+}

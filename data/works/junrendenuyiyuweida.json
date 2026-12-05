@@ -1,0 +1,96 @@
+{
+  "id": "junrendenuyiyuweida",
+  "title": "军人的奴役与伟大",
+  "original_title": "Servitude et grandeur militaires",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪30年代",
+  "genre": "短篇故事集",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "vigny",
+  "author_name": "维尼",
+  "year_display": "1835年",
+  "year_sort": 1835,
+  "background": [
+    "出版（B452）：《军人的奴役与伟大》（1835）。",
+    "题材（B452）：写“士兵的尊严与苦难”。",
+    "肖像（B452）：勒诺上尉被称为“人类伟大的一幅深刻肖像”。"
+  ],
+  "outline": [
+    "军令：服从的屈辱（通说解读）。",
+    "勒诺上尉：军官的尊严（B452）。",
+    "劳役与荣耀：军队生活的双重性（通说解读）。",
+    "终：伟大的默默无闻（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "勒诺上尉",
+      "identity": "军官",
+      "note": "“人类伟大的一幅深刻肖像”（B452）"
+    }
+  ],
+  "themes": [
+    "服从与尊严：士兵的双重处境（B452）。",
+    "沉默的伟大（B452）。",
+    "军旅生涯的写实（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Alfred-Victor, comte de Vigny — Encyclopaedia Britannica》（B452）：（1835）——写“士兵的尊严与苦难”。",
+      "source": "B452"
+    },
+    {
+      "text": "通说：此书对后来写军旅生活的作家（如托尔斯泰）有所影响（待核）。",
+      "source": "B452"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "19世纪军制背景。"
+    ],
+    "editions": [
+      "中译《军人的奴役与伟大》（待核）。",
+      "法文原版 Servitude et grandeur militaires（1835）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B452"
+  ],
+  "year_source": "B452",
+  "author_source": "B452",
+  "related_works": [
+    "chateteng",
+    "sangmasi",
+    "sitailuo"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "士兵的尊严与苦难",
+    "cards": [
+      {
+        "title": "军令",
+        "text": "服从的屈辱"
+      },
+      {
+        "title": "勒诺上尉",
+        "text": "人类的伟大"
+      },
+      {
+        "title": "劳役",
+        "text": "军队的双重性"
+      },
+      {
+        "title": "荣耀",
+        "text": "默默无闻"
+      }
+    ]
+  }
+}
