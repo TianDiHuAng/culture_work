@@ -1,0 +1,106 @@
+{
+  "id": "moguodemihuntang",
+  "title": "魔鬼的迷魂汤",
+  "original_title": "Die Elixiere des Teufels",
+  "region": "德国",
+  "era": "近代",
+  "era_detail": "19世纪头十年",
+  "genre": "长篇小说（哥特）",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "hoffmann",
+  "author_name": "E.T.A.霍夫曼",
+  "year_display": "1815—1816年",
+  "year_sort": 1815,
+  "background": [
+    "出版（B495）：“Die Elixiere des Teufels, 2 vol. (1815–16; The Devil’s Elixir)”是霍夫曼的另一部长篇小说。",
+    "背景（通说解读）：修道院出身的梅达杜斯因一瓶迷魂药而卷入罪恶与双重身份。",
+    "特色（B495）：“In his stories Hoffmann skillfully combined wild flights of imagination with vivid and convincing examinations of human character and psychology.”"
+  ],
+  "outline": [
+    "修士：梅达杜斯的不安（通说解读）。",
+    "药：一瓶传承自修道院的药酒（通说解读）。",
+    "分身：与主人公相貌相同的人（通说解读）。",
+    "审判与忏悔（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "梅达杜斯",
+      "identity": "主人公",
+      "note": "被欲望与药酒驱使的修士（通说解读）"
+    },
+    {
+      "name": "维克托林",
+      "identity": "分身",
+      "note": "与主人公相貌相同（通说解读）"
+    },
+    {
+      "name": "欧蕾莉",
+      "identity": "女子",
+      "note": "被卷入命案（通说解读）"
+    }
+  ],
+  "themes": [
+    "分身与双重身份（通说解读）。",
+    "狂人、幽灵与自动机器的诡谲氛围（B495）。",
+    "怪诞与恐怖（B495）。"
+  ],
+  "influence": [
+    {
+      "text": "《E.T.A. Hoffmann — Encyclopaedia Britannica》（B495）：（1815—1816）霍夫曼的两部长篇小说之一（B495）。",
+      "source": "B495"
+    },
+    {
+      "text": "B495 载记：他的故事以反讽的方式“揭示人性中悲剧性或怪诞的一面”。",
+      "source": "B495"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "哥特小说的罪与罚结构。"
+    ],
+    "editions": [
+      "通行中译《魔鬼的迷魂汤》/《魔鬼的万灵药》（待核）。",
+      "德文原版 Die Elixiere des Teufels（1815—1816）。"
+    ],
+    "order": "后于《雄猫穆尔的生活观》。"
+  },
+  "pending": [
+    "通行译名与人物待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B495"
+  ],
+  "year_source": "B495",
+  "author_source": "B495",
+  "related_works": [
+    "sailapiwengxiongdi",
+    "sharen",
+    "xiongmaomuerdeshenghuoguan"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "魔鬼的迷魂汤",
+    "steps": [
+      {
+        "title": "修士",
+        "text": "不安"
+      },
+      {
+        "title": "药",
+        "text": "药酒"
+      },
+      {
+        "title": "分身",
+        "text": "谋杀"
+      },
+      {
+        "title": "忏悔",
+        "text": "审判"
+      }
+    ]
+  }
+}

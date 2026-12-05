@@ -1,0 +1,101 @@
+{
+  "id": "sailapiwengxiongdi",
+  "title": "塞拉皮翁兄弟",
+  "original_title": "Die Serapionsbrüder",
+  "region": "德国",
+  "era": "近代",
+  "era_detail": "19世纪头十年",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "德语",
+  "author_id": "hoffmann",
+  "author_name": "E.T.A.霍夫曼",
+  "year_display": "1819—1821年",
+  "year_sort": 1819,
+  "background": [
+    "出版（B495）：“His later story collections, Nachtstücke, 2 parts (1817...), and Die Serapionsbrüder, 4 vol. (1819–21...), were popular in England, the United States, and France.”",
+    "框架（通说解读）：四位友人以“塞拉皮翁”为名结社，聚会时各讲故事。",
+    "影响（B495）：瓦格纳的《纽伦堡的名歌手》（1868）、兴德米特的《卡迪亚克》（1926）与奥芬巴赫的《霍夫曼的故事》（1881）都取材于他的故事。"
+  ],
+  "outline": [
+    "框架：兄弟会的聚谈（通说解读）。",
+    "《斯居德里小姐》：巴黎的珠宝疑案（通说解读）。",
+    "《克雷斯佩尔顾问》：被艺术附身的制琴师（通说解读）。",
+    "各篇：从童话到恐怖与超自然（B495）。"
+  ],
+  "characters": [
+    {
+      "name": "塞拉皮翁兄弟",
+      "identity": "叙述者群",
+      "note": "聚会的友人（通说解读）"
+    },
+    {
+      "name": "克雷斯佩尔顾问",
+      "identity": "人物",
+      "note": "被艺术附身的制琴师（通说解读）"
+    }
+  ],
+  "themes": [
+    "“塞拉皮翁原则”：如实呈现内在的幻象（通说解读）。",
+    "被艺术附身的人物（B495）。",
+    "歌剧的源泉（B495）。"
+  ],
+  "influence": [
+    {
+      "text": "《E.T.A. Hoffmann — Encyclopaedia Britannica》（B495）：（1819—1821）“were popular in England, the United States, and France”（B495）。",
+      "source": "B495"
+    },
+    {
+      "text": "B495 载记：瓦格纳《纽伦堡的名歌手》与兴德米特《卡迪亚克》都取材于《塞拉皮翁兄弟》中的故事。",
+      "source": "B495"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "音乐批评的篇章。"
+    ],
+    "editions": [
+      "通行中译《塞拉皮翁兄弟》。",
+      "德文原版 Die Serapionsbrüder（1819—1821）。"
+    ],
+    "order": "选读名篇。"
+  },
+  "pending": [
+    "通行译名与篇名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B495"
+  ],
+  "year_source": "B495",
+  "author_source": "B495",
+  "related_works": [
+    "moguodemihuntang",
+    "sharen",
+    "xiongmaomuerdeshenghuoguan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "塞拉皮翁兄弟",
+    "cards": [
+      {
+        "title": "框架",
+        "text": "聚谈"
+      },
+      {
+        "title": "斯居德里",
+        "text": "疑案"
+      },
+      {
+        "title": "克雷斯佩尔",
+        "text": "制琴师"
+      },
+      {
+        "title": "歌剧",
+        "text": "源泉"
+      }
+    ]
+  }
+}

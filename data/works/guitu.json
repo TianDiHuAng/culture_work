@@ -1,0 +1,93 @@
+{
+  "id": "guitu",
+  "title": "归途",
+  "original_title": "Der Weg zurück",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "remarque",
+  "author_name": "埃里希·玛丽亚·雷马克",
+  "year_display": "1931年",
+  "year_sort": 1931,
+  "background": [
+    "出版（B496）：“It was followed by a sequel, Der Weg zurück (1931; The Road Back), dealing with the collapse of Germany in 1918.”",
+    "脉络（B496）：《西线无战事》的续篇。",
+    "背景（通说解读）：战后归家的士兵与崩溃中的德国。"
+  ],
+  "outline": [
+    "归来：战后的家乡（通说解读）。",
+    "失落：找不到位置的一代（通说解读）。",
+    "1918：德国的崩溃（B496）。"
+  ],
+  "characters": [
+    {
+      "name": "归来的士兵",
+      "identity": "群像",
+      "note": "战后失落的青年（通说解读）"
+    }
+  ],
+  "themes": [
+    "1918年德国的崩溃（B496）。",
+    "归来的失落（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Erich Maria Remarque — Encyclopaedia Britannica》（B496）：（1931）“a sequel... dealing with the collapse of Germany in 1918”（B496）。",
+      "source": "B496"
+    },
+    {
+      "text": "B496 载记：雷马克1932年离开德国前往瑞士。",
+      "source": "B496"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "战后德国的语境。"
+    ],
+    "editions": [
+      "通行中译《归途》/《西线归来》（待核）。",
+      "德文原版 Der Weg zurück（1931）。"
+    ],
+    "order": "紧接《西线无战事》。"
+  },
+  "pending": [
+    "通行译名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B496"
+  ],
+  "year_source": "B496",
+  "author_source": "B496",
+  "related_works": [
+    "kaixuanmen",
+    "xixianwuzhanshi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "归途",
+    "cards": [
+      {
+        "title": "归来",
+        "text": "家乡"
+      },
+      {
+        "title": "失落",
+        "text": "一代"
+      },
+      {
+        "title": "1918",
+        "text": "崩溃"
+      },
+      {
+        "title": "1931",
+        "text": "续篇"
+      }
+    ]
+  }
+}

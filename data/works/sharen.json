@@ -1,0 +1,116 @@
+{
+  "id": "sharen",
+  "title": "沙人",
+  "original_title": "Der Sandmann",
+  "region": "德国",
+  "era": "近代",
+  "era_detail": "19世纪头十年",
+  "genre": "短篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "hoffmann",
+  "author_name": "E.T.A.霍夫曼",
+  "year_display": "1816年（收入1817年的《夜谈》）",
+  "year_sort": 1816,
+  "background": [
+    "归属（通说，待核）：《沙人》收于1817年出版的《夜谈》，该集“在英美法三国都很受欢迎”（B495）。",
+    "情节（通说解读）：纳塔纳尔自幼被“沙人”的故事惊吓，成年后因一副魔镜与疑似自动机器的奥林匹娅而陷入疯狂。",
+    "特色（B495）：“The weird and mysterious atmosphere of his maniacs, spectres, and automata thus intermingles with an exact and realistic narrative style.”"
+  ],
+  "outline": [
+    "童年：“沙人”的传说（通说解读）。",
+    "眼镜商：科波拉与魔镜（通说解读）。",
+    "奥林匹娅：被当作恋人的自动机器（通说解读）。",
+    "疯狂：从塔楼坠落（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "纳塔纳尔",
+      "identity": "主人公",
+      "note": "被“沙人”传说缠绕的学生（通说解读）"
+    },
+    {
+      "name": "奥林匹娅",
+      "identity": "自动机器",
+      "note": "教授的“女儿”（通说解读）"
+    },
+    {
+      "name": "科波拉",
+      "identity": "眼镜商",
+      "note": "儿时噩梦的化身（通说解读）"
+    },
+    {
+      "name": "克拉拉",
+      "identity": "未婚妻",
+      "note": "清醒的旁观者（通说解读）"
+    }
+  ],
+  "themes": [
+    "狂人与自动机器（B495）。",
+    "幻象与真实（通说解读）。",
+    "精确的写实与诡谲的氛围（B495）。"
+  ],
+  "influence": [
+    {
+      "text": "《E.T.A. Hoffmann — Encyclopaedia Britannica》（B495）：（1817年的《夜谈》）B495 称其故事以反讽揭示“人性中悲剧性或怪诞的一面”。",
+      "source": "B495"
+    },
+    {
+      "text": "通说：弗洛伊德1919年的论文《论恐惑》以本篇为核心文本（待核）。",
+      "source": "B495"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "身份错乱的叙述。"
+    ],
+    "editions": [
+      "中译收入霍夫曼小说集（待核）。",
+      "德文原版 Der Sandmann（1816）。"
+    ],
+    "order": "霍夫曼短篇的首选。"
+  },
+  "pending": [
+    "作年与出处据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B495"
+  ],
+  "year_source": "B495",
+  "author_source": "B495",
+  "related_works": [
+    "moguodemihuntang",
+    "sailapiwengxiongdi",
+    "xiongmaomuerdeshenghuoguan"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "沙人",
+    "center": {
+      "label": "沙人"
+    },
+    "nodes": [
+      {
+        "label": "纳塔纳尔"
+      },
+      {
+        "label": "沙人"
+      },
+      {
+        "label": "科波拉"
+      },
+      {
+        "label": "奥林匹娅"
+      },
+      {
+        "label": "魔镜"
+      },
+      {
+        "label": "疯狂"
+      }
+    ]
+  }
+}

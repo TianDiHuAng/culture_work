@@ -1,0 +1,105 @@
+{
+  "id": "kaixuanmen",
+  "title": "凯旋门",
+  "original_title": "Arc de Triomphe",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "remarque",
+  "author_name": "埃里希·玛丽亚·雷马克",
+  "year_display": "1946年（曾被改编为电影）",
+  "year_sort": 1946,
+  "background": [
+    "出版（B496）：《凯旋门》（1946）是他的其他小说中“获得流行成功并被拍成电影”的一部。",
+    "题材（B496）：他的大多数小说“写的是两次世界大战期间欧洲政治动荡的受害者”。",
+    "评价（B496）：“but none achieved the critical prestige of his first book”。"
+  ],
+  "outline": [
+    "流亡者：战前巴黎的德国难民（通说解读）。",
+    "外科医生：拉斯维克（通说解读）。",
+    "琼·玛杜：他救治的女人（通说解读）。",
+    "报复与失去（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "拉斯维克",
+      "identity": "主人公",
+      "note": "流亡巴黎的德国外科医生（通说解读）"
+    },
+    {
+      "name": "琼·玛杜",
+      "identity": "女主人公",
+      "note": "意大利女人（通说解读）"
+    },
+    {
+      "name": "哈克",
+      "identity": "盖世太保",
+      "note": "拉斯维克追杀的仇人（通说解读）"
+    }
+  ],
+  "themes": [
+    "流亡者（B496）。",
+    "爱与报复（通说解读）。",
+    "政治动荡的受害者（B496）。"
+  ],
+  "influence": [
+    {
+      "text": "《Erich Maria Remarque — Encyclopaedia Britannica》（B496）：（1946）B496 举为“had popular success and were filmed”的例子。",
+      "source": "B496"
+    },
+    {
+      "text": "B496 载记：雷马克1939年赴美，1947年入美国籍。",
+      "source": "B496"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "流亡巴黎的背景。"
+    ],
+    "editions": [
+      "通行中译《凯旋门》。",
+      "德文原版 Arc de Triomphe（1946）。"
+    ],
+    "order": "后于《西线无战事》。"
+  },
+  "pending": [
+    "人物与情节据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B496"
+  ],
+  "year_source": "B496",
+  "author_source": "B496",
+  "related_works": [
+    "guitu",
+    "xixianwuzhanshi"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "凯旋门",
+    "steps": [
+      {
+        "title": "流亡者",
+        "text": "巴黎"
+      },
+      {
+        "title": "外科医生",
+        "text": "拉斯维克"
+      },
+      {
+        "title": "琼",
+        "text": "女人"
+      },
+      {
+        "title": "失去",
+        "text": "结局"
+      }
+    ]
+  }
+}

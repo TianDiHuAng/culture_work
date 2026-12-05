@@ -1,0 +1,113 @@
+{
+  "id": "xixianwuzhanshi",
+  "title": "西线无战事",
+  "original_title": "Im Westen nichts Neues",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "长篇小说（战争）",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "remarque",
+  "author_name": "埃里希·玛丽亚·雷马克",
+  "year_display": "1929年（1930年美国改编为电影）",
+  "year_sort": 1929,
+  "background": [
+    "出版（B496）：《西线无战事》（1929）“became perhaps the best-known and most representative novel dealing with World War I”。",
+    "作者（B496）：“Remarque was drafted into the German army at the age of 18 and was wounded several times.”战后他当过赛车手与体育记者，一面写作此书。",
+    "反响（B496）：“The book was an immediate international success, as was the American film made from it in 1930.”"
+  ],
+  "outline": [
+    "战壕：似乎除壕沟生活之外别无过去与未来的士兵（B496）。",
+    "日常：例行公事般的恐怖（B496）。",
+    "风格：冷静、简练、克制（B496）。",
+    "结局：1918年的秋天（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "保罗·博伊默尔",
+      "identity": "叙述者",
+      "note": "年轻的德国士兵（通说解读）"
+    },
+    {
+      "name": "卡特钦斯基",
+      "identity": "战友",
+      "note": "年长的老兵（通说解读）"
+    },
+    {
+      "name": "克罗普、米勒",
+      "identity": "战友",
+      "note": "同班的同学（通说解读）"
+    },
+    {
+      "name": "坎托雷克",
+      "identity": "教师",
+      "note": "怂恿学生从军（通说解读）"
+    }
+  ],
+  "themes": [
+    "第一次世界大战（B496）。",
+    "冷漠的非道德与爱国修辞的对照（B496）。",
+    "“迷惘的一代”（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Erich Maria Remarque — Encyclopaedia Britannica》（B496）：（1929）“the best-known and most representative novel dealing with World War I”（B496）。",
+      "source": "B496"
+    },
+    {
+      "text": "B496 载记：书名“是例行战报的用语”，正合其冷静、简练的风格。",
+      "source": "B496"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "战壕的军事术语。"
+    ],
+    "editions": [
+      "通行中译《西线无战事》。",
+      "德文原版 Im Westen nichts Neues（1929）。"
+    ],
+    "order": "雷马克的首选。"
+  },
+  "pending": [
+    "人物姓名与结局据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B496"
+  ],
+  "year_source": "B496",
+  "author_source": "B496",
+  "related_works": [
+    "guitu",
+    "kaixuanmen"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "西线无战事",
+    "root": {
+      "label": "战壕"
+    },
+    "children": [
+      {
+        "label": "保罗",
+        "sub": "叙述者"
+      },
+      {
+        "label": "卡特",
+        "sub": "战友"
+      },
+      {
+        "label": "简练",
+        "sub": "克制"
+      },
+      {
+        "label": "1930",
+        "sub": "电影"
+      }
+    ]
+  }
+}
