@@ -1,0 +1,97 @@
+{
+  "id": "xixuyaren",
+  "title": "西徐亚人",
+  "original_title": "Skify",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪10年代",
+  "genre": "短诗",
+  "genre_group": "诗歌",
+  "language": "俄语",
+  "author_id": "buluoke",
+  "author_name": "勃洛克",
+  "year_display": "1918年",
+  "year_sort": 1918,
+  "background": [
+    "地位（B517）：\"Blok expressed this outlook in the novel in verse Dvenadtsat (1918; The Twelve) and the poem “Skify” (1918; “The Scythians”).\"",
+    "所表达的看法（B517）：\"Blok understood the events affecting not only Russia but the whole world as a critical, tragic, and threatening catastrophe.\""
+  ],
+  "outline": [
+    "1918 年发表，与《十二个》同为其世界观的表达（B517）。",
+    "Britannica 仅载篇名与年份，未评论其内容（B517）。",
+    "主题据通说：俄罗斯介于欧洲与亚洲之间的定位——待核。"
+  ],
+  "characters": [
+    {
+      "name": "俄罗斯",
+      "identity": "诗歌的对象",
+      "note": "据通说，待核（B517 未载内容）"
+    }
+  ],
+  "themes": [
+    "与《十二个》共同表达对时局的看法（B517）。",
+    "俄罗斯的命运（通说解读，待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《Aleksandr Aleksandrovich Blok — Encyclopaedia Britannica》（B517）：\"the poem “Skify” (1918; “The Scythians”)\"",
+      "source": "B517"
+    },
+    {
+      "text": "B517：这首诗与《十二个》一同表达了勃洛克把时局视为“a critical, tragic, and threatening catastrophe”的看法。",
+      "source": "B517"
+    },
+    {
+      "text": "B517：此后他对布尔什维克政府很快感到幻灭，“all but stopped writing poetry thereafter”。",
+      "source": "B517"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "诗中的历史与地理典故。"
+    ],
+    "editions": [
+      "通行中译《西徐亚人》。",
+      "俄文原版 Skify（1918）。"
+    ],
+    "order": "读《十二个》时的对照之选（通说建议）。"
+  },
+  "pending": [
+    "内容与中译本书名待核（B517 仅载篇名）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B517"
+  ],
+  "year_source": "B517",
+  "author_source": "B517",
+  "related_works": [
+    "guanyueluosideshi",
+    "meifurenshi",
+    "shierge"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "西徐亚人",
+    "cards": [
+      {
+        "title": "1918",
+        "text": "发表"
+      },
+      {
+        "title": "与《十二个》同年",
+        "text": "B517"
+      },
+      {
+        "title": "俄罗斯",
+        "text": "东西之间"
+      },
+      {
+        "title": "仅载篇名",
+        "text": "B517"
+      }
+    ]
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "id": "meifurenshi",
+  "title": "美妇人诗",
+  "original_title": "Stikhi o prekrasnoy dame",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪初",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "俄语",
+  "author_id": "buluoke",
+  "author_name": "勃洛克",
+  "year_display": "1904年",
+  "year_sort": 1904,
+  "background": [
+    "内容（B517）：\"His first collection of poems, the cycle Stikhi o prekrasnoy dame (1904; “Verses About the Lady Beautiful”), focuses on personal, intimate themes that are presented on a mystical plane and lack any contemporaneity.\"",
+    "女主人公（B517）：\"The heroine of the poems is not only the beloved whom the poet treats with knightly chivalry but is also the epitome of eternal femininity.\"",
+    "自定位（B517）：\"In a three-volume anthology of his poetry that he compiled shortly before his death, Blok placed Verses About the Lady Beautiful in the first volume, a decision that made clear his belief that it represented the first, mystical phase in his career.\""
+  ],
+  "outline": [
+    "他的第一部诗集，1904 年出版（B517）。",
+    "写个人的、亲密的主题，被置于神秘的层面，毫无当下性（B517）。",
+    "女主人公既是诗人以骑士风度对待的恋人，也是永恒的女性之化身（B517）。",
+    "去世前不久自编三卷本诗集时，勃洛克把它放在第一卷，表明他认为它代表自己创作的第一个、神秘的阶段（B517）。",
+    "与门捷列夫之女柳博芙的婚姻（1903）带给他早期诗作的兴奋与精神的满足（B517）。"
+  ],
+  "characters": [
+    {
+      "name": "美妇人",
+      "identity": "诗歌的女主人公",
+      "note": "既是诗人以骑士风度对待的恋人，也是永恒的女性之化身（B517）"
+    }
+  ],
+  "themes": [
+    "个人的、亲密的主题被置于神秘的层面（B517）。",
+    "永恒的女性（B517）。",
+    "创作生涯的第一个神秘阶段（B517）。"
+  ],
+  "influence": [
+    {
+      "text": "《Aleksandr Aleksandrovich Blok — Encyclopaedia Britannica》（B517）：\"His first collection of poems, the cycle Stikhi o prekrasnoy dame (1904; “Verses About the Lady Beautiful”), focuses on personal, intimate themes that are presented on a mystical plane and lack any contemporaneity.\"",
+      "source": "B517"
+    },
+    {
+      "text": "B517：许多批评家——包括勃洛克的挚友别雷——认为他后来的诗集背叛了第一部诗集中所表达的理想（B517）。",
+      "source": "B517"
+    },
+    {
+      "text": "B517：普希金的浪漫主义诗歌与哲学家、神秘主义者弗拉基米尔·索洛维约夫的末世论哲学对勃洛克影响很大（B517）。",
+      "source": "B517"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "象征主义的宗教与神秘意象。"
+    ],
+    "editions": [
+      "通行中译《美妇人诗》（另有《美妇人诗集》等译名，待核）。",
+      "俄文原版 Stikhi o prekrasnoy dame（1904）。"
+    ],
+    "order": "勃洛克抒情诗的起点（通说建议）。"
+  },
+  "pending": [
+    "中译本书名待核（B517 未载中译名）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B517"
+  ],
+  "year_source": "B517",
+  "author_source": "B517",
+  "related_works": [
+    "guanyueluosideshi",
+    "shierge",
+    "xixuyaren"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "美妇人诗",
+    "center": {
+      "label": "美妇人"
+    },
+    "nodes": [
+      {
+        "label": "1904"
+      },
+      {
+        "label": "第一部诗集"
+      },
+      {
+        "label": "神秘"
+      },
+      {
+        "label": "骑士风度"
+      },
+      {
+        "label": "永恒的女性"
+      },
+      {
+        "label": "三卷本第一卷"
+      }
+    ]
+  }
+}

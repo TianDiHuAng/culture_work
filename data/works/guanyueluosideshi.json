@@ -1,0 +1,99 @@
+{
+  "id": "guanyueluosideshi",
+  "title": "关于俄罗斯的诗",
+  "original_title": "Stikhi o Rossii",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪10年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "俄语",
+  "author_id": "buluoke",
+  "author_name": "勃洛克",
+  "year_display": "1915年",
+  "year_sort": 1915,
+  "background": [
+    "地位（B517）：\"Blok’s standing as lyric poet culminates in the third volume of his anthology, traditionally seen as the pinnacle of his poetic work.\"",
+    "所在（B517）：\"This volume contains the poems previously collected in the books Nochnye chasy (1911; “Night Hours”) and Stikhi o Rossii (1915; “Poems About Russia”) as well as uncollected poems.\"；\"Together they draw on a historical and mystical perspective to depict Russia as Blok saw it during the 1910s.\""
+  ],
+  "outline": [
+    "1915 年出版的诗集（B517）。",
+    "收入勃洛克去世前不久自编的三卷本诗集的第三卷——传统上被视为其诗歌创作的顶峰（B517）。",
+    "同卷还收有此前辑入《夜时刻》（Nochnye chasy，1911）的诗作与未结集的诗（B517）。",
+    "以历史与神秘的观点描绘勃洛克在 1910 年代所见的俄罗斯（B517）。",
+    "篇目据通说，待核（B517 未逐一列举）。"
+  ],
+  "characters": [
+    {
+      "name": "俄罗斯",
+      "identity": "诗歌的对象",
+      "note": "勃洛克在 1910 年代所见的俄罗斯（B517）"
+    }
+  ],
+  "themes": [
+    "俄罗斯（B517）。",
+    "历史与神秘的观点（B517）。"
+  ],
+  "influence": [
+    {
+      "text": "《Aleksandr Aleksandrovich Blok — Encyclopaedia Britannica》（B517）：\"the books Nochnye chasy (1911; “Night Hours”) and Stikhi o Rossii (1915; “Poems About Russia”)\"",
+      "source": "B517"
+    },
+    {
+      "text": "B517：“Blok’s standing as lyric poet culminates in the third volume of his anthology, traditionally seen as the pinnacle of his poetic work.”",
+      "source": "B517"
+    },
+    {
+      "text": "B517：“For Blok, sound was paramount, and musicality is the primary characteristic of his verse.”",
+      "source": "B517"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "象征主义的历史与宗教意象。"
+    ],
+    "editions": [
+      "通行中译《关于俄罗斯的诗》（书名待核）。",
+      "俄文原版 Stikhi o Rossii（1915）。"
+    ],
+    "order": "勃洛克抒情诗的顶点（通说建议）。"
+  },
+  "pending": [
+    "中译本书名与篇目待核（B517 未载）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B517"
+  ],
+  "year_source": "B517",
+  "author_source": "B517",
+  "related_works": [
+    "meifurenshi",
+    "shierge",
+    "xixuyaren"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "关于俄罗斯的诗",
+    "steps": [
+      {
+        "title": "1915",
+        "text": "出版"
+      },
+      {
+        "title": "三卷本第三卷",
+        "text": "诗歌顶峰"
+      },
+      {
+        "title": "历史与神秘的观点",
+        "text": "B517"
+      },
+      {
+        "title": "1910年代的俄罗斯",
+        "text": "描绘对象"
+      }
+    ]
+  }
+}

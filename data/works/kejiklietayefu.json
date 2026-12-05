@@ -1,0 +1,96 @@
+{
+  "id": "kejiklietayefu",
+  "title": "科季克·列塔耶夫",
+  "original_title": "Kotik Letayev",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "bielei",
+  "author_name": "别雷",
+  "year_display": "1922年",
+  "year_sort": 1922,
+  "background": [
+    "成书（B518）：\"While in Switzerland Bely began writing his Kotik Letayev (1922; Kotik Letaev), a short autobiographical novel suggestive of the style of James Joyce.\""
+  ],
+  "outline": [
+    "1922 年出版；动笔于别雷旅居瑞士期间（B518）。",
+    "一部短小的自传性小说，风格令人想起乔伊斯（B518）。",
+    "内容据通说：以童年经验为题材——待核（B518 未载）。"
+  ],
+  "characters": [
+    {
+      "name": "科季克·列塔耶夫",
+      "identity": "主人公",
+      "note": "自传性小说的主人公（B518）；是否即童年的作者待核"
+    }
+  ],
+  "themes": [
+    "自传（B518）。",
+    "乔伊斯式的风格（B518：\"suggestive of the style of James Joyce\"）。"
+  ],
+  "influence": [
+    {
+      "text": "《Andrey Bely — Encyclopaedia Britannica》（B518）：\"a short autobiographical novel suggestive of the style of James Joyce\"",
+      "source": "B518"
+    },
+    {
+      "text": "B518：1913 年他成为奥地利社会哲学家鲁道夫·施泰纳的信徒，加入其在瑞士巴塞尔的人智学社团。",
+      "source": "B518"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "实验性的叙述与节奏化散文。"
+    ],
+    "editions": [
+      "通行中译《科季克·列塔耶夫》（书名待核）。",
+      "俄文原版 Kotik Letayev（1922）。"
+    ],
+    "order": "读《彼得堡》之后的延伸之选（通说建议）。"
+  },
+  "pending": [
+    "中译本书名与内容待核（B518 未载）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B518"
+  ],
+  "year_source": "B518",
+  "author_source": "B518",
+  "related_works": [
+    "beifangjiaoxiangqu",
+    "bidebao_bielei",
+    "jidufuhuo"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "科季克·列塔耶夫",
+    "cards": [
+      {
+        "title": "1922",
+        "text": "出版"
+      },
+      {
+        "title": "瑞士",
+        "text": "动笔之地"
+      },
+      {
+        "title": "自传性",
+        "text": "short autobiographical novel"
+      },
+      {
+        "title": "乔伊斯式",
+        "text": "风格"
+      },
+      {
+        "title": "童年",
+        "text": "通说待核"
+      }
+    ]
+  }
+}

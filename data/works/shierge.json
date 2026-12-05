@@ -1,0 +1,109 @@
+{
+  "id": "shierge",
+  "title": "十二个",
+  "original_title": "Dvenadtsat",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪10年代",
+  "genre": "诗体小说",
+  "genre_group": "诗歌",
+  "language": "俄语",
+  "author_id": "buluoke",
+  "author_name": "勃洛克",
+  "year_display": "1918年",
+  "year_sort": 1918,
+  "background": [
+    "地位（B517）：\"Blok expressed this outlook in the novel in verse Dvenadtsat (1918; The Twelve) and the poem “Skify” (1918; “The Scythians”).\"",
+    "反响（B517）：\"Many early readers of The Twelve regarded its depiction of Christ in revolutionary Petrograd as blasphemous, but through it Blok expressed vividly the mood of the time.\"",
+    "所表达的看法（B517）：\"Blok understood the events affecting not only Russia but the whole world as a critical, tragic, and threatening catastrophe.\"；\"But underlying this view was faith in the future of humankind.\""
+  ],
+  "outline": [
+    "勃洛克在 1918 年发表的两部作品之一；Britannica 称之为“novel in verse”（诗体小说）（B517）。",
+    "写革命中的彼得格勒，其中有基督的形象（B517）。",
+    "许多早期读者认为其中的基督形象是亵渎，但勃洛克借此生动地表达了时代的情绪（B517）。",
+    "它表达了勃洛克对时局的看法：影响俄国乃至全世界的事件是一场严峻、悲惨而带威胁性的大灾难，但其下潜藏着对人类未来的信仰（B517）。",
+    "长诗的结构与人物据通说，待核（B517 未载）。"
+  ],
+  "characters": [
+    {
+      "name": "基督",
+      "identity": "诗中的形象",
+      "note": "出现在革命中的彼得格勒（B517）；具体写法据通说待核"
+    },
+    {
+      "name": "勃洛克",
+      "identity": "作者",
+      "note": "对时局的看法见于本诗与《西徐亚人》（B517）"
+    }
+  ],
+  "themes": [
+    "革命与时代情绪（B517）。",
+    "大灾难与对人类未来的信仰（B517）。",
+    "基督形象引起的亵渎之争（B517）。"
+  ],
+  "influence": [
+    {
+      "text": "《Aleksandr Aleksandrovich Blok — Encyclopaedia Britannica》（B517）：\"the novel in verse Dvenadtsat (1918; The Twelve)\"；\"through it Blok expressed vividly the mood of the time\"",
+      "source": "B517"
+    },
+    {
+      "text": "B517：他 1917 年底至 1918 年的心境最见于他的一行诗：“Terrible, sweet, inescapable, imperative.”",
+      "source": "B517"
+    },
+    {
+      "text": "B517：他能在俄国及别处看到“the downfall of humanism”，但认为这是历史进程中不可避免的一个阶段。",
+      "source": "B517"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "革命时期彼得格勒的俚语与象征意象。"
+    ],
+    "editions": [
+      "通行中译《十二个》。",
+      "俄文原版 Dvenadtsat（1918）。"
+    ],
+    "order": "勃洛克的首选。"
+  },
+  "pending": [
+    "结构与人物据通说，待核（B517 未载）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B517"
+  ],
+  "year_source": "B517",
+  "author_source": "B517",
+  "related_works": [
+    "guanyueluosideshi",
+    "meifurenshi",
+    "xixuyaren"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "十二个",
+    "root": {
+      "label": "诗体小说"
+    },
+    "children": [
+      {
+        "label": "1918",
+        "sub": "发表"
+      },
+      {
+        "label": "革命中的彼得格勒",
+        "sub": "背景"
+      },
+      {
+        "label": "基督的形象",
+        "sub": "被视为亵渎"
+      },
+      {
+        "label": "时代的情绪",
+        "sub": "生动表达"
+      }
+    ]
+  }
+}

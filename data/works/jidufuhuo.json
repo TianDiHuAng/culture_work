@@ -1,0 +1,101 @@
+{
+  "id": "jidufuhuo",
+  "title": "基督复活",
+  "original_title": "Khristos voskrese",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪10年代",
+  "genre": "诗体小说",
+  "genre_group": "诗歌",
+  "language": "俄语",
+  "author_id": "bielei",
+  "author_name": "别雷",
+  "year_display": "1918年",
+  "year_sort": 1918,
+  "background": [
+    "成书（B518）：\"His enthusiasm was reflected in Khristos voskrese (1918; “Christ Is Risen”), a novel in verse in which Bely renders contemporary life in mystical terms as a “revolution of the spirit.”\"",
+    "背景（B518）：\"In 1916 Bely returned to Russia, where he witnessed the entirety of the Russian Revolution of 1917.\"；\"Initially, like Blok, he welcomed the Bolsheviks’ ascent to power.\""
+  ],
+  "outline": [
+    "1918 年出版，是一部诗体小说（B518）。",
+    "别雷把当代生活作神秘化的呈现，称之为“精神革命”（B518）。",
+    "反映了他起初对布尔什维克上台的热情（B518）。",
+    "结构与篇目据通说，待核（B518 未载）。"
+  ],
+  "characters": [
+    {
+      "name": "别雷",
+      "identity": "作者",
+      "note": "起初同勃洛克一样欢迎布尔什维克上台（B518）"
+    }
+  ],
+  "themes": [
+    "把当代生活作神秘化的呈现：“精神革命”（B518）。",
+    "对革命的热情（B518）。"
+  ],
+  "influence": [
+    {
+      "text": "《Andrey Bely — Encyclopaedia Britannica》（B518）：\"Khristos voskrese (1918; “Christ Is Risen”), a novel in verse in which Bely renders contemporary life in mystical terms as a “revolution of the spirit.”\"",
+      "source": "B518"
+    },
+    {
+      "text": "B518：1918 至 1921 年间他在苏维埃文化机构工作，并参与创办无党派的“自由哲学协会”（Volfila）。",
+      "source": "B518"
+    },
+    {
+      "text": "B518：别雷“introduced Russian poetry to the formalistic revolution that was brought to fruition by his aesthetic colleague Aleksandr Blok”。",
+      "source": "B518"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "诗体叙述与神秘主义的语汇。"
+    ],
+    "editions": [
+      "通行中译《基督复活》（书名待核）。",
+      "俄文原版 Khristos voskrese（1918）。"
+    ],
+    "order": "对别雷诗歌感兴趣的读者的延伸之选（通说建议）。"
+  },
+  "pending": [
+    "中译本书名与结构待核（B518 未载）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B518"
+  ],
+  "year_source": "B518",
+  "author_source": "B518",
+  "related_works": [
+    "beifangjiaoxiangqu",
+    "bidebao_bielei",
+    "kejiklietayefu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "基督复活",
+    "root": {
+      "label": "诗体小说"
+    },
+    "children": [
+      {
+        "label": "1918",
+        "sub": "出版"
+      },
+      {
+        "label": "欢迎革命",
+        "sub": "B518"
+      },
+      {
+        "label": "精神革命",
+        "sub": "revolution of the spirit"
+      },
+      {
+        "label": "神秘化",
+        "sub": "当代生活"
+      }
+    ]
+  }
+}

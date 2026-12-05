@@ -1,0 +1,102 @@
+{
+  "id": "beifangjiaoxiangqu",
+  "title": "北方交响曲",
+  "original_title": "Severnaya simfoniya",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪初",
+  "genre": "散文诗",
+  "genre_group": "诗歌",
+  "language": "俄语",
+  "author_id": "bielei",
+  "author_name": "别雷",
+  "year_display": "1901年完成，1902年出版",
+  "year_sort": 1902,
+  "background": [
+    "成书（B518）：\"Carried by his idealism from harsh reality to speculative thought, Bely completed in 1901 his first major work, Severnaya simfoniya (1902; “The Northern Symphony”), a prose poem that represented an attempt to combine prose, poetry, music, and even, in part, painting.\"",
+    "后续（B518）：\"Three more “symphonies” in this new literary form followed.\""
+  ],
+  "outline": [
+    "1901 年完成、1902 年出版，是别雷的第一部主要作品（B518）。",
+    "一部散文诗，试图把散文、诗歌、音乐乃至部分绘画结合起来（B518）。",
+    "此后又有三部同样新文体的“交响曲”（B518）。",
+    "内容据通说，待核（B518 未载）。"
+  ],
+  "characters": [
+    {
+      "name": "别雷",
+      "identity": "作者",
+      "note": "“Carried by his idealism from harsh reality to speculative thought”（B518）"
+    }
+  ],
+  "themes": [
+    "散文、诗歌、音乐乃至绘画的结合（B518）。",
+    "从严峻现实到思辨（B518）。"
+  ],
+  "influence": [
+    {
+      "text": "《Andrey Bely — Encyclopaedia Britannica》（B518）：\"a prose poem that represented an attempt to combine prose, poetry, music, and even, in part, painting\"",
+      "source": "B518"
+    },
+    {
+      "text": "B518：“Three more “symphonies” in this new literary form followed.”",
+      "source": "B518"
+    },
+    {
+      "text": "B518：他的《彼得堡》“is regarded as a baroque extension of his earlier “symphonies””。",
+      "source": "B518"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "“交响曲”这一文体的非常规写法。"
+    ],
+    "editions": [
+      "通行中译《北方交响曲》（书名待核）。",
+      "俄文原版 Severnaya simfoniya（1902）。"
+    ],
+    "order": "理解别雷形式实验的起点（通说建议）。"
+  },
+  "pending": [
+    "中译本书名与内容待核（B518 未载）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B518"
+  ],
+  "year_source": "B518",
+  "author_source": "B518",
+  "related_works": [
+    "bidebao_bielei",
+    "jidufuhuo",
+    "kejiklietayefu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "北方交响曲",
+    "steps": [
+      {
+        "title": "1901",
+        "text": "完成"
+      },
+      {
+        "title": "1902",
+        "text": "出版"
+      },
+      {
+        "title": "散文诗",
+        "text": "新文体"
+      },
+      {
+        "title": "散文+诗+音乐+绘画",
+        "text": "结合的尝试"
+      },
+      {
+        "title": "其后又有三部",
+        "text": "B518"
+      }
+    ]
+  }
+}

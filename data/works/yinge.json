@@ -1,0 +1,95 @@
+{
+  "id": "yinge",
+  "title": "银鸽",
+  "original_title": "Serebryny golub",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪10年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "bielei",
+  "author_name": "别雷",
+  "year_display": "1909年完成，1910年出版",
+  "year_sort": 1910,
+  "background": [
+    "成书（B518）：\"In 1909 Bely completed his first novel, Serebryny golub (1910; The Silver Dove).\""
+  ],
+  "outline": [
+    "1909 年完成，1910 年出版，是别雷的第一部小说（B518）。",
+    "Britannica 未评论其内容；主题据通说：神秘教派与俄罗斯的乡土——待核。"
+  ],
+  "characters": [
+    {
+      "name": "别雷",
+      "identity": "作者",
+      "note": "1909 年完成他的第一部小说（B518）"
+    }
+  ],
+  "themes": [
+    "第一部小说（B518）。",
+    "主题据通说，待核（B518 未载内容）。"
+  ],
+  "influence": [
+    {
+      "text": "《Andrey Bely — Encyclopaedia Britannica》（B518）：\"In 1909 Bely completed his first novel, Serebryny golub (1910; The Silver Dove).\"",
+      "source": "B518"
+    },
+    {
+      "text": "B518：此后他才有“His most celebrated composition, Peterburg (published serially 1913–14; St. Petersburg)”。",
+      "source": "B518"
+    },
+    {
+      "text": "B518：他的头三部诗集《蔚蓝中的金子》（1904）、《灰烬》（1909）、《瓮》（1909）是他“most important contributions to poetry”。",
+      "source": "B518"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "象征主义的宗教意象。"
+    ],
+    "editions": [
+      "通行中译《银鸽》。",
+      "俄文原版 Serebryny golub（1910）；英译 The Silver Dove。"
+    ],
+    "order": "读《彼得堡》之前的准备之选（通说建议）。"
+  },
+  "pending": [
+    "主题、人物与中译本信息待核（B518 未载内容）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B518"
+  ],
+  "year_source": "B518",
+  "author_source": "B518",
+  "related_works": [
+    "beifangjiaoxiangqu",
+    "bidebao_bielei",
+    "jidufuhuo"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "银鸽",
+    "steps": [
+      {
+        "title": "1909",
+        "text": "完成"
+      },
+      {
+        "title": "1910",
+        "text": "出版"
+      },
+      {
+        "title": "第一部小说",
+        "text": "B518"
+      },
+      {
+        "title": "主题",
+        "text": "通说待核"
+      }
+    ]
+  }
+}
