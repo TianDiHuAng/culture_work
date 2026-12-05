@@ -1,0 +1,117 @@
+{
+  "id": "kelashasha",
+  "title": "克拉丽莎",
+  "original_title": "Clarissa; or, The History of a Young Lady",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "18世纪",
+  "genre": "长篇小说（书信体）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "richardson",
+  "author_name": "塞缪尔·理查森",
+  "year_display": "1747—1748年",
+  "year_sort": 1747,
+  "background": [
+    "成书（B446）：约1744年完成初稿，其后三年删削，终以七卷出版（1747—1748）。",
+    "超越（B446）：理查森为主人公各设知己（confidants），并拒绝为女主人公在社会结构中安排容身之地——此为其超越《帕梅拉》之处。",
+    "旨趣（B446）：如跋文所示，他有意写一部“同时也是悲剧”的小说。"
+  ],
+  "outline": [
+    "家的逼迫：哈洛家族为图财产逼她嫁人。",
+    "出逃：克拉丽莎投向洛夫莱斯寻求庇护。",
+    "征服与强暴：以洛夫莱斯致贝尔福德的信写其动机。",
+    "拒绝与死亡：拒绝婚姻，以“天之子”离世。"
+  ],
+  "characters": [
+    {
+      "name": "克拉丽莎·哈洛",
+      "identity": "女主人公",
+      "note": "身陷家族与洛夫莱斯两重世界之间（B446）"
+    },
+    {
+      "name": "洛夫莱斯",
+      "identity": "诱惑者",
+      "note": "M 勋爵的侄子，以征服欲走向强暴（B446）"
+    },
+    {
+      "name": "安娜·豪",
+      "identity": "知己",
+      "note": "以书信与克拉丽莎往复，认为她拒婚是堂吉诃德式（B446）"
+    },
+    {
+      "name": "贝尔福德",
+      "identity": "洛夫莱斯之友",
+      "note": "收信人，洛夫莱斯心迹的见证者（B446）"
+    }
+  ],
+  "themes": [
+    "尊严的两难：拒绝无爱婚姻，亦拒绝以婚姻为出路（B446）。",
+    "心理的悲剧：以书信写意识的流动（B446）。",
+    "征服的动机：洛夫莱斯所不能忍受的是她的优越（B446）。"
+  ],
+  "influence": [
+    {
+      "text": "《Samuel Richardson — Encyclopaedia Britannica》（B446）：主要小说之一（1747—1748），七卷刊行，“dies, a child of heaven”。",
+      "source": "B446"
+    },
+    {
+      "text": "B446 载记：《克拉丽莎》是欧洲大陆“理查森崇拜”的主要成因；20世纪晚期被重新发现为欧洲文学最伟大的心理小说之一。",
+      "source": "B446"
+    },
+    {
+      "text": "B446 载记：菲尔丁虽戏仿《帕梅拉》，却对《克拉丽莎》称许有加。",
+      "source": "B446"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "七卷书信体的篇幅与多头叙述。",
+      "18世纪家产与婚姻法背景。",
+      "各版差异极大。"
+    ],
+    "editions": [
+      "通行中译《克拉丽莎》（待核）。",
+      "英文原版 Clarissa; or, The History of a Young Lady（1747—1748）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本（译林出版社等）版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B446"
+  ],
+  "year_source": "B446",
+  "author_source": "B446",
+  "related_works": [
+    "gelandisenjueshi",
+    "pameila",
+    "tianlulicheng"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "四组书信织成的悲剧",
+    "cards": [
+      {
+        "title": "克拉丽莎",
+        "text": "致安娜·豪：家族的逼迫与出逃"
+      },
+      {
+        "title": "洛夫莱斯",
+        "text": "致贝尔福德：征服的盘算"
+      },
+      {
+        "title": "安娜·豪",
+        "text": "回信：劝其接受婚姻"
+      },
+      {
+        "title": "贝尔福德",
+        "text": "见证：最后的忏悔"
+      }
+    ]
+  }
+}

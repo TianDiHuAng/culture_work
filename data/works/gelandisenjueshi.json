@@ -1,0 +1,113 @@
+{
+  "id": "gelandisenjueshi",
+  "title": "查尔斯·格兰迪森爵士的历史",
+  "original_title": "The History of Sir Charles Grandison",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "18世纪",
+  "genre": "长篇小说（书信体）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "richardson",
+  "author_name": "塞缪尔·理查森",
+  "year_display": "1753—1754年",
+  "year_sort": 1753,
+  "background": [
+    "刊行（B446）：1753—1754年出版，为理查森的第三部小说。",
+    "缘起（B446）：应读者“要一个好人的男主”之请而作，作为菲尔丁《汤姆·琼斯》（1749）中浪子男主的对立物。",
+    "品位（B446）：围绕男主的众多人物构成世态喜剧，预示18世纪晚期的风尚小说。"
+  ],
+  "outline": [
+    "仁爱的楷模：格兰迪森爵士的善行。",
+    "分裂的爱情：英国女子哈丽雅特·拜伦与意大利女子克莱门蒂娜。",
+    "宗教的障碍：天主教徒克莱门蒂娜拒嫁英国国教徒。",
+    "圆满：爵士归于哈丽雅特。"
+  ],
+  "characters": [
+    {
+      "name": "查尔斯·格兰迪森爵士",
+      "identity": "主人公",
+      "note": "仁爱的楷模，几乎无需内心挣扎（B446）"
+    },
+    {
+      "name": "哈丽雅特·拜伦",
+      "identity": "英国恋人",
+      "note": "“分裂的爱情”（divided love）的一方（B446）"
+    },
+    {
+      "name": "克莱门蒂娜",
+      "identity": "意大利恋人",
+      "note": "天主教徒，最后拒婚（B446）"
+    }
+  ],
+  "themes": [
+    "善的楷模：以几乎无冲突的好人写理想绅士（B446）。",
+    "宗教与婚姻：天主教与新教的通婚障碍（B446）。",
+    "世态喜剧：群像与风尚（B446）。"
+  ],
+  "influence": [
+    {
+      "text": "《Samuel Richardson — Encyclopaedia Britannica》（B446）：第三部小说（1753—1754），“he provides a hero who is a model of benevolence”。",
+      "source": "B446"
+    },
+    {
+      "text": "B446 载记：《格兰迪森》为理查森的英国追随者定了调子；奥斯丁据说记得这部小说里的“每一个情节”。",
+      "source": "B446"
+    },
+    {
+      "text": "B446 载记：书中社会喜剧预示18世纪晚期的风尚小说（novel of manners）。",
+      "source": "B446"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "篇幅与群像。",
+      "18世纪绅士理想与宗教背景。"
+    ],
+    "editions": [
+      "中译《查尔斯·格兰迪森爵士的历史》（待核）。",
+      "英文原版 The History of Sir Charles Grandison（1753—1754）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B446"
+  ],
+  "year_source": "B446",
+  "author_source": "B446",
+  "related_works": [
+    "kelashasha",
+    "pameila"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "好人的两难",
+    "root": {
+      "label": "格兰迪森爵士"
+    },
+    "children": [
+      {
+        "label": "仁爱",
+        "sub": "善行的楷模"
+      },
+      {
+        "label": "哈丽雅特",
+        "sub": "英国恋人"
+      },
+      {
+        "label": "克莱门蒂娜",
+        "sub": "意大利恋人"
+      },
+      {
+        "label": "抉择",
+        "sub": "归于哈丽雅特"
+      }
+    ]
+  }
+}

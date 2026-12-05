@@ -1,0 +1,116 @@
+{
+  "id": "pameila",
+  "title": "帕梅拉",
+  "original_title": "Pamela; or, Virtue Rewarded",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "18世纪",
+  "genre": "长篇小说（书信体）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "richardson",
+  "author_name": "塞缪尔·理查森",
+  "year_display": "1740年",
+  "year_sort": 1740,
+  "background": [
+    "成书（B446）：1739年11月开始写作，次年以《帕梅拉，或美德有报》为题出版——理查森时年五十岁。",
+    "来历（B446）：受托为“乡下读者”编写尺牍范本，其中一封“父亲致女仆——听闻主人企图她的贞洁”的信引出了女儿的回信，成为小说的胚芽。",
+    "情节（B446）：女主人物故后，其子 B 先生设下种种圈套企图引诱帕梅拉；故事大部分由女主人公本人讲述。"
+  ],
+  "outline": [
+    "女主人去世：B 先生开始步步进逼。",
+    "绑架与胁迫：帕梅拉以书信自守。",
+    "书信的转化：B 先生截留偷读其信，终被感化。",
+    "美德有报：成婚，并赢得原先反对这门婚事的人。"
+  ],
+  "characters": [
+    {
+      "name": "帕梅拉",
+      "identity": "女主人公",
+      "note": "十五岁的女仆，以书信守护贞洁（B446）"
+    },
+    {
+      "name": "B 先生",
+      "identity": "少东家",
+      "note": "以圈套进逼，终被她的信感化（B446）"
+    }
+  ],
+  "themes": [
+    "美德与奖赏：以贞洁的自守写婚姻的报偿（B446：Virtue Rewarded）。",
+    "书写的自觉：以书信完成自我陈述（B446：故事大部分由女主人公本人讲述）。",
+    "阶级的婚姻：以仆与主的结合写社会争议（B446）。"
+  ],
+  "influence": [
+    {
+      "text": "《Samuel Richardson — Encyclopaedia Britannica》（B446）：主要小说之一，1740年出版，故事大部分由女主人公本人讲述。",
+      "source": "B446"
+    },
+    {
+      "text": "B446 载记：《帕梅拉》常被誉为英国第一部小说（often credited with being the first English novel）。",
+      "source": "B446"
+    },
+    {
+      "text": "B446 载记：小说大受欢迎，理查森自续《帕梅拉在高升的境况中》（1742，Pamela in her Exalted Condition）。",
+      "source": "B446"
+    },
+    {
+      "text": "B446 载记：菲尔丁以《莎美拉》（Shamela，1741）戏仿本书，视帕梅拉为钻营的攀高枝者。",
+      "source": "B446"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "书信体的絮语与篇幅。",
+      "18世纪仆役制度与财产法背景。",
+      "“美德”叙事的讽读。"
+    ],
+    "editions": [
+      "通行中译《帕梅拉》（待核）。",
+      "英文原版 Pamela; or, Virtue Rewarded（1740）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B446"
+  ],
+  "year_source": "B446",
+  "author_source": "B446",
+  "related_works": [
+    "gelandisenjueshi",
+    "kelashasha",
+    "tianlulicheng"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "美德有报的书信历程",
+    "center": {
+      "label": "帕梅拉"
+    },
+    "nodes": [
+      {
+        "label": "女主人去世"
+      },
+      {
+        "label": "B先生设局"
+      },
+      {
+        "label": "绑架"
+      },
+      {
+        "label": "书信自守"
+      },
+      {
+        "label": "回心转意"
+      },
+      {
+        "label": "成婚"
+      }
+    ]
+  }
+}

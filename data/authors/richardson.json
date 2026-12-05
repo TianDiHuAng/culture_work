@@ -1,0 +1,83 @@
+{
+  "foreign_name": "Samuel Richardson（塞缪尔·理查森，1689-08-19受洗 — 1761-07-04）",
+  "country": "英国",
+  "birth": "1689-08-19（受洗）",
+  "death": "1761-07-04",
+  "birth_year": 1689,
+  "death_year": 1761,
+  "era": "近代",
+  "summary": "英国小说家，以书信的发明与运用（“书信体小说”）拓展了小说的戏剧可能性（B446）。主要小说《帕梅拉》（1740）与《克拉丽莎》（1747—1748）（B446 载记）；写《帕梅拉》时已五十岁（B446）。本职为伦敦印刷商，1730年代其印刷所号称伦敦最好的三家之一（B446）。Britannica 评语：“Above all, Richardson was the writer who made the novel a respectable genre.”（B446）",
+  "timeline": [
+    {
+      "year": 1689,
+      "text": "受洗于德比郡麦克沃思（Britannica：baptized Aug. 19, 1689, Mackworth, near Derby）。",
+      "src": "B446"
+    },
+    {
+      "year": 1721,
+      "text": "自立门户经营印刷所，并娶师傅之女（B446）。",
+      "src": "B446"
+    },
+    {
+      "year": 1739,
+      "text": "11月开始写作《帕梅拉》（B446）。",
+      "src": "B446"
+    },
+    {
+      "year": 1740,
+      "text": "《帕梅拉》出版，时年五十（B446）。",
+      "src": "B446"
+    },
+    {
+      "year": 1741,
+      "text": "菲尔丁刊出戏仿《莎美拉》（B446）。",
+      "src": "B446"
+    },
+    {
+      "year": 1747,
+      "text": "《克拉丽莎》以七卷刊行（1747—1748，B446）。",
+      "src": "B446"
+    },
+    {
+      "year": 1753,
+      "text": "《查尔斯·格兰迪森爵士的历史》刊行（1753—1754，B446）。",
+      "src": "B446"
+    },
+    {
+      "year": 1761,
+      "text": "7月4日卒于伦敦近郊帕森斯格林（Britannica：died July 4, 1761, Parson’s Green, near London）。",
+      "src": "B446"
+    }
+  ],
+  "major_works": [
+    {
+      "work_id": "pameila",
+      "note": "主要小说之一，常被誉为英国第一部小说（B446 载记）"
+    },
+    {
+      "work_id": "kelashasha",
+      "note": "主要小说之一，七卷刊行（B446 载记）"
+    },
+    {
+      "work_id": "gelandisenjueshi",
+      "note": "第三部小说，“仁爱的楷模”（B446 载记）"
+    }
+  ],
+  "style": [
+    "书信体的戏剧：以书信的往复呈现意识的流动（B446：epistolary novel；“flow of consciousness”）。",
+    "单一行动的集中：以一次诱惑或出逃撑起长篇（B446）。",
+    "阶级与道德的两难：以阶级意识与性、道德的冲突立戏（B446）。"
+  ],
+  "status": "Britannica 载记：主要小说 Pamela（1740）与 Clarissa（1747–48）；“the writer who made the novel a respectable genre”（B446）。",
+  "sources": [
+    "B446"
+  ],
+  "dates_source": "B446",
+  "pending": [
+    "生年按受洗日计，确切生日待核。",
+    "理查森反复修订，各版差异细节待核。",
+    "尺牍范本《重大场合的常用书信》（Familiar Letters on Important Occasions）系年待核。"
+  ],
+  "id": "richardson",
+  "name": "塞缪尔·理查森"
+}

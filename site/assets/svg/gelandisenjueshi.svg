@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 220" width="100%" role="img" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif">
+<rect x="0" y="0" width="680" height="220" fill="#fdf9f1" rx="10"/>
+<rect x="168.0" y="16" width="124.0" height="36" rx="8" fill="#8c3b3b"/>
+<text x="230.0" y="40.0" font-size="16" fill="#fff" text-anchor="middle">格兰迪森爵士</text>
+<line x1="230.0" y1="52" x2="68.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="96.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="68.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">仁爱</text>
+<text x="68.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">善行的楷模</text>
+<line x1="230.0" y1="52" x2="68.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="96.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="68.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">哈丽雅特</text>
+<text x="68.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">英国恋人</text>
+<line x1="230.0" y1="52" x2="68.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="96.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="68.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">克莱门蒂娜</text>
+<text x="68.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">意大利恋人</text>
+<line x1="230.0" y1="52" x2="68.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="96.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="68.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">抉择</text>
+<text x="68.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">归于哈丽雅特</text>
+<text x="340.0" y="210" font-size="12" fill="#8a8378" text-anchor="middle">好人的两难</text>
+</svg>
