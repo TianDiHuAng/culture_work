@@ -1,0 +1,100 @@
+{
+  "id": "yesuzhuan_lenan",
+  "title": "耶稣传",
+  "original_title": "Vie de Jésus",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪60年代",
+  "genre": "宗教史著",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "renan",
+  "author_name": "勒南",
+  "year_display": "1863年",
+  "year_sort": 1863,
+  "background": [
+    "出版（B457）：《耶稣传》1863年问世，“遭到教会的激烈谴责”。",
+    "由来（B457）：1862年2月21日法兰西公学院开讲时，他借用博叙埃的话称耶稣是“一位无与伦比的人”，教士们“利用其中暗含的无神论与讲演引起的喧嚣”使其课程被停。",
+    "性质（B457）：虽非其最好的史学著作，却“呈现了一幅由民众想象造就基督教的‘神话’图景”。"
+  ],
+  "outline": [
+    "历史的方法：以史料批评处理福音书（通说解读）。",
+    "耶稣：“一位无与伦比的人”（B457）。",
+    "基督教的造就：民众的想象（B457）。",
+    "风波：教会的谴责（B457）。"
+  ],
+  "characters": [
+    {
+      "name": "耶稣",
+      "identity": "传主",
+      "note": "“一位无与伦比的人”（B457）"
+    },
+    {
+      "name": "作者",
+      "identity": "史家",
+      "note": "以历史批评立传（通说解读）"
+    }
+  ],
+  "themes": [
+    "历史批评与信仰（B457）。",
+    "“无与伦比的人”：人性的耶稣（B457）。",
+    "科学与宗教的调和（B457）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ernest Renan — Encyclopaedia Britannica》（B457）：1863年问世，“遭到教会的激烈谴责”。",
+      "source": "B457"
+    },
+    {
+      "text": "B457 载记：本书虽非其最好的史学著作，却“呈现了一幅由民众想象造就基督教的‘神话’图景”。",
+      "source": "B457"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "19世纪圣经批评的语境。"
+    ],
+    "editions": [
+      "中译《耶稣传》（待核）。",
+      "法文原版 Vie de Jésus（1863）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B457"
+  ],
+  "year_source": "B457",
+  "author_source": "B457",
+  "related_works": [
+    "jidujiaoqiyuanshi",
+    "yiseliegeminzushi"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "耶稣传",
+    "steps": [
+      {
+        "title": "开讲",
+        "text": "无与伦比的人"
+      },
+      {
+        "title": "停课",
+        "text": "教士的攻势"
+      },
+      {
+        "title": "出版",
+        "text": "教会的谴责"
+      },
+      {
+        "title": "方法",
+        "text": "民众的想象"
+      }
+    ]
+  }
+}

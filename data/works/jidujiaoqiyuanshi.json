@@ -1,0 +1,103 @@
+{
+  "id": "jidujiaoqiyuanshi",
+  "title": "基督教起源史",
+  "original_title": "Histoire des origines du christianisme",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪60—80年代",
+  "genre": "宗教史著（系列）",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "renan",
+  "author_name": "勒南",
+  "year_display": "1863—1883年",
+  "year_sort": 1863,
+  "background": [
+    "成书（B457）：《基督教起源史》系列——《耶稣传》（1863）之后继以《使徒》（1866）与《圣保罗》（1869）。",
+    "方法（B457）：以历史批评处理基督教的形成。",
+    "系年（通说）：系列直至1880年代初方告完成（待核）。"
+  ],
+  "outline": [
+    "《耶稣传》：起源（1863，B457）。",
+    "《使徒》：耶稣之后的第一代（1866，B457）。",
+    "《圣保罗》：教会的建立（1869，B457）。",
+    "后续：直至基督教的定型（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "耶稣",
+      "identity": "传主",
+      "note": "系列第一部的主人公（B457）"
+    },
+    {
+      "name": "圣保罗",
+      "identity": "使徒",
+      "note": "《圣保罗》（1869）的传主（B457）"
+    }
+  ],
+  "themes": [
+    "起源的历史化（B457）。",
+    "系列史著的规模（B457）。",
+    "信仰与批判（B457）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ernest Renan — Encyclopaedia Britannica》（B457）：系列诸卷——《使徒》（1866）、《圣保罗》（1869）继《耶稣传》而成。",
+      "source": "B457"
+    },
+    {
+      "text": "通说：系列至1880年代初出齐（待核）。",
+      "source": "B457"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "篇幅与神学史背景。"
+    ],
+    "editions": [
+      "中译《基督教起源史》（待核）。",
+      "法文原版 Histoire des origines du christianisme。"
+    ],
+    "order": "自《耶稣传》起顺读。"
+  },
+  "pending": [
+    "系列的卷数与完成年份待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B457"
+  ],
+  "year_source": "B457",
+  "author_source": "B457",
+  "related_works": [
+    "yesuzhuan_lenan",
+    "yiseliegeminzushi"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "基督教起源史",
+    "root": {
+      "label": "起源史"
+    },
+    "children": [
+      {
+        "label": "耶稣传",
+        "sub": "1863"
+      },
+      {
+        "label": "使徒",
+        "sub": "1866"
+      },
+      {
+        "label": "圣保罗",
+        "sub": "1869"
+      },
+      {
+        "label": "定型",
+        "sub": "教会的历史"
+      }
+    ]
+  }
+}

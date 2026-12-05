@@ -1,0 +1,100 @@
+{
+  "id": "yiseliegeminzushi",
+  "title": "以色列民族史",
+  "original_title": "Histoire du peuple d'Israël",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪80—90年代",
+  "genre": "民族史",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "renan",
+  "author_name": "勒南",
+  "year_display": "1887—1893年",
+  "year_sort": 1887,
+  "background": [
+    "成书（B457）：《以色列民族史》“在他去世前不久完成”。",
+    "主题（B457）：探讨犹太教的弥赛亚信仰与人类的信仰能力。",
+    "系年（通说）：1887至1893年间刊行，末卷为身后出版（待核）。"
+  ],
+  "outline": [
+    "起源：以色列民族的诞生（通说解读）。",
+    "先知：弥赛亚信仰的形成（B457）。",
+    "流散：信仰的延续（通说解读）。",
+    "人性：人类的信仰能力（B457）。"
+  ],
+  "characters": [
+    {
+      "name": "作者",
+      "identity": "史家",
+      "note": "以同情写信仰的历史（通说解读）"
+    },
+    {
+      "name": "先知们",
+      "identity": "历史人物",
+      "note": "弥赛亚信仰的宣告者（通说解读）"
+    }
+  ],
+  "themes": [
+    "弥赛亚信仰（B457）。",
+    "信仰的能力（B457）。",
+    "闪族语文学与历史（B457）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ernest Renan — Encyclopaedia Britannica》（B457）：“在他去世前不久完成”，探讨犹太教的弥赛亚信仰与人类的信仰能力。",
+      "source": "B457"
+    },
+    {
+      "text": "B457 载记：勒南是“法国哲学家、历史家与宗教学者”。",
+      "source": "B457"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "古史与闪族语文学的术语。"
+    ],
+    "editions": [
+      "中译《以色列民族史》（待核）。",
+      "法文原版 Histoire du peuple d'Israël（1887—1893）。"
+    ],
+    "order": "选读。"
+  },
+  "pending": [
+    "系年与卷数待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B457"
+  ],
+  "year_source": "B457",
+  "author_source": "B457",
+  "related_works": [
+    "jidujiaoqiyuanshi",
+    "yesuzhuan_lenan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "以色列民族史",
+    "cards": [
+      {
+        "title": "起源",
+        "text": "民族的诞生"
+      },
+      {
+        "title": "先知",
+        "text": "弥赛亚信仰"
+      },
+      {
+        "title": "流散",
+        "text": "信仰的延续"
+      },
+      {
+        "title": "人性",
+        "text": "信仰的能力"
+      }
+    ]
+  }
+}

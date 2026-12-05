@@ -1,0 +1,96 @@
+{
+  "id": "renmin_mishilai",
+  "title": "人民",
+  "original_title": "Le Peuple",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪40年代",
+  "genre": "社会论著",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "michelet",
+  "author_name": "米什莱",
+  "year_display": "1846年",
+  "year_sort": 1846,
+  "background": [
+    "出版（B456）：《人民》1846年出版。",
+    "地位（B456）：1848年的革命正是他“在《人民》中所预告”的革命。",
+    "主题（B456）：贯穿其著作的主题是“人类自由对宿命的持续斗争”（论《通史导言》语）。"
+  ],
+  "outline": [
+    "人民的尊严：劳动者与农人（通说解读）。",
+    "社会的不平：财产与等级（通说解读）。",
+    "预告：革命将至（B456）。",
+    "召唤：以爱与正义相联合（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "作者",
+      "identity": "史家",
+      "note": "为人民立言（通说解读）"
+    }
+  ],
+  "themes": [
+    "人民作为主人公（B456）。",
+    "自由对宿命的斗争（B456）。",
+    "1848年的预告（B456）。"
+  ],
+  "influence": [
+    {
+      "text": "《Jules Michelet — Encyclopaedia Britannica》（B456）：（1846）——1848年的革命正是他“在《人民》中所预告”的革命。",
+      "source": "B456"
+    },
+    {
+      "text": "通说：本书是19世纪“人民”论述的代表作之一（待核）。",
+      "source": "B456"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "19世纪社会语汇。"
+    ],
+    "editions": [
+      "中译《人民》（待核）。",
+      "法文原版 Le Peuple（1846）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B456"
+  ],
+  "year_source": "B456",
+  "author_source": "B456",
+  "related_works": [
+    "faguogemingishi",
+    "faguoshi_mishilai",
+    "nvwu_mishilai"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "人民",
+    "cards": [
+      {
+        "title": "尊严",
+        "text": "劳动者"
+      },
+      {
+        "title": "不平",
+        "text": "财产与等级"
+      },
+      {
+        "title": "预告",
+        "text": "1848"
+      },
+      {
+        "title": "召唤",
+        "text": "爱与正义"
+      }
+    ]
+  }
+}

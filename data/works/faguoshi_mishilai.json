@@ -1,0 +1,103 @@
+{
+  "id": "faguoshi_mishilai",
+  "title": "法国史",
+  "original_title": "Histoire de France",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪30—60年代",
+  "genre": "通史",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "michelet",
+  "author_name": "米什莱",
+  "year_display": "1833—1867年",
+  "year_sort": 1833,
+  "background": [
+    "写作（B456）：《法国史》1833至1867年间陆续写成，是米什莱最宏大的著作。",
+    "方法（B456）：“使过去复活”——他以“把自己的个性沉浸于叙述之中”的方式复活过去；复活必须是整体的：“过去的一切要素——艺术的、宗教的、经济的，以及政治的——都必须被唤回”。",
+    "人物（B456）：他笔下的圣女贞德是“法兰西的灵魂”。"
+  ],
+  "outline": [
+    "从高卢到法兰西：民族的诞生（通说解读）。",
+    "中世纪：宗教与封建（通说解读）。",
+    "贞德：“法兰西的灵魂”（B456）。",
+    "民族统一：直至今世的历史（B456）。"
+  ],
+  "characters": [
+    {
+      "name": "圣女贞德",
+      "identity": "历史人物",
+      "note": "“法兰西的灵魂”（B456）"
+    },
+    {
+      "name": "作者",
+      "identity": "史家",
+      "note": "以自我沉浸于叙述（B456）"
+    }
+  ],
+  "themes": [
+    "复活过去：浪漫主义的史学（B456）。",
+    "民族史：法兰西的统一（B456）。",
+    "总体史：艺术、宗教、经济与政治（B456）。"
+  ],
+  "influence": [
+    {
+      "text": "《Jules Michelet — Encyclopaedia Britannica》（B456）：米什莱最宏大的著作（1833—1867），以“复活过去”为方法。",
+      "source": "B456"
+    },
+    {
+      "text": "B456 载记：他的“富于同情的天才与浪漫的想象”使作品“在诗意与戏剧性力量上无与伦比”。",
+      "source": "B456"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "卷帙浩繁。",
+      "浪漫主义史学的抒情。"
+    ],
+    "editions": [
+      "中译《法国史》（选译，待核）。",
+      "法文原版 Histoire de France（1833—1867）。"
+    ],
+    "order": "选读贞德等名篇。"
+  },
+  "pending": [
+    "卷数与各卷出版年份待核。",
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B456"
+  ],
+  "year_source": "B456",
+  "author_source": "B456",
+  "related_works": [
+    "faguogemingishi",
+    "nvwu_mishilai",
+    "renmin_mishilai"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "复活过去",
+    "steps": [
+      {
+        "title": "高卢",
+        "text": "民族的诞生"
+      },
+      {
+        "title": "中世纪",
+        "text": "宗教与封建"
+      },
+      {
+        "title": "贞德",
+        "text": "法兰西的灵魂"
+      },
+      {
+        "title": "总体史",
+        "text": "艺术与经济"
+      }
+    ]
+  }
+}

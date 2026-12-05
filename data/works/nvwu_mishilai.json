@@ -1,0 +1,96 @@
+{
+  "id": "nvwu_mishilai",
+  "title": "女巫",
+  "original_title": "La Sorcière",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪60年代",
+  "genre": "历史传说",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "michelet",
+  "author_name": "米什莱",
+  "year_display": "1862年",
+  "year_sort": 1862,
+  "background": [
+    "出版（B456）：《女巫》1862年出版。",
+    "性质（B456）：为女巫辩护——把她们看作“被神遗弃的灵魂”。",
+    "语境（B456）：《爱》（1858）与《女人》（1860）“在同一影响下写成，既是情爱的，也是说教的”——本书与这一时期的自然、情感之作同列。"
+  ],
+  "outline": [
+    "起源：古代的智者与药婆（通说解读）。",
+    "迫害：中世纪的猎巫（通说解读）。",
+    "辩护：“被神遗弃的灵魂”（B456）。",
+    "同情：受难者的史诗（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "女巫",
+      "identity": "主人公",
+      "note": "“被神遗弃的灵魂”（B456）"
+    }
+  ],
+  "themes": [
+    "猎巫的批判：为受难者辩护（B456）。",
+    "民间信仰与权力（通说解读）。",
+    "史家的同情（B456）。"
+  ],
+  "influence": [
+    {
+      "text": "《Jules Michelet — Encyclopaedia Britannica》（B456）：（1862）“an apology for witches considered as godforsaken souls”。",
+      "source": "B456"
+    },
+    {
+      "text": "B456 载记：米什莱“富于同情的天才与浪漫的想象”使其叙述在诗意与戏剧性上无与伦比。",
+      "source": "B456"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "史料与想象交织。"
+    ],
+    "editions": [
+      "中译《女巫》（待核）。",
+      "法文原版 La Sorcière（1862）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B456"
+  ],
+  "year_source": "B456",
+  "author_source": "B456",
+  "related_works": [
+    "faguogemingishi",
+    "faguoshi_mishilai",
+    "renmin_mishilai"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "女巫",
+    "steps": [
+      {
+        "title": "起源",
+        "text": "智者与药婆"
+      },
+      {
+        "title": "迫害",
+        "text": "猎巫"
+      },
+      {
+        "title": "辩护",
+        "text": "被遗弃的灵魂"
+      },
+      {
+        "title": "同情",
+        "text": "受难者的史诗"
+      }
+    ]
+  }
+}

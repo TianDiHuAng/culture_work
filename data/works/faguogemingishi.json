@@ -1,0 +1,105 @@
+{
+  "id": "faguogemingishi",
+  "title": "法国革命史",
+  "original_title": "Histoire de la Révolution française",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪40—50年代",
+  "genre": "革命史",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "michelet",
+  "author_name": "米什莱",
+  "year_display": "1847—1853年",
+  "year_sort": 1847,
+  "background": [
+    "写作（B456）：《法国革命史》1847至1853年间“以狂热的速度写成”。",
+    "评价（B456）：“一部生动而激情的编年史”。",
+    "立场（B456）：他把革命看作“正义对恩宠的胜利”。"
+  ],
+  "outline": [
+    "旧制度：革命的成因（通说解读）。",
+    "1789：三级会议与巴士底（通说解读）。",
+    "恐怖：“正义”的代价（通说解读）。",
+    "帝国：革命的终结（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "作者",
+      "identity": "史家",
+      "note": "“以狂热的速度”写作（B456）"
+    },
+    {
+      "name": "丹东",
+      "identity": "革命家",
+      "note": "他所钟爱的革命之声（通说待核）"
+    }
+  ],
+  "themes": [
+    "正义对恩宠（B456）。",
+    "激情的编年史（B456）。",
+    "人民与自由（B456）。"
+  ],
+  "influence": [
+    {
+      "text": "《Jules Michelet — Encyclopaedia Britannica》（B456）：（1847—1853）“written at a feverish pace, are a vivid, impassioned chronicle”。",
+      "source": "B456"
+    },
+    {
+      "text": "B456 载记：1848年的革命正是他在《人民》（1846）中所预告的革命。",
+      "source": "B456"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "人物众多。",
+      "史学的激情。"
+    ],
+    "editions": [
+      "中译《法国革命史》（待核）。",
+      "法文原版 Histoire de la Révolution française（1847—1853）。"
+    ],
+    "order": "选读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B456"
+  ],
+  "year_source": "B456",
+  "author_source": "B456",
+  "related_works": [
+    "faguoshi_mishilai",
+    "nvwu_mishilai",
+    "renmin_mishilai"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "正义对恩宠",
+    "root": {
+      "label": "法国革命史"
+    },
+    "children": [
+      {
+        "label": "旧制度",
+        "sub": "成因"
+      },
+      {
+        "label": "1789",
+        "sub": "巴士底"
+      },
+      {
+        "label": "恐怖",
+        "sub": "正义的代价"
+      },
+      {
+        "label": "帝国",
+        "sub": "终结"
+      }
+    ]
+  }
+}
