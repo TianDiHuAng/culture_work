@@ -1,0 +1,100 @@
+{
+  "id": "lunwu",
+  "title": "轮舞",
+  "original_title": "Reigen",
+  "region": "奥地利",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "话剧（十场对话）",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "schnitzler",
+  "author_name": "阿图尔·施尼茨勒",
+  "year_display": "1897年（1920年首演，引起风波）",
+  "year_sort": 1897,
+  "background": [
+    "出版（B502）：“Schnitzler’s Reigen (1897; Merry-Go-Round), a cycle of 10 dramatic dialogues, depicts the heartlessness of men and women in the grip of lust.”",
+    "风波（B502）：“Though it gave rise to scandal even in 1920, when it was finally performed, the play inspired numerous stage and screen adaptations, including the French film La Ronde (1950), by Max Ophüls.”",
+    "作者（B502）：“an Austrian playwright and novelist known for his psychological dramas that dissect turn-of-the-century Viennese bourgeois life”。"
+  ],
+  "outline": [
+    "十场对话：人物两两相接（B502）。",
+    "欲望中的男女：无情（B502）。",
+    "首演：1920年的风波（B502）。",
+    "改编：舞台、银幕与电影《轮舞》（1950）（B502）。"
+  ],
+  "characters": [
+    {
+      "name": "十个人物",
+      "identity": "群像",
+      "note": "由十场对话串成的循环（通说解读）"
+    }
+  ],
+  "themes": [
+    "欲望中的无情（B502）。",
+    "世纪之交的维也纳（B502）。",
+    "心理剖析（B502）。"
+  ],
+  "influence": [
+    {
+      "text": "《Arthur Schnitzler — Encyclopaedia Britannica》（B502）：（1897）“a cycle of 10 dramatic dialogues, depicts the heartlessness of men and women in the grip of lust”（B502）。",
+      "source": "B502"
+    },
+    {
+      "text": "B502 载记：他“常唤起他在哈布斯堡帝国最后几年所见的腐败自欺的氛围”。",
+      "source": "B502"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "维也纳的口语与暗示。"
+    ],
+    "editions": [
+      "通行中译《轮舞》。",
+      "德文原版 Reigen（1897）。"
+    ],
+    "order": "施尼茨勒戏剧的首选。"
+  },
+  "pending": [
+    "十场人物的具体身份据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B502"
+  ],
+  "year_source": "B502",
+  "author_source": "B502",
+  "related_works": [
+    "chiqing",
+    "gusteshaowei"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "轮舞",
+    "center": {
+      "label": "轮舞"
+    },
+    "nodes": [
+      {
+        "label": "十场"
+      },
+      {
+        "label": "对话"
+      },
+      {
+        "label": "欲望"
+      },
+      {
+        "label": "维也纳"
+      },
+      {
+        "label": "1920"
+      },
+      {
+        "label": "1950"
+      }
+    ]
+  }
+}

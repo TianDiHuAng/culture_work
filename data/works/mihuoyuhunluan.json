@@ -1,0 +1,100 @@
+{
+  "id": "mihuoyuhunluan",
+  "title": "迷惘与混乱",
+  "original_title": "Irrungen, Wirrungen",
+  "region": "德国",
+  "era": "近代",
+  "era_detail": "19世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "fontane",
+  "author_name": "特奥多尔·冯塔纳",
+  "year_display": "1888年",
+  "year_sort": 1888,
+  "background": [
+    "出版（B501）：《Irrungen, Wirrungen》（1888；英文 Delusions, Confusions）列于其“最好的”小说之中。",
+    "主题（B501）：与《L’Adultera》等同属“处理女性在家庭生活中的角色问题”的小说。",
+    "背景（B501）：成为《福斯报》戏剧评论员、摆脱了早先保守的束缚之后，他写出了最好的作品。"
+  ],
+  "outline": [
+    "柏林：贵族青年与市民少女（通说解读）。",
+    "阶级：难以逾越的鸿沟（通说解读）。",
+    "体面：婚姻与妥协（通说解读）。",
+    "反映：生活的“不失真的映象”（B501）。"
+  ],
+  "characters": [
+    {
+      "name": "男青年",
+      "identity": "主人公",
+      "note": "贵族出身（通说解读）"
+    },
+    {
+      "name": "少女",
+      "identity": "女主人公",
+      "note": "出身市民阶层（通说解读）"
+    }
+  ],
+  "themes": [
+    "阶级与婚姻（通说解读）。",
+    "女性的角色（B501）。",
+    "写实（B501）。"
+  ],
+  "influence": [
+    {
+      "text": "《Theodor Fontane — Encyclopaedia Britannica》（B501）：（1888）“are among his best”之一（B501）。",
+      "source": "B501"
+    },
+    {
+      "text": "通说：本书常被视为冯塔纳柏林社会小说的开端（待核）。",
+      "source": "B501"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "柏林方言与阶级礼俗。"
+    ],
+    "editions": [
+      "通行中译《迷惘与混乱》/《错乱与迷惘》。",
+      "德文原版 Irrungen, Wirrungen（1888）。"
+    ],
+    "order": "后于《艾菲·布里斯特》。"
+  },
+  "pending": [
+    "通行译名与人物待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B501"
+  ],
+  "year_source": "B501",
+  "author_source": "B501",
+  "related_works": [
+    "aifeibulsite",
+    "shitaixilin"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "迷惘与混乱",
+    "steps": [
+      {
+        "title": "柏林",
+        "text": "相遇"
+      },
+      {
+        "title": "阶级",
+        "text": "鸿沟"
+      },
+      {
+        "title": "体面",
+        "text": "妥协"
+      },
+      {
+        "title": "1888",
+        "text": "出版"
+      }
+    ]
+  }
+}

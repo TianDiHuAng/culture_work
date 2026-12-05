@@ -1,0 +1,99 @@
+{
+  "id": "shitaixilin",
+  "title": "施泰希林",
+  "original_title": "Der Stechlin",
+  "region": "德国",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "fontane",
+  "author_name": "特奥多尔·冯塔纳",
+  "year_display": "1899年（B501 载；据通说为1898年）",
+  "year_sort": 1899,
+  "background": [
+    "出版（B501）：“His other major works are Der Stechlin (1899), which is noted for its charming style”。",
+    "地位（B501）：其主要作品之一。",
+    "作者（B501）：他56岁才转向小说，以《暴风雨前》（1878）为“历史小说体裁中的杰作”。"
+  ],
+  "outline": [
+    "施泰希林湖与老人（通说解读）。",
+    "新旧之间：世纪末的普鲁士（通说解读）。",
+    "风格：迷人的笔调（B501）。"
+  ],
+  "characters": [
+    {
+      "name": "施泰希林老人",
+      "identity": "主人公",
+      "note": "湖边的老贵族（通说解读）"
+    },
+    {
+      "name": "新一代",
+      "identity": "人物",
+      "note": "家族的子孙（通说解读）"
+    }
+  ],
+  "themes": [
+    "世纪之交的普鲁士（通说解读）。",
+    "迷人的风格（B501）。",
+    "新旧交替（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Theodor Fontane — Encyclopaedia Britannica》（B501）：（1899）“noted for its charming style”（B501）。",
+      "source": "B501"
+    },
+    {
+      "text": "B501 载记：《沙赫·冯·武特诺》（1883）写“普鲁士上层的弱点”。",
+      "source": "B501"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "谈话体与地方色彩。"
+    ],
+    "editions": [
+      "通行中译《施泰希林》（待核）。",
+      "德文原版 Der Stechlin（1899）。"
+    ],
+    "order": "最后读。"
+  },
+  "pending": [
+    "出版年（1898/1899）与通行译名待核；人物据通说。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B501"
+  ],
+  "year_source": "B501",
+  "author_source": "B501",
+  "related_works": [
+    "aifeibulsite",
+    "mihuoyuhunluan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "施泰希林",
+    "cards": [
+      {
+        "title": "湖",
+        "text": "老人"
+      },
+      {
+        "title": "新旧",
+        "text": "交替"
+      },
+      {
+        "title": "风格",
+        "text": "迷人"
+      },
+      {
+        "title": "1899",
+        "text": "出版"
+      }
+    ]
+  }
+}

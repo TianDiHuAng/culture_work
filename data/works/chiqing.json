@@ -1,0 +1,103 @@
+{
+  "id": "chiqing",
+  "title": "痴情",
+  "original_title": "Liebelei",
+  "region": "奥地利",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "话剧",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "schnitzler",
+  "author_name": "阿图尔·施尼茨勒",
+  "year_display": "1896年",
+  "year_sort": 1896,
+  "background": [
+    "出版（B502）：“He depicted the hollowness of the Austrian military code of honour in the plays Liebelei (1896; Playing with Love) and Freiwild (1896; “Free Game”).”",
+    "起点（B502）：他以《阿纳托尔》（1893）成名——“七部独幕剧，写一个富有的维也纳浪荡子的随兴恋情”。",
+    "风格（B502）：“Schnitzler was adept at creating a single, precisely shaded mood in a one-act play or short story.”"
+  ],
+  "outline": [
+    "维也纳：音乐家的女儿与青年（通说解读）。",
+    "恋情：一场“痴情”（通说解读）。",
+    "决斗：荣誉观的空洞（B502）。",
+    "基调：精确着色的单一情绪（B502）。"
+  ],
+  "characters": [
+    {
+      "name": "克里斯蒂娜",
+      "identity": "女主人公",
+      "note": "小提琴家的女儿（通说解读）"
+    },
+    {
+      "name": "弗里茨",
+      "identity": "恋人",
+      "note": "年轻音乐家（通说解读）"
+    }
+  ],
+  "themes": [
+    "荣誉观的空洞（B502）。",
+    "爱情中的自我主义（B502）。",
+    "世纪之交的维也纳（B502）。"
+  ],
+  "influence": [
+    {
+      "text": "《Arthur Schnitzler — Encyclopaedia Britannica》（B502）：（1896）“depicted the hollowness of the Austrian military code of honour”（B502）。",
+      "source": "B502"
+    },
+    {
+      "text": "通说：1933年有马克斯·奥菲尔斯执导的电影改编（待核）。",
+      "source": "B502"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "世纪之交维也纳的礼俗。"
+    ],
+    "editions": [
+      "通行中译《痴情》/《爱戏》。",
+      "德文原版 Liebelei（1896）。"
+    ],
+    "order": "后于《轮舞》。"
+  },
+  "pending": [
+    "通行译名与人物待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B502"
+  ],
+  "year_source": "B502",
+  "author_source": "B502",
+  "related_works": [
+    "gusteshaowei",
+    "lunwu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "痴情",
+    "root": {
+      "label": "维也纳"
+    },
+    "children": [
+      {
+        "label": "恋情",
+        "sub": "音乐家"
+      },
+      {
+        "label": "决斗",
+        "sub": "荣誉"
+      },
+      {
+        "label": "情绪",
+        "sub": "精确"
+      },
+      {
+        "label": "1896",
+        "sub": "首演"
+      }
+    ]
+  }
+}

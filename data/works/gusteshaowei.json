@@ -1,0 +1,95 @@
+{
+  "id": "gusteshaowei",
+  "title": "古斯特少尉",
+  "original_title": "Leutnant Gustl",
+  "region": "奥地利",
+  "era": "现当代",
+  "era_detail": "20世纪头十年",
+  "genre": "中篇小说（内心独白）",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "schnitzler",
+  "author_name": "阿图尔·施尼茨勒",
+  "year_display": "1901年",
+  "year_sort": 1901,
+  "background": [
+    "出版（B502）：“His most successful novel, Leutnant Gustl (1901; None but the Brave), dealing with a similar theme, was the first European masterpiece written as an interior monologue.”",
+    "主题（B502）：与《痴情》《猎物》相仿——“the hollowness of the Austrian military code of honour”。",
+    "风格（B502）：“He explored human psychology, portraying egotism in love, fear of death, the complexities of the erotic life, and the morbidity of spirit induced by a weary introspection.”"
+  ],
+  "outline": [
+    "音乐会：一场独白（通说解读）。",
+    "冲突：面包师的侮辱（通说解读）。",
+    "荣誉：自杀的执念（通说解读）。",
+    "解脱：偶然的消息（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "古斯特少尉",
+      "identity": "主人公",
+      "note": "受荣誉观困扰的军官（通说解读）"
+    }
+  ],
+  "themes": [
+    "奥地利军人荣誉观的空洞（B502）。",
+    "内心独白（B502）。",
+    "对死亡的恐惧（B502）。"
+  ],
+  "influence": [
+    {
+      "text": "《Arthur Schnitzler — Encyclopaedia Britannica》（B502）：（1901）“the first European masterpiece written as an interior monologue”（B502）。",
+      "source": "B502"
+    },
+    {
+      "text": "B502 载记：他是“知名犹太医生之子”，长期行医，“尤好精神病学”。",
+      "source": "B502"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "无标点的意识流动。"
+    ],
+    "editions": [
+      "通行中译《古斯特少尉》。",
+      "德文原版 Leutnant Gustl（1901）。"
+    ],
+    "order": "施尼茨勒小说的首选。"
+  },
+  "pending": [
+    "情节据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B502"
+  ],
+  "year_source": "B502",
+  "author_source": "B502",
+  "related_works": [
+    "chiqing",
+    "lunwu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "古斯特少尉",
+    "steps": [
+      {
+        "title": "音乐会",
+        "text": "独白"
+      },
+      {
+        "title": "冲突",
+        "text": "侮辱"
+      },
+      {
+        "title": "荣誉",
+        "text": "自杀"
+      },
+      {
+        "title": "解脱",
+        "text": "偶然"
+      }
+    ]
+  }
+}
