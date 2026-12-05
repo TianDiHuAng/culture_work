@@ -1,0 +1,94 @@
+{
+  "id": "yunwangxiatian",
+  "title": "运往夏天",
+  "original_title": "Transport to Summer",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "stevens",
+  "author_name": "华莱士·史蒂文斯",
+  "year_display": "1947年",
+  "year_sort": 1947,
+  "background": [
+    "出版（B482）：《运往夏天》（1947）收入此前发表的两个长组诗。",
+    "组诗（B482）：《走向至高虚构的笔记》与《恶的美学》——“in which he argues that beauty is inextricably linked with evil”。",
+    "后期（B482）：他后来“倾向于放弃表面的光泽而求哲学的严整”。"
+  ],
+  "outline": [
+    "《走向至高虚构的笔记》（B482）。",
+    "《恶的美学》：美与恶不可分（B482）。",
+    "晚期诗风：哲学的严整（B482）。"
+  ],
+  "characters": [
+    {
+      "name": "论者",
+      "identity": "抒情主体",
+      "note": "为诗辩护的哲学家式诗人（B482）"
+    }
+  ],
+  "themes": [
+    "至高虚构（B482）。",
+    "美与恶（B482）。",
+    "哲学的严整（B482）。"
+  ],
+  "influence": [
+    {
+      "text": "《Wallace Stevens — Encyclopaedia Britannica》（B482）：（1947）收入“Notes Towards a Supreme Fiction”与“Esthétique du Mal”（B482）。",
+      "source": "B482"
+    },
+    {
+      "text": "B482 载记：《秋天的晨光》（1950）之后，《诗集》（1954）为他赢得普利策诗歌奖。",
+      "source": "B482"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "长组诗的抽象论证。"
+    ],
+    "editions": [
+      "中译收入史蒂文斯诗集（待核）。",
+      "英文原版 Transport to Summer（1947）。"
+    ],
+    "order": "后期诗作的核心。"
+  },
+  "pending": [
+    "各篇的通行译名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B482"
+  ],
+  "year_source": "B482",
+  "author_source": "B482",
+  "related_works": [
+    "huangfengqin",
+    "tanlanselijitadere"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "运往夏天",
+    "cards": [
+      {
+        "title": "至高虚构",
+        "text": "组诗"
+      },
+      {
+        "title": "恶的美学",
+        "text": "组诗"
+      },
+      {
+        "title": "美与恶",
+        "text": "不可分"
+      },
+      {
+        "title": "1947",
+        "text": "后期"
+      }
+    ]
+  }
+}

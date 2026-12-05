@@ -1,0 +1,105 @@
+{
+  "id": "huangfengqin",
+  "title": "簧风琴",
+  "original_title": "Harmonium",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "stevens",
+  "author_name": "华莱士·史蒂文斯",
+  "year_display": "1923年（1931年、1947年重版）",
+  "year_sort": 1923,
+  "background": [
+    "出版（B482）：“Harmonium (1923), his first book, sold fewer than 100 copies but received some favourable critical notices; it was reissued in 1931 and in 1947.”",
+    "主题（B482）：“In it he introduced the imagination–reality theme that occupied his creative lifetime”。",
+    "风格（B482）：“He displayed his most dazzling verbal brilliance in his first book; he later tended to relinquish surface lustre for philosophical rigour.”"
+  ],
+  "outline": [
+    "《星期天早晨》：对异教式永生的沉思（通说解读）。",
+    "《冰淇淋皇帝》：死亡与日常（通说解读）。",
+    "《看黑鸟的十三种方式》（通说：通行选本名篇，B482 未列）。",
+    "《作为字母C的喜剧演员》：诗人与社会的关系（B482）。"
+  ],
+  "characters": [
+    {
+      "name": "抒情主体",
+      "identity": "沉思者",
+      "note": "在想象与现实之间（B482）"
+    },
+    {
+      "name": "冰淇淋皇帝",
+      "identity": "诗题人物",
+      "note": "下令以日常之物葬送逝者（通说解读）"
+    }
+  ],
+  "themes": [
+    "想象与现实（B482）。",
+    "炫目的语言才华（B482）。",
+    "诗人与社会（B482）。"
+  ],
+  "influence": [
+    {
+      "text": "《Wallace Stevens — Encyclopaedia Britannica》（B482）：（1923）第一部诗集，销量不足百册；确立“想象—现实”的主题（B482）。",
+      "source": "B482"
+    },
+    {
+      "text": "B482 载记：史蒂文斯三十年后曾想把全集题为《簧风琴的整体》。",
+      "source": "B482"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "奇异的异国语汇与抽象。"
+    ],
+    "editions": [
+      "中译收入史蒂文斯诗集（待核）。",
+      "英文原版 Harmonium（1923）。"
+    ],
+    "order": "史蒂文斯的入口。"
+  },
+  "pending": [
+    "各篇的通行译名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B482"
+  ],
+  "year_source": "B482",
+  "author_source": "B482",
+  "related_works": [
+    "tanlanselijitadere",
+    "yunwangxiatian"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "簧风琴",
+    "center": {
+      "label": "簧风琴"
+    },
+    "nodes": [
+      {
+        "label": "星期天早晨"
+      },
+      {
+        "label": "冰淇淋皇帝"
+      },
+      {
+        "label": "黑鸟"
+      },
+      {
+        "label": "字母C"
+      },
+      {
+        "label": "想象"
+      },
+      {
+        "label": "现实"
+      }
+    ]
+  }
+}

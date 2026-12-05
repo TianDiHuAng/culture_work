@@ -1,0 +1,100 @@
+{
+  "id": "lvxingdewenti",
+  "title": "旅行的问题",
+  "original_title": "Questions of Travel",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "bishop",
+  "author_name": "伊丽莎白·毕晓普",
+  "year_display": "1965年",
+  "year_sort": 1965,
+  "background": [
+    "出版（B481）：《旅行的问题》（1965）。",
+    "主题（B481）：“spare, powerful meditations on the need for self-exploration, on the value of art (especially poetry) in human life, and on human responsibility in a chaotic world”。",
+    "对照（B481）：后期诗作多处理“热带天地里的新英格兰良知”这一“寒冷—热带的二分”。"
+  ],
+  "outline": [
+    "旅行：是否应当出发（通说解读：题诗）。",
+    "巴西（B481：“Manuelzinho”）。",
+    "自我探索与艺术的价值（B481）。",
+    "混乱世界中人的责任（B481）。"
+  ],
+  "characters": [
+    {
+      "name": "抒情主体",
+      "identity": "旅人",
+      "note": "在异乡自问的诗人（通说解读）"
+    },
+    {
+      "name": "曼努埃尔津尼奥",
+      "identity": "诗中人物",
+      "note": "写巴西的诗的人物（B481 列其名）"
+    }
+  ],
+  "themes": [
+    "寒冷—热带的二分（B481）。",
+    "艺术的价值（B481）。",
+    "人的责任（B481）。"
+  ],
+  "influence": [
+    {
+      "text": "《Elizabeth Bishop — Encyclopaedia Britannica》（B481）：（1965）“spare, powerful meditations on the need for self-exploration...”（B481）。",
+      "source": "B481"
+    },
+    {
+      "text": "B481 载记：毕晓普1962年著有游记《巴西》。",
+      "source": "B481"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "巴西的葡萄牙语名词。"
+    ],
+    "editions": [
+      "中译收入毕晓普诗选（待核）。",
+      "英文原版 Questions of Travel（1965）。"
+    ],
+    "order": "后于《北与南》。"
+  },
+  "pending": [
+    "题诗内容据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B481"
+  ],
+  "year_source": "B481",
+  "author_source": "B481",
+  "related_works": [
+    "beiyunan",
+    "dilizhisan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "旅行的问题",
+    "cards": [
+      {
+        "title": "旅行",
+        "text": "题诗"
+      },
+      {
+        "title": "巴西",
+        "text": "曼努埃尔津尼奥"
+      },
+      {
+        "title": "艺术",
+        "text": "价值"
+      },
+      {
+        "title": "责任",
+        "text": "混乱世界"
+      }
+    ]
+  }
+}

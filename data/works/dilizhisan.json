@@ -1,0 +1,100 @@
+{
+  "id": "dilizhisan",
+  "title": "地理之三",
+  "original_title": "Geography III",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "bishop",
+  "author_name": "伊丽莎白·毕晓普",
+  "year_display": "1976年",
+  "year_sort": 1976,
+  "background": [
+    "出版（B481）：《地理之三》（1976）与《旅行的问题》同为“spare, powerful meditations”。",
+    "名篇（B481）：“In the Waiting Room”“Crusoe in England”以及“the exquisite villanelle ‘One Art’”。",
+    "晚期（B481）：她1970至1977年在哈佛大学教授写作，1976年当选美国艺术文学院院士。"
+  ],
+  "outline": [
+    "《在候诊室》：自我意识的觉醒（通说解读）。",
+    "《英格兰的克鲁索》：流落者的孤独（通说解读）。",
+    "《一种艺术》：失去的艺术（通说解读）。",
+    "主题：自我探索与人的责任（B481）。"
+  ],
+  "characters": [
+    {
+      "name": "克鲁索",
+      "identity": "诗中人物",
+      "note": "回到英格兰的鲁滨逊（通说解读）"
+    },
+    {
+      "name": "抒情主体",
+      "identity": "“我”",
+      "note": "在候诊室里的孩子（通说解读）"
+    }
+  ],
+  "themes": [
+    "失去的艺术：维拉内拉体（B481）。",
+    "自我探索（B481）。",
+    "人的责任（B481）。"
+  ],
+  "influence": [
+    {
+      "text": "《Elizabeth Bishop — Encyclopaedia Britannica》（B481）：（1976）收有她最著名的一些诗（B481）。",
+      "source": "B481"
+    },
+    {
+      "text": "B481 载记：《诗全集》（1969）于次年获美国国家图书奖。",
+      "source": "B481"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "形式严整的维拉内拉体。"
+    ],
+    "editions": [
+      "中译收入毕晓普诗选（待核）。",
+      "英文原版 Geography III（1976）。"
+    ],
+    "order": "最后读。"
+  },
+  "pending": [
+    "各篇内容据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B481"
+  ],
+  "year_source": "B481",
+  "author_source": "B481",
+  "related_works": [
+    "beiyunan",
+    "lvxingdewenti"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "地理之三",
+    "steps": [
+      {
+        "title": "候诊室",
+        "text": "觉醒"
+      },
+      {
+        "title": "克鲁索",
+        "text": "孤独"
+      },
+      {
+        "title": "一种艺术",
+        "text": "失去"
+      },
+      {
+        "title": "1976",
+        "text": "晚期"
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "beiyunan",
+  "title": "北与南",
+  "original_title": "North & South",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "bishop",
+  "author_name": "伊丽莎白·毕晓普",
+  "year_display": "1946年（1955年增订重印为《诗：北与南——寒冷的春天》）",
+  "year_sort": 1946,
+  "background": [
+    "出版（B481）：“Bishop’s first book of poems, North & South (1946), captures the divided nature of Bishop’s allegiances: born in New England and reared there and in Nova Scotia, she eventually migrated to hotter regions.”",
+    "名篇（B481）：收有“她最常入选选集的作品之一”《鱼》。",
+    "获奖（B481）：本书1955年增订重印为《诗：北与南：寒冷的春天》，“won a Pulitzer Prize”（快览栏载为1956年）。"
+  ],
+  "outline": [
+    "新英格兰与新斯科舍：北方的童年（B481）。",
+    "南方与热带：佛罗里达、墨西哥、巴西（B481）。",
+    "《鱼》：钓获与凝视（通说解读）。",
+    "增订：《给玛丽安·穆尔的邀请》（1955，B481）。"
+  ],
+  "characters": [
+    {
+      "name": "抒情主体",
+      "identity": "观察者",
+      "note": "凝视景物与生物（通说解读）"
+    },
+    {
+      "name": "鱼",
+      "identity": "诗中对象",
+      "note": "被钓起又放回的鱼（通说解读）"
+    }
+  ],
+  "themes": [
+    "分裂的归属：北方与南方（B481）。",
+    "精确的描写性诗行（B481）。",
+    "凝视与释放（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Elizabeth Bishop — Encyclopaedia Britannica》（B481）：（1946）第一部诗集，收有“她最常入选选集的作品之一”《鱼》；1955年增订本获普利策奖（B481）。",
+      "source": "B481"
+    },
+    {
+      "text": "B481 载记：毕晓普以“精工、机智、描写性的诗行”知名。",
+      "source": "B481"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "精确的地理与博物细节。"
+    ],
+    "editions": [
+      "中译收入毕晓普诗选（待核）。",
+      "英文原版 North & South（1946）。"
+    ],
+    "order": "毕晓普诗歌的起点。"
+  },
+  "pending": [
+    "《鱼》的情节据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B481"
+  ],
+  "year_source": "B481",
+  "author_source": "B481",
+  "related_works": [
+    "dilizhisan",
+    "lvxingdewenti"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "北与南",
+    "root": {
+      "label": "1946"
+    },
+    "children": [
+      {
+        "label": "北",
+        "sub": "新英格兰"
+      },
+      {
+        "label": "南",
+        "sub": "热带"
+      },
+      {
+        "label": "鱼",
+        "sub": "名篇"
+      },
+      {
+        "label": "1955",
+        "sub": "普利策奖"
+      }
+    ]
+  }
+}

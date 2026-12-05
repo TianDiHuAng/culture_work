@@ -1,0 +1,94 @@
+{
+  "id": "tanlanselijitadere",
+  "title": "弹蓝色吉他的人",
+  "original_title": "The Man with the Blue Guitar",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "诗集（长诗）",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "stevens",
+  "author_name": "华莱士·史蒂文斯",
+  "year_display": "1937年",
+  "year_sort": 1937,
+  "background": [
+    "出版（B482）：《弹蓝色吉他的人》（1937）。",
+    "脉络（B482）：30年代至40年代初，想象与现实的主题“再度出现”于《关于秩序的思想》（1935）、本书与《世界的各部分》（1942）。",
+    "题旨（通说解读）：以毕加索的画为题，谈事物“本相”与“改变”之间的关系。"
+  ],
+  "outline": [
+    "吉他不变而事物改变（通说解读）。",
+    "诗即想象对现实的重塑（B482 主题）。",
+    "诗人的位置：演奏者（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "弹吉他的人",
+      "identity": "诗中人物",
+      "note": "诗人/想象的化身（通说解读）"
+    }
+  ],
+  "themes": [
+    "想象与现实（B482）。",
+    "艺术对事物的改变（通说解读）。",
+    "从语言的光泽转向哲学的严整（B482）。"
+  ],
+  "influence": [
+    {
+      "text": "《Wallace Stevens — Encyclopaedia Britannica》（B482）：（1937）想象—现实主题再度出现的诗集之一（B482）。",
+      "source": "B482"
+    },
+    {
+      "text": "通说：题名取自毕加索的画作（待核）。",
+      "source": "B482"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "抽象的论辩与断片。"
+    ],
+    "editions": [
+      "中译收入史蒂文斯诗集（待核）。",
+      "英文原版 The Man with the Blue Guitar（1937）。"
+    ],
+    "order": "后于《簧风琴》。"
+  },
+  "pending": [
+    "题旨据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B482"
+  ],
+  "year_source": "B482",
+  "author_source": "B482",
+  "related_works": [
+    "huangfengqin",
+    "yunwangxiatian"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "弹蓝色吉他的人",
+    "steps": [
+      {
+        "title": "吉他",
+        "text": "不变"
+      },
+      {
+        "title": "事物",
+        "text": "改变"
+      },
+      {
+        "title": "想象",
+        "text": "重塑"
+      },
+      {
+        "title": "诗人",
+        "text": "演奏者"
+      }
+    ]
+  }
+}
