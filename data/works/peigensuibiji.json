@@ -1,0 +1,96 @@
+{
+  "id": "peigensuibiji",
+  "title": "培根随笔集",
+  "original_title": "The Essayes",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "16世纪90年代—17世纪20年代",
+  "genre": "散文集（随笔）",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "bacon",
+  "author_name": "弗朗西斯·培根",
+  "year_display": "1597年初版（通说待核）；1625年第三次增订版（B475）",
+  "year_sort": 1597,
+  "background": [
+    "刊行（B475）：“In 1625 a third and enlarged edition of his Essayes was published.”——此前已有两版（初版1597、二版1612，据通说待核）。",
+    "风格（B475）：他“在文学上以数十篇随笔中敏锐的处世智慧为人铭记”。",
+    "参照（B475）：《古人的智慧》（1609）是他生前“仅次于《随笔集》最受欢迎的书”。"
+  ],
+  "outline": [
+    "论读书、论真理、论死亡（通说解读：名篇《论读书》《论真理》《论死亡》）。",
+    "论逆境、论友谊、论父母与子女（通说解读）。",
+    "论高位、论游历、论财富（通说解读）。",
+    "论变迁、论荣耀：晚年的增补（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "弗朗西斯·培根",
+      "identity": "随笔作者",
+      "note": "以“数十篇随笔中敏锐的处世智慧”为人铭记（B475）"
+    }
+  ],
+  "themes": [
+    "处世智慧（B475）。",
+    "经验与观察的凝练（通说解读）。",
+    "格言式的简练：master of the English tongue（B475）。"
+  ],
+  "influence": [
+    {
+      "text": "《Francis Bacon — Encyclopaedia Britannica》（B475）：他“在文学上以数十篇随笔中敏锐的处世智慧为人铭记”；1625年出版第三次增订版（B475）。",
+      "source": "B475"
+    },
+    {
+      "text": "通说：本书使培根成为英语随笔文体的奠基者（待核）。",
+      "source": "B475"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "伊丽莎白—詹姆斯时代的英语。"
+    ],
+    "editions": [
+      "通行中译《培根随笔》/《培根论说文集》。",
+      "英文原版 Essayes（1597/1625）。"
+    ],
+    "order": "按题名任选，先读《论读书》等名篇（通行选目）。"
+  },
+  "pending": [
+    "初版（1597）与二版（1612）的年份及各版篇数（10/38/58）据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B475"
+  ],
+  "year_source": "B475",
+  "author_source": "B475",
+  "related_works": [
+    "xindaxidao",
+    "xingongju",
+    "xueshudejinzhan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "培根随笔集",
+    "cards": [
+      {
+        "title": "论读书",
+        "text": "名篇"
+      },
+      {
+        "title": "论真理",
+        "text": "名篇"
+      },
+      {
+        "title": "论逆境",
+        "text": "名篇"
+      },
+      {
+        "title": "论高位",
+        "text": "名篇"
+      }
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "xueshudejinzhan",
+  "title": "学术的进展",
+  "original_title": "The Advancement of Learning",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "17世纪头十年",
+  "genre": "学术论著（散文）",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "bacon",
+  "author_name": "弗朗西斯·培根",
+  "year_display": "1605年",
+  "year_sort": 1605,
+  "background": [
+    "出版（B475）：“In the autumn of 1605 he published his Advancement of Learning, dedicated to the king”。",
+    "增订（B475）：1623年出版《论学术的尊严与进展》——“《学术的进展》的拉丁文译本，多有增补”。",
+    "构想（B476）：培根在《学术的进展》（1605）与《新工具》（1620）中“设想了一种知识的伟大综合”。"
+  ],
+  "outline": [
+    "学问的尊严：驳“学问无用”之见（通说解读）。",
+    "学问的障碍与各科的缺陷（通说解读）。",
+    "知识的分类（通说解读）。",
+    "通向《大复兴》的计划（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "论者（培根）",
+      "identity": "作者",
+      "note": "把“全部知识视为自己的领地”（B475）"
+    }
+  ],
+  "themes": [
+    "知识的分类（通说解读）。",
+    "“知识的伟大综合”（B476）。",
+    "把全部知识视为自己的领地（B475）。"
+  ],
+  "influence": [
+    {
+      "text": "《Francis Bacon — Encyclopaedia Britannica》（B475）：1605年秋出版，题献给国王（B475）。",
+      "source": "B475"
+    },
+    {
+      "text": "B476 载记：培根“设想了一种知识的伟大综合，使每一学科都能得益于其他学科的发现”。",
+      "source": "B475"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "詹姆斯时代的学术英语。"
+    ],
+    "editions": [
+      "通行中译《学术的进展》（待核）。",
+      "英文原版 The Advancement of Learning（1605）。"
+    ],
+    "order": "先读，再读《新工具》。"
+  },
+  "pending": [
+    "中译本书名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B475",
+    "B476"
+  ],
+  "year_source": "B475",
+  "author_source": "B475",
+  "related_works": [
+    "peigensuibiji",
+    "xindaxidao",
+    "xingongju"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "学术的进展",
+    "cards": [
+      {
+        "title": "尊严",
+        "text": "学问"
+      },
+      {
+        "title": "障碍",
+        "text": "成见"
+      },
+      {
+        "title": "分类",
+        "text": "各科"
+      },
+      {
+        "title": "大复兴",
+        "text": "计划"
+      }
+    ]
+  }
+}

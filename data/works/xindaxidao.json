@@ -1,0 +1,109 @@
+{
+  "id": "xindaxidao",
+  "title": "新大西岛",
+  "original_title": "New Atlantis",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "17世纪10年代",
+  "genre": "乌托邦小说（未完）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "bacon",
+  "author_name": "弗朗西斯·培根",
+  "year_display": "1626年刊印（据通说作于1614年前后）",
+  "year_sort": 1626,
+  "background": [
+    "写作与刊行（B475）：“In 1614 he seems to have written The New Atlantis, his far-seeing scientific utopian work, which did not get into print until 1626.”",
+    "性质（B475）：“far-seeing scientific utopian work”。",
+    "主张（B475）：培根“急切倡导新的方法，使人得以建立对自然的正当支配，以改善其处境”。"
+  ],
+  "outline": [
+    "航行：太平洋上的“本萨冷”岛（通说解读）。",
+    "岛况：风俗与家谱（通说解读）。",
+    "“所罗门宫”：科学研究机构（通说解读）。",
+    "残篇：叙述戛然而止（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "叙述者",
+      "identity": "航海者",
+      "note": "海难后漂流到本萨冷岛（通说解读）"
+    },
+    {
+      "name": "本萨冷岛居民",
+      "identity": "接待者",
+      "note": "向外来者介绍岛制（通说解读）"
+    },
+    {
+      "name": "所罗门宫的智者",
+      "identity": "学者",
+      "note": "介绍研究院的职能（通说解读）"
+    }
+  ],
+  "themes": [
+    "科学的乌托邦（B475）。",
+    "知识服务于“改善人的处境”（B475）。",
+    "研究院的构想（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Francis Bacon — Encyclopaedia Britannica》（B475）：“far-seeing scientific utopian work”，1626年才刊印（B475）。",
+      "source": "B475"
+    },
+    {
+      "text": "通说：“所罗门宫”被视为近代科学院构想的前驱（待核）。",
+      "source": "B475"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "乌托邦作品的对话体与拉丁化地名。"
+    ],
+    "editions": [
+      "通行中译《新大西岛》（待核）。",
+      "英文原版 New Atlantis（1626）。"
+    ],
+    "order": "先于《新工具》读。"
+  },
+  "pending": [
+    "刊行年份（1626/1627）与通行译名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B475"
+  ],
+  "year_source": "B475",
+  "author_source": "B475",
+  "related_works": [
+    "peigensuibiji",
+    "xingongju",
+    "xueshudejinzhan"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "新大西岛",
+    "root": {
+      "label": "本萨冷"
+    },
+    "children": [
+      {
+        "label": "航行",
+        "sub": "海难漂流"
+      },
+      {
+        "label": "岛况",
+        "sub": "风俗"
+      },
+      {
+        "label": "所罗门宫",
+        "sub": "科学院"
+      },
+      {
+        "label": "残篇",
+        "sub": "未完"
+      }
+    ]
+  }
+}

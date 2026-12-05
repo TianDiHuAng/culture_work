@@ -1,0 +1,102 @@
+{
+  "id": "xingongju",
+  "title": "新工具",
+  "original_title": "Novum Organum",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "17世纪10年代",
+  "genre": "哲学论著（方法论）",
+  "genre_group": "散文",
+  "language": "拉丁语",
+  "author_id": "bacon",
+  "author_name": "弗朗西斯·培根",
+  "year_display": "1620年",
+  "year_sort": 1620,
+  "background": [
+    "成书（B475）：“Between 1608 and 1620 he prepared at least 12 drafts of his most-celebrated work, the Novum Organum”。",
+    "体系（B475）：它是《大复兴》——“一项重组诸科学、恢复人类因亚当堕落而失去的对自然的支配的全面计划”——的一部分。",
+    "题旨（B476）：它“gives ‘true directions concerning the interpretation of nature,’ in other words, an account of the correct method of acquiring natural knowledge”。"
+  ],
+  "outline": [
+    "序言：对既往学问的检讨，“真正的事业在于对具体事物作新的考察”（B476）。",
+    "假相说（B476）：区分四种假相——族类假相、洞穴假相、市场假相等。",
+    "方法（B476）：归纳的三步——描述事实、列表归类、进而排除。",
+    "发现表（B476）：特征存在、缺失、程度变化的各类实例。"
+  ],
+  "characters": [
+    {
+      "name": "论者（培根）",
+      "identity": "方法的创立者",
+      "note": "自视为“最重要的贡献”（B476）"
+    },
+    {
+      "name": "“假相”",
+      "identity": "心灵的成见",
+      "note": "族类、洞穴、市场等四种（B476）"
+    }
+  ],
+  "themes": [
+    "清除心灵的假相（B476）。",
+    "归纳与发现表（B476）。",
+    "支配自然以“改善人的处境”（B475）。"
+  ],
+  "influence": [
+    {
+      "text": "《Novum Organum — Encyclopaedia Britannica》（B476）：1620年出版；给出“真正的解释自然的方向”，培根视之为自己最重要的贡献（B476）。",
+      "source": "B476"
+    },
+    {
+      "text": "B476 载记：培根在《学术的进展》（1605）与《新工具》（1620）中“设想了一种知识的伟大综合”。",
+      "source": "B476"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "拉丁化的学术语汇与格言式条目。"
+    ],
+    "editions": [
+      "通行中译《新工具》（商务印书馆汉译名著，待核）。",
+      "拉丁文本 Novum Organum（1620）。"
+    ],
+    "order": "先读序言与假相说。"
+  },
+  "pending": [
+    "“四假相”的通行译名（族类/洞穴/市场/剧场）待核；第四种假相原片段截断。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B476",
+    "B475"
+  ],
+  "year_source": "B476",
+  "author_source": "B476",
+  "related_works": [
+    "peigensuibiji",
+    "xindaxidao",
+    "xueshudejinzhan"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "新工具",
+    "steps": [
+      {
+        "title": "序言",
+        "text": "检讨旧学"
+      },
+      {
+        "title": "假相",
+        "text": "四种"
+      },
+      {
+        "title": "归纳",
+        "text": "三步"
+      },
+      {
+        "title": "发现表",
+        "text": "三表"
+      }
+    ]
+  }
+}
