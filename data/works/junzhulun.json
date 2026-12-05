@@ -1,0 +1,114 @@
+{
+  "id": "junzhulun",
+  "title": "君主论",
+  "original_title": "Il Principe",
+  "region": "意大利",
+  "era": "近代",
+  "era_detail": "16世纪初",
+  "genre": "政治论著",
+  "genre_group": "散文",
+  "language": "意大利语",
+  "author_id": "machiavelli",
+  "author_name": "尼科洛·马基雅维利",
+  "year_display": "1513年写成，1532年出版",
+  "year_sort": 1513,
+  "background": [
+    "写作与出版（B506）：\"There he wrote his two major works, The Prince and Discourses on Livy, both of which were published after his death.\"；\"Both books were first published only after Machiavelli’s death, the Discourses on Livy in 1531 and The Prince in 1532.\"",
+    "题献（B506）：\"He dedicated The Prince to Lorenzo di Piero de’ Medici (1492–1519), ruler of Florence from 1513 and grandson of Lorenzo de’ Medici (1449–92).\"",
+    "地位（B506）：\"arguably the most famous book on politics ever written, the work that was to give the name Machiavellian to the teaching of worldly success through scheming deceit.\"",
+    "性格对照（B506）：\"Whereas The Prince is mostly concerned with princes—particularly new princes—and is short, easy to read, and, according to many, dangerously wicked, the Discourses on Livy is a “reasoning” that is long, difficult, and full of advice on how to preserve republics.\""
+  ],
+  "outline": [
+    "1513 年流放期间写成；作者在 1513 年 12 月 10 日的著名信件里称之为一部论君主的小作品——一个“异想”（B506：\"a little work on princes—a “whimsy”\"）。",
+    "篇幅短小、易读，主要论述君主，尤其是新君主（B506）。",
+    "题献信中说此书包含他所知的一切（B506：\"in the dedicatory letter to each he says that it contains everything he knows\"）。",
+    "各章论题据通说，待核（B506 著作一节后半被截断，未读到）。"
+  ],
+  "characters": [
+    {
+      "name": "马基雅维利",
+      "identity": "作者",
+      "note": "1498 至 1512 年任佛罗伦萨第二文书处（second chancery）长官，流放中写作（B506）"
+    },
+    {
+      "name": "洛伦佐·迪·皮耶罗·德·美第奇",
+      "identity": "题献对象",
+      "note": "1513 年起统治佛罗伦萨，“老洛伦佐”之孙（B506）"
+    },
+    {
+      "name": "萨沃纳罗拉",
+      "identity": "书中例证",
+      "note": "“unarmed prophet”——注定失败的“赤手空拳的先知”（B506）"
+    }
+  ],
+  "themes": [
+    "君主治国之术，尤其是新君主（B506）。",
+    "“Machiavellian”：以诡诈谋求世俗成功的学说——后世由此书得名（B506）。",
+    "作者在题献信中称书中包含他所知的一切（B506）。"
+  ],
+  "influence": [
+    {
+      "text": "《Niccolo Machiavelli — Encyclopaedia Britannica》（B506）：\"arguably the most famous book on politics ever written\"；1513 年写成，1532 年出版",
+      "source": "B506"
+    },
+    {
+      "text": "B506：此书“was to give the name Machiavellian to the teaching of worldly success through scheming deceit”，并给作者带来“a reputation as an atheist and an immoral cynic”。",
+      "source": "B506"
+    },
+    {
+      "text": "B506：与《论李维》相比，此书短小易读，“according to many, dangerously wicked”；“Every thoughtful treatment of Machiavelli has had to come to terms with the differences between his two most important works.”",
+      "source": "B506"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需与《论李维》对读，处理两书之间的差异（B506）。"
+    ],
+    "editions": [
+      "通行中译《君主论》（另有《君王论》等译名，待核）。",
+      "意大利文原版 Il Principe（1532 年初版）。"
+    ],
+    "order": "马基雅维利的第一选择；继以《论李维》对照阅读（通说建议）。"
+  },
+  "pending": [
+    "各章论题、名句与通行中译本书名待核（B506 著作一节后半被截断，未读到）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B506"
+  ],
+  "year_source": "B506",
+  "author_source": "B506",
+  "related_works": [
+    "foluolunshashi",
+    "kasiteluqiaokasitelakanizhuan",
+    "lunliwei"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "君主论",
+    "root": {
+      "label": "君主"
+    },
+    "children": [
+      {
+        "label": "新君主",
+        "sub": "主要论述对象"
+      },
+      {
+        "label": "赤手空拳的先知",
+        "sub": "书中例证"
+      },
+      {
+        "label": "美第奇的洛伦佐",
+        "sub": "题献对象"
+      },
+      {
+        "label": "权术",
+        "sub": "Machiavellian"
+      }
+    ]
+  }
+}

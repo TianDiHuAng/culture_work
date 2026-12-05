@@ -1,0 +1,113 @@
+{
+  "id": "kleifuwangfei",
+  "title": "克莱芙王妃",
+  "original_title": "La Princesse de Clèves",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "17世纪后期",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "lafayette",
+  "author_name": "拉法耶特夫人",
+  "year_display": "1678年",
+  "year_sort": 1678,
+  "background": [
+    "地位（B507）：\"…whose La Princesse de Clèves is a landmark of French fiction.\"；\"After producing two conventional romances, she wrote her masterpiece, La Princesse de Clèves, published anonymously in 1678.\"",
+    "体裁（B507）：\"Set in the middle of the 16th century, though its manners are those of the author’s own time, it is notable as France’s first serious “historical” novel, as distinct from “heroic” romances.\"",
+    "成就（B507）：\"Its outstanding literary merits are the dignified pathos of the dialogue and the author’s psychological insight into the theme of tragically but deliberately unconsummated love.\""
+  ],
+  "outline": [
+    "一位有德行的年轻妻子压抑了自己对一位年轻贵族的感情（B507：\"It is the story of a virtuous young wife who suppresses her passion for a young nobleman.\"）。",
+    "故事设在 16 世纪中叶，风俗却是作者自己时代的（B507）。",
+    "法国第一部严肃的“历史”小说，有别于“英雄”罗曼司（B507）。",
+    "人物姓名与情节细节据通说，待核（B507 未载）。"
+  ],
+  "characters": [
+    {
+      "name": "克莱芙王妃",
+      "identity": "女主人公",
+      "note": "有德行的年轻妻子，压抑自己的感情（B507）；闺名与身世据通说待核"
+    },
+    {
+      "name": "年轻贵族",
+      "identity": "她所爱慕的人",
+      "note": "据通说为内穆尔公爵，待核（B507 未具名）"
+    },
+    {
+      "name": "克莱芙亲王",
+      "identity": "她的丈夫",
+      "note": "据书名与通说，待核（B507 未载）"
+    }
+  ],
+  "themes": [
+    "克制而不遂的爱情（B507）。",
+    "心理洞察：\"tragically but deliberately unconsummated love\"（B507）。",
+    "历史小说与当代风俗（B507）。"
+  ],
+  "influence": [
+    {
+      "text": "《Madame de La Fayette — Encyclopaedia Britannica》（B507）：\"a landmark of French fiction\"；\"her masterpiece, La Princesse de Clèves, published anonymously in 1678\"",
+      "source": "B507"
+    },
+    {
+      "text": "B507：此书“is notable as France’s first serious “historical” novel, as distinct from “heroic” romances”。",
+      "source": "B507"
+    },
+    {
+      "text": "B507：其文学成就在于“the dignified pathos of the dialogue and the author’s psychological insight into the theme of tragically but deliberately unconsummated love”。",
+      "source": "B507"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "17世纪的宫廷礼法与人名头衔。"
+    ],
+    "editions": [
+      "通行中译《克莱芙王妃》（另有《克莱芙公主》等译名，待核）。",
+      "法文原版 La Princesse de Clèves（1678）。"
+    ],
+    "order": "拉法耶特夫人的唯一首选。"
+  },
+  "pending": [
+    "人物姓名与情节细节待核（B507 未载）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B507"
+  ],
+  "year_source": "B507",
+  "author_source": "B507",
+  "related_works": [],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "克莱芙王妃",
+    "root": {
+      "label": "克莱芙王妃"
+    },
+    "children": [
+      {
+        "label": "16世纪中叶",
+        "sub": "故事背景"
+      },
+      {
+        "label": "1678",
+        "sub": "匿名出版"
+      },
+      {
+        "label": "历史小说",
+        "sub": "法国第一部"
+      },
+      {
+        "label": "对话",
+        "sub": "庄重的哀婉"
+      },
+      {
+        "label": "心理洞察",
+        "sub": "文学成就"
+      }
+    ]
+  }
+}

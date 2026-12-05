@@ -1,0 +1,99 @@
+{
+  "id": "foluolunshashi",
+  "title": "佛罗伦萨史",
+  "original_title": "Istorie Fiorentine",
+  "region": "意大利",
+  "era": "近代",
+  "era_detail": "16世纪20年代",
+  "genre": "史书",
+  "genre_group": "散文",
+  "language": "意大利语",
+  "author_id": "machiavelli",
+  "author_name": "尼科洛·马基雅维利",
+  "year_display": "1525年呈献教皇",
+  "year_sort": 1525,
+  "background": [
+    "受任（B506）：\"Later that year the cardinal agreed to have Machiavelli elected official historian of the republic, a post to which he was appointed in November 1520 with a salary of 57 gold florins a year, later increased to 100.\"",
+    "撰写（B506）：\"In 1523, following the death of Pope Adrian VI, the cardinal became Pope Clement VII, and Machiavelli worked with renewed enthusiasm on an official history of Florence.\"",
+    "呈献（B506）：\"In June 1525 he presented his Florentine Histories (Istorie Fiorentine) to the pope, receiving in return a gift of 120 ducats.\""
+  ],
+  "outline": [
+    "1520 年 11 月受任共和国官方史官（B506）。",
+    "1523 年枢机主教朱利奥当选为教皇克雷芒七世后，他以更大的热情撰写这部佛罗伦萨官方历史（B506）。",
+    "1525 年 6 月向教皇呈献，获赠 120 杜卡特（B506）。",
+    "体例据通说为编年叙述、终于 1492 年，待核（B506 未载内容）。"
+  ],
+  "characters": [
+    {
+      "name": "教皇克雷芒七世",
+      "identity": "受献者",
+      "note": "原枢机主教朱利奥·德·美第奇，1523 年即位（B506）"
+    }
+  ],
+  "themes": [
+    "佛罗伦萨城史的官方书写（B506）。",
+    "说真话与不得罪美第奇赞助人之间的两难（B506）。"
+  ],
+  "influence": [
+    {
+      "text": "《Niccolo Machiavelli — Encyclopaedia Britannica》（B506）：\"In June 1525 he presented his Florentine Histories (Istorie Fiorentine) to the pope, receiving in return a gift of 120 ducats.\"",
+      "source": "B506"
+    },
+    {
+      "text": "B506：他于 1520 年 11 月被任命为共和国官方史官，“with a salary of 57 gold florins a year, later increased to 100”。",
+      "source": "B506"
+    },
+    {
+      "text": "B506：“Machiavelli faced a dilemma about how to tell the truth about the rise of the Medici in Florence without offending his Medici patron.”",
+      "source": "B506"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "中世纪与文艺复兴时期佛罗伦萨的党派、人物与地名繁多。"
+    ],
+    "editions": [
+      "通行中译《佛罗伦萨史》。",
+      "意大利文原版 Istorie Fiorentine（身后出版，年份待核）。"
+    ],
+    "order": "读罢其政治论著之后的历史著述之选（通说建议）。"
+  },
+  "pending": [
+    "卷次、体例、出版年份与通行中译本书名待核（B506 未载内容）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B506"
+  ],
+  "year_source": "B506",
+  "author_source": "B506",
+  "related_works": [
+    "junzhulun",
+    "kasiteluqiaokasitelakanizhuan",
+    "lunliwei"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "佛罗伦萨史",
+    "steps": [
+      {
+        "title": "1520年11月",
+        "text": "受任官方史官"
+      },
+      {
+        "title": "年俸",
+        "text": "57 金币，后增至 100"
+      },
+      {
+        "title": "1525年6月",
+        "text": "呈献教皇"
+      },
+      {
+        "title": "120 杜卡特",
+        "text": "教皇回赠"
+      }
+    ]
+  }
+}

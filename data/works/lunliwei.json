@@ -1,0 +1,103 @@
+{
+  "id": "lunliwei",
+  "title": "论李维",
+  "original_title": "Discorsi sopra la prima deca di Tito Livio",
+  "region": "意大利",
+  "era": "近代",
+  "era_detail": "16世纪上半叶",
+  "genre": "政治论著",
+  "genre_group": "散文",
+  "language": "意大利语",
+  "author_id": "machiavelli",
+  "author_name": "尼科洛·马基雅维利",
+  "year_display": "1531年出版",
+  "year_sort": 1531,
+  "background": [
+    "写作与出版（B506）：\"There he wrote his two major works, The Prince and Discourses on Livy, both of which were published after his death.\"；\"Both books were first published only after Machiavelli’s death, the Discourses on Livy in 1531 and The Prince in 1532.\"",
+    "题献（B506）：\"The dedication of the Discourses on Livy presents the work to two of Machiavelli’s friends, who he says are not princes but deserve to be, and criticizes the sort of begging letter he appears to have written in dedicating The Prince.\"",
+    "性格对照（B506）：\"Whereas The Prince is mostly concerned with princes—particularly new princes—and is short, easy to read, and, according to many, dangerously wicked, the Discourses on Livy is a “reasoning” that is long, difficult, and full of advice on how to preserve republics.\""
+  ],
+  "outline": [
+    "对古罗马史家李维的评注，确切说是对李维著作前十卷的评注（B506：\"a commentary on the ancient Roman historian\"；英题 Discourses on the First Ten Books of Titus Livy）。",
+    "一部“reasoning”：篇幅长、艰深，充满关于如何维系共和国的忠告（B506）。",
+    "写作年份据通说约在 1513 至 1517 年间，待核（B506 未载确切年份）。"
+  ],
+  "characters": [
+    {
+      "name": "李维",
+      "identity": "评注对象",
+      "note": "古罗马史家（B506）"
+    },
+    {
+      "name": "两位友人",
+      "identity": "题献对象",
+      "note": "“not princes but deserve to be”（B506）"
+    }
+  ],
+  "themes": [
+    "如何维系共和国（B506）。",
+    "以罗马人的智慧对照佛罗伦萨的失误（B506，就其 1503 年论反叛臣民的短文而言：\"contrasts the errors of Florence with the wisdom of the Romans\"）。"
+  ],
+  "influence": [
+    {
+      "text": "《Niccolo Machiavelli — Encyclopaedia Britannica》（B506）：\"the Discourses on Livy in 1531\"；\"a “reasoning” that is long, difficult, and full of advice on how to preserve republics\"",
+      "source": "B506"
+    },
+    {
+      "text": "B506：两书在题献信中都被作者称为包含他所知的一切；而《论李维》的题献对象“are not princes but deserve to be”。",
+      "source": "B506"
+    },
+    {
+      "text": "B506：“Every thoughtful treatment of Machiavelli has had to come to terms with the differences between his two most important works.”",
+      "source": "B506"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "篇幅长、论证艰深；需熟悉古罗马史。"
+    ],
+    "editions": [
+      "通行中译《论李维》（另有《李维史论》等译名，待核）。",
+      "意大利文原版 Discorsi（1531 年初版）。"
+    ],
+    "order": "读罢《君主论》后的对照之选（通说建议）。"
+  },
+  "pending": [
+    "各卷内容与通行中译本书名待核（B506 著作一节后半被截断，未读到）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B506"
+  ],
+  "year_source": "B506",
+  "author_source": "B506",
+  "related_works": [
+    "foluolunshashi",
+    "junzhulun",
+    "kasiteluqiaokasitelakanizhuan"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "论李维",
+    "steps": [
+      {
+        "title": "李维",
+        "text": "古罗马史家"
+      },
+      {
+        "title": "前十卷",
+        "text": "评注对象"
+      },
+      {
+        "title": "罗马人",
+        "text": "智慧"
+      },
+      {
+        "title": "共和国",
+        "text": "如何维系"
+      }
+    ]
+  }
+}

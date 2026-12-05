@@ -1163,20 +1163,6 @@
     "note": "已打开核对(2026-11-17)：中国文学通论条目（正文含源流等章节，唐宋现当代部分为目录/问答摘要）。摘要确认：李白(701—762)'中国最伟大诗人之一'、杜甫(712—770)'博雅古典、战乱中的悲悯'、王维(701—761)诗乐画三绝、老舍(1899—1966)《骆驼祥子》北京人力车夫、鲁迅'现代中国文学的主要人物'。"
   },
   {
-    "id": "B084",
-    "title": "Bai Juyi — Encyclopaedia Britannica",
-    "author": "Encyclopaedia Britannica",
-    "year": 2026,
-    "url": "https://www.britannica.com/biography/Bai-Juyi",
-    "type": "百科全书",
-    "verified": true,
-    "covers": [
-      "tangshi300",
-      "songci300"
-    ],
-    "note": "已打开核对(2026-11-17)：772新郑—846洛阳；与元稹之谊'中国历史上最著名的友谊之一'；807入翰林、814贬九江、818忠州/822杭州/苏州刺史、829洛阳；新乐府；拒宫廷风格、主张文学须有道德与社会目的；唐代最丰产的诗人、语言刻意浅白、承杜甫精神同情贫者；诗作被《源氏物语》广泛引用。"
-  },
-  {
     "id": "B085",
     "title": "Li Bai — Encyclopaedia Britannica",
     "author": "Encyclopaedia Britannica",
@@ -1231,19 +1217,6 @@
       "santi"
     ],
     "note": "已打开核对(2026-11-17)：1963-6-23北京；父文革中因兄弟参加过国民党军被下放山西阳泉煤矿；华北水利水电学院计算机专业、娘子关火力发电厂计算机工程师、夜间写作；影响者凡尔纳/克拉克/奥威尔；《三体》(2006)为'地球往事'三部曲首部（叶文洁/汪淼）、2008《黑暗森林》、2010《死神永生》；刘宇昆英译(Tor, 2014)获2015雨果奖最佳长篇；三部曲英文销量300万+、全球3000万册、26种语言；'把中国科幻带上世界舞台'之评。"
-  },
-  {
-    "id": "B089",
-    "title": "Ai Qing — Encyclopaedia Britannica（提取失败）",
-    "author": "Encyclopaedia Britannica",
-    "year": 2026,
-    "url": "https://www.britannica.com/biography/Ai-Qing",
-    "type": "百科全书",
-    "verified": false,
-    "covers": [
-      "aiqing"
-    ],
-    "note": "WebFetch 三次失败（两次空返回+变体URL 404），见 BLOCKERS.md B-02；艾青改用英文维基条目核对。"
   },
   {
     "id": "B090",
@@ -7281,5 +7254,27 @@
     "verified": true,
     "covers": "W.G.塞巴尔德",
     "note": "web_reader 抓取（2026-12-05，由子代理执行）：\"W.G. Sebald (born May 18, 1944, Wertach, Allgäu, Germany—died December 14, 2001, Norwich, England) was a German-English novelist, essayist, poet, and scholar who was known for his haunting, nonchronologically constructed stories. His best-known book is Austerlitz (2001), which won the National Book Critics Circle Award.\"；\"Sebald’s work imaginatively explored themes of memory as they related to the Holocaust.\"；\"His “novels” include Schwindel, Gefühle (1990; Vertigo), Die Ausgewanderten (1992; The Emigrants), Die Ringe des Saturn (1995; The Rings of Saturn), and Austerlitz.\"；\"The last of these works includes documentation and photographs in a nonlinear narrative full of digressions. Sebald’s final work, it explores time and identity as its subject matter, along with the Holocaust and memory. It has been ranked by critics as among the best books of the 21st century.\"；\"He preferred the term prose fiction to describe his fictional works, which combine elements of memoir, fiction, history, and biography.\"；\"Sebald also wrote poetry. His collections include Nach der Natur (1988; After Nature) and Über das Land und das Wasser: Ausgewählte Gedichte 1964–2001 (2008; Across the Land and Water: Selected Poems, 1964–2001).\"；\"Luftkrieg und Literatur: Mit einem Essay zu Alfred Andersch (1999; On the Natural History of Destruction) examines Germany’s “cultural amnesia” of the Allied bombardment of German cities during World War II.\"；\"The posthumously published Campo Santo (2003) features essays on travel.\""
+  },
+  {
+    "id": "B506",
+    "title": "Niccolo Machiavelli — Encyclopaedia Britannica",
+    "author": "The Editors of Encyclopaedia Britannica",
+    "year": "持续更新",
+    "url": "https://www.britannica.com/biography/Niccolo-Machiavelli",
+    "type": "百科条目",
+    "verified": true,
+    "covers": "尼科洛·马基雅维利",
+    "note": "web_reader 抓取（2026-12-05，由子代理执行；页面在“Writings”一节中途被付费墙截断，生平部分完整）：\"Niccolò Machiavelli (born May 3, 1469, Florence [Italy]—died June 21, 1527, Florence) was an Italian Renaissance political philosopher and statesman, secretary of the Florentine republic, whose most famous work, The Prince (Il Principe), brought him a reputation as an atheist and an immoral cynic.\"；\"Several days later, emerging from obscurity at the age of 29, Machiavelli became head of the second chancery (cancelleria), a post that placed him in charge of the republic’s foreign affairs in subject territories.\"；\"During his tenure at the second chancery, Machiavelli persuaded Soderini to reduce the city’s reliance on mercenary forces by establishing a militia (1505), which Machiavelli subsequently organized.\"；\"In 1512 the Florentine republic was overthrown and the gonfalonier deposed by a Spanish army that Julius II had enlisted into his Holy League.\"；\"The Medici family returned to rule Florence, and Machiavelli, suspected of conspiracy, was imprisoned, tortured, and sent into exile in 1513 to his father’s small property in San Casciano, just south of Florence.\"；\"There he wrote his two major works, The Prince and Discourses on Livy, both of which were published after his death.\"；\"In his most noted letter (December 10, 1513), he described one of his days—in the morning walking in the woods, in the afternoon drinking and gambling with friends at the inn, and in the evening reading and reflecting in his study, where, he says, “I feed on the food that alone is mine and that I was born for.”\"；\"He dedicated The Prince to Lorenzo di Piero de’ Medici (1492–1519), ruler of Florence from 1513 and grandson of Lorenzo de’ Medici (1449–92).\"；\"…the work that was to give the name Machiavellian to the teaching of worldly success through scheming deceit.\"；\"Both books were first published only after Machiavelli’s death, the Discourses on Livy in 1531 and The Prince in 1532.\"；\"Whereas The Prince is mostly concerned with princes—particularly new princes—and is short, easy to read, and, according to many, dangerously wicked, the Discourses on Livy is a “reasoning” that is long, difficult, and full of advice on how to preserve republics.\"；\"…to whom he dedicated the dialogue The Art of War (1521; Dell’arte della guerra).\"；\"Later that year the cardinal agreed to have Machiavelli elected official historian of the republic, a post to which he was appointed in November 1520 with a salary of 57 gold florins a year, later increased to 100.\"；\"In June 1525 he presented his Florentine Histories (Istorie Fiorentine) to the pope, receiving in return a gift of 120 ducats.\"；\"…to compose his The Life of Castruccio Castracani of Lucca (1520; La vita di Castruccio Castracani da Lucca).\"；\"Denied the post, he fell ill and died within a month.\""
+  },
+  {
+    "id": "B507",
+    "title": "Madame de La Fayette — Encyclopaedia Britannica",
+    "author": "The Editors of Encyclopaedia Britannica",
+    "year": "持续更新",
+    "url": "https://www.britannica.com/biography/Marie-Madeleine-Pioche-de-la-Vergne-comtesse-de-La-Fayette",
+    "type": "百科条目",
+    "verified": true,
+    "covers": "拉法耶特夫人",
+    "note": "web_reader 抓取（2026-12-05，由子代理执行；页面完整）：\"Marie-Madeleine, comtesse de La Fayette (baptized March 18, 1634, Paris—died May 25, 1693, Paris) was a French writer whose La Princesse de Clèves is a landmark of French fiction.\"；Quick Facts：\"In full: Marie-Madeleine Pioche de la Vergne, comtesse de La Fayette\"；\"Byname: Madame de La Fayette\"；\"Baptized: March 18, 1634, Paris\"；\"Died: May 25, 1693, Paris\"；\"In Paris during the civil wars of the Fronde, young Mlle de la Vergne was brought into contact with Madame de Sévigné, now famous for her letters.\"；\"Married in 1655 to François Motier, comte de La Fayette (1616–83), she lived for some time with him on his estates in the province of Auvergne.\"；\"In 1659, however, they separated, and she returned to Paris.\"；\"Throughout the 1660s Madame de La Fayette was a favourite of Henrietta Anne of England, duchesse d’Orléans.\"；\"During this time she also began what was to be a lasting and intimate friendship with La Rochefoucauld, author of the famous Maximes.\"；\"With him she formed a distinguished literary circle.\"；\"After producing two conventional romances, she wrote her masterpiece, La Princesse de Clèves, published anonymously in 1678.\"；\"Set in the middle of the 16th century, though its manners are those of the author’s own time, it is notable as France’s first serious “historical” novel, as distinct from “heroic” romances.\"；\"It is the story of a virtuous young wife who suppresses her passion for a young nobleman.\"；\"Its outstanding literary merits are the dignified pathos of the dialogue and the author’s psychological insight into the theme of tragically but deliberately unconsummated love.\""
   }
 ]

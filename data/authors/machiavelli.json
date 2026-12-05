@@ -1,0 +1,100 @@
+{
+  "foreign_name": "Niccolò Machiavelli（尼科洛·马基雅维利，1469-05-03 — 1527-06-21）",
+  "country": "意大利",
+  "birth": "1469-05-03",
+  "death": "1527-06-21",
+  "birth_year": 1469,
+  "death_year": 1527,
+  "era": "近代",
+  "summary": "意大利文艺复兴时期的政治哲学家与政治家，佛罗伦萨共和国的秘书；最著名的作品《君主论》\"brought him a reputation as an atheist and an immoral cynic\"（B506）。1498 年 29 岁时\"emerging from obscurity\"，出任第二文书处（second chancery）长官，主管共和国属地的外交事务，任职至 1512 年，14 年间出使 40 余次（B506）。1505 年他说服索代里尼建立民兵，以减少对雇佣兵的依赖（B506）。1512 年共和国被推翻、美第奇家族复辟，他因涉嫌阴谋\"was imprisoned, tortured, and sent into exile in 1513 to his father’s small property in San Casciano\"；正是在失势与流放中，这位\"Florentine Secretary\"写出了令他留名后世的政治哲学著作——《君主论》与《论李维》，两书均在身后出版（1532、1531，B506）。此后美第奇当局起用他：1520 年受任共和国官方史官，1525 年向教皇呈献《佛罗伦萨史》（B506）。1527 年共和国恢复后他未能重回旧职，\"fell ill and died within a month\"（B506）。",
+  "timeline": [
+    {
+      "year": 1469,
+      "text": "5月3日生于佛罗伦萨（B506）。",
+      "src": "B506"
+    },
+    {
+      "year": 1498,
+      "text": "萨沃纳罗拉被处死后数日，29岁的马基雅维利出掌第二文书处，主管共和国属地的外交事务（B506）。",
+      "src": "B506"
+    },
+    {
+      "year": 1505,
+      "text": "说服索代里尼建立民兵以减少对雇佣兵的依赖，并亲手组织（B506）。",
+      "src": "B506"
+    },
+    {
+      "year": 1512,
+      "text": "佛罗伦萨共和国被推翻，美第奇家族复辟（B506）。",
+      "src": "B506"
+    },
+    {
+      "year": 1513,
+      "text": "因涉嫌阴谋入狱、受刑，被流放到父亲在圣卡夏诺的小地产；在那里写成《君主论》（B506）。",
+      "src": "B506"
+    },
+    {
+      "year": 1520,
+      "text": "受枢机主教朱利奥之雇处理卢卡的破产案，写成《卡斯特鲁乔·卡斯特拉卡尼传》；11月受任共和国官方史官（B506）。",
+      "src": "B506"
+    },
+    {
+      "year": 1521,
+      "text": "《战争的艺术》题献给洛伦佐·斯特罗齐（B506）。",
+      "src": "B506"
+    },
+    {
+      "year": 1525,
+      "text": "6月向教皇呈献《佛罗伦萨史》，获赠120杜卡特（B506）。",
+      "src": "B506"
+    },
+    {
+      "year": 1527,
+      "text": "未能重回旧职，患病，一个月内去世——6月21日卒于佛罗伦萨（B506）。",
+      "src": "B506"
+    }
+  ],
+  "major_works": [
+    {
+      "work_id": "junzhulun",
+      "note": "1513年写成，1532年出版；“arguably the most famous book on politics ever written”（B506）"
+    },
+    {
+      "work_id": "lunliwei",
+      "note": "1531年出版；论如何维系共和国（B506）"
+    },
+    {
+      "work_id": "zhanzhengdeyishu",
+      "note": "对话体，1521年题献洛伦佐·斯特罗齐（B506）"
+    },
+    {
+      "work_id": "foluolunshashi",
+      "note": "1525年呈献教皇（B506）"
+    },
+    {
+      "work_id": "kasiteluqiaokasitelakanizhuan",
+      "note": "1520年写于卢卡（B506）"
+    },
+    {
+      "title": "曼陀罗（La Mandragola）",
+      "note": "喜剧（据通说，B506 未载；是否立目待定）"
+    }
+  ],
+  "style": [
+    "政治写作源于外交与军事的实际经历（B506：14年间出使40余次）。",
+    "《君主论》短小易读，论君主尤其是新君主；《论李维》篇幅长而艰深，论维系共和国（B506）。",
+    "“Machiavellian”一词由此书得名：以诡诈谋求世俗成功的学说（B506）。",
+    "早期著述的主张：“one should not offend a prince and later put faith in him.”（B506）。"
+  ],
+  "status": "Britannica 定位：意大利文艺复兴政治哲学家与政治家、佛罗伦萨共和国秘书，《君主论》被视为或许是有史以来最著名的政治著作（B506）。",
+  "sources": [
+    "B506"
+  ],
+  "dates_source": "B506",
+  "pending": [
+    "《曼陀罗》等喜剧与诗作（Decennali）在 B506 中仅见篇名，内容待核。",
+    "《君主论》《论李维》《战争的艺术》《佛罗伦萨史》各章内容与通行中译名待核（B506 著作一节后半被截断）。"
+  ],
+  "id": "machiavelli",
+  "name": "尼科洛·马基雅维利"
+}

@@ -1,0 +1,105 @@
+{
+  "id": "hong_zhangrong",
+  "title": "鸿：三代中国女人的故事",
+  "original_title": "Wild Swans: Three Daughters of China",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "回忆录",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "jungchang",
+  "author_name": "张戎",
+  "year_display": "1991年",
+  "year_sort": 1991,
+  "background": [
+    "定位（B195）：广受赞誉，是张戎最知名的作品。",
+    "作者（B195）：Britannica 称之为“中国裔英国作家”。"
+  ],
+  "outline": [
+    "通说：以外婆、母亲与作者本人三位女性的一生为线，纵贯 20 世纪的中国（待核；B195 无内容介绍）。",
+    "1991 年以英文出版（B195）。"
+  ],
+  "characters": [
+    {
+      "name": "外婆",
+      "identity": "第一代",
+      "note": "通说，待核（B195 未载）"
+    },
+    {
+      "name": "母亲",
+      "identity": "第二代",
+      "note": "通说，待核（B195 未载）"
+    },
+    {
+      "name": "作者",
+      "identity": "第三代",
+      "note": "通说，待核（B195 未载）"
+    }
+  ],
+  "themes": [
+    "三代女性与一个世纪的家国史（通说解读，待核）。",
+    "回忆录与家史（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Jung Chang — Encyclopaedia Britannica》（B195）：词条称《鸿》（Wild Swans，1991）广受赞誉，是其最知名的作品",
+      "source": "B195"
+    },
+    {
+      "text": "B195：Britannica 将张戎定位为“中国裔英国作家”，无完整传记。",
+      "source": "B195"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "历史背景跨度大。"
+    ],
+    "editions": [
+      "英文原版 Wild Swans: Three Daughters of China（1991）。",
+      "通行中译本书名待核。"
+    ],
+    "order": "张戎的首选（通说建议）。"
+  },
+  "pending": [
+    "全书结构、人物与中译本书名待核（B195 无内容介绍）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B195"
+  ],
+  "year_source": "B195",
+  "author_source": "B195",
+  "related_works": [],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "鸿：三代中国女人的故事",
+    "root": {
+      "label": "三代女人"
+    },
+    "children": [
+      {
+        "label": "外婆",
+        "sub": "第一代（通说）"
+      },
+      {
+        "label": "母亲",
+        "sub": "第二代（通说）"
+      },
+      {
+        "label": "女儿",
+        "sub": "第三代（通说）"
+      },
+      {
+        "label": "1991",
+        "sub": "英文初版"
+      },
+      {
+        "label": "最知名作品",
+        "sub": "B195"
+      }
+    ]
+  }
+}

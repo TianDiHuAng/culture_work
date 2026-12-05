@@ -1,0 +1,102 @@
+{
+  "id": "zhanzhengdeyishu",
+  "title": "战争的艺术",
+  "original_title": "Dell’arte della guerra",
+  "region": "意大利",
+  "era": "近代",
+  "era_detail": "16世纪20年代",
+  "genre": "对话体论著",
+  "genre_group": "散文",
+  "language": "意大利语",
+  "author_id": "machiavelli",
+  "author_name": "尼科洛·马基雅维利",
+  "year_display": "1521年",
+  "year_sort": 1521,
+  "background": [
+    "成书背景（B506）：\"When, on Lorenzo’s death, Cardinal Giulio de’ Medici (1478–1534) came to govern Florence, Machiavelli was presented to the cardinal by Lorenzo Strozzi (1488–1538), scion of one of Florence’s wealthiest families, to whom he dedicated the dialogue The Art of War (1521; Dell’arte della guerra).\"",
+    "经历（B506）：\"During his tenure at the second chancery, Machiavelli persuaded Soderini to reduce the city’s reliance on mercenary forces by establishing a militia (1505), which Machiavelli subsequently organized.\""
+  ],
+  "outline": [
+    "对话体著作，1521 年题献给洛伦佐·斯特罗齐（B506）。",
+    "与作者 1505 年组建民兵、减少对雇佣兵依赖的经历相印证（B506）。",
+    "书中的具体军事主张与卷次结构据通说，待核（B506 未载内容）。"
+  ],
+  "characters": [
+    {
+      "name": "洛伦佐·斯特罗齐",
+      "identity": "题献对象",
+      "note": "佛罗伦萨最富家族之一的后裔，引马基雅维利觐见枢机主教（B506）"
+    },
+    {
+      "name": "枢机主教朱利奥·德·美第奇",
+      "identity": "当时的佛罗伦萨主政者",
+      "note": "即后来的教皇克雷芒七世（B506）"
+    }
+  ],
+  "themes": [
+    "民兵与雇佣军（B506，就其经历而言）。",
+    "军事与政制的关系（通说解读，待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《Niccolo Machiavelli — Encyclopaedia Britannica》（B506）：the dialogue The Art of War (1521; Dell’arte della guerra)，题献给洛伦佐·斯特罗齐",
+      "source": "B506"
+    },
+    {
+      "text": "B506：任职期间他说服索代里尼“reduce the city’s reliance on mercenary forces by establishing a militia (1505), which Machiavelli subsequently organized”。",
+      "source": "B506"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "文艺复兴时期的军事术语。"
+    ],
+    "editions": [
+      "通行中译《战争的艺术》（另有《兵法》等译名，待核）。",
+      "意大利文原版 Dell’arte della guerra（1521）。"
+    ],
+    "order": "对马基雅维利军事思想感兴趣的读者的延伸之选（通说建议）。"
+  },
+  "pending": [
+    "具体内容、卷次与通行中译本书名待核（B506 未载内容）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B506"
+  ],
+  "year_source": "B506",
+  "author_source": "B506",
+  "related_works": [
+    "foluolunshashi",
+    "junzhulun",
+    "kasiteluqiaokasitelakanizhuan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "战争的艺术",
+    "cards": [
+      {
+        "title": "1521",
+        "text": "出版"
+      },
+      {
+        "title": "对话体",
+        "text": "B506"
+      },
+      {
+        "title": "洛伦佐·斯特罗齐",
+        "text": "题献对象"
+      },
+      {
+        "title": "民兵",
+        "text": "1505 年组建"
+      },
+      {
+        "title": "雇佣军",
+        "text": "主张减少依赖"
+      }
+    ]
+  }
+}
