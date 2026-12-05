@@ -1,0 +1,100 @@
+{
+  "id": "zaangeji",
+  "title": "赞歌集",
+  "original_title": "Hymnes",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "16世纪中叶",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "法语",
+  "author_id": "longsa",
+  "author_name": "龙萨",
+  "year_display": "1555年起写作",
+  "year_sort": 1555,
+  "background": [
+    "内容（B511）：\"In 1555 he began to write a series of long poems, such as the “Hymne du Ciel” (“Hymn of the Sky”), celebrating natural phenomena, abstract ideas like death or justice, or gods and heroes of antiquity; these poems, published as Hymnes (following the 3rd-century-bc Greek poet Callimachus, who had inspired them), contain passages of stirring eloquence and vivid description, though few of them can hold the modern reader’s interest from beginning to end.\""
+  ],
+  "outline": [
+    "1555 年开始写作一系列长诗，如《天颂》（“Hymne du Ciel”）（B511）。",
+    "歌咏自然现象、死亡或正义等抽象观念、古代的神祇与英雄（B511）。",
+    "结集为《赞歌集》（Hymnes），效法启发了他的公元前三世纪希腊诗人卡利马科斯（B511）。",
+    "Britannica 的评价：有激昂雄辩与生动描写的段落，但很少有几首能让现代读者从头到尾读得下去（B511）。"
+  ],
+  "characters": [
+    {
+      "name": "卡利马科斯",
+      "identity": "启发者",
+      "note": "公元前三世纪的希腊诗人（B511）"
+    }
+  ],
+  "themes": [
+    "自然现象、抽象观念与古代神话（B511）。",
+    "雄辩与生动描写（B511）。"
+  ],
+  "influence": [
+    {
+      "text": "《Pierre de Ronsard — Encyclopaedia Britannica》（B511）：\"these poems, published as Hymnes (following the 3rd-century-bc Greek poet Callimachus, who had inspired them), contain passages of stirring eloquence and vivid description\"",
+      "source": "B511"
+    },
+    {
+      "text": "B511：“Always responsive to new literary influences, he found fresh inspiration in the recently discovered verse of the Greek poet Anacreon (6th century bc).”",
+      "source": "B511"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "篇幅长、典故密集。"
+    ],
+    "editions": [
+      "通行中译本书名待核（暂作《赞歌集》）。",
+      "法文原版 Hymnes。"
+    ],
+    "order": "对十六世纪法国人文主义诗歌感兴趣的读者的延伸之选（通说建议）。"
+  },
+  "pending": [
+    "集名《赞歌集》为暂定，通行译名与结集年份待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B511"
+  ],
+  "year_source": "B511",
+  "author_source": "B511",
+  "related_works": [
+    "aiqingji_longsa",
+    "falangxiyade",
+    "songgeji"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "赞歌集",
+    "root": {
+      "label": "长诗系列"
+    },
+    "children": [
+      {
+        "label": "1555",
+        "sub": "开始写作"
+      },
+      {
+        "label": "天",
+        "sub": "Hymne du Ciel"
+      },
+      {
+        "label": "死亡与正义",
+        "sub": "抽象观念"
+      },
+      {
+        "label": "神祇与英雄",
+        "sub": "古代"
+      },
+      {
+        "label": "卡利马科斯",
+        "sub": "启发者"
+      }
+    ]
+  }
+}

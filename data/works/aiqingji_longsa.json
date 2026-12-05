@@ -1,0 +1,102 @@
+{
+  "id": "aiqingji_longsa",
+  "title": "爱情集",
+  "original_title": "Les Amours",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "16世纪中叶",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "法语",
+  "author_id": "longsa",
+  "author_name": "龙萨",
+  "year_display": "1552年",
+  "year_sort": 1552,
+  "background": [
+    "定位（B511）：\"In Les Amours (1552) he also proved his skill as an exponent of the Italian canzoniere, animating the compliments to his beloved, entreaties, and lamentations traditional to this poetic form by the vehemence of his manner and the wealth of his imagery.\""
+  ],
+  "outline": [
+    "1552 年出版（B511）。",
+    "他以此证明自己是意大利“歌集”（canzoniere）传统的行家：以激切的笔力和丰富的意象，激活了这种诗体传统的对心上人的称颂、恳求与哀叹（B511）。",
+    "集内所咏对象的姓名 B511 未载（通说称卡桑德拉，待核）。"
+  ],
+  "characters": [
+    {
+      "name": "龙萨",
+      "identity": "抒情主人公",
+      "note": "向心上人称颂、恳求与哀叹（B511）"
+    },
+    {
+      "name": "心上人",
+      "identity": "诗歌的对象",
+      "note": "姓名 B511 未载（通说称卡桑德拉，待核）"
+    }
+  ],
+  "themes": [
+    "爱情诗：称颂、恳求与哀叹（B511）。",
+    "意大利歌集传统的法国化（B511）。",
+    "青春与美貌的短暂（B511）。"
+  ],
+  "influence": [
+    {
+      "text": "《Pierre de Ronsard — Encyclopaedia Britannica》（B511）：\"In Les Amours (1552) he also proved his skill as an exponent of the Italian canzoniere\"",
+      "source": "B511"
+    },
+    {
+      "text": "B511：对现代读者而言，龙萨最动人之处或许是“reflecting on the brevity of youth and beauty, or voicing the various states of unrequited love”。",
+      "source": "B511"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "彼特拉克式的意象程式与古典典故。"
+    ],
+    "editions": [
+      "通行中译《爱情集》（书名待核）。",
+      "法文原版 Les Amours（1552）。"
+    ],
+    "order": "读《颂歌集》之后的续读之选（通说建议）。"
+  },
+  "pending": [
+    "歌集对象的姓名与通行中译本书名待核（B511 未载）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B511"
+  ],
+  "year_source": "B511",
+  "author_source": "B511",
+  "related_works": [
+    "falangxiyade",
+    "songgeji",
+    "zaangeji"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "爱情集",
+    "steps": [
+      {
+        "title": "1552",
+        "text": "出版"
+      },
+      {
+        "title": "意大利歌集",
+        "text": "canzoniere 传统"
+      },
+      {
+        "title": "称颂与恳求",
+        "text": "哀叹"
+      },
+      {
+        "title": "意象丰富",
+        "text": "笔力激切"
+      },
+      {
+        "title": "青春短暂",
+        "text": "主题"
+      }
+    ]
+  }
+}

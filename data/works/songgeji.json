@@ -1,0 +1,107 @@
+{
+  "id": "songgeji",
+  "title": "颂歌集",
+  "original_title": "Odes",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "16世纪中叶",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "法语",
+  "author_id": "longsa",
+  "author_name": "龙萨",
+  "year_display": "1550年（四卷）",
+  "year_sort": 1550,
+  "background": [
+    "定位（B511）：\"The title of his first collection of poems, Odes (4 books, 1550), emphasizes that he was attempting a French counterpart to the odes of the ancient Roman poet Horace.\"",
+    "流传（B511）：\"some of his odes, such as “Mignonne, allons voir si la rose . . . ,” were set to music repeatedly and have become as familiar to the general public in France as folk songs.\""
+  ],
+  "outline": [
+    "他的第一部诗集，四卷，1550 年出版（B511）。",
+    "书名强调他有意写出与古罗马诗人贺拉斯的颂歌相媲美的法国作品（B511）。",
+    "若干颂歌屡被谱曲，在法国变得像民歌一样家喻户晓（B511）。",
+    "各卷篇目 B511 未逐一列举，待核。"
+  ],
+  "characters": [
+    {
+      "name": "贺拉斯",
+      "identity": "效法的对象",
+      "note": "古罗马诗人（B511）"
+    },
+    {
+      "name": "龙萨",
+      "identity": "作者",
+      "note": "七星诗社诸诗人之首（B511）"
+    }
+  ],
+  "themes": [
+    "以法语诗歌与古典诗歌相媲美（B511）。",
+    "抒情主题与形式的掌握（B511：\"He was a master of lyric themes and forms\"）。"
+  ],
+  "influence": [
+    {
+      "text": "《Pierre de Ronsard — Encyclopaedia Britannica》（B511）：\"Odes (4 books, 1550)\"——他的第一部诗集；\"some of his odes … were set to music repeatedly\"",
+      "source": "B511"
+    },
+    {
+      "text": "B511：七星诗社的目标是“to produce French poetry that would stand comparison with the verse of classical antiquity”。",
+      "source": "B511"
+    },
+    {
+      "text": "B511：“He was a master of lyric themes and forms, and his poetry remains attractive to composers”。",
+      "source": "B511"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "密集的古典典故与十六世纪法语。"
+    ],
+    "editions": [
+      "通行中译《颂歌集》（另有《歌集》等译名，待核）。",
+      "法文原版 Odes（1550）。"
+    ],
+    "order": "龙萨的入门之选（通说建议）。"
+  },
+  "pending": [
+    "通行中译本书名与各卷篇目待核（B511 未逐一列举）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B511"
+  ],
+  "year_source": "B511",
+  "author_source": "B511",
+  "related_works": [
+    "aiqingji_longsa",
+    "falangxiyade",
+    "zaangeji"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "颂歌集",
+    "cards": [
+      {
+        "title": "1550",
+        "text": "初版"
+      },
+      {
+        "title": "四卷",
+        "text": "B511"
+      },
+      {
+        "title": "贺拉斯",
+        "text": "效法对象"
+      },
+      {
+        "title": "法国的对应之作",
+        "text": "B511"
+      },
+      {
+        "title": "屡被谱曲",
+        "text": "家喻户晓"
+      }
+    ]
+  }
+}

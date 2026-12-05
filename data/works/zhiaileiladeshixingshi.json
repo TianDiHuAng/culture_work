@@ -1,0 +1,102 @@
+{
+  "id": "zhiaileiladeshixingshi",
+  "title": "致埃莱娜的十四行诗",
+  "original_title": "Sonnets pour Hélène",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "16世纪后期",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "法语",
+  "author_id": "longsa",
+  "author_name": "龙萨",
+  "year_display": "1578年",
+  "year_sort": 1578,
+  "background": [
+    "问世（B511）：\"The collected edition of his works published in 1578 included some remarkable new works, among them the so-called “Elegy Against the Woodcutters of Gâtine” (“Contre les bucherons de la forêt de Gastine”), lamenting the destruction of the woods near his old home; a sequel to Les Amours de Marie; and the Sonnets pour Hélène.\"",
+    "地位（B511）：\"In the latter, which is now perhaps the most famous of his collections, the veteran poet demonstrates his power to revivify the stylized patterns of courtly love poetry.\""
+  ],
+  "outline": [
+    "收入 1578 年出版的全集，同批问世的新作还有所谓的《驳加蒂内森林伐木者》和《玛丽爱情集续篇》（B511）。",
+    "如今或许是他最著名的集子；老诗人以此显示出为宫廷爱情诗的程式重新赋予生命的能力（B511）。",
+    "各首内容与埃莱娜的身份 B511 未载（通说为埃莱娜·德·絮尔热尔，待核）。"
+  ],
+  "characters": [
+    {
+      "name": "埃莱娜",
+      "identity": "诗歌的对象",
+      "note": "身份 B511 未载（通说为埃莱娜·德·絮尔热尔，待核）"
+    },
+    {
+      "name": "龙萨",
+      "identity": "作者",
+      "note": "写这组诗时已是“the veteran poet”（B511）"
+    }
+  ],
+  "themes": [
+    "宫廷爱情诗的程式被重新赋予生命（B511）。",
+    "未遂之爱的种种状态（B511）。"
+  ],
+  "influence": [
+    {
+      "text": "《Pierre de Ronsard — Encyclopaedia Britannica》（B511）：\"In the latter, which is now perhaps the most famous of his collections, the veteran poet demonstrates his power to revivify the stylized patterns of courtly love poetry.\"",
+      "source": "B511"
+    },
+    {
+      "text": "B511：1578 年的全集“included some remarkable new works”，包括哀叹故乡附近森林被毁的《驳加蒂内森林伐木者》。",
+      "source": "B511"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "宫廷爱情诗的程式与典故。"
+    ],
+    "editions": [
+      "通行中译本书名待核。",
+      "法文原版 Sonnets pour Hélène（1578 年全集本）。"
+    ],
+    "order": "读《爱情集》之后的续读之选（通说建议）。"
+  },
+  "pending": [
+    "埃莱娜的身份、通行中译本书名待核（B511 未载）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B511"
+  ],
+  "year_source": "B511",
+  "author_source": "B511",
+  "related_works": [
+    "aiqingji_longsa",
+    "falangxiyade",
+    "songgeji"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "致埃莱娜的十四行诗",
+    "cards": [
+      {
+        "title": "1578",
+        "text": "收入全集"
+      },
+      {
+        "title": "Sonnets pour Hélène",
+        "text": "法文题名"
+      },
+      {
+        "title": "最著名的集子",
+        "text": "B511"
+      },
+      {
+        "title": "宫廷爱情诗",
+        "text": "程式翻新"
+      },
+      {
+        "title": "老诗人",
+        "text": "B511"
+      }
+    ]
+  }
+}

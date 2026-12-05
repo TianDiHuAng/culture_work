@@ -1,0 +1,102 @@
+{
+  "id": "falangxiyade",
+  "title": "法兰西亚德",
+  "original_title": "La Franciade",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "16世纪后期",
+  "genre": "史诗（未完成）",
+  "genre_group": "诗歌",
+  "language": "法语",
+  "author_id": "longsa",
+  "author_name": "龙萨",
+  "year_display": "1572年（已成的四卷）",
+  "year_sort": 1572,
+  "background": [
+    "成书（B511）：\"he made slow progress with La Franciade, which he intended to be the national epic; this somewhat halfhearted imitation of Virgil’s great Latin epic, the Aeneid, was abandoned after the death of Charles IX, the four completed books being published in 1572.\""
+  ],
+  "outline": [
+    "他有意把它写成民族史诗，但进展缓慢（B511）。",
+    "多少有些三心二意地模仿维吉尔的拉丁史诗《埃涅阿斯纪》（B511）。",
+    "查理九世死后中辍；已完成的四卷于 1572 年出版（B511）。",
+    "史诗的情节与主人公 B511 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "维吉尔",
+      "identity": "效法的对象",
+      "note": "《埃涅阿斯纪》的作者（B511）"
+    },
+    {
+      "name": "查理九世",
+      "identity": "国王",
+      "note": "龙萨的赞助人；其死后此作中辍（B511）"
+    }
+  ],
+  "themes": [
+    "民族史诗的抱负（B511）。",
+    "对古典史诗的模仿（B511）。"
+  ],
+  "influence": [
+    {
+      "text": "《Pierre de Ronsard — Encyclopaedia Britannica》（B511）：\"this somewhat halfhearted imitation of Virgil’s great Latin epic, the Aeneid, was abandoned after the death of Charles IX, the four completed books being published in 1572\"",
+      "source": "B511"
+    },
+    {
+      "text": "B511：他还写了大量宫廷诗，得到年轻国王查理九世的鼓励；1571 年国王迎娶奥地利的伊丽莎白时，他受命为巴黎入城式作诗并筹划装饰方案。",
+      "source": "B511"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "未完成之作；拉丁史诗的程式。"
+    ],
+    "editions": [
+      "通行中译《法兰西亚德》（书名待核）。",
+      "法文原版 La Franciade（1572，四卷）。"
+    ],
+    "order": "对龙萨史诗抱负感兴趣的读者的延伸之选（通说建议）。"
+  },
+  "pending": [
+    "全书内容、主人公与通行中译本书名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B511"
+  ],
+  "year_source": "B511",
+  "author_source": "B511",
+  "related_works": [
+    "aiqingji_longsa",
+    "songgeji",
+    "zaangeji"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "法兰西亚德",
+    "steps": [
+      {
+        "title": "民族史诗",
+        "text": "写作意图"
+      },
+      {
+        "title": "维吉尔",
+        "text": "效法对象"
+      },
+      {
+        "title": "进展缓慢",
+        "text": "B511"
+      },
+      {
+        "title": "查理九世之死",
+        "text": "中辍"
+      },
+      {
+        "title": "1572",
+        "text": "四卷出版"
+      }
+    ]
+  }
+}

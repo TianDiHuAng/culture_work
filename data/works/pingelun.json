@@ -1,0 +1,107 @@
+{
+  "id": "pingelun",
+  "title": "品格论",
+  "original_title": "Les Caractères ou les moeurs de ce siècle",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "17世纪后期",
+  "genre": "散文集",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "labulvyeer",
+  "author_name": "拉布吕耶尔",
+  "year_display": "1688年（生前共出八版）",
+  "year_sort": 1688,
+  "background": [
+    "初版（B510）：\"La Bruyère’s masterpiece appeared as an appendage to his translation of the 4th-century bc character writer Theophrastus in 1688.\"",
+    "全名（B510）：Les Caractères de Théophraste traduits du grec avec Les Caractères ou les moeurs de ce siècle（1688；英译 The Characters, or the Manners of the Age, with The Characters of Theophrastus）。",
+    "地位（B510）：\"…which is considered to be one of the masterpieces of French literature.\"",
+    "版本（B510）：\"Eight editions of the Caractères appeared during La Bruyère’s lifetime.\"；\"The portrait sketches were expanded because of their great popularity. Readers began putting real names to the personages and compiling keys to them, but La Bruyère denied that any was a portrait of a single person.\""
+  ],
+  "outline": [
+    "方法承自泰奥弗拉斯托斯：先界定虚伪、谄媚、粗俗这类品质，再举出真人实例，对时代的“品格”加以评论，以求矫正风尚（B510）。",
+    "1688 年作为其泰奥弗拉斯托斯译本的附录问世（B510）。",
+    "生前出了八版；肖像随笔因大受欢迎而不断扩充（B510）。",
+    "读者开始给书中人物安上真名、编写对照索引，作者则否认其中任何一幅是单一个人的肖像（B510）。"
+  ],
+  "characters": [
+    {
+      "name": "泰奥弗拉斯托斯",
+      "identity": "方法上的范本",
+      "note": "公元前四世纪的性格描写作家（B510）"
+    },
+    {
+      "name": "书中人物",
+      "identity": "时代的品格",
+      "note": "读者试图对号入座，作者否认是个人肖像（B510）"
+    }
+  ],
+  "themes": [
+    "金钱在道德败坏的社会中的力量（B510）。",
+    "社会习俗的专制、贵族的闲散与时尚的流弊（B510）。",
+    "以求矫正风尚的讽刺（B510）。"
+  ],
+  "influence": [
+    {
+      "text": "《Jean de La Bruyère — Encyclopaedia Britannica》（B510）：\"…which is considered to be one of the masterpieces of French literature.\"；1688 年作为泰奥弗拉斯托斯译本的附录问世；生前八版",
+      "source": "B510"
+    },
+    {
+      "text": "B510：“La Bruyère had an immense and richly varied vocabulary and a sure grasp of technique.”其鲜明的文体效果为福楼拜和龚古尔兄弟所推崇。",
+      "source": "B510"
+    },
+    {
+      "text": "B510：书中的时事影射使他入选法兰西学院颇费周折，但 1693 年终于当选。",
+      "source": "B510"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "17世纪法国宫廷与社交界的风尚。"
+    ],
+    "editions": [
+      "通行中译《品格论》（另有《性格论》等译名，待核）。",
+      "法文原版 Les Caractères（1688）。"
+    ],
+    "order": "拉布吕耶尔唯一的代表作。"
+  },
+  "pending": [
+    "通行中译本书名与篇目分类待核（B510 未载数目）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B510"
+  ],
+  "year_source": "B510",
+  "author_source": "B510",
+  "related_works": [
+    "zhenyanji"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "品格论",
+    "root": {
+      "label": "品格论"
+    },
+    "children": [
+      {
+        "label": "1688",
+        "sub": "初版"
+      },
+      {
+        "label": "生前八版",
+        "sub": "肖像随笔不断扩充"
+      },
+      {
+        "label": "泰奥弗拉斯托斯",
+        "sub": "译本作附录"
+      },
+      {
+        "label": "金钱与习俗",
+        "sub": "观察对象"
+      }
+    ]
+  }
+}
