@@ -1,0 +1,112 @@
+{
+  "id": "jiaolvdeniandai",
+  "title": "焦虑的年代",
+  "original_title": "The Age of Anxiety",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "长诗（巴洛克牧歌）",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "auden",
+  "author_name": "W.H.奥登",
+  "year_display": "1947年（据通说；B471 载其获1948年普利策奖）",
+  "year_sort": 1947,
+  "background": [
+    "获奖（B471）：“the 'baroque eclogue' that won Auden the Pulitzer Prize in 1948”。",
+    "背景（B471）：1939年定居美国后，他的“宗教与思想视角发生了决定性的变化”。",
+    "背景（通说解读）：第二次世界大战后的不安，“焦虑的时代”成为一代人的命名。"
+  ],
+  "outline": [
+    "序幕与场景：纽约的一家酒吧（通说，待核）。",
+    "四个陌生人的独白（通说，待核）。",
+    "牧歌对话与梦境旅程（通说解读）。",
+    "尾声：清晨的离去（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "马尔林",
+      "identity": "人物",
+      "note": "四人之一（通说，待核）"
+    },
+    {
+      "name": "匡特",
+      "identity": "人物",
+      "note": "四人之一（通说，待核）"
+    },
+    {
+      "name": "罗塞塔",
+      "identity": "人物",
+      "note": "四人之一（通说，待核）"
+    },
+    {
+      "name": "恩布伦",
+      "identity": "人物",
+      "note": "四人之一（通说，待核）"
+    }
+  ],
+  "themes": [
+    "战后的焦虑（通说解读）。",
+    "四人对话的“牧歌”形式（B471：baroque eclogue）。",
+    "宗教与思想的转向（B471）。"
+  ],
+  "influence": [
+    {
+      "text": "《W. H. Auden — Encyclopaedia Britannica》（B471）：“the 'baroque eclogue' that won Auden the Pulitzer Prize in 1948”。",
+      "source": "B471"
+    },
+    {
+      "text": "通说：书名成为描述战后时代的习语（待核）。",
+      "source": "B471"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "巴洛克式的长句与典故。"
+    ],
+    "editions": [
+      "中译《焦虑的年代》（待核）。",
+      "英文原版 The Age of Anxiety。"
+    ],
+    "order": "读过长诗后回看短诗。"
+  },
+  "pending": [
+    "出版年（1947）据通说，待核。",
+    "四个人物的身份设定待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B471"
+  ],
+  "year_source": "B471",
+  "author_source": "B471",
+  "related_works": [
+    "akaliusizhidun",
+    "xibanya",
+    "yijiusanjiunianjiuyueyiri"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "焦虑的年代",
+    "cards": [
+      {
+        "title": "序幕",
+        "text": "酒吧"
+      },
+      {
+        "title": "七个时代",
+        "text": "独白"
+      },
+      {
+        "title": "七个阶段",
+        "text": "旅程"
+      },
+      {
+        "title": "挽歌与假面",
+        "text": "尾声"
+      }
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "id": "yasewangzhisi",
+  "title": "亚瑟王之死",
+  "original_title": "Le Morte Darthur",
+  "region": "英国",
+  "era": "古代",
+  "era_detail": "15世纪",
+  "genre": "骑士传奇（散文）",
+  "genre_group": "小说",
+  "language": "中古英语",
+  "author_id": "malory",
+  "author_name": "托马斯·马洛里",
+  "year_display": "1485年刊印（约1470年成书）",
+  "year_sort": 1485,
+  "background": [
+    "成书与刊印（B472）：\"Malory completed Le Morte Darthur about 1470; it was printed by William Caxton in 1485.\"",
+    "地位（B472）：“the first prose account in English of King Arthur's rise and fall”。",
+    "底本（B472）：早于卡克斯顿版的唯一存世抄本藏于大英博物馆。"
+  ],
+  "outline": [
+    "第一部分（通说，待核）：《亚瑟王的故事》——亚瑟的诞生、称帝与圆桌骑士团的建立。",
+    "第二至四部分（通说，待核）：《朗斯洛》《加雷斯》《特里斯特拉姆》——各骑士的冒险。",
+    "第五至七部分（通说，待核）：《圣杯》《朗斯洛与桂妮薇儿》——私情渐露。",
+    "第八部分（通说，待核）：《亚瑟王之死》——莫德雷德的背叛与卡姆兰之战。"
+  ],
+  "characters": [
+    {
+      "name": "亚瑟王",
+      "identity": "国王",
+      "note": "圆桌骑士团的缔造者（B472 主题）"
+    },
+    {
+      "name": "朗斯洛",
+      "identity": "骑士",
+      "note": "与王后相恋的骑士（B472）"
+    },
+    {
+      "name": "桂妮薇儿",
+      "identity": "王后",
+      "note": "与朗斯洛的通奸毁了骑士团（B472）"
+    },
+    {
+      "name": "梅林",
+      "identity": "法师",
+      "note": "辅佐亚瑟（通说解读）"
+    },
+    {
+      "name": "加雷斯",
+      "identity": "骑士",
+      "note": "奥克尼的少年骑士（通说解读）"
+    },
+    {
+      "name": "特里斯特拉姆",
+      "identity": "骑士",
+      "note": "与伊索尔德的传奇（通说解读）"
+    },
+    {
+      "name": "加拉哈德",
+      "identity": "骑士",
+      "note": "圣杯骑士（通说解读）"
+    },
+    {
+      "name": "莫德雷德",
+      "identity": "叛徒",
+      "note": "亚瑟的私生子与篡位者（通说解读）"
+    }
+  ],
+  "themes": [
+    "骑士的兄弟情谊重于宫廷之爱（B472）。",
+    "忠诚的冲突：私情毁了骑士团（B472）。",
+    "兴衰的结构：自亚瑟出生至衰亡（B472）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sir Thomas Malory — Encyclopaedia Britannica》（B472）：约1470年完稿，1485年由卡克斯顿刊印（B472）。",
+      "source": "B472"
+    },
+    {
+      "text": "B472 载记：书末识语署“Syr Thomas Maleore knyght”，并祈求“good delyueraunce”出狱。",
+      "source": "B472"
+    },
+    {
+      "text": "通说：丁尼生《国王叙事诗》与怀特《永恒之王》皆取材于此（待核）。",
+      "source": "B472"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "中古英语的拼法与句式。"
+    ],
+    "editions": [
+      "通行中译《亚瑟王之死》。",
+      "原文：卡克斯顿1485年本（公有领域）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "八个部分的名称与分卷待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B472"
+  ],
+  "year_source": "B472",
+  "author_source": "B472",
+  "related_works": [
+    "guowangxushishi"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "亚瑟王之死",
+    "root": {
+      "label": "亚瑟王"
+    },
+    "children": [
+      {
+        "label": "亚瑟王",
+        "sub": "诞生与圆桌"
+      },
+      {
+        "label": "朗斯洛与加雷斯",
+        "sub": "骑士传奇"
+      },
+      {
+        "label": "特里斯特拉姆",
+        "sub": "伊索尔德"
+      },
+      {
+        "label": "圣杯与衰亡",
+        "sub": "卡姆兰"
+      }
+    ]
+  }
+}

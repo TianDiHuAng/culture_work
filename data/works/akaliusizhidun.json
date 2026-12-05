@@ -1,0 +1,108 @@
+{
+  "id": "akaliusizhidun",
+  "title": "阿喀琉斯之盾",
+  "original_title": "The Shield of Achilles",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "auden",
+  "author_name": "W.H.奥登",
+  "year_display": "1955年",
+  "year_sort": 1955,
+  "background": [
+    "出版（B471）：《阿喀琉斯之盾》（1955）。",
+    "结构（B471）：他的组诗“按外在的图式编排”，本书即属此类。",
+    "题诗（通说解读）：与《伊利亚特》第18卷忒提斯请赫菲斯托斯铸盾的场景对照。"
+  ],
+  "outline": [
+    "题诗：盾上的两个世界（通说解读）。",
+    "组诗：按外在图式编排（B471）。",
+    "讽刺与哀歌并存（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "忒提斯",
+      "identity": "母亲",
+      "note": "凝望盾牌（通说解读）"
+    },
+    {
+      "name": "赫菲斯托斯",
+      "identity": "神匠",
+      "note": "铸盾者（通说解读）"
+    },
+    {
+      "name": "阿喀琉斯",
+      "identity": "英雄",
+      "note": "盾的主人（通说解读）"
+    }
+  ],
+  "themes": [
+    "古典与现代的对照（通说解读）。",
+    "体制化的暴行（通说解读）。",
+    "按外在图式编排的组诗（B471）。"
+  ],
+  "influence": [
+    {
+      "text": "《W. H. Auden — Encyclopaedia Britannica》（B471）：（1955）见 Britannica 所列“arranged according to an external pattern”的组诗。",
+      "source": "B471"
+    },
+    {
+      "text": "通说：题诗以《伊利亚特》铸盾场景为框架（待核）。",
+      "source": "B471"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "希腊典故与现代政治指涉。"
+    ],
+    "editions": [
+      "中译《阿喀琉斯之盾》（待核）。",
+      "英文原版 The Shield of Achilles（1955）。"
+    ],
+    "order": "先读题诗。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B471"
+  ],
+  "year_source": "B471",
+  "author_source": "B471",
+  "related_works": [
+    "jiaolvdeniandai",
+    "xibanya",
+    "yijiusanjiunianjiuyueyiri"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "阿喀琉斯之盾",
+    "root": {
+      "label": "盾"
+    },
+    "children": [
+      {
+        "label": "古典",
+        "sub": "忒提斯与神匠"
+      },
+      {
+        "label": "现代",
+        "sub": "荒原般的城市"
+      },
+      {
+        "label": "组诗",
+        "sub": "外在图式"
+      },
+      {
+        "label": "题诗",
+        "sub": "1955"
+      }
+    ]
+  }
+}

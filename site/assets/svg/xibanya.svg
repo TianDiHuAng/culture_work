@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 200" width="100%" role="img" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif">
+<rect x="0" y="0" width="680" height="200" fill="#fdf9f1" rx="10"/>
+<line x1="224.33333333333334" y1="94" x2="234.33333333333334" y2="94" stroke="#b9b0a3" stroke-width="1.8"/>
+<polygon points="234.33333333333334,90 240.33333333333334,94 234.33333333333334,98" fill="#b9b0a3"/>
+<rect x="16.0" y="60" width="205.3" height="68" rx="8" fill="#fff" stroke="#55606b" stroke-width="1.6"/>
+<text x="118.7" y="84.0" font-size="13" fill="#55606b" text-anchor="middle">昨日</text>
+<text x="118.7" y="104.0" font-size="12" fill="#555" text-anchor="middle">可能</text>
+<line x1="445.6666666666667" y1="94" x2="455.6666666666667" y2="94" stroke="#b9b0a3" stroke-width="1.8"/>
+<polygon points="455.6666666666667,90 461.6666666666667,94 455.6666666666667,98" fill="#b9b0a3"/>
+<rect x="237.3" y="60" width="205.3" height="68" rx="8" fill="#fff" stroke="#55606b" stroke-width="1.6"/>
+<text x="340.0" y="84.0" font-size="13" fill="#55606b" text-anchor="middle">今天</text>
+<text x="340.0" y="104.0" font-size="12" fill="#555" text-anchor="middle">斗争</text>
+<rect x="458.7" y="60" width="205.3" height="68" rx="8" fill="#fff" stroke="#55606b" stroke-width="1.6"/>
+<text x="561.3" y="84.0" font-size="13" fill="#55606b" text-anchor="middle">追问</text>
+<text x="561.3" y="104.0" font-size="12" fill="#555" text-anchor="middle">诗人与行动</text>
+<text x="340.0" y="190" font-size="12" fill="#8a8378" text-anchor="middle">西班牙</text>
+</svg>

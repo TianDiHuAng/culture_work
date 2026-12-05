@@ -1,0 +1,96 @@
+{
+  "id": "xibanya",
+  "title": "西班牙",
+  "original_title": "Spain",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "政治诗（长诗）",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "auden",
+  "author_name": "W.H.奥登",
+  "year_display": "1937年",
+  "year_sort": 1937,
+  "background": [
+    "发表（B471）：\"Auden visited Spain briefly in 1937, his poem Spain (1937) being the only immediate result\"。",
+    "转折（B471）：此行开启了他“对左翼的幻灭与向基督教的回归”。",
+    "背景（通说解读）：西班牙内战期间，各国知识分子声援共和政府。"
+  ],
+  "outline": [
+    "召唤：昨日与明日的“可能”（通说解读）。",
+    "今天：斗争的时辰（通说解读）。",
+    "追问：诗人能为行动贡献什么（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "诗人",
+      "identity": "抒情主体",
+      "note": "自问能贡献什么（通说解读）"
+    },
+    {
+      "name": "西班牙",
+      "identity": "人格化的对象",
+      "note": "历史上的战场（通说解读）"
+    }
+  ],
+  "themes": [
+    "诗与行动（通说解读）。",
+    "历史的“今天”（通说解读）。",
+    "左翼立场的巅峰与转折（B471）。"
+  ],
+  "influence": [
+    {
+      "text": "《W. H. Auden — Encyclopaedia Britannica》（B471）：1937年访西班牙，\"his poem Spain (1937) being the only immediate result\"。",
+      "source": "B471"
+    },
+    {
+      "text": "B471 载记：奥登“在20世纪30年代作为左派的英雄而早早成名”。",
+      "source": "B471"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "30年代的现代主义修辞与省略。"
+    ],
+    "editions": [
+      "中译收入奥登诗选（待核）。",
+      "原文：1937年发表的单一诗篇。"
+    ],
+    "order": "先读其30年代诗作。"
+  },
+  "pending": [
+    "发表细节（刊物/单行本）待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B471"
+  ],
+  "year_source": "B471",
+  "author_source": "B471",
+  "related_works": [
+    "akaliusizhidun",
+    "jiaolvdeniandai",
+    "yijiusanjiunianjiuyueyiri"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "西班牙",
+    "steps": [
+      {
+        "title": "昨日",
+        "text": "可能"
+      },
+      {
+        "title": "今天",
+        "text": "斗争"
+      },
+      {
+        "title": "追问",
+        "text": "诗人与行动"
+      }
+    ]
+  }
+}

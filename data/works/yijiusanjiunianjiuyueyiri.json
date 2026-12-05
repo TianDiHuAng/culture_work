@@ -1,0 +1,95 @@
+{
+  "id": "yijiusanjiunianjiuyueyiri",
+  "title": "1939年9月1日",
+  "original_title": "September 1, 1939",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "抒情诗",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "auden",
+  "author_name": "W.H.奥登",
+  "year_display": "1939年",
+  "year_sort": 1939,
+  "background": [
+    "题名（B471）：Britannica 快览栏列有“September 1, 1939”。",
+    "背景（通说解读）：1939年9月1日德国入侵波兰，第二次世界大战爆发之日。",
+    "地点（通说解读）：写于纽约一家酒吧（待核）。"
+  ],
+  "outline": [
+    "时代：谎言遍布的低音（通说解读）。",
+    "酒吧里的沉思（通说解读）。",
+    "爱的召唤：“我们必须相爱，否则死亡”（通说，译文待核）。",
+    "结尾：孤立的自我与“讽刺的光点”（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "抒情主体",
+      "identity": "旁观者",
+      "note": "酒吧里的诗人（通说解读）"
+    }
+  ],
+  "themes": [
+    "文明的危机（通说解读）。",
+    "爱与死亡（通说解读）。",
+    "自省的“点灯”（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《W. H. Auden — Encyclopaedia Britannica》（B471）：（B471 快览栏）“September 1, 1939”列为代表作之一。",
+      "source": "B471"
+    },
+    {
+      "text": "通说：本诗后收入《另一次》（1940，B471 载其\"contains some of his best songs and topical verse\"）——待核。",
+      "source": "B471"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "密集的历史与人名典故。"
+    ],
+    "editions": [
+      "中译收入奥登诗选（待核）。",
+      "原文：见《另一次》（1940，待核）。"
+    ],
+    "order": "与《西班牙》对读。"
+  },
+  "pending": [
+    "名句的通行译文待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B471"
+  ],
+  "year_source": "B471",
+  "author_source": "B471",
+  "related_works": [
+    "akaliusizhidun",
+    "jiaolvdeniandai",
+    "xibanya"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "1939年9月1日",
+    "center": {
+      "label": "9月1日"
+    },
+    "nodes": [
+      {
+        "label": "谎言的时代"
+      },
+      {
+        "label": "酒吧"
+      },
+      {
+        "label": "爱"
+      },
+      {
+        "label": "讽刺的光"
+      }
+    ]
+  }
+}

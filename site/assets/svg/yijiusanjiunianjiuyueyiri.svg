@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 440" width="100%" role="img" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif">
+<rect x="0" y="0" width="680" height="440" fill="#fdf9f1" rx="10"/>
+<line x1="340" y1="220" x2="340.0" y2="70.0" stroke="#c4bcaa" stroke-width="1.4"/>
+<rect x="295.0" y="57.0" width="90.0" height="26.0" rx="6" fill="#55606b" opacity="0.9"/>
+<text x="340.0" y="75.0" font-size="14" fill="#fff" text-anchor="middle">谎言的时代</text>
+<line x1="340" y1="220" x2="490.0" y2="220.0" stroke="#c4bcaa" stroke-width="1.4"/>
+<rect x="466.0" y="207.0" width="48.0" height="26.0" rx="6" fill="#55606b" opacity="0.9"/>
+<text x="490.0" y="225.0" font-size="14" fill="#fff" text-anchor="middle">酒吧</text>
+<line x1="340" y1="220" x2="340.0" y2="370.0" stroke="#c4bcaa" stroke-width="1.4"/>
+<rect x="323.0" y="357.0" width="34.0" height="26.0" rx="6" fill="#55606b" opacity="0.9"/>
+<text x="340.0" y="375.0" font-size="14" fill="#fff" text-anchor="middle">爱</text>
+<line x1="340" y1="220" x2="190.0" y2="220.0" stroke="#c4bcaa" stroke-width="1.4"/>
+<rect x="152.0" y="207.0" width="76.0" height="26.0" rx="6" fill="#55606b" opacity="0.9"/>
+<text x="190.0" y="225.0" font-size="14" fill="#fff" text-anchor="middle">讽刺的光</text>
+<rect x="299.4" y="200" width="81.2" height="40" rx="9" fill="#8c3b3b"/>
+<text x="340" y="225.0" font-size="16" fill="#fff" text-anchor="middle">9月1日</text>
+<text x="340.0" y="430" font-size="12" fill="#8a8378" text-anchor="middle">1939年9月1日</text>
+</svg>
