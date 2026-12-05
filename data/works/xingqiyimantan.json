@@ -1,0 +1,101 @@
+{
+  "id": "xingqiyimantan",
+  "title": "星期一漫谈",
+  "original_title": "Causeries du lundi",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪50—60年代",
+  "genre": "批评文集",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "saintebeuve",
+  "author_name": "圣伯夫",
+  "year_display": "1851—1862年",
+  "year_sort": 1851,
+  "background": [
+    "成书（B455）：《星期一漫谈》是“关于文学话题以及法国与其他欧洲作家的批评与传记随笔集”。",
+    "体裁（通说解读）：每周一为报刊撰写的作家肖像，绵延十余年。",
+    "方法（B455）：“对一位知名的在世作家作全方位的研究，并进行大量的传记考证”。"
+  ],
+  "outline": [
+    "肖像：一位作家，一则漫谈（通说解读）。",
+    "传记：家世、交游与日常（B455）。",
+    "比较：把作家放回其时代（通说解读）。",
+    "品第：文学史式的裁断（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "作者",
+      "identity": "批评家",
+      "note": "每周一与读者漫谈（通说解读）"
+    },
+    {
+      "name": "所论作家",
+      "identity": "批评对象",
+      "note": "被“全方位研究”的在世作家（B455）"
+    }
+  ],
+  "themes": [
+    "传记式批评：知人论世（B455）。",
+    "报刊批评的文体：亲切的漫谈（通说解读）。",
+    "法国文学史的重估（B455）。"
+  ],
+  "influence": [
+    {
+      "text": "《Charles-Augustin Sainte-Beuve — Encyclopaedia Britannica》（B455）：“关于文学话题以及法国与其他欧洲作家的批评与传记随笔集”。",
+      "source": "B455"
+    },
+    {
+      "text": "B455 载记：圣伯夫“在其时代文学批评上的成功至今无与伦比”。",
+      "source": "B455"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "人物与典故繁多。"
+    ],
+    "editions": [
+      "中译《星期一漫谈》（选译，待核）。",
+      "法文原版 Causeries du lundi（1851—1862）。"
+    ],
+    "order": "选读。"
+  },
+  "pending": [
+    "刊行年份据通说，B455 未载确切年份（待核）。",
+    "中译本书名（《月曜日漫谈》等）待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B455"
+  ],
+  "year_source": "B455",
+  "author_source": "B455",
+  "related_works": [
+    "boerluoyaerxiudaoyuanshi",
+    "qingyu_shengbofu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "星期一漫谈",
+    "cards": [
+      {
+        "title": "肖像",
+        "text": "一位作家"
+      },
+      {
+        "title": "传记",
+        "text": "家世与交游"
+      },
+      {
+        "title": "时代",
+        "text": "知人论世"
+      },
+      {
+        "title": "品第",
+        "text": "文学史的裁断"
+      }
+    ]
+  }
+}

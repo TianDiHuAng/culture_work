@@ -1,0 +1,105 @@
+{
+  "id": "boerluoyaerxiudaoyuanshi",
+  "title": "波尔-罗亚尔修道院史",
+  "original_title": "Port-Royal",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪40—50年代",
+  "genre": "文学史著",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "saintebeuve",
+  "author_name": "圣伯夫",
+  "year_display": "1840—1859年",
+  "year_sort": 1840,
+  "background": [
+    "成书（B455）：《波尔-罗亚尔修道院史》——圣伯夫“最著名的一部作品”。",
+    "范围（B455）：涵盖“17世纪半个世纪里法国的宗教与文学史”。",
+    "对象（通说解读）：冉森派的波尔-罗亚尔修道院及其文人圈子——帕斯卡尔与拉辛的师承所在。"
+  ],
+  "outline": [
+    "修院：冉森派的精神堡垒（通说解读）。",
+    "人物：隐修者、学者与论战者（通说解读）。",
+    "文学：法国古典主义的宗教根源（通说解读）。",
+    "方法：传记式研究的典范（B455）。"
+  ],
+  "characters": [
+    {
+      "name": "帕斯卡尔",
+      "identity": "思想家",
+      "note": "与修院相涉的《致外省人信札》作者（通说解读）"
+    },
+    {
+      "name": "拉辛",
+      "identity": "剧作家",
+      "note": "修院学校的学生（通说解读）"
+    }
+  ],
+  "themes": [
+    "宗教史与文学史的合一（B455）。",
+    "传记式批评的典范（B455）。",
+    "冉森主义与古典主义（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Charles-Augustin Sainte-Beuve — Encyclopaedia Britannica》（B455）：其“最著名的一部作品”，涵盖“17世纪半个世纪里法国的宗教与文学史”。",
+      "source": "B455"
+    },
+    {
+      "text": "B455 载记：1844年当选法兰西学院院士时，本书前两卷已经出版。",
+      "source": "B455"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "冉森派与耶稣会的论战史。",
+      "篇幅浩繁。"
+    ],
+    "editions": [
+      "中译《波尔-罗亚尔修道院史》（待核）。",
+      "法文原版 Port-Royal（1840—1859）。"
+    ],
+    "order": "选读。"
+  },
+  "pending": [
+    "刊行年份据通说，B455 未载确切年份（待核）。",
+    "中译本书名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B455"
+  ],
+  "year_source": "B455",
+  "author_source": "B455",
+  "related_works": [
+    "qingyu_shengbofu",
+    "xingqiyimantan"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "半个世纪的宗教与文学史",
+    "root": {
+      "label": "波尔-罗亚尔"
+    },
+    "children": [
+      {
+        "label": "修院",
+        "sub": "冉森派"
+      },
+      {
+        "label": "人物",
+        "sub": "隐修者"
+      },
+      {
+        "label": "文学",
+        "sub": "古典的根源"
+      },
+      {
+        "label": "方法",
+        "sub": "传记式"
+      }
+    ]
+  }
+}

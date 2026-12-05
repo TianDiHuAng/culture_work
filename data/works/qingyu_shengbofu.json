@@ -1,0 +1,97 @@
+{
+  "id": "qingyu_shengbofu",
+  "title": "情欲",
+  "original_title": "Volupté",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪30年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "saintebeuve",
+  "author_name": "圣伯夫",
+  "year_display": "1834年",
+  "year_sort": 1834,
+  "background": [
+    "问世（B455）：《情欲》匿名出版，几乎断送了圣伯夫与维克多·雨果的友谊——这友谊“自1830年起已经降温”。",
+    "性质（B455）：“一部极内省而令人不安的作品”，写阿莫里的挫折、负罪感与宗教追求。",
+    "语境（通说解读）：圣伯夫唯一的小说，带有自传色彩（待核）。"
+  ],
+  "outline": [
+    "阿莫里：青年时的爱欲与挫败（B455）。",
+    "负罪：宗教的追求（B455）。",
+    "漂泊：意大利之行（通说待核）。",
+    "收束：放下情欲（通说待核）。"
+  ],
+  "characters": [
+    {
+      "name": "阿莫里",
+      "identity": "主人公",
+      "note": "内省的青年（B455）"
+    }
+  ],
+  "themes": [
+    "情欲与宗教：灵与肉的撕扯（B455）。",
+    "内省的文体（B455）。",
+    "浪漫派圈子的投影（B455）。"
+  ],
+  "influence": [
+    {
+      "text": "《Charles-Augustin Sainte-Beuve — Encyclopaedia Britannica》（B455）：匿名出版的小说——“一部极内省而令人不安的作品”。",
+      "source": "B455"
+    },
+    {
+      "text": "B455 载记：本书几乎断送了圣伯夫与雨果的友谊。",
+      "source": "B455"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内省的独白。"
+    ],
+    "editions": [
+      "中译《情欲》（待核）。",
+      "法文原版 Volupté（1834）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "刊行年份据通说，B455 未载确切年份（待核）。",
+    "中译本书名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B455"
+  ],
+  "year_source": "B455",
+  "author_source": "B455",
+  "related_works": [
+    "boerluoyaerxiudaoyuanshi",
+    "xingqiyimantan",
+    "balimingwuyuan"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "情欲",
+    "steps": [
+      {
+        "title": "阿莫里",
+        "text": "爱欲与挫败"
+      },
+      {
+        "title": "负罪",
+        "text": "宗教的追求"
+      },
+      {
+        "title": "漂泊",
+        "text": "意大利之行"
+      },
+      {
+        "title": "收束",
+        "text": "放下情欲"
+      }
+    ]
+  }
+}
