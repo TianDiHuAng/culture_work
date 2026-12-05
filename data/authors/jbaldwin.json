@@ -50,8 +50,8 @@
       "note": "（B327：The Fire Next Time, 1963）"
     },
     {
-      "work_id": "qiaowandefangjian",
-      "note": "1956（B327）"
+      "work_id": "tushengzizhaji",
+      "note": "随笔集（1955，B183）"
     }
   ],
   "style": [
@@ -61,7 +61,8 @@
   ],
   "status": "Britannica 定位鲍德温为美国作家；Giovanni's Room 因题材被Knopf退稿（B327）。",
   "sources": [
-    "B327"
+    "B327",
+    "B183"
   ],
   "dates_source": "B327",
   "pending": [

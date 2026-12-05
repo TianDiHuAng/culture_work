@@ -1,0 +1,104 @@
+{
+  "id": "ruguozhishiyigeren",
+  "title": "如果这是一个人",
+  "original_title": "Se questo è un uomo（If This Is a Man）",
+  "region": "意大利",
+  "era": "现当代",
+  "era_detail": "20世纪40年代末",
+  "genre": "回忆录",
+  "genre_group": "散文",
+  "language": "意大利语",
+  "author_id": "levi",
+  "author_name": "普里莫·莱维",
+  "year_display": "1947年",
+  "year_sort": 1947,
+  "background": [
+    "出版（B191）：《如果这是一个人》1947年出版，是莱维的奥斯维辛幸存自述。",
+    "经历（B191）：1943年寻访抵抗组织时被捕，在 IG 法本合成橡胶厂服苦役，至1945年被苏军解放。",
+    "书名（通说解读）：以问句作题，追问人在集中营中是否仍是人。"
+  ],
+  "outline": [
+    "被捕与遣送：意大利犹太人到奥斯维辛（通说解读）。",
+    "入营：刺青、剃发与规则的剥夺（通说解读）。",
+    "劳动：Buna 工地的饥饿与寒冷（通说解读）。",
+    "解放：苏军到来前的十日（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "叙述者“我”",
+      "identity": "囚徒",
+      "note": "莱维本人，化学家（B191）"
+    },
+    {
+      "name": "洛伦佐",
+      "identity": "平民劳工",
+      "note": "每日带汤给他的意大利泥瓦工（通说待核）"
+    }
+  ],
+  "themes": [
+    "人的界限：人能否被剥夺为人（通说解读）。",
+    "见证的伦理：以幸存者的记忆作证（通说解读）。",
+    "善意与生存：洛伦佐式的平民之善（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Primo Levi — Encyclopaedia Britannica》（B191）：《如果这是一个人》(1947)——作者关于奥斯维辛幸存的自述之一。",
+      "source": "B191"
+    },
+    {
+      "text": "B191 载记：莱维的自述被评为“restrained, moving autobiographical accounts of surviving Auschwitz”（克制而动人的奥斯维辛幸存自述）。",
+      "source": "B191"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "集中营的术语与规则。",
+      "克制的叙述需要慢读。"
+    ],
+    "editions": [
+      "通行中译《这是不是个人》/《如果这是一个人》（待核）。",
+      "意大利文原版 Se questo è un uomo（1947）。"
+    ],
+    "order": "顺读，续以《休战》。"
+  },
+  "pending": [
+    "中译本书名与版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B191"
+  ],
+  "year_source": "B191",
+  "author_source": "B191",
+  "related_works": [
+    "beimomeiyubeizhengjiude",
+    "yuansuzhouqibiao"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "一个人的剥夺与存留",
+    "root": {
+      "label": "如果这是一个人"
+    },
+    "children": [
+      {
+        "label": "刺青",
+        "sub": "编号取代姓名"
+      },
+      {
+        "label": "饥饿",
+        "sub": "劳动与配给"
+      },
+      {
+        "label": "洛伦佐",
+        "sub": "平民的善意"
+      },
+      {
+        "label": "见证",
+        "sub": "幸存者的记忆"
+      }
+    ]
+  }
+}

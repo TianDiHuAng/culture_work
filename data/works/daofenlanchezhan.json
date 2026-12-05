@@ -1,0 +1,105 @@
+{
+  "id": "daofenlanchezhan",
+  "title": "到芬兰车站",
+  "original_title": "To the Finland Station",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代初",
+  "genre": "思想史",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "wilson",
+  "author_name": "埃德蒙·威尔逊",
+  "year_display": "1940年",
+  "year_sort": 1940,
+  "background": [
+    "成书（B180）：《到芬兰车站》1940年出版。",
+    "题材（通说解读）：从米什莱、勒南到马克思、列宁的社会主义思想史——书名指1917年列宁返抵彼得格勒的芬兰车站。",
+    "写法（B188 语境）：把文本置于历史、政治与哲学语境之中的典型之作。"
+  ],
+  "outline": [
+    "历史的自觉：米什莱与勒南（通说解读）。",
+    "马克思与恩格斯：历史决定论的形成（通说解读）。",
+    "列宁：从流亡到革命（通说解读）。",
+    "芬兰车站：1917年的抵达（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "马克思",
+      "identity": "思想史人物",
+      "note": "科学社会主义的创立者（通说解读）"
+    },
+    {
+      "name": "列宁",
+      "identity": "思想史人物",
+      "note": "1917年返抵芬兰车站（通说解读）"
+    },
+    {
+      "name": "米什莱",
+      "identity": "思想史人物",
+      "note": "法国史家，以“复活”历史著称（通说解读）"
+    }
+  ],
+  "themes": [
+    "历史写作的解放作用（通说解读）。",
+    "思想的语境：观念与行动的关系（B188）。",
+    "批评家的历史叙事（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Edmund Wilson — Encyclopaedia Britannica》（B180）：《到芬兰车站》（1940）见于作者页代表作品载记。",
+      "source": "B180"
+    },
+    {
+      "text": "B188 载记：威尔逊把文本置于传记、政治、社会、语言或哲学的语境，平衡审美与道德关切。",
+      "source": "B180"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "19世纪欧洲思想史背景。",
+      "篇幅浩繁，人名众多。"
+    ],
+    "editions": [
+      "中译《到芬兰车站》（待核）。",
+      "英文原版 To the Finland Station（1940）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B180"
+  ],
+  "year_source": "B180",
+  "author_source": "B180",
+  "related_works": [
+    "akesaierdechengbao"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "社会主义思想史的行程",
+    "steps": [
+      {
+        "title": "米什莱",
+        "text": "历史的复活"
+      },
+      {
+        "title": "马克思",
+        "text": "历史决定论"
+      },
+      {
+        "title": "列宁",
+        "text": "从流亡到革命"
+      },
+      {
+        "title": "芬兰车站",
+        "text": "1917年的抵达"
+      }
+    ]
+  }
+}

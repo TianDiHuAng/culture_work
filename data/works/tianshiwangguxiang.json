@@ -1,0 +1,115 @@
+{
+  "id": "tianshiwangguxiang",
+  "title": "天使，望故乡",
+  "original_title": "Look Homeward, Angel",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代末",
+  "genre": "长篇小说（自传性）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "thomaswolfe",
+  "author_name": "托马斯·沃尔夫",
+  "year_display": "1929年",
+  "year_sort": 1929,
+  "background": [
+    "出版（B187）：《天使，望故乡》1929年出版，是沃尔夫最著名的自传小说。",
+    "主角（B187）：尤金·甘特——作者的自我投射，写他生于并逃离南方小城（通说解读）。",
+    "题名（通说）：取自弥尔顿《失乐园》。"
+  ],
+  "outline": [
+    "甘特家：石匠父亲与经营寄宿公寓的母亲（通说解读）。",
+    "幼年：尤金在兄姊之间长大（通说解读）。",
+    "求学：州立大学与对远方的渴望（通说解读）。",
+    "离去：兄长之死与“望故乡”（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "尤金·甘特",
+      "identity": "主人公",
+      "note": "作者的自画像（B187）"
+    },
+    {
+      "name": "伊丽莎",
+      "identity": "母亲",
+      "note": "经营寄宿公寓，热衷置业（通说解读）"
+    },
+    {
+      "name": "奥利弗·甘特",
+      "identity": "父亲",
+      "note": "石匠，酗酒而富于言辞（通说解读）"
+    },
+    {
+      "name": "本",
+      "identity": "兄长",
+      "note": "尤金的兄长，早逝（通说解读）"
+    }
+  ],
+  "themes": [
+    "离开故乡才能写出故乡（通说解读）。",
+    "家庭的神话：把家族史写成史诗（通说解读）。",
+    "南方小城与美国经验（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Thomas Wolfe — Encyclopaedia Britannica》（B187）：1929年出版，其最著名的自传小说，主角尤金·甘特。",
+      "source": "B187"
+    },
+    {
+      "text": "B199 载记：《天使，望故乡》被视为美国经典。",
+      "source": "B187"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "抒情长句与篇幅。",
+      "人物原型的对照。"
+    ],
+    "editions": [
+      "通行中译《天使，望故乡》（待核）。",
+      "英文原版 Look Homeward, Angel（1929）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B187"
+  ],
+  "year_source": "B187",
+  "author_source": "B187",
+  "related_works": [
+    "shijianyuheeliu"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "尤金·甘特的故乡",
+    "center": {
+      "label": "尤金·甘特"
+    },
+    "nodes": [
+      {
+        "label": "父亲"
+      },
+      {
+        "label": "母亲"
+      },
+      {
+        "label": "兄姊"
+      },
+      {
+        "label": "小城"
+      },
+      {
+        "label": "大学"
+      },
+      {
+        "label": "离去"
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "shijianyuheeliu",
+  "title": "时间与河流",
+  "original_title": "Of Time and the River",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代中期",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "thomaswolfe",
+  "author_name": "托马斯·沃尔夫",
+  "year_display": "1935年",
+  "year_sort": 1935,
+  "background": [
+    "出版（B187）：《时间与河流》1935年出版，为《天使，望故乡》的续篇（通说解读）。",
+    "成书（通说）：原稿远超出版规模，由编辑大幅删定（待核）。",
+    "评价（B199）：后期小说被认为形式控制较弱。"
+  ],
+  "outline": [
+    "离乡：尤金北上求学（通说解读）。",
+    "欧洲：漫游与归来的写作课（通说解读）。",
+    "纽约：教职与初恋（通说解读）。",
+    "河流：时间如流水，逝者如斯（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "尤金·甘特",
+      "identity": "主人公",
+      "note": "续篇中的青年作家（通说解读）"
+    },
+    {
+      "name": "艾琳",
+      "identity": "恋人",
+      "note": "纽约的初恋（通说待核）"
+    }
+  ],
+  "themes": [
+    "时间的河流：记忆与流逝（通说解读）。",
+    "学徒期：青年作家的自我教育（通说解读）。",
+    "编辑与文本：删定的长篇（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Thomas Wolfe — Encyclopaedia Britannica》（B187）：《时间与河流》(1935)见于作者页作品载记。",
+      "source": "B187"
+    },
+    {
+      "text": "B199 载记：后期小说被认为形式控制较弱。",
+      "source": "B187"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "篇幅浩繁。",
+      "宜与《天使，望故乡》对读。"
+    ],
+    "editions": [
+      "中译《时间与河流》（待核）。",
+      "英文原版 Of Time and the River（1935）。"
+    ],
+    "order": "先读《天使，望故乡》。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B187"
+  ],
+  "year_source": "B187",
+  "author_source": "B187",
+  "related_works": [
+    "tianshiwangguxiang"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "时间与河流",
+    "steps": [
+      {
+        "title": "离乡",
+        "text": "北上求学"
+      },
+      {
+        "title": "欧洲",
+        "text": "漫游"
+      },
+      {
+        "title": "纽约",
+        "text": "初恋"
+      },
+      {
+        "title": "河流",
+        "text": "时间的隐喻"
+      }
+    ]
+  }
+}

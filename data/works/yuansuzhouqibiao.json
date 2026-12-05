@@ -1,0 +1,101 @@
+{
+  "id": "yuansuzhouqibiao",
+  "title": "元素周期表",
+  "original_title": "Il sistema periodico",
+  "region": "意大利",
+  "era": "现当代",
+  "era_detail": "20世纪70年代中期",
+  "genre": "自传故事集",
+  "genre_group": "散文",
+  "language": "意大利语",
+  "author_id": "levi",
+  "author_name": "普里莫·莱维",
+  "year_display": "1975年",
+  "year_sort": 1975,
+  "background": [
+    "出版（B191）：《元素周期表》1975年出版，是莱维“最大的批评与大众成功”。",
+    "结构（通说解读）：二十一篇各以一种化学元素为题，从氩、氢到碳，借元素的性质写人生片段。",
+    "两重身份（B191）：化学家与作家——他自1961年起任都灵油漆树脂厂负责人约三十年。"
+  ],
+  "outline": [
+    "氩：都灵犹太祖先的惰性（通说解读）。",
+    "锌与铁：学徒期的化学课与种族法（通说解读）。",
+    "金与铈：集中营中的实验室（通说解读）。",
+    "碳：一个碳原子的旅程（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "叙述者“我”",
+      "identity": "化学家",
+      "note": "从学徒到工厂负责人（B191）"
+    },
+    {
+      "name": "加娅",
+      "identity": "同伴",
+      "note": "种族法下的化学同窗（通说待核）"
+    }
+  ],
+  "themes": [
+    "化学的隐喻：元素即性格（通说解读）。",
+    "职业的尊严：化学家的工作伦理（通说解读）。",
+    "记忆的提纯：以元素为章节的自传（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Primo Levi — Encyclopaedia Britannica》（B191）：《元素周期表》(1975)——“greatest critical and popular success”。",
+      "source": "B191"
+    },
+    {
+      "text": "通说：本书曾被英国皇家学院评为最佳科学书籍之一（待核）。",
+      "source": "B191"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "基础化学术语。",
+      "短篇之间的呼应。"
+    ],
+    "editions": [
+      "通行中译《元素周期表》（待核）。",
+      "意大利文原版 Il sistema periodico（1975）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B191"
+  ],
+  "year_source": "B191",
+  "author_source": "B191",
+  "related_works": [
+    "beimomeiyubeizhengjiude",
+    "ruguozhishiyigeren"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "各以一种元素为题",
+    "cards": [
+      {
+        "title": "氩",
+        "text": "惰性的祖先"
+      },
+      {
+        "title": "锌",
+        "text": "学徒期"
+      },
+      {
+        "title": "金",
+        "text": "集中营的实验室"
+      },
+      {
+        "title": "碳",
+        "text": "收束的旅程"
+      }
+    ]
+  }
+}

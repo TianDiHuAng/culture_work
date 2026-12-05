@@ -1,0 +1,97 @@
+{
+  "id": "tushengzizhaji",
+  "title": "土生子札记",
+  "original_title": "Notes of a Native Son",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代中期",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "jbaldwin",
+  "author_name": "詹姆斯·鲍德温",
+  "year_display": "1955年",
+  "year_sort": 1955,
+  "background": [
+    "成书（B183）：《土生子札记》1955年出版。",
+    "背景（B183）：鲍德温1924年生于纽约哈莱姆贫民区，1948年移居巴黎以逃离美国的种族主义——文集多写于旅欧初期（通说解读）。",
+    "题名（通说解读）：致机理查德·赖特的《土生子》，同时反思黑人抗议小说的传统。"
+  ],
+  "outline": [
+    "自传与成长：哈莱姆的父子与教堂（通说解读）。",
+    "批评：评《土生子》与抗议小说（通说解读）。",
+    "巴黎：异乡之中的美国人身份（通说解读）。",
+    "归来：新泽西餐馆的羞辱与克制（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "叙述者“我”",
+      "identity": "随笔作者",
+      "note": "鲍德温本人（通说解读）"
+    },
+    {
+      "name": "父亲",
+      "identity": "继父",
+      "note": "严厉的传道人；名篇写其葬礼之日（通说解读）"
+    }
+  ],
+  "themes": [
+    "身份的美国性：黑人在欧洲才看清自己是“美国人”（通说解读）。",
+    "抗议文学的限度：艺术须高于控诉（通说解读）。",
+    "父与子：憎恨的代价（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《James Baldwin — Encyclopaedia Britannica》（B183）：《土生子札记》(1955)见于鲍德温作者页作品载记。",
+      "source": "B183"
+    },
+    {
+      "text": "B183 载记：鲍德温为马丁·路德·金与埃弗斯的密友，民权运动的积极参与者。",
+      "source": "B183"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "1950年代美国种族语境。"
+    ],
+    "editions": [
+      "通行中译《土生子札记》（待核）。",
+      "英文原版 Notes of a Native Son（1955）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B183"
+  ],
+  "year_source": "B183",
+  "author_source": "B183",
+  "related_works": [],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "十篇随笔的三束",
+    "cards": [
+      {
+        "title": "自传",
+        "text": "哈莱姆的父子"
+      },
+      {
+        "title": "批评",
+        "text": "抗议小说的反思"
+      },
+      {
+        "title": "巴黎",
+        "text": "异乡的身份"
+      },
+      {
+        "title": "归来",
+        "text": "羞辱与克制"
+      }
+    ]
+  }
+}
