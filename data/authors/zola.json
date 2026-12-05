@@ -1,14 +1,14 @@
 {
   "id": "zola",
-  "name": "埃米尔·佐拉",
-  "foreign_name": "Émile Zola（埃米尔·佐拉，1840-04-02—1902-09-28）",
+  "name": "埃米尔·左拉",
+  "foreign_name": "Émile Zola（埃米尔·左拉，1840-04-02—1902-09-28）",
   "country": "法国",
   "birth": 1840,
   "death": 1902,
   "birth_year": 1840,
   "death_year": 1902,
   "era": "近代",
-  "summary": "佐拉，巴黎生，法国小说家——'the leading French novelist of the late 19th century, founder of literary naturalism'（19世纪末法国最重要的小说家、文学自然主义创始人——B330）；20卷《卢贡-马卡尔家族》（Rougon-Macquart 1871—1893）——'at the rate of nearly one per year, completing the series in 1893'（B330）。'Naturalism involves the application to literature of two scientific principles: determinism... and the experimental method'（B330）。1898年1月13日《J'accuse》——'a fierce denunciation of the French general staff'（B330）。",
+  "summary": "左拉，巴黎生，法国小说家——'the leading French novelist of the late 19th century, founder of literary naturalism'（19世纪末法国最重要的小说家、文学自然主义创始人——B330）；20卷《卢贡-马卡尔家族》（Rougon-Macquart 1871—1893）——'at the rate of nearly one per year, completing the series in 1893'（B330）。'Naturalism involves the application to literature of two scientific principles: determinism... and the experimental method'（B330）。1898年1月13日《J'accuse》——'a fierce denunciation of the French general staff'（B330）。",
   "timeline": [
     {
       "year": 1840,
@@ -46,7 +46,7 @@
     "'20-novel Rougon-Macquart cycle'（B330）。",
     "'J'accuse'——政治勇气的里程碑（B330）。"
   ],
-  "status": "Britannica 定位佐拉为19世纪末法国最重要的小说家、自然主义创始人（B330）。",
+  "status": "Britannica 定位左拉为19世纪末法国最重要的小说家、自然主义创始人（B330）。",
   "sources": [
     "B330"
   ],
