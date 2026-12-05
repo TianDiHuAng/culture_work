@@ -1,0 +1,111 @@
+{
+  "id": "zhilidizhen",
+  "title": "智利地震",
+  "original_title": "Das Erdbeben in Chili",
+  "region": "德国",
+  "era": "近代",
+  "era_detail": "19世纪头十年",
+  "genre": "中短篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "kleist",
+  "author_name": "海因里希·冯·克莱斯特",
+  "year_display": "1810—1811年（收入《轶事集》；据通说作于1807年）",
+  "year_sort": 1810,
+  "background": [
+    "收入（B494）：“Kleist also wrote eight masterly novellas, collected in Erzählungen (1810–11), of which “Das Erdbeben in Chili” (“The Earthquake in Chile”) ... have become well-known as tales of violence and mystery.”",
+    "特色（B494）：“They are all characterized by an extraordinary economy, power, and vividness and by a tragic subject matter in which men are driven to the limits of their endurance by the violence of other men or of nature.”",
+    "基调（B494）：其作品的基调是“人类感知的谬误与人类理智凭自身把握真理的无能”。"
+  ],
+  "outline": [
+    "地震：圣地亚哥的浩劫（通说解读）。",
+    "幸存者：一对恋人（通说解读）。",
+    "布道：教堂中的感恩集会（通说解读）。",
+    "暴民：以宗教之名的屠杀（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "耶罗尼莫",
+      "identity": "幸存者",
+      "note": "地震中获救的青年（通说解读）"
+    },
+    {
+      "name": "何塞菲",
+      "identity": "幸存者",
+      "note": "与他相爱的女子（通说解读）"
+    },
+    {
+      "name": "费尔南多",
+      "identity": "救助者",
+      "note": "带着孩子逃亡（通说解读）"
+    },
+    {
+      "name": "暴民",
+      "identity": "群像",
+      "note": "教堂中的屠杀者（通说解读）"
+    }
+  ],
+  "themes": [
+    "暴力与神秘（B494）。",
+    "他人或自然的暴力把人逼到极限（B494）。",
+    "宗教狂热（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Heinrich von Kleist — Encyclopaedia Britannica》（B494）：（1810—1811年集）“tales of violence and mystery”之一（B494）。",
+      "source": "B494"
+    },
+    {
+      "text": "通说：结尾处孩子被救下，全篇戛然而止（待核）。",
+      "source": "B494"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "简洁到压缩的句法。"
+    ],
+    "editions": [
+      "通行中译《智利地震》（收入克莱斯特小说集）。",
+      "德文原版 Das Erdbeben in Chili。"
+    ],
+    "order": "克莱斯特小说的首选。"
+  },
+  "pending": [
+    "人物与情节据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B494"
+  ],
+  "year_source": "B494",
+  "author_source": "B494",
+  "related_works": [
+    "hongbaoqinwang",
+    "mixiaerkeerhasi",
+    "powengji"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "智利地震",
+    "steps": [
+      {
+        "title": "地震",
+        "text": "圣地亚哥"
+      },
+      {
+        "title": "幸存",
+        "text": "恋人"
+      },
+      {
+        "title": "布道",
+        "text": "教堂"
+      },
+      {
+        "title": "暴民",
+        "text": "屠杀"
+      }
+    ]
+  }
+}

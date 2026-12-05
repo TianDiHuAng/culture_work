@@ -1,0 +1,111 @@
+{
+  "id": "mixiaerkeerhasi",
+  "title": "米夏埃尔·科尔哈斯",
+  "original_title": "Michael Kohlhaas",
+  "region": "德国",
+  "era": "近代",
+  "era_detail": "19世纪头十年",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "kleist",
+  "author_name": "海因里希·冯·克莱斯特",
+  "year_display": "1810年（收入1810—1811年出版的《轶事集》）",
+  "year_sort": 1810,
+  "background": [
+    "收入（B494）：与《智利地震》《O地的侯爵夫人》同为《轶事集》（1810—1811）中著名的“暴力与神秘的故事”。",
+    "背景（通说解读）：16世纪的德意志，马贩科尔哈斯因求告无门而起来造反。",
+    "风格（B494）：“an extraordinary economy, power, and vividness”。"
+  ],
+  "outline": [
+    "马贩：科尔哈斯的马匹被扣（通说解读）。",
+    "诉讼：求告无门（通说解读）。",
+    "造反：以暴易暴（通说解读）。",
+    "结局：正义与火刑（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "米夏埃尔·科尔哈斯",
+      "identity": "主人公",
+      "note": "马贩（通说解读）"
+    },
+    {
+      "name": "容克",
+      "identity": "贵族",
+      "note": "非法扣马者（通说解读）"
+    },
+    {
+      "name": "马丁·路德",
+      "identity": "人物",
+      "note": "从中调停（通说解读）"
+    }
+  ],
+  "themes": [
+    "正义与暴力（通说解读）。",
+    "人类正义的缺陷（B494）。",
+    "极端的简洁与力量（B494）。"
+  ],
+  "influence": [
+    {
+      "text": "《Heinrich von Kleist — Encyclopaedia Britannica》（B494）：（1810—1811年集）“Michael Kohlhaas”为其中著名的一篇（B494）。",
+      "source": "B494"
+    },
+    {
+      "text": "通说：开篇名句称他是“他那个时代最正直、同时也最可怕的人之一”（待核）。",
+      "source": "B494"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "法律文书式的叙述。"
+    ],
+    "editions": [
+      "通行中译《米夏埃尔·科尔哈斯》。",
+      "德文原版 Michael Kohlhaas（1810）。"
+    ],
+    "order": "与《智利地震》并读。"
+  },
+  "pending": [
+    "人物与情节据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B494"
+  ],
+  "year_source": "B494",
+  "author_source": "B494",
+  "related_works": [
+    "hongbaoqinwang",
+    "powengji",
+    "zhilidizhen"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "科尔哈斯",
+    "center": {
+      "label": "科尔哈斯"
+    },
+    "nodes": [
+      {
+        "label": "马贩"
+      },
+      {
+        "label": "容克"
+      },
+      {
+        "label": "诉讼"
+      },
+      {
+        "label": "造反"
+      },
+      {
+        "label": "路德"
+      },
+      {
+        "label": "火刑"
+      }
+    ]
+  }
+}

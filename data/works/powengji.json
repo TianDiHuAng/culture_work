@@ -1,0 +1,111 @@
+{
+  "id": "powengji",
+  "title": "破瓮记",
+  "original_title": "Der zerbrochene Krug",
+  "region": "德国",
+  "era": "近代",
+  "era_detail": "19世纪头十年",
+  "genre": "喜剧（独幕韵文剧）",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "kleist",
+  "author_name": "海因里希·冯·克莱斯特",
+  "year_display": "1808年（3月由歌德在魏玛首演）",
+  "year_sort": 1808,
+  "background": [
+    "上演（B494）：1808年3月，“克莱斯特的独幕韵文喜剧《破瓮记》由歌德在魏玛上演，未获成功”。",
+    "特色（B494）：“The play employs vividly portrayed rustic characters, skillful dialogue, earthy humour, and subtle realism in its depiction of the fallibility of human feeling and the flaws inherent in human justice.”",
+    "地位（B494）：“It ranks among the masterpieces of German dramatic comedy.”"
+  ],
+  "outline": [
+    "破瓮：村法官家中的碎瓮（通说解读）。",
+    "审判：亚当法官审理案件（通说解读）。",
+    "破绽：法官本人即嫌疑人（通说解读）。",
+    "收场：乡村的真相（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "亚当",
+      "identity": "村法官",
+      "note": "既是审判者又是嫌疑人（通说解读）"
+    },
+    {
+      "name": "夏娃",
+      "identity": "村女",
+      "note": "案件的中心（通说解读）"
+    },
+    {
+      "name": "鲁普雷希特",
+      "identity": "村民",
+      "note": "夏娃的未婚夫（通说解读）"
+    },
+    {
+      "name": "瓦尔特",
+      "identity": "巡察官",
+      "note": "主持审判（通说解读）"
+    }
+  ],
+  "themes": [
+    "人类感知的谬误（B494）。",
+    "人类正义的缺陷（B494）。",
+    "乡土的幽默（B494）。"
+  ],
+  "influence": [
+    {
+      "text": "《Heinrich von Kleist — Encyclopaedia Britannica》（B494）：（1808）“It ranks among the masterpieces of German dramatic comedy.”（B494）。",
+      "source": "B494"
+    },
+    {
+      "text": "B494 载记：法国与德国的写实主义、表现主义、民族主义与存在主义诗人都在克莱斯特身上“看到他们的原型”。",
+      "source": "B494"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "韵文与法律术语。"
+    ],
+    "editions": [
+      "通行中译《破瓮记》。",
+      "德文原版 Der zerbrochene Krug（1808）。"
+    ],
+    "order": "克莱斯特戏剧的入口。"
+  },
+  "pending": [
+    "人物姓名据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B494"
+  ],
+  "year_source": "B494",
+  "author_source": "B494",
+  "related_works": [
+    "hongbaoqinwang",
+    "mixiaerkeerhasi",
+    "zhilidizhen"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "破瓮记",
+    "cards": [
+      {
+        "title": "破瓮",
+        "text": "碎瓮"
+      },
+      {
+        "title": "审判",
+        "text": "法官"
+      },
+      {
+        "title": "破绽",
+        "text": "嫌疑人"
+      },
+      {
+        "title": "1808",
+        "text": "魏玛"
+      }
+    ]
+  }
+}

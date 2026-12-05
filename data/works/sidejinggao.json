@@ -1,0 +1,105 @@
+{
+  "id": "sidejinggao",
+  "title": "死的警告",
+  "original_title": "Memento Mori",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "spark",
+  "author_name": "缪丽尔·斯帕克",
+  "year_display": "1959年（1964年改编为舞台剧，1992年改编为电视）",
+  "year_sort": 1959,
+  "background": [
+    "出版（B493）：第三部小说《死的警告》（1959），“1964年改编为舞台剧，1992年改编为电视”。",
+    "笔调（B493）：《安慰者》《死的警告》《佩卡姆里谣曲》（1960）《窈窕淑女》（1963）等早期小说“以幽默而略带不安的幻想为特色”。",
+    "脉络（B493）：1957年以前斯帕克只出版评论与诗。"
+  ],
+  "outline": [
+    "电话：一通通报死亡的电话（通说解读）。",
+    "老人们：伦敦上流社会的暮年（通说解读）。",
+    "侦探式的追问（通说解读）。",
+    "主题：死亡的必至（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "老人们",
+      "identity": "群像",
+      "note": "接到死亡电话的长者（通说解读）"
+    },
+    {
+      "name": "侦探",
+      "identity": "调查者",
+      "note": "追查打电话的人（通说解读）"
+    }
+  ],
+  "themes": [
+    "死亡的必至（通说解读）。",
+    "幽默而略带不安的幻想（B493）。",
+    "讽刺与机智（B493）。"
+  ],
+  "influence": [
+    {
+      "text": "《Muriel Spark — Encyclopaedia Britannica》（B493）：（1959）“Her third novel, Memento Mori (1959), was adapted for the stage in 1964 and for television in 1992.”（B493）。",
+      "source": "B493"
+    },
+    {
+      "text": "通说：书名为拉丁文“勿忘你终有一死”（待核）。",
+      "source": "B493"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "英国上流社会暮年的语调。"
+    ],
+    "editions": [
+      "通行中译《死的警告》/《勿忘死亡》（待核）。",
+      "英文原版 Memento Mori（1959）。"
+    ],
+    "order": "斯帕克早期小说的代表。"
+  },
+  "pending": [
+    "通行译名与情节据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B493"
+  ],
+  "year_source": "B493",
+  "author_source": "B493",
+  "related_works": [
+    "buluodixiaojiedeqingchun",
+    "jiaishizuo"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "死的警告",
+    "center": {
+      "label": "死的警告"
+    },
+    "nodes": [
+      {
+        "label": "电话"
+      },
+      {
+        "label": "老人"
+      },
+      {
+        "label": "伦敦"
+      },
+      {
+        "label": "侦探"
+      },
+      {
+        "label": "死亡"
+      },
+      {
+        "label": "讽刺"
+      }
+    ]
+  }
+}

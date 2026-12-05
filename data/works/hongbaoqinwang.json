@@ -1,0 +1,109 @@
+{
+  "id": "hongbaoqinwang",
+  "title": "洪堡亲王",
+  "original_title": "Prinz Friedrich von Homburg",
+  "region": "德国",
+  "era": "近代",
+  "era_detail": "19世纪头十年",
+  "genre": "话剧（心理剧）",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "kleist",
+  "author_name": "海因里希·冯·克莱斯特",
+  "year_display": "1821年（身后由蒂克出版；据通说作于1810年）",
+  "year_sort": 1821,
+  "background": [
+    "刊行（B494）：克莱斯特最后一部戏剧《洪堡亲王弗里德里希》“a brilliant psychological drama”，1821年由路德维希·蒂克在其身后出版。",
+    "人物（B494）：“The play’s problematical hero is Kleist’s finest figure, reflecting Kleist’s own conflicts between heroism and cowardice, dreaming and action.”",
+    "内心（B494）：克莱斯特“对理性感到绝望，决意寄信任于情感。两者之间未获解决的冲突是其作品的核心”。"
+  ],
+  "outline": [
+    "梦游：战前夜亲王的幻觉（通说解读）。",
+    "抗命：擅自出击而获胜（通说解读）。",
+    "军法：违令当诛（通说解读）。",
+    "赦免：个人与国家的和解（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "洪堡亲王弗里德里希",
+      "identity": "主人公",
+      "note": "成问题的英雄（B494）"
+    },
+    {
+      "name": "选帝侯",
+      "identity": "统帅",
+      "note": "军法的化身（通说解读）"
+    },
+    {
+      "name": "纳塔丽",
+      "identity": "选帝侯的外甥女",
+      "note": "亲王所爱（通说解读）"
+    }
+  ],
+  "themes": [
+    "英雄主义与怯懦（B494）。",
+    "梦与行动（B494）。",
+    "个人与国家（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Heinrich von Kleist — Encyclopaedia Britannica》（B494）：（身后1821年出版）“a brilliant psychological drama”（B494）。",
+      "source": "B494"
+    },
+    {
+      "text": "通说：剧本全名《洪堡亲王弗里德里希》（待核中译本书名）。",
+      "source": "B494"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "军法与普鲁士的语境。"
+    ],
+    "editions": [
+      "通行中译《洪堡亲王》。",
+      "德文原版 Prinz Friedrich von Homburg（1821）。"
+    ],
+    "order": "克莱斯特戏剧的代表作。"
+  },
+  "pending": [
+    "作年（1810）据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B494"
+  ],
+  "year_source": "B494",
+  "author_source": "B494",
+  "related_works": [
+    "mixiaerkeerhasi",
+    "powengji",
+    "zhilidizhen"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "洪堡亲王",
+    "root": {
+      "label": "亲王"
+    },
+    "children": [
+      {
+        "label": "梦游",
+        "sub": "幻觉"
+      },
+      {
+        "label": "抗命",
+        "sub": "获胜"
+      },
+      {
+        "label": "军法",
+        "sub": "当诛"
+      },
+      {
+        "label": "赦免",
+        "sub": "和解"
+      }
+    ]
+  }
+}

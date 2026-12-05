@@ -1,0 +1,113 @@
+{
+  "id": "buluodixiaojiedeqingchun",
+  "title": "布罗迪小姐的青春",
+  "original_title": "The Prime of Miss Jean Brodie",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "spark",
+  "author_name": "缪丽尔·斯帕克",
+  "year_display": "1961年（1966年改编为舞台剧，1969年改编为电影）",
+  "year_sort": 1961,
+  "background": [
+    "出版（B493）：“Her best-known novel is probably The Prime of Miss Jean Brodie (1961), which centres on a domineering teacher at a girls’ school.”",
+    "改编（B493）：舞台版（1966）与电影版（1969）都广受欢迎。",
+    "风格（B493）：斯帕克“以呈现小说严肃主题时的讽刺与机智最为知名”。"
+  ],
+  "outline": [
+    "布罗迪小姐：爱丁堡一所女子学校的女教师（通说解读）。",
+    "“布罗迪帮”：她选中的一群女学生（通说解读）。",
+    "“我青春盛年”：教师的魅力与操纵（通说解读）。",
+    "背叛：学生的告发（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "简·布罗迪",
+      "identity": "女教师",
+      "note": "“a domineering teacher at a girls’ school”（B493）"
+    },
+    {
+      "name": "桑迪",
+      "identity": "学生",
+      "note": "布罗迪帮中最机警者（通说解读）"
+    },
+    {
+      "name": "玛丽·麦克格雷格",
+      "identity": "学生",
+      "note": "愚钝而顺从（通说解读）"
+    },
+    {
+      "name": "校长",
+      "identity": "对手",
+      "note": "力图解除布罗迪小姐的职务（通说解读）"
+    }
+  ],
+  "themes": [
+    "教师对学生的影响（通说解读）。",
+    "操纵与背叛（通说解读）。",
+    "道德的含混（B493）。"
+  ],
+  "influence": [
+    {
+      "text": "《Muriel Spark — Encyclopaedia Britannica》（B493）：（1961）“Her best-known novel is probably The Prime of Miss Jean Brodie”（B493）。",
+      "source": "B493"
+    },
+    {
+      "text": "B493 载记：她的小说才能在于“创造令人不安、引人入胜的人物与一种令人疑惧的道德含混感”。",
+      "source": "B493"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "时间跳跃的叙述。"
+    ],
+    "editions": [
+      "通行中译《布罗迪小姐的青春》。",
+      "英文原版 The Prime of Miss Jean Brodie（1961）。"
+    ],
+    "order": "斯帕克的入口。"
+  },
+  "pending": [
+    "人物与情节据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B493"
+  ],
+  "year_source": "B493",
+  "author_source": "B493",
+  "related_works": [
+    "jiaishizuo",
+    "sidejinggao"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "布罗迪小姐的青春",
+    "root": {
+      "label": "布罗迪小姐"
+    },
+    "children": [
+      {
+        "label": "布罗迪帮",
+        "sub": "学生"
+      },
+      {
+        "label": "青春",
+        "sub": "魅力"
+      },
+      {
+        "label": "背叛",
+        "sub": "告发"
+      },
+      {
+        "label": "1961",
+        "sub": "名作"
+      }
+    ]
+  }
+}

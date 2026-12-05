@@ -1,0 +1,100 @@
+{
+  "id": "jiaishizuo",
+  "title": "驾驶座",
+  "original_title": "The Driver’s Seat",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "长篇小说（惊悚）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "spark",
+  "author_name": "缪丽尔·斯帕克",
+  "year_display": "1970年（1974年改编为电影）",
+  "year_sort": 1970,
+  "background": [
+    "出版（B493）：《驾驶座》（1970；1974年改编电影）。",
+    "转变（B493）：《曼德尔鲍姆门》（1965）“标志着向更沉重主题的转变”，其后的《驾驶座》《请勿打扰》（1971）《克鲁女修道院院长》（1974）“带有鲜明的阴森格调”。",
+    "特色（B493）：她的人物“令人不安、引人入胜”，道德含混。"
+  ],
+  "outline": [
+    "莉丝：为一次旅行采购（通说解读）。",
+    "寻找：她在物色某个特定的人（通说解读）。",
+    "逆转：受害者与加害者的倒置（通说解读）。",
+    "结局：预先宣告的死亡（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "莉丝",
+      "identity": "女主人公",
+      "note": "行为反常的女人（通说解读）"
+    },
+    {
+      "name": "“英国人”",
+      "identity": "男子",
+      "note": "她选中的人（通说解读）"
+    }
+  ],
+  "themes": [
+    "阴森的格调（B493）。",
+    "对死亡的反常欲望（通说解读）。",
+    "道德含混（B493）。"
+  ],
+  "influence": [
+    {
+      "text": "《Muriel Spark — Encyclopaedia Britannica》（B493）：（1970，film 1974）B493 列为“have a distinctly sinister tone”的作品之一。",
+      "source": "B493"
+    },
+    {
+      "text": "通说：叙事倒置——开篇即宣告结局（待核）。",
+      "source": "B493"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "倒置的时序。"
+    ],
+    "editions": [
+      "中译《驾驶座》（待核）。",
+      "英文原版 The Driver’s Seat（1970）。"
+    ],
+    "order": "后期风格，后读。"
+  },
+  "pending": [
+    "人物与情节据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B493"
+  ],
+  "year_source": "B493",
+  "author_source": "B493",
+  "related_works": [
+    "buluodixiaojiedeqingchun",
+    "sidejinggao"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "驾驶座",
+    "steps": [
+      {
+        "title": "莉丝",
+        "text": "采购"
+      },
+      {
+        "title": "寻找",
+        "text": "物色"
+      },
+      {
+        "title": "逆转",
+        "text": "加害"
+      },
+      {
+        "title": "结局",
+        "text": "死亡"
+      }
+    ]
+  }
+}
