@@ -1,0 +1,120 @@
+{
+  "id": "akadiya",
+  "title": "阿卡迪亚",
+  "original_title": "The Countess of Pembroke’s Arcadia",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "16世纪",
+  "genre": "散文传奇",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "sidney",
+  "author_name": "菲利普·锡德尼",
+  "year_display": "1580年成稿（1590年刊行）",
+  "year_sort": 1580,
+  "background": [
+    "成书（B448）：至1580年完成初版——作者自称“一件小事，而且处理得漫不经心”，实为篇幅十八万词、情节繁复的叙事。",
+    "改写（B448）：1584年开始彻底改写，把线性的戏剧性情节变为多线交织的叙事，未竟而卒。",
+    "刊行（B448）：改写本1590年刊行；1593年版以初版后三卷补足故事；初版全文至1926年才刊出。"
+  ],
+  "outline": [
+    "避居：巴西利乌斯王携家退隐阿卡迪亚。",
+    "漂流：两位王子海难而至。",
+    "化装：伪装、错爱与多角纠葛。",
+    "未竟：改写本中道而止。"
+  ],
+  "characters": [
+    {
+      "name": "皮罗克勒斯",
+      "identity": "王子",
+      "note": "化装成亚马逊女人的求婚者（通说解读）"
+    },
+    {
+      "name": "穆西多勒斯",
+      "identity": "王子",
+      "note": "化装成牧人的求婚者（通说解读）"
+    },
+    {
+      "name": "帕梅拉",
+      "identity": "巴西利乌斯之长女",
+      "note": "被求爱的公主（通说解读）"
+    },
+    {
+      "name": "菲洛克莉亚",
+      "identity": "巴西利乌斯之次女",
+      "note": "被求爱的公主（通说解读）"
+    }
+  ],
+  "themes": [
+    "爱情的化装：以伪装与错认推动情节（通说解读）。",
+    "牧歌与英雄：田园背景中的骑士传奇（B448：英雄散文传奇）。",
+    "从容的姿态：以“小事”自称的雄心（B448）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sir Philip Sidney — Encyclopaedia Britannica》（B448）：英雄散文传奇，被称为16世纪英国最重要的散文虚构作品。",
+      "source": "B448"
+    },
+    {
+      "text": "B448 载记：“it remains the most important work of prose fiction in English of the 16th century”。",
+      "source": "B448"
+    },
+    {
+      "text": "通说：题献其姊彭布罗克伯爵夫人，故全名《彭布罗克伯爵夫人的阿卡迪亚》（待核）。",
+      "source": "B448"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "十八万词的篇幅与多线叙事。",
+      "伊丽莎白时代的修辞与牧歌套语。"
+    ],
+    "editions": [
+      "中译《阿卡迪亚》（待核）。",
+      "英文原版 The Countess of Pembroke’s Arcadia（1590）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "新旧两版的书名与卷次待核。",
+    "主要人物译名待核。",
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B448"
+  ],
+  "year_source": "B448",
+  "author_source": "B448",
+  "related_works": [
+    "aixingzheyuxing",
+    "weishibianhu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "阿卡迪亚的求爱纠葛",
+    "root": {
+      "label": "阿卡迪亚"
+    },
+    "children": [
+      {
+        "label": "避居",
+        "sub": "王家的隐退"
+      },
+      {
+        "label": "漂流",
+        "sub": "两位王子"
+      },
+      {
+        "label": "化装",
+        "sub": "错爱与纠葛"
+      },
+      {
+        "label": "未竟",
+        "sub": "改写本中止"
+      }
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "weishibianhu",
+  "title": "为诗辩护",
+  "original_title": "The Defence of Poesie",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "16世纪",
+  "genre": "诗论",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "sidney",
+  "author_name": "菲利普·锡德尼",
+  "year_display": "1582年前后（1595年刊行）",
+  "year_sort": 1582,
+  "background": [
+    "成书（B448）：约与《爱星者与星》同时（1582年前后）写成；因作者生前不允刊行，身后1595年方才出版。",
+    "主旨（B448）：为想象性虚构的社会价值所作的雄辩——“an urbane and eloquent plea”。",
+    "地位（B448）：把文艺复兴批评家的思想引入英国，“至今仍是伊丽莎白时代最出色的文学批评”。"
+  ],
+  "outline": [
+    "诗人的古老：诗是最早的学问。",
+    "与哲学、历史相比：诗人高于二者。",
+    "诗的功用：教导与怡情并举。",
+    "为英语诗一辩：英格兰的诗不容落伍。"
+  ],
+  "characters": [
+    {
+      "name": "叙述者“我”",
+      "identity": "论者",
+      "note": "以廷臣的口吻为诗辩护（通说解读）"
+    },
+    {
+      "name": "诗人",
+      "identity": "论辩所护的对象",
+      "note": "被称为“创造者”，不受事实的束缚（通说解读）"
+    },
+    {
+      "name": "亚里士多德",
+      "identity": "被引的权威",
+      "note": "“诗比历史更富哲学性”的论断来源（通说待核）"
+    }
+  ],
+  "themes": [
+    "诗与真理：诗人不拘于已然之事，故能高于历史（通说解读）。",
+    "寓教于乐：诗以怡情达成教导（通说解读）。",
+    "民族的语言：为英语诗的地位辩护（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sir Philip Sidney — Encyclopaedia Britannica》（B448）：把文艺复兴批评家的思想引入英国，“至今仍是伊丽莎白时代最出色的文学批评”。",
+      "source": "B448"
+    },
+    {
+      "text": "B448 载记：为想象性虚构的社会价值所作的雄辩。",
+      "source": "B448"
+    },
+    {
+      "text": "B448 载记：身后1595年刊行。",
+      "source": "B448"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "柏拉图、亚里士多德以来的诗学术语。",
+      "针对16世纪“诗人豢养谎言”之责的论战语境。"
+    ],
+    "editions": [
+      "通行中译《为诗辩护》（待核）。",
+      "英文原版 The Defence of Poesie（1595）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "写作年份（1581或1582年前后）待核。",
+    "中译本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B448"
+  ],
+  "year_source": "B448",
+  "author_source": "B448",
+  "related_works": [
+    "aixingzheyuxing",
+    "akadiya",
+    "murenryueli"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "为诗一辩的四个层次",
+    "steps": [
+      {
+        "title": "古老",
+        "text": "诗是最早的学问"
+      },
+      {
+        "title": "比较",
+        "text": "胜过哲学与历史"
+      },
+      {
+        "title": "功用",
+        "text": "教导与怡情"
+      },
+      {
+        "title": "落伍",
+        "text": "为英语诗一辩"
+      }
+    ]
+  }
+}
