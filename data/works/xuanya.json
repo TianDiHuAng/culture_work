@@ -1,0 +1,98 @@
+{
+  "id": "xuanya",
+  "title": "悬崖",
+  "original_title": "Obryv",
+  "region": "俄国",
+  "era": "近代",
+  "era_detail": "19世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "goncharov",
+  "author_name": "伊万·冈察洛夫",
+  "year_display": "1869年",
+  "year_sort": 1869,
+  "background": [
+    "出版（B499）：第三部小说《悬崖》（1869）“though a remarkable book, is inferior to Oblomov”。",
+    "三部曲（B499）：三部小说是其最主要的成就。",
+    "结构（B499）：梦想者与典型的事务效率的对立人物相对照。"
+  ],
+  "outline": [
+    "梦想者与实干者的对照（B499）。",
+    "爱情与信仰的冲突（通说解读）。",
+    "评价：出色但逊于《奥勃洛摩夫》（B499）。"
+  ],
+  "characters": [
+    {
+      "name": "梦想者",
+      "identity": "主人公",
+      "note": "悠游的主人公（B499 类型）"
+    },
+    {
+      "name": "实干者",
+      "identity": "对立人物",
+      "note": "典型的事务效率（B499 类型）"
+    }
+  ],
+  "themes": [
+    "梦想与效率（B499）。",
+    "爱情与信仰（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ivan Aleksandrovich Goncharov — Encyclopaedia Britannica》（B499）：（1869）“though a remarkable book, is inferior to Oblomov”（B499）。",
+      "source": "B499"
+    },
+    {
+      "text": "B499 载记：这种对照“照亮了俄国的社会状况——上升的资本主义与工业化同旧俄国的贵族传统不安稳地并存”。",
+      "source": "B499"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "篇幅与思想论辩。"
+    ],
+    "editions": [
+      "通行中译《悬崖》/《断崖》。",
+      "俄文原版 Обрыв（1869）。"
+    ],
+    "order": "后于《奥勃洛摩夫》。"
+  },
+  "pending": [
+    "通行译名与情节据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B499"
+  ],
+  "year_source": "B499",
+  "author_source": "B499",
+  "related_works": [
+    "aoboluomuofu",
+    "pingfandegushi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "悬崖",
+    "cards": [
+      {
+        "title": "梦想者",
+        "text": "悠游"
+      },
+      {
+        "title": "实干者",
+        "text": "效率"
+      },
+      {
+        "title": "1869",
+        "text": "第三部"
+      },
+      {
+        "title": "评价",
+        "text": "逊于《奥勃洛摩夫》"
+      }
+    ]
+  }
+}

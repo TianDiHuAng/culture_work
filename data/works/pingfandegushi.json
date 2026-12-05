@@ -1,0 +1,100 @@
+{
+  "id": "pingfandegushi",
+  "title": "平凡的故事",
+  "original_title": "Obyknovennaya istoriya",
+  "region": "俄国",
+  "era": "近代",
+  "era_detail": "19世纪40年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "goncharov",
+  "author_name": "伊万·冈察洛夫",
+  "year_display": "1847年",
+  "year_sort": 1847,
+  "background": [
+    "出版（B499）：第一部小说《平凡的故事》（1847）“a novel that immediately made his reputation when it was acclaimed by the influential critic Vissarion Belinsky”。",
+    "结构（B499）：“In all three novels Goncharov contrasts an easygoing dreamer with an opposing character who typifies businesslike efficiency”。",
+    "背景（B499）：上升的资本主义与工业化同旧俄国的贵族传统“不安稳地并存”。"
+  ],
+  "outline": [
+    "外省：悠游的梦想者（B499 类型）。",
+    "彼得堡：精明的对立面（通说解读）。",
+    "转变：幻想的破灭（通说解读）。",
+    "社会的变化（B499）。"
+  ],
+  "characters": [
+    {
+      "name": "亚历山大·阿杜耶夫",
+      "identity": "主人公",
+      "note": "外省来的理想主义青年（通说解读）"
+    },
+    {
+      "name": "叔叔",
+      "identity": "对立人物",
+      "note": "务实的彼得堡官员（通说解读）"
+    }
+  ],
+  "themes": [
+    "梦想者与实干者（B499）。",
+    "理想与实际（通说解读）。",
+    "俄国社会的变化（B499）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ivan Aleksandrovich Goncharov — Encyclopaedia Britannica》（B499）：（1847）“immediately made his reputation when it was acclaimed by the influential critic Vissarion Belinsky”（B499）。",
+      "source": "B499"
+    },
+    {
+      "text": "B499 载记：他的小说“戏剧化地表现俄国社会的变化，包含俄国文学中最生动、最令人难忘的一些人物”。",
+      "source": "B499"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "19世纪40年代的语境。"
+    ],
+    "editions": [
+      "通行中译《平凡的故事》/《一个平凡的故事》。",
+      "俄文原版 Обыкновенная история（1847）。"
+    ],
+    "order": "先读。"
+  },
+  "pending": [
+    "人物姓名与情节据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B499"
+  ],
+  "year_source": "B499",
+  "author_source": "B499",
+  "related_works": [
+    "aoboluomuofu",
+    "xuanya"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "平凡的故事",
+    "steps": [
+      {
+        "title": "外省",
+        "text": "理想"
+      },
+      {
+        "title": "彼得堡",
+        "text": "叔叔"
+      },
+      {
+        "title": "破灭",
+        "text": "幻想"
+      },
+      {
+        "title": "变化",
+        "text": "社会"
+      }
+    ]
+  }
+}

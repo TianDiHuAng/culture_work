@@ -1,0 +1,99 @@
+{
+  "id": "lunci",
+  "title": "伦茨",
+  "original_title": "Lenz",
+  "region": "德国",
+  "era": "近代",
+  "era_detail": "19世纪30年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "buchner",
+  "author_name": "格奥尔格·毕希纳",
+  "year_display": "1839年（身后出版）",
+  "year_sort": 1839,
+  "background": [
+    "出版（B500）：“the fragmentary Lenz in 1839”——与《沃伊采克》一样是身后出版的片断。",
+    "题材（通说解读）：以诗人和作家伦茨的疯狂为主题。",
+    "手法（B500）：“Their short, abrupt scenes combined extreme naturalism with visionary power.”"
+  ],
+  "outline": [
+    "山间：伦茨的来访（通说解读）。",
+    "疯狂：日渐加深的错乱（通说解读）。",
+    "片断：未完的叙述（B500）。"
+  ],
+  "characters": [
+    {
+      "name": "伦茨",
+      "identity": "主人公",
+      "note": "陷入疯狂的诗人（通说解读）"
+    },
+    {
+      "name": "奥贝林",
+      "identity": "牧师",
+      "note": "接待他的人（通说解读）"
+    }
+  ],
+  "themes": [
+    "疯狂（通说解读）。",
+    "自然主义与幻视（B500）。",
+    "片断（B500）。"
+  ],
+  "influence": [
+    {
+      "text": "《Georg Büchner — Encyclopaedia Britannica》（B500）：（1839）身后出版的片断（B500）。",
+      "source": "B500"
+    },
+    {
+      "text": "B500 载记：“In content and form they were far ahead of their time.”",
+      "source": "B500"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "意识流般的叙述。"
+    ],
+    "editions": [
+      "中译收入毕希纳作品集（待核）。",
+      "德文原版 Lenz（1839）。"
+    ],
+    "order": "后于两部戏剧。"
+  },
+  "pending": [
+    "情节与人物据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B500"
+  ],
+  "year_source": "B500",
+  "author_source": "B500",
+  "related_works": [
+    "dandongzhisi",
+    "woyicaike"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "伦茨",
+    "cards": [
+      {
+        "title": "山间",
+        "text": "来访"
+      },
+      {
+        "title": "疯狂",
+        "text": "错乱"
+      },
+      {
+        "title": "片断",
+        "text": "未完"
+      },
+      {
+        "title": "1839",
+        "text": "身后出版"
+      }
+    ]
+  }
+}

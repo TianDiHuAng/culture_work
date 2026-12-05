@@ -1,0 +1,108 @@
+{
+  "id": "aoboluomuofu",
+  "title": "奥勃洛摩夫",
+  "original_title": "Oblomov",
+  "region": "俄国",
+  "era": "近代",
+  "era_detail": "19世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "goncharov",
+  "author_name": "伊万·冈察洛夫",
+  "year_display": "1859年",
+  "year_sort": 1859,
+  "background": [
+    "出版（B499）：《奥勃洛摩夫》（1859）“a more mature work, generally accepted as one of the most important Russian novels”。",
+    "主题（B499）：“draws a powerful contrast between the aristocratic and capitalistic classes in Russia and attacks the way of life based on serfdom”。",
+    "人物（B499）：主人公是“a generous but indecisive young nobleman who loses the woman he loves to a vigorous, pragmatic friend”，“是人物塑造的一个杰作”。"
+  ],
+  "outline": [
+    "奥勃洛摩夫：慷慨而优柔寡断的年轻贵族（B499）。",
+    "对比：贵族与资产阶级两个阶级（B499）。",
+    "爱情：心爱的女人被精力充沛、务实的朋友夺去（B499）。",
+    "批评：以农奴制为基础的生活方式（B499）。"
+  ],
+  "characters": [
+    {
+      "name": "奥勃洛摩夫",
+      "identity": "主人公",
+      "note": "慷慨而优柔寡断的年轻贵族（B499）"
+    },
+    {
+      "name": "斯托尔兹",
+      "identity": "朋友",
+      "note": "精力充沛、务实的朋友（B499 未具名，姓名据通说）"
+    },
+    {
+      "name": "奥尔加",
+      "identity": "恋人",
+      "note": "他失去的女人（姓名据通说）"
+    }
+  ],
+  "themes": [
+    "“奥勃洛摩夫性格”（oblomovshchina）（B499）。",
+    "贵族与资产阶级（B499）。",
+    "农奴制的生活方式（B499）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ivan Aleksandrovich Goncharov — Encyclopaedia Britannica》（B499）：（1859）“generally accepted as one of the most important Russian novels”（B499）。",
+      "source": "B499"
+    },
+    {
+      "text": "B499 载记：由这一人物产生了俄语词 oblomovshchina——“19世纪俄国社会的落后、惰性与徒劳的典型”。",
+      "source": "B499"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "19世纪俄国的生活语汇。"
+    ],
+    "editions": [
+      "通行中译《奥勃洛摩夫》。",
+      "俄文原版 Обломов（1859）。"
+    ],
+    "order": "冈察洛夫的首选。"
+  },
+  "pending": [
+    "次要人物姓名据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B499"
+  ],
+  "year_source": "B499",
+  "author_source": "B499",
+  "related_works": [
+    "pingfandegushi",
+    "xuanya"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "奥勃洛摩夫",
+    "root": {
+      "label": "奥勃洛摩夫"
+    },
+    "children": [
+      {
+        "label": "慷慨",
+        "sub": "优柔"
+      },
+      {
+        "label": "务实的朋友",
+        "sub": "对立面"
+      },
+      {
+        "label": "爱情",
+        "sub": "失去"
+      },
+      {
+        "label": "农奴制",
+        "sub": "批评"
+      }
+    ]
+  }
+}

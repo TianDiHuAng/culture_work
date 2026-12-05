@@ -1,0 +1,108 @@
+{
+  "id": "dandongzhisi",
+  "title": "丹东之死",
+  "original_title": "Dantons Tod",
+  "region": "德国",
+  "era": "近代",
+  "era_detail": "19世纪30年代",
+  "genre": "话剧（历史剧）",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "buchner",
+  "author_name": "格奥尔格·毕希纳",
+  "year_display": "1835年",
+  "year_sort": 1835,
+  "background": [
+    "出版（B500）：“His first play, Dantons Tod (1835; Danton’s Death), a drama of the French Revolution, is suffused with deep pessimism.”",
+    "人物（B500）：“Its protagonist, the revolutionary Danton, is shown as a man deeply distraught at the bloodshed he had helped unleash.”",
+    "风格（B500）：“Büchner’s three plays were clearly influenced in style by William Shakespeare and by the German Romantic Sturm und Drang movement.”"
+  ],
+  "outline": [
+    "丹东：对由他参与掀起的流血深感痛苦（B500）。",
+    "罗伯斯庇尔：革命的逻辑（通说解读）。",
+    "审判与断头台（通说解读）。",
+    "深切的悲观（B500）。"
+  ],
+  "characters": [
+    {
+      "name": "丹东",
+      "identity": "主人公",
+      "note": "革命家（B500）"
+    },
+    {
+      "name": "罗伯斯庇尔",
+      "identity": "对手",
+      "note": "通说解读"
+    },
+    {
+      "name": "朱莉",
+      "identity": "丹东之妻",
+      "note": "通说解读"
+    }
+  ],
+  "themes": [
+    "法国大革命（B500）。",
+    "深切的悲观（B500）。",
+    "莎士比亚与“狂飙突进”的影响（B500）。"
+  ],
+  "influence": [
+    {
+      "text": "《Georg Büchner — Encyclopaedia Britannica》（B500）：（1835）第一部剧作，“a drama of the French Revolution, is suffused with deep pessimism”（B500）。",
+      "source": "B500"
+    },
+    {
+      "text": "B500 载记：除《丹东之死》——直到1902年才上演——外，毕希纳的作品都是身后出版的。",
+      "source": "B500"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "法国大革命的政治语汇。"
+    ],
+    "editions": [
+      "通行中译《丹东之死》。",
+      "德文原版 Dantons Tod（1835）。"
+    ],
+    "order": "先读。"
+  },
+  "pending": [
+    "次要人物据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B500"
+  ],
+  "year_source": "B500",
+  "author_source": "B500",
+  "related_works": [
+    "lunci",
+    "woyicaike"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "丹东之死",
+    "root": {
+      "label": "丹东"
+    },
+    "children": [
+      {
+        "label": "流血",
+        "sub": "痛苦"
+      },
+      {
+        "label": "罗伯斯庇尔",
+        "sub": "对手"
+      },
+      {
+        "label": "断头台",
+        "sub": "审判"
+      },
+      {
+        "label": "悲观",
+        "sub": "基调"
+      }
+    ]
+  }
+}

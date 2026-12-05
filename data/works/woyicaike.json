@@ -1,0 +1,110 @@
+{
+  "id": "woyicaike",
+  "title": "沃伊采克",
+  "original_title": "Woyzeck",
+  "region": "德国",
+  "era": "近代",
+  "era_detail": "19世纪30年代",
+  "genre": "话剧（片断）",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "buchner",
+  "author_name": "格奥尔格·毕希纳",
+  "year_display": "1879年出版（片断，生前未完）",
+  "year_sort": 1879,
+  "background": [
+    "性质（B500）：“His last work, Woyzeck, a fragment, anticipated the social drama of the 1890s with its compassion for the poor and oppressed.”",
+    "出版（B500）：“Except for Dantons Tod, not produced until 1902, Büchner’s writings appeared posthumously, the fragmentary Lenz in 1839 and Woyzeck not until 1879.”",
+    "音乐（B500）：“Woyzeck served as the libretto for Alban Berg’s opera Wozzeck (1925).”"
+  ],
+  "outline": [
+    "片断：短促、突兀的场景（B500）。",
+    "沃伊采克：被压迫的穷人（B500）。",
+    "嫉妒与谋杀（通说解读）。",
+    "极度的自然主义与幻视的力量（B500）。"
+  ],
+  "characters": [
+    {
+      "name": "沃伊采克",
+      "identity": "主人公",
+      "note": "穷苦而被压迫的人（B500）"
+    },
+    {
+      "name": "玛丽",
+      "identity": "妻子",
+      "note": "被他嫉妒的女人（通说解读）"
+    },
+    {
+      "name": "鼓手长",
+      "identity": "情敌",
+      "note": "通说解读"
+    },
+    {
+      "name": "上尉与医生",
+      "identity": "施虐者",
+      "note": "通说解读"
+    }
+  ],
+  "themes": [
+    "对穷人与被压迫者的同情（B500）。",
+    "极度的自然主义与幻视的力量（B500）。",
+    "超前于时代（B500）。"
+  ],
+  "influence": [
+    {
+      "text": "《Georg Büchner — Encyclopaedia Britannica》（B500）：（1879年出版）“anticipated the social drama of the 1890s with its compassion for the poor and oppressed”（B500）。",
+      "source": "B500"
+    },
+    {
+      "text": "B500 载记：它是贝尔格歌剧《沃采克》（1925）的脚本。",
+      "source": "B500"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "片断的场景与方言。"
+    ],
+    "editions": [
+      "通行中译《沃伊采克》/《沃采克》。",
+      "德文原版 Woyzeck（1879）。"
+    ],
+    "order": "毕希纳的首选。"
+  },
+  "pending": [
+    "通行译名待统一；成稿年份（1836—1837）待核；情节据通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B500"
+  ],
+  "year_source": "B500",
+  "author_source": "B500",
+  "related_works": [
+    "dandongzhisi",
+    "lunci"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "沃伊采克",
+    "steps": [
+      {
+        "title": "片断",
+        "text": "场景"
+      },
+      {
+        "title": "穷人",
+        "text": "同情"
+      },
+      {
+        "title": "嫉妒",
+        "text": "谋杀"
+      },
+      {
+        "title": "1925",
+        "text": "歌剧"
+      }
+    ]
+  }
+}
