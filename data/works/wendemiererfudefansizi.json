@@ -1,6 +1,6 @@
 {
   "id": "wendemiererfudefansizi",
-  "title": "温德米尔尔夫人的扇子",
+  "title": "温德米尔夫人的扇子",
   "original_title": "Lady Windermere's Fan",
   "region": "英国",
   "era": "近代",
@@ -9,7 +9,7 @@
   "genre_group": "戏剧",
   "language": "英语",
   "author_id": "wilde",
-  "author_name": "王尔德",
+  "author_name": "奥斯卡·王尔德",
   "year_display": "1892年",
   "year_sort": 1892,
   "background": [
@@ -79,7 +79,8 @@
     "order": "顺读；重点读达林顿隽语段与舞会扇子一场；随后接《认真的重要性》。"
   },
   "pending": [
-    "首演剧院与年份（1892 圣詹姆斯剧院）待核。",
+    "首演剧院与年份（1892，圣詹姆斯剧院）待核。",
+    "人名译法（欧琳太太/埃尔林太太、玛格丽特）待核。",
     "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
   ],
   "sources": [
@@ -89,8 +90,7 @@
   "author_source": "B132",
   "related_works": [
     "bukeerxi",
-    "daolian",
-    "wendemierfuren"
+    "daolian"
   ],
   "svg": {
     "type": "flow",

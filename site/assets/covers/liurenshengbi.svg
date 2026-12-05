@@ -10,20 +10,13 @@
 <text x="286" y="284.5" font-size="48" fill="#efe6d4" text-anchor="middle">人</text>
 <text x="286" y="344.0" font-size="48" fill="#efe6d4" text-anchor="middle">笔</text>
 <text x="286" y="403.5" font-size="48" fill="#efe6d4" text-anchor="middle">记</text>
-<text x="108" y="176.0" font-size="16" fill="#d8b9a4" text-anchor="middle">伊</text>
-<text x="108" y="196.0" font-size="16" fill="#d8b9a4" text-anchor="middle">万</text>
-<text x="108" y="216.0" font-size="16" fill="#d8b9a4" text-anchor="middle">·</text>
-<text x="108" y="236.0" font-size="16" fill="#d8b9a4" text-anchor="middle">谢</text>
-<text x="108" y="256.0" font-size="16" fill="#d8b9a4" text-anchor="middle">尔</text>
-<text x="108" y="276.0" font-size="16" fill="#d8b9a4" text-anchor="middle">盖</text>
-<text x="108" y="296.0" font-size="16" fill="#d8b9a4" text-anchor="middle">耶</text>
-<text x="108" y="316.0" font-size="16" fill="#d8b9a4" text-anchor="middle">维</text>
-<text x="108" y="336.0" font-size="16" fill="#d8b9a4" text-anchor="middle">奇</text>
-<text x="108" y="356.0" font-size="16" fill="#d8b9a4" text-anchor="middle">·</text>
-<text x="108" y="376.0" font-size="16" fill="#d8b9a4" text-anchor="middle">屠</text>
-<text x="108" y="396.0" font-size="16" fill="#d8b9a4" text-anchor="middle">格</text>
-<text x="108" y="416.0" font-size="16" fill="#d8b9a4" text-anchor="middle">涅</text>
-<text x="108" y="436.0" font-size="16" fill="#d8b9a4" text-anchor="middle">夫</text>
-<line x1="108" y1="464.0" x2="108" y2="470" stroke="#c9a45c" stroke-width="1" opacity="0.6"/>
+<text x="108" y="176.0" font-size="20" fill="#d8b9a4" text-anchor="middle">伊</text>
+<text x="108" y="201.0" font-size="20" fill="#d8b9a4" text-anchor="middle">万</text>
+<text x="108" y="226.0" font-size="20" fill="#d8b9a4" text-anchor="middle">·</text>
+<text x="108" y="251.0" font-size="20" fill="#d8b9a4" text-anchor="middle">屠</text>
+<text x="108" y="276.0" font-size="20" fill="#d8b9a4" text-anchor="middle">格</text>
+<text x="108" y="301.0" font-size="20" fill="#d8b9a4" text-anchor="middle">涅</text>
+<text x="108" y="326.0" font-size="20" fill="#d8b9a4" text-anchor="middle">夫</text>
+<line x1="108" y1="358.0" x2="108" y2="386" stroke="#c9a45c" stroke-width="1" opacity="0.6"/>
 <rect x="306" y="491" width="52" height="31" rx="4" fill="#9e3223" opacity="0.94"/><rect x="309" y="494" width="46" height="25" rx="2" fill="none" stroke="#f2e6cf" stroke-width="0.8" opacity="0.7"/><text x="332.0" y="511.9" font-size="15" fill="#f2e6cf" text-anchor="middle" font-family="'Georgia','Times New Roman',serif">1852</text>
 </svg>

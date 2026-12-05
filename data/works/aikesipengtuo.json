@@ -5,15 +5,16 @@
   "region": "南斯拉夫",
   "era": "现当代",
   "era_detail": "20世纪",
-  "genre": "诗集",
-  "genre_group": "诗歌",
+  "genre": "散文诗集",
+  "genre_group": "散文",
   "language": "塞尔维亚-克罗地亚语",
   "author_id": "andric",
   "author_name": "伊沃·安德里奇",
   "year_display": "1918年",
   "year_sort": 1918,
   "background": [
-    "出版背景（B376 安德里奇作者页载 Ex Ponto, 1918）：1918年出版——安德里奇以一战监禁期的抒情诗登上文坛（中译名待核）。",
+    "Britannica（B376）：Ex Ponto（1918）——“a contemplative, lyrical prose work written during his internment by Austro-Hungarian authorities”（一战奥匈拘禁期所写的沉思、抒情的散文作品）。",
+    "Britannica（B376）：“His works are written soberly, in language of great beauty and purity.”（其作品写得凝练，语言优美而纯净。）",
     "书名 Ex Ponto 意为“自海中”（典出奥维德黑海书简，通说待核）——以流放意象写青年的孤独。",
     "它先于其伟大的小说岁月：诗人安德里奇是小说家的前史（B376 语境）。"
   ],
@@ -33,7 +34,8 @@
   "themes": [
     "抒情与史志：与其后来的编年史笔法对照。",
     "流放的古典：以拉丁语题名接通奥维德。",
-    "青春的忧郁：南斯拉夫民族觉醒期的诗歌声音。"
+    "青春的忧郁：南斯拉夫民族觉醒期的诗歌声音。",
+    "“优美纯净的语言”（B376）。"
   ],
   "influence": [
     {
@@ -62,6 +64,7 @@
   },
   "pending": [
     "中译名与刊行细节待核。",
+    "书名 Ex Ponto 的拉丁语含义（“自海中”说）待核。",
     "本页为据作者页存目零成本直写的导读书目，细节以权威版本核实为准。"
   ],
   "sources": [
@@ -71,7 +74,6 @@
   "author_source": "B376",
   "related_works": [
     "derinahe",
-    "ekesipengtuo",
     "telafunikejishi"
   ],
   "svg": {

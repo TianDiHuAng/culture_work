@@ -9,7 +9,7 @@
   "genre_group": "诗歌",
   "language": "希腊语（荷马式希腊语：伊奥尼亚方言为主的文学混合语）",
   "author_id": "homer",
-  "author_name": "荷马（'presumed author'——假定作者，归属有争议）",
+  "author_name": "荷马",
   "year_display": "学界主流定于前8世纪中后期（也有7世纪说）；叙事背景为特洛伊战争末年（约前12世纪的传说时代）",
   "year_sort": -750,
   "background": [
@@ -23,12 +23,36 @@
     "第二弧线（20—24卷）：阿喀琉斯为友复仇重返战场，杀死赫克托耳并拖尸绕城；普里阿摩斯深夜潜入敌营赎回儿子遗体——两大仇敌相对而泣，史诗以赫克托耳的葬礼结束。特洛伊城的陷落与木马计不在本诗之内（Britannica Iliad 条目：'the Iliad does not depict the fall of Troy'）。"
   ],
   "characters": [
-    {"name": "阿喀琉斯", "identity": "希腊联军第一勇士", "note": "愤怒（mēnis）的主人公：在荣耀（kleos）与归乡（nostos）间选择，两重命运（短命而荣耀/长寿而无名）"},
-    {"name": "赫克托耳", "identity": "特洛伊王子、主将", "note": "保护家国的责任英雄——与妻儿诀别（第6卷）是史诗最动人的段落之一"},
-    {"name": "阿伽门农", "identity": "迈锡尼王、联军统帅", "note": "夺人战礼引发灾祸，骄傲（hubris）的化身"},
-    {"name": "帕特罗克洛斯", "identity": "阿喀琉斯挚友", "note": "代友出战而死，触发史诗第二弧线"},
-    {"name": "普里阿摩斯", "identity": "特洛伊老王", "note": "第24卷夜赎爱子遗体——敌对双方在悲痛中认出彼此的人性"},
-    {"name": "宙斯与诸神", "identity": "奥林波斯神族", "note": "分成两派直接参战（雅典娜、赫拉助希腊；阿波罗、阿佛洛狄忒助特洛伊）"}
+    {
+      "name": "阿喀琉斯",
+      "identity": "希腊联军第一勇士",
+      "note": "愤怒（mēnis）的主人公：在荣耀（kleos）与归乡（nostos）间选择，两重命运（短命而荣耀/长寿而无名）"
+    },
+    {
+      "name": "赫克托耳",
+      "identity": "特洛伊王子、主将",
+      "note": "保护家国的责任英雄——与妻儿诀别（第6卷）是史诗最动人的段落之一"
+    },
+    {
+      "name": "阿伽门农",
+      "identity": "迈锡尼王、联军统帅",
+      "note": "夺人战礼引发灾祸，骄傲（hubris）的化身"
+    },
+    {
+      "name": "帕特罗克洛斯",
+      "identity": "阿喀琉斯挚友",
+      "note": "代友出战而死，触发史诗第二弧线"
+    },
+    {
+      "name": "普里阿摩斯",
+      "identity": "特洛伊老王",
+      "note": "第24卷夜赎爱子遗体——敌对双方在悲痛中认出彼此的人性"
+    },
+    {
+      "name": "宙斯与诸神",
+      "identity": "奥林波斯神族",
+      "note": "分成两派直接参战（雅典娜、赫拉助希腊；阿波罗、阿佛洛狄忒助特洛伊）"
+    }
   ],
   "themes": [
     "愤怒与和解：从阿喀琉斯的怒火到与普里阿摩斯的眼泪——史诗的真正主题是把不可和解的敌意还原为人共同承受的死亡与爱。",
@@ -37,10 +61,22 @@
     "战争的全景书写：既是杀戮（西摩伊西俄斯之死等特写）也是和平的瞬间（赫克托耳诀别、普里阿摩斯宴叙）——西蒙娜·薇依称其展现'力的运行将人变成物'（《伊利亚特，或力之诗》1939，Britannica Iliad 条目提及）。"
   ],
   "influence": [
-    {"text": "Britannica Iliad 条目：常被视为欧洲文学第一部实质作品，是古典语文学研究的核心；希腊世界教育的基石。", "source": "B001"},
-    {"text": "Britannica Homer 条目：史诗为希腊文明之基石、影响维吉尔与文艺复兴——'the most important poems of the classical European tradition'（古典欧洲传统中最重要的诗）。", "source": "B028"},
-    {"text": "Britannica Iliad 条目：西蒙娜·薇依《伊利亚特，或力之诗》（1939）——20世纪最重要的战争哲学论文之一以它为文本。", "source": "B001"},
-    {"text": "翻译与改编史：从莎士比亚《特洛伊罗斯与克瑞西达》到电影《特洛伊》（2004）与帕特里克·巴克《女孩们的沉默》等女性重述（Britannica Iliad 条目详列改编传统）。", "source": "B001"}
+    {
+      "text": "Britannica Iliad 条目：常被视为欧洲文学第一部实质作品，是古典语文学研究的核心；希腊世界教育的基石。",
+      "source": "B001"
+    },
+    {
+      "text": "Britannica Homer 条目：史诗为希腊文明之基石、影响维吉尔与文艺复兴——'the most important poems of the classical European tradition'（古典欧洲传统中最重要的诗）。",
+      "source": "B028"
+    },
+    {
+      "text": "Britannica Iliad 条目：西蒙娜·薇依《伊利亚特，或力之诗》（1939）——20世纪最重要的战争哲学论文之一以它为文本。",
+      "source": "B001"
+    },
+    {
+      "text": "翻译与改编史：从莎士比亚《特洛伊罗斯与克瑞西达》到电影《特洛伊》（2004）与帕特里克·巴克《女孩们的沉默》等女性重述（Britannica Iliad 条目详列改编传统）。",
+      "source": "B001"
+    }
   ],
   "reading": {
     "difficulties": [
@@ -61,34 +97,130 @@
     "特洛伊战争的历史真实性（赫梯文献与考古学证据）学界持续争论。",
     "中译本译名细节（罗念生译名的权威性）与陈中梅译注本出版信息待核。"
   ],
-  "sources": ["B001", "B028"],
+  "sources": [
+    "B001",
+    "B028"
+  ],
   "year_source": "B001",
   "author_source": "B001",
-  "related_works": ["odyssey", "oedipus", "shenqu"],
+  "related_works": [
+    "odyssey",
+    "oedipus",
+    "shenqu"
+  ],
   "svg": {
     "type": "graph",
     "width": 680,
     "height": 460,
     "caption": "《伊利亚特》两军主要人物关系图",
     "nodes": [
-      {"id": "achilles", "label": "阿喀琉斯", "x": 200, "y": 120, "color": "main", "sub": "希腊第一勇士"},
-      {"id": "agamemnon", "label": "阿伽门农", "x": 90, "y": 250, "color": "plain", "sub": "联军统帅"},
-      {"id": "patroclus", "label": "帕特罗克洛斯", "x": 230, "y": 330, "color": "family", "sub": "挚友"},
-      {"id": "hector", "label": "赫克托耳", "x": 480, "y": 120, "color": "antagonist", "sub": "特洛伊主将"},
-      {"id": "priam", "label": "普里阿摩斯", "x": 610, "y": 250, "color": "plain", "sub": "特洛伊老王"},
-      {"id": "andromache", "label": "安德洛玛刻", "x": 430, "y": 330, "color": "family", "sub": "赫克托耳妻"},
-      {"id": "zeus", "label": "宙斯与诸神", "x": 340, "y": 30, "color": "gold"},
-      {"id": "briseis", "label": "布里塞伊斯", "x": 90, "y": 400, "color": "plain", "sub": "战礼之争"}
+      {
+        "id": "achilles",
+        "label": "阿喀琉斯",
+        "x": 200,
+        "y": 120,
+        "color": "main",
+        "sub": "希腊第一勇士"
+      },
+      {
+        "id": "agamemnon",
+        "label": "阿伽门农",
+        "x": 90,
+        "y": 250,
+        "color": "plain",
+        "sub": "联军统帅"
+      },
+      {
+        "id": "patroclus",
+        "label": "帕特罗克洛斯",
+        "x": 230,
+        "y": 330,
+        "color": "family",
+        "sub": "挚友"
+      },
+      {
+        "id": "hector",
+        "label": "赫克托耳",
+        "x": 480,
+        "y": 120,
+        "color": "antagonist",
+        "sub": "特洛伊主将"
+      },
+      {
+        "id": "priam",
+        "label": "普里阿摩斯",
+        "x": 610,
+        "y": 250,
+        "color": "plain",
+        "sub": "特洛伊老王"
+      },
+      {
+        "id": "andromache",
+        "label": "安德洛玛刻",
+        "x": 430,
+        "y": 330,
+        "color": "family",
+        "sub": "赫克托耳妻"
+      },
+      {
+        "id": "zeus",
+        "label": "宙斯与诸神",
+        "x": 340,
+        "y": 30,
+        "color": "gold"
+      },
+      {
+        "id": "briseis",
+        "label": "布里塞伊斯",
+        "x": 90,
+        "y": 400,
+        "color": "plain",
+        "sub": "战礼之争"
+      }
     ],
     "edges": [
-      {"a": "achilles", "b": "agamemnon", "label": "夺战礼·愤怒"},
-      {"a": "achilles", "b": "patroclus", "label": "挚友"},
-      {"a": "hector", "b": "patroclus", "label": "杀死", "style": "dashed"},
-      {"a": "achilles", "b": "hector", "label": "复仇·杀死", "style": "dashed"},
-      {"a": "priam", "b": "hector", "label": "父子·赎尸"},
-      {"a": "hector", "b": "andromache", "label": "夫妻诀别"},
-      {"a": "achilles", "b": "priam", "label": "敌对者相泣"},
-      {"a": "achilles", "b": "briseis", "label": "战礼"}
+      {
+        "a": "achilles",
+        "b": "agamemnon",
+        "label": "夺战礼·愤怒"
+      },
+      {
+        "a": "achilles",
+        "b": "patroclus",
+        "label": "挚友"
+      },
+      {
+        "a": "hector",
+        "b": "patroclus",
+        "label": "杀死",
+        "style": "dashed"
+      },
+      {
+        "a": "achilles",
+        "b": "hector",
+        "label": "复仇·杀死",
+        "style": "dashed"
+      },
+      {
+        "a": "priam",
+        "b": "hector",
+        "label": "父子·赎尸"
+      },
+      {
+        "a": "hector",
+        "b": "andromache",
+        "label": "夫妻诀别"
+      },
+      {
+        "a": "achilles",
+        "b": "priam",
+        "label": "敌对者相泣"
+      },
+      {
+        "a": "achilles",
+        "b": "briseis",
+        "label": "战礼"
+      }
     ]
   }
 }

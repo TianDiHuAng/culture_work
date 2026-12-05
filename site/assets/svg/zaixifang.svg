@@ -1,20 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" width="100%" role="img" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif">
-<rect x="0" y="0" width="680" height="340" fill="#fdf9f1" rx="10"/>
-<rect x="14" y="40" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
-<rect x="14" y="40" width="200" height="6" rx="3" fill="#a8642a"/>
-<text x="114.0" y="66.0" font-size="15" fill="#3a3a3a" text-anchor="middle">告密</text>
-<text x="24" y="104.0" font-size="12" fill="#555">拉祖莫夫的选择</text>
-<rect x="228" y="40" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
-<rect x="228" y="40" width="200" height="6" rx="3" fill="#8c3b3b"/>
-<text x="328.0" y="66.0" font-size="15" fill="#3a3a3a" text-anchor="middle">自白</text>
-<text x="238" y="104.0" font-size="12" fill="#555">西方的眼睛下</text>
-<rect x="442" y="40" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
-<rect x="442" y="40" width="200" height="6" rx="3" fill="#3b6b8c"/>
-<text x="542.0" y="66.0" font-size="15" fill="#3a3a3a" text-anchor="middle">革命者</text>
-<text x="452" y="104.0" font-size="12" fill="#555">日内瓦的流亡者</text>
-<rect x="14" y="174" width="200" height="120" rx="8" fill="#fff" stroke="#d8cdbb"/>
-<rect x="14" y="174" width="200" height="6" rx="3" fill="#9a7b2f"/>
-<text x="114.0" y="200.0" font-size="15" fill="#3a3a3a" text-anchor="middle">良心</text>
-<text x="24" y="238.0" font-size="12" fill="#555">道德的灰色</text>
-<text x="340.0" y="330" font-size="12" fill="#8a8378" text-anchor="middle">《在西方的眼睛下》良心结构图</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 200" width="100%" role="img" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif">
+<rect x="0" y="0" width="680" height="200" fill="#fdf9f1" rx="10"/>
+<line x1="135.8" y1="94" x2="145.8" y2="94" stroke="#b9b0a3" stroke-width="1.8"/>
+<polygon points="145.8,90 151.8,94 145.8,98" fill="#b9b0a3"/>
+<rect x="16.0" y="60" width="116.8" height="68" rx="8" fill="#fff" stroke="#55606b" stroke-width="1.6"/>
+<text x="74.4" y="84.0" font-size="13" fill="#55606b" text-anchor="middle">彼得堡的暗杀</text>
+<text x="74.4" y="104.0" font-size="12" fill="#555" text-anchor="middle">哈尔丁炸死部长后</text>
+<text x="74.4" y="119.0" font-size="12" fill="#555" text-anchor="middle">投宿</text>
+<line x1="268.6" y1="94" x2="278.6" y2="94" stroke="#b9b0a3" stroke-width="1.8"/>
+<polygon points="278.6,90 284.6,94 278.6,98" fill="#b9b0a3"/>
+<rect x="148.8" y="60" width="116.8" height="68" rx="8" fill="#fff" stroke="#55606b" stroke-width="1.6"/>
+<text x="207.2" y="84.0" font-size="13" fill="#55606b" text-anchor="middle">拉祖莫夫的抉择</text>
+<text x="207.2" y="104.0" font-size="12" fill="#555" text-anchor="middle">学生向警方交出客</text>
+<text x="207.2" y="119.0" font-size="12" fill="#555" text-anchor="middle">人</text>
+<line x1="401.40000000000003" y1="94" x2="411.40000000000003" y2="94" stroke="#b9b0a3" stroke-width="1.8"/>
+<polygon points="411.40000000000003,90 417.40000000000003,94 411.40000000000003,98" fill="#b9b0a3"/>
+<rect x="281.6" y="60" width="116.8" height="68" rx="8" fill="#fff" stroke="#55606b" stroke-width="1.6"/>
+<text x="340.0" y="84.0" font-size="13" fill="#55606b" text-anchor="middle">日内瓦的革命圈</text>
+<text x="340.0" y="104.0" font-size="12" fill="#555" text-anchor="middle">流亡者与语言教师</text>
+<text x="340.0" y="119.0" font-size="12" fill="#555" text-anchor="middle">娜塔莉亚</text>
+<line x1="534.2" y1="94" x2="544.2" y2="94" stroke="#b9b0a3" stroke-width="1.8"/>
+<polygon points="544.2,90 550.2,94 544.2,98" fill="#b9b0a3"/>
+<rect x="414.4" y="60" width="116.8" height="68" rx="8" fill="#fff" stroke="#55606b" stroke-width="1.6"/>
+<text x="472.8" y="84.0" font-size="13" fill="#55606b" text-anchor="middle">密信的流转</text>
+<text x="472.8" y="104.0" font-size="12" fill="#555" text-anchor="middle">被窃与被读的忏悔</text>
+<rect x="547.2" y="60" width="116.8" height="68" rx="8" fill="#fff" stroke="#55606b" stroke-width="1.6"/>
+<text x="605.6" y="84.0" font-size="13" fill="#55606b" text-anchor="middle">真相与崩溃</text>
+<text x="605.6" y="104.0" font-size="12" fill="#555" text-anchor="middle">拉祖莫夫的自供</text>
+<text x="340.0" y="190" font-size="12" fill="#8a8378" text-anchor="middle">背叛者与革命者的账本</text>
 </svg>

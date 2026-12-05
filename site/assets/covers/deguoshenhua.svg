@@ -12,12 +12,10 @@
 <text x="286" y="284.5" font-size="48" fill="#eee9da" text-anchor="middle">国</text>
 <text x="286" y="344.0" font-size="48" fill="#eee9da" text-anchor="middle">神</text>
 <text x="286" y="403.5" font-size="48" fill="#eee9da" text-anchor="middle">话</text>
-<text x="108" y="176.0" font-size="20" fill="#bfc3c2" text-anchor="middle">雅</text>
-<text x="108" y="201.0" font-size="20" fill="#bfc3c2" text-anchor="middle">各</text>
-<text x="108" y="226.0" font-size="20" fill="#bfc3c2" text-anchor="middle">布</text>
-<text x="108" y="251.0" font-size="20" fill="#bfc3c2" text-anchor="middle">·</text>
-<text x="108" y="276.0" font-size="20" fill="#bfc3c2" text-anchor="middle">格</text>
-<text x="108" y="301.0" font-size="20" fill="#bfc3c2" text-anchor="middle">林</text>
-<line x1="108" y1="333.0" x2="108" y2="361" stroke="#c1a05a" stroke-width="1" opacity="0.6"/>
+<text x="108" y="176.0" font-size="20" fill="#bfc3c2" text-anchor="middle">格</text>
+<text x="108" y="201.0" font-size="20" fill="#bfc3c2" text-anchor="middle">林</text>
+<text x="108" y="226.0" font-size="20" fill="#bfc3c2" text-anchor="middle">兄</text>
+<text x="108" y="251.0" font-size="20" fill="#bfc3c2" text-anchor="middle">弟</text>
+<line x1="108" y1="283.0" x2="108" y2="311" stroke="#c1a05a" stroke-width="1" opacity="0.6"/>
 <rect x="306" y="491" width="52" height="31" rx="4" fill="#9e3223" opacity="0.94"/><rect x="309" y="494" width="46" height="25" rx="2" fill="none" stroke="#f2e6cf" stroke-width="0.8" opacity="0.7"/><text x="332.0" y="511.9" font-size="15" fill="#f2e6cf" text-anchor="middle" font-family="'Georgia','Times New Roman',serif">1835</text>
 </svg>

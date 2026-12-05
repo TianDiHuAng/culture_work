@@ -8,7 +8,7 @@
   "birth_year": 1860,
   "death_year": 1904,
   "era": "近代",
-  "summary": "契诃夫，塔甘罗格小商人之子（祖父赎身得自由，Britannica），医生作家——'以医学为妻、以文学为情人'（其自述名言，通说待核）。'19世纪末俄国现实主义的杰出代表、现代短篇小说大师'（Britannica：the outstanding representative of late 19th-century Russian realism; a master of the modern short story）。写短篇逾千（'transformed the ~1,000-word comic sketch into a minor art form'，Britannica）与《海鸥》《三姊妹》《樱桃 Orchard》等剧。1904年6月因肺结核死于德国巴登韦勒（Britannica）。",
+  "summary": "契诃夫，塔甘罗格小商人之子（祖父赎身得自由，Britannica），医生作家——“以医学为妻、以文学为情人”（其自述名言，通说待核）。“19世纪末俄国现实主义的杰出代表、现代短篇小说大师”（Britannica：the outstanding representative of late 19th-century Russian realism; a master of the modern short story）。他把千字幽默小品改造成一种小型艺术（“transformed the ~1,000-word comic sketch into a minor art form”，Britannica），著有《海鸥》《万尼亚舅舅》《三姊妹》《樱桃园》等剧；“契诃夫之枪”（Chekhov’s gun）原则与“未说出的比说出的更重要”的潜台词艺术皆出其手（B270）。1904年7月因肺结核死于德国巴登韦勒（Britannica：died July 14/15, 1904, in Badenweiler, Germany）。",
   "timeline": [
     {
       "year": "1860-01-29",
@@ -22,7 +22,7 @@
     },
     {
       "year": "1886—1888",
-      "text": "苏沃林《新时代》发表中短篇；1888年《草原》获普希金奖（通说待核）；'Chekhov became famous in Russia before his death'（Britannica：Famous in Russia before his death）。",
+      "text": "苏沃林《新时代》发表中短篇；1888年《草原》获普希金奖（通说待核）；“Chekhov became famous in Russia before his death”（Britannica：Famous in Russia before his death）。",
       "src": "B047"
     },
     {
@@ -37,7 +37,7 @@
     },
     {
       "year": "1896—1898",
-      "text": "《海鸥》彼得堡首演失败（1896，通说待核）；聂斯特罗伊·达尼洛维奇……聂夫剧院聂斯特罗伊……（1898年莫斯科艺术剧院复演成功——通说待核）；' broke with publisher Suvorin over the Dreyfus affair'（Britannica）。",
+      "text": "《海鸥》彼得堡首演失败（1896，通说待核）；1898年莫斯科艺术剧院复演成功（通说待核）；因德雷福斯事件与出版家苏沃林决裂（Britannica：broke with publisher Suvorin over the Dreyfus affair）。",
       "src": "B047"
     },
     {
@@ -58,10 +58,19 @@
     },
     {
       "work_id": "haiou",
-      "note": "戏剧双峰（Britannica 列举）"
+      "note": "戏剧名作（1896）"
     },
     {
-      "work_id": "sanzimei"
+      "work_id": "yingtaoyuan",
+      "note": "戏剧名作（B270：1904年1月17日莫斯科首演）"
+    },
+    {
+      "work_id": "sanzimei",
+      "note": "戏剧名作（1901）"
+    },
+    {
+      "work_id": "wanyaniayjiu",
+      "note": "戏剧名作（Britannica：Uncle Vanya (1897)）"
     },
     {
       "work_id": "sahalindao",
@@ -69,20 +78,22 @@
     }
   ],
   "style": [
-    "'无情节'的戏剧与短篇：Britannica——his best plays and stories 'lack complex plots and neat solutions'，'apparent trivialities'造成'haunting or lyrical'的氛围。",
-    "'契诃夫之枪'：'every story element must be necessary to the plot'（Britannica）——删除一切多余细节的纪律。",
-    "潜台词与沉默：'meaning often lies in what is left unsaid'（Britannica：meaning often lies in what is left unsaid）——风格'既抗分析又抗模仿'（resisted both analysis and imitation）。",
-    "幽默与哀伤并存：从《萨哈林旅行记》到《套中人》——'契诃夫式人物'（说'应当'却无所作为者，通说）。"
+    "“无情节”的戏剧与短篇：Britannica——his best plays and stories “lack complex plots and neat solutions”，“apparent trivialities”造成“haunting or lyrical”的氛围。",
+    "“契诃夫之枪”：“every story element must be necessary to the plot”（Britannica）——删除一切多余细节的纪律。",
+    "潜台词与沉默：“meaning often lies in what is left unsaid”（Britannica：meaning often lies in what is left unsaid）——风格“既抗分析又抗模仿”（resisted both analysis and imitation）。",
+    "幽默与哀伤并存：从《萨哈林旅行记》到《套中人》——“契诃夫式人物”（说“应当”却无所作为者，通说）。"
   ],
-  "status": "Britannica 称契诃夫为'19世纪末俄国现实主义的杰出代表'与'现代短篇小说大师'——'把千字幽默小品改造成小型艺术'（Britannica：transformed the ~1,000-word comic sketch into a minor art form）。莫斯科艺术剧院与其剧作互相成就；斯坦尼斯拉夫斯基体系以排演契诃夫为范式（通说待核）。他对'情绪小说/戏'（并非情节）的开创使其成为现代文学（含中国现代文学——鲁迅、曹禺的借鉴，通说待核）的隐性源头。",
+  "status": "Britannica 称契诃夫为“19世纪末俄国现实主义的杰出代表”与“现代短篇小说大师”——“把千字幽默小品改造成小型艺术”（Britannica：transformed the ~1,000-word comic sketch into a minor art form）。莫斯科艺术剧院与其剧作互相成就；斯坦尼斯拉夫斯基体系以排演契诃夫为范式（通说待核）。他对“情绪小说/戏”（并非情节）的开创使其成为现代文学（含中国现代文学——鲁迅、曹禺的借鉴，通说待核）的隐性源头。",
   "sources": [
-    "B047"
+    "B047",
+    "B270"
   ],
   "dates_source": "B047",
   "pending": [
     "卒日 7月14/15日（儒略历/格里历差）Britannica 并记，本页取新历7月15日。",
     "《草原》获普希金奖（1888）与'格里高利奖'名称待核。",
     "《海鸥》1896年首演失败与1898年艺术剧院成功的细节待核。",
-    "'医学为妻文学为情人'名言出处待核。"
+    "'医学为妻文学为情人'名言出处待核。",
+    "《樱桃园》的“喜剧”标签之争待核。"
   ]
 }

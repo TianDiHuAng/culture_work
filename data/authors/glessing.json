@@ -1,0 +1,105 @@
+{
+  "id": "glessing",
+  "name": "戈特霍尔德·埃夫莱姆·莱辛",
+  "foreign_name": "Gotthold Ephraim Lessing（戈特霍尔德·埃夫莱姆·莱辛，1729-01-22 — 1781-02-15）",
+  "country": "德国",
+  "birth": "1729-01-22",
+  "death": "1781-02-15",
+  "birth_year": 1729,
+  "death_year": 1781,
+  "era": "近代",
+  "summary": "德国启蒙运动的剧作家、批评家与美学家。Britannica 评：“He helped free German drama from the influence of classical and French models and wrote plays of lasting importance.”（B368）《萨拉·萨姆逊小姐》（1755）被视为德语文学第一部重要的市民悲剧；《明娜·冯·巴尔赫姆》（1767）“标志着古典德国喜剧的诞生”；美学论著《拉奥孔》（1766）界定绘画与诗各自的功能；《汉堡剧评》（1767—1769）强调怜悯与同情、影响狂飙突进运动；《智者纳坦》（1779）为最后一部戏剧，主张宗教宽容（均见 B368）。",
+  "timeline": [
+    {
+      "year": 1729,
+      "text": "生于萨克森卡门茨（B368：1729-01-22 Kamenz）。",
+      "src": "B368"
+    },
+    {
+      "year": 1746,
+      "text": "在莱比锡学习神学（B368）。",
+      "src": "B368"
+    },
+    {
+      "year": 1748,
+      "text": "为避债逃往柏林（B368）。",
+      "src": "B368"
+    },
+    {
+      "year": 1755,
+      "text": "《萨拉·萨姆逊小姐》首演——德语文学第一部重要市民悲剧（B368）。",
+      "src": "B368"
+    },
+    {
+      "year": 1760,
+      "text": "在布雷斯劳任陶恩齐恩将军的秘书（B368）。",
+      "src": "B368"
+    },
+    {
+      "year": 1766,
+      "text": "《拉奥孔》刊行（B368）。",
+      "src": "B368"
+    },
+    {
+      "year": 1767,
+      "text": "《明娜·冯·巴尔赫姆》刊行；《汉堡剧评》开始（1767—1769，104篇短论，B368）。",
+      "src": "B368"
+    },
+    {
+      "year": 1772,
+      "text": "《爱米丽雅·迦洛蒂》刊行（B368）。",
+      "src": "B368"
+    },
+    {
+      "year": 1779,
+      "text": "《智者纳坦》刊行——其最后一部戏剧（B368）。",
+      "src": "B368"
+    },
+    {
+      "year": 1781,
+      "text": "卒于不伦瑞克，年52岁（B368：1781-02-15 Braunschweig）。",
+      "src": "B368"
+    }
+  ],
+  "major_works": [
+    {
+      "work_id": "zhainazhitan",
+      "note": "最后一部戏剧，主张宗教宽容（B368）"
+    },
+    {
+      "work_id": "aimiliyajialuoti",
+      "note": "市民悲剧（1772，B368）"
+    },
+    {
+      "work_id": "mingnafengbaerhemu",
+      "note": "古典德国喜剧的诞生（B368）"
+    },
+    {
+      "work_id": "laokong",
+      "note": "界定绘画与诗各自的功能（B368）"
+    },
+    {
+      "title": "萨拉·萨姆逊小姐（1755）",
+      "note": "德语文学第一部重要市民悲剧（B368）"
+    },
+    {
+      "title": "汉堡剧评（1767—1769）",
+      "note": "104篇短论，影响狂飙突进运动（B368）"
+    }
+  ],
+  "style": [
+    "戏剧的解放：使德国戏剧摆脱古典与法国模式的影响（B368）。",
+    "市民悲剧的开创：《萨拉·萨姆逊小姐》为德语文学第一部重要市民悲剧（B368）。",
+    "媒介的分界：《拉奥孔》界定绘画与诗各自的功能（B368）。"
+  ],
+  "status": "Britannica 载记：“He helped free German drama from the influence of classical and French models and wrote plays of lasting importance.”（B368）；《汉堡剧评》强调怜悯与同情，影响狂飙突进运动（B368）。",
+  "sources": [
+    "B368"
+  ],
+  "dates_source": "B368",
+  "pending": [
+    "与伏尔泰争吵、腓特烈大帝拒聘其为图书馆馆长等轶事待核。",
+    "《汉堡剧评》的篇数与所评场次待核。",
+    "《萨拉·萨姆逊小姐》《汉堡剧评》是否单独立目待定。"
+  ]
+}
