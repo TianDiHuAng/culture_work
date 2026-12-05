@@ -1,0 +1,93 @@
+{
+  "id": "kongzhanyuwenxue",
+  "title": "空战与文学",
+  "original_title": "Luftkrieg und Literatur: Mit einem Essay zu Alfred Andersch",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "批评文集",
+  "genre_group": "散文",
+  "language": "德语",
+  "author_id": "sebald",
+  "author_name": "W.G.塞巴尔德",
+  "year_display": "1999年",
+  "year_sort": 1999,
+  "background": [
+    "内容（B505）：\"Luftkrieg und Literatur: Mit einem Essay zu Alfred Andersch (1999; On the Natural History of Destruction) examines Germany’s “cultural amnesia” of the Allied bombardment of German cities during World War II.\""
+  ],
+  "outline": [
+    "考察德国对二战盟军轰炸其城市的“文化失忆”（B505）。",
+    "书名副题：附一篇论阿尔弗雷德·安德施的文字（据 B505 所载德文全题）。",
+    "成书经过据通说由讲演稿扩充而成，待核（B505 未载）。"
+  ],
+  "characters": [
+    {
+      "name": "阿尔弗雷德·安德施",
+      "identity": "书末附论的对象",
+      "note": "据书名副题（B505）；生平待核"
+    }
+  ],
+  "themes": [
+    "战争创伤与集体遗忘（B505）。",
+    "文学如何面对城市的毁灭（据 B505 主题概括，通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《W.G. Sebald — Encyclopaedia Britannica》（B505）：\"examines Germany’s “cultural amnesia” of the Allied bombardment of German cities during World War II\"",
+      "source": "B505"
+    },
+    {
+      "text": "B505 载记：塞巴尔德是“German-English novelist, essayist, poet, and scholar”，其作品“imaginatively explored themes of memory as they related to the Holocaust”。",
+      "source": "B505"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "战后德国文学争论的历史背景。"
+    ],
+    "editions": [
+      "德文原版 Luftkrieg und Literatur（1999）；英译 On the Natural History of Destruction。",
+      "通行中译本书名待核。"
+    ],
+    "order": "对战后德国文学争论感兴趣的读者的延伸之选（通说建议）。"
+  },
+  "pending": [
+    "通行中译书名待核（B505 未载中译名）。",
+    "成书经过待核（B505 未载）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B505"
+  ],
+  "year_source": "B505",
+  "author_source": "B505",
+  "related_works": [
+    "aositelichi",
+    "tuxingzhihuan",
+    "xuanyun"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "空战与文学",
+    "steps": [
+      {
+        "title": "1999",
+        "text": "德文初版"
+      },
+      {
+        "title": "盟军轰炸",
+        "text": "二战德国城市"
+      },
+      {
+        "title": "文化失忆",
+        "text": "德国"
+      },
+      {
+        "title": "阿尔弗雷德·安德施",
+        "text": "附论对象"
+      }
+    ]
+  }
+}

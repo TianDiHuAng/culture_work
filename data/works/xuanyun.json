@@ -1,0 +1,94 @@
+{
+  "id": "xuanyun",
+  "title": "眩晕",
+  "original_title": "Schwindel. Gefühle",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "长篇小说（散文体虚构）",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "sebald",
+  "author_name": "W.G.塞巴尔德",
+  "year_display": "1990年",
+  "year_sort": 1990,
+  "background": [
+    "地位（B505）：\"His “novels” include Schwindel. Gefühle (1990; Vertigo), Die Ausgewanderten (1992; The Emigrants), Die Ringe des Saturn (1995; The Rings of Saturn), and Austerlitz.\"",
+    "写法（B505）：\"He preferred the term prose fiction to describe his fictional works, which combine elements of memoir, fiction, history, and biography.\""
+  ],
+  "outline": [
+    "作者“以阴郁而不按时间顺序构建的故事著称”（B505）。",
+    "回忆录、虚构、历史与传记的元素交织（B505）。",
+    "各章内容与所涉历史人物据通说，待核（B505 未载细节）。"
+  ],
+  "characters": [
+    {
+      "name": "叙述者",
+      "identity": "穿行于欧洲的“我”",
+      "note": "身份介于回忆录与虚构之间（通说解读）"
+    }
+  ],
+  "themes": [
+    "记忆与大屠杀（B505：\"Sebald’s work imaginatively explored themes of memory as they related to the Holocaust.\"）",
+    "回忆录、虚构、历史与传记的混合（B505）。",
+    "不按时间顺序的叙事（B505）。"
+  ],
+  "influence": [
+    {
+      "text": "《W.G. Sebald — Encyclopaedia Britannica》（B505）：题名与年份——\"Schwindel. Gefühle (1990; Vertigo)\"，列于其“novels”之中；词条未对此书单独评论",
+      "source": "B505"
+    },
+    {
+      "text": "B505 载记：他的作品“imaginatively explored themes of memory as they related to the Holocaust”。",
+      "source": "B505"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "不按时间顺序的结构；真假难辨的叙述层次。"
+    ],
+    "editions": [
+      "通行中译《眩晕》。",
+      "德文原版 Schwindel. Gefühle（1990）；英译 Vertigo。"
+    ],
+    "order": "塞巴尔德“散文体虚构”的第一部（通说建议，可先于《移民》《土星之环》阅读）。"
+  },
+  "pending": [
+    "各章内容、所涉人物与中译本书名待核（B505 未载细节）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B505"
+  ],
+  "year_source": "B505",
+  "author_source": "B505",
+  "related_works": [
+    "aositelichi",
+    "kongzhanyuwenxue",
+    "tuxingzhihuan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "眩晕",
+    "cards": [
+      {
+        "title": "1990",
+        "text": "德文初版"
+      },
+      {
+        "title": "散文体虚构",
+        "text": "作者自称"
+      },
+      {
+        "title": "非线性",
+        "text": "不按时间顺序"
+      },
+      {
+        "title": "记忆",
+        "text": "与大屠杀"
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "id": "aositelichi",
+  "title": "奥斯特利茨",
+  "original_title": "Austerlitz",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说（散文体虚构）",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "sebald",
+  "author_name": "W.G.塞巴尔德",
+  "year_display": "2001年",
+  "year_sort": 2001,
+  "background": [
+    "地位（B505）：\"His best-known book is Austerlitz (2001), which won the National Book Critics Circle Award.\"",
+    "写法（B505）：\"The last of these works includes documentation and photographs in a nonlinear narrative full of digressions.\"",
+    "绝笔（B505）：\"Sebald’s final work, it explores time and identity as its subject matter, along with the Holocaust and memory.\""
+  ],
+  "outline": [
+    "以文件与照片为材料的叙事，线索不按时间展开、充满离题（B505）。",
+    "主题：时间与身份，以及大屠杀与记忆（B505）。",
+    "主人公的身世线索据通说：犹太难民儿童，成年后追溯自己的来历（待核，B505 未载人物细节）。"
+  ],
+  "characters": [
+    {
+      "name": "奥斯特利茨",
+      "identity": "主人公",
+      "note": "通说：幼年被送离故土的难民儿童，后成为建筑史学者——待核（B505 未载）"
+    }
+  ],
+  "themes": [
+    "时间与身份（B505）。",
+    "大屠杀与记忆（B505）。",
+    "文件与照片进入叙事（B505）。"
+  ],
+  "influence": [
+    {
+      "text": "《W.G. Sebald — Encyclopaedia Britannica》（B505）：\"His best-known book is Austerlitz (2001), which won the National Book Critics Circle Award\"；\"Sebald’s final work, it explores time and identity as its subject matter, along with the Holocaust and memory\"；\"It has been ranked by critics as among the best books of the 21st century.\"",
+      "source": "B505"
+    },
+    {
+      "text": "B505 载记：此书“includes documentation and photographs in a nonlinear narrative full of digressions”。",
+      "source": "B505"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "绵长的离题与不按时间顺序的叙事；对建筑与历史的长篇论述。"
+    ],
+    "editions": [
+      "通行中译《奥斯特利茨》。",
+      "德文原版 Austerlitz（2001）。"
+    ],
+    "order": "塞巴尔德最著名的作品，可作首选（通说建议）。"
+  },
+  "pending": [
+    "主人公姓名、经历与中译本信息待核（B505 未载细节）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B505"
+  ],
+  "year_source": "B505",
+  "author_source": "B505",
+  "related_works": [
+    "kongzhanyuwenxue",
+    "tuxingzhihuan",
+    "xuanyun"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "奥斯特利茨",
+    "root": {
+      "label": "奥斯特利茨"
+    },
+    "children": [
+      {
+        "label": "文件与照片",
+        "sub": "叙事材料"
+      },
+      {
+        "label": "非线性",
+        "sub": "充满离题"
+      },
+      {
+        "label": "时间与身份",
+        "sub": "主题"
+      },
+      {
+        "label": "大屠杀与记忆",
+        "sub": "主题"
+      },
+      {
+        "label": "书评人协会奖",
+        "sub": "2001"
+      }
+    ]
+  }
+}

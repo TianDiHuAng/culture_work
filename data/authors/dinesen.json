@@ -31,6 +31,16 @@
       "src": "B388"
     },
     {
+      "year": 1944,
+      "text": "以笔名 Pierre Andrézel 出版她唯一的小说《天使的复仇者》（B388）。",
+      "src": "B388"
+    },
+    {
+      "year": 1957,
+      "text": "《最后的故事》（Last Tales，B388）。",
+      "src": "B388"
+    },
+    {
       "year": 1962,
       "text": "9月7日卒于Rungsted（B388）。",
       "src": "B388"
@@ -48,6 +58,14 @@
     {
       "work_id": "dongtiandegushiji",
       "note": "（B388：Winter's Tales (1942)——中译名待核）"
+    },
+    {
+      "work_id": "tianshidefuchouzhe",
+      "note": "她唯一的小说（1944，B388）"
+    },
+    {
+      "work_id": "zuihoudegushi",
+      "note": "故事集（1957，B388）"
     }
   ],
   "style": [

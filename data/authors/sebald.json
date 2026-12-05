@@ -1,0 +1,105 @@
+{
+  "foreign_name": "W.G. Sebald（温弗里德·格奥尔格·塞巴尔德，1944-05-18 — 2001-12-14）",
+  "country": "德国",
+  "birth": "1944-05-18",
+  "death": "2001-12-14",
+  "birth_year": 1944,
+  "death_year": 2001,
+  "era": "现当代",
+  "summary": "德国裔英国小说家、散文家、诗人与学者，“known for his haunting, nonchronologically constructed stories”（B505）。最著名的作品是《奥斯特利茨》（2001），获美国国家书评人协会奖，并被批评家列入21世纪最佳图书之列（B505）。他把自己的虚构作品称为“prose fiction”，因为其中“combine elements of memoir, fiction, history, and biography”（B505）；其作品“imaginatively explored themes of memory as they related to the Holocaust”（B505）。散文体虚构四部为《眩晕》（1990）、《移民》（1992）、《土星之环》（1995）与《奥斯特利茨》；另有诗集《自然之后》（1988）和论战之作《空战与文学》（1999）——后者考察德国对二战盟军轰炸其城市的“cultural amnesia”（B505）。遗作《圣地》（2003）收旅行随笔（B505）。",
+  "timeline": [
+    {
+      "year": 1944,
+      "text": "5月18日生于德国阿尔高的韦尔塔赫（B505）。",
+      "src": "B505"
+    },
+    {
+      "year": 1988,
+      "text": "《自然之后》（B505）。",
+      "src": "B505"
+    },
+    {
+      "year": 1990,
+      "text": "《眩晕》（B505）。",
+      "src": "B505"
+    },
+    {
+      "year": 1992,
+      "text": "《移民》（B505）。",
+      "src": "B505"
+    },
+    {
+      "year": 1995,
+      "text": "《土星之环》（B505）。",
+      "src": "B505"
+    },
+    {
+      "year": 1999,
+      "text": "《空战与文学》（B505）。",
+      "src": "B505"
+    },
+    {
+      "year": 2001,
+      "text": "《奥斯特利茨》出版，获美国国家书评人协会奖；12月14日卒于英国诺里奇（B505）。",
+      "src": "B505"
+    },
+    {
+      "year": 2003,
+      "text": "遗作《圣地》（Campo Santo）出版（B505）。",
+      "src": "B505"
+    },
+    {
+      "year": 2008,
+      "text": "诗选《跨越陆地与水：诗选 1964—2001》出版（B505）。",
+      "src": "B505"
+    }
+  ],
+  "major_works": [
+    {
+      "work_id": "aositelichi",
+      "note": "最著名的书，获美国国家书评人协会奖（2001，B505）"
+    },
+    {
+      "work_id": "yimin",
+      "note": "（1992，B505）"
+    },
+    {
+      "work_id": "tuxingzhihuan",
+      "note": "（1995，B505）"
+    },
+    {
+      "work_id": "xuanyun",
+      "note": "（1990，B505）"
+    },
+    {
+      "work_id": "kongzhanyuwenxue",
+      "note": "论德国对盟军轰炸的“文化失忆”（1999，B505）"
+    },
+    {
+      "work_id": "ziranzhihou",
+      "note": "诗作（1988，B505）"
+    },
+    {
+      "title": "圣地（Campo Santo，2003）",
+      "note": "遗作，收旅行随笔（据 B505；中译名待核）"
+    }
+  ],
+  "style": [
+    "不按时间顺序构建的故事，调子阴郁（B505）。",
+    "自称“prose fiction”：回忆录、虚构、历史与传记的元素相结合（B505）。",
+    "文件与照片进入叙事，线索非线性、多离题（B505，就《奥斯特利茨》而言）。",
+    "主题：记忆与大屠杀、时间与身份（B505）。"
+  ],
+  "status": "Britannica 定位：德裔英国小说家、散文家、诗人与学者，以不按时间顺序构建的故事著称；《奥斯特利茨》为其最著名的作品（B505）。",
+  "sources": [
+    "B505"
+  ],
+  "dates_source": "B505",
+  "pending": [
+    "求学（弗赖堡、曼彻斯特）、1970 年起执教于东英吉利大学、车祸去世等经历据通说，B505 未载，待核。",
+    "《空战与文学》《自然之后》《圣地》的通行中译名待核。",
+    "《圣地》（2003）是否立目待定。"
+  ],
+  "id": "sebald",
+  "name": "W.G.塞巴尔德"
+}

@@ -1,0 +1,102 @@
+{
+  "id": "tianshidefuchouzhe",
+  "title": "天使的复仇者",
+  "original_title": "Gengældelsens veje",
+  "region": "丹麦",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语（另有丹麦文版）",
+  "author_id": "dinesen",
+  "author_name": "伊萨克·迪内森",
+  "year_display": "1944年",
+  "year_sort": 1944,
+  "background": [
+    "定位（B388）：\"In 1944 she produced her only novel Gengældelsens veje (The Angelic Avengers) under the pseudonym Pierre Andrézel.\"",
+    "情节与反响（B388）：\"It is a melodramatic tale of innocents who defeat their apparently benevolent but actually evil captor, but Danish readers saw in it a clever satire of Nazi-occupied Denmark.\""
+  ],
+  "outline": [
+    "迪内森唯一的小说，1944 年以笔名皮埃尔·安德烈泽尔出版（B388）。",
+    "一出传奇剧式的故事：无辜者们战胜了表面仁慈、实则邪恶的囚禁者（B388）。",
+    "丹麦读者从中读出对纳粹占领下丹麦的巧妙讽刺（B388）。"
+  ],
+  "characters": [
+    {
+      "name": "无辜者们",
+      "identity": "主人公",
+      "note": "打败表面仁慈、实则邪恶的囚禁者（B388）"
+    },
+    {
+      "name": "囚禁者",
+      "identity": "对立面",
+      "note": "表面仁慈，实则邪恶（B388）"
+    }
+  ],
+  "themes": [
+    "无辜者与伪善的恶（B388）。",
+    "占领下的讽刺：丹麦读者的读法（B388）。"
+  ],
+  "influence": [
+    {
+      "text": "《Isak Dinesen — Encyclopaedia Britannica》（B388）：\"In 1944 she produced her only novel Gengældelsens veje (The Angelic Avengers) under the pseudonym Pierre Andrézel\"；丹麦读者视之为\"a clever satire of Nazi-occupied Denmark\"",
+      "source": "B388"
+    },
+    {
+      "text": "B388 载记：这是“her only novel”。",
+      "source": "B388"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "传奇剧式的情节与时代的寓言读法。"
+    ],
+    "editions": [
+      "英译题 The Angelic Avengers；丹麦文原题 Gengældelsens veje。",
+      "通行中译本待核。"
+    ],
+    "order": "读罢其故事集之后，了解她唯一一部长篇的补充之选（通说建议）。"
+  },
+  "pending": [
+    "书名《天使的复仇者》为直译，通行中译名待核（B388 未载中译名）。",
+    "丹麦文版的出版年份待核（B388 记 1944 年）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B388"
+  ],
+  "year_source": "B388",
+  "author_source": "B388",
+  "related_works": [
+    "zuihoudegushi",
+    "zuihoudegushi",
+    "qipiangetegushi"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "天使的复仇者",
+    "root": {
+      "label": "无辜者对抗囚禁者"
+    },
+    "children": [
+      {
+        "label": "1944",
+        "sub": "B388 所记年份"
+      },
+      {
+        "label": "皮埃尔·安德烈泽尔",
+        "sub": "所用笔名"
+      },
+      {
+        "label": "无辜者们",
+        "sub": "战胜囚禁者"
+      },
+      {
+        "label": "丹麦读者",
+        "sub": "读出对占领的讽刺"
+      }
+    ]
+  }
+}

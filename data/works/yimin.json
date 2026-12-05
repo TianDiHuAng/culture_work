@@ -1,0 +1,94 @@
+{
+  "id": "yimin",
+  "title": "移民",
+  "original_title": "Die Ausgewanderten",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "长篇小说（散文体虚构）",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "sebald",
+  "author_name": "W.G.塞巴尔德",
+  "year_display": "1992年",
+  "year_sort": 1992,
+  "background": [
+    "地位（B505）：\"His “novels” include Schwindel. Gefühle (1990; Vertigo), Die Ausgewanderten (1992; The Emigrants), Die Ringe des Saturn (1995; The Rings of Saturn), and Austerlitz.\"",
+    "写法（B505）：\"He preferred the term prose fiction to describe his fictional works, which combine elements of memoir, fiction, history, and biography.\""
+  ],
+  "outline": [
+    "通说：由数篇各自独立的长篇叙事组成，每篇追述一位离乡者的一生（待核，B505 未载细节）。",
+    "作者把回忆录、虚构、历史与传记的元素结合在一起（B505）。",
+    "同他的其他作品一样，此书属于其“imaginatively explored themes of memory as they related to the Holocaust”的作品（B505）。"
+  ],
+  "characters": [
+    {
+      "name": "离乡者们",
+      "identity": "各篇主人公",
+      "note": "姓名与经历据通说，待核（B505 未载）"
+    }
+  ],
+  "themes": [
+    "记忆与大屠杀（B505）。",
+    "回忆录、虚构、历史与传记的混合（B505）。",
+    "离乡与失去（通说解读，待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《W.G. Sebald — Encyclopaedia Britannica》（B505）：题名与年份——\"Die Ausgewanderten (1992; The Emigrants)\"，列于其“novels”之中；词条未对此书单独评论",
+      "source": "B505"
+    },
+    {
+      "text": "B505 载记：他的作品“imaginatively explored themes of memory as they related to the Holocaust”。",
+      "source": "B505"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "缓慢的追述节奏；真假难辨的叙述层次。"
+    ],
+    "editions": [
+      "通行中译《移民》。",
+      "德文原版 Die Ausgewanderten（1992）；英译 The Emigrants。"
+    ],
+    "order": "塞巴尔德的代表作之一，可作首选（通说建议）。"
+  },
+  "pending": [
+    "各篇内容、人物姓名与中译本书名待核（B505 未载细节）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B505"
+  ],
+  "year_source": "B505",
+  "author_source": "B505",
+  "related_works": [
+    "aositelichi",
+    "kongzhanyuwenxue",
+    "tuxingzhihuan"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "移民",
+    "steps": [
+      {
+        "title": "1992",
+        "text": "德文初版"
+      },
+      {
+        "title": "离乡者",
+        "text": "各篇主人公（通说）"
+      },
+      {
+        "title": "记忆",
+        "text": "追述一生（通说）"
+      },
+      {
+        "title": "大屠杀",
+        "text": "记忆主题"
+      }
+    ]
+  }
+}

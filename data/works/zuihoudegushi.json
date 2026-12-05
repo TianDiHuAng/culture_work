@@ -1,0 +1,99 @@
+{
+  "id": "zuihoudegushi",
+  "title": "最后的故事",
+  "original_title": "Last Tales",
+  "region": "丹麦",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "英语",
+  "author_id": "dinesen",
+  "author_name": "伊萨克·迪内森",
+  "year_display": "1957年",
+  "year_sort": 1957,
+  "background": [
+    "定位（B388）：\"Collections include Seven Gothic Tales (1934; Syv fantastiske fortællinger), Winter’s Tales (1942; Vinter-eventyr), and Last Tales (1957; Sidste fortællinger).\"",
+    "文体（B388）：\"Dinesen’s characteristic writings were in the form of tales—highly polished narratives in the Romantic tradition.\"",
+    "语言（B388）：\"She initially wrote first in English and then rewrote her books in Danish, but her later books usually appeared simultaneously in both languages.\""
+  ],
+  "outline": [
+    "迪内森的代表作是“故事”（tales）——浪漫传统中精心打磨的叙事（B388）。",
+    "故事背景设在过去，笼罩着超自然的气息，融入爱欲与梦的主题（B388）。",
+    "各篇篇目与情节据通说，待核（B388 未载细节）。"
+  ],
+  "characters": [
+    {
+      "name": "故事中的男女人物",
+      "identity": "各篇主人公",
+      "note": "多为旧时代的人物（通说解读，待核；B388 未载）"
+    }
+  ],
+  "themes": [
+    "爱欲（eros）与梦（B388）。",
+    "超自然的氛围（B388）。",
+    "命运与讲述本身（通说解读，待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《Isak Dinesen — Encyclopaedia Britannica》（B388）：\"Collections include Seven Gothic Tales (1934; Syv fantastiske fortællinger), Winter’s Tales (1942; Vinter-eventyr), and Last Tales (1957; Sidste fortællinger)\"",
+      "source": "B388"
+    },
+    {
+      "text": "B388 载记：她的故事是“highly polished narratives in the Romantic tradition”，背景设在过去，融入“the themes of eros and dreams”。",
+      "source": "B388"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "旧时代的故事背景与刻意求雅的叙述语调。"
+    ],
+    "editions": [
+      "英文版 Last Tales（1957）；丹麦文版 Sidste fortællinger。",
+      "通行中译本待核。"
+    ],
+    "order": "读罢《七篇哥特故事》《冬天的故事集》后的续读之选（通说建议）。"
+  },
+  "pending": [
+    "中译本书名与篇目待核（B388 未载细节）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B388"
+  ],
+  "year_source": "B388",
+  "author_source": "B388",
+  "related_works": [
+    "tianshidefuchouzhe",
+    "qipiangetegushi",
+    "dongtiandegushiji"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "最后的故事",
+    "cards": [
+      {
+        "title": "1957",
+        "text": "初版"
+      },
+      {
+        "title": "Sidste fortællinger",
+        "text": "丹麦文题名"
+      },
+      {
+        "title": "故事",
+        "text": "浪漫传统"
+      },
+      {
+        "title": "爱欲与梦",
+        "text": "主题"
+      },
+      {
+        "title": "超自然气息",
+        "text": "氛围"
+      }
+    ]
+  }
+}

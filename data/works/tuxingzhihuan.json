@@ -1,0 +1,99 @@
+{
+  "id": "tuxingzhihuan",
+  "title": "土星之环",
+  "original_title": "Die Ringe des Saturn",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "长篇小说（散文体虚构）",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "sebald",
+  "author_name": "W.G.塞巴尔德",
+  "year_display": "1995年",
+  "year_sort": 1995,
+  "background": [
+    "地位（B505）：\"His “novels” include Schwindel. Gefühle (1990; Vertigo), Die Ausgewanderten (1992; The Emigrants), Die Ringe des Saturn (1995; The Rings of Saturn), and Austerlitz.\"",
+    "写法（B505）：\"He preferred the term prose fiction to describe his fictional works, which combine elements of memoir, fiction, history, and biography.\""
+  ],
+  "outline": [
+    "通说：以一次在东英格兰的徒步旅行为线索，沿途不断离题，牵出历史人物与兴衰故事（待核，B505 未载细节）。",
+    "回忆录、虚构、历史与传记的元素交织（B505）。",
+    "不按时间顺序构建的故事（B505）。"
+  ],
+  "characters": [
+    {
+      "name": "叙述者",
+      "identity": "徒步旅行的“我”",
+      "note": "身份介于回忆录与虚构之间（通说解读）"
+    }
+  ],
+  "themes": [
+    "记忆与大屠杀（B505）。",
+    "兴衰与衰败（通说解读，待核）。",
+    "不按时间顺序的叙事（B505）。"
+  ],
+  "influence": [
+    {
+      "text": "《W.G. Sebald — Encyclopaedia Britannica》（B505）：题名与年份——\"Die Ringe des Saturn (1995; The Rings of Saturn)\"，列于其“novels”之中；词条未对此书单独评论",
+      "source": "B505"
+    },
+    {
+      "text": "B505 载记：他的作品“imaginatively explored themes of memory as they related to the Holocaust”。",
+      "source": "B505"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "绵长的离题与松散的结构。"
+    ],
+    "editions": [
+      "通行中译《土星之环》。",
+      "德文原版 Die Ringe des Saturn（1995）；英译 The Rings of Saturn。"
+    ],
+    "order": "读罢《移民》之后的续读之选（通说建议）。"
+  },
+  "pending": [
+    "篇章内容、所涉人物与中译本书名待核（B505 未载细节）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B505"
+  ],
+  "year_source": "B505",
+  "author_source": "B505",
+  "related_works": [
+    "aositelichi",
+    "kongzhanyuwenxue",
+    "xuanyun"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "土星之环",
+    "center": {
+      "label": "1995"
+    },
+    "nodes": [
+      {
+        "label": "徒步"
+      },
+      {
+        "label": "离题"
+      },
+      {
+        "label": "衰败"
+      },
+      {
+        "label": "记忆"
+      },
+      {
+        "label": "大屠杀"
+      },
+      {
+        "label": "散文体虚构"
+      }
+    ]
+  }
+}

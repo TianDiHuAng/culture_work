@@ -1,0 +1,91 @@
+{
+  "id": "ziranzhihou",
+  "title": "自然之后",
+  "original_title": "Nach der Natur",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长诗",
+  "genre_group": "诗歌",
+  "language": "德语",
+  "author_id": "sebald",
+  "author_name": "W.G.塞巴尔德",
+  "year_display": "1988年",
+  "year_sort": 1988,
+  "background": [
+    "定位（B505）：\"Sebald also wrote poetry. His collections include Nach der Natur (1988; After Nature) and Über das Land und das Wasser: Ausgewählte Gedichte 1964–2001 (2008; Across the Land and Water: Selected Poems, 1964–2001).\""
+  ],
+  "outline": [
+    "塞巴尔德也写诗，此书是他的诗作之一（B505）。",
+    "全书结构与所写人物据通说，待核（B505 未载细节）。"
+  ],
+  "characters": [
+    {
+      "name": "诗中的历史人物",
+      "identity": "抒写对象",
+      "note": "通说：以画家等人物为题材——待核（B505 未载）"
+    }
+  ],
+  "themes": [
+    "自然与人的命运（通说解读，待核）。",
+    "诗歌与传记、历史的结合（据 B505 对其整体写法的概括，待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《W.G. Sebald — Encyclopaedia Britannica》（B505）：\"Sebald also wrote poetry. His collections include Nach der Natur (1988; After Nature)\"",
+      "source": "B505"
+    },
+    {
+      "text": "B505 载记：\"Sebald also wrote poetry.\"；其诗集另有 Über das Land und das Wasser: Ausgewählte Gedichte 1964–2001（2008；英译 Across the Land and Water: Selected Poems, 1964–2001）。",
+      "source": "B505"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "人名、地名与艺术史典故密集。"
+    ],
+    "editions": [
+      "德文原版 Nach der Natur（1988）；英译 After Nature。",
+      "通行中译《自然之后》。"
+    ],
+    "order": "读罢散文体虚构之后的延伸之选（通说建议）。"
+  },
+  "pending": [
+    "全书结构、所写人物与中译本书名待核（B505 未载细节）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B505"
+  ],
+  "year_source": "B505",
+  "author_source": "B505",
+  "related_works": [
+    "aositelichi",
+    "kongzhanyuwenxue",
+    "tuxingzhihuan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "自然之后",
+    "cards": [
+      {
+        "title": "1988",
+        "text": "初版"
+      },
+      {
+        "title": "After Nature",
+        "text": "英译题名"
+      },
+      {
+        "title": "诗作",
+        "text": "B505 归入诗集"
+      },
+      {
+        "title": "全书结构",
+        "text": "通说待核"
+      }
+    ]
+  }
+}
