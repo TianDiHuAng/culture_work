@@ -1,0 +1,102 @@
+{
+  "id": "xiafang",
+  "title": "下方",
+  "original_title": "Là-bas",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "yusiman",
+  "author_name": "于斯曼",
+  "year_display": "1891年",
+  "year_sort": 1891,
+  "background": [
+    "内容（B515）：\"The ambitious and controversial Là-bas (1891; Down There) tells of the occultist revival that occurred in France in the 1880s.\"",
+    "\"A tale of 19th-century Satanists interwoven with a life of the medieval Satanist Gilles de Rais, the book introduced what was clearly an autobiographical protagonist, Durtal, who reappeared in Huysmans’s last three novels: En route (1895), an account of Huysmans-Durtal’s religious retreat in the Trappist monastery of Notre-Dame d’Igny and his return to Roman Catholicism; La Cathédrale (1898; The Cathedral), basically a study of Nôtre-Dame de Chartres with a thin story attached; and L’Oblat (1903; The Oblate), set in the Benedictine abbey of Ligugé, near Poitiers, in the neighbourhood in which Huysmans lived in 1899–1901 as an oblate (lay monk).\""
+  ],
+  "outline": [
+    "1891 年出版，雄心勃勃而引起争议；写 1880 年代法国的神秘学复兴（B515）。",
+    "一条线索是十九世纪的撒旦主义者，与之交织的是中世纪撒旦信徒吉勒·德·雷的生平（B515）。",
+    "此书引入了明显的自传性主人公迪尔塔，他又出现在于斯曼最后的三部小说中（B515）。",
+    "情节细节据通说，待核（B515 未载）。"
+  ],
+  "characters": [
+    {
+      "name": "迪尔塔",
+      "identity": "主人公",
+      "note": "明显的自传性人物（B515）"
+    },
+    {
+      "name": "吉勒·德·雷",
+      "identity": "书中交织的中世纪人物",
+      "note": "中世纪的撒旦信徒（B515）"
+    }
+  ],
+  "themes": [
+    "1880 年代法国的神秘学复兴（B515）。",
+    "自传性主人公的登场（B515）。"
+  ],
+  "influence": [
+    {
+      "text": "《Joris-Karl Huysmans — Encyclopaedia Britannica》（B515）：\"The ambitious and controversial Là-bas (1891; Down There) tells of the occultist revival that occurred in France in the 1880s.\"",
+      "source": "B515"
+    },
+    {
+      "text": "B515：此书“introduced what was clearly an autobiographical protagonist, Durtal, who reappeared in Huysmans’s last three novels”。",
+      "source": "B515"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "神秘学与中世纪史的典故。"
+    ],
+    "editions": [
+      "通行中译《下方》（另有《在那边》等译名，待核）。",
+      "法文原版 Là-bas（1891）；英译 Down There。"
+    ],
+    "order": "读《逆流》之后的续读之选（通说建议）。"
+  },
+  "pending": [
+    "中译本书名与情节细节待核（B515 未载）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B515"
+  ],
+  "year_source": "B515",
+  "author_source": "B515",
+  "related_works": [
+    "datangjiaotang_huysmans",
+    "niliu",
+    "shunliuerxia"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "下方",
+    "root": {
+      "label": "迪尔塔"
+    },
+    "children": [
+      {
+        "label": "十九世纪",
+        "sub": "撒旦主义者"
+      },
+      {
+        "label": "吉勒·德·雷",
+        "sub": "中世纪人物"
+      },
+      {
+        "label": "1880年代",
+        "sub": "神秘学复兴"
+      },
+      {
+        "label": "自传性主人公",
+        "sub": "首次登场"
+      }
+    ]
+  }
+}

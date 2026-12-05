@@ -1,0 +1,98 @@
+{
+  "id": "shunliuerxia",
+  "title": "顺流而下",
+  "original_title": "À vau-l’eau",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪80年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "yusiman",
+  "author_name": "于斯曼",
+  "year_display": "1882年",
+  "year_sort": 1882,
+  "background": [
+    "内容（B515）：\"The first was À vau-l’eau (1882; Down Stream), a tragicomic account of the misfortunes, largely sexual, of a humble civil servant, Folantin.\"",
+    "背景（B515）：\"Huysmans soon broke with the group, however, publishing a series of novels too decadent in content and violent in style to be considered examples of naturalism.\""
+  ],
+  "outline": [
+    "1882 年出版（B515）。",
+    "悲喜剧式地叙述一个卑微的小公务员福朗坦的不幸遭遇，这些不幸多与性有关（B515）。",
+    "它是于斯曼与自然派决裂后发表的一系列小说中的第一部（B515）。",
+    "情节细节据通说，待核（B515 未载）。"
+  ],
+  "characters": [
+    {
+      "name": "福朗坦",
+      "identity": "主人公",
+      "note": "卑微的小公务员（B515）"
+    }
+  ],
+  "themes": [
+    "小公务员的不幸，多与性有关（B515）。",
+    "悲喜剧的笔调（B515）。"
+  ],
+  "influence": [
+    {
+      "text": "《Joris-Karl Huysmans — Encyclopaedia Britannica》（B515）：\"À vau-l’eau (1882; Down Stream), a tragicomic account of the misfortunes, largely sexual, of a humble civil servant, Folantin.\"",
+      "source": "B515"
+    },
+    {
+      "text": "B515：这是他与自然派决裂后发表的“a series of novels too decadent in content and violent in style to be considered examples of naturalism”中的第一部。",
+      "source": "B515"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "十九世纪巴黎小职员的生活背景。"
+    ],
+    "editions": [
+      "通行中译《顺流而下》（书名待核）。",
+      "法文原版 À vau-l’eau（1882）；英译 Down Stream。"
+    ],
+    "order": "读《逆流》之前的短篇之选（通说建议）。"
+  },
+  "pending": [
+    "中译本书名与情节细节待核（B515 未载）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B515"
+  ],
+  "year_source": "B515",
+  "author_source": "B515",
+  "related_works": [
+    "datangjiaotang_huysmans",
+    "niliu",
+    "xiafang"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "顺流而下",
+    "steps": [
+      {
+        "title": "1882",
+        "text": "出版"
+      },
+      {
+        "title": "福朗坦",
+        "text": "卑微的小公务员"
+      },
+      {
+        "title": "不幸",
+        "text": "多与性有关"
+      },
+      {
+        "title": "悲喜剧",
+        "text": "B515"
+      },
+      {
+        "title": "与自然派决裂",
+        "text": "第一部"
+      }
+    ]
+  }
+}

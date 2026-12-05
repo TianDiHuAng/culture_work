@@ -1,0 +1,106 @@
+{
+  "id": "xianshenzhe",
+  "title": "献身者",
+  "original_title": "L’Oblat",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "yusiman",
+  "author_name": "于斯曼",
+  "year_display": "1903年",
+  "year_sort": 1903,
+  "background": [
+    "\"A tale of 19th-century Satanists interwoven with a life of the medieval Satanist Gilles de Rais, the book introduced what was clearly an autobiographical protagonist, Durtal, who reappeared in Huysmans’s last three novels: En route (1895), an account of Huysmans-Durtal’s religious retreat in the Trappist monastery of Notre-Dame d’Igny and his return to Roman Catholicism; La Cathédrale (1898; The Cathedral), basically a study of Nôtre-Dame de Chartres with a thin story attached; and L’Oblat (1903; The Oblate), set in the Benedictine abbey of Ligugé, near Poitiers, in the neighbourhood in which Huysmans lived in 1899–1901 as an oblate (lay monk).\"",
+    "\"The chief fascination of Huysmans’s work lies in its autobiographical content. Together his novels tell the story of a protracted spiritual odyssey. In each the hero tries to find happiness in some kind of spiritual and physical escapism; each ends on a note of disappointment and revolt until, in L’Oblat, Huysmans and his hero acknowledge that escapism is not only futile but wrong.\""
+  ],
+  "outline": [
+    "1903 年出版；以普瓦捷附近利热的本笃会修道院为背景，于斯曼本人 1899—1901 年曾以在俗修士（lay monk）的身份住在那一带（B515）。",
+    "迪尔塔系列的最后一部（B515）。",
+    "于斯曼和他的主人公在此承认：逃避主义不仅徒劳，而且是错误的（B515）。"
+  ],
+  "characters": [
+    {
+      "name": "迪尔塔",
+      "identity": "主人公",
+      "note": "自传性人物（B515）"
+    },
+    {
+      "name": "于斯曼",
+      "identity": "作者",
+      "note": "1899—1901 年以在俗修士的身份住在利热附近（B515）"
+    }
+  ],
+  "themes": [
+    "逃避主义不仅徒劳而且是错误的（B515）。",
+    "苦难的价值（B515，就作者临终前的坚忍而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Joris-Karl Huysmans — Encyclopaedia Britannica》（B515）：\"L’Oblat (1903; The Oblate), set in the Benedictine abbey of Ligugé, near Poitiers, in the neighbourhood in which Huysmans lived in 1899–1901 as an oblate (lay monk).\"",
+      "source": "B515"
+    },
+    {
+      "text": "B515：每部小说的主人公都在逃避中寻找幸福，“until, in L’Oblat, Huysmans and his hero acknowledge that escapism is not only futile but wrong”。",
+      "source": "B515"
+    },
+    {
+      "text": "B515：“Huysmans exemplified his hard-won belief in the value of suffering in his courageous bearing during the months of pain that preceded his death from cancer.”",
+      "source": "B515"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "本笃会修道生活的制度与用语。"
+    ],
+    "editions": [
+      "通行中译《献身者》（书名待核）。",
+      "法文原版 L’Oblat（1903）；英译 The Oblate。"
+    ],
+    "order": "迪尔塔系列的收官之作（通说建议）。"
+  },
+  "pending": [
+    "中译本书名与情节细节待核（B515 未载）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B515"
+  ],
+  "year_source": "B515",
+  "author_source": "B515",
+  "related_works": [
+    "datangjiaotang_huysmans",
+    "niliu",
+    "shunliuerxia"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "献身者",
+    "steps": [
+      {
+        "title": "1903",
+        "text": "出版"
+      },
+      {
+        "title": "利热",
+        "text": "本笃会修道院"
+      },
+      {
+        "title": "1899—1901",
+        "text": "作者住地"
+      },
+      {
+        "title": "在俗修士",
+        "text": "oblate"
+      },
+      {
+        "title": "逃避主义",
+        "text": "既徒劳又错误"
+      }
+    ]
+  }
+}

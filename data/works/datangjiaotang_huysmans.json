@@ -1,0 +1,101 @@
+{
+  "id": "datangjiaotang_huysmans",
+  "title": "大教堂（于斯曼）",
+  "original_title": "La Cathédrale",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "yusiman",
+  "author_name": "于斯曼",
+  "year_display": "1898年",
+  "year_sort": 1898,
+  "background": [
+    "\"A tale of 19th-century Satanists interwoven with a life of the medieval Satanist Gilles de Rais, the book introduced what was clearly an autobiographical protagonist, Durtal, who reappeared in Huysmans’s last three novels: En route (1895), an account of Huysmans-Durtal’s religious retreat in the Trappist monastery of Notre-Dame d’Igny and his return to Roman Catholicism; La Cathédrale (1898; The Cathedral), basically a study of Nôtre-Dame de Chartres with a thin story attached; and L’Oblat (1903; The Oblate), set in the Benedictine abbey of Ligugé, near Poitiers, in the neighbourhood in which Huysmans lived in 1899–1901 as an oblate (lay monk).\""
+  ],
+  "outline": [
+    "1898 年出版；基本上是对沙特尔圣母大教堂的研究，只附着一层单薄的故事（B515）。",
+    "迪尔塔系列的第三部（B515）。",
+    "书名加作者后缀，以区别于雷蒙德·卡佛的短篇小说集《大教堂》。"
+  ],
+  "characters": [
+    {
+      "name": "迪尔塔",
+      "identity": "主人公",
+      "note": "自传性人物（B515）"
+    },
+    {
+      "name": "沙特尔圣母大教堂",
+      "identity": "书中的研究对象",
+      "note": "Britannica 称此书基本上是对它的研究（B515）"
+    }
+  ],
+  "themes": [
+    "对大教堂艺术与象征的研究（B515）。",
+    "信仰的寻求（B515，就迪尔塔系列而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Joris-Karl Huysmans — Encyclopaedia Britannica》（B515）：\"La Cathédrale (1898; The Cathedral), basically a study of Nôtre-Dame de Chartres with a thin story attached\"",
+      "source": "B515"
+    },
+    {
+      "text": "B515：迪尔塔“reappeared in Huysmans’s last three novels”，此书为其二。",
+      "source": "B515"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "哥特式建筑的象征体系与宗教典故。"
+    ],
+    "editions": [
+      "通行中译《大教堂》（于斯曼著，书名待核）。",
+      "法文原版 La Cathédrale（1898）；英译 The Cathedral。"
+    ],
+    "order": "迪尔塔系列的第三部（通说建议）。"
+  },
+  "pending": [
+    "中译本书名与情节细节待核（B515 未载）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B515"
+  ],
+  "year_source": "B515",
+  "author_source": "B515",
+  "related_works": [
+    "niliu",
+    "shunliuerxia",
+    "xiafang"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "大教堂（于斯曼）",
+    "cards": [
+      {
+        "title": "1898",
+        "text": "出版"
+      },
+      {
+        "title": "沙特尔圣母大教堂",
+        "text": "研究对象"
+      },
+      {
+        "title": "单薄的故事",
+        "text": "B515"
+      },
+      {
+        "title": "迪尔塔",
+        "text": "主人公"
+      },
+      {
+        "title": "最后三部之一",
+        "text": "B515"
+      }
+    ]
+  }
+}

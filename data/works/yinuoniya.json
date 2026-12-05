@@ -1,0 +1,100 @@
+{
+  "id": "yinuoniya",
+  "title": "伊诺尼亚",
+  "original_title": "Inoniya",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪10年代",
+  "genre": "长诗",
+  "genre_group": "诗歌",
+  "language": "俄语",
+  "author_id": "yesening",
+  "author_name": "叶赛宁",
+  "year_display": "1918年",
+  "year_sort": 1918,
+  "background": [
+    "内容（B516）：\"Yesenin welcomed the Revolution as the social and spiritual transformation that would lead to the peasant millennium he envisioned in his next book, Inoniya (1918; “Otherland”). His roseate utopian view of Otherland was still informed by a simple ethos—the defense of “wooden things” against the vile world of iron, stone, and steel (urban industrialization).\""
+  ],
+  "outline": [
+    "1918 年出版，是《亡灵祭》之后的下一部作品（B516）。",
+    "叶赛宁欢迎革命，视之为带来农民千年盛世的社会与精神变革，这部作品正是他对这一盛世的展望（B516）。",
+    "“彼岸乡”（Otherland）的玫瑰色乌托邦图景，仍然出于一种朴素的道义：捍卫“木制的东西”，对抗铁、石与钢的卑劣世界，即城市工业化（B516）。",
+    "体裁（长诗或组诗）与篇目结构据通说，待核（B516 未载）。"
+  ],
+  "characters": [
+    {
+      "name": "诗人",
+      "identity": "抒情主人公",
+      "note": "欢迎革命的农民歌手（B516）"
+    }
+  ],
+  "themes": [
+    "农民的千年盛世（B516）。",
+    "捍卫“木制的东西”对抗工业化（B516）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sergey Aleksandrovich Yesenin — Encyclopaedia Britannica》（B516）：\"Yesenin welcomed the Revolution as the social and spiritual transformation that would lead to the peasant millennium he envisioned in his next book, Inoniya (1918; “Otherland”).\"",
+      "source": "B516"
+    },
+    {
+      "text": "B516：“His roseate utopian view of Otherland was still informed by a simple ethos—the defense of “wooden things” against the vile world of iron, stone, and steel (urban industrialization).”",
+      "source": "B516"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "革命初期的宗教-乌托邦语汇。"
+    ],
+    "editions": [
+      "通行中译《伊诺尼亚》（书名待核）。",
+      "俄文原版 Inoniya（1918）。"
+    ],
+    "order": "读《亡灵祭》之后的续读之选（通说建议）。"
+  },
+  "pending": [
+    "中译本书名、体裁与内容细节待核（B516 未载）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B516"
+  ],
+  "year_source": "B516",
+  "author_source": "B516",
+  "related_works": [
+    "jiuguanmosike",
+    "pujiaqiaofu",
+    "wanglingji"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "伊诺尼亚",
+    "root": {
+      "label": "农民的千年盛世"
+    },
+    "children": [
+      {
+        "label": "1918",
+        "sub": "出版"
+      },
+      {
+        "label": "欢迎革命",
+        "sub": "B516"
+      },
+      {
+        "label": "木制的东西",
+        "sub": "捍卫"
+      },
+      {
+        "label": "铁石与钢",
+        "sub": "工业化"
+      },
+      {
+        "label": "乌托邦",
+        "sub": "玫瑰色"
+      }
+    ]
+  }
+}

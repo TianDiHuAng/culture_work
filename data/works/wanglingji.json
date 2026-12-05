@@ -1,0 +1,102 @@
+{
+  "id": "wanglingji",
+  "title": "亡灵祭",
+  "original_title": "Radunitsa",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪10年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "俄语",
+  "author_id": "yesening",
+  "author_name": "叶赛宁",
+  "year_display": "1916年",
+  "year_sort": 1916,
+  "background": [
+    "问世（B516）：\"In 1916 he published his first book, characteristically titled for a religious feast day, Radunitsa (“Ritual for the Dead”).\"",
+    "内容（B516）：\"It celebrates in church book imagery the “wooden Russia” of his childhood, a world blessed by saints in painted icons, where storks nest in chimneys and the sky above the birch trees is a bright blue scarf.\""
+  ],
+  "outline": [
+    "1916 年出版的第一部诗集，书名取自一个宗教节日（亡灵节）（B516）。",
+    "以教堂书卷的意象歌咏童年的“木头的俄罗斯”：圣像中的圣徒庇佑的世界，鹳鸟在烟囱里筑巢，白桦树上的天空像一条鲜亮的蓝头巾（B516）。",
+    "各首篇目据通说，待核（B516 未逐一列举）。"
+  ],
+  "characters": [
+    {
+      "name": "诗人",
+      "identity": "抒情主人公",
+      "note": "农家出身、虔诚而质朴的乡村歌者（B516）"
+    }
+  ],
+  "themes": [
+    "“木头的俄罗斯”：童年的乡村世界（B516）。",
+    "教堂书卷的意象（B516）。",
+    "宗教节日的题名（B516）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sergey Aleksandrovich Yesenin — Encyclopaedia Britannica》（B516）：\"In 1916 he published his first book, characteristically titled for a religious feast day, Radunitsa (“Ritual for the Dead”).\"",
+      "source": "B516"
+    },
+    {
+      "text": "B516：“His poignant short lyrics are full of striking imagery.”",
+      "source": "B516"
+    },
+    {
+      "text": "B516：他自称“last poet of wooden Russia”，其形象的一面是“a devout and simple peasant singer”。",
+      "source": "B516"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "俄罗斯民间与宗教意象。"
+    ],
+    "editions": [
+      "通行中译《亡灵祭》（另有《悼亡节》等译名，待核）。",
+      "俄文原版 Radunitsa（1916）。"
+    ],
+    "order": "叶赛宁的入门之选。"
+  },
+  "pending": [
+    "中译本书名与篇目待核（B516 未逐一列举）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B516"
+  ],
+  "year_source": "B516",
+  "author_source": "B516",
+  "related_works": [
+    "jiuguanmosike",
+    "pujiaqiaofu",
+    "wulaidezibaibei"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "亡灵祭",
+    "cards": [
+      {
+        "title": "1916",
+        "text": "第一部诗集"
+      },
+      {
+        "title": "亡灵节",
+        "text": "宗教节日题名"
+      },
+      {
+        "title": "木头的俄罗斯",
+        "text": "童年世界"
+      },
+      {
+        "title": "圣像",
+        "text": "教堂书卷的意象"
+      },
+      {
+        "title": "白桦树上的天",
+        "text": "蓝头巾"
+      }
+    ]
+  }
+}

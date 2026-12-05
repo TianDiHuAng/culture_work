@@ -1,0 +1,103 @@
+{
+  "id": "niliu",
+  "title": "逆流",
+  "original_title": "À rebours",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "yusiman",
+  "author_name": "于斯曼",
+  "year_display": "1884年",
+  "year_sort": 1884,
+  "background": [
+    "地位（B515）：\"À rebours (1884; Against the Grain), Huysmans’s best-known novel, relates the experiments in aesthetic decadence undertaken by the bored survivor of a noble line.\"",
+    "背景（B515）：\"Huysmans soon broke with the group, however, publishing a series of novels too decadent in content and violent in style to be considered examples of naturalism.\""
+  ],
+  "outline": [
+    "他最著名的小说，1884 年出版（B515）。",
+    "写一个厌世的贵族世家幸存者所做的审美颓废实验（B515）。",
+    "是他与左拉的“梅塘”自然派决裂之后发表的一系列小说之一——内容过于颓废、风格过于狂暴，已不能视为自然主义的范例（B515）。",
+    "主人公的姓名与全书章次据通说，待核（B515 未载）。"
+  ],
+  "characters": [
+    {
+      "name": "贵族世家的幸存者",
+      "identity": "主人公",
+      "note": "厌世的贵族后裔，进行审美颓废的实验（B515）；姓名据通说为德泽森特，待核"
+    }
+  ],
+  "themes": [
+    "审美上的颓废（B515）。",
+    "逃避：在精神与肉体的逃避中寻找幸福，终于失望与反抗（B515，就其全部小说而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Joris-Karl Huysmans — Encyclopaedia Britannica》（B515）：\"À rebours (1884; Against the Grain), Huysmans’s best-known novel\"",
+      "source": "B515"
+    },
+    {
+      "text": "B515：\"The chief fascination of Huysmans’s work lies in its autobiographical content. Together his novels tell the story of a protracted spiritual odyssey. In each the hero tries to find happiness in some kind of spiritual and physical escapism; each ends on a note of disappointment and revolt until, in L’Oblat, Huysmans and his hero acknowledge that escapism is not only futile but wrong.\"",
+      "source": "B515"
+    },
+    {
+      "text": "B515：他的主要小说“epitomize successive phases of the aesthetic, spiritual, and intellectual life of late 19th-century France”。",
+      "source": "B515"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "密集的拉丁语引文与艺术、宗教典故。"
+    ],
+    "editions": [
+      "通行中译《逆流》（另有《逆流而上》等译名，待核）。",
+      "法文原版 À rebours（1884）；英译 Against the Grain。"
+    ],
+    "order": "于斯曼的首选。"
+  },
+  "pending": [
+    "主人公姓名、全书结构与中译本书名待核（B515 未载）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B515"
+  ],
+  "year_source": "B515",
+  "author_source": "B515",
+  "related_works": [
+    "datangjiaotang_huysmans",
+    "shunliuerxia",
+    "xiafang"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "逆流",
+    "center": {
+      "label": "审美颓废"
+    },
+    "nodes": [
+      {
+        "label": "厌世的贵族后裔"
+      },
+      {
+        "label": "实验"
+      },
+      {
+        "label": "美学"
+      },
+      {
+        "label": "逃避"
+      },
+      {
+        "label": "最著名的小说"
+      },
+      {
+        "label": "1884"
+      }
+    ]
+  }
+}

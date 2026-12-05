@@ -1,0 +1,96 @@
+{
+  "id": "zaitu",
+  "title": "途中",
+  "original_title": "En route",
+  "region": "法国",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "yusiman",
+  "author_name": "于斯曼",
+  "year_display": "1895年",
+  "year_sort": 1895,
+  "background": [
+    "\"A tale of 19th-century Satanists interwoven with a life of the medieval Satanist Gilles de Rais, the book introduced what was clearly an autobiographical protagonist, Durtal, who reappeared in Huysmans’s last three novels: En route (1895), an account of Huysmans-Durtal’s religious retreat in the Trappist monastery of Notre-Dame d’Igny and his return to Roman Catholicism; La Cathédrale (1898; The Cathedral), basically a study of Nôtre-Dame de Chartres with a thin story attached; and L’Oblat (1903; The Oblate), set in the Benedictine abbey of Ligugé, near Poitiers, in the neighbourhood in which Huysmans lived in 1899–1901 as an oblate (lay monk).\""
+  ],
+  "outline": [
+    "1895 年出版（B515）。",
+    "记述于斯曼-迪尔塔在伊尼圣母特拉普派修道院的宗教静修，以及他重返罗马天主教（B515）。",
+    "迪尔塔系列的第二部，承《下方》而来（B515）。"
+  ],
+  "characters": [
+    {
+      "name": "迪尔塔",
+      "identity": "主人公",
+      "note": "于斯曼-迪尔塔的自传性人物（B515）"
+    }
+  ],
+  "themes": [
+    "重返罗马天主教（B515）。",
+    "修道院的静修（B515）。"
+  ],
+  "influence": [
+    {
+      "text": "《Joris-Karl Huysmans — Encyclopaedia Britannica》（B515）：\"En route (1895), an account of Huysmans-Durtal’s religious retreat in the Trappist monastery of Notre-Dame d’Igny and his return to Roman Catholicism\"",
+      "source": "B515"
+    },
+    {
+      "text": "B515：迪尔塔“reappeared in Huysmans’s last three novels”，此书为其一。",
+      "source": "B515"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "天主教修道生活的制度与用语。"
+    ],
+    "editions": [
+      "通行中译《途中》（另有《在路上》《启程》等译名，待核）。",
+      "法文原版 En route（1895）。"
+    ],
+    "order": "迪尔塔系列的第二部（通说建议）。"
+  },
+  "pending": [
+    "中译本书名与情节细节待核（B515 未载）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B515"
+  ],
+  "year_source": "B515",
+  "author_source": "B515",
+  "related_works": [
+    "datangjiaotang_huysmans",
+    "niliu",
+    "shunliuerxia"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "途中",
+    "cards": [
+      {
+        "title": "1895",
+        "text": "出版"
+      },
+      {
+        "title": "迪尔塔",
+        "text": "主人公"
+      },
+      {
+        "title": "特拉普派修道院",
+        "text": "静修"
+      },
+      {
+        "title": "重返天主教",
+        "text": "主题"
+      },
+      {
+        "title": "最后三部之一",
+        "text": "B515"
+      }
+    ]
+  }
+}

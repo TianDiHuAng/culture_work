@@ -1,0 +1,102 @@
+{
+  "id": "wulaidezibaibei",
+  "title": "无赖的自白",
+  "original_title": "Ispoved khuligana",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "俄语",
+  "author_id": "yesening",
+  "author_name": "叶赛宁",
+  "year_display": "1921年",
+  "year_sort": 1921,
+  "background": [
+    "\"For some time he had been writing the consciously cynical, swaggering tavern poetry that appeared in Ispoved khuligana (1921; “Confessions of a Hooligan”) and Moskva kabatskaya (1924; “Moscow of the Taverns”).\"",
+    "\"His verse barely concealed the sense of self-depreciation that was overwhelming him.\""
+  ],
+  "outline": [
+    "1921 年出版（B516）。",
+    "收录他一时所写的自觉玩世不恭、虚张声势的“酒馆诗”（B516）。",
+    "同一时期他的诗行几乎掩盖不住正压倒他的自我贬抑感（B516）。",
+    "各首篇目据通说，待核（B516 未逐一列举）。"
+  ],
+  "characters": [
+    {
+      "name": "无赖",
+      "identity": "抒情主人公",
+      "note": "自觉玩世不恭、虚张声势的酒馆诗人（B516）"
+    }
+  ],
+  "themes": [
+    "玩世不恭与虚张声势的酒馆诗（B516）。",
+    "自我贬抑（B516）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sergey Aleksandrovich Yesenin — Encyclopaedia Britannica》（B516）：\"Ispoved khuligana (1921; “Confessions of a Hooligan”)\"",
+      "source": "B516"
+    },
+    {
+      "text": "B516：1919 年后他成了莫斯科文学咖啡馆的常客，“where he gave poetry recitals and drank excessively”。",
+      "source": "B516"
+    },
+    {
+      "text": "B516：他的另一面是“a rowdy and blasphemous exhibitionist”。",
+      "source": "B516"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "革命后莫斯科波希米亚圈的俚语与氛围。"
+    ],
+    "editions": [
+      "通行中译《无赖的自白》（另有《流氓的自白》等译名，待核）。",
+      "俄文原版 Ispoved khuligana（1921）。"
+    ],
+    "order": "读《亡灵祭》之后的对照之选（通说建议）。"
+  },
+  "pending": [
+    "中译本书名与篇目待核（B516 未逐一列举）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B516"
+  ],
+  "year_source": "B516",
+  "author_source": "B516",
+  "related_works": [
+    "jiuguanmosike",
+    "pujiaqiaofu",
+    "wanglingji"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "无赖的自白",
+    "cards": [
+      {
+        "title": "1921",
+        "text": "出版"
+      },
+      {
+        "title": "酒馆诗",
+        "text": "B516"
+      },
+      {
+        "title": "玩世不恭",
+        "text": "虚张声势"
+      },
+      {
+        "title": "自我贬抑",
+        "text": "诗行难掩"
+      },
+      {
+        "title": "意象派",
+        "text": "主要代表"
+      }
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "pujiaqiaofu",
+  "title": "普加乔夫",
+  "original_title": "Pugachyov",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "诗剧",
+  "genre_group": "戏剧",
+  "language": "俄语",
+  "author_id": "yesening",
+  "author_name": "叶赛宁",
+  "year_display": "1920—1921年写成",
+  "year_sort": 1921,
+  "background": [
+    "内容（B516）：\"In 1920–21 he composed his long poetic drama Pugachyov, glorifying the 18th-century rebel who led a mass peasant revolt during the reign of Catherine II.\""
+  ],
+  "outline": [
+    "1920—1921 年写成的长篇诗剧（B516）。",
+    "歌颂十八世纪的反抗者普加乔夫——他在叶卡捷琳娜二世在位期间领导了大规模的农民起义（B516）。",
+    "分场结构与人物据通说，待核（B516 未载）。"
+  ],
+  "characters": [
+    {
+      "name": "普加乔夫",
+      "identity": "主人公",
+      "note": "十八世纪领导大规模农民起义的反抗者（B516）"
+    },
+    {
+      "name": "叶卡捷琳娜二世",
+      "identity": "时代背景",
+      "note": "起义发生在其在位期间（B516）"
+    }
+  ],
+  "themes": [
+    "农民起义（B516）。",
+    "对十八世纪反抗者的歌颂（B516）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sergey Aleksandrovich Yesenin — Encyclopaedia Britannica》（B516）：\"In 1920–21 he composed his long poetic drama Pugachyov, glorifying the 18th-century rebel who led a mass peasant revolt during the reign of Catherine II.\"",
+      "source": "B516"
+    },
+    {
+      "text": "B516：1919 年他签署了意象派诗人团体的文学宣言，“He was soon the leading exponent of the school.”",
+      "source": "B516"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "十八世纪俄国农民战争的历史背景。"
+    ],
+    "editions": [
+      "通行中译《普加乔夫》。",
+      "俄文原版 Pugachyov。"
+    ],
+    "order": "对叶赛宁长诗感兴趣的读者的延伸之选（通说建议）。"
+  },
+  "pending": [
+    "出版年份、分场结构与人物待核（B516 未载）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B516"
+  ],
+  "year_source": "B516",
+  "author_source": "B516",
+  "related_works": [
+    "jiuguanmosike",
+    "wanglingji",
+    "wulaidezibaibei"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "普加乔夫",
+    "steps": [
+      {
+        "title": "1920—1921",
+        "text": "写成"
+      },
+      {
+        "title": "长篇诗剧",
+        "text": "B516"
+      },
+      {
+        "title": "十八世纪",
+        "text": "反抗者"
+      },
+      {
+        "title": "农民起义",
+        "text": "叶卡捷琳娜二世在位时"
+      }
+    ]
+  }
+}
