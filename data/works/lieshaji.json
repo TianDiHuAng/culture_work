@@ -1,0 +1,100 @@
+{
+  "id": "lieshaji",
+  "title": "猎鲨记",
+  "original_title": "The Hunting of the Snark",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪70年代",
+  "genre": "叙事诗（荒诞诗）",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "carroll",
+  "author_name": "刘易斯·卡罗尔",
+  "year_display": "1876年",
+  "year_sort": 1876,
+  "background": [
+    "出版（B466）：《猎鲨记》（The Hunting of the Snark，1876）。",
+    "评价（B466）：“最高水平的荒诞文学”。",
+    "形式（通说解读）：船员们捕猎“鲨蛇”的八次“遭遇”（fits）。"
+  ],
+  "outline": [
+    "船员：各色其色的船员（通说解读）。",
+    "航海：寻找鲨蛇（通说解读）。",
+    "警告：遇见“布吉姆”的后果（通说解读）。",
+    "消失：面包师的结局（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "贝克",
+      "identity": "船员",
+      "note": "会做糕点的面包师（通说待核）"
+    },
+    {
+      "name": "“虚无”",
+      "identity": "船长",
+      "note": "从未露面的船长（通说解读）"
+    }
+  ],
+  "themes": [
+    "荒诞的极致（B466）。",
+    "虚无的追寻（通说解读）。",
+    "规则的无意义（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Lewis Carroll — Encyclopaedia Britannica》（B466）：“nonsense literature of the highest order”（B466）。",
+      "source": "B466"
+    },
+    {
+      "text": "通说：诗中的“布吉姆”（Boojum）进入英语习语（待核）。",
+      "source": "B466"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "谐拟与生造词。"
+    ],
+    "editions": [
+      "中译《猎鲨记》（待核）。",
+      "英文原版 The Hunting of the Snark（1876）。"
+    ],
+    "order": "朗诵。"
+  },
+  "pending": [
+    "中译本书名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B466"
+  ],
+  "year_source": "B466",
+  "author_source": "B466",
+  "related_works": [
+    "ailisijingzhongqiyuji",
+    "ailisimanyouqijingji"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "猎鲨记",
+    "steps": [
+      {
+        "title": "船员",
+        "text": "面包师"
+      },
+      {
+        "title": "航海",
+        "text": "寻找鲨蛇"
+      },
+      {
+        "title": "警告",
+        "text": "布吉姆"
+      },
+      {
+        "title": "消失",
+        "text": "面包师"
+      }
+    ]
+  }
+}

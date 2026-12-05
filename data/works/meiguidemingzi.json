@@ -1,0 +1,115 @@
+{
+  "id": "meiguidemingzi",
+  "title": "玫瑰的名字",
+  "original_title": "Il nome della rosa",
+  "region": "意大利",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说（历史推理）",
+  "genre_group": "小说",
+  "language": "意大利语",
+  "author_id": "eco",
+  "author_name": "翁贝托·艾柯",
+  "year_display": "1980年",
+  "year_sort": 1980,
+  "background": [
+    "出版（B465）：《玫瑰的名字》（Il nome della rosa，1980）是艾柯“最知名的小说”。",
+    "性质（B465）：“一部以14世纪意大利修道院为背景的凶案小说”，也是“从神学、哲学、学术与历史的角度对‘真理’的追问”。",
+    "反响（B465）：“成为国际畅销书”，获1981年意大利斯特雷加奖；1986年由让-雅克·阿诺执导、肖恩·康纳利主演的电影版上映。"
+  ],
+  "outline": [
+    "修道院：接连的死亡（通说解读）。",
+    "威廉：方济各会修士的推理（通说解读）。",
+    "禁书：亚里士多德与笑（通说解读）。",
+    "图书馆：迷宫与焚毁（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "威廉·巴斯克维尔",
+      "identity": "主人公",
+      "note": "来自牛津的方济各会修士（通说解读）"
+    },
+    {
+      "name": "阿德索",
+      "identity": "叙述者",
+      "note": "威廉的见习修士（通说解读）"
+    },
+    {
+      "name": "豪尔赫",
+      "identity": "老修士",
+      "note": "图书馆的守护者（通说解读）"
+    }
+  ],
+  "themes": [
+    "真理的追问（B465）。",
+    "符号与阐释：侦探的符号学（通说解读）。",
+    "后现代：戏仿与自我指涉（B465）。"
+  ],
+  "influence": [
+    {
+      "text": "《Umberto Eco — Encyclopaedia Britannica》（B465）：“best known for his novel Il nome della rosa (1980)”，国际畅销书，获1981年斯特雷加奖。",
+      "source": "B465"
+    },
+    {
+      "text": "B465 载记：1986年阿诺执导、康纳利主演的电影版上映。",
+      "source": "B465"
+    },
+    {
+      "text": "B465 载记：艾柯的作品“以反讽、自我意识与虚实相混”贡献于后现代主义。",
+      "source": "B465"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "中世纪神学论争与符号学。"
+    ],
+    "editions": [
+      "通行中译《玫瑰的名字》。",
+      "意大利文原版 Il nome della rosa（1980）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B465"
+  ],
+  "year_source": "B465",
+  "author_source": "B465",
+  "related_works": [
+    "bulagegongmu",
+    "fukebai",
+    "zuorizhidao"
+  ],
+  "svg": {
+    "type": "ring",
+    "width": 680,
+    "height": 440,
+    "caption": "玫瑰的名字",
+    "center": {
+      "label": "玫瑰的名字"
+    },
+    "nodes": [
+      {
+        "label": "威廉"
+      },
+      {
+        "label": "阿德索"
+      },
+      {
+        "label": "修道院"
+      },
+      {
+        "label": "禁书"
+      },
+      {
+        "label": "图书馆"
+      },
+      {
+        "label": "迷宫"
+      }
+    ]
+  }
+}

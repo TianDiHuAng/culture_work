@@ -1,0 +1,96 @@
+{
+  "id": "zuorizhidao",
+  "title": "昨日之岛",
+  "original_title": "L'isola del giorno prima",
+  "region": "意大利",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "意大利语",
+  "author_id": "eco",
+  "author_name": "翁贝托·艾柯",
+  "year_display": "1995年",
+  "year_sort": 1995,
+  "background": [
+    "出版（B465）：《昨日之岛》（L’isola del giorno prima，1995）。",
+    "形式（B465）：小说“以虚构的书信片段……追踪一位17世纪意大利贵族的漂泊”。",
+    "主题（通说解读）：国际日期变更线上的“昨日”。"
+  ],
+  "outline": [
+    "海难：贵族罗贝托漂到船上（通说解读）。",
+    "孤岛：看得见却过不去（通说解读）。",
+    "回忆：巴黎与三十年战争（通说解读）。",
+    "边界：昨日与今日（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "罗贝托",
+      "identity": "主人公",
+      "note": "17世纪的意大利贵族（B465）"
+    }
+  ],
+  "themes": [
+    "时间与边界（通说解读）。",
+    "书信体的虚构（B465）。",
+    "巴洛克的世界（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Umberto Eco — Encyclopaedia Britannica》（B465）：（1995）“uses fictional epistolary fragments... to trace the peregrinations of a 17th-century Italian nobleman”。",
+      "source": "B465"
+    },
+    {
+      "text": "B465 载记：艾柯是“意大利文学批评家、小说家与符号学家”。",
+      "source": "B465"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "巴洛克的科学史典故。"
+    ],
+    "editions": [
+      "中译《昨日之岛》（待核）。",
+      "意大利文原版 L'isola del giorno prima。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "年份（1994/1995）与中译本待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B465"
+  ],
+  "year_source": "B465",
+  "author_source": "B465",
+  "related_works": [
+    "bulagegongmu",
+    "fukebai",
+    "meiguidemingzi"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "昨日之岛",
+    "steps": [
+      {
+        "title": "海难",
+        "text": "罗贝托"
+      },
+      {
+        "title": "孤岛",
+        "text": "过不去"
+      },
+      {
+        "title": "回忆",
+        "text": "巴黎"
+      },
+      {
+        "title": "边界",
+        "text": "昨日与今日"
+      }
+    ]
+  }
+}

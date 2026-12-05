@@ -1,0 +1,109 @@
+{
+  "id": "fukebai",
+  "title": "傅科摆",
+  "original_title": "Il pendolo di Foucault",
+  "region": "意大利",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "意大利语",
+  "author_id": "eco",
+  "author_name": "翁贝托·艾柯",
+  "year_display": "1988年",
+  "year_sort": 1988,
+  "background": [
+    "出版（B465）：《傅科摆》（Il pendolo di Foucault，1988）。",
+    "主旨（B465）：艾柯在另一部畅销小说中“继续探索幻想与现实之间的联系”。",
+    "题材（通说解读）：三个编辑以“计划”游戏虚构圣殿骑士团的阴谋，却被虚构反噬。"
+  ],
+  "outline": [
+    "编辑：三个自作聪明的书房阴谋家（通说解读）。",
+    "计划：把文本拼成“秘密”（通说解读）。",
+    "成真：信者把游戏当真（通说解读）。",
+    "傅科摆：巴黎先贤祠的钟摆（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "卡索邦",
+      "identity": "叙述者",
+      "note": "编辑之一（通说解读）"
+    },
+    {
+      "name": "贝尔勃",
+      "identity": "编辑",
+      "note": "“计划”的主谋（通说解读）"
+    },
+    {
+      "name": "狄奥塔拉维",
+      "identity": "编辑",
+      "note": "神秘学的行家（通说解读）"
+    }
+  ],
+  "themes": [
+    "幻想与现实（B465）。",
+    "过度阐释的讽刺（通说解读）。",
+    "阴谋论的机制（通说解读）。"
+  ],
+  "influence": [
+    {
+      "text": "《Umberto Eco — Encyclopaedia Britannica》（B465）：“another best-selling novel, Il pendolo di Foucault (1988)”。",
+      "source": "B465"
+    },
+    {
+      "text": "通说：小说被视为对“过度诠释”的讽刺，与艾柯《诠释的界限》相呼应（待核）。",
+      "source": "B465"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "神秘学与卡巴拉的典故。"
+    ],
+    "editions": [
+      "通行中译《傅科摆》。",
+      "意大利文原版 Il pendolo di Foucault（1988）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B465"
+  ],
+  "year_source": "B465",
+  "author_source": "B465",
+  "related_works": [
+    "bulagegongmu",
+    "meiguidemingzi",
+    "zuorizhidao"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "傅科摆",
+    "root": {
+      "label": "计划"
+    },
+    "children": [
+      {
+        "label": "卡索邦",
+        "sub": "叙述者"
+      },
+      {
+        "label": "贝尔勃",
+        "sub": "主谋"
+      },
+      {
+        "label": "成真",
+        "sub": "信者"
+      },
+      {
+        "label": "钟摆",
+        "sub": "先贤祠"
+      }
+    ]
+  }
+}

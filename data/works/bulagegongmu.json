@@ -1,0 +1,96 @@
+{
+  "id": "bulagegongmu",
+  "title": "布拉格公墓",
+  "original_title": "Il cimitero di Praga",
+  "region": "意大利",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "意大利语",
+  "author_id": "eco",
+  "author_name": "翁贝托·艾柯",
+  "year_display": "2010年",
+  "year_sort": 2010,
+  "background": [
+    "出版（B465）：《布拉格公墓》（Il cimitero di Praga，2010）。",
+    "题材（B465）：小说“以虚构方式重现《锡安长老会纪要》——一份伪造文献——的炮制过程”。",
+    "争议（通说解读）：出版后因其题材在意大利引起争论（待核）。"
+  ],
+  "outline": [
+    "伪造者：西蒙尼尼的一生（通说解读）。",
+    "溯源：从意大利统一到巴黎（通说解读）。",
+    "拼贴：各方阴谋的合流（通说解读）。",
+    "公墓：纪要的诞生（通说解读）。"
+  ],
+  "characters": [
+    {
+      "name": "西蒙尼尼",
+      "identity": "主人公",
+      "note": "伪造者（通说解读）"
+    }
+  ],
+  "themes": [
+    "伪造与真相（B465）。",
+    "反犹主义的谱系（通说解读）。",
+    "虚实的相混（B465）。"
+  ],
+  "influence": [
+    {
+      "text": "《Umberto Eco — Encyclopaedia Britannica》（B465）：（2010）“fictionalizes the creation of the Protocols of the Learned Elders of Zion, a fraudulent document”。",
+      "source": "B465"
+    },
+    {
+      "text": "通说：小说出版后在意大利引发争议（待核）。",
+      "source": "B465"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "19世纪欧洲阴谋史。"
+    ],
+    "editions": [
+      "中译《布拉格公墓》（待核）。",
+      "意大利文原版 Il cimitero di Praga（2010）。"
+    ],
+    "order": "顺读。"
+  },
+  "pending": [
+    "中译本版本信息待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B465"
+  ],
+  "year_source": "B465",
+  "author_source": "B465",
+  "related_works": [
+    "fukebai",
+    "meiguidemingzi",
+    "zuorizhidao"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "布拉格公墓",
+    "cards": [
+      {
+        "title": "伪造者",
+        "text": "西蒙尼尼"
+      },
+      {
+        "title": "溯源",
+        "text": "意大利到巴黎"
+      },
+      {
+        "title": "拼贴",
+        "text": "阴谋的合流"
+      },
+      {
+        "title": "纪要",
+        "text": "伪造的诞生"
+      }
+    ]
+  }
+}
