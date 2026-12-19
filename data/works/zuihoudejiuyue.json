@@ -1,0 +1,102 @@
+{
+  "id": "zuihoudejiuyue",
+  "title": "最后的九月",
+  "original_title": "The Last September",
+  "region": "爱尔兰",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "baowen",
+  "author_name": "伊丽莎白·鲍恩",
+  "year_display": "1929年",
+  "year_sort": 1929,
+  "background": [
+    "成书（B555）：\"The Last September (1929) is an autumnal picture of the Anglo-Irish gentry.\""
+  ],
+  "outline": [
+    "1929 年出版（B555）。",
+    "以鲍恩在科克郡基尔多雷里的祖宅为背景（B555）。",
+    "写爱尔兰独立之前发生的事件，是盎格鲁-爱尔兰乡绅的一幅秋日图景（B555）。",
+    "情节与人物 B555 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "伊丽莎白·鲍恩",
+      "identity": "作者",
+      "note": "出身盎格鲁-爱尔兰乡绅阶层，祖宅即小说的背景（B555）。"
+    },
+    {
+      "name": "主人公",
+      "identity": "待核",
+      "note": "B555 未载姓名与情节。"
+    }
+  ],
+  "themes": [
+    "盎格鲁-爱尔兰乡绅的秋日图景（B555）。",
+    "爱尔兰独立前夜的历史变局（B555）。"
+  ],
+  "influence": [
+    {
+      "text": "《Elizabeth Bowen — Encyclopaedia Britannica》（B555）：\"The Last September (1929) is an autumnal picture of the Anglo-Irish gentry.\"",
+      "source": "B555"
+    },
+    {
+      "text": "B555：这座祖宅的历史写在《鲍恩家宅》（1942）里。",
+      "source": "B555"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "须了解爱尔兰独立前后的历史背景。"
+    ],
+    "editions": [
+      "通行中译《最后的九月》（版本待核）。",
+      "英文原版 The Last September（1929）（B555）。"
+    ],
+    "order": "可与《鲍恩家宅》《七个冬天》对读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节与人物待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B555"
+  ],
+  "year_source": "B555",
+  "author_source": "B555",
+  "related_works": [
+    "balidefangwu",
+    "baowenjiazhai",
+    "baowenluguan"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "最后的九月",
+    "root": {
+      "label": "《最后的九月》"
+    },
+    "children": [
+      {
+        "label": "场景",
+        "sub": "科克郡的祖宅"
+      },
+      {
+        "label": "时段",
+        "sub": "爱尔兰独立之前"
+      },
+      {
+        "label": "笔调",
+        "sub": "乡绅的秋日图景"
+      },
+      {
+        "label": "族群",
+        "sub": "盎格鲁-爱尔兰乡绅"
+      }
+    ]
+  }
+}

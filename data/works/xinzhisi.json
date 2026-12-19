@@ -1,0 +1,103 @@
+{
+  "id": "xinzhisi",
+  "title": "心之死",
+  "original_title": "The Death of the Heart",
+  "region": "爱尔兰",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "baowen",
+  "author_name": "伊丽莎白·鲍恩",
+  "year_display": "1938年",
+  "year_sort": 1938,
+  "background": [
+    "成书（B555）：\"The Death of the Heart (1938), the title of one of her most highly praised novels, might have served for most of them.\"",
+    "鲍恩以精雕细琢的散文风格，写上中层阶级之间不安而不圆满的关系（B555）。"
+  ],
+  "outline": [
+    "1938 年出版，是鲍恩最受推崇的小说之一（B555）。",
+    "B555 说，这个书名几乎可以用在她的大部分作品上（B555）。",
+    "情节与人物 B555 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "伊丽莎白·鲍恩",
+      "identity": "作者",
+      "note": "以精雕细琢的散文风格写上中层阶级的不安关系（B555）。"
+    },
+    {
+      "name": "主人公",
+      "identity": "待核",
+      "note": "B555 未载姓名与情节。"
+    }
+  ],
+  "themes": [
+    "上中层阶级之间不安而不圆满的关系（B555）。",
+    "书名所示的主题，贯穿鲍恩的大部分作品（B555）。"
+  ],
+  "influence": [
+    {
+      "text": "《Elizabeth Bowen — Encyclopaedia Britannica》（B555）：\"The Death of the Heart (1938), the title of one of her most highly praised novels, might have served for most of them.\"",
+      "source": "B555"
+    },
+    {
+      "text": "B555：鲍恩“employed a finely wrought prose style in fictions frequently detailing uneasy and unfulfilling relationships among the upper-middle class”。",
+      "source": "B555"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "精雕细琢的散文风格与含蓄的心理描写（B555）。"
+    ],
+    "editions": [
+      "通行中译《心之死》（版本待核）。",
+      "英文原版 The Death of the Heart（1938）（B555）。"
+    ],
+    "order": "鲍恩最受推崇的小说之一，可作入门。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节与人物待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B555"
+  ],
+  "year_source": "B555",
+  "author_source": "B555",
+  "related_works": [
+    "balidefangwu",
+    "baowenjiazhai",
+    "baowenluguan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "心之死",
+    "cards": [
+      {
+        "title": "1938",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "地位",
+        "text": "最受推崇的小说之一"
+      },
+      {
+        "title": "书名",
+        "text": "几乎可用于她的大部分作品"
+      },
+      {
+        "title": "题材",
+        "text": "上中层的不安关系"
+      }
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "tuhuayuduihua",
+  "title": "图画与对话",
+  "original_title": "Pictures and Conversations",
+  "region": "爱尔兰",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "baowen",
+  "author_name": "伊丽莎白·鲍恩",
+  "year_display": "1975年（身后出版）",
+  "year_sort": 1975,
+  "background": [
+    "成书（B555）：\"Bowen’s last book, Pictures and Conversations (1975), is an introspective, partly autobiographical collection of essays and articles.\"",
+    "鲍恩已于 1973 年去世，此书在她身后出版（B555）。"
+  ],
+  "outline": [
+    "1975 年出版，是鲍恩的最后一本书（B555）。",
+    "一部内省、半自传的随笔与文章集（B555）。",
+    "各篇内容 B555 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "伊丽莎白·鲍恩",
+      "identity": "作者",
+      "note": "身后出版的最后一本书（B555）。"
+    }
+  ],
+  "themes": [
+    "内省与半自传（B555）。",
+    "随笔与文章（B555）。"
+  ],
+  "influence": [
+    {
+      "text": "《Elizabeth Bowen — Encyclopaedia Britannica》（B555）：\"Bowen’s last book, Pictures and Conversations (1975), is an introspective, partly autobiographical collection of essays and articles.\"",
+      "source": "B555"
+    },
+    {
+      "text": "B555：记录她与一位加拿大外交官长久恋情的 Love’s Civil War（书信与日记集）2009 年出版。",
+      "source": "B555"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "随笔与文章各篇内容待核。"
+    ],
+    "editions": [
+      "通行中译名《图画与对话》为暂译，版本待核。",
+      "英文原版 Pictures and Conversations（1975）（B555）。"
+    ],
+    "order": "鲍恩的最后一本书，可在读完主要作品后参看。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "各篇内容待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B555"
+  ],
+  "year_source": "B555",
+  "author_source": "B555",
+  "related_works": [
+    "balidefangwu",
+    "baowenjiazhai",
+    "baowenluguan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "图画与对话",
+    "cards": [
+      {
+        "title": "1975",
+        "text": "身后出版"
+      },
+      {
+        "title": "体裁",
+        "text": "随笔与文章集"
+      },
+      {
+        "title": "性质",
+        "text": "内省、半自传"
+      },
+      {
+        "title": "地位",
+        "text": "最后一本书"
+      }
+    ]
+  }
+}

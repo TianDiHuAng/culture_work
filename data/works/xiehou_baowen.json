@@ -1,0 +1,93 @@
+{
+  "id": "xiehou_baowen",
+  "title": "邂逅",
+  "original_title": "Encounters",
+  "region": "爱尔兰",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "英语",
+  "author_id": "baowen",
+  "author_name": "伊丽莎白·鲍恩",
+  "year_display": "1923年",
+  "year_sort": 1923,
+  "background": [
+    "成书（B555）：\"Her first collection, Encounters, appeared in 1923.\"",
+    "鲍恩 20 岁开始写短篇小说，靠一小笔钱得以在伦敦独立生活并到意大利过冬（B555）。"
+  ],
+  "outline": [
+    "1923 年出版，是鲍恩的第一部短篇集（B555）。",
+    "各篇内容 B555 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "伊丽莎白·鲍恩",
+      "identity": "作者",
+      "note": "20 岁开始写短篇小说（B555）。"
+    }
+  ],
+  "themes": [
+    "B555 未载主题，待核。",
+    "鲍恩文学生涯的起点（B555）。"
+  ],
+  "influence": [
+    {
+      "text": "《Elizabeth Bowen — Encyclopaedia Britannica》（B555）：\"Her first collection, Encounters, appeared in 1923.\"",
+      "source": "B555"
+    },
+    {
+      "text": "B555：四年后出版的《旅馆》（1927）含有典型的鲍恩式女主人公。",
+      "source": "B555"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B555 仅载一句）。"
+    ],
+    "editions": [
+      "通行中译名《邂逅》为暂译，版本待核。",
+      "英文原版 Encounters（1923）（B555）。"
+    ],
+    "order": "鲍恩的起点，可在读主要小说后参看。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "各篇内容待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B555"
+  ],
+  "year_source": "B555",
+  "author_source": "B555",
+  "related_works": [
+    "balidefangwu",
+    "baowenjiazhai",
+    "baowenluguan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "邂逅",
+    "cards": [
+      {
+        "title": "1923",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "短篇小说集"
+      },
+      {
+        "title": "地位",
+        "text": "第一部短篇集"
+      },
+      {
+        "title": "起点",
+        "text": "20 岁开始写短篇"
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": "balidefangwu",
+  "title": "巴黎的房屋",
+  "original_title": "The House in Paris",
+  "region": "爱尔兰",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "baowen",
+  "author_name": "伊丽莎白·鲍恩",
+  "year_display": "1935年",
+  "year_sort": 1935,
+  "background": [
+    "成书（B555）：\"The House in Paris (1935), another of Bowen’s highly praised novels, is a story of love and betrayal told partly through the eyes of two children.\""
+  ],
+  "outline": [
+    "1935 年出版，是鲍恩另一部备受推崇的小说（B555）。",
+    "一个爱与背叛的故事，部分通过两个孩子的眼睛来讲述（B555）。",
+    "人物姓名与情节细节 B555 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "两个孩子",
+      "identity": "叙述视角",
+      "note": "故事部分通过他们的眼睛讲述；B555 未载姓名。"
+    },
+    {
+      "name": "伊丽莎白·鲍恩",
+      "identity": "作者",
+      "note": "另一部备受推崇的小说（B555）。"
+    }
+  ],
+  "themes": [
+    "爱与背叛（B555）。",
+    "孩子的眼睛与成人的世界（B555）。"
+  ],
+  "influence": [
+    {
+      "text": "《Elizabeth Bowen — Encyclopaedia Britannica》（B555）：\"The House in Paris (1935), another of Bowen’s highly praised novels, is a story of love and betrayal told partly through the eyes of two children.\"",
+      "source": "B555"
+    },
+    {
+      "text": "B555：它与《心之死》（1938）同属鲍恩备受推崇的小说。",
+      "source": "B555"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "孩子的视角与成人的故事交织（B555）。"
+    ],
+    "editions": [
+      "通行中译《巴黎的房屋》（版本待核）。",
+      "英文原版 The House in Paris（1935）（B555）。"
+    ],
+    "order": "鲍恩备受推崇的小说之一，可与《心之死》并读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "人物姓名与情节细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B555"
+  ],
+  "year_source": "B555",
+  "author_source": "B555",
+  "related_works": [
+    "baowenjiazhai",
+    "baowenluguan",
+    "moguiqingren"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《巴黎的房屋》",
+    "steps": [
+      {
+        "title": "爱与背叛",
+        "text": "故事的核心"
+      },
+      {
+        "title": "两个孩子的眼睛",
+        "text": "部分的叙述视角"
+      },
+      {
+        "title": "巴黎",
+        "text": "故事的场所"
+      },
+      {
+        "title": "评价",
+        "text": "备受推崇的小说"
+      }
+    ]
+  }
+}

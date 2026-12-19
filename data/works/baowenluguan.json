@@ -1,0 +1,102 @@
+{
+  "id": "baowenluguan",
+  "title": "旅馆",
+  "original_title": "The Hotel",
+  "region": "爱尔兰",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "baowen",
+  "author_name": "伊丽莎白·鲍恩",
+  "year_display": "1927年",
+  "year_sort": 1927,
+  "background": [
+    "成书（B555）：\"It was followed in 1927 by The Hotel, which contains a typical Bowen heroine—a young woman attempting to cope with a life for which she is unprepared.\""
+  ],
+  "outline": [
+    "1927 年出版，紧随短篇集《邂逅》（1923）之后（B555）。",
+    "小说含有一个典型的鲍恩式女主人公：一个竭力应付自己毫无准备的生活的年轻女子（B555）。",
+    "情节细节 B555 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "女主人公",
+      "identity": "主人公",
+      "note": "竭力应付自己毫无准备的生活；B555 未载姓名。"
+    },
+    {
+      "name": "伊丽莎白·鲍恩",
+      "identity": "作者",
+      "note": "书中含有典型的鲍恩式女主人公（B555）。"
+    }
+  ],
+  "themes": [
+    "年轻女子面对毫无准备的生活（B555）。",
+    "上中层阶级的不安关系（B555）。"
+  ],
+  "influence": [
+    {
+      "text": "《Elizabeth Bowen — Encyclopaedia Britannica》（B555）：\"It was followed in 1927 by The Hotel, which contains a typical Bowen heroine—a young woman attempting to cope with a life for which she is unprepared.\"",
+      "source": "B555"
+    },
+    {
+      "text": "B555：鲍恩“employed a finely wrought prose style in fictions frequently detailing uneasy and unfulfilling relationships among the upper-middle class”。",
+      "source": "B555"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "精雕细琢的散文风格与含蓄的心理描写（B555）。"
+    ],
+    "editions": [
+      "通行中译《旅馆》（版本待核）。",
+      "英文原版 The Hotel（1927）（B555）。"
+    ],
+    "order": "鲍恩早期小说，可与《邂逅》《最后的九月》连读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B555"
+  ],
+  "year_source": "B555",
+  "author_source": "B555",
+  "related_works": [
+    "balidefangwu",
+    "baowenjiazhai",
+    "moguiqingren"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "旅馆",
+    "cards": [
+      {
+        "title": "1927",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "女主人公",
+        "text": "典型的鲍恩式人物"
+      },
+      {
+        "title": "处境",
+        "text": "生活来得毫无准备"
+      },
+      {
+        "title": "前作",
+        "text": "《邂逅》1923"
+      }
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "moguiqingren",
+  "title": "魔鬼情人",
+  "original_title": "The Demon Lover（美国版题 Ivy Gripped the Steps）",
+  "region": "爱尔兰",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "英语",
+  "author_id": "baowen",
+  "author_name": "伊丽莎白·鲍恩",
+  "year_display": "1945年",
+  "year_sort": 1945,
+  "background": [
+    "成书（B555）：\"The war also forms the basis for one of her collections of short stories, The Demon Lover (1945; U.S. title Ivy Gripped the Steps).\""
+  ],
+  "outline": [
+    "1945 年出版，是一部短篇小说集，美国版题为 Ivy Gripped the Steps（B555）。",
+    "第二次世界大战是这部集子的基础（B555）。",
+    "各篇内容 B555 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "伊丽莎白·鲍恩",
+      "identity": "作者",
+      "note": "第二次世界大战期间在伦敦的新闻部工作并任空袭民防队员（B555）。"
+    }
+  ],
+  "themes": [
+    "战争的经历（B555）。",
+    "B555 未载各篇主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Elizabeth Bowen — Encyclopaedia Britannica》（B555）：\"The war also forms the basis for one of her collections of short stories, The Demon Lover (1945; U.S. title Ivy Gripped the Steps).\"",
+      "source": "B555"
+    },
+    {
+      "text": "B555：以战时伦敦为背景的《炎日》（1949）是她最重要的作品之一。",
+      "source": "B555"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "战争背景下的短篇，各篇内容待核。"
+    ],
+    "editions": [
+      "通行中译《魔鬼情人》（版本待核）。",
+      "英文原版 The Demon Lover（1945；美国版题 Ivy Gripped the Steps）（B555）。"
+    ],
+    "order": "可与《炎日》对读，同以战争为基础。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "各篇内容待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B555"
+  ],
+  "year_source": "B555",
+  "author_source": "B555",
+  "related_works": [
+    "balidefangwu",
+    "baowenjiazhai",
+    "baowenluguan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "魔鬼情人",
+    "cards": [
+      {
+        "title": "1945",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "短篇小说集"
+      },
+      {
+        "title": "基础",
+        "text": "第二次世界大战"
+      },
+      {
+        "title": "美国版",
+        "text": "Ivy Gripped the Steps"
+      },
+      {
+        "title": "背景",
+        "text": "战时伦敦的经历"
+      }
+    ]
+  }
+}

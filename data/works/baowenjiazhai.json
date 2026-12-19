@@ -1,0 +1,97 @@
+{
+  "id": "baowenjiazhai",
+  "title": "鲍恩家宅",
+  "original_title": "Bowen’s Court",
+  "region": "爱尔兰",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "纪实作品",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "baowen",
+  "author_name": "伊丽莎白·鲍恩",
+  "year_display": "1942年",
+  "year_sort": 1942,
+  "background": [
+    "成书（B555）：\"The history of the house is recounted in Bowen’s Court (1942), and it is the scene of her novel The Last September (1929), which takes place during the events that preceded Irish independence.\""
+  ],
+  "outline": [
+    "1942 年出版，记述家族宅邸的历史（B555）。",
+    "这座宅邸在科克郡基尔多雷里，是鲍恩后来继承的祖宅，也是她的小说《最后的九月》（1929）的背景（B555）。",
+    "内容细节 B555 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "伊丽莎白·鲍恩",
+      "identity": "作者",
+      "note": "后来继承了这座祖宅（B555）。"
+    }
+  ],
+  "themes": [
+    "家族与宅邸的历史（B555）。",
+    "盎格鲁-爱尔兰乡绅的家园（B555）。"
+  ],
+  "influence": [
+    {
+      "text": "《Elizabeth Bowen — Encyclopaedia Britannica》（B555）：\"The history of the house is recounted in Bowen’s Court (1942)\"",
+      "source": "B555"
+    },
+    {
+      "text": "B555：以这座宅邸为背景的《最后的九月》（1929）写爱尔兰独立之前的事件。",
+      "source": "B555"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "家族史与地方史的背景须略知爱尔兰近现代史。"
+    ],
+    "editions": [
+      "通行中译名《鲍恩家宅》为暂译，版本待核。",
+      "英文原版 Bowen’s Court（1942）（B555）。"
+    ],
+    "order": "可与《七个冬天》《最后的九月》对读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "内容待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B555"
+  ],
+  "year_source": "B555",
+  "author_source": "B555",
+  "related_works": [
+    "balidefangwu",
+    "baowenluguan",
+    "moguiqingren"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "鲍恩家宅",
+    "cards": [
+      {
+        "title": "1942",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "家族宅邸史"
+      },
+      {
+        "title": "地点",
+        "text": "科克郡基尔多雷里"
+      },
+      {
+        "title": "场所",
+        "text": "《最后的九月》的背景"
+      },
+      {
+        "title": "同年",
+        "text": "《七个冬天》"
+      }
+    ]
+  }
+}
