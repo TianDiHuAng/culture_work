@@ -1,0 +1,94 @@
+{
+  "id": "buyinuosiailisishijian",
+  "title": "布宜诺斯艾利斯事件",
+  "original_title": "The Buenos Aires Affair",
+  "region": "阿根廷",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "侦探小说",
+  "genre_group": "小说",
+  "language": "西班牙语",
+  "author_id": "puyige",
+  "author_name": "普伊格",
+  "year_display": "1973年",
+  "year_sort": 1973,
+  "background": [
+    "成书（B528）：\"The Buenos Aires Affair (1973) is a detective novel describing the psychopathic behaviour of characters who are sexually repressed.\""
+  ],
+  "outline": [
+    "1973 年出版；书名即用英文（B528）。",
+    "一部侦探小说，描写性压抑人物的精神变态行为（B528）。",
+    "情节与人物 B528 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "性压抑的人物；B528 未载姓名"
+    }
+  ],
+  "themes": [
+    "性压抑与精神变态（B528）。",
+    "侦探小说的类型框架（B528）。"
+  ],
+  "influence": [
+    {
+      "text": "《Manuel Puig — Encyclopaedia Britannica》（B528）：\"The Buenos Aires Affair (1973) is a detective novel describing the psychopathic behaviour of characters who are sexually repressed.\"",
+      "source": "B528"
+    },
+    {
+      "text": "B528：普伊格继《丽塔·海华丝的背叛》《红唇》之后的第三部小说（按词条所列顺序）。",
+      "source": "B528"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "性压抑与精神变态的人物心理。",
+      "B528 未载更多情节信息，其他难点待核。"
+    ],
+    "editions": [
+      "暂译《布宜诺斯艾利斯事件》（通行中译名与版本待核）。",
+      "原版书名即英文 The Buenos Aires Affair（1973）（B528）。"
+    ],
+    "order": "第三部长篇，可在前两部之后读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节与人物待核（B528 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B528"
+  ],
+  "year_source": "B528",
+  "author_source": "B528",
+  "related_works": [
+    "hongchun",
+    "litahaihuasidibeipan",
+    "tianshideyinmao"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "布宜诺斯艾利斯事件",
+    "cards": [
+      {
+        "title": "1973",
+        "text": "出版"
+      },
+      {
+        "title": "侦探小说",
+        "text": "B528"
+      },
+      {
+        "title": "人物",
+        "text": "性压抑"
+      },
+      {
+        "title": "情节",
+        "text": "B528 未载，待核"
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "hongchun",
+  "title": "红唇",
+  "original_title": "Boquitas pintadas",
+  "region": "阿根廷",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "西班牙语",
+  "author_id": "puyige",
+  "author_name": "普伊格",
+  "year_display": "1969年",
+  "year_sort": 1969,
+  "background": [
+    "成书（B528）：\"The style of his second novel, Boquitas pintadas (1969; “Painted Little Mouths”; Eng. trans. Heartbreak Tango), parodied the serialized novels that are popular in Argentina.\""
+  ],
+  "outline": [
+    "第二部小说，1969 年出版；直译题为“涂了口红的小嘴”，英译本题为 Heartbreak Tango（B528）。",
+    "风格上戏仿了在阿根廷流行的连载小说（B528）。",
+    "快览栏把它列为代表作之一（B528）。",
+    "情节与人物 B528 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B528 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "戏仿：对流行连载小说的模仿与讽刺（B528）。",
+    "通俗小说的套路（据体裁与评语推断，待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《Manuel Puig — Encyclopaedia Britannica》（B528）：\"The style of his second novel, Boquitas pintadas (1969; “Painted Little Mouths”; Eng. trans. Heartbreak Tango), parodied the serialized novels that are popular in Argentina.\"",
+      "source": "B528"
+    },
+    {
+      "text": "B528 快览栏：Notable Works 列“Betrayed by Rita Hayworth”“Heartbreak Tango”“Kiss of the Spider Woman”。",
+      "source": "B528"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "戏仿的层次：须辨认对连载小说套路的借用与讽刺。",
+      "B528 未载更多情节信息，其他难点待核。"
+    ],
+    "editions": [
+      "通行中译《红唇》（译名与版本待核）。",
+      "西班牙文原版 Boquitas pintadas（1969）；英译 Heartbreak Tango（B528）。"
+    ],
+    "order": "第二部长篇，承接《丽塔·海华丝的背叛》。"
+  },
+  "pending": [
+    "通行中译名待核：Boquitas pintadas 直译为“涂了口红的小嘴”。",
+    "情节与人物待核（B528 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B528"
+  ],
+  "year_source": "B528",
+  "author_source": "B528",
+  "related_works": [
+    "buyinuosiailisishijian",
+    "litahaihuasidibeipan",
+    "tianshideyinmao"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "红唇",
+    "cards": [
+      {
+        "title": "1969",
+        "text": "出版"
+      },
+      {
+        "title": "第二部小说",
+        "text": "B528"
+      },
+      {
+        "title": "戏仿",
+        "text": "流行连载小说"
+      },
+      {
+        "title": "英译本",
+        "text": "B528"
+      },
+      {
+        "title": "情节",
+        "text": "B528 未载，待核"
+      }
+    ]
+  }
+}

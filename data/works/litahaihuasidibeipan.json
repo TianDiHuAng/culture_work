@@ -1,0 +1,114 @@
+{
+  "id": "litahaihuasidibeipan",
+  "title": "丽塔·海华丝的背叛",
+  "original_title": "La traición de Rita Hayworth",
+  "region": "阿根廷",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "西班牙语",
+  "author_id": "puyige",
+  "author_name": "普伊格",
+  "year_display": "1968年",
+  "year_sort": 1968,
+  "background": [
+    "成书（B528）：\"Puig’s first novel, La traición de Rita Hayworth (1968; Betrayed by Rita Hayworth), is a semiautobiographical account of a boy who escapes the boredom of living on the pampas by fantasizing about the lives of the stars he has seen in motion pictures.\"",
+    "自述（B528）：\"The book was later described by Puig as a vehicle for dealing with the oppression of women and the development of a latent-homosexual child.\"",
+    "手法（B528）：\"Puig used shifting points of view, flashbacks, and interior monologue to portray the frustration and alienation of his characters, whose only escape is offered by the vacuous world of films and pop art.\""
+  ],
+  "outline": [
+    "普伊格的第一部小说，1968 年出版；英译本题为 Betrayed by Rita Hayworth（B528）。",
+    "一部半自传性的作品：写一个男孩靠幻想电影里见过的明星们的生活，来逃避潘帕斯草原上生活的无聊（B528）。",
+    "普伊格后来把这本书说成是用来处理妇女所受的压迫以及一个潜藏同性恋倾向的孩子的成长的载体（B528）。",
+    "小说用变换的视角、倒叙与内心独白来刻画人物的挫败与疏离，他们唯一的逃避之所是电影与流行艺术那空洞的世界（B528）。",
+    "人物姓名与情节细节 B528 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "男孩",
+      "identity": "主人公",
+      "note": "靠幻想电影明星的生活逃避草原生活的无聊；B528 未载姓名"
+    }
+  ],
+  "themes": [
+    "逃避：借电影明星的生活幻想摆脱无聊（B528）。",
+    "妇女所受的压迫与潜藏同性恋倾向的孩子的成长（B528，普伊格自述）。",
+    "挫败与疏离：唯一的出口是电影与流行艺术空洞的世界（B528）。"
+  ],
+  "influence": [
+    {
+      "text": "《Manuel Puig — Encyclopaedia Britannica》（B528）：\"Puig’s first novel, La traición de Rita Hayworth (1968; Betrayed by Rita Hayworth), is a semiautobiographical account of a boy who escapes the boredom of living on the pampas by fantasizing about the lives of the stars he has seen in motion pictures.\"",
+      "source": "B528"
+    },
+    {
+      "text": "B528：\"The book was later described by Puig as a vehicle for dealing with the oppression of women and the development of a latent-homosexual child.\"",
+      "source": "B528"
+    },
+    {
+      "text": "B528：\"Puig used shifting points of view, flashbacks, and interior monologue to portray the frustration and alienation of his characters, whose only escape is offered by the vacuous world of films and pop art.\"",
+      "source": "B528"
+    },
+    {
+      "text": "B528 快览栏：Notable Works 列“Betrayed by Rita Hayworth”“Heartbreak Tango”“Kiss of the Spider Woman”。",
+      "source": "B528"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "多视角、倒叙与内心独白交织的叙事。",
+      "通俗文化（电影、流行艺术）的指涉。"
+    ],
+    "editions": [
+      "通行中译《丽塔·海华丝的背叛》（译名与版本待核）。",
+      "西班牙文原版 La traición de Rita Hayworth（1968）；英译 Betrayed by Rita Hayworth（B528）。"
+    ],
+    "order": "普伊格的第一部长篇，可在《蜘蛛女之吻》之前或之后读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "人物姓名与情节细节待核（B528 仅载概述）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B528"
+  ],
+  "year_source": "B528",
+  "author_source": "B528",
+  "related_works": [
+    "buyinuosiailisishijian",
+    "hongchun",
+    "tianshideyinmao"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "丽塔·海华丝的背叛",
+    "root": {
+      "label": "第一部小说"
+    },
+    "children": [
+      {
+        "label": "1968",
+        "sub": "出版"
+      },
+      {
+        "label": "半自传",
+        "sub": "潘帕斯男孩"
+      },
+      {
+        "label": "幻想",
+        "sub": "电影明星"
+      },
+      {
+        "label": "手法",
+        "sub": "视角与倒叙"
+      },
+      {
+        "label": "主题",
+        "sub": "压抑与疏离"
+      }
+    ]
+  }
+}

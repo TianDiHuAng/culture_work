@@ -1,0 +1,93 @@
+{
+  "id": "yongyuanzuzhouduzhe",
+  "title": "永远诅咒读这些篇章的人",
+  "original_title": "Maldición eterna a quien lea estas páginas",
+  "region": "阿根廷",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "西班牙语",
+  "author_id": "puyige",
+  "author_name": "普伊格",
+  "year_display": "1980年",
+  "year_sort": 1980,
+  "background": [
+    "成书（B528）：\"Puig’s later books include Pubis angelical (1979; Eng. trans. Pubis angelical) and Maldición eterna a quien lea estas páginas (1980; Eternal Curse on the Reader of These Pages).\""
+  ],
+  "outline": [
+    "1980 年出版；英译本题为 Eternal Curse on the Reader of These Pages（B528）。",
+    "属于普伊格的后期作品（B528）。",
+    "情节、人物与体裁细节 B528 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B528 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "后期作品（B528；具体主题待核）。",
+    "作者与读者的对峙（据书名推断，待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《Manuel Puig — Encyclopaedia Britannica》（B528）：\"Maldición eterna a quien lea estas páginas (1980; Eternal Curse on the Reader of These Pages)\"",
+      "source": "B528"
+    },
+    {
+      "text": "B528：与《天使的阴毛》并列为普伊格的后期作品（later books）。",
+      "source": "B528"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B528 未载内容信息，阅读难点待核。"
+    ],
+    "editions": [
+      "暂译《永远诅咒读这些篇章的人》（通行中译名与版本待核）。",
+      "西班牙文原版 Maldición eterna a quien lea estas páginas（1980）；英译 Eternal Curse on the Reader of These Pages（B528）。"
+    ],
+    "order": "普伊格的后期作品，可在前四部长篇之后读。"
+  },
+  "pending": [
+    "通行中译名与版本待核；体裁 B528 仅称“书”（books）。",
+    "情节与人物待核（B528 仅载书名与年份）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B528"
+  ],
+  "year_source": "B528",
+  "author_source": "B528",
+  "related_works": [
+    "buyinuosiailisishijian",
+    "hongchun",
+    "litahaihuasidibeipan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "永远诅咒读这些篇章的人",
+    "cards": [
+      {
+        "title": "1980",
+        "text": "出版"
+      },
+      {
+        "title": "后期作品",
+        "text": "B528"
+      },
+      {
+        "title": "英译本",
+        "text": "B528"
+      },
+      {
+        "title": "情节",
+        "text": "B528 未载，待核"
+      }
+    ]
+  }
+}

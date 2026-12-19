@@ -1,0 +1,119 @@
+{
+  "id": "zhizhunvzhiwen",
+  "title": "蜘蛛女之吻",
+  "original_title": "El beso de la mujer araña",
+  "region": "阿根廷",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "西班牙语",
+  "author_id": "puyige",
+  "author_name": "普伊格",
+  "year_display": "1976年",
+  "year_sort": 1976,
+  "background": [
+    "地位（B528）：\"Manuel Puig (born December 28, 1932, General Villegas, Argentina—died July 22, 1990, Cuernavaca, Mexico) was an Argentine novelist and motion-picture scriptwriter who achieved international acclaim with his novel El beso de la mujer araña (1976; Kiss of the Spider Woman, filmed 1985).\"",
+    "形式与内容（B528）：\"Kiss of the Spider Woman is a novel told in dialogues between a middle-aged homosexual and a younger revolutionary who are detained in the same jail cell.\"",
+    "成功（B528）：\"The book’s denunciation of sexual and political repression, treated poetically and with an uncommon degree of tenderness, contributed to its success.\""
+  ],
+  "outline": [
+    "1976 年出版；英译本题为 Kiss of the Spider Woman；1985 年据以拍摄的电影上映（B528）。",
+    "普伊格借这部小说赢得国际声誉（B528）。",
+    "全书由对话构成：一个中年同性恋者与一个较年轻的革命者被关在同一间牢房里（B528）。",
+    "书中对性压抑与政治压抑的谴责处理得富有诗意，并带着一种不寻常的温柔，这是它成功的原因之一（B528）。",
+    "人物姓名与情节细节 B528 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "中年同性恋者",
+      "identity": "主人公之一",
+      "note": "与年轻的革命者同囚一室，全书由二人的对话构成（B528 未载姓名）"
+    },
+    {
+      "name": "年轻的革命者",
+      "identity": "主人公之一",
+      "note": "被关在同一间牢房（B528 未载姓名）"
+    }
+  ],
+  "themes": [
+    "性压抑与政治压抑的谴责（B528）。",
+    "温柔与诗意：对边缘人物不寻常的温情（B528）。",
+    "对话体：全由对话构成的小说（B528）。"
+  ],
+  "influence": [
+    {
+      "text": "《Manuel Puig — Encyclopaedia Britannica》（B528）：\"Manuel Puig (born December 28, 1932, General Villegas, Argentina—died July 22, 1990, Cuernavaca, Mexico) was an Argentine novelist and motion-picture scriptwriter who achieved international acclaim with his novel El beso de la mujer araña (1976; Kiss of the Spider Woman, filmed 1985).\"",
+      "source": "B528"
+    },
+    {
+      "text": "B528：\"The book’s denunciation of sexual and political repression, treated poetically and with an uncommon degree of tenderness, contributed to its success.\"",
+      "source": "B528"
+    },
+    {
+      "text": "B528：\"The major novels were translated into more than a dozen languages, and several of his film scripts won awards.\"（就作者主要小说的传播而言）",
+      "source": "B528"
+    },
+    {
+      "text": "B528 快览栏：Notable Works 列“Betrayed by Rita Hayworth”“Heartbreak Tango”“Kiss of the Spider Woman”。",
+      "source": "B528"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "通篇对话、场景限于牢房的结构。",
+      "性与政治的压抑题材。"
+    ],
+    "editions": [
+      "通行中译《蜘蛛女之吻》（译名与版本待核）。",
+      "西班牙文原版 El beso de la mujer araña（1976）；英译 Kiss of the Spider Woman（B528）。"
+    ],
+    "order": "普伊格的首选。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "人物姓名与情节细节待核（B528 仅载概述）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B528"
+  ],
+  "year_source": "B528",
+  "author_source": "B528",
+  "related_works": [
+    "buyinuosiailisishijian",
+    "hongchun",
+    "litahaihuasidibeipan"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "蜘蛛女之吻",
+    "root": {
+      "label": "对话体"
+    },
+    "children": [
+      {
+        "label": "1976",
+        "sub": "出版"
+      },
+      {
+        "label": "牢房",
+        "sub": "两人对话"
+      },
+      {
+        "label": "中年同性恋者",
+        "sub": "主人公之一"
+      },
+      {
+        "label": "年轻革命者",
+        "sub": "主人公之一"
+      },
+      {
+        "label": "1985",
+        "sub": "拍成电影"
+      }
+    ]
+  }
+}
