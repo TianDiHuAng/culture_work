@@ -1,0 +1,97 @@
+{
+  "id": "longmangzhiju",
+  "title": "鲁莽之举",
+  "original_title": "The Rash Act",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "fudemaduokesi",
+  "author_name": "福特·马多克斯·福特",
+  "year_display": "1933年",
+  "year_sort": 1933,
+  "background": [
+    "成书（B552）：\"During his last years, which he spent in France and the United States, Ford produced important works of criticism, reminiscences, and a major novel, The Rash Act (1933), in which he continued his lifelong exploration of questions of identity and inheritance.\""
+  ],
+  "outline": [
+    "1933 年出版，是福特晚年的一部重要小说（B552）。",
+    "小说继续他毕生对身份与继承问题的探索（B552）。",
+    "情节内容 B552 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "福特·马多克斯·福特",
+      "identity": "作者",
+      "note": "晚年在法国和美国度过，写下这部重要小说（B552）。"
+    }
+  ],
+  "themes": [
+    "身份与继承（B552）。",
+    "晚年之作（B552）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ford Madox Ford — Encyclopaedia Britannica》（B552）：\"a major novel, The Rash Act (1933), in which he continued his lifelong exploration of questions of identity and inheritance.\"",
+      "source": "B552"
+    },
+    {
+      "text": "B552：福特声誉所系的是《好兵》与四部曲《行进终了》，此书是其晚年的重要小说。",
+      "source": "B552"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B552 仅载主题一句）。"
+    ],
+    "editions": [
+      "通行中译名《鲁莽之举》为暂译，版本待核。",
+      "英文原版 The Rash Act（1933）（B552）。"
+    ],
+    "order": "可在读完《好兵》与四部曲后参看。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B552"
+  ],
+  "year_source": "B552",
+  "author_source": "B552",
+  "related_works": [
+    "haobing",
+    "huoyandezhuanyi",
+    "jichengzhe_fute"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "鲁莽之举",
+    "cards": [
+      {
+        "title": "1933",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "地位",
+        "text": "一部重要小说"
+      },
+      {
+        "title": "主题",
+        "text": "身份与继承"
+      },
+      {
+        "title": "时期",
+        "text": "晚年"
+      }
+    ]
+  }
+}

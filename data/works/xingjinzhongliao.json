@@ -1,0 +1,106 @@
+{
+  "id": "xingjinzhongliao",
+  "title": "行进终了",
+  "original_title": "Parade’s End（四部曲：Some Do Not, No More Parades, A Man Could Stand Up, Last Post）",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "fudemaduokesi",
+  "author_name": "福特·马多克斯·福特",
+  "year_display": "1924—1928年（四部曲；1950 年以 Parade’s End 为题合集出版）",
+  "year_sort": 1928,
+  "background": [
+    "成书（B552）：\"those on which his reputation rests are The Good Soldier and the tetralogy Parade’s End (1950; comprising Some Do Not [1924], No More Parades [1925], A Man Could Stand Up [1926], and Last Post [1928]).\""
+  ],
+  "outline": [
+    "四部曲，由 Some Do Not（1924）、No More Parades（1925）、A Man Could Stand Up（1926）和 Last Post（1928）组成，1950 年以 Parade’s End 为题合集出版（B552）。",
+    "B552 把它与《好兵》并列为福特七十多部已刊作品中声誉所系的作品（B552）。",
+    "各部情节 B552 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "福特·马多克斯·福特",
+      "identity": "作者",
+      "note": "以四部曲与《好兵》奠定声誉（B552）。"
+    },
+    {
+      "name": "四部曲的主人公",
+      "identity": "待核",
+      "note": "B552 未载姓名与情节。"
+    }
+  ],
+  "themes": [
+    "B552 未载主题，待核。",
+    "福特声誉所系的四部曲（B552）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ford Madox Ford — Encyclopaedia Britannica》（B552）：\"Of more than 70 published works, those on which his reputation rests are The Good Soldier and the tetralogy Parade’s End (1950; comprising Some Do Not [1924], No More Parades [1925], A Man Could Stand Up [1926], and Last Post [1928]).\"",
+      "source": "B552"
+    },
+    {
+      "text": "B552：福特在七十多部已刊作品中声誉所系的是两部：《好兵》与这个四部曲。",
+      "source": "B552"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "四部篇幅较长，各部内容须另据原书核实。"
+    ],
+    "editions": [
+      "通行中译名《行进终了》与版本待核。",
+      "英文原版四部分别出版于 1924—1928 年，合集 Parade’s End（1950）（B552）。"
+    ],
+    "order": "先读《好兵》，再读四部曲。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "四部曲合成一页；各部单独的情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B552"
+  ],
+  "year_source": "B552",
+  "author_source": "B552",
+  "related_works": [
+    "haobing",
+    "huoyandezhuanyi",
+    "jichengzhe_fute"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "行进终了",
+    "cards": [
+      {
+        "title": "合集",
+        "text": "Parade’s End，1950 年"
+      },
+      {
+        "title": "第一部 1924",
+        "text": "Some Do Not"
+      },
+      {
+        "title": "第二部 1925",
+        "text": "No More Parades"
+      },
+      {
+        "title": "第三部 1926",
+        "text": "A Man Could Stand Up"
+      },
+      {
+        "title": "第四部 1928",
+        "text": "Last Post"
+      },
+      {
+        "title": "地位",
+        "text": "声誉所系的作品"
+      }
+    ]
+  }
+}

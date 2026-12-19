@@ -1,0 +1,88 @@
+{
+  "id": "huoyandezhuanyi",
+  "title": "火焰的转移",
+  "original_title": "The Shifting of Fire",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "fudemaduokesi",
+  "author_name": "福特·马多克斯·福特",
+  "year_display": "1892年",
+  "year_sort": 1892,
+  "background": [
+    "成书（B552）：\"At 18 he wrote his first novel, The Shifting of Fire (1892).\""
+  ],
+  "outline": [
+    "1892 年出版，是福特 18 岁时写出的第一部小说（B552）。",
+    "情节内容 B552 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "福特·马多克斯·福特",
+      "identity": "作者",
+      "note": "18 岁写出第一部小说（B552）。"
+    }
+  ],
+  "themes": [
+    "青年时代的试笔之作（B552）。",
+    "内容 B552 未载，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Ford Madox Ford — Encyclopaedia Britannica》（B552）：\"At 18 he wrote his first novel, The Shifting of Fire (1892).\"",
+      "source": "B552"
+    },
+    {
+      "text": "B552：直到 1915 年的《好兵》，他才使成熟而有控制的技巧与有力的内容相匹配。",
+      "source": "B552"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B552 仅载一句）。"
+    ],
+    "editions": [
+      "通行中译名《火焰的转移》为暂译，版本待核。",
+      "英文原版 The Shifting of Fire（1892）（B552）。"
+    ],
+    "order": "福特的起点，可在读完主要作品后参看。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B552"
+  ],
+  "year_source": "B552",
+  "author_source": "B552",
+  "related_works": [
+    "haobing",
+    "jichengzhe_fute",
+    "longmangzhiju"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "火焰的转移",
+    "cards": [
+      {
+        "title": "1892",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "地位",
+        "text": "18 岁时的第一部小说"
+      }
+    ]
+  }
+}

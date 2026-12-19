@@ -1,0 +1,101 @@
+{
+  "id": "haobing",
+  "title": "好兵",
+  "original_title": "The Good Soldier",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪10年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "fudemaduokesi",
+  "author_name": "福特·马多克斯·福特",
+  "year_display": "1915年",
+  "year_sort": 1915,
+  "background": [
+    "成书（B552）：\"It was not until The Good Soldier (1915), considered by many to be his best work, that he matched an assured, controlled technique with powerful content.\"",
+    "此前福特已写下关于凯瑟琳·霍华德的历史小说三部曲和若干在技巧与风格上作试验的当代生活小说（B552）。"
+  ],
+  "outline": [
+    "1915 年出版，许多人认为是福特最好的作品（B552）。",
+    "直到这部作品，他才第一次使成熟而有控制的技巧与有力的内容相匹配（B552）。",
+    "作品巧妙地揭示矛盾的性冲动与宗教冲动对四个上中层阶级人物的毁灭性影响（B552）。",
+    "人物姓名与情节细节 B552 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "四个人物",
+      "identity": "主人公群",
+      "note": "上中层阶级的四人组合，受矛盾的性冲动与宗教冲动之害（B552 未载姓名）。"
+    },
+    {
+      "name": "福特·马多克斯·福特",
+      "identity": "作者",
+      "note": "许多人认为这是他最好的作品（B552）。"
+    }
+  ],
+  "themes": [
+    "性与宗教的矛盾冲动（B552）。",
+    "上中层阶级人物的毁灭（B552）。",
+    "技巧与内容的匹配（B552）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ford Madox Ford — Encyclopaedia Britannica》（B552）：\"This work skillfully reveals the destructive effects of contradictory sexual and religious impulses upon a quartet of upper-middle-class characters.\"",
+      "source": "B552"
+    },
+    {
+      "text": "B552：在福特七十多部已刊作品中，声誉所系的是《好兵》与四部曲《行进终了》。",
+      "source": "B552"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "叙述技巧复杂（B552 称其技巧成熟而有控制）。"
+    ],
+    "editions": [
+      "通行中译《好兵》（版本待核）。",
+      "英文原版 The Good Soldier（1915）（B552）。"
+    ],
+    "order": "福特的代表作，可作入门。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "人物姓名与情节细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B552"
+  ],
+  "year_source": "B552",
+  "author_source": "B552",
+  "related_works": [
+    "huoyandezhuanyi",
+    "jichengzhe_fute",
+    "longmangzhiju"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《好兵》：技巧与内容",
+    "steps": [
+      {
+        "title": "技巧",
+        "text": "成熟而有控制"
+      },
+      {
+        "title": "内容",
+        "text": "有力"
+      },
+      {
+        "title": "四个人物",
+        "text": "上中层四重奏"
+      },
+      {
+        "title": "毁灭",
+        "text": "性与宗教的矛盾冲动"
+      }
+    ]
+  }
+}

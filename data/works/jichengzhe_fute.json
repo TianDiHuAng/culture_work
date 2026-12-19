@@ -1,0 +1,98 @@
+{
+  "id": "jichengzhe_fute",
+  "title": "继承者（福特）",
+  "original_title": "The Inheritors（与约瑟夫·康拉德合著）",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "fudemaduokesi",
+  "author_name": "福特·马多克斯·福特",
+  "year_display": "1901年",
+  "year_sort": 1901,
+  "background": [
+    "成书（B552）：\"His acquaintance with Joseph Conrad in 1897 led to their collaboration in The Inheritors (1901) and Romance (1903).\""
+  ],
+  "outline": [
+    "1901 年出版，是福特与康拉德合作的第一部作品，源于二人 1897 年的相识（B552）。",
+    "情节内容 B552 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "福特·马多克斯·福特",
+      "identity": "作者之一",
+      "note": "1897 年结识康拉德后与之合作（B552）。"
+    },
+    {
+      "name": "约瑟夫·康拉德",
+      "identity": "合作者",
+      "note": "与福特合著此书与《罗曼司》（B552）。"
+    }
+  ],
+  "themes": [
+    "B552 未载主题，待核。",
+    "两位小说家的合作（B552）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ford Madox Ford — Encyclopaedia Britannica》（B552）：\"His acquaintance with Joseph Conrad in 1897 led to their collaboration in The Inheritors (1901) and Romance (1903).\"",
+      "source": "B552"
+    },
+    {
+      "text": "B552：两人的合作还有 1903 年的《罗曼司》。",
+      "source": "B552"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B552 仅载一句）。"
+    ],
+    "editions": [
+      "通行中译名《继承者》与版本待核。",
+      "英文原版 The Inheritors（1901）（B552）。"
+    ],
+    "order": "可先读康拉德与福特各自的主要作品，再参看这部合著。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节待核（B552 仅载一句）。",
+    "库内另有同名的《继承者》，本书加作者后缀以示区别。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B552"
+  ],
+  "year_source": "B552",
+  "author_source": "B552",
+  "related_works": [
+    "haobing",
+    "huoyandezhuanyi",
+    "longmangzhiju"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "继承者（福特）",
+    "cards": [
+      {
+        "title": "1901",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "合作者",
+        "text": "约瑟夫·康拉德"
+      },
+      {
+        "title": "由来",
+        "text": "1897 年结识"
+      }
+    ]
+  }
+}
