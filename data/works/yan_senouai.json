@@ -1,0 +1,97 @@
+{
+  "id": "yan_senouai",
+  "title": "雁",
+  "original_title": "Gan（英译 The Wild Goose，B578 称为部分翻译）",
+  "region": "日本",
+  "era": "现当代",
+  "era_detail": "20世纪10年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "日语",
+  "author_id": "senouai",
+  "author_name": "森鸥外",
+  "year_display": "1911—1913年",
+  "year_sort": 1911,
+  "background": [
+    "成书（B578）：\"Ōgai’s most popular novel, Gan (1911–13; part translation: The Wild Goose), is the story of the undeclared love of a moneylender’s mistress for a medical student who passes by her house each day.\""
+  ],
+  "outline": [
+    "1911 至 1913 年发表，是鸥外最受欢迎的长篇小说（B578）。",
+    "小说写一个放债人的外室对一个每天从她家门口经过的医学生没有说出口的爱（B578）。",
+    "情节细节与人名 B578 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "放债人的外室",
+      "identity": "女主人公",
+      "note": "暗恋每天路过家门口的医学生（B578；姓名 B578 未载）。"
+    },
+    {
+      "name": "医学生",
+      "identity": "男主人公",
+      "note": "每天从她家门口经过（B578；姓名 B578 未载）。"
+    },
+    {
+      "name": "森鸥外",
+      "identity": "作者",
+      "note": "早年写自白性的作品（B578）。"
+    }
+  ],
+  "themes": [
+    "没有说出口的爱（B578）。",
+    "情节细节待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Mori Ōgai — Encyclopaedia Britannica》（B578）：\"Ōgai’s most popular novel, Gan (1911–13; part translation: The Wild Goose), is the story of the undeclared love of a moneylender’s mistress for a medical student who passes by her house each day.\"",
+      "source": "B578"
+    },
+    {
+      "text": "B578：鸥外还翻译了安徒生的自传体小说《即兴诗人》。",
+      "source": "B578"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "情节待核（B578 仅一句）。"
+    ],
+    "editions": [
+      "通行中译《雁》（版本待核）。",
+      "英译 The Wild Goose（B578 称为部分翻译）。"
+    ],
+    "order": "森鸥外最受欢迎的小说，可作入门。"
+  },
+  "pending": [
+    "版本待核。",
+    "情节细节与人名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B578"
+  ],
+  "year_source": "B578",
+  "author_source": "B578",
+  "related_works": [
+    "wuji"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《雁》",
+    "steps": [
+      {
+        "title": "放债人",
+        "text": "他的外室"
+      },
+      {
+        "title": "医学生",
+        "text": "每天路过她家门口"
+      },
+      {
+        "title": "暗恋",
+        "text": "没有说出口的爱"
+      }
+    ]
+  }
+}

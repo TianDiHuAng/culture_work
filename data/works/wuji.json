@@ -1,0 +1,103 @@
+{
+  "id": "wuji",
+  "title": "舞姬",
+  "original_title": "“Maihime”（英译题 “The Dancing Girl”）",
+  "region": "日本",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "短篇小说",
+  "genre_group": "小说",
+  "language": "日语",
+  "author_id": "senouai",
+  "author_name": "森鸥外",
+  "year_display": "1890年",
+  "year_sort": 1890,
+  "background": [
+    "成书（B578）：\"In 1890 he published the story “Maihime” (“The Dancing Girl”), an account closely based on his own experience of an unhappy attachment between a German girl and a Japanese student in Berlin. It represented a marked departure from the impersonal fiction of preceding generations and initiated a vogue for autobiographical revelations among Japanese writers.\"",
+    "鸥外是武士阶级一位医生的儿子，先在东京学医，1884 至 1888 年在德国学医（B578）。"
+  ],
+  "outline": [
+    "1890 年发表（B578）。",
+    "故事几乎依据作者自己的经历，写柏林一个德国姑娘与一个日本学生之间不幸的恋情（B578）。",
+    "它与前几代人的非个人的小说明显不同，在日本作家中开启了自白暴露的风尚（B578）。",
+    "情节细节与人名 B578 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "德国姑娘",
+      "identity": "人物",
+      "note": "与日本学生发生不幸的恋情（B578；姓名 B578 未载）。"
+    },
+    {
+      "name": "日本学生",
+      "identity": "人物",
+      "note": "在柏林的日本学生，与作者经历相近（B578；姓名 B578 未载）。"
+    },
+    {
+      "name": "森鸥外",
+      "identity": "作者",
+      "note": "1884 至 1888 年在德国学医（B578）。"
+    }
+  ],
+  "themes": [
+    "不幸的跨国恋情（B578）。",
+    "自白与自我暴露（B578）。"
+  ],
+  "influence": [
+    {
+      "text": "《Mori Ōgai — Encyclopaedia Britannica》（B578）：\"It represented a marked departure from the impersonal fiction of preceding generations and initiated a vogue for autobiographical revelations among Japanese writers.\"",
+      "source": "B578"
+    },
+    {
+      "text": "B578：鸥外最受欢迎的长篇是《雁》（1911—1913）。",
+      "source": "B578"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需了解明治初期留学生的处境。"
+    ],
+    "editions": [
+      "通行中译《舞姬》（版本待核）。",
+      "英译题 The Dancing Girl（B578）。"
+    ],
+    "order": "森鸥外的成名作，可作入门。"
+  },
+  "pending": [
+    "版本待核。",
+    "情节细节与人名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B578"
+  ],
+  "year_source": "B578",
+  "author_source": "B578",
+  "related_works": [
+    "yan_senouai"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《舞姬》",
+    "steps": [
+      {
+        "title": "柏林",
+        "text": "德国姑娘与日本学生"
+      },
+      {
+        "title": "经历",
+        "text": "作者亲历"
+      },
+      {
+        "title": "意义",
+        "text": "告别非个人的小说"
+      },
+      {
+        "title": "影响",
+        "text": "自白文学的风尚"
+      }
+    ]
+  }
+}
