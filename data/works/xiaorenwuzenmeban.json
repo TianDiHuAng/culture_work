@@ -1,0 +1,109 @@
+{
+  "id": "xiaorenwuzenmeban",
+  "title": "小人物，怎么办？",
+  "original_title": "Kleiner Mann—was nun?（英译 Little Man, What Now?）",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "falada",
+  "author_name": "汉斯·法拉达",
+  "year_display": "1932年",
+  "year_sort": 1932,
+  "background": [
+    "成书（B560）：\"he gained international fame for Kleiner Mann—was nun? (Little Man, What Now?), published in German in 1932 and first translated into English the following year. The novel describes a young family’s struggles with unemployment and poverty in the wake of the Great Depression.\"",
+    "法拉达是新即物主义（Neue Sachlichkeit）写实风格最突出的代表人物之一（B560）。"
+  ],
+  "outline": [
+    "1932 年以德文出版，次年初次译成英文（B560）。",
+    "小说描写一个年轻的家庭在大萧条之后与失业和贫穷的挣扎（B560）。",
+    "此书使法拉达获得国际声誉，售书所得让他得以买下卡维茨的一处庄园（B560）。",
+    "人物姓名与情节细节 B560 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "年轻的家庭",
+      "identity": "主人公",
+      "note": "在大萧条后与失业和贫穷挣扎；B560 未载姓名。"
+    },
+    {
+      "name": "汉斯·法拉达",
+      "identity": "作者",
+      "note": "以此书获得国际声誉（B560）。"
+    }
+  ],
+  "themes": [
+    "大萧条中的失业与贫穷（B560）。",
+    "小人物的生计与尊严（B560）。",
+    "个人与社会在困境中的关系（B560）。"
+  ],
+  "influence": [
+    {
+      "text": "《Hans Fallada — Encyclopaedia Britannica》（B560）：\"The novel describes a young family’s struggles with unemployment and poverty in the wake of the Great Depression. The proceeds allowed Fallada to buy an estate in Carwitz.\"",
+      "source": "B560"
+    },
+    {
+      "text": "B560：法拉达笔下受个人经历影响的社会边缘人形象，在 21 世纪初的读者中引起的共鸣不亚于他的同时代人。",
+      "source": "B560"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "大萧条时期德国的社会背景。"
+    ],
+    "editions": [
+      "通行中译《小人物，怎么办？》（版本待核）。",
+      "德文原版 Kleiner Mann—was nun?（1932）；英译 Little Man, What Now?（1933）（B560）。"
+    ],
+    "order": "法拉达成名之作，可作入门。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "人物姓名与情节细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B560"
+  ],
+  "year_source": "B560",
+  "author_source": "B560",
+  "related_works": [
+    "blechnapf",
+    "jiugui_falada",
+    "langqunzhongdelang"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "小人物，怎么办？",
+    "cards": [
+      {
+        "title": "1932",
+        "text": "德文出版"
+      },
+      {
+        "title": "1933",
+        "text": "英译出版"
+      },
+      {
+        "title": "题材",
+        "text": "大萧条中的失业与贫穷"
+      },
+      {
+        "title": "主人公",
+        "text": "一个年轻的家庭"
+      },
+      {
+        "title": "影响",
+        "text": "国际声誉"
+      },
+      {
+        "title": "收益",
+        "text": "买下卡维茨的庄园"
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "blechnapf",
+  "title": "从铁皮罐里吃饭的人",
+  "original_title": "Wer einmal aus dem Blechnapf frisst（英译 Who Once Eats from the Tin Cup；英译本题 The World Outside / Once a Jailbird）",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "falada",
+  "author_name": "汉斯·法拉达",
+  "year_display": "1934年",
+  "year_sort": 1934,
+  "background": [
+    "成书（B560）：\"Notable exceptions are Wer einmal aus dem Blechnapf frisst (1934; “Who Once Eats from the Tin Cup”; Eng. trans. The World Outside and Once a Jailbird), a novel about a man convicted of embezzlement who is discharged from prison and struggles to reintegrate into society, for which Fallada drew upon his personal experience\"",
+    "纳粹统治时期法拉达主要发表不带政治表态的无害作品，此书是值得注意的例外（B560）。"
+  ],
+  "outline": [
+    "1934 年出版（B560）。",
+    "写一个因挪用公款获罪的人从监狱获释后努力重新融入社会（B560）。",
+    "法拉达为此书取材于自己的经历：他 1923 年因挪用公款入狱三个月，1925—1928 年又因类似罪名再次入狱（B560）。",
+    "人物姓名与情节细节 B560 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "主人公",
+      "identity": "获罪者",
+      "note": "因挪用公款获罪，出狱后努力重新融入社会；B560 未载姓名。"
+    },
+    {
+      "name": "汉斯·法拉达",
+      "identity": "作者",
+      "note": "曾两次因挪用公款入狱，此书取材于个人经历（B560）。"
+    }
+  ],
+  "themes": [
+    "出狱者的重新融入（B560）。",
+    "困境中个人与社会的关系（B560）。",
+    "新即物主义（B560）。"
+  ],
+  "influence": [
+    {
+      "text": "《Hans Fallada — Encyclopaedia Britannica》（B560）：\"a novel about a man convicted of embezzlement who is discharged from prison and struggles to reintegrate into society, for which Fallada drew upon his personal experience\"",
+      "source": "B560"
+    },
+    {
+      "text": "B560：此书与《群狼之中》《铁古斯塔夫》都最能显示法拉达对新即物主义风格的运用。",
+      "source": "B560"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "出狱者题材的社会背景。"
+    ],
+    "editions": [
+      "通行中译名《从铁皮罐里吃饭的人》为暂译，版本待核。",
+      "德文原版 Wer einmal aus dem Blechnapf frisst（1934）（B560）。"
+    ],
+    "order": "可与《群狼之中》《铁古斯塔夫》连读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "人物姓名与情节细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B560"
+  ],
+  "year_source": "B560",
+  "author_source": "B560",
+  "related_works": [
+    "jiugui_falada",
+    "langqunzhongdelang",
+    "meigerendugudesiqu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《从铁皮罐里吃饭的人》",
+    "steps": [
+      {
+        "title": "主人公",
+        "text": "因挪用公款获罪"
+      },
+      {
+        "title": "出狱",
+        "text": "从监狱获释"
+      },
+      {
+        "title": "挣扎",
+        "text": "努力重新融入社会"
+      },
+      {
+        "title": "蓝本",
+        "text": "作者的个人经历"
+      }
+    ]
+  }
+}

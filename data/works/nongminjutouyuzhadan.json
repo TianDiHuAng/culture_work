@@ -1,0 +1,97 @@
+{
+  "id": "nongminjutouyuzhadan",
+  "title": "农民、巨头与炸弹",
+  "original_title": "Bauern, Bonzen, und Bomben（英译 Farmers, Bigwigs, and Bombs；英译本题 A Small Circus）",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "falada",
+  "author_name": "汉斯·法拉达",
+  "year_display": "1931年",
+  "year_sort": 1931,
+  "background": [
+    "成书（B560）：\"His first literary success came in 1931 with Bauern, Bonzen, und Bomben (“Farmers, Bigwigs, and Bombs”; Eng. trans. A Small Circus)\"",
+    "此前罗沃尔特出版社已以 Hans Fallada 的笔名出版过他两部无人注意的小说（B560）。"
+  ],
+  "outline": [
+    "1931 年出版，是法拉达第一次文学上的成功（B560）。",
+    "情节内容 B560 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "汉斯·法拉达",
+      "identity": "作者",
+      "note": "1930 年进入柏林的罗沃尔特出版社工作（B560）。"
+    }
+  ],
+  "themes": [
+    "B560 未载主题，待核。",
+    "法拉达文学生涯的转折点（B560）。"
+  ],
+  "influence": [
+    {
+      "text": "《Hans Fallada — Encyclopaedia Britannica》（B560）：\"His first literary success came in 1931 with Bauern, Bonzen, und Bomben (“Farmers, Bigwigs, and Bombs”; Eng. trans. A Small Circus)\"",
+      "source": "B560"
+    },
+    {
+      "text": "B560：次年出版的《小人物，怎么办？》（1932）使他获得国际声誉。",
+      "source": "B560"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B560 仅载一句）。"
+    ],
+    "editions": [
+      "通行中译名《农民、巨头与炸弹》为暂译，版本待核。",
+      "德文原版 Bauern, Bonzen, und Bomben（1931）（B560）。"
+    ],
+    "order": "法拉达的成名之作，可与《小人物，怎么办？》连读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B560"
+  ],
+  "year_source": "B560",
+  "author_source": "B560",
+  "related_works": [
+    "blechnapf",
+    "jiugui_falada",
+    "langqunzhongdelang"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "农民、巨头与炸弹",
+    "cards": [
+      {
+        "title": "1931",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "地位",
+        "text": "第一次文学上的成功"
+      },
+      {
+        "title": "英译本题",
+        "text": "A Small Circus"
+      },
+      {
+        "title": "次年",
+        "text": "《小人物，怎么办？》"
+      }
+    ]
+  }
+}

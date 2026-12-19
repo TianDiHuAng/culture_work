@@ -1,0 +1,104 @@
+{
+  "id": "langqunzhongdelang",
+  "title": "群狼之中",
+  "original_title": "Wolf unter Wölfen（英译 Wolf Among Wolves）",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "falada",
+  "author_name": "汉斯·法拉达",
+  "year_display": "1937年",
+  "year_sort": 1937,
+  "background": [
+    "成书（B560）：\"Wolf unter Wölfen (1937; Wolf Among Wolves)\"",
+    "纳粹统治时期法拉达主要发表不带政治表态的无害作品，此书与《从铁皮罐里吃饭的人》《铁古斯塔夫》是值得注意的例外（B560）。"
+  ],
+  "outline": [
+    "1937 年出版（B560）。",
+    "与《从铁皮罐里吃饭的人》《铁古斯塔夫》一样，中心是法拉达在所有严肃的、批评界称道的作品中探讨的主题：困境中，以及在德国从第一次世界大战到大萧条的艰难岁月里，个人与社会的关系（B560）。",
+    "这几部小说最清楚地显示法拉达对新即物主义风格的运用（B560）。",
+    "情节内容 B560 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "汉斯·法拉达",
+      "identity": "作者",
+      "note": "以此书为纳粹时期不带政治表态的作品之外的例外（B560）。"
+    },
+    {
+      "name": "主人公",
+      "identity": "待核",
+      "note": "B560 未载姓名与情节。"
+    }
+  ],
+  "themes": [
+    "困境中个人与社会的关系（B560）。",
+    "新即物主义（B560）。"
+  ],
+  "influence": [
+    {
+      "text": "《Hans Fallada — Encyclopaedia Britannica》（B560）：\"All three have at their centres a theme that Fallada explored in all of his serious, critically acclaimed works: the relationship between individual and society in difficult situations and during the trying times in Germany from World War I to the Great Depression. Those novels show most clearly Fallada’s use of the Neue Sachlichkeit style.\"",
+      "source": "B560"
+    },
+    {
+      "text": "B560：法拉达 1923 年和 1925—1928 年两度因挪用公款入狱，对社会边缘人的描写受个人经历影响。",
+      "source": "B560"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B560 只载总评）。"
+    ],
+    "editions": [
+      "通行中译名《群狼之中》为暂译，版本待核。",
+      "德文原版 Wolf unter Wölfen（1937）（B560）。"
+    ],
+    "order": "可与《从铁皮罐里吃饭的人》《铁古斯塔夫》连读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节待核（B560 只载总评）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B560"
+  ],
+  "year_source": "B560",
+  "author_source": "B560",
+  "related_works": [
+    "blechnapf",
+    "jiugui_falada",
+    "meigerendugudesiqu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "群狼之中",
+    "cards": [
+      {
+        "title": "1937",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "地位",
+        "text": "纳粹时期的例外之作"
+      },
+      {
+        "title": "主题",
+        "text": "个人与社会"
+      },
+      {
+        "title": "风格",
+        "text": "新即物主义"
+      }
+    ]
+  }
+}

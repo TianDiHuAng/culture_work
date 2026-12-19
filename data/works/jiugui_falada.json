@@ -1,0 +1,104 @@
+{
+  "id": "jiugui_falada",
+  "title": "酒鬼",
+  "original_title": "Der Trinker（英译 The Drinker）",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪40—50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "falada",
+  "author_name": "汉斯·法拉达",
+  "year_display": "1950年（身后出版；写于 1944 年）",
+  "year_sort": 1950,
+  "background": [
+    "成书（B560）：\"Fallada was sent to an asylum, where he wrote Der Trinker (The Drinker), the story of a self-destructive alcoholic; it was published posthumously in 1950.\"",
+    "1944 年妻子与法拉达离婚，他在试图杀害她之后被送进精神病院（B560）。"
+  ],
+  "outline": [
+    "1944 年在精神病院里写成，1950 年即作者身后出版（B560）。",
+    "写一个自我毁灭的酗酒者的故事（B560）。",
+    "法拉达青年时代就有酗酒和吗啡依赖的问题，1914 年因此被判定不适合服役，1917—1919 年大部分时间设法康复而未成功（B560）。",
+    "情节细节 B560 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "主人公",
+      "identity": "自我毁灭的酒徒",
+      "note": "B560 未载姓名。"
+    },
+    {
+      "name": "汉斯·法拉达",
+      "identity": "作者",
+      "note": "在精神病院中写成此书（B560）。"
+    }
+  ],
+  "themes": [
+    "酗酒与自我毁灭（B560）。",
+    "个人经历的小说化（B560）。"
+  ],
+  "influence": [
+    {
+      "text": "《Hans Fallada — Encyclopaedia Britannica》（B560）：\"the story of a self-destructive alcoholic; it was published posthumously in 1950.\"",
+      "source": "B560"
+    },
+    {
+      "text": "B560：法拉达最后一部小说《每个人都孤独地死去》于 1947 年出版，《酒鬼》则在其身后三年问世。",
+      "source": "B560"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "酗酒题材的沉重（据 B560 所述）。"
+    ],
+    "editions": [
+      "通行中译名《酒鬼》为暂译，版本待核。",
+      "德文原版 Der Trinker（1950 年身后出版）（B560）。"
+    ],
+    "order": "可在读完《每个人都孤独地死去》后参看。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B560"
+  ],
+  "year_source": "B560",
+  "author_source": "B560",
+  "related_works": [
+    "blechnapf",
+    "langqunzhongdelang",
+    "meigerendugudesiqu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "酒鬼",
+    "cards": [
+      {
+        "title": "写作",
+        "text": "1944 年，精神病院"
+      },
+      {
+        "title": "出版",
+        "text": "1950 年，身后"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "主人公",
+        "text": "自我毁灭的酒徒"
+      },
+      {
+        "title": "背景",
+        "text": "离婚与行凶之后"
+      }
+    ]
+  }
+}

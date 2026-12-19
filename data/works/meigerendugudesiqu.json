@@ -1,0 +1,107 @@
+{
+  "id": "meigerendugudesiqu",
+  "title": "每个人都孤独地死去",
+  "original_title": "Jeder stirbt für sich allein（英译 Every Man Dies Alone, or Alone in Berlin）",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "falada",
+  "author_name": "汉斯·法拉达",
+  "year_display": "1947年",
+  "year_sort": 1947,
+  "background": [
+    "成书（B560）：\"Fallada based his last novel, Jeder stirbt für sich allein (1947; Every Man Dies Alone, or Alone in Berlin), on the true story of a working-class couple who were executed for their resistance to Nazism.\""
+  ],
+  "outline": [
+    "1947 年出版，是法拉达的最后一部小说（B560）。",
+    "取材于一个真实故事：一对工人阶级夫妇因抵抗纳粹而被处决（B560）。",
+    "2009 年小说第一次以英文出版时成为国际畅销书，重新唤起了人们对法拉达作品的兴趣（B560）。",
+    "人物姓名与情节细节 B560 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "工人阶级夫妇",
+      "identity": "主人公",
+      "note": "因抵抗纳粹而被处决；B560 未载姓名。"
+    },
+    {
+      "name": "汉斯·法拉达",
+      "identity": "作者",
+      "note": "1947年2月5日在柏林去世，此书为最后一部小说（B560）。"
+    }
+  ],
+  "themes": [
+    "对纳粹的抵抗（B560）。",
+    "普通人的孤独的抗争（B560）。"
+  ],
+  "influence": [
+    {
+      "text": "《Hans Fallada — Encyclopaedia Britannica》（B560）：\"Fallada based his last novel, Jeder stirbt für sich allein (1947; Every Man Dies Alone, or Alone in Berlin), on the true story of a working-class couple who were executed for their resistance to Nazism. When the novel was released in English for the first time in 2009, it became an international best seller and rekindled interest in Fallada’s work.\"",
+      "source": "B560"
+    },
+    {
+      "text": "B560：法拉达的数部小说被改编成电影和迷你剧；1981 年诺伊明斯特市开始颁发以他命名的文学奖。",
+      "source": "B560"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "纳粹时期抵抗运动的背景。"
+    ],
+    "editions": [
+      "通行中译名《每个人都孤独地死去》为暂译（另有《独自在柏林》等），版本待核。",
+      "德文原版 Jeder stirbt für sich allein（1947）；英译本 2009 年（B560）。"
+    ],
+    "order": "法拉达的最后一部小说，可与《小人物，怎么办？》并读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "人物姓名与情节细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B560"
+  ],
+  "year_source": "B560",
+  "author_source": "B560",
+  "related_works": [
+    "blechnapf",
+    "jiugui_falada",
+    "langqunzhongdelang"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "每个人都孤独地死去",
+    "cards": [
+      {
+        "title": "1947",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "地位",
+        "text": "最后一部小说"
+      },
+      {
+        "title": "蓝本",
+        "text": "真实故事"
+      },
+      {
+        "title": "题材",
+        "text": "抵抗纳粹的工人夫妇"
+      },
+      {
+        "title": "2009",
+        "text": "英译本成为国际畅销书"
+      }
+    ]
+  }
+}
