@@ -1,0 +1,103 @@
+{
+  "id": "daxuesheng",
+  "title": "大学生",
+  "original_title": "Studenty（英译 Students）",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "telifunuofu",
+  "author_name": "尤里·特里福诺夫",
+  "year_display": "1950年",
+  "year_sort": 1950,
+  "background": [
+    "成书（B563）：\"His first novel, Studenty (1950; “Students”), won the Stalin Prize in 1951.\"",
+    "特里福诺夫在飞机制造厂工作过，后入高尔基文学院学习（B563）。"
+  ],
+  "outline": [
+    "1950 年出版，是特里福诺夫的第一部小说（B563）。",
+    "1951 年获斯大林奖（B563）。",
+    "情节内容 B563 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "尤里·特里福诺夫",
+      "identity": "作者",
+      "note": "第一部小说即获斯大林奖（B563）。"
+    },
+    {
+      "name": "主人公",
+      "identity": "待核",
+      "note": "B563 未载姓名与情节。"
+    }
+  ],
+  "themes": [
+    "B563 未载主题，待核。",
+    "作者文学生涯的起点（B563）。"
+  ],
+  "influence": [
+    {
+      "text": "《Yuri Valentinovich Trifonov — Encyclopaedia Britannica》（B563）：\"His first novel, Studenty (1950; “Students”), won the Stalin Prize in 1951.\"",
+      "source": "B563"
+    },
+    {
+      "text": "B563：特里福诺夫的作品带有反斯大林的意味，却始终保有官方的认可。",
+      "source": "B563"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B563 仅载一句）。"
+    ],
+    "editions": [
+      "通行中译《大学生》（版本待核）。",
+      "俄文原版 Studenty（1950）（B563）。"
+    ],
+    "order": "特里福诺夫的起点，可在读后期作品前参看。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B563"
+  ],
+  "year_source": "B563",
+  "author_source": "B563",
+  "related_works": [
+    "binhejiegongyu",
+    "jiaohuan",
+    "jieke"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "大学生",
+    "cards": [
+      {
+        "title": "1950",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "地位",
+        "text": "第一部小说"
+      },
+      {
+        "title": "1951",
+        "text": "获斯大林奖"
+      },
+      {
+        "title": "背景",
+        "text": "高尔基文学院求学"
+      }
+    ]
+  }
+}

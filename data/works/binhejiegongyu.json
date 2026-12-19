@@ -1,0 +1,101 @@
+{
+  "id": "binhejiegongyu",
+  "title": "滨河街公寓",
+  "original_title": "Dom na naberezhnoy（英译 The House on the Embankment）",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "telifunuofu",
+  "author_name": "尤里·特里福诺夫",
+  "year_display": "1976年",
+  "year_sort": 1976,
+  "background": [
+    "成书（B563）：\"Dom na naberezhnoy (1976; The House on the Embankment), were honest and fearless explorations of contemporary Soviet life.\""
+  ],
+  "outline": [
+    "1976 年出版，是特里福诺夫的后期作品之一（B563）。",
+    "后期作品是对当代苏联生活诚实而无畏的探索（B563）。",
+    "情节细节 B563 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "尤里·特里福诺夫",
+      "identity": "作者",
+      "note": "后期作品诚实而无畏（B563）。"
+    },
+    {
+      "name": "主人公",
+      "identity": "待核",
+      "note": "B563 未载姓名与情节。"
+    }
+  ],
+  "themes": [
+    "当代苏联生活（B563）。",
+    "斯大林体制所滋生的犬儒与投机（B563 就其后期作品总评而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Yuri Valentinovich Trifonov — Encyclopaedia Britannica》（B563）：\"Dom na naberezhnoy (1976; The House on the Embankment), were honest and fearless explorations of contemporary Soviet life.\"",
+      "source": "B563"
+    },
+    {
+      "text": "B563：他的作品极受欢迎，有的被改编成舞台剧和电影，有的被翻译。",
+      "source": "B563"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "当代苏联生活的背景。"
+    ],
+    "editions": [
+      "通行中译《滨河街公寓》（版本待核）。",
+      "俄文原版 Dom na naberezhnoy（1976）；英译 The House on the Embankment（B563）。"
+    ],
+    "order": "特里福诺夫后期作品的代表作之一。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B563"
+  ],
+  "year_source": "B563",
+  "author_source": "B563",
+  "related_works": [
+    "daxuesheng",
+    "jiaohuan",
+    "jieke"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "滨河街公寓",
+    "root": {
+      "label": "《滨河街公寓》"
+    },
+    "children": [
+      {
+        "label": "性质",
+        "sub": "后期作品之一"
+      },
+      {
+        "label": "评价",
+        "sub": "诚实而无畏"
+      },
+      {
+        "label": "对象",
+        "sub": "当代苏联生活"
+      },
+      {
+        "label": "时间",
+        "sub": "1976 年出版"
+      }
+    ]
+  }
+}

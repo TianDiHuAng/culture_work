@@ -1,0 +1,105 @@
+{
+  "id": "manchangdelibie",
+  "title": "漫长的离别",
+  "original_title": "Dolgoye proshchaniye",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "telifunuofu",
+  "author_name": "尤里·特里福诺夫",
+  "year_display": "1971年",
+  "year_sort": 1971,
+  "background": [
+    "成书（B563）：\"His later works, including Obmen (1969) and Dolgoye proshchaniye (1971), both of which were published under the title The Exchange and Other Stories in English\"",
+    "《文学报》指责特里福诺夫对斯大林体制所滋生的犬儒与投机的描写片面、不公，但他的作品极受欢迎（B563）。"
+  ],
+  "outline": [
+    "1971 年出版，是特里福诺夫的后期作品之一（B563）。",
+    "它与《交换》（1969）一起以《交换及其他故事》为题出了英译本（B563）。",
+    "后期作品是对当代苏联生活诚实而无畏的探索（B563）。",
+    "情节细节 B563 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "尤里·特里福诺夫",
+      "identity": "作者",
+      "note": "后期作品诚实而无畏（B563）。"
+    },
+    {
+      "name": "主人公",
+      "identity": "待核",
+      "note": "B563 未载姓名与情节。"
+    }
+  ],
+  "themes": [
+    "当代苏联生活（B563）。",
+    "斯大林体制所滋生的犬儒与投机（B563 就其后期作品总评而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Yuri Valentinovich Trifonov — Encyclopaedia Britannica》（B563）：\"His later works, including Obmen (1969) and Dolgoye proshchaniye (1971), both of which were published under the title The Exchange and Other Stories in English, and Dom na naberezhnoy (1976; The House on the Embankment), were honest and fearless explorations of contemporary Soviet life.\"",
+      "source": "B563"
+    },
+    {
+      "text": "B563：他的作品极受欢迎，有的被改编成舞台剧和电影，有的被翻译。",
+      "source": "B563"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "当代苏联生活的背景。"
+    ],
+    "editions": [
+      "通行中译名《漫长的离别》为暂译，版本待核。",
+      "俄文原版 Dolgoye proshchaniye（1971）；英译收入 The Exchange and Other Stories（B563）。"
+    ],
+    "order": "接在《交换》之后读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "体裁（中短篇）B563 未载。",
+    "情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B563"
+  ],
+  "year_source": "B563",
+  "author_source": "B563",
+  "related_works": [
+    "binhejiegongyu",
+    "daxuesheng",
+    "jiaohuan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "漫长的离别",
+    "cards": [
+      {
+        "title": "1971",
+        "text": "出版"
+      },
+      {
+        "title": "英译",
+        "text": "The Exchange and Other Stories"
+      },
+      {
+        "title": "性质",
+        "text": "后期作品"
+      },
+      {
+        "title": "评价",
+        "text": "诚实而无畏"
+      },
+      {
+        "title": "对象",
+        "text": "当代苏联生活"
+      }
+    ]
+  }
+}

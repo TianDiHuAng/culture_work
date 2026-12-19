@@ -1,0 +1,103 @@
+{
+  "id": "jieke",
+  "title": "解渴",
+  "original_title": "Utoleniye zhazhdy（英译 Thirst Quenching）",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "telifunuofu",
+  "author_name": "尤里·特里福诺夫",
+  "year_display": "1963年",
+  "year_sort": 1963,
+  "background": [
+    "成书（B563）：\"Trifonov went as a journalist to Central Asia, where he reported on the building of the Karakum Canal, the subject of his novel Utoleniye zhazhdy (1963; “Thirst Quenching”).\""
+  ],
+  "outline": [
+    "1963 年出版（B563）。",
+    "题材是卡拉库姆运河的修建：特里福诺夫曾以记者身份去中亚，报道运河工程（B563）。",
+    "1960 年代他的作品大多发表在由他的朋友亚历山大·特瓦尔多夫斯基主编的《新世界》上（B563）。",
+    "情节细节 B563 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "尤里·特里福诺夫",
+      "identity": "作者",
+      "note": "以记者身份赴中亚报道卡拉库姆运河（B563）。"
+    },
+    {
+      "name": "主人公",
+      "identity": "待核",
+      "note": "B563 未载姓名与情节。"
+    }
+  ],
+  "themes": [
+    "卡拉库姆运河的修建（B563）。",
+    "B563 未载其余主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Yuri Valentinovich Trifonov — Encyclopaedia Britannica》（B563）：\"Trifonov went as a journalist to Central Asia, where he reported on the building of the Karakum Canal, the subject of his novel Utoleniye zhazhdy (1963; “Thirst Quenching”).\"",
+      "source": "B563"
+    },
+    {
+      "text": "B563：1960 年代他的作品大多发表在《新世界》上。",
+      "source": "B563"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "题材是运河工程，须略知当时的中亚建设背景。"
+    ],
+    "editions": [
+      "通行中译名《解渴》与版本待核。",
+      "俄文原版 Utoleniye zhazhdy（1963）（B563）。"
+    ],
+    "order": "可在读后期作品之前参看。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B563"
+  ],
+  "year_source": "B563",
+  "author_source": "B563",
+  "related_works": [
+    "binhejiegongyu",
+    "daxuesheng",
+    "jiaohuan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "解渴",
+    "cards": [
+      {
+        "title": "1963",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "题材",
+        "text": "卡拉库姆运河的修建"
+      },
+      {
+        "title": "由来",
+        "text": "记者的中亚之行"
+      },
+      {
+        "title": "发表",
+        "text": "多为《新世界》"
+      }
+    ]
+  }
+}
