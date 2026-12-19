@@ -1,0 +1,94 @@
+{
+  "id": "moguidementu",
+  "title": "魔鬼的门徒",
+  "original_title": "The Devil’s Disciple",
+  "region": "爱尔兰",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "xiaobona",
+  "author_name": "萧伯纳",
+  "year_display": "1897年（首演）",
+  "year_sort": 1897,
+  "background": [
+    "成书（B533）：\"Shaw’s next collection of plays, Three Plays for Puritans (1901), continued what became the traditional Shavian preface—an introductory essay in an electric prose style dealing as much with the themes suggested by the plays as the plays themselves. The Devil’s Disciple (performed 1897) is a play set in New Hampshire during the American Revolution and is an inversion of traditional melodrama.\""
+  ],
+  "outline": [
+    "1897 年首演，后收入 1901 年出版的《为清教徒写的三个剧本》（B533）。",
+    "背景设在美国独立战争时期的新罕布什尔，是对传统情节剧的颠倒（B533）。",
+    "该剧集延续了后来成为萧伯纳传统的序言——一篇笔触犀利的引论，谈论剧本所暗示的主题不亚于谈论剧本本身（B533）。",
+    "情节与人物 B533 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B533 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "对情节剧的颠倒（B533）。",
+    "清教徒题材（B533，据剧集名）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Bernard Shaw — Encyclopaedia Britannica》（B533）：\"The Devil’s Disciple (performed 1897) is a play set in New Hampshire during the American Revolution and is an inversion of traditional melodrama.\"",
+      "source": "B533"
+    },
+    {
+      "text": "B533：\"Three Plays for Puritans (1901), continued what became the traditional Shavian preface\"",
+      "source": "B533"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B533 未载更多情节信息，阅读难点待核。"
+    ],
+    "editions": [
+      "通行中译《魔鬼的门徒》（译名与版本待核）。",
+      "英文原版 The Devil’s Disciple（1897 年首演），收入 Three Plays for Puritans（1901）（B533）。"
+    ],
+    "order": "可与同剧集的《凯撒与克莉奥佩特拉》一起读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节与人物待核（B533 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B533"
+  ],
+  "year_source": "B533",
+  "author_source": "B533",
+  "related_works": [
+    "buchengshu",
+    "bulasibangdechuanzhangdezhuanbian",
+    "feibianshehuizhuyilunji"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "魔鬼的门徒",
+    "cards": [
+      {
+        "title": "1897",
+        "text": "首演"
+      },
+      {
+        "title": "背景",
+        "text": "美国独立战争"
+      },
+      {
+        "title": "新罕布什尔",
+        "text": "B533"
+      },
+      {
+        "title": "手法",
+        "text": "颠倒情节剧"
+      }
+    ]
+  }
+}

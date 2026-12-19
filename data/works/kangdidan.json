@@ -1,0 +1,114 @@
+{
+  "id": "kangdidan",
+  "title": "康蒂妲",
+  "original_title": "Candida",
+  "region": "爱尔兰",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "喜剧",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "xiaobona",
+  "author_name": "萧伯纳",
+  "year_display": "1897年（首演）",
+  "year_sort": 1897,
+  "background": [
+    "成书与地位（B533）：\"The second, Candida (performed 1897), was important for English theatrical history, for its successful production at the Royal Court Theatre in 1904 encouraged Harley Granville-Barker and J.E. Vedrenne to form a partnership that resulted in a series of brilliant productions there.\"",
+    "情节（B533）：\"The play represents its heroine as forced to choose between her clerical husband—a worthy but obtuse Christian socialist—and a young poet who has fallen wildly in love with her. She chooses her seemingly confident husband because she discerns that he is actually the weaker man. The poet is immature and hysterical but, as an artist, has a capacity to renounce personal happiness in the interest of some large creative purpose.\""
+  ],
+  "outline": [
+    "1897 年首演（B533）。",
+    "1904 年在宫廷剧院的成功上演促成了格兰维尔-巴克与韦德雷恩的合作，由此产生了一系列出色的演出，对英国戏剧史意义重大（B533）。",
+    "女主人公被迫在牧师丈夫——一位正派却迟钝的基督教社会主义者——与狂热爱上她的年轻诗人之间做选择；她选择了看似自信的丈夫，因为她看出他其实才是较弱的一方（B533）。",
+    "诗人不成熟而歇斯底里，但作为艺术家有能力为了某种重大的创造目的放弃个人幸福；这一主题通向后来《人与超人》中“人作为精神的创造者与女人作为人类生物延续的守护者”之间的冲突（B533）。",
+    "人物姓名 B533 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "康蒂妲",
+      "identity": "女主人公",
+      "note": "在丈夫与年轻诗人之间做选择；姓名据书名"
+    },
+    {
+      "name": "牧师丈夫",
+      "identity": "人物",
+      "note": "正派却迟钝的基督教社会主义者，实为较弱的一方；B533 未载姓名"
+    },
+    {
+      "name": "年轻诗人",
+      "identity": "人物",
+      "note": "狂热爱上女主人公，不成熟而歇斯底里；B533 未载姓名"
+    }
+  ],
+  "themes": [
+    "创造与放弃：艺术家为创造目的放弃个人幸福（B533）。",
+    "两性之间的精神冲突（B533）。",
+    "高级喜剧（B533，就“愉快的戏剧”而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Bernard Shaw — Encyclopaedia Britannica》（B533）：\"The play represents its heroine as forced to choose between her clerical husband—a worthy but obtuse Christian socialist—and a young poet who has fallen wildly in love with her. She chooses her seemingly confident husband because she discerns that he is actually the weaker man.\"",
+      "source": "B533"
+    },
+    {
+      "text": "B533：\"Candida (performed 1897), was important for English theatrical history\"",
+      "source": "B533"
+    },
+    {
+      "text": "B533：\"it leads on to that of the conflict between man as spiritual creator and woman as guardian of the biological continuity of the human race that is basic to a later play, Man and Superman.\"",
+      "source": "B533"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "思辨性的主题（创造、放弃、两性冲突）。"
+    ],
+    "editions": [
+      "通行中译《康蒂妲》（译名与版本待核）。",
+      "英文原版 Candida（1897 年首演），收入 Plays Pleasant and Unpleasant（1898）（B533）。"
+    ],
+    "order": "萧伯纳“愉快的戏剧”之一，可与《人与超人》对读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "人物姓名与情节细节待核（B533 仅载概述）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B533"
+  ],
+  "year_source": "B533",
+  "author_source": "B533",
+  "related_works": [
+    "buchengshu",
+    "bulasibangdechuanzhangdezhuanbian",
+    "feibianshehuizhuyilunji"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "康蒂妲",
+    "root": {
+      "label": "选择"
+    },
+    "children": [
+      {
+        "label": "1897",
+        "sub": "首演"
+      },
+      {
+        "label": "牧师丈夫",
+        "sub": "较弱的一方"
+      },
+      {
+        "label": "年轻诗人",
+        "sub": "狂热爱慕"
+      },
+      {
+        "label": "1904",
+        "sub": "宫廷剧院演出"
+      }
+    ]
+  }
+}

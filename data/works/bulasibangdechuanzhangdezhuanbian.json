@@ -1,0 +1,89 @@
+{
+  "id": "bulasibangdechuanzhangdezhuanbian",
+  "title": "布拉斯邦德船长的转变",
+  "original_title": "Captain Brassbound’s Conversion",
+  "region": "爱尔兰",
+  "era": "现当代",
+  "era_detail": "20世纪初",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "xiaobona",
+  "author_name": "萧伯纳",
+  "year_display": "1900年（首演）",
+  "year_sort": 1900,
+  "background": [
+    "成书（B533）：\"The third play, Captain Brassbound’s Conversion (performed 1900), is a sermon against various kinds of folly masquerading as duty and justice.\""
+  ],
+  "outline": [
+    "1900 年首演，收入 1901 年的《为清教徒写的三个剧本》（B533）。",
+    "是一篇针对种种假扮成责任与正义的蠢行的说教（B533）。",
+    "情节与人物 B533 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "布拉斯邦德船长",
+      "identity": "主人公（据书名）",
+      "note": "经历“转变”；B533 未载细节"
+    }
+  ],
+  "themes": [
+    "假扮成责任与正义的蠢行（B533）。",
+    "转变（据书名推断，待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Bernard Shaw — Encyclopaedia Britannica》（B533）：\"The third play, Captain Brassbound’s Conversion (performed 1900), is a sermon against various kinds of folly masquerading as duty and justice.\"",
+      "source": "B533"
+    },
+    {
+      "text": "B533：\"Three Plays for Puritans (1901), continued what became the traditional Shavian preface\"",
+      "source": "B533"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B533 未载内容信息，阅读难点待核。"
+    ],
+    "editions": [
+      "暂译《布拉斯邦德船长的转变》（通行中译名与版本待核）。",
+      "英文原版 Captain Brassbound’s Conversion（1900 年首演），收入 Three Plays for Puritans（1901）（B533）。"
+    ],
+    "order": "可与同剧集的另两部剧作一起读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节与人物待核（B533 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B533"
+  ],
+  "year_source": "B533",
+  "author_source": "B533",
+  "related_works": [
+    "buchengshu",
+    "feibianshehuizhuyilunji",
+    "guangfudefangchan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "布拉斯邦德船长的转变",
+    "cards": [
+      {
+        "title": "1900",
+        "text": "首演"
+      },
+      {
+        "title": "为清教徒写的三个剧本",
+        "text": "第三部"
+      },
+      {
+        "title": "主旨",
+        "text": "反对假扮责任的蠢行"
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "niyongyuanshuobuzhun",
+  "title": "你永远说不准",
+  "original_title": "You Never Can Tell",
+  "region": "爱尔兰",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "喜剧",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "xiaobona",
+  "author_name": "萧伯纳",
+  "year_display": "1899年（首演）",
+  "year_sort": 1899,
+  "background": [
+    "成书（B533）：\"In Candida such speculative issues are only lightly touched on, and this is true also of You Never Can Tell (performed 1899), in which the hero and heroine, who believe themselves to be respectively an accomplished amorist and an utterly rational and emancipated woman, find themselves in the grip of a vital force that takes little account of these notions.\""
+  ],
+  "outline": [
+    "1899 年首演（B533）。",
+    "男、女主人公自以为分别是老练的情场高手与彻底理性、解放的女性，却发现自己被一种几乎不顾这些念头的生命力所支配（B533）。",
+    "与《康蒂妲》一样，此类思辨性的问题只是被轻轻触及（B533）。",
+    "人物姓名 B533 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "男主人公",
+      "identity": "自命的情场高手",
+      "note": "被生命力所支配；B533 未载姓名"
+    },
+    {
+      "name": "女主人公",
+      "identity": "自命理性而解放的女性",
+      "note": "被生命力所支配；B533 未载姓名"
+    }
+  ],
+  "themes": [
+    "自以为是与生命力的对照（B533）。",
+    "理性与解放的观念（B533）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Bernard Shaw — Encyclopaedia Britannica》（B533）：\"the hero and heroine, who believe themselves to be respectively an accomplished amorist and an utterly rational and emancipated woman, find themselves in the grip of a vital force that takes little account of these notions\"",
+      "source": "B533"
+    },
+    {
+      "text": "B533：\"this is true also of You Never Can Tell (performed 1899)\"（思辨性问题只是被轻轻触及）",
+      "source": "B533"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B533 未载更多情节信息，阅读难点待核。"
+    ],
+    "editions": [
+      "暂译《你永远说不准》（通行中译名与版本待核）。",
+      "英文原版 You Never Can Tell（1899 年首演），收入 Plays Pleasant and Unpleasant（1898）（B533）。"
+    ],
+    "order": "萧伯纳“愉快的戏剧”之一。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节与人物待核（B533 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B533"
+  ],
+  "year_source": "B533",
+  "author_source": "B533",
+  "related_works": [
+    "buchengshu",
+    "bulasibangdechuanzhangdezhuanbian",
+    "feibianshehuizhuyilunji"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "你永远说不准",
+    "cards": [
+      {
+        "title": "1899",
+        "text": "首演"
+      },
+      {
+        "title": "愉快的戏剧",
+        "text": "之一"
+      },
+      {
+        "title": "男女主人公",
+        "text": "自以为是"
+      },
+      {
+        "title": "生命力",
+        "text": "不顾这些念头"
+      }
+    ]
+  }
+}

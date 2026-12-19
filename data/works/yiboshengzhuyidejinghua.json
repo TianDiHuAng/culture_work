@@ -1,0 +1,98 @@
+{
+  "id": "yiboshengzhuyidejinghua",
+  "title": "易卜生主义的精华",
+  "original_title": "The Quintessence of Ibsenism",
+  "region": "爱尔兰",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "评论",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "xiaobona",
+  "author_name": "萧伯纳",
+  "year_display": "1891年",
+  "year_sort": 1891,
+  "background": [
+    "成书（B533）：\"Shaw, who was about to publish The Quintessence of Ibsenism (1891), rapidly refurbished an abortive comedy, Widowers’ Houses, as a play recognizably “Ibsenite” in tone, making it turn on the notorious scandal of slum landlordism in London.\"",
+    "背景（B533）：\"The poverty of this sort of drama had become apparent with the introduction of several of Henrik Ibsen’s plays onto the London stage around 1890, when A Doll’s House was played in London; his Ghosts followed in 1891, and the possibility of a new freedom and seriousness on the English stage was introduced.\""
+  ],
+  "outline": [
+    "1891 年出版（B533）。",
+    "与易卜生《玩偶之家》（约 1890 年）、《群鬼》（1891 年）登上伦敦舞台的背景相关：英国舞台由此出现了新的自由与严肃的可能（B533）。",
+    "萧伯纳正是以此书即将出版的姿态，把一部未成的喜剧《鳏夫的房产》改写成明显带“易卜生风味”的剧本（B533）。",
+    "书中论点 B533 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "易卜生",
+      "identity": "论述对象",
+      "note": "其剧作被介绍到伦敦舞台；B533 未详述"
+    }
+  ],
+  "themes": [
+    "易卜生主义：新戏剧的纲领（B533）。",
+    "以新的自由与严肃取代维多利亚舞台的虚假（B533，就作者的剧评纲领而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Bernard Shaw — Encyclopaedia Britannica》（B533）：\"Shaw, who was about to publish The Quintessence of Ibsenism (1891)\"",
+      "source": "B533"
+    },
+    {
+      "text": "B533：\"in that position he used all his wit and polemical powers in a campaign to displace the artificialities and hypocrisies of the Victorian stage with a theatre of vital ideas.\"（就萧伯纳任《星期六评论》剧评时的纲领而言）",
+      "source": "B533"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "易卜生剧作与 1890 年代伦敦剧坛的背景。"
+    ],
+    "editions": [
+      "通行中译《易卜生主义的精华》（译名与版本待核）。",
+      "英文原版 The Quintessence of Ibsenism（1891）（B533）。"
+    ],
+    "order": "理解萧伯纳戏剧主张的纲领性文字，可与《鳏夫的房产》对读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "书中论点待核（B533 仅载出版背景）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B533"
+  ],
+  "year_source": "B533",
+  "author_source": "B533",
+  "related_works": [
+    "buchengshu",
+    "bulasibangdechuanzhangdezhuanbian",
+    "feibianshehuizhuyilunji"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "易卜生主义的精华",
+    "root": {
+      "label": "新戏剧"
+    },
+    "children": [
+      {
+        "label": "1891",
+        "sub": "出版"
+      },
+      {
+        "label": "易卜生",
+        "sub": "玩偶之家与群鬼"
+      },
+      {
+        "label": "伦敦舞台",
+        "sub": "新的自由"
+      },
+      {
+        "label": "改写",
+        "sub": "《鳏夫的房产》"
+      }
+    ]
+  }
+}

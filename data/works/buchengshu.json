@@ -1,0 +1,98 @@
+{
+  "id": "buchengshu",
+  "title": "不成熟",
+  "original_title": "Immaturity",
+  "region": "爱尔兰",
+  "era": "近代",
+  "era_detail": "19世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "xiaobona",
+  "author_name": "萧伯纳",
+  "year_display": "1879年写成（1930年出版）",
+  "year_sort": 1879,
+  "background": [
+    "成书（B533）：\"The semiautobiographical and aptly titled Immaturity (1879; published 1930) repelled every publisher in London.\""
+  ],
+  "outline": [
+    "1879 年写成，1930 年出版（B533）。",
+    "半自传性的小说，书名“不成熟”来得恰如其分；它被伦敦的每一家出版商拒绝（B533）。",
+    "此后四部小说同样被拒，他投向报刊的稿件大多也是如此，长达十年之久；他最初的文学写作每年所得不足 10 先令（B533）。",
+    "情节与人物 B533 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "主人公",
+      "identity": "半自传性人物",
+      "note": "B533 未载姓名与经历，待核"
+    }
+  ],
+  "themes": [
+    "青春的不成熟（据书名与“半自传”的评语，待核）。",
+    "文学生涯的失败起点（B533）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Bernard Shaw — Encyclopaedia Britannica》（B533）：\"The semiautobiographical and aptly titled Immaturity (1879; published 1930) repelled every publisher in London.\"",
+      "source": "B533"
+    },
+    {
+      "text": "B533：\"His fiction failed utterly.\"（就萧伯纳的小说创作而言）",
+      "source": "B533"
+    },
+    {
+      "text": "B533：\"Shaw’s initial literary work earned him less than 10 shillings a year.\"",
+      "source": "B533"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B533 未载内容信息，阅读难点待核。"
+    ],
+    "editions": [
+      "通行中译《不成熟》（译名与版本待核）。",
+      "英文原版 Immaturity（1879 年写成，1930 年出版）（B533）。"
+    ],
+    "order": "萧伯纳被埋没多年的小说起点，可在其剧作之后回看。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节与人物待核（B533 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B533"
+  ],
+  "year_source": "B533",
+  "author_source": "B533",
+  "related_works": [
+    "bulasibangdechuanzhangdezhuanbian",
+    "feibianshehuizhuyilunji",
+    "guangfudefangchan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "不成熟",
+    "cards": [
+      {
+        "title": "1879",
+        "text": "写成"
+      },
+      {
+        "title": "1930",
+        "text": "出版"
+      },
+      {
+        "title": "半自传",
+        "text": "小说"
+      },
+      {
+        "title": "遭遇",
+        "text": "出版商全部拒绝"
+      }
+    ]
+  }
+}

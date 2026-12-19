@@ -1,0 +1,95 @@
+{
+  "id": "wuqiyuren",
+  "title": "武器与人",
+  "original_title": "Arms and the Man",
+  "region": "爱尔兰",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "喜剧",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "xiaobona",
+  "author_name": "萧伯纳",
+  "year_display": "1894年（首演）",
+  "year_sort": 1894,
+  "background": [
+    "成书（B533）：\"The first of the second group, Arms and the Man (performed 1894), has a Balkan setting and makes lighthearted, though sometimes mordant, fun of romantic falsifications of both love and warfare.\""
+  ],
+  "outline": [
+    "1894 年首演（B533）。",
+    "“愉快的”戏剧中的第一部，与“不愉快的”早期剧作相对（B533）。",
+    "背景设在巴尔干，轻松地（有时也带辛辣地）取笑对爱情与战争的浪漫化歪曲（B533）。",
+    "两组剧本都经修订收入 1898 年出版的《愉快的戏剧和不愉快的戏剧》（B533）。",
+    "情节与人物 B533 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B533 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "对爱情与战争的浪漫化歪曲的取笑（B533）。",
+    "从“不愉快的”到“愉快的”戏剧（B533）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Bernard Shaw — Encyclopaedia Britannica》（B533）：\"The first of the second group, Arms and the Man (performed 1894), has a Balkan setting and makes lighthearted, though sometimes mordant, fun of romantic falsifications of both love and warfare.\"",
+      "source": "B533"
+    },
+    {
+      "text": "B533：\"He followed them with four “pleasant” plays in an effort to find the producers and audiences that his mordant comedies had offended.\"",
+      "source": "B533"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B533 未载更多情节信息，阅读难点待核。"
+    ],
+    "editions": [
+      "通行中译《武器与人》（译名与版本待核）。",
+      "英文原版 Arms and the Man（1894 年首演），收入 Plays Pleasant and Unpleasant（1898）（B533）。"
+    ],
+    "order": "萧伯纳“愉快的戏剧”的第一部。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节与人物待核（B533 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B533"
+  ],
+  "year_source": "B533",
+  "author_source": "B533",
+  "related_works": [
+    "buchengshu",
+    "bulasibangdechuanzhangdezhuanbian",
+    "feibianshehuizhuyilunji"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "武器与人",
+    "cards": [
+      {
+        "title": "1894",
+        "text": "首演"
+      },
+      {
+        "title": "愉快的戏剧",
+        "text": "第一部"
+      },
+      {
+        "title": "背景",
+        "text": "巴尔干"
+      },
+      {
+        "title": "笑料",
+        "text": "爱情与战争的浪漫化"
+      }
+    ]
+  }
+}

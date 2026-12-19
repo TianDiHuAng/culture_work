@@ -1,0 +1,96 @@
+{
+  "id": "feibianshehuizhuyilunji",
+  "title": "费边社会主义论集",
+  "original_title": "Fabian Essays in Socialism",
+  "region": "爱尔兰",
+  "era": "近代",
+  "era_detail": "19世纪80年代",
+  "genre": "论著",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "xiaobona",
+  "author_name": "萧伯纳",
+  "year_display": "1889年",
+  "year_sort": 1889,
+  "background": [
+    "成书（B533）：\"Shaw involved himself in every aspect of its activities, most visibly as editor of one of the classics of British socialism, Fabian Essays in Socialism (1889), to which he also contributed two sections.\"",
+    "背景（B533）：\"He became the force behind the newly founded (1884) Fabian Society, a middle-class socialist group that aimed at the transformation of English society not through revolution but through “permeation” (in Sidney Webb’s term) of the country’s intellectual and political life.\""
+  ],
+  "outline": [
+    "1889 年出版（B533）。",
+    "萧伯纳任编者，并撰写其中两节（B533）。",
+    "被 B533 称为英国社会主义的经典著作之一（B533）。",
+    "背景是 1884 年创立的费边社：一个中产阶级社会主义团体，主张不通过革命、而以“渗透”（西德尼·韦布语）改造英国社会的思想与政治生活（B533）。",
+    "各篇内容 B533 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "萧伯纳",
+      "identity": "编者、撰稿人",
+      "note": "编写其中两节；B533 未载篇名"
+    }
+  ],
+  "themes": [
+    "费边社会主义：以“渗透”而非革命改造社会（B533）。",
+    "英国社会主义的经典（B533）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Bernard Shaw — Encyclopaedia Britannica》（B533）：\"most visibly as editor of one of the classics of British socialism, Fabian Essays in Socialism (1889), to which he also contributed two sections\"",
+      "source": "B533"
+    },
+    {
+      "text": "B533：\"He became the force behind the newly founded (1884) Fabian Society\"",
+      "source": "B533"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "19 世纪英国社会主义思想史的背景。"
+    ],
+    "editions": [
+      "暂译《费边社会主义论集》（通行中译名与版本待核）。",
+      "英文原版 Fabian Essays in Socialism（1889）（B533）。"
+    ],
+    "order": "了解萧伯纳政治思想的主要材料。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "各篇内容待核（B533 仅载编者身份与评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B533"
+  ],
+  "year_source": "B533",
+  "author_source": "B533",
+  "related_works": [
+    "buchengshu",
+    "bulasibangdechuanzhangdezhuanbian",
+    "guangfudefangchan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "费边社会主义论集",
+    "cards": [
+      {
+        "title": "1889",
+        "text": "出版"
+      },
+      {
+        "title": "费边社",
+        "text": "1884年成立"
+      },
+      {
+        "title": "萧伯纳",
+        "text": "编者、撰稿两节"
+      },
+      {
+        "title": "地位",
+        "text": "英国社会主义经典"
+      }
+    ]
+  }
+}

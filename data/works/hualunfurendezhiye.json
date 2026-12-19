@@ -1,0 +1,106 @@
+{
+  "id": "hualunfurendezhiye",
+  "title": "华伦夫人的职业",
+  "original_title": "Mrs. Warren’s Profession",
+  "region": "爱尔兰",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "xiaobona",
+  "author_name": "萧伯纳",
+  "year_display": "1893年写成（1902年首演）",
+  "year_sort": 1893,
+  "background": [
+    "情节（B533）：\"Mrs. Warren’s Profession, written in 1893 but not performed until 1902 because the lord chamberlain, the censor of plays, refused it a license. Its subject is organized prostitution, and its action turns on the discovery by a well-educated young woman that her mother has graduated through the “profession” to become a part proprietor of brothels throughout Europe.\"",
+    "手法（B533）：\"Again, the economic determinants of the situation are emphasized, and the subject is treated remorselessly and without the titillation of fashionable comedies about “fallen women.” As with many of Shaw’s works, the play is, within limits, a drama of ideas, but the vehicle by which these are presented is essentially one of high comedy.\""
+  ],
+  "outline": [
+    "1893 年写成；因掌玺大臣（剧本审查官）拒发执照，直到 1902 年才得首演（B533）。",
+    "主题是有组织的卖淫：剧情围绕一个受过良好教育的年轻女子的发现展开——她的母亲经由这一“职业”发迹，成了欧洲各地多家妓院的股东（B533）。",
+    "剧本再次强调处境的经济决定因素，处理这一题材时毫不留情，没有时髦喜剧写“堕落女人”时的那种挑逗（B533）。",
+    "与萧伯纳的许多作品一样，此剧在一定程度上是“观念剧”，但其载体本质上是高级喜剧（B533）。",
+    "人物姓名 B533 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "华伦夫人",
+      "identity": "主人公的母亲",
+      "note": "经由“职业”成为欧洲多家妓院的股东（B533）"
+    },
+    {
+      "name": "年轻女子",
+      "identity": "主人公",
+      "note": "受过良好教育，发现母亲的职业；B533 未载姓名"
+    }
+  ],
+  "themes": [
+    "社会罪恶：有组织的卖淫及其经济根源（B533）。",
+    "观念剧与高级喜剧（B533）。",
+    "审查制度（B533）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Bernard Shaw — Encyclopaedia Britannica》（B533）：\"Its subject is organized prostitution, and its action turns on the discovery by a well-educated young woman that her mother has graduated through the “profession” to become a part proprietor of brothels throughout Europe.\"",
+      "source": "B533"
+    },
+    {
+      "text": "B533：\"As with many of Shaw’s works, the play is, within limits, a drama of ideas, but the vehicle by which these are presented is essentially one of high comedy.\"",
+      "source": "B533"
+    },
+    {
+      "text": "B533：\"Shaw called these first plays “unpleasant,” because “their dramatic power is used to force the spectator to face unpleasant facts.”\"",
+      "source": "B533"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "社会罪恶题材与审查风波的背景。"
+    ],
+    "editions": [
+      "通行中译《华伦夫人的职业》（译名与版本待核）。",
+      "英文原版 Mrs. Warren’s Profession（1893 年写成，1902 年首演），收入 Plays Pleasant and Unpleasant（1898）（B533）。"
+    ],
+    "order": "萧伯纳“不愉快的戏剧”之一，可与《鳏夫的房产》一起读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "人物姓名与情节细节待核（B533 仅载概述）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B533"
+  ],
+  "year_source": "B533",
+  "author_source": "B533",
+  "related_works": [
+    "buchengshu",
+    "bulasibangdechuanzhangdezhuanbian",
+    "feibianshehuizhuyilunji"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "华伦夫人的职业",
+    "cards": [
+      {
+        "title": "1893",
+        "text": "写成"
+      },
+      {
+        "title": "1902",
+        "text": "首演"
+      },
+      {
+        "title": "主题",
+        "text": "有组织的卖淫"
+      },
+      {
+        "title": "审查",
+        "text": "拒发执照"
+      }
+    ]
+  }
+}
