@@ -1,0 +1,94 @@
+{
+  "id": "pingguoche",
+  "title": "苹果车",
+  "original_title": "The Apple Cart",
+  "region": "爱尔兰",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "喜剧",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "xiaobona",
+  "author_name": "萧伯纳",
+  "year_display": "1929年（首演）",
+  "year_sort": 1929,
+  "background": [
+    "成书（B534）：\"Then he produced The Apple Cart (performed 1929), a futuristic high comedy that emphasizes Shaw’s inner conflicts between his lifetime of radical politics and his essentially conservative mistrust of the common man’s ability to govern himself.\""
+  ],
+  "outline": [
+    "1929 年首演（B534）。",
+    "一部未来主义的高级喜剧，突出了萧伯纳的内心冲突：一边是他毕生的激进政治，一边是他本质上保守的、对普通人自治能力的不信任（B534）。",
+    "情节与人物 B534 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B534 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "激进政治与保守的不信任之间的冲突（B534）。",
+    "普通人的自治能力（B534）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Bernard Shaw: International importance — Encyclopaedia Britannica》（B534）：\"Then he produced The Apple Cart (performed 1929), a futuristic high comedy that emphasizes Shaw’s inner conflicts between his lifetime of radical politics and his essentially conservative mistrust of the common man’s ability to govern himself.\"",
+      "source": "B534"
+    },
+    {
+      "text": "B534：\"In his later plays Shaw intensified his explorations into tragicomic and nonrealistic symbolism.\"（就后期剧作而言）",
+      "source": "B534"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B534 未载更多情节信息，阅读难点待核。"
+    ],
+    "editions": [
+      "通行中译《苹果车》（译名与版本待核）。",
+      "英文原版 The Apple Cart（1929 年首演）（B534）。"
+    ],
+    "order": "萧伯纳后期剧作之一。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节与人物待核（B534 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B533",
+    "B534"
+  ],
+  "year_source": "B534",
+  "author_source": "B533",
+  "related_works": [
+    "andeluokelesiyushizi",
+    "babalashaoxiao",
+    "congmingnvrendezhinan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "苹果车",
+    "cards": [
+      {
+        "title": "1929",
+        "text": "首演"
+      },
+      {
+        "title": "未来主义",
+        "text": "高级喜剧"
+      },
+      {
+        "title": "激进政治",
+        "text": "内心冲突"
+      },
+      {
+        "title": "不信任",
+        "text": "B534"
+      }
+    ]
+  }
+}

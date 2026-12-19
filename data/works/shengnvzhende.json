@@ -1,0 +1,112 @@
+{
+  "id": "shengnvzhende",
+  "title": "圣女贞德",
+  "original_title": "Saint Joan",
+  "region": "爱尔兰",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "xiaobona",
+  "author_name": "萧伯纳",
+  "year_display": "1923年（首演）",
+  "year_sort": 1923,
+  "background": [
+    "成书（B534）：\"The canonization of Joan of Arc in 1920 reawakened within Shaw ideas for a chronicle play about her. In the resulting masterpiece, Saint Joan (performed 1923), the Maid is treated not only as a Roman Catholic saint and martyr but as a combination of practical mystic, heretical saint, and inspired genius.\"",
+    "主题（B534）：\"Joan, as the superior being “crushed between those mighty forces, the Church and the Law,” is the personification of the tragic heroine; her death embodies the paradox that humankind fears—and often kills—its saints and heroes and will go on doing so until the very higher moral qualities it fears become the general condition of man through a process of evolutionary change.\"",
+    "影响（B534）：\"Acclaim for Saint Joan led to the awarding of the 1925 Nobel Prize for Literature to Shaw (he refused the award).\""
+  ],
+  "outline": [
+    "1923 年首演（B534）。",
+    "1920 年贞德被封为圣徒，重新唤起萧伯纳写一部关于她的编年史剧的构想；此剧是最终产生的杰作（B534）。",
+    "剧中的少女不仅被写成罗马天主教的圣徒与殉道者，还是务实的神秘主义者、异端圣徒与受神启的天才的结合（B534）。",
+    "贞德作为“被教会与法律这两股强大力量碾碎”的优越者，是悲剧女主人公的化身；她的死体现了一个悖论：人类畏惧——并常常杀害——自己的圣徒与英雄，而且还会继续如此，直到它所畏惧的更高的道德品质经由进化的变革成为人类的普遍状态（B534）。",
+    "此剧得到的赞誉促成了 1925 年诺贝尔文学奖授予萧伯纳；B534 称他拒绝了奖项（B534）。",
+    "情节细节 B534 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "贞德",
+      "identity": "主人公",
+      "note": "圣徒、殉道者、务实的神秘主义者与受神启的天才；被教会与法律碾碎（B534）"
+    }
+  ],
+  "themes": [
+    "人类畏惧并杀害自己的圣徒与英雄（B534）。",
+    "教会与法律（B534）。",
+    "悲剧女主人公（B534）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Bernard Shaw: International importance — Encyclopaedia Britannica》（B534）：\"In the resulting masterpiece, Saint Joan (performed 1923), the Maid is treated not only as a Roman Catholic saint and martyr but as a combination of practical mystic, heretical saint, and inspired genius.\"",
+      "source": "B534"
+    },
+    {
+      "text": "B534：\"Acclaim for Saint Joan led to the awarding of the 1925 Nobel Prize for Literature to Shaw (he refused the award).\"",
+      "source": "B534"
+    },
+    {
+      "text": "B534：总评将《圣女贞德》列为萧伯纳最伟大的舞台作品之一。",
+      "source": "B534"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "15 世纪英法百年战争与教会审判的历史背景。",
+      "悲剧性与萧伯纳式反讽的并存。"
+    ],
+    "editions": [
+      "通行中译《圣女贞德》（译名与版本待核）。",
+      "英文原版 Saint Joan（1923 年首演）（B534）。"
+    ],
+    "order": "萧伯纳的首选之一。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节细节待核（B534 仅载概述）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B533",
+    "B534"
+  ],
+  "year_source": "B534",
+  "author_source": "B533",
+  "related_works": [
+    "andeluokelesiyushizi",
+    "babalashaoxiao",
+    "congmingnvrendezhinan"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "圣女贞德",
+    "root": {
+      "label": "悲剧女主人公"
+    },
+    "children": [
+      {
+        "label": "1923",
+        "sub": "首演"
+      },
+      {
+        "label": "编年史剧",
+        "sub": "杰作"
+      },
+      {
+        "label": "圣徒与殉道者",
+        "sub": "异端与天才"
+      },
+      {
+        "label": "教会与法律",
+        "sub": "被碾碎"
+      },
+      {
+        "label": "1925",
+        "sub": "诺贝尔奖"
+      }
+    ]
+  }
+}

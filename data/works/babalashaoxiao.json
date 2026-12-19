@@ -1,0 +1,105 @@
+{
+  "id": "babalashaoxiao",
+  "title": "巴巴拉少校",
+  "original_title": "Major Barbara",
+  "region": "爱尔兰",
+  "era": "现当代",
+  "era_detail": "20世纪初",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "xiaobona",
+  "author_name": "萧伯纳",
+  "year_display": "1905年（首演）",
+  "year_sort": 1905,
+  "background": [
+    "情节（B534）：\"In Major Barbara (performed 1905), Shaw has his heroine, a major in the Salvation Army, discover that her estranged father, a munitions manufacturer, may be a dealer in death but that his principles and practice, however unorthodox, are religious in the highest sense, while those of the Salvation Army require the hypocrisies of often-false public confession and the donations of the distillers and the armourers against which it inveighs.\"",
+    "背景（B534）：\"Shaw continued, through high comedy, to explore religious consciousness and to point out society’s complicity in its own evils.\""
+  ],
+  "outline": [
+    "1905 年首演（B534）。",
+    "女主人公是救世军的少校，她发现自己疏远的父亲——一个军火制造商——也许是死亡贩子，但其原则与实践无论多么不合正统，在最高意义上却是宗教性的（B534）。",
+    "而救世军的原则与实践却需要往往是虚假的公开忏悔这类伪善，以及它所痛斥的酿酒商与军火商的捐助（B534）。",
+    "与同时期剧作一样，萧伯纳借高级喜剧探索宗教意识，指出社会对自身罪恶的同谋关系（B534）。",
+    "人物姓名 B534 未载（女主人公姓名据书名），待核。"
+  ],
+  "characters": [
+    {
+      "name": "巴巴拉",
+      "identity": "女主人公，救世军少校",
+      "note": "发现父亲的生意与救世军的真相；姓名据书名"
+    },
+    {
+      "name": "父亲",
+      "identity": "军火制造商",
+      "note": "死亡贩子，但其原则在最高意义上是宗教性的；B534 未载姓名"
+    }
+  ],
+  "themes": [
+    "宗教与金钱：什么才是真正的宗教性（B534）。",
+    "社会对自身罪恶的同谋（B534）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Bernard Shaw: International importance — Encyclopaedia Britannica》（B534）：\"In Major Barbara (performed 1905), Shaw has his heroine, a major in the Salvation Army, discover that her estranged father, a munitions manufacturer, may be a dealer in death but that his principles and practice, however unorthodox, are religious in the highest sense\"",
+      "source": "B534"
+    },
+    {
+      "text": "B534：总评将《巴巴拉少校》列为萧伯纳最伟大的舞台作品之一，称其具有同代剧作家无可比拟的严肃性与散文之美。",
+      "source": "B534"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "思辨性的宗教与伦理争论。"
+    ],
+    "editions": [
+      "通行中译《巴巴拉少校》（译名与版本待核）。",
+      "英文原版 Major Barbara（1905 年首演）（B534）。"
+    ],
+    "order": "萧伯纳后期剧作的首选之一。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "人物姓名与情节细节待核（B534 仅载概述）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B533",
+    "B534"
+  ],
+  "year_source": "B534",
+  "author_source": "B533",
+  "related_works": [
+    "andeluokelesiyushizi",
+    "congmingnvrendezhinan",
+    "maihuanv"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "巴巴拉少校",
+    "root": {
+      "label": "宗教与金钱"
+    },
+    "children": [
+      {
+        "label": "1905",
+        "sub": "首演"
+      },
+      {
+        "label": "巴巴拉",
+        "sub": "救世军少校"
+      },
+      {
+        "label": "父亲",
+        "sub": "军火制造商"
+      },
+      {
+        "label": "救世军",
+        "sub": "伪善与捐款"
+      }
+    ]
+  }
+}

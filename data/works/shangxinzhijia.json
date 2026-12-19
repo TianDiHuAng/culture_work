@@ -1,0 +1,96 @@
+{
+  "id": "shangxinzhijia",
+  "title": "伤心之家",
+  "original_title": "Heartbreak House",
+  "region": "爱尔兰",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "xiaobona",
+  "author_name": "萧伯纳",
+  "year_display": "1920年（首演）",
+  "year_sort": 1920,
+  "background": [
+    "成书（B534）：\"In Heartbreak House (performed 1920), Shaw exposed, in a country-house setting on the eve of war, the spiritual bankruptcy of the generation responsible for the war’s bloodshed.\"",
+    "背景（B534）：\"World War I was a watershed for Shaw. At first he ceased writing plays, publishing instead a controversial pamphlet, “Common Sense About the War,” which called Great Britain and its allies equally culpable with the Germans and argued for negotiation and peace. His antiwar speeches made him notorious and the target of much criticism.\""
+  ],
+  "outline": [
+    "1920 年首演（B534）。",
+    "以战前的一个乡间宅邸为场景，揭露了对战争流血负有责任的那一代人的精神破产（B534）。",
+    "第一次世界大战对萧伯纳是一个分水岭：他一度停写剧本，出版争议性的小册子《关于战争的常识》，反战演说使他声名狼藉并成为众矢之的（B534）。",
+    "人物与情节细节 B534 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B534 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "一代人的精神破产（B534）。",
+    "战争与知识分子的责任（B534，就背景而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Bernard Shaw: International importance — Encyclopaedia Britannica》（B534）：\"In Heartbreak House (performed 1920), Shaw exposed, in a country-house setting on the eve of war, the spiritual bankruptcy of the generation responsible for the war’s bloodshed.\"",
+      "source": "B534"
+    },
+    {
+      "text": "B534：总评将《伤心之家》列为萧伯纳最伟大的舞台作品之一。",
+      "source": "B534"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "战前英国上流社会乡间宅邸的场景与战争前夕的氛围。"
+    ],
+    "editions": [
+      "通行中译《伤心之家》（译名与版本待核）。",
+      "英文原版 Heartbreak House（1920 年首演）（B534）。"
+    ],
+    "order": "萧伯纳后期剧作的首选之一。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "人物与情节细节待核（B534 仅载概述）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B533",
+    "B534"
+  ],
+  "year_source": "B534",
+  "author_source": "B533",
+  "related_works": [
+    "andeluokelesiyushizi",
+    "babalashaoxiao",
+    "congmingnvrendezhinan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "伤心之家",
+    "cards": [
+      {
+        "title": "1920",
+        "text": "首演"
+      },
+      {
+        "title": "场景",
+        "text": "战前乡间宅邸"
+      },
+      {
+        "title": "主题",
+        "text": "一代人的精神破产"
+      },
+      {
+        "title": "背景",
+        "text": "第一次世界大战"
+      }
+    ]
+  }
+}

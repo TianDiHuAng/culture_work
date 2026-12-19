@@ -1,0 +1,113 @@
+{
+  "id": "renyuchaooren",
+  "title": "人与超人",
+  "original_title": "Man and Superman",
+  "region": "爱尔兰",
+  "era": "现当代",
+  "era_detail": "20世纪初",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "xiaobona",
+  "author_name": "萧伯纳",
+  "year_display": "1905年（首演）",
+  "year_sort": 1905,
+  "background": [
+    "成书（B534）：\"In Man and Superman (performed 1905) Shaw expounded his philosophy that humanity is the latest stage in a purposeful and eternal evolutionary movement of the “life force” toward ever-higher life forms. The play’s hero, Jack Tanner, is bent on pursuing his own spiritual development in accordance with this philosophy as he flees the determined marital pursuit of the heroine, Ann Whitefield.\"",
+    "结局（B534）：\"In the end Jack ruefully allows himself to be captured in marriage by Ann upon recognizing that she herself is a powerful instrument of the “life force,” since the continuation and thus the destiny of the human race lies ultimately in her and other women’s reproductive capacity.\"",
+    "形式（B534）：\"The play’s nonrealistic third act, the “Don Juan in Hell” dream scene, is spoken theatre at its most operatic and is often performed independently as a separate piece.\""
+  ],
+  "outline": [
+    "1905 年首演（B534）。",
+    "萧伯纳在其中阐述他的哲学：人类是“生命力”朝着更高级生命形式的有目的、永恒的进化运动的最新阶段（B534）。",
+    "主人公杰克·坦纳一心按照这一哲学追求自己的精神发展，一边躲避女主人公安·怀特菲尔德坚决的婚姻追逐（B534）。",
+    "最后杰克承认安本人正是“生命力”的强大工具——人类的延续、因而人类的命运最终系于她和其他女性的生育能力——于是无可奈何地在婚姻中被她俘获（B534）。",
+    "第三幕“地狱中的唐璜”梦境场面是非写实的话剧，极富歌剧性，常被单独抽出上演（B534）。",
+    "情节细节 B534 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "杰克·坦纳",
+      "identity": "主人公",
+      "note": "追求自己的精神发展，躲避婚姻的追逐（B534）"
+    },
+    {
+      "name": "安·怀特菲尔德",
+      "identity": "女主人公",
+      "note": "坚决追求婚姻，是“生命力”的强大工具（B534）"
+    }
+  ],
+  "themes": [
+    "生命力哲学：朝更高级生命形式的进化（B534）。",
+    "两性冲突：精神的创造者与生物延续的守护者（B533、B534）。",
+    "非写实戏剧：“地狱中的唐璜”（B534）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Bernard Shaw: International importance — Encyclopaedia Britannica》（B534）：\"In Man and Superman (performed 1905) Shaw expounded his philosophy that humanity is the latest stage in a purposeful and eternal evolutionary movement of the “life force” toward ever-higher life forms.\"",
+      "source": "B534"
+    },
+    {
+      "text": "B534：\"The play’s nonrealistic third act, the “Don Juan in Hell” dream scene, is spoken theatre at its most operatic and is often performed independently as a separate piece.\"",
+      "source": "B534"
+    },
+    {
+      "text": "B534：总评将此剧的“地狱中的唐璜”一场列为萧伯纳最伟大的舞台作品之一。",
+      "source": "B534"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "篇幅宏大，“地狱中的唐璜”一场思辨密集。",
+      "生命力哲学与创造性进化的观念。"
+    ],
+    "editions": [
+      "通行中译《人与超人》（译名与版本待核）。",
+      "英文原版 Man and Superman（1905 年首演）（B534）。"
+    ],
+    "order": "萧伯纳哲学剧的首选。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节细节待核（B534 仅载概述）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B533",
+    "B534"
+  ],
+  "year_source": "B534",
+  "author_source": "B533",
+  "related_works": [
+    "andeluokelesiyushizi",
+    "babalashaoxiao",
+    "congmingnvrendezhinan"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "人与超人",
+    "root": {
+      "label": "生命力"
+    },
+    "children": [
+      {
+        "label": "1905",
+        "sub": "首演"
+      },
+      {
+        "label": "杰克·坦纳",
+        "sub": "躲避婚姻"
+      },
+      {
+        "label": "安·怀特菲尔德",
+        "sub": "坚决追求"
+      },
+      {
+        "label": "第三幕",
+        "sub": "地狱中的唐璜"
+      }
+    ]
+  }
+}

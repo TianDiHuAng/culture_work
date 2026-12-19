@@ -1,0 +1,94 @@
+{
+  "id": "yishengdekunjing",
+  "title": "医生的困境",
+  "original_title": "The Doctor’s Dilemma",
+  "region": "爱尔兰",
+  "era": "现当代",
+  "era_detail": "20世纪初",
+  "genre": "喜剧",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "xiaobona",
+  "author_name": "萧伯纳",
+  "year_display": "1906年（首演）",
+  "year_sort": 1906,
+  "background": [
+    "成书（B534）：\"In The Doctor’s Dilemma (performed 1906), Shaw produced a satire upon the medical profession (representing the self-protection of professions in general) and upon both the artistic temperament and the public’s inability to separate it from the artist’s achievement.\""
+  ],
+  "outline": [
+    "1906 年首演（B534）。",
+    "对医学界的一篇讽刺——它代表了一切职业的自我保护——同时也讽刺艺术家的气质，以及公众无力把这种气质与艺术家的成就分开（B534）。",
+    "情节与人物 B534 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B534 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "职业的自我保护（B534）。",
+    "艺术家的气质与成就之别（B534）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Bernard Shaw: International importance — Encyclopaedia Britannica》（B534）：\"In The Doctor’s Dilemma (performed 1906), Shaw produced a satire upon the medical profession (representing the self-protection of professions in general)\"",
+      "source": "B534"
+    },
+    {
+      "text": "B534：\"Shaw continued, through high comedy, to explore religious consciousness and to point out society’s complicity in its own evils.\"（就同时期剧作而言）",
+      "source": "B534"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B534 未载更多情节信息，阅读难点待核。"
+    ],
+    "editions": [
+      "通行中译《医生的困境》（译名与版本待核）。",
+      "英文原版 The Doctor’s Dilemma（1906 年首演）（B534）。"
+    ],
+    "order": "可与《巴巴拉少校》对读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节与人物待核（B534 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B533",
+    "B534"
+  ],
+  "year_source": "B534",
+  "author_source": "B533",
+  "related_works": [
+    "andeluokelesiyushizi",
+    "babalashaoxiao",
+    "congmingnvrendezhinan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "医生的困境",
+    "cards": [
+      {
+        "title": "1906",
+        "text": "首演"
+      },
+      {
+        "title": "讽刺",
+        "text": "医学界"
+      },
+      {
+        "title": "职业",
+        "text": "自我保护"
+      },
+      {
+        "title": "艺术家",
+        "text": "气质与成就"
+      }
+    ]
+  }
+}

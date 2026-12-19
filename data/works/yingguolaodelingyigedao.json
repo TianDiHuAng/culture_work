@@ -1,0 +1,94 @@
+{
+  "id": "yingguolaodelingyigedao",
+  "title": "英国佬的另一个岛",
+  "original_title": "John Bull’s Other Island",
+  "region": "爱尔兰",
+  "era": "现当代",
+  "era_detail": "20世纪初",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "xiaobona",
+  "author_name": "萧伯纳",
+  "year_display": "1904年（首演）",
+  "year_sort": 1904,
+  "background": [
+    "成书（B534）：\"Shaw had already become established as a major playwright on the Continent by the performance of his plays there, but, curiously, his reputation lagged in England. It was only with the production of John Bull’s Other Island (performed 1904) in London, with a special performance for Edward VII, that Shaw’s stage reputation was belatedly made in England.\""
+  ],
+  "outline": [
+    "1904 年首演（B534）。",
+    "萧伯纳早已凭其剧作在欧洲大陆的上演成为重要剧作家，但在英国的声誉却迟迟落后；直到此剧在伦敦上演，并为爱德华七世举行专场，他的舞台声誉才在英国姗姗来迟地确立（B534）。",
+    "情节与人物 B534 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B534 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "英国声誉的转折点（B534）。",
+    "“英国佬”与另一个岛：英格兰与爱尔兰（据书名推断，待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Bernard Shaw: International importance — Encyclopaedia Britannica》（B534）：\"It was only with the production of John Bull’s Other Island (performed 1904) in London, with a special performance for Edward VII, that Shaw’s stage reputation was belatedly made in England.\"",
+      "source": "B534"
+    },
+    {
+      "text": "B534：\"Shaw had already become established as a major playwright on the Continent by the performance of his plays there, but, curiously, his reputation lagged in England.\"",
+      "source": "B534"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B534 未载内容信息，阅读难点待核。"
+    ],
+    "editions": [
+      "通行中译《英国佬的另一个岛》（译名与版本待核）。",
+      "英文原版 John Bull’s Other Island（1904 年首演）（B534）。"
+    ],
+    "order": "了解萧伯纳在英国声誉确立的一部。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节与人物待核（B534 仅载其上演的意义）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B533",
+    "B534"
+  ],
+  "year_source": "B534",
+  "author_source": "B533",
+  "related_works": [
+    "andeluokelesiyushizi",
+    "babalashaoxiao",
+    "congmingnvrendezhinan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "英国佬的另一个岛",
+    "cards": [
+      {
+        "title": "1904",
+        "text": "伦敦首演"
+      },
+      {
+        "title": "专场",
+        "text": "爱德华七世"
+      },
+      {
+        "title": "意义",
+        "text": "英国声誉确立"
+      },
+      {
+        "title": "情节",
+        "text": "B534 未载，待核"
+      }
+    ]
+  }
+}

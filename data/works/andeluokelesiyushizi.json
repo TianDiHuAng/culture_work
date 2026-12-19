@@ -1,0 +1,96 @@
+{
+  "id": "andeluokelesiyushizi",
+  "title": "安德洛克勒斯与狮子",
+  "original_title": "Androcles and the Lion",
+  "region": "爱尔兰",
+  "era": "现当代",
+  "era_detail": "20世纪10年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "xiaobona",
+  "author_name": "萧伯纳",
+  "year_display": "1912年（首演）",
+  "year_sort": 1912,
+  "background": [
+    "成书（B534）：\"In Androcles and the Lion (performed 1912), Shaw dealt with true and false religious exaltation in a philosophical play about early Christianity. Its central theme, examined through a group of early Christians condemned to the arena, is that one must have something worth dying for—an end outside oneself—in order to make life worth living.\""
+  ],
+  "outline": [
+    "1912 年首演（B534）。",
+    "一部关于早期基督教的哲理剧，处理真正的与虚假的宗教狂喜（B534）。",
+    "中心主题通过一群被判送进竞技场的早期基督徒来考察：人必须有值得为之死的东西——一个自身之外的目的——生命才有意义（B534）。",
+    "人物与情节细节 B534 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "安德洛克勒斯",
+      "identity": "主人公（据书名）",
+      "note": "B534 未载经历"
+    },
+    {
+      "name": "早期基督徒",
+      "identity": "人物群像",
+      "note": "被判送进竞技场（B534）"
+    }
+  ],
+  "themes": [
+    "值得为之死的东西（B534）。",
+    "真与假的宗教狂喜（B534）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Bernard Shaw: International importance — Encyclopaedia Britannica》（B534）：\"Its central theme, examined through a group of early Christians condemned to the arena, is that one must have something worth dying for—an end outside oneself—in order to make life worth living.\"",
+      "source": "B534"
+    },
+    {
+      "text": "B534：\"Shaw dealt with true and false religious exaltation in a philosophical play about early Christianity.\"",
+      "source": "B534"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "早期基督教与罗马竞技场的背景。"
+    ],
+    "editions": [
+      "通行中译《安德洛克勒斯与狮子》（译名与版本待核）。",
+      "英文原版 Androcles and the Lion（1912 年首演）（B534）。"
+    ],
+    "order": "了解萧伯纳宗教题材的一部。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "人物与情节细节待核（B534 仅载概述）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B533",
+    "B534"
+  ],
+  "year_source": "B534",
+  "author_source": "B533",
+  "related_works": [
+    "babalashaoxiao",
+    "congmingnvrendezhinan",
+    "maihuanv"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "安德洛克勒斯与狮子",
+    "cards": [
+      {
+        "title": "1912",
+        "text": "首演"
+      },
+      {
+        "title": "哲理剧",
+        "text": "早期基督教"
+      },
+      {
+        "title": "主题",
+        "text": "值得为之死的东西"
+      }
+    ]
+  }
+}

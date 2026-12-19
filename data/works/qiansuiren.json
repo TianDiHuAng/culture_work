@@ -1,0 +1,95 @@
+{
+  "id": "qiansuiren",
+  "title": "千岁人",
+  "original_title": "Back to Methuselah",
+  "region": "爱尔兰",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "系列剧（五部）",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "xiaobona",
+  "author_name": "萧伯纳",
+  "year_display": "1922年",
+  "year_sort": 1922,
+  "background": [
+    "成书（B534）：\"Attempting to keep from falling into “the bottomless pit of an utterly discouraging pessimism,” Shaw wrote five linked plays under the collective title Back to Methuselah (1922). They expound his philosophy of creative evolution in an extended dramatic parable that progresses through time from the Garden of Eden to 31,920 ce.\""
+  ],
+  "outline": [
+    "1922 年出版（B534）。",
+    "萧伯纳为不使自己落入“彻底令人沮丧的悲观主义的无底深渊”，以总题《千岁人》写了五部相连的剧本（B534）。",
+    "它们以一部绵长的戏剧寓言阐述他创造性进化的哲学，时间从伊甸园一直推进到公元 31920 年（B534）。",
+    "各部内容 B534 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B534 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "创造性进化（B534）。",
+    "反对彻底的悲观主义（B534）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Bernard Shaw: International importance — Encyclopaedia Britannica》（B534）：\"They expound his philosophy of creative evolution in an extended dramatic parable that progresses through time from the Garden of Eden to 31,920 ce.\"",
+      "source": "B534"
+    },
+    {
+      "text": "B534：\"Attempting to keep from falling into “the bottomless pit of an utterly discouraging pessimism,” Shaw wrote five linked plays under the collective title Back to Methuselah (1922).\"",
+      "source": "B534"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "五部连环剧的篇幅与跨越数万年的寓言结构。"
+    ],
+    "editions": [
+      "通行中译《千岁人》（译名与版本待核；直译为“回到玛土撒拉”）。",
+      "英文原版 Back to Methuselah（1922）（B534）。"
+    ],
+    "order": "了解萧伯纳进化哲学的集大成之作。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "各部内容待核（B534 仅载概述）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B533",
+    "B534"
+  ],
+  "year_source": "B534",
+  "author_source": "B533",
+  "related_works": [
+    "andeluokelesiyushizi",
+    "babalashaoxiao",
+    "congmingnvrendezhinan"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "千岁人",
+    "steps": [
+      {
+        "title": "1922",
+        "text": "出版"
+      },
+      {
+        "title": "五部连环剧",
+        "text": "总题"
+      },
+      {
+        "title": "时间",
+        "text": "伊甸园至公元31920年"
+      },
+      {
+        "title": "思想",
+        "text": "创造性进化"
+      }
+    ]
+  }
+}

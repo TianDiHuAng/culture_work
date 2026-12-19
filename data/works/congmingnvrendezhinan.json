@@ -1,0 +1,95 @@
+{
+  "id": "congmingnvrendezhinan",
+  "title": "聪明女人的社会主义和资本主义指南",
+  "original_title": "The Intelligent Woman’s Guide to Socialism and Capitalism",
+  "region": "爱尔兰",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "政治论著",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "xiaobona",
+  "author_name": "萧伯纳",
+  "year_display": "1928年",
+  "year_sort": 1928,
+  "background": [
+    "成书（B534）：\"For the next five years, he wrote nothing for the theatre but worked on his collected edition of 1930–38 and the encyclopaedic political tract “The Intelligent Woman’s Guide to Socialism and Capitalism” (1928).\""
+  ],
+  "outline": [
+    "1928 年出版（B534）。",
+    "一部百科全书式的政治论著（B534）。",
+    "写成于《圣女贞德》之后停写剧本的五年间，当时他同时在整理 1930 至 1938 年出版的全集（B534）。",
+    "内容细节 B534 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "萧伯纳",
+      "identity": "作者",
+      "note": "论述社会主义与资本主义；B534 未载具体内容"
+    }
+  ],
+  "themes": [
+    "社会主义与资本主义（B534，据书名）。",
+    "面向女性的政治论述（B534，据书名）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Bernard Shaw: International importance — Encyclopaedia Britannica》（B534）：\"the encyclopaedic political tract “The Intelligent Woman’s Guide to Socialism and Capitalism” (1928)\"",
+      "source": "B534"
+    },
+    {
+      "text": "B534：\"Shaw was also the most trenchant pamphleteer since Swift\"（就作者的政论而言）",
+      "source": "B534"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "政治经济论述的篇幅与术语。"
+    ],
+    "editions": [
+      "暂译《聪明女人的社会主义和资本主义指南》（通行中译名与版本待核）。",
+      "英文原版 The Intelligent Woman’s Guide to Socialism and Capitalism（1928）（B534）。"
+    ],
+    "order": "了解萧伯纳政治思想的主要材料。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "内容细节待核（B534 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B533",
+    "B534"
+  ],
+  "year_source": "B534",
+  "author_source": "B533",
+  "related_works": [
+    "andeluokelesiyushizi",
+    "babalashaoxiao",
+    "maihuanv"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "聪明女人的社会主义和资本主义指南",
+    "cards": [
+      {
+        "title": "1928",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "政治论著"
+      },
+      {
+        "title": "特点",
+        "text": "百科全书式"
+      },
+      {
+        "title": "停写剧本",
+        "text": "五年之间"
+      }
+    ]
+  }
+}
