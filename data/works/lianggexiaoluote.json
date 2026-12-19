@@ -1,0 +1,102 @@
+{
+  "id": "lianggexiaoluote",
+  "title": "两个小洛特",
+  "original_title": "Das doppelte Lottchen（英译 The Double Lottie）",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "kaisitena",
+  "author_name": "埃里希·凯斯特纳",
+  "year_display": "1950年",
+  "year_sort": 1950,
+  "background": [
+    "成书（B561）：\"His post-World War II works are characterized by a greater emphasis on social philosophy but do not sacrifice their elegance and entertaining qualities. These include Das doppelte Lottchen (1950; “The Double Lottie”)\""
+  ],
+  "outline": [
+    "1950 年出版，属于凯斯特纳战后的作品（B561）。",
+    "战后作品更注重社会哲理，但并不牺牲优雅与趣味（B561）。",
+    "情节内容 B561 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "两个小洛特",
+      "identity": "主人公",
+      "note": "题名中的人物；B561 未载情节。"
+    },
+    {
+      "name": "埃里希·凯斯特纳",
+      "identity": "作者",
+      "note": "战后作品更重社会哲理（B561）。"
+    }
+  ],
+  "themes": [
+    "B561 未载具体主题，待核。",
+    "战后作品：社会哲理与优雅趣味并存（B561）。"
+  ],
+  "influence": [
+    {
+      "text": "《Erich Kästner — Encyclopaedia Britannica》（B561）：\"These include Das doppelte Lottchen (1950; “The Double Lottie”)\"",
+      "source": "B561"
+    },
+    {
+      "text": "B561：凯斯特纳的童书以幽默和尊重孩子的道德认真著称；此书常被视为其儿童故事之一（通说，B561 未载体裁）。",
+      "source": "B561"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B561 仅列书名与总评）。"
+    ],
+    "editions": [
+      "通行中译《两个小洛特》（版本待核）。",
+      "德文原版 Das doppelte Lottchen（1950）（B561）。"
+    ],
+    "order": "可与《埃米尔擒贼记》对读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "体裁（儿童小说）为通说，B561 未载。",
+    "情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B561"
+  ],
+  "year_source": "B561",
+  "author_source": "B561",
+  "related_works": [
+    "aimierqinzeiji",
+    "fabian"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "两个小洛特",
+    "cards": [
+      {
+        "title": "1950",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "小说"
+      },
+      {
+        "title": "时期",
+        "text": "战后作品"
+      },
+      {
+        "title": "特点",
+        "text": "更重社会哲理"
+      },
+      {
+        "title": "不失",
+        "text": "优雅与趣味"
+      }
+    ]
+  }
+}

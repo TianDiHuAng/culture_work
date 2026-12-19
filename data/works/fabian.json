@@ -1,0 +1,100 @@
+{
+  "id": "fabian",
+  "title": "法比安",
+  "original_title": "Fabian",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "kaisitena",
+  "author_name": "埃里希·凯斯特纳",
+  "year_display": "1931年",
+  "year_sort": 1931,
+  "background": [
+    "成书（B561）：\"He also wrote the remarkable tragic novel Fabian (1931).\""
+  ],
+  "outline": [
+    "1931 年出版，B561 称之为一部出色（remarkable）的悲剧小说（B561）。",
+    "情节内容 B561 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "法比安",
+      "identity": "主人公",
+      "note": "题名中的人物；B561 未载情节。"
+    },
+    {
+      "name": "埃里希·凯斯特纳",
+      "identity": "作者",
+      "note": "以讽刺作家、诗人和小说家著称，特别以童书知名（B561）。"
+    }
+  ],
+  "themes": [
+    "悲剧（B561）。",
+    "内容 B561 未载，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Erich Kästner — Encyclopaedia Britannica》（B561）：\"He also wrote the remarkable tragic novel Fabian (1931).\"",
+      "source": "B561"
+    },
+    {
+      "text": "B561：1933 年以前凯斯特纳发表了四卷轻快而根本上严肃的诗集。",
+      "source": "B561"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B561 仅载一句）。"
+    ],
+    "editions": [
+      "通行中译《法比安》（版本待核）。",
+      "德文原版 Fabian（1931）（B561）。"
+    ],
+    "order": "凯斯特纳成人小说的代表，可在童书之外参看。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B561"
+  ],
+  "year_source": "B561",
+  "author_source": "B561",
+  "related_works": [
+    "aimierqinzeiji",
+    "lianggexiaoluote"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "法比安",
+    "cards": [
+      {
+        "title": "1931",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "性质",
+        "text": "悲剧小说"
+      },
+      {
+        "title": "评价",
+        "text": "出色（remarkable）"
+      },
+      {
+        "title": "此前",
+        "text": "四卷诗集"
+      }
+    ]
+  }
+}
