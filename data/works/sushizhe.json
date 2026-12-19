@@ -1,0 +1,106 @@
+{
+  "id": "sushizhe",
+  "title": "素食者",
+  "original_title": "Chaesikjuuija（英译 The Vegetarian, 2015）",
+  "region": "韩国",
+  "era": "现当代",
+  "era_detail": "21世纪头十年",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "韩语",
+  "author_id": "hanjiang",
+  "author_name": "韩江",
+  "year_display": "2007年（英译 2015 年）",
+  "year_sort": 2007,
+  "background": [
+    "成书（B579）：\"Chaesikjuuija (2007; The Vegetarian, 2015) was the first of her novels to be translated into English, and it won the International Booker Prize in 2016. It originated in 1997 as the short story “Nae yeojaui yeolmae” (“The Fruit of My Woman”). Examining issues such as body horror, mental illness, consent, and misogyny, the novel tells the story of a young woman who stops eating meat, which has disturbing consequences. After her family attempts to force-feed her, she stops eating altogether. Some critics interpreted the protagonist’s rebellion and her family’s response as a metaphor for colonial rebellion and the violence of imperialism. In 2009 the novel was adapted into a film, directed by Lim Woo-seong.\""
+  ],
+  "outline": [
+    "2007 年出版（英译 2015 年），是韩江第一部被译成英文的小说，2016 年获国际布克奖（B579）。",
+    "它源自 1997 年的短篇《我女人的果实》（暂译）（B579）。",
+    "小说考察身体恐怖、精神疾病、同意和厌女等问题，讲一个年轻女子不再吃肉并由此带来令人不安后果的故事；家人试图强行喂食后，她干脆完全不吃了（B579）。",
+    "一些评论者把主人公的反叛及其家人的反应解读为殖民反抗与帝国主义暴力的隐喻（B579）。",
+    "2009 年小说被改编成电影，导演 Lim Woo-seong（B579）。"
+  ],
+  "characters": [
+    {
+      "name": "年轻女子",
+      "identity": "主人公",
+      "note": "不再吃肉，最终彻底绝食（B579；姓名 B579 未载）。"
+    },
+    {
+      "name": "家人",
+      "identity": "人物",
+      "note": "试图强行喂食（B579）。"
+    },
+    {
+      "name": "韩江",
+      "identity": "作者",
+      "note": "2024 年成为首位获诺贝尔文学奖的韩国作家（B579）。"
+    }
+  ],
+  "themes": [
+    "身体与暴力（B579）。",
+    "反抗与压迫（B579）。",
+    "同意与厌女（B579）。"
+  ],
+  "influence": [
+    {
+      "text": "《Han Kang — Encyclopaedia Britannica》（B579）：\"Examining issues such as body horror, mental illness, consent, and misogyny, the novel tells the story of a young woman who stops eating meat, which has disturbing consequences. After her family attempts to force-feed her, she stops eating altogether.\"",
+      "source": "B579"
+    },
+    {
+      "text": "B579：诺贝尔委员会称韩江“以强烈的诗性散文直面历史创伤，揭示人类生命的脆弱”。",
+      "source": "B579"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "涉及身体恐怖、精神疾病与强制喂食的令人不安的描写（据 B579）。"
+    ],
+    "editions": [
+      "通行中译《素食者》（版本待核）。",
+      "英译 The Vegetarian（2015，B579）。"
+    ],
+    "order": "韩江最广为人知的作品，可作入门。"
+  },
+  "pending": [
+    "版本待核。",
+    "主人公姓名与电影导演的通行译名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B579"
+  ],
+  "year_source": "B579",
+  "author_source": "B579",
+  "related_works": [
+    "bai_hanjiang",
+    "buzuogaobie",
+    "heilu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《素食者》",
+    "steps": [
+      {
+        "title": "拒食",
+        "text": "不再吃肉"
+      },
+      {
+        "title": "家人",
+        "text": "强行喂食"
+      },
+      {
+        "title": "绝食",
+        "text": "彻底不吃"
+      },
+      {
+        "title": "2016",
+        "text": "国际布克奖"
+      }
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "buzuogaobie",
+  "title": "不做告别",
+  "original_title": "Jakbyeolhaji anneunda（英译 We Do Not Part）",
+  "region": "韩国",
+  "era": "现当代",
+  "era_detail": "21世纪20年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "韩语",
+  "author_id": "hanjiang",
+  "author_name": "韩江",
+  "year_display": "2021年",
+  "year_sort": 2021,
+  "background": [
+    "成书（B579）：\"Jakbyeolhaji anneunda (2021; We Do Not Part) is a work of historical fiction that centers on the impact of a massacre committed by the South Korean government during a rebellion on Jeju Island in the 1940s.\""
+  ],
+  "outline": [
+    "2021 年出版，是一部历史小说（B579）。",
+    "小说以 1940 年代济州岛一场叛乱中韩国政府制造的屠杀所造成的影响为中心（B579）。",
+    "情节内容 B579 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "韩江",
+      "identity": "作者",
+      "note": "作品处理暴力、悲伤等主题（B579）。"
+    }
+  ],
+  "themes": [
+    "国家暴力与屠杀（B579）。",
+    "历史创伤（B579，据诺贝尔委员会的授奖词）。"
+  ],
+  "influence": [
+    {
+      "text": "《Han Kang — Encyclopaedia Britannica》（B579）：\"Jakbyeolhaji anneunda (2021; We Do Not Part) is a work of historical fiction that centers on the impact of a massacre committed by the South Korean government during a rebellion on Jeju Island in the 1940s.\"",
+      "source": "B579"
+    },
+    {
+      "text": "B579：2024 年韩江成为首位获诺贝尔文学奖的韩国作家。",
+      "source": "B579"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需了解济州岛事件的历史背景。"
+    ],
+    "editions": [
+      "通行中译《不做告别》（版本待核）。",
+      "英译 We Do Not Part（B579）。"
+    ],
+    "order": "韩江晚近的历史小说。"
+  },
+  "pending": [
+    "版本待核。",
+    "情节内容待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B579"
+  ],
+  "year_source": "B579",
+  "author_source": "B579",
+  "related_works": [
+    "bai_hanjiang",
+    "heilu",
+    "lishui_hanjiang"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "不做告别",
+    "cards": [
+      {
+        "title": "2021",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "历史小说"
+      },
+      {
+        "title": "题材",
+        "text": "济州岛屠杀的影响"
+      },
+      {
+        "title": "时间",
+        "text": "1940 年代"
+      }
+    ]
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "shaonianlaile",
+  "title": "少年来了",
+  "original_title": "Sonyeoni onda（英译 Human Acts）",
+  "region": "韩国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "韩语",
+  "author_id": "hanjiang",
+  "author_name": "韩江",
+  "year_display": "2014年",
+  "year_sort": 2014,
+  "background": [
+    "成书（B579）：\"Han’s other notable novels include Geudaeui chagaun son (2002; “Your Cold Hands”) and Sonyeoni onda (2014; Human Acts), in which she calls upon her memories of the Gwangju Uprising. Human Acts won the Manhae Prize for Literature.\"",
+    "光州事件是 1980 年 5 月反对韩国军政府的大规模抗议，政府的残酷回应经常萦绕在韩江的写作中；她说全家恰好在事件前搬离，使她怀有一种“幸存者的负罪感”（B579）。"
+  ],
+  "outline": [
+    "2014 年出版，是韩江其他著名小说之一（B579）。",
+    "小说动用了韩江对光州事件的记忆（B579）。",
+    "它获得了万海文学奖（获奖年份 B579 未载）（B579）。",
+    "情节内容 B579 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "韩江",
+      "identity": "作者",
+      "note": "九岁时全家在光州事件前四个月搬离光州（B579）。"
+    }
+  ],
+  "themes": [
+    "光州事件与国家暴力（B579）。",
+    "历史创伤（B579，据诺贝尔委员会的授奖词）。"
+  ],
+  "influence": [
+    {
+      "text": "《Han Kang — Encyclopaedia Britannica》（B579）：\"Sonyeoni onda (2014; Human Acts), in which she calls upon her memories of the Gwangju Uprising. Human Acts won the Manhae Prize for Literature.\"",
+      "source": "B579"
+    },
+    {
+      "text": "B579：2024 年韩江成为首位获诺贝尔文学奖的韩国作家。",
+      "source": "B579"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需了解 1980 年光州事件的历史背景。"
+    ],
+    "editions": [
+      "通行中译《少年来了》（版本待核）。",
+      "英译 Human Acts（B579）。"
+    ],
+    "order": "韩江直面历史创伤的代表作。"
+  },
+  "pending": [
+    "版本待核。",
+    "情节内容待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B579"
+  ],
+  "year_source": "B579",
+  "author_source": "B579",
+  "related_works": [
+    "bai_hanjiang",
+    "buzuogaobie",
+    "heilu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "少年来了",
+    "cards": [
+      {
+        "title": "2014",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "题材",
+        "text": "光州事件的记忆"
+      },
+      {
+        "title": "荣誉",
+        "text": "万海文学奖"
+      }
+    ]
+  }
+}

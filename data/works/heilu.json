@@ -1,0 +1,92 @@
+{
+  "id": "heilu",
+  "title": "黑鹿",
+  "original_title": "Geomeun saseum（英译题 “Black Deer”）",
+  "region": "韩国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "韩语",
+  "author_id": "hanjiang",
+  "author_name": "韩江",
+  "year_display": "1998年",
+  "year_sort": 1998,
+  "background": [
+    "成书（B579）：\"She participated in the International Writing Program at the University of Iowa in 1998. Her first novel, the mystery Geomeun saseum (“Black Deer”), was published later that year.\""
+  ],
+  "outline": [
+    "1998 年出版，是韩江的第一部长篇小说，一部推理小说（B579）。",
+    "同年她参加了爱荷华大学的国际写作计划（B579）。",
+    "情节内容 B579 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "韩江",
+      "identity": "作者",
+      "note": "1998 年参加爱荷华大学国际写作计划（B579）。"
+    }
+  ],
+  "themes": [
+    "B579 未载主题，待核。",
+    "情节内容待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Han Kang — Encyclopaedia Britannica》（B579）：\"Her first novel, the mystery Geomeun saseum (“Black Deer”), was published later that year.\"",
+      "source": "B579"
+    },
+    {
+      "text": "B579：九年后她的《素食者》出版。",
+      "source": "B579"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B579 仅一句）。"
+    ],
+    "editions": [
+      "中译名《黑鹿》为暂定（据英译题），版本待核。"
+    ],
+    "order": "韩江的首部长篇。"
+  },
+  "pending": [
+    "暂定译名，版本待核。",
+    "情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B579"
+  ],
+  "year_source": "B579",
+  "author_source": "B579",
+  "related_works": [
+    "bai_hanjiang",
+    "buzuogaobie",
+    "lishui_hanjiang"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "黑鹿",
+    "cards": [
+      {
+        "title": "1998",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "类型",
+        "text": "推理小说"
+      },
+      {
+        "title": "地位",
+        "text": "首部长篇"
+      }
+    ]
+  }
+}

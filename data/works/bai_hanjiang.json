@@ -1,0 +1,97 @@
+{
+  "id": "bai_hanjiang",
+  "title": "白",
+  "original_title": "Huin（英译 The White Book）",
+  "region": "韩国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "韩语",
+  "author_id": "hanjiang",
+  "author_name": "韩江",
+  "year_display": "2016年",
+  "year_sort": 2016,
+  "background": [
+    "成书（B579）：\"In Huin (2016; The White Book_), Han uses a fragmented first-person narrative to eulogize an unnamed woman’s sister who died less than two hours after being born. Praised for its haunting power, the novel was translated into English in 2017 and was a finalist for the 2018 International Booker Prize.\""
+  ],
+  "outline": [
+    "2016 年出版（B579）。",
+    "小说用破碎的第一人称叙述，哀悼一个出生不到两小时就死去的婴儿——一位无名女子的妹妹（B579）。",
+    "它因萦绕人心的力量受到称赞，2017 年被译成英文，2018 年入围国际布克奖决选（B579）。"
+  ],
+  "characters": [
+    {
+      "name": "无名女子",
+      "identity": "人物",
+      "note": "她的妹妹出生不到两小时就死去（B579）；第一人称叙述者与其关系 B579 未明言"
+    },
+    {
+      "name": "韩江",
+      "identity": "作者",
+      "note": "作品常以隐喻见长（B579）。"
+    }
+  ],
+  "themes": [
+    "哀悼与早夭（B579）。",
+    "悲伤（B579，据韩江作品的总评）。"
+  ],
+  "influence": [
+    {
+      "text": "《Han Kang — Encyclopaedia Britannica》（B579）：\"Han uses a fragmented first-person narrative to eulogize an unnamed woman’s sister who died less than two hours after being born. Praised for its haunting power, the novel was translated into English in 2017 and was a finalist for the 2018 International Booker Prize.\"",
+      "source": "B579"
+    },
+    {
+      "text": "B579：2018 年韩江入选“未来图书馆”计划。",
+      "source": "B579"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "破碎的第一人称叙述。"
+    ],
+    "editions": [
+      "通行中译《白》（版本待核）。",
+      "英译 The White Book（2017，B579）。"
+    ],
+    "order": "可在《素食者》之后阅读。"
+  },
+  "pending": [
+    "版本待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B579"
+  ],
+  "year_source": "B579",
+  "author_source": "B579",
+  "related_works": [
+    "buzuogaobie",
+    "heilu",
+    "lishui_hanjiang"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "白",
+    "cards": [
+      {
+        "title": "2016",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "写法",
+        "text": "破碎的第一人称叙述"
+      },
+      {
+        "title": "荣誉",
+        "text": "2018 年入围国际布克奖"
+      }
+    ]
+  }
+}

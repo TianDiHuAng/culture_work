@@ -1,0 +1,88 @@
+{
+  "id": "lishui_hanjiang",
+  "title": "丽水",
+  "original_title": "Yeosu",
+  "region": "韩国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "韩语",
+  "author_id": "hanjiang",
+  "author_name": "韩江",
+  "year_display": "1995年",
+  "year_sort": 1995,
+  "background": [
+    "成书（B579）：\"In 1995 she published Yeosu, a book of short stories.\"",
+    "韩江 1993 年自延世大学韩国语言文学专业毕业，同年在一家韩国文学杂志上发表最初的诗，次年在《首尔新闻》年度文学竞赛中获奖（B579）。"
+  ],
+  "outline": [
+    "1995 年出版的短篇小说集，是 B579 所列她最早的作品（B579）。",
+    "各篇内容 B579 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "韩江",
+      "identity": "作者",
+      "note": "写作始于诗歌（B579）。"
+    }
+  ],
+  "themes": [
+    "B579 未载主题，待核。",
+    "各篇内容待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Han Kang — Encyclopaedia Britannica》（B579）：\"In 1995 she published Yeosu, a book of short stories.\"",
+      "source": "B579"
+    },
+    {
+      "text": "B579：三年后她出版首部长篇《黑鹿》。",
+      "source": "B579"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "各篇内容待核（B579 仅一句）。"
+    ],
+    "editions": [
+      "中译名《丽水》为暂定（据原题，丽水为韩国地名），版本待核。"
+    ],
+    "order": "韩江的起点。"
+  },
+  "pending": [
+    "暂定译名，版本待核。",
+    "各篇内容待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B579"
+  ],
+  "year_source": "B579",
+  "author_source": "B579",
+  "related_works": [
+    "bai_hanjiang",
+    "buzuogaobie",
+    "heilu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "丽水",
+    "cards": [
+      {
+        "title": "1995",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "短篇小说集"
+      },
+      {
+        "title": "地位",
+        "text": "最早提到的一部作品"
+      }
+    ]
+  }
+}

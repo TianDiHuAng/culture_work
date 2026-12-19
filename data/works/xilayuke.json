@@ -1,0 +1,103 @@
+{
+  "id": "xilayuke",
+  "title": "希腊语课",
+  "original_title": "Huirabeo sigan（英译 Greek Lessons）",
+  "region": "韩国",
+  "era": "现当代",
+  "era_detail": "21世纪头十年",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "韩语",
+  "author_id": "hanjiang",
+  "author_name": "韩江",
+  "year_display": "2011年",
+  "year_sort": 2011,
+  "background": [
+    "成书（B579）：\"In 2011 Han published Huirabeo sigan (Greek Lessons), an exploration of grief and its impact on language. The novel features two unnamed narrators, a man who is losing his ability to see and a woman who is losing her ability to speak. In a review published in The New York Times, Idra Novey noted its “occasional excesses” of repetition in the prose but added, “This novel achieves the distinctive sharpness of observation and persuasive narrative power that brought such recognition to [Han’s] more assured, fully realized books.”\""
+  ],
+  "outline": [
+    "2011 年出版（B579）。",
+    "小说是对悲伤及其对语言之影响的探讨（B579）。",
+    "它有两个没有姓名的叙述者：一个正在失去视力的男人和一个正在失去说话能力的女人（B579）。",
+    "伊德拉·诺维在《纽约时报》的书评中指出其散文有“偶尔过度的”重复，但又说这部小说具有鲜明的观察锐度和令人信服的叙事力量（B579）。"
+  ],
+  "characters": [
+    {
+      "name": "男人",
+      "identity": "叙述者",
+      "note": "正在失去视力（B579）。"
+    },
+    {
+      "name": "女人",
+      "identity": "叙述者",
+      "note": "正在失去说话的能力（B579）。"
+    },
+    {
+      "name": "韩江",
+      "identity": "作者",
+      "note": "延世大学韩国语言文学专业出身（B579）。"
+    }
+  ],
+  "themes": [
+    "悲伤（B579）。",
+    "语言与失语（B579）。"
+  ],
+  "influence": [
+    {
+      "text": "《Han Kang — Encyclopaedia Britannica》（B579）：\"an exploration of grief and its impact on language. The novel features two unnamed narrators, a man who is losing his ability to see and a woman who is losing her ability to speak.\"",
+      "source": "B579"
+    },
+    {
+      "text": "B579：2024 年韩江成为首位获诺贝尔文学奖的韩国作家。",
+      "source": "B579"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "散文略有重复（据 B579 所引书评）。"
+    ],
+    "editions": [
+      "中译名《希腊语课》待核，版本待核。",
+      "英译 Greek Lessons（B579）。"
+    ],
+    "order": "可在《素食者》之后阅读。"
+  },
+  "pending": [
+    "译名与版本待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B579"
+  ],
+  "year_source": "B579",
+  "author_source": "B579",
+  "related_works": [
+    "bai_hanjiang",
+    "buzuogaobie",
+    "heilu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "希腊语课",
+    "cards": [
+      {
+        "title": "2011",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "叙述者",
+        "text": "失明的男人与失语的女人"
+      },
+      {
+        "title": "主题",
+        "text": "悲伤与语言"
+      }
+    ]
+  }
+}
