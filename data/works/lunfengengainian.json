@@ -1,0 +1,92 @@
+{
+  "id": "lunfengengainian",
+  "title": "论反讽概念",
+  "original_title": "Om begrebet ironi med stadigt hensyn til Socrates（On the Concept of Irony, with Constant Reference to Socrates）",
+  "region": "丹麦",
+  "era": "近代",
+  "era_detail": "19世纪40年代",
+  "genre": "哲学著作",
+  "genre_group": "散文",
+  "language": "丹麦语",
+  "author_id": "keerkaiguoer",
+  "author_name": "索伦·克尔凯郭尔",
+  "year_display": "1841年",
+  "year_sort": 1841,
+  "background": [
+    "成书（B574）：\"After his father’s death, Kierkegaard became serious about finishing his formal education. He took his doctoral exams and wrote his dissertation, Om begrebet ironi med stadigt hensyn til Socrates (On the Concept of Irony, with Constant Reference to Socrates), completing it in June of 1841 and defending it in September.\""
+  ],
+  "outline": [
+    "克尔凯郭尔的学位论文，1841 年 6 月完成、9 月答辩（B574）。",
+    "题目可译为《论反讽概念，以苏格拉底为持续参照》（B574）。",
+    "内容细节 B574 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "索伦·克尔凯郭尔",
+      "identity": "作者",
+      "note": "1841 年解除婚约后进入惊人的多产期（B574）。"
+    }
+  ],
+  "themes": [
+    "反讽的概念（B574，据题名）。",
+    "苏格拉底（B574，据题名）。"
+  ],
+  "influence": [
+    {
+      "text": "《Søren Kierkegaard — Encyclopaedia Britannica》（B574）：\"wrote his dissertation, Om begrebet ironi med stadigt hensyn til Socrates (On the Concept of Irony, with Constant Reference to Socrates), completing it in June of 1841 and defending it in September\"",
+      "source": "B574"
+    },
+    {
+      "text": "B574：完成论文与答辩之间，他解除了与蕾吉娜·奥尔森的婚约。",
+      "source": "B574"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B574 仅载完成与答辩）。"
+    ],
+    "editions": [
+      "通行中译《论反讽概念》（版本待核）。"
+    ],
+    "order": "克尔凯郭尔的学术起点。"
+  },
+  "pending": [
+    "版本待核。",
+    "内容细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B574"
+  ],
+  "year_source": "B574",
+  "author_source": "B574",
+  "related_works": [
+    "chongfu_keerkaiguoer",
+    "feicijibi",
+    "jiaolvdegainian"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "论反讽概念",
+    "cards": [
+      {
+        "title": "1841",
+        "text": "完成与答辩"
+      },
+      {
+        "title": "体裁",
+        "text": "学位论文"
+      },
+      {
+        "title": "对象",
+        "text": "苏格拉底"
+      },
+      {
+        "title": "背景",
+        "text": "父亲去世之后"
+      }
+    ]
+  }
+}

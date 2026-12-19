@@ -1,0 +1,94 @@
+{
+  "id": "jiaolvdegainian",
+  "title": "焦虑的概念",
+  "original_title": "Begrebet angest（英译 The Concept of Anxiety）",
+  "region": "丹麦",
+  "era": "近代",
+  "era_detail": "19世纪40年代",
+  "genre": "哲学著作",
+  "genre_group": "散文",
+  "language": "丹麦语",
+  "author_id": "keerkaiguoer",
+  "author_name": "索伦·克尔凯郭尔",
+  "year_display": "1844年",
+  "year_sort": 1844,
+  "background": [
+    "成书（B574）：\"It is also clear that this crisis triggered a period of astonishing literary productivity, during which Kierkegaard published many of the works for which he is best known: Enten-Eller: et livs-fragment (1843; Either/Or: A Fragment of Life), Gjentagelsen (1843; Repetition), Frygt og baeven (1843; Fear and Trembling), Philosophiske smuler (1844; Philosophical Fragments), Begrebet angest (1844; The Concept of Anxiety), Stadier paa livets vei (1845; Stages on Life’s Way), and Afsluttende uvidenskabelig efterskrift (1846; Concluding Unscientific Postscript).\"",
+    "即使承认这些作品出自自己之手，克尔凯郭尔仍坚持把它们归于各自的笔名作者；笔名最好按小说中的人物来理解——由真正的作者创造出来体现不同的世界观，如何对待每一个由读者自己决定（B574）。"
+  ],
+  "outline": [
+    "1844 年出版，是克尔凯郭尔最著名的作品之一（B574）。",
+    "它属于解除婚约这场危机所触发的惊人多产期的成果（B574）。",
+    "内容 B574 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "索伦·克尔凯郭尔",
+      "identity": "作者",
+      "note": "1841 年解除婚约后进入惊人的多产期（B574）。"
+    }
+  ],
+  "themes": [
+    "解除婚约后的多产时期（B574，七部作品的合并描述）。",
+    "笔名的使用（B574，七部作品的合并描述）。"
+  ],
+  "influence": [
+    {
+      "text": "《Søren Kierkegaard — Encyclopaedia Britannica》（B574）：\"Begrebet angest (1844; The Concept of Anxiety)\"",
+      "source": "B574"
+    },
+    {
+      "text": "B574：其作品的核心在于宗教存在尤其是基督教信仰的无限要求与艰巨困难。",
+      "source": "B574"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B574 仅列书名）。"
+    ],
+    "editions": [
+      "通行中译《焦虑的概念》（版本待核）。",
+      "英译 The Concept of Anxiety（B574）。"
+    ],
+    "order": "1844 年两部之一。"
+  },
+  "pending": [
+    "版本待核。",
+    "内容待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B574"
+  ],
+  "year_source": "B574",
+  "author_source": "B574",
+  "related_works": [
+    "chongfu_keerkaiguoer",
+    "feicijibi",
+    "jidujiaodexunlian"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "焦虑的概念",
+    "cards": [
+      {
+        "title": "1844",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "哲学著作"
+      },
+      {
+        "title": "背景",
+        "text": "解除婚约之后"
+      },
+      {
+        "title": "署名",
+        "text": "笔名"
+      }
+    ]
+  }
+}
