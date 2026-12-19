@@ -1,0 +1,105 @@
+{
+  "id": "bajiliaobiaoxiong",
+  "title": "巴济里奥表兄",
+  "original_title": "O Primo Basílio",
+  "region": "葡萄牙",
+  "era": "近代",
+  "era_detail": "19世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "葡萄牙语",
+  "author_id": "ecadequeiros",
+  "author_name": "埃萨·德·克罗兹",
+  "year_display": "1878年",
+  "year_sort": 1878,
+  "background": [
+    "成书（B523）：\"A biting satire on the romantic ideal of passion and its tragic consequences appears in his next novel, O Primo Basílio (1878; Cousin Bazilio).\"",
+    "创作意图（B523）：\"attempting to bring about social reform in Portugal through literature by exposing what he held to be the evils and the absurdities of the traditional conservative social order.\""
+  ],
+  "outline": [
+    "《阿马罗神父的罪恶》之后的第二部长篇小说，1878 年出版；英译本题为 Cousin Bazilio（B523）。",
+    "对浪漫主义的激情理想及其悲惨后果的辛辣讽刺（B523）。",
+    "与作者此期的小说一样，意在通过文学促成葡萄牙的社会改革（B523）。",
+    "情节与人物 B523 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "巴济里奥表兄",
+      "identity": "人物（据书名）",
+      "note": "B523 未载其经历，待核"
+    }
+  ],
+  "themes": [
+    "对浪漫主义激情理想的讽刺（B523）。",
+    "激情的悲惨后果（B523）。",
+    "社会改革：以暴露保守社会秩序的弊病促成变革（B523，就作者此期创作而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《José Maria de Eça de Queirós — Encyclopaedia Britannica》（B523）：\"A biting satire on the romantic ideal of passion and its tragic consequences appears in his next novel, O Primo Basílio (1878; Cousin Bazilio).\"",
+      "source": "B523"
+    },
+    {
+      "text": "B523：作者的下一部小说（his next novel），紧随《阿马罗神父的罪恶》之后。",
+      "source": "B523"
+    },
+    {
+      "text": "B523：\"attempting to bring about social reform in Portugal through literature by exposing what he held to be the evils and the absurdities of the traditional conservative social order.\"",
+      "source": "B523"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "浪漫主义的激情观与小说的讽刺立场之间的反差，须把握反讽。",
+      "B523 未载内容信息，其他难点待核。"
+    ],
+    "editions": [
+      "通行中译《巴济里奥表兄》（译名与版本待核）。",
+      "葡萄牙文原版 O Primo Basílio（1878）；英译 Cousin Bazilio（B523）。"
+    ],
+    "order": "第二部长篇，承接《阿马罗神父的罪恶》。"
+  },
+  "pending": [
+    "通行中译名与版本信息待核。",
+    "情节、人物与主题待核（B523 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B523"
+  ],
+  "year_source": "B523",
+  "author_source": "B523",
+  "related_works": [
+    "amaluoshenfudezuie",
+    "chengyushan",
+    "mayayijia"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "巴济里奥表兄",
+    "cards": [
+      {
+        "title": "1878",
+        "text": "出版"
+      },
+      {
+        "title": "第二部长篇",
+        "text": "B523"
+      },
+      {
+        "title": "辛辣讽刺",
+        "text": "激情理想"
+      },
+      {
+        "title": "悲惨后果",
+        "text": "激情之害"
+      },
+      {
+        "title": "情节",
+        "text": "B523 未载，待核"
+      }
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "amaluoshenfudezuie",
+  "title": "阿马罗神父的罪恶",
+  "original_title": "O Crime do Padre Amaro",
+  "region": "葡萄牙",
+  "era": "近代",
+  "era_detail": "19世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "葡萄牙语",
+  "author_id": "ecadequeiros",
+  "author_name": "埃萨·德·克罗兹",
+  "year_display": "1876年",
+  "year_sort": 1876,
+  "background": [
+    "成书（B523）：\"His first novel, O Crime do Padre Amaro (1876; The Sin of Father Amaro), was influenced by the writing of Honoré de Balzac and Gustave Flaubert.\"",
+    "内容（B523）：\"It describes the destructive effects of celibacy on a priest of weak character and the dangers of fanaticism in a provincial Portuguese town.\"",
+    "创作意图（B523）：\"attempting to bring about social reform in Portugal through literature by exposing what he held to be the evils and the absurdities of the traditional conservative social order.\""
+  ],
+  "outline": [
+    "他的第一部长篇小说，1876 年出版；英译本题为 The Sin of Father Amaro（B523）。",
+    "受巴尔扎克与福楼拜作品的影响（B523）。",
+    "写独身制对一个性格软弱的神父所产生的毁灭性影响，以及葡萄牙外省小镇上狂信的危害（B523）。",
+    "与作者此期的小说一样，意在通过文学暴露传统保守社会秩序的邪恶与荒谬，以促成葡萄牙的社会改革（B523）。",
+    "具体情节 B523 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "阿马罗神父",
+      "identity": "主人公",
+      "note": "性格软弱的神父；独身制对其产生毁灭性影响（B523）"
+    }
+  ],
+  "themes": [
+    "独身制对性格软弱者的毁灭性影响（B523）。",
+    "外省小镇上狂信的危害（B523）。",
+    "社会改革：以暴露保守社会秩序的邪恶与荒谬促成变革（B523，就作者此期创作而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《José Maria de Eça de Queirós — Encyclopaedia Britannica》（B523）：\"His first novel, O Crime do Padre Amaro (1876; The Sin of Father Amaro), was influenced by the writing of Honoré de Balzac and Gustave Flaubert.\"",
+      "source": "B523"
+    },
+    {
+      "text": "B523：\"It describes the destructive effects of celibacy on a priest of weak character and the dangers of fanaticism in a provincial Portuguese town.\"",
+      "source": "B523"
+    },
+    {
+      "text": "B523：受巴尔扎克（Honoré de Balzac）与福楼拜（Gustave Flaubert）作品的影响。",
+      "source": "B523"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "19 世纪葡萄牙外省的天主教社会背景与狂信氛围。",
+      "自然主义式的冷峻剖析与讽刺语调（“自然主义”为 B523 对作者的总评）。"
+    ],
+    "editions": [
+      "通行中译《阿马罗神父的罪恶》（译名与版本待核）。",
+      "葡萄牙文原版 O Crime do Padre Amaro（1876）；英译 The Sin of Father Amaro（B523）。"
+    ],
+    "order": "埃萨·德·克罗兹的第一部长篇，可按本书→《巴济里奥表兄》→《马亚一家》的顺序读。"
+  },
+  "pending": [
+    "出版年另有 1875 年之说，B523 作 1876，待核。",
+    "通行中译名与版本信息待核。",
+    "情节与人物关系待核（B523 仅载概述）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B523"
+  ],
+  "year_source": "B523",
+  "author_source": "B523",
+  "related_works": [
+    "bajiliaobiaoxiong",
+    "chengyushan",
+    "mayayijia"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "阿马罗神父的罪恶",
+    "root": {
+      "label": "第一部长篇"
+    },
+    "children": [
+      {
+        "label": "1876",
+        "sub": "出版"
+      },
+      {
+        "label": "阿马罗神父",
+        "sub": "性格软弱"
+      },
+      {
+        "label": "独身制",
+        "sub": "毁灭性影响"
+      },
+      {
+        "label": "外省小镇",
+        "sub": "狂信之害"
+      },
+      {
+        "label": "巴尔扎克与福楼拜",
+        "sub": "影响"
+      }
+    ]
+  }
+}

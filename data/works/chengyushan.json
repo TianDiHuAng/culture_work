@@ -1,0 +1,99 @@
+{
+  "id": "chengyushan",
+  "title": "城与山",
+  "original_title": "A Cidade e as Serras",
+  "region": "葡萄牙",
+  "era": "现当代",
+  "era_detail": "20世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "葡萄牙语",
+  "author_id": "ecadequeiros",
+  "author_name": "埃萨·德·克罗兹",
+  "year_display": "1901年",
+  "year_sort": 1901,
+  "background": [
+    "评价（B523）：\"His last novels are sentimental, unlike his earlier work. A Cidade e as Serras (1901; The City and the Mountains) extols the beauty of the Portuguese countryside and the joys of rural life.\""
+  ],
+  "outline": [
+    "1901 年出版，已在作者 1900 年去世之后；英译本题为 The City and the Mountains（B523）。",
+    "属于作者的最后几部小说，带有感伤情调，与早期作品不同（B523）。",
+    "赞美葡萄牙乡村的美与田园生活的乐趣（B523）。",
+    "情节与人物 B523 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B523 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "葡萄牙乡村之美与田园生活之乐（B523）。",
+    "感伤情调：与早期作品不同（B523，就作者后期小说而言）。",
+    "城乡对照（据书名推断，待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《José Maria de Eça de Queirós — Encyclopaedia Britannica》（B523）：\"His last novels are sentimental, unlike his earlier work. A Cidade e as Serras (1901; The City and the Mountains) extols the beauty of the Portuguese countryside and the joys of rural life.\"",
+      "source": "B523"
+    },
+    {
+      "text": "B523：属于作者的最后几部小说（His last novels），带有感伤情调。",
+      "source": "B523"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B523 未载内容信息，阅读难点待核。"
+    ],
+    "editions": [
+      "通行中译《城与山》（译名与版本待核）。",
+      "葡萄牙文原版 A Cidade e as Serras（1901）；英译 The City and the Mountains（B523）。"
+    ],
+    "order": "埃萨·德·克罗兹后期小说之一，可与《马亚一家》对照，看其转向感伤的一面。"
+  },
+  "pending": [
+    "通行中译名与版本信息待核。",
+    "情节、人物与主题待核（B523 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B523"
+  ],
+  "year_source": "B523",
+  "author_source": "B523",
+  "related_works": [
+    "amaluoshenfudezuie",
+    "bajiliaobiaoxiong",
+    "mayayijia"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "城与山",
+    "cards": [
+      {
+        "title": "1901",
+        "text": "出版"
+      },
+      {
+        "title": "后期小说",
+        "text": "感伤情调"
+      },
+      {
+        "title": "乡村",
+        "text": "美"
+      },
+      {
+        "title": "田园生活",
+        "text": "其乐"
+      },
+      {
+        "title": "身后出版",
+        "text": "1900年作者去世"
+      }
+    ]
+  }
+}

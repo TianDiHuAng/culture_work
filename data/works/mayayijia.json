@@ -1,0 +1,116 @@
+{
+  "id": "mayayijia",
+  "title": "马亚一家",
+  "original_title": "Os Maias",
+  "region": "葡萄牙",
+  "era": "近代",
+  "era_detail": "19世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "葡萄牙语",
+  "author_id": "ecadequeiros",
+  "author_name": "埃萨·德·克罗兹",
+  "year_display": "1888年",
+  "year_sort": 1888,
+  "background": [
+    "评价（B523）：\"Caustic satire characterizes the novel that is generally considered Eça de Queirós’s masterpiece, Os Maias (1888; The Maias), a detailed depiction of upper-middle-class and aristocratic Portuguese society.\"",
+    "主题（B523）：\"Its theme is the degeneration of a traditional family whose last offspring are led into a series of tangled sexual relationships by the actions of their parents, who are symbols of the decadence of Portuguese society.\""
+  ],
+  "outline": [
+    "1888 年出版；英译本题为 The Maias（B523）。",
+    "一般认为的埃萨·德·克罗兹的杰作，以尖刻的讽刺为特色（B523）。",
+    "对葡萄牙中上层与贵族社会的一次细致描绘（B523）。",
+    "主题是一个传统家族的退化：最后的子嗣在父母的行为引导下，陷入一连串纠结的性关系（B523）。",
+    "父母是葡萄牙社会颓败的象征（B523）。",
+    "人物姓名与情节细节 B523 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "马亚家最后的子嗣",
+      "identity": "主人公们",
+      "note": "在父母行为的引导下陷入一连串纠结的性关系（B523 未具名）"
+    },
+    {
+      "name": "他们的父母",
+      "identity": "上一代",
+      "note": "葡萄牙社会颓败的象征（B523）"
+    }
+  ],
+  "themes": [
+    "一个传统家族的退化（B523）。",
+    "上一代的行为把最后的子嗣引入纠结的性关系（B523）。",
+    "葡萄牙社会的颓败（B523）。",
+    "对中上层与贵族社会的细致描绘与尖刻讽刺（B523）。"
+  ],
+  "influence": [
+    {
+      "text": "《José Maria de Eça de Queirós — Encyclopaedia Britannica》（B523）：\"Caustic satire characterizes the novel that is generally considered Eça de Queirós’s masterpiece, Os Maias (1888; The Maias), a detailed depiction of upper-middle-class and aristocratic Portuguese society.\"",
+      "source": "B523"
+    },
+    {
+      "text": "B523：\"Its theme is the degeneration of a traditional family whose last offspring are led into a series of tangled sexual relationships by the actions of their parents, who are symbols of the decadence of Portuguese society.\"",
+      "source": "B523"
+    },
+    {
+      "text": "B523：一般认为的埃萨·德·克罗兹的杰作（generally considered Eça de Queirós’s masterpiece）。",
+      "source": "B523"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "人物众多、社会各阶层的细致描绘，须把握人物关系（B523 未载篇幅）。",
+      "纠结的性关系题材与尖刻的讽刺笔调，须把握作者的社会批判立场。"
+    ],
+    "editions": [
+      "通行中译《马亚一家》（译名与版本待核）。",
+      "葡萄牙文原版 Os Maias（1888）；英译 The Maias（B523）。"
+    ],
+    "order": "埃萨·德·克罗兹的代表作，建议在读过前两部长篇之后读。"
+  },
+  "pending": [
+    "通行中译名与版本信息待核。",
+    "人物姓名与情节细节待核（B523 仅载概述）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B523"
+  ],
+  "year_source": "B523",
+  "author_source": "B523",
+  "related_works": [
+    "amaluoshenfudezuie",
+    "bajiliaobiaoxiong",
+    "chengyushan"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "马亚一家",
+    "root": {
+      "label": "传统家族"
+    },
+    "children": [
+      {
+        "label": "1888",
+        "sub": "出版"
+      },
+      {
+        "label": "杰作",
+        "sub": "一般认为"
+      },
+      {
+        "label": "尖刻讽刺",
+        "sub": "社会描绘"
+      },
+      {
+        "label": "家族退化",
+        "sub": "最后的子嗣"
+      },
+      {
+        "label": "父母",
+        "sub": "颓败象征"
+      }
+    ]
+  }
+}
