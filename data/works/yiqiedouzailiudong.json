@@ -1,0 +1,95 @@
+{
+  "id": "yiqiedouzailiudong",
+  "title": "一切都在流动",
+  "original_title": "Everything Flows（Все течет）",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "geluosiman",
+  "author_name": "瓦西里·格罗斯曼",
+  "year_display": "1961年（所标年份；生前未出版）",
+  "year_sort": 1961,
+  "background": [
+    "成书（B583）：\"However, Life and Fate and his last major novel, Everything Flows (Все течет, 1961) were considered a threat to the Soviet power and remained unpublished. Grossman died in 1964, not knowing whether his greatest work would ever be read by the public.\"",
+    "\"The late novel Everything Flows, in turn, is especially noted for its quiet, unforced, and yet horrifying condemnation of the Soviet totalitarian state: a work in which Grossman, liberated from worries about censors, writes honestly about Soviet history.\""
+  ],
+  "outline": [
+    "格罗斯曼最后的主要长篇，所标年份为 1961 年（B583）。",
+    "它与《生活与命运》被视为对苏维埃政权的威胁，生前未能出版（B583）。",
+    "这部晚期小说尤其以平静、不加渲染却令人恐惧的对苏联极权国家的谴责著称——在这部作品里，格罗斯曼摆脱了对审查者的顾虑，诚实地书写苏联历史（B583）。",
+    "情节与人物 B583 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "瓦西里·格罗斯曼",
+      "identity": "作者",
+      "note": "摆脱审查顾虑后诚实书写苏联历史（B583）。"
+    }
+  ],
+  "themes": [
+    "对苏联极权国家的谴责（B583）。",
+    "诚实地书写苏联历史（B583）。"
+  ],
+  "influence": [
+    {
+      "text": "《Vasily Grossman — Wikipedia (EN)》（B583）：The late novel Everything Flows, in turn, is especially noted for its quiet, unforced, and yet horrifying condemnation of the Soviet totalitarian state: a work in which Grossman, liberated from worries about censors, writes honestly about Soviet history.",
+      "source": "B583"
+    },
+    {
+      "text": "B583：《一切都在流动》1989 年在苏联出版，2009 年以罗伯特·钱德勒的新英译再版（书目列表另作 2010）。",
+      "source": "B583"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需了解苏联历史背景。"
+    ],
+    "editions": [
+      "通行中译《一切都在流动》（版本待核）。",
+      "英文初译题 Forever Flowing（1972）；钱德勒夫妇新英译题 Everything Flows（B583 书目）。"
+    ],
+    "order": "可在《生活与命运》之后阅读。"
+  },
+  "pending": [
+    "版本待核。",
+    "情节与人物待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B583"
+  ],
+  "year_source": "B583",
+  "author_source": "B583",
+  "related_works": [
+    "heishu_geluosiman",
+    "renminbusi",
+    "shenghuoyumingyun"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "一切都在流动",
+    "cards": [
+      {
+        "title": "1961",
+        "text": "所标年份"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "性质",
+        "text": "最后的主要长篇"
+      },
+      {
+        "title": "特色",
+        "text": "对极权国家的谴责"
+      }
+    ]
+  }
+}

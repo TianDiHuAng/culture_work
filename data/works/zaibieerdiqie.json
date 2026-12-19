@@ -1,0 +1,94 @@
+{
+  "id": "zaibieerdiqie",
+  "title": "在别尔季切夫城中",
+  "original_title": "\"In the Town of Berdichev\"（В городе Бердичеве）",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "短篇小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "geluosiman",
+  "author_name": "瓦西里·格罗斯曼",
+  "year_display": "1934年（通说；B583 未载年份）",
+  "year_sort": 1934,
+  "background": [
+    "成书（B583）：\"One of his first short stories, \"In the Town of Berdichev\" (В городе Бердичеве), drew favourable attention and encouragement from Maxim Gorky and Mikhail Bulgakov. The film Commissar (director Aleksandr Askoldov), made in 1967, suppressed by the KGB and released only in 1988, is based on this four-page story.\""
+  ],
+  "outline": [
+    "格罗斯曼最早的短篇之一，只有四页（B583）。",
+    "它得到了高尔基和布尔加科夫的青睐与鼓励（B583）。",
+    "1967 年拍成的电影《政委》（阿斯科尔多夫导演）被克格勃压制，1988 年才获上映，即根据这篇小说改编（B583）。",
+    "情节内容 B583 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "瓦西里·格罗斯曼",
+      "identity": "作者",
+      "note": "在莫斯科国立大学学化学工程时开始写短篇（B583）。"
+    }
+  ],
+  "themes": [
+    "B583 未载主题，待核。",
+    "情节待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Vasily Grossman — Wikipedia (EN)》（B583）：One of his first short stories, \"In the Town of Berdichev\" (В городе Бердичеве), drew favourable attention and encouragement from Maxim Gorky and Mikhail Bulgakov. The film Commissar (director Aleksandr Askoldov), made in 1967, suppressed by the KGB and released only in 1988, is based on this four-page story.",
+      "source": "B583"
+    },
+    {
+      "text": "B583：1930 年代中期格罗斯曼辞职专事写作。",
+      "source": "B583"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "情节待核。"
+    ],
+    "editions": [
+      "中译名《在别尔季切夫城中》为暂定，版本待核。",
+      "英译题 In the Town of Berdichev（B583）。"
+    ],
+    "order": "格罗斯曼的早期短篇。"
+  },
+  "pending": [
+    "暂定译名，发表年份与版本待核。",
+    "情节待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B583"
+  ],
+  "year_source": "B583",
+  "author_source": "B583",
+  "related_works": [
+    "heishu_geluosiman",
+    "renminbusi",
+    "shenghuoyumingyun"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "在别尔季切夫城中",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "短篇小说"
+      },
+      {
+        "title": "篇幅",
+        "text": "四页"
+      },
+      {
+        "title": "赏识",
+        "text": "高尔基与布尔加科夫"
+      },
+      {
+        "title": "改编",
+        "text": "电影《政委》"
+      }
+    ]
+  }
+}

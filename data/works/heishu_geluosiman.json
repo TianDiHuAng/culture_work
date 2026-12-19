@@ -1,0 +1,101 @@
+{
+  "id": "heishu_geluosiman",
+  "title": "黑书",
+  "original_title": "The Black Book（与伊利亚·爱伦堡合编）",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "纪实文集",
+  "genre_group": "散文",
+  "language": "俄语",
+  "author_id": "geluosiman",
+  "author_name": "瓦西里·格罗斯曼",
+  "year_display": "1944年（原编成年；1948 年苏联版被取消）",
+  "year_sort": 1944,
+  "background": [
+    "成书（B583）：\"Grossman participated in the compiling of the Black Book, a project of the Jewish Anti-Fascist Committee to document the crimes of the Holocaust. The post-war suppression of the Black Book by the Soviet state shook him to the core, and he began to question his own loyal support of the Soviet government.\"",
+    "\"First the censors ordered changes in the text to conceal the specifically anti-Jewish character of the atrocities and to downplay the role of Ukrainians who worked with the Nazis as police.\"",
+    "\"Then, in 1948, the Soviet edition of the book was scrapped completely.\""
+  ],
+  "outline": [
+    "犹太人反法西斯委员会记录大屠杀罪行的项目，格罗斯曼参与编纂；书目署名为格罗斯曼与伊利亚·爱伦堡，原编成年 1944（B583）。",
+    "战后苏联当局压制此书：先命修改文本以掩盖暴行专门针对犹太人的性质并淡化与纳粹合作的乌克兰人所起的作用，1948 年苏联版被完全取消（B583）。",
+    "这件事动摇了格罗斯曼，使他开始质疑自己对苏维埃政权的忠诚（B583）。",
+    "各篇内容 B583 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "瓦西里·格罗斯曼",
+      "identity": "编者之一",
+      "note": "参与编纂（B583）。"
+    },
+    {
+      "name": "伊利亚·爱伦堡",
+      "identity": "编者之一",
+      "note": "书目署名的另一位编者（B583）。"
+    }
+  ],
+  "themes": [
+    "记录大屠杀的罪行（B583）。",
+    "战后苏联对记忆的压制（B583）。"
+  ],
+  "influence": [
+    {
+      "text": "《Vasily Grossman — Wikipedia (EN)》（B583）：Grossman participated in the compiling of the Black Book, a project of the Jewish Anti-Fascist Committee to document the crimes of the Holocaust. The post-war suppression of the Black Book by the Soviet state shook him to the core, and he began to question his own loyal support of the Soviet government.",
+      "source": "B583"
+    },
+    {
+      "text": "B583：此后格罗斯曼还批评了导致大饥荒的集体化与对农民的政治压迫。",
+      "source": "B583"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容沉重。"
+    ],
+    "editions": [
+      "中译名《黑书》为暂定，版本待核。",
+      "英文版 The Black Book（B583 书目）。"
+    ],
+    "order": "了解大屠杀记录史的历史文献。"
+  },
+  "pending": [
+    "暂定译名与版本待核。",
+    "各篇内容待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B583"
+  ],
+  "year_source": "B583",
+  "author_source": "B583",
+  "related_works": [
+    "renminbusi",
+    "shenghuoyumingyun",
+    "sijiepankeerchujin"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "黑书",
+    "cards": [
+      {
+        "title": "1944",
+        "text": "原编成年"
+      },
+      {
+        "title": "体裁",
+        "text": "纪实文集"
+      },
+      {
+        "title": "编者",
+        "text": "格罗斯曼、爱伦堡"
+      },
+      {
+        "title": "命运",
+        "text": "苏联版被取消"
+      }
+    ]
+  }
+}

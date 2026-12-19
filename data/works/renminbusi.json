@@ -1,0 +1,93 @@
+{
+  "id": "renminbusi",
+  "title": "人民不死",
+  "original_title": "The People Immortal（英译书名；俄文原题 B583 未载）",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "geluosiman",
+  "author_name": "瓦西里·格罗斯曼",
+  "year_display": "1943年（英译出版年；原作年份 B583 未载）",
+  "year_sort": 1943,
+  "background": [
+    "成书（B583）：\"In addition to war journalism, his novels (such as The People Immortal) were published in newspapers and he came to be regarded as a legendary war hero.\""
+  ],
+  "outline": [
+    "格罗斯曼的长篇（如本书）在报纸上发表，他因此被视为传奇战争英雄（B583）。",
+    "英译（Elizabeth Donnelly 译）1943 年由莫斯科的外国文书籍出版局出版；补回被删段落的新英译 2022 年出版（B583 书目）。",
+    "情节与人物 B583 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "瓦西里·格罗斯曼",
+      "identity": "作者",
+      "note": "1941 年起任《红星报》战地记者（B583）。"
+    }
+  ],
+  "themes": [
+    "战争中的苏联人民（B583，据书名与背景）。",
+    "情节待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Vasily Grossman — Wikipedia (EN)》（B583）：In addition to war journalism, his novels (such as The People Immortal) were published in newspapers and he came to be regarded as a legendary war hero.",
+      "source": "B583"
+    },
+    {
+      "text": "B583：战争期间他还写了莫斯科、斯大林格勒、库尔斯克和柏林诸战役的目击报道。",
+      "source": "B583"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "情节待核（B583 仅一句）。"
+    ],
+    "editions": [
+      "中译名《人民不死》待核（或译《人民是不朽的》），版本待核。",
+      "英译 The People Immortal（1943；新译 2022，B583 书目）。"
+    ],
+    "order": "战时成名作。"
+  },
+  "pending": [
+    "译名、原作年份与版本待核。",
+    "情节待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B583"
+  ],
+  "year_source": "B583",
+  "author_source": "B583",
+  "related_works": [
+    "heishu_geluosiman",
+    "shenghuoyumingyun",
+    "sijiepankeerchujin"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "人民不死",
+    "cards": [
+      {
+        "title": "1943",
+        "text": "英译出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "发表",
+        "text": "刊登于报纸"
+      },
+      {
+        "title": "效果",
+        "text": "传奇战争英雄"
+      }
+    ]
+  }
+}

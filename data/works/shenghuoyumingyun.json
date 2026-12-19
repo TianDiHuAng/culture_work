@@ -1,0 +1,107 @@
+{
+  "id": "shenghuoyumingyun",
+  "title": "生活与命运",
+  "original_title": "Life and Fate（Жизнь и судьба）",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "geluosiman",
+  "author_name": "瓦西里·格罗斯曼",
+  "year_display": "1959年（完成；1980 年首次出版，1988 年苏联出版）",
+  "year_sort": 1959,
+  "background": [
+    "成书（B583）：\"Because of state persecution, only a few of Grossman's post-war works were published during his lifetime. After he submitted for publication his magnum opus, the novel Life and Fate (Жизнь и судьба, 1959), the KGB raided his flat. The manuscripts, carbon copies, notebooks, as well as the typists' copies and even the typewriter ribbons were seized.\"",
+    "\"However, Life and Fate and his last major novel, Everything Flows (Все течет, 1961) were considered a threat to the Soviet power and remained unpublished. Grossman died in 1964, not knowing whether his greatest work would ever be read by the public.\"",
+    "\"Life and Fate was first published in Russian in 1980 in Switzerland, thanks to fellow dissidents: the physicist Andrei Sakharov secretly photographed draft pages preserved by Semyon Lipkin, and the writer Vladimir Voinovich smuggled the photographic films abroad.\""
+  ],
+  "outline": [
+    "格罗斯曼于 1959 年把这部他称为代表作（magnum opus）的长篇送交出版，克格勃随即搜查了他的住所，手稿、复写纸、笔记本、打字员的抄件乃至打字机色带都被没收（B583）。",
+    "《生活与命运》和他最后的主要长篇《一切都在流动》被视为对苏维埃政权的威胁，生前未能出版；格罗斯曼 1964 年去世时不知道自己最伟大的作品能否被公众读到（B583）。",
+    "多亏同为异见者的物理学家萨哈罗夫秘密翻拍利普金保存的草稿页、作家沃伊诺维奇把胶片偷带出境，该书 1980 年在瑞士首次以俄文出版；1988 年在戈尔巴乔夫的公开化政策之后终于在苏联出版（B583）。",
+    "小说被认为部分是自传性的：钱德勒说主人公维克托·施特鲁姆“是作者本人的画像”，尤其反映了他对母亲在别尔季切夫隔都遇害的悲痛（B583）。",
+    "人物与情节细节 B583 未详载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "维克托·施特鲁姆",
+      "identity": "主人公",
+      "note": "钱德勒称其为“作者本人的画像”（B583）。"
+    },
+    {
+      "name": "安娜",
+      "identity": "施特鲁姆的母亲",
+      "note": "她的信（第 18 章）被改编为戏剧和影片《最后一封信》（B583）。"
+    },
+    {
+      "name": "瓦西里·格罗斯曼",
+      "identity": "作者",
+      "note": "1964 年因胃癌去世（B583）。"
+    }
+  ],
+  "themes": [
+    "战争与极权下的命运（B583，据题材与背景）。",
+    "自传性与母亲遇害的悲痛（B583）。"
+  ],
+  "influence": [
+    {
+      "text": "《Vasily Grossman — Wikipedia (EN)》（B583）：Life and Fate is considered to be in part an autobiographical work. Robert Chandler wrote in his introduction to the Harvill edition that its leading character, Viktor Shtrum, \"is a portrait of the author himself,\" reflecting in particular his anguish at the murder of his mother at the Berdichev Ghetto.",
+      "source": "B583"
+    },
+    {
+      "text": "B583：一些评论者把格罗斯曼的小说与托尔斯泰的作品相比较。",
+      "source": "B583"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "篇幅巨大、人物众多（通说）。"
+    ],
+    "editions": [
+      "通行中译《生活与命运》（版本待核）。",
+      "英文首译 1985 年，罗伯特·钱德勒的修订英译 2006 年出版（B583）。"
+    ],
+    "order": "格罗斯曼的代表作，可作入门。"
+  },
+  "pending": [
+    "人物与情节细节待核。",
+    "正文与书目对成书年份的标注不一（1959 / 1960）。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B583"
+  ],
+  "year_source": "B583",
+  "author_source": "B583",
+  "related_works": [
+    "heishu_geluosiman",
+    "renminbusi",
+    "sijiepankeerchujin"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《生活与命运》",
+    "steps": [
+      {
+        "title": "1959",
+        "text": "完成"
+      },
+      {
+        "title": "KGB",
+        "text": "抄没手稿"
+      },
+      {
+        "title": "1980",
+        "text": "西方出版"
+      },
+      {
+        "title": "1988",
+        "text": "苏联出版"
+      }
+    ]
+  }
+}

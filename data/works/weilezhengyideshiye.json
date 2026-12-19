@@ -1,0 +1,94 @@
+{
+  "id": "weilezhengyideshiye",
+  "title": "为了正义的事业",
+  "original_title": "Stalingrad（后更名 For a Just Cause，За правое дело）",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "geluosiman",
+  "author_name": "瓦西里·格罗斯曼",
+  "year_display": "1952年",
+  "year_sort": 1952,
+  "background": [
+    "成书（B583）：\"In addition to war journalism, his novels (such as The People Immortal) were published in newspapers and he came to be regarded as a legendary war hero. The novel Stalingrad was begun during the war and finished in 1952. After a struggle with censors over the book's content, the novel was published in the journal Znamya. It was later renamed For a Just Cause (За правое дело) and heavily edited in republications released after Joseph Stalin's death. A new English translation, with added material from Grossman's politically risky early drafts, was published in 2019 under the original title, Stalingrad.\""
+  ],
+  "outline": [
+    "小说战时动笔，1952 年完成；与审查者就内容较量之后发表在期刊《旗帜》上（B583）。",
+    "它后来更名《为了正义的事业》（За правое дело），在斯大林去世后的再版中被大幅删改（B583）。",
+    "加入格罗斯曼政治上有风险的早期草稿材料的新英译 2019 年以原名《斯大林格勒》出版（B583）。",
+    "情节与人物 B583 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "瓦西里·格罗斯曼",
+      "identity": "作者",
+      "note": "战时曾任《红星报》战地记者（B583）。"
+    }
+  ],
+  "themes": [
+    "斯大林格勒战役（B583，据原名）。",
+    "情节待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Vasily Grossman — Wikipedia (EN)》（B583）：The novel Stalingrad was begun during the war and finished in 1952. After a struggle with censors over the book's content, the novel was published in the journal Znamya.",
+      "source": "B583"
+    },
+    {
+      "text": "B583：1952 年出版后，该书在斯大林去世后的再版中被大幅删改。",
+      "source": "B583"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需了解斯大林格勒战役的历史背景。"
+    ],
+    "editions": [
+      "通行中译《为了正义的事业》（或译《斯大林格勒》，版本待核）。",
+      "For a Just Cause（1956）与新英译 Stalingrad（2019，B583 书目）。"
+    ],
+    "order": "可在《生活与命运》之前阅读。"
+  },
+  "pending": [
+    "译名与版本待核。",
+    "情节与人物待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B583"
+  ],
+  "year_source": "B583",
+  "author_source": "B583",
+  "related_works": [
+    "heishu_geluosiman",
+    "renminbusi",
+    "shenghuoyumingyun"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "为了正义的事业",
+    "cards": [
+      {
+        "title": "战时",
+        "text": "动笔"
+      },
+      {
+        "title": "1952",
+        "text": "完成"
+      },
+      {
+        "title": "发表",
+        "text": "期刊《旗帜》"
+      },
+      {
+        "title": "更名",
+        "text": "为正义的事业"
+      }
+    ]
+  }
+}
