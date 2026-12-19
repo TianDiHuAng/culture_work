@@ -1,0 +1,104 @@
+{
+  "id": "geerduoni_huiyilu",
+  "title": "哥尔多尼回忆录",
+  "original_title": "Mémoires",
+  "region": "意大利",
+  "era": "近代",
+  "era_detail": "18世纪80年代",
+  "genre": "回忆录",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "geerduoni",
+  "author_name": "哥尔多尼",
+  "year_display": "1787年",
+  "year_sort": 1787,
+  "background": [
+    "成书（B524）：\"Goldoni retired in 1764 to teach Italian to the princesses at Versailles. In 1783 he began his celebrated Mémoires in French (1787; Eng. trans., 1814, 1926).\"",
+    "结局（B524）：\"After the French Revolution his pension was cancelled, and he died in dire poverty.\""
+  ],
+  "outline": [
+    "用法语写成，1783 年动笔，1787 年出版；英译本有两种（1814 年、1926 年）（B524）。",
+    "被 B524 称为著名的（celebrated）回忆录。",
+    "写作此书时，哥尔多尼已退隐多年：1764 年起他在凡尔赛教公主们意大利语（B524）。",
+    "法国大革命后他的养老金被取消，在赤贫中去世（B524）。",
+    "回忆录的具体内容 B524 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "哥尔多尼",
+      "identity": "作者、叙述者",
+      "note": "回顾自己的一生；具体内容 B524 未载"
+    }
+  ],
+  "themes": [
+    "自传性的自我回顾（据体裁，内容待核）。",
+    "18 世纪剧坛生涯的记录：作者革新即兴喜剧、执掌意大利喜剧院（B524，就作者生平而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Carlo Goldoni — Encyclopaedia Britannica》（B524）：\"In 1783 he began his celebrated Mémoires in French (1787; Eng. trans., 1814, 1926).\"",
+      "source": "B524"
+    },
+    {
+      "text": "B524：\"his celebrated Mémoires\"（著名的回忆录）。",
+      "source": "B524"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "18 世纪意大利与法国剧坛的人名、院团与制度背景。",
+      "B524 未载内容信息，其他难点待核。"
+    ],
+    "editions": [
+      "通行中译《哥尔多尼回忆录》（译名与版本待核）。",
+      "法文原版 Mémoires（1787）；英译本（1814 年、1926 年）（B524）。"
+    ],
+    "order": "了解哥尔多尼生平与剧坛的第一手材料，可在读完几部名剧之后看。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "回忆录的内容与涵盖年份待核（B524 仅载成书经过）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B524"
+  ],
+  "year_source": "B524",
+  "author_source": "B524",
+  "related_works": [
+    "jiaojiadezhengchao",
+    "laowanigu",
+    "nvrendexianhua"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "哥尔多尼回忆录",
+    "root": {
+      "label": "回忆录"
+    },
+    "children": [
+      {
+        "label": "1783",
+        "sub": "动笔"
+      },
+      {
+        "label": "1787",
+        "sub": "出版"
+      },
+      {
+        "label": "法语",
+        "sub": "写作语言"
+      },
+      {
+        "label": "英译本",
+        "sub": "两种译本"
+      },
+      {
+        "label": "凡尔赛",
+        "sub": "退隐教书"
+      }
+    ]
+  }
+}

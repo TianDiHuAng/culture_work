@@ -1,0 +1,108 @@
+{
+  "id": "pameila_goldoni",
+  "title": "帕梅拉（哥尔多尼）",
+  "original_title": "La Pamela",
+  "region": "意大利",
+  "era": "近代",
+  "era_detail": "18世纪50年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "意大利语",
+  "author_id": "geerduoni",
+  "author_name": "哥尔多尼",
+  "year_display": "1750年（首演）",
+  "year_sort": 1750,
+  "background": [
+    "革新（B524）：\"Although Goldoni’s early plays veer between the old style and the new, he dispensed with masked characters altogether in such plays as La Pamela (performed 1750; Eng. trans., Pamela, a Comedy, 1756), a serious drama based on Samuel Richardson’s novel.\"",
+    "背景（B524）：\"In 1748 Goldoni agreed to write for the Teatro Sant’Angelo company of the Venetian actor-manager Girolamo Medebac.\""
+  ],
+  "outline": [
+    "1750 年首演；英译本题为 Pamela, a Comedy（1756）（B524）。",
+    "取材于塞缪尔·理查逊的小说，是一部严肃剧（B524）。",
+    "在这类剧作中，哥尔多尼完全摒弃了面具角色；他的早期剧作尚在新旧风格之间摇摆（B524）。",
+    "1748 年起，哥尔多尼为威尼斯演员经理吉罗拉莫·梅德贝克的圣安杰洛剧院剧团写作（B524）。",
+    "同名小说《帕梅拉》为理查逊所作，本剧据以改编；剧中情节与人物 B524 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "帕梅拉",
+      "identity": "主人公（据书名）",
+      "note": "取材自理查逊的同名小说；B524 未载其在剧中的经历"
+    }
+  ],
+  "themes": [
+    "严肃剧：取材于理查逊的小说（B524）。",
+    "革新：完全摒弃面具角色（B524）。"
+  ],
+  "influence": [
+    {
+      "text": "《Carlo Goldoni — Encyclopaedia Britannica》（B524）：\"he dispensed with masked characters altogether in such plays as La Pamela (performed 1750; Eng. trans., Pamela, a Comedy, 1756), a serious drama based on Samuel Richardson’s novel.\"",
+      "source": "B524"
+    },
+    {
+      "text": "B524：\"Although Goldoni’s early plays veer between the old style and the new\"",
+      "source": "B524"
+    },
+    {
+      "text": "B524：取材于塞缪尔·理查逊（Samuel Richardson）的小说。",
+      "source": "B524"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "与理查逊小说原著的互文关系（B524 未详述）。",
+      "B524 未载剧情信息，其他难点待核。"
+    ],
+    "editions": [
+      "暂译《帕梅拉》（通行中译名与版本待核）。",
+      "意大利文原版 La Pamela（1750 年首演）；英译 Pamela, a Comedy（1756）（B524）。"
+    ],
+    "order": "哥尔多尼革新时期的严肃剧，可与理查逊的小说对读。"
+  },
+  "pending": [
+    "本剧与理查逊的小说《帕梅拉》同名，页面标题加作者后缀以示区别。",
+    "通行中译名与版本待核；剧情与人物待核（B524 仅载概述）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B524"
+  ],
+  "year_source": "B524",
+  "author_source": "B524",
+  "related_works": [
+    "geerduoni_huiyilu",
+    "jiaojiadezhengchao",
+    "laowanigu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "帕梅拉",
+    "root": {
+      "label": "严肃剧"
+    },
+    "children": [
+      {
+        "label": "1750",
+        "sub": "首演"
+      },
+      {
+        "label": "取材",
+        "sub": "理查逊的小说"
+      },
+      {
+        "label": "革新",
+        "sub": "摒弃面具角色"
+      },
+      {
+        "label": "英译本",
+        "sub": "1756年"
+      },
+      {
+        "label": "圣安杰洛剧院",
+        "sub": "1748年起"
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "shanzi",
+  "title": "扇子",
+  "original_title": "Il ventaglio",
+  "region": "意大利",
+  "era": "近代",
+  "era_detail": "18世纪60年代",
+  "genre": "喜剧",
+  "genre_group": "戏剧",
+  "language": "意大利语",
+  "author_id": "geerduoni",
+  "author_name": "哥尔多尼",
+  "year_display": "1764年（首演）",
+  "year_sort": 1764,
+  "background": [
+    "成书（B524）：\"In 1762 Goldoni left Venice for Paris to direct the Comédie-Italienne. Subsequently, he rewrote all of his French plays for Venetian audiences; his French L’Éventail (performed 1763) became in Italian one of his finest plays, Il ventaglio (performed 1764; The Fan, 1907).\""
+  ],
+  "outline": [
+    "1764 年首演；英译本题为 The Fan（1907）（B524）。",
+    "由 1763 年首演的法语剧本 L’Éventail 改写为意大利语，B524 称之为哥尔多尼最优秀的剧作之一。",
+    "1762 年哥尔多尼离开威尼斯赴巴黎执掌意大利喜剧院（Comédie-Italienne），此后把他全部法语剧本改写给威尼斯观众，本剧即由此而来（B524）。",
+    "剧情与人物 B524 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B524 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "最优秀剧作之一的地位（B524）。",
+    "改写与跨语种的流通：法语剧本改为意大利语剧本，服务威尼斯观众（B524）。",
+    "现实主义喜剧（B524，就作者整体而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Carlo Goldoni — Encyclopaedia Britannica》（B524）：\"his French L’Éventail (performed 1763) became in Italian one of his finest plays, Il ventaglio (performed 1764; The Fan, 1907).\"",
+      "source": "B524"
+    },
+    {
+      "text": "B524：\"Subsequently, he rewrote all of his French plays for Venetian audiences\"",
+      "source": "B524"
+    },
+    {
+      "text": "B524：\"one of his finest plays\"（最优秀的剧作之一）。",
+      "source": "B524"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B524 未载剧情信息，阅读难点待核。"
+    ],
+    "editions": [
+      "暂译《扇子》（通行中译名与版本待核）。",
+      "意大利文原版 Il ventaglio（1764 年首演）；英译 The Fan（1907）（B524）。"
+    ],
+    "order": "哥尔多尼后期最佳剧作之一，可在《女店主》之后读。"
+  },
+  "pending": [
+    "通行中译名待核。",
+    "剧情与人物待核（B524 仅载改写由来与评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B524"
+  ],
+  "year_source": "B524",
+  "author_source": "B524",
+  "related_works": [
+    "geerduoni_huiyilu",
+    "jiaojiadezhengchao",
+    "laowanigu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "扇子",
+    "steps": [
+      {
+        "title": "1762",
+        "text": "赴巴黎"
+      },
+      {
+        "title": "1763",
+        "text": "法语剧本"
+      },
+      {
+        "title": "1764",
+        "text": "意语改写"
+      },
+      {
+        "title": "1907",
+        "text": "英译本"
+      }
+    ]
+  }
+}

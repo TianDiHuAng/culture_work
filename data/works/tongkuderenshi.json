@@ -1,0 +1,99 @@
+{
+  "id": "tongkuderenshi",
+  "title": "痛苦的认识",
+  "original_title": "La cognizione del dolore",
+  "region": "意大利",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "意大利语",
+  "author_id": "jiada",
+  "author_name": "加达",
+  "year_display": "1963年（1970年修订）",
+  "year_sort": 1963,
+  "background": [
+    "成书（B525）：\"Gadda’s La cognizione del dolore (1963, revised 1970; Acquainted with Grief) is autobiographical, though its setting is transferred from modern Italy to an invented South American country.\""
+  ],
+  "outline": [
+    "1963 年出版，1970 年修订；英译本题为 Acquainted with Grief（B525）。",
+    "一部自传性的作品，但背景从现代意大利移到一个虚构的南美国家（B525）。",
+    "快览栏把它与《梅鲁拉纳大街上的丑事》并列为代表作（B525）。",
+    "情节与人物 B525 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "叙述者",
+      "identity": "主人公（据“自传性”）",
+      "note": "B525 未载姓名与经历"
+    }
+  ],
+  "themes": [
+    "自传性（B525）。",
+    "移置的背景：从现代意大利到虚构的南美国家（B525）。",
+    "痛苦的主题（据书名推断，待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《Carlo Emilio Gadda — Encyclopaedia Britannica》（B525）：\"Gadda’s La cognizione del dolore (1963, revised 1970; Acquainted with Grief) is autobiographical, though its setting is transferred from modern Italy to an invented South American country.\"",
+      "source": "B525"
+    },
+    {
+      "text": "B525 快览栏：Notable Works 列“Acquainted with Grief”与“That Awful Mess on Via Merulana”。",
+      "source": "B525"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "自传内容与虚构背景之间的对应关系。",
+      "B525 未载内容信息，其他难点待核。"
+    ],
+    "editions": [
+      "暂译《痛苦的认识》（通行中译名与版本待核）。",
+      "意大利文原版 La cognizione del dolore（1963，1970 年修订）；英译 Acquainted with Grief（B525）。"
+    ],
+    "order": "可与《梅鲁拉纳大街上的丑事》对读，看加达较内在的一面。"
+  },
+  "pending": [
+    "通行中译名与版本待核；体裁与篇幅 B525 未载。",
+    "情节与人物待核（B525 仅载概述）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B525"
+  ],
+  "year_source": "B525",
+  "author_source": "B525",
+  "related_works": [
+    "meilulanadajieshangdechoushi",
+    "mengyushandian"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "痛苦的认识",
+    "cards": [
+      {
+        "title": "1963",
+        "text": "出版"
+      },
+      {
+        "title": "1970",
+        "text": "修订"
+      },
+      {
+        "title": "自传性",
+        "text": "B525"
+      },
+      {
+        "title": "背景",
+        "text": "虚构的南美国家"
+      },
+      {
+        "title": "代表作",
+        "text": "快览栏所列"
+      }
+    ]
+  }
+}

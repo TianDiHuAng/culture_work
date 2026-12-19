@@ -1,0 +1,100 @@
+{
+  "id": "jiaojiadezhengchao",
+  "title": "基奥贾的争吵",
+  "original_title": "Le baruffe chiozzote",
+  "region": "意大利",
+  "era": "近代",
+  "era_detail": "18世纪60年代",
+  "genre": "喜剧",
+  "genre_group": "戏剧",
+  "language": "意大利语",
+  "author_id": "geerduoni",
+  "author_name": "哥尔多尼",
+  "year_display": "1762年（首演）",
+  "year_sort": 1762,
+  "background": [
+    "成书（B524）：\"Important plays from this period are the Italian comedy of manners La locandiera (performed 1753; Eng. trans., Mine Hostess, 1928) and two fine plays in Venetian dialect, I rusteghi (performed 1760; “The Tyrants”) and Le baruffe chiozzote (performed 1762; “Quarrels at Chioggia”).\"",
+    "时期（B524）：\"From 1753 to 1762 Goldoni wrote for the Teatro San Luca (now Teatro Goldoni). There he increasingly left commedia dell’arte behind him.\""
+  ],
+  "outline": [
+    "1762 年首演；英译题为 Quarrels at Chioggia（B524）。",
+    "用威尼斯方言写成，B524 称之为两部优秀的威尼斯方言剧作之一（另一部为《老顽固》）。",
+    "属于 1753 至 1762 年为圣卢卡剧院写作、日益远离即兴喜剧时期的重要剧作，上演于哥尔多尼离开威尼斯赴巴黎的同一年（B524）。",
+    "剧情与人物 B524 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B524 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "争吵与纠纷（据书名与英译题推断，待核）。",
+    "威尼斯方言剧：以方言写作的优秀剧作（B524）。"
+  ],
+  "influence": [
+    {
+      "text": "《Carlo Goldoni — Encyclopaedia Britannica》（B524）：\"Le baruffe chiozzote (performed 1762; “Quarrels at Chioggia”)\"",
+      "source": "B524"
+    },
+    {
+      "text": "B524：\"two fine plays in Venetian dialect\"（两部优秀的威尼斯方言剧作之一）。",
+      "source": "B524"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "威尼斯方言的语汇与基奥贾（Chioggia）地方生活背景。",
+      "B524 未载剧情信息，其他难点待核。"
+    ],
+    "editions": [
+      "暂译《基奥贾的争吵》（通行中译名与版本待核）。",
+      "威尼斯方言原版 Le baruffe chiozzote（1762 年首演）（B524）。"
+    ],
+    "order": "哥尔多尼的方言喜剧代表之一，可与《老顽固》对读。"
+  },
+  "pending": [
+    "通行中译名待核：Le baruffe chiozzote 另有《乔佐人的争吵》等译法。",
+    "剧情、人物与主题待核（B524 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B524"
+  ],
+  "year_source": "B524",
+  "author_source": "B524",
+  "related_works": [
+    "geerduoni_huiyilu",
+    "laowanigu",
+    "nvrendexianhua"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "基奥贾的争吵",
+    "cards": [
+      {
+        "title": "1762",
+        "text": "首演"
+      },
+      {
+        "title": "威尼斯方言",
+        "text": "剧作"
+      },
+      {
+        "title": "优秀剧作",
+        "text": "B524"
+      },
+      {
+        "title": "英译本",
+        "text": "B524 未载信息"
+      },
+      {
+        "title": "剧情",
+        "text": "B524 未载，待核"
+      }
+    ]
+  }
+}

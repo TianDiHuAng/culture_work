@@ -1,0 +1,99 @@
+{
+  "id": "zhenzhengdepengyou",
+  "title": "真正的朋友",
+  "original_title": "Il vero amico",
+  "region": "意大利",
+  "era": "近代",
+  "era_detail": "18世纪50年代",
+  "genre": "喜剧",
+  "genre_group": "戏剧",
+  "language": "意大利语",
+  "author_id": "geerduoni",
+  "author_name": "哥尔多尼",
+  "year_display": "约1750年（1750—1751年演季）",
+  "year_sort": 1750,
+  "background": [
+    "成书（B524）：\"During the 1750–51 season Goldoni promised defecting patrons 16 new comedies and produced some of his best, notably I pettegolezzi delle donne (“Women’s Gossip”), a play in Venetian dialect; Il bugiardo (The Liar, 1922), written in commedia dell’arte style; and Il vero amico (“The True Friend”), an Italian comedy of manners.\""
+  ],
+  "outline": [
+    "见于 1750—1751 年演季的叙述，首演年份 B524 未载；英译题为 The True Friend。",
+    "一部意大利风俗喜剧（B524）。",
+    "1750—1751 年演季，哥尔多尼向倒戈的赞助人承诺推出 16 部新喜剧，并写出了他最好的几部作品，本剧是其中之一（B524）。",
+    "剧情与人物 B524 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B524 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "友谊（据书名推断，待核）。",
+    "风俗喜剧：对世态习俗的喜剧刻画（B524）。"
+  ],
+  "influence": [
+    {
+      "text": "《Carlo Goldoni — Encyclopaedia Britannica》（B524）：\"Il vero amico (“The True Friend”), an Italian comedy of manners.\"",
+      "source": "B524"
+    },
+    {
+      "text": "B524：1750—1751 年演季所写“他最好的几部作品”之一（some of his best）。",
+      "source": "B524"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B524 未载剧情信息，阅读难点待核。"
+    ],
+    "editions": [
+      "暂译《真正的朋友》（通行中译名与版本待核）。",
+      "意大利文原版 Il vero amico（B524 未载英译信息）。"
+    ],
+    "order": "可与同演季的《说谎的人》《女人们的闲话》一起读。"
+  },
+  "pending": [
+    "首演年份 B524 未载，仅见于 1750—1751 年演季的叙述。",
+    "通行中译名与版本待核。",
+    "剧情、人物与主题待核（B524 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B524"
+  ],
+  "year_source": "B524",
+  "author_source": "B524",
+  "related_works": [
+    "geerduoni_huiyilu",
+    "jiaojiadezhengchao",
+    "laowanigu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "真正的朋友",
+    "cards": [
+      {
+        "title": "1750—1751",
+        "text": "演季"
+      },
+      {
+        "title": "16部",
+        "text": "承诺的新喜剧"
+      },
+      {
+        "title": "风俗喜剧",
+        "text": "B524"
+      },
+      {
+        "title": "佳作",
+        "text": "其中之一"
+      },
+      {
+        "title": "剧情",
+        "text": "B524 未载，待核"
+      }
+    ]
+  }
+}

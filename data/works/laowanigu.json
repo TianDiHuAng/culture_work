@@ -1,0 +1,100 @@
+{
+  "id": "laowanigu",
+  "title": "老顽固",
+  "original_title": "I rusteghi",
+  "region": "意大利",
+  "era": "近代",
+  "era_detail": "18世纪60年代",
+  "genre": "喜剧",
+  "genre_group": "戏剧",
+  "language": "意大利语",
+  "author_id": "geerduoni",
+  "author_name": "哥尔多尼",
+  "year_display": "1760年（首演）",
+  "year_sort": 1760,
+  "background": [
+    "成书（B524）：\"Important plays from this period are the Italian comedy of manners La locandiera (performed 1753; Eng. trans., Mine Hostess, 1928) and two fine plays in Venetian dialect, I rusteghi (performed 1760; “The Tyrants”) and Le baruffe chiozzote (performed 1762; “Quarrels at Chioggia”).\"",
+    "时期（B524）：\"From 1753 to 1762 Goldoni wrote for the Teatro San Luca (now Teatro Goldoni). There he increasingly left commedia dell’arte behind him.\""
+  ],
+  "outline": [
+    "1760 年首演；英译题为 The Tyrants（B524）。",
+    "用威尼斯方言写成，B524 称之为两部优秀的威尼斯方言剧作之一（另一部为《基奥贾的争吵》）。",
+    "属于 1753 至 1762 年为圣卢卡剧院写作、日益远离即兴喜剧时期的重要剧作（B524）。",
+    "剧情与人物 B524 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B524 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "威尼斯方言剧：以方言写作的优秀剧作（B524）。",
+    "现实主义喜剧革新的产物（B524，就作者整体而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Carlo Goldoni — Encyclopaedia Britannica》（B524）：\"two fine plays in Venetian dialect, I rusteghi (performed 1760; “The Tyrants”)\"",
+      "source": "B524"
+    },
+    {
+      "text": "B524：\"There he increasingly left commedia dell’arte behind him.\"（指 1753—1762 年圣卢卡剧院时期）",
+      "source": "B524"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "威尼斯方言的语汇与 18 世纪威尼斯市民生活背景。",
+      "B524 未载剧情信息，其他难点待核。"
+    ],
+    "editions": [
+      "通行中译《老顽固》（版本待核）。",
+      "威尼斯方言原版 I rusteghi（1760 年首演）（B524）。"
+    ],
+    "order": "哥尔多尼的方言喜剧代表之一，可在《女店主》之后读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "剧情、人物与主题待核（B524 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B524"
+  ],
+  "year_source": "B524",
+  "author_source": "B524",
+  "related_works": [
+    "geerduoni_huiyilu",
+    "jiaojiadezhengchao",
+    "nvrendexianhua"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "老顽固",
+    "cards": [
+      {
+        "title": "1760",
+        "text": "首演"
+      },
+      {
+        "title": "威尼斯方言",
+        "text": "剧作"
+      },
+      {
+        "title": "优秀剧作",
+        "text": "B524"
+      },
+      {
+        "title": "英译题",
+        "text": "意为“暴君”"
+      },
+      {
+        "title": "剧情",
+        "text": "B524 未载，待核"
+      }
+    ]
+  }
+}

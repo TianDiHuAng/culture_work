@@ -1,0 +1,114 @@
+{
+  "id": "meilulanadajieshangdechoushi",
+  "title": "梅鲁拉纳大街上的丑事",
+  "original_title": "Quer pasticciaccio brutto de via Merulana",
+  "region": "意大利",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "意大利语",
+  "author_id": "jiada",
+  "author_name": "加达",
+  "year_display": "1957年",
+  "year_sort": 1957,
+  "background": [
+    "地位（B525）：\"Gadda’s best-known and most successful novel, Quer pasticciaccio brutto de via Merulana (1957; That Awful Mess on Via Merulana), is a story of a murder and burglary in fascist Rome and of the subsequent investigation, which features characters from many levels of Roman life.\"",
+    "语言（B525）：\"The language of the novel, known to Italians as Il pasticciaccio (“The Pastiche”), is literary Italian, with an admixture of three Roman dialects and puns, technical jargon, foreign words, parodies, made words, and classical allusions.\"",
+    "态度（B525）：\"Gadda’s approach is as mercurial as his style: ironic, bitter, outrageously comic, philosophical, and obscene.\""
+  ],
+  "outline": [
+    "1957 年出版；英译本题为 That Awful Mess on Via Merulana（B525）。",
+    "加达最著名、最成功的小说（B525）。",
+    "写法西斯统治下的罗马发生的一桩谋杀与盗窃案及其后的侦查，出场人物来自罗马社会的各个阶层（B525）。",
+    "小说的语言被意大利人称为 Il pasticciaccio（意为“大杂烩”）：以文学意大利语为底，搀入罗马的三种方言、双关语、术语行话、外来词、戏仿、生造词和古典典故（B525）。",
+    "作者的态度如其风格一样多变：反讽、苦涩、放肆地滑稽、富于哲理，而且粗鄙（B525）。",
+    "具体情节与人物姓名 B525 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物群像",
+      "identity": "罗马社会各阶层",
+      "note": "来自罗马生活的许多层面（B525 未载姓名）"
+    }
+  ],
+  "themes": [
+    "罪案与侦查：法西斯罗马的一桩谋杀与盗窃案（B525）。",
+    "社会全景：出场人物来自罗马社会的各个阶层（B525）。",
+    "语言的杂糅：方言、行话、外来词、戏仿、生造词与古典典故并置（B525）。"
+  ],
+  "influence": [
+    {
+      "text": "《Carlo Emilio Gadda — Encyclopaedia Britannica》（B525）：\"Gadda’s best-known and most successful novel, Quer pasticciaccio brutto de via Merulana (1957; That Awful Mess on Via Merulana), is a story of a murder and burglary in fascist Rome and of the subsequent investigation, which features characters from many levels of Roman life.\"",
+      "source": "B525"
+    },
+    {
+      "text": "B525：\"The language of the novel, known to Italians as Il pasticciaccio (“The Pastiche”), is literary Italian, with an admixture of three Roman dialects and puns, technical jargon, foreign words, parodies, made words, and classical allusions.\"",
+      "source": "B525"
+    },
+    {
+      "text": "B525：\"Gadda’s approach is as mercurial as his style: ironic, bitter, outrageously comic, philosophical, and obscene.\"",
+      "source": "B525"
+    },
+    {
+      "text": "B525：其风格被拿来与詹姆斯·乔伊斯（James Joyce）相比。",
+      "source": "B525"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "语言极度混杂：三种罗马方言、双关、行话、生造词与古典典故，中译难以完全再现。",
+      "罪案叙事中穿插哲学议论与离题的喜谑。"
+    ],
+    "editions": [
+      "暂译《梅鲁拉纳大街上的丑事》（通行中译名与版本待核）。",
+      "意大利文原版 Quer pasticciaccio brutto de via Merulana（1957）；英译 That Awful Mess on Via Merulana（B525）。"
+    ],
+    "order": "加达的首选。"
+  },
+  "pending": [
+    "通行中译名与版本信息待核。",
+    "情节与人物姓名待核（B525 仅载概述）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B525"
+  ],
+  "year_source": "B525",
+  "author_source": "B525",
+  "related_works": [
+    "mengyushandian",
+    "tongkuderenshi"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "梅鲁拉纳大街上的丑事",
+    "root": {
+      "label": "大杂烩"
+    },
+    "children": [
+      {
+        "label": "1957",
+        "sub": "出版"
+      },
+      {
+        "label": "罪案",
+        "sub": "谋杀与盗窃"
+      },
+      {
+        "label": "背景",
+        "sub": "法西斯罗马"
+      },
+      {
+        "label": "人物",
+        "sub": "罗马各阶层"
+      },
+      {
+        "label": "语言",
+        "sub": "方言行话杂糅"
+      }
+    ]
+  }
+}

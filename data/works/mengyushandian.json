@@ -1,0 +1,99 @@
+{
+  "id": "mengyushandian",
+  "title": "梦与闪电",
+  "original_title": "I sogni e la folgore",
+  "region": "意大利",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "短篇集",
+  "genre_group": "故事集",
+  "language": "意大利语",
+  "author_id": "jiada",
+  "author_name": "加达",
+  "year_display": "1955年",
+  "year_sort": 1955,
+  "background": [
+    "成书（B525）：\"His first works were collected in I sogni e la folgore (1955; “The Dreams and the Lightning\").\"",
+    "风格（B525）：\"He began writing in the 1930s and from the first demonstrated a fascination and facility for language as well as a gift for unemotional and acute psychological and sociological analysis.\""
+  ],
+  "outline": [
+    "1955 年出版；英译题为 The Dreams and the Lightning（B525）。",
+    "收录加达的早期作品（B525）。",
+    "加达自 20 世纪 30 年代开始写作，从一开始就显示出对语言的迷恋与驾驭能力，以及不动声色而敏锐的心理与社会分析的天赋（B525）。",
+    "篇目与内容 B525 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B525 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "早期作品的结集（B525）。",
+    "语言的实验与敏锐的心理、社会分析（B525，就作者早期创作而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Carlo Emilio Gadda — Encyclopaedia Britannica》（B525）：\"His first works were collected in I sogni e la folgore (1955; “The Dreams and the Lightning”).\"",
+      "source": "B525"
+    },
+    {
+      "text": "B525：\"from the first demonstrated a fascination and facility for language as well as a gift for unemotional and acute psychological and sociological analysis.\"",
+      "source": "B525"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "早期作品的语言实验。",
+      "B525 未载篇目与内容信息，其他难点待核。"
+    ],
+    "editions": [
+      "暂译《梦与闪电》（通行中译名与版本待核）。",
+      "意大利文原版 I sogni e la folgore（1955）（B525）。"
+    ],
+    "order": "了解加达起点的材料，可在读完两部长篇之后看。"
+  },
+  "pending": [
+    "通行中译名与版本待核；体裁与篇目 B525 未载。",
+    "内容待核（B525 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B525"
+  ],
+  "year_source": "B525",
+  "author_source": "B525",
+  "related_works": [
+    "meilulanadajieshangdechoushi",
+    "tongkuderenshi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "梦与闪电",
+    "cards": [
+      {
+        "title": "1955",
+        "text": "出版"
+      },
+      {
+        "title": "早期作品",
+        "text": "结集"
+      },
+      {
+        "title": "语言",
+        "text": "迷恋与驾驭"
+      },
+      {
+        "title": "分析",
+        "text": "心理与社会"
+      },
+      {
+        "title": "英译题",
+        "text": "书名直译"
+      }
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "nvzhudian",
+  "title": "女店主",
+  "original_title": "La locandiera",
+  "region": "意大利",
+  "era": "近代",
+  "era_detail": "18世纪50年代",
+  "genre": "喜剧",
+  "genre_group": "戏剧",
+  "language": "意大利语",
+  "author_id": "geerduoni",
+  "author_name": "哥尔多尼",
+  "year_display": "1753年（首演）",
+  "year_sort": 1753,
+  "background": [
+    "时期（B524）：\"From 1753 to 1762 Goldoni wrote for the Teatro San Luca (now Teatro Goldoni). There he increasingly left commedia dell’arte behind him.\"",
+    "成书（B524）：\"Important plays from this period are the Italian comedy of manners La locandiera (performed 1753; Eng. trans., Mine Hostess, 1928)\""
+  ],
+  "outline": [
+    "1753 年首演；英译本题为 Mine Hostess（1928）（B524）。",
+    "1753 至 1762 年，哥尔多尼为威尼斯的圣卢卡剧院（今哥尔多尼剧院）写作，这一时期他越来越远离即兴喜剧（B524）。",
+    "本剧是这一时期的重要剧作之一，一部意大利风俗喜剧（B524）。",
+    "剧情与人物 B524 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "女店主",
+      "identity": "主人公（据书名）",
+      "note": "B524 未载姓名与经历，待核"
+    }
+  ],
+  "themes": [
+    "风俗喜剧：对世态习俗的喜剧刻画（B524）。",
+    "现实主义：以更真实的人物取代即兴喜剧的定型角色（B524，就作者的革新而言）。",
+    "欢快与自然：取代可预期的闹剧（B524，就作者的革新而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Carlo Goldoni — Encyclopaedia Britannica》（B524）：\"Important plays from this period are the Italian comedy of manners La locandiera (performed 1753; Eng. trans., Mine Hostess, 1928)\"",
+      "source": "B524"
+    },
+    {
+      "text": "B524：\"There he increasingly left commedia dell’arte behind him.\"（指 1753—1762 年圣卢卡剧院时期）",
+      "source": "B524"
+    },
+    {
+      "text": "B524：\"For these innovations, Goldoni is considered the founder of Italian realistic comedy.\"（就作者的革新而言）",
+      "source": "B524"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "18 世纪威尼斯的社会风俗与即兴喜剧传统背景（B524 未详述）。",
+      "B524 未载剧情信息，其他难点待核。"
+    ],
+    "editions": [
+      "通行中译《女店主》（版本待核）。",
+      "意大利文原版 La locandiera（1753 年首演）；英译 Mine Hostess（1928）（B524）。"
+    ],
+    "order": "哥尔多尼的首选，可与《扇子》《老顽固》对读。"
+  },
+  "pending": [
+    "首演与出版的具体信息、版本待核（B524 仅载首演年份）。",
+    "剧情与人物待核（B524 未载）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B524"
+  ],
+  "year_source": "B524",
+  "author_source": "B524",
+  "related_works": [
+    "geerduoni_huiyilu",
+    "jiaojiadezhengchao",
+    "laowanigu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "女店主",
+    "root": {
+      "label": "风俗喜剧"
+    },
+    "children": [
+      {
+        "label": "1753",
+        "sub": "首演"
+      },
+      {
+        "label": "圣卢卡剧院",
+        "sub": "1753年起"
+      },
+      {
+        "label": "意大利语",
+        "sub": "喜剧"
+      },
+      {
+        "label": "英译本",
+        "sub": "1928年"
+      },
+      {
+        "label": "重要剧作",
+        "sub": "B524"
+      }
+    ]
+  }
+}
