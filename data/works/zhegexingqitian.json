@@ -1,0 +1,94 @@
+{
+  "id": "zhegexingqitian",
+  "title": "这个星期天",
+  "original_title": "Este domingo（英译 This Sunday）",
+  "region": "智利",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "西班牙语",
+  "author_id": "duonuosuo",
+  "author_name": "何塞·多诺索",
+  "year_display": "1966年",
+  "year_sort": 1966,
+  "background": [
+    "成书（B580）：\"Donoso’s second and third novels, Este domingo (1966; This Sunday) and El lugar sin límites (1966; “The Place Without Limits”; Hell Has No Limits), depict characters barely able to subsist in an atmosphere of desolation and anguish.\"",
+    "B580：多诺索运用阴郁的超现实主义、黑色幽默和社会讽刺，探索一个道德瓦解的社会中没落贵族的生活。"
+  ],
+  "outline": [
+    "1966 年出版，是多诺索的第二部长篇（B580）。",
+    "它与第三部长篇《没有界限的地方》一样，写几乎无法维生的人物，笼罩在荒凉与痛苦的气氛中（B580，两部合并描述）。",
+    "情节细节 B580 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "何塞·多诺索",
+      "identity": "作者",
+      "note": "在拉丁美洲新小说的发展中居重要地位（B580）。"
+    }
+  ],
+  "themes": [
+    "荒凉与痛苦的氛围中勉强维生的人物（B580，两部小说的合并描述）。",
+    "情节细节待核。"
+  ],
+  "influence": [
+    {
+      "text": "《José Donoso — Encyclopaedia Britannica》（B580）：\"Este domingo (1966; This Sunday) and El lugar sin límites (1966; “The Place Without Limits”; Hell Has No Limits), depict characters barely able to subsist in an atmosphere of desolation and anguish.\"",
+      "source": "B580"
+    },
+    {
+      "text": "B580：四年后他的代表作《淫秽的夜鸟》出版。",
+      "source": "B580"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "情节待核（B580 仅合并描述）。"
+    ],
+    "editions": [
+      "通行中译《这个星期天》（版本待核）。",
+      "英译 This Sunday（B580）。"
+    ],
+    "order": "可与《没有界限的地方》连读。"
+  },
+  "pending": [
+    "版本待核。",
+    "情节细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B580"
+  ],
+  "year_source": "B580",
+  "author_source": "B580",
+  "related_works": [
+    "bishuheqitagushi",
+    "jiamian",
+    "meiyoujiexiandedifang"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "这个星期天",
+    "cards": [
+      {
+        "title": "1966",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "人物",
+        "text": "勉强维生的人物"
+      },
+      {
+        "title": "氛围",
+        "text": "荒凉与痛苦"
+      }
+    ]
+  }
+}

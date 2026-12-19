@@ -1,0 +1,87 @@
+{
+  "id": "bishuheqitagushi",
+  "title": "避暑和其他故事",
+  "original_title": "Veraneo y otros cuentos（英译题 “Summer Vacation and Other Stories”）",
+  "region": "智利",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "西班牙语",
+  "author_id": "duonuosuo",
+  "author_name": "何塞·多诺索",
+  "year_display": "1955年",
+  "year_sort": 1955,
+  "background": [
+    "成书（B580）：\"Donoso’s first published works were short stories, and his collection Veraneo y otros cuentos (“Summer Vacation and Other Stories”) appeared in 1955.\""
+  ],
+  "outline": [
+    "1955 年出版，是多诺索最早发表的作品集（B580）。",
+    "各篇内容 B580 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "何塞·多诺索",
+      "identity": "作者",
+      "note": "在拉丁美洲新小说的发展中居重要地位（B580）。"
+    }
+  ],
+  "themes": [
+    "B580 未载主题，待核。",
+    "各篇内容待核。"
+  ],
+  "influence": [
+    {
+      "text": "《José Donoso — Encyclopaedia Britannica》（B580）：\"Donoso’s first published works were short stories, and his collection Veraneo y otros cuentos (“Summer Vacation and Other Stories”) appeared in 1955.\"",
+      "source": "B580"
+    },
+    {
+      "text": "B580：两年后他的处女作长篇《加冕》出版。",
+      "source": "B580"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "各篇内容待核（B580 仅一句）。"
+    ],
+    "editions": [
+      "中译名《避暑和其他故事》为暂定（据英译题），版本待核。"
+    ],
+    "order": "多诺索的起点。"
+  },
+  "pending": [
+    "暂定译名，版本待核。",
+    "各篇内容待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B580"
+  ],
+  "year_source": "B580",
+  "author_source": "B580",
+  "related_works": [
+    "jiamian",
+    "meiyoujiexiandedifang",
+    "xiangxiaabieshu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "避暑和其他故事",
+    "cards": [
+      {
+        "title": "1955",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "短篇小说集"
+      },
+      {
+        "title": "地位",
+        "text": "最早出版的作品"
+      }
+    ]
+  }
+}

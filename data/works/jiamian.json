@@ -1,0 +1,94 @@
+{
+  "id": "jiamian",
+  "title": "加冕",
+  "original_title": "Coronación（英译 Coronation）",
+  "region": "智利",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "西班牙语",
+  "author_id": "duonuosuo",
+  "author_name": "何塞·多诺索",
+  "year_display": "1957年",
+  "year_sort": 1957,
+  "background": [
+    "成书（B580）：\"He established his reputation with the debut novel Coronación (1957; Coronation), which won him the William Faulkner Foundation Prize in 1962. It presents the moral collapse of an aristocratic family and suggests that an insidious loss of values affects all sectors of society.\"",
+    "B580：多诺索运用阴郁的超现实主义、黑色幽默和社会讽刺，探索一个道德瓦解的社会中没落贵族的生活。"
+  ],
+  "outline": [
+    "1957 年出版，是多诺索的处女作长篇，使他崭露头角，1962 年获威廉·福克纳基金会奖（B580）。",
+    "小说呈现一个贵族家庭的道德崩溃，并暗示一种潜伏的价值沦丧波及社会的各个阶层（B580）。",
+    "情节细节与人名 B580 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "何塞·多诺索",
+      "identity": "作者",
+      "note": "在拉丁美洲新小说的发展中居重要地位（B580）。"
+    }
+  ],
+  "themes": [
+    "贵族家庭的道德崩溃（B580）。",
+    "价值沦丧波及全社会（B580）。"
+  ],
+  "influence": [
+    {
+      "text": "《José Donoso — Encyclopaedia Britannica》（B580）：\"It presents the moral collapse of an aristocratic family and suggests that an insidious loss of values affects all sectors of society.\"",
+      "source": "B580"
+    },
+    {
+      "text": "B580：多诺索运用阴郁的超现实主义、黑色幽默和社会讽刺，探索一个道德瓦解的社会中没落贵族的生活。",
+      "source": "B580"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "情节待核（B580 仅两句）。"
+    ],
+    "editions": [
+      "通行中译《加冕》（版本待核）。",
+      "英译 Coronation（B580）。"
+    ],
+    "order": "多诺索的成名作，可作入门。"
+  },
+  "pending": [
+    "译名与版本待核。",
+    "情节细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B580"
+  ],
+  "year_source": "B580",
+  "author_source": "B580",
+  "related_works": [
+    "bishuheqitagushi",
+    "meiyoujiexiandedifang",
+    "xiangxiaabieshu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《加冕》",
+    "steps": [
+      {
+        "title": "贵族家庭",
+        "text": "道德崩溃"
+      },
+      {
+        "title": "波及",
+        "text": "社会各阶层"
+      },
+      {
+        "title": "1957",
+        "text": "出版"
+      },
+      {
+        "title": "1962",
+        "text": "福克纳基金会奖"
+      }
+    ]
+  }
+}
