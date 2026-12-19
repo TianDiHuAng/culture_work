@@ -1,0 +1,101 @@
+{
+  "id": "weijierzhisi",
+  "title": "维吉尔之死",
+  "original_title": "Der Tod des Vergil（英译 The Death of Virgil）",
+  "region": "奥地利",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "buluohe",
+  "author_name": "赫尔曼·布洛赫",
+  "year_display": "1945年",
+  "year_sort": 1945,
+  "background": [
+    "成书（B559）：\"One of Broch’s later works, Der Tod des Vergil (1945; The Death of Virgil), presents the last 18 hours of Virgil’s life, in which he reflects on his times, an age of transition that Broch considered similar to his own.\""
+  ],
+  "outline": [
+    "1945 年出版，是布洛赫后期的作品之一（B559）。",
+    "小说呈现诗人维吉尔生命最后的 18 个小时，他在其中反思自己的时代——一个过渡的时代（B559）。",
+    "布洛赫认为那个时代与自己的时代相似（B559）。",
+    "细节 B559 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "维吉尔",
+      "identity": "主人公",
+      "note": "诗人，在生命最后的 18 小时里反思自己的时代（B559）。"
+    },
+    {
+      "name": "赫尔曼·布洛赫",
+      "identity": "作者",
+      "note": "1938 年移居美国；后来离开文学，转向政治理论和帮助欧洲难民（B559）。"
+    }
+  ],
+  "themes": [
+    "过渡时代中人的反思（B559）。",
+    "艺术家与其时代的关系（B559）。"
+  ],
+  "influence": [
+    {
+      "text": "《Hermann Broch — Encyclopaedia Britannica》（B559）：\"presents the last 18 hours of Virgil’s life, in which he reflects on his times, an age of transition that Broch considered similar to his own\"",
+      "source": "B559"
+    },
+    {
+      "text": "B559：库内另有维吉尔的作家页，可对照阅读。",
+      "source": "B559"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内省性的独白与过渡时代的主题（据 B559 所述）。"
+    ],
+    "editions": [
+      "通行中译《维吉尔之死》（版本待核）。",
+      "德文原版 Der Tod des Vergil（1945）（B559）。"
+    ],
+    "order": "布洛赫后期代表作，可在《梦游者》之后读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B559"
+  ],
+  "year_source": "B559",
+  "author_source": "B559",
+  "related_works": [
+    "mengyouzhe",
+    "youhuozhe"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "维吉尔之死",
+    "root": {
+      "label": "《维吉尔之死》"
+    },
+    "children": [
+      {
+        "label": "时长",
+        "sub": "生命最后的 18 小时"
+      },
+      {
+        "label": "人物",
+        "sub": "诗人维吉尔"
+      },
+      {
+        "label": "反思",
+        "sub": "自己的时代"
+      },
+      {
+        "label": "对照",
+        "sub": "布洛赫的时代"
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "mengyouzhe",
+  "title": "梦游者",
+  "original_title": "Die Schlafwandler（英译 The Sleepwalkers）",
+  "region": "奥地利",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "系列小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "buluohe",
+  "author_name": "赫尔曼·布洛赫",
+  "year_display": "1931—1932年（三部曲）",
+  "year_sort": 1931,
+  "background": [
+    "成书（B559）：\"His first major work was the trilogy Die Schlafwandler (1931–32; The Sleepwalkers), which traces the disintegration of European society between 1888 and 1918, depicting the triumph of the realist over the romanticist and the anarchist.\""
+  ],
+  "outline": [
+    "1931 至 1932 年出版的三部曲，是布洛赫的第一部重要作品（B559）。",
+    "它追踪 1888 至 1918 年间欧洲社会的瓦解，写现实主义者战胜浪漫主义者和无政府主义者（B559）。",
+    "与历史进程相平行，小说从对 19 世纪现实主义的微妙戏仿，经过表现主义，走到把诗、戏剧、叙事和随笔等许多不同形式并置在一起（B559）。",
+    "各部情节 B559 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "赫尔曼·布洛赫",
+      "identity": "作者",
+      "note": "1927 年入维也纳大学学习物理、数学和哲学（B559）。"
+    },
+    {
+      "name": "三部曲的人物",
+      "identity": "待核",
+      "note": "现实主义者、浪漫主义者和无政府主义者为其类型；B559 未载姓名。"
+    }
+  ],
+  "themes": [
+    "1888—1918 年欧洲社会的瓦解（B559）。",
+    "现实主义者对浪漫主义者和无政府主义者的胜利（B559）。",
+    "文学形式的演进：从现实主义的戏仿到表现主义再到多种形式的并置（B559）。"
+  ],
+  "influence": [
+    {
+      "text": "《Hermann Broch — Encyclopaedia Britannica》（B559）：\"Paralleling the historical process, the novel moves from a subtle parody of 19th-century realism through expressionism to a juxtaposition of many different forms, including poetry, drama, narrative, and essay.\"",
+      "source": "B559"
+    },
+    {
+      "text": "B559：布洛赫以多维度的小说获得国际承认，三部曲是其第一部重要作品。",
+      "source": "B559"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "形式繁复：诗、戏剧、叙事、随笔并置（B559）。"
+    ],
+    "editions": [
+      "通行中译《梦游者》（版本待核）。",
+      "德文原版 Die Schlafwandler（1931—1932）（B559）。"
+    ],
+    "order": "布洛赫的入门之作，可与《维吉尔之死》对读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "三部曲各部的情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B559"
+  ],
+  "year_source": "B559",
+  "author_source": "B559",
+  "related_works": [
+    "weijierzhisi",
+    "youhuozhe"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《梦游者》：三部曲",
+    "steps": [
+      {
+        "title": "1888—1918",
+        "text": "欧洲社会的瓦解"
+      },
+      {
+        "title": "戏仿",
+        "text": "19 世纪现实主义"
+      },
+      {
+        "title": "表现主义",
+        "text": "随之而来"
+      },
+      {
+        "title": "并置",
+        "text": "诗、剧、叙事、随笔"
+      }
+    ]
+  }
+}

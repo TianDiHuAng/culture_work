@@ -1,0 +1,106 @@
+{
+  "id": "youhuozhe",
+  "title": "诱惑者",
+  "original_title": "Der Versucher（1953 年身后出版；三稿合刊为 Bergroman，1969；又作 Die Verzauberung，1976；英译 The Spell）",
+  "region": "奥地利",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "buluohe",
+  "author_name": "赫尔曼·布洛赫",
+  "year_display": "1953年（身后出版；1934—1936 年写成）",
+  "year_sort": 1953,
+  "background": [
+    "成书（B559）：\"Between 1934 and 1936 Broch worked on a novel that was published posthumously in 1953 as Der Versucher; three versions of it were later published together as Bergroman, 4 vol. (1969), and it has also appeared as Die Verzauberung (1976; Eng. trans. The Spell).\""
+  ],
+  "outline": [
+    "1934 至 1936 年间写成，布洛赫去世后的 1953 年以 Der Versucher 为题出版（B559）。",
+    "此书的三个版本后来合刊为四卷本的 Bergroman（1969），又以 Die Verzauberung（1976）为题出版，英译题为 The Spell（B559）。",
+    "这部复杂的小说以一个希特勒式的陌生人对一个山村的控制为例，体现布洛赫的群体癔症理论（B559）。",
+    "情节细节 B559 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "希特勒式的陌生人",
+      "identity": "主人公",
+      "note": "控制了一个山村（B559 未载姓名）。"
+    },
+    {
+      "name": "赫尔曼·布洛赫",
+      "identity": "作者",
+      "note": "1934—1936 年间写作此书（B559）。"
+    }
+  ],
+  "themes": [
+    "群体癔症（B559）。",
+    "一个希特勒式的人物对山村的控制（B559）。"
+  ],
+  "influence": [
+    {
+      "text": "《Hermann Broch — Encyclopaedia Britannica》（B559）：\"This complex novel exemplifies his theory of mass hysteria in its portrayal of a Hitlerian stranger’s domination of a mountain village.\"",
+      "source": "B559"
+    },
+    {
+      "text": "B559：此书身后再三以不同版本行世：Der Versucher（1953）、Bergroman（1969）、Die Verzauberung（1976）。",
+      "source": "B559"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "版本复杂，须先确定所据版本。"
+    ],
+    "editions": [
+      "通行中译名《诱惑者》为暂译，版本待核。",
+      "德文原版 Der Versucher（1953）；Bergroman（1969）；Die Verzauberung（1976）（B559）。"
+    ],
+    "order": "可在读《梦游者》《维吉尔之死》之后参看。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B559"
+  ],
+  "year_source": "B559",
+  "author_source": "B559",
+  "related_works": [
+    "mengyouzhe",
+    "weijierzhisi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "诱惑者",
+    "cards": [
+      {
+        "title": "1934—1936",
+        "text": "写作"
+      },
+      {
+        "title": "1953",
+        "text": "身后出版"
+      },
+      {
+        "title": "版本",
+        "text": "Bergroman 1969"
+      },
+      {
+        "title": "又名",
+        "text": "Die Verzauberung 1976"
+      },
+      {
+        "title": "情节",
+        "text": "希特勒式的陌生人"
+      },
+      {
+        "title": "场所",
+        "text": "一个山村"
+      }
+    ]
+  }
+}
