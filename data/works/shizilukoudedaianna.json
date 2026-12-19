@@ -1,0 +1,116 @@
+{
+  "id": "shizilukoudedaianna",
+  "title": "十字路口的黛安娜",
+  "original_title": "Diana of the Crossways",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "meiruidisi",
+  "author_name": "乔治·梅瑞狄斯",
+  "year_display": "1885年",
+  "year_sort": 1885,
+  "background": [
+    "成书（B550）：\"Diana is the first of a series of studies of mismating in marriage.\"",
+    "同年（1885）梅瑞狄斯的妻子去世（B550）。"
+  ],
+  "outline": [
+    "1885 年出版，与《利己主义者》（1879）一起标志着梅瑞狄斯开始被更广大的读者接受、批评界的接待也更为有利（B550）。",
+    "这是一部喜剧，满纸机智与精彩对话，以女性人物见长——她们证明自己有权被当作与男子平等的个体，而不是傀儡（B550）。",
+    "此书是梅瑞狄斯一系列婚姻错配研究中的第一部（B550）。",
+    "黛安娜本人是个有胆识、有头脑的令人难忘的人物，不过梅瑞狄斯较难使读者相信她会天真地犯下泄露重大机密的过失（B550）。",
+    "同《利己主义者》一样，梅瑞狄斯所赞许并把女主人公交给的那些男子相当扁平无趣（B550）。"
+  ],
+  "characters": [
+    {
+      "name": "黛安娜",
+      "identity": "女主人公",
+      "note": "有胆识、有头脑；被写成天真地犯下泄露重大机密之过（B550）。"
+    },
+    {
+      "name": "被赞许的男子",
+      "identity": "黛安娜的归宿",
+      "note": "梅瑞狄斯所认可的人物，B550 认为相当扁平无趣。"
+    },
+    {
+      "name": "乔治·梅瑞狄斯",
+      "identity": "作者",
+      "note": "以此为标志，开始被更广大的读者接受（B550）。"
+    }
+  ],
+  "themes": [
+    "婚姻中的错配（B550）。",
+    "女性作为与男子平等的个体而非傀儡（B550）。",
+    "机智、精彩对话与格言式语言的喜剧（B549、B550）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Meredith: Mature works — Encyclopaedia Britannica》（B550）：\"Diana is the first of a series of studies of mismating in marriage. Diana herself is a memorable character of spirit and brains, although Meredith is less successful in persuading readers that she could naively be guilty of a grave breach of confidence.\"",
+      "source": "B550"
+    },
+    {
+      "text": "B550：此书与《利己主义者》一起标志着作者开始被更广大的读者接受、批评界的接待也更为有利。",
+      "source": "B550"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "机智、跳跃的对话与讽刺的喜剧笔法（B549）。"
+    ],
+    "editions": [
+      "通行中译《十字路口的黛安娜》为暂译名，版本待核。",
+      "英文原版 Diana of the Crossways（1885）（B550）。"
+    ],
+    "order": "可与《利己主义者》连读，两部都写女性争取平等的地位。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B549",
+    "B550"
+  ],
+  "year_source": "B550",
+  "author_source": "B549",
+  "related_works": [
+    "aomengtejueshi",
+    "bichemudeshiye",
+    "halilishimang"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "十字路口的黛安娜",
+    "cards": [
+      {
+        "title": "1885",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "喜剧小说"
+      },
+      {
+        "title": "黛安娜",
+        "text": "有胆识、有头脑"
+      },
+      {
+        "title": "主题",
+        "text": "婚姻的错配"
+      },
+      {
+        "title": "局限",
+        "text": "轻泄机密欠可信"
+      },
+      {
+        "title": "男子",
+        "text": "扁平无趣"
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "weiduoliya",
+  "title": "维多利亚",
+  "original_title": "Vittoria",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "meiruidisi",
+  "author_name": "乔治·梅瑞狄斯",
+  "year_display": "1867年（通说）",
+  "year_sort": 1867,
+  "background": [
+    "成书（B550）：\"a sequel to Emilia, entitled Vittoria, added nothing to his reputation.\"",
+    "出版年份 B550 未载，只说它与 1865 年的《罗达·弗莱明》是紧接着的两部小说；1867 年为通说。"
+  ],
+  "outline": [
+    "B550 称它是 Emilia（即《英国的埃米莉亚》）的续篇，与《罗达·弗莱明》一起没有增进梅瑞狄斯的名声（B550）。",
+    "出版年份 B550 未载，通说为 1867 年。",
+    "情节内容 B550 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "维多利亚",
+      "identity": "题名中的人物",
+      "note": "应为前篇女主人公艾米莉亚的续篇形象（通说；B550 仅称此书为 Emilia 的续篇）。"
+    },
+    {
+      "name": "乔治·梅瑞狄斯",
+      "identity": "作者",
+      "note": "正靠为出版商审读稿件和为一位富孀朗读谋生（B550）。"
+    }
+  ],
+  "themes": [
+    "续接《英国的埃米莉亚》的故事（B550 称其为 sequel to Emilia）。",
+    "B550 未载具体主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《George Meredith: Mature works — Encyclopaedia Britannica》（B550）：\"a sequel to Emilia, entitled Vittoria, added nothing to his reputation.\"",
+      "source": "B550"
+    },
+    {
+      "text": "B550：此书与《罗达·弗莱明》（1865）被一并评为没有增进梅瑞狄斯的名声。",
+      "source": "B550"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B550 仅载一句评语）。"
+    ],
+    "editions": [
+      "通行中译名《维多利亚》为暂定，版本待核。",
+      "英文原版 Vittoria（B550 未载年份；通说 1867 年）。"
+    ],
+    "order": "先读前篇《英国的埃米莉亚》，再读此书。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "出版年份 B550 未载，1867 年取通说。",
+    "情节待核（B550 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B549",
+    "B550"
+  ],
+  "year_source": "B550",
+  "author_source": "B549",
+  "related_works": [
+    "yingguodeaimiliya",
+    "luodafulaiming",
+    "lijizhuyizhe"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "维多利亚",
+    "cards": [
+      {
+        "title": "1867",
+        "text": "出版（通说）"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "关系",
+        "text": "《英国的埃米莉亚》续篇"
+      },
+      {
+        "title": "地位",
+        "text": "于名声无补"
+      }
+    ]
+  }
+}

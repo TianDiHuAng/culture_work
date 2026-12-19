@@ -1,0 +1,100 @@
+{
+  "id": "luodafulaiming",
+  "title": "罗达·弗莱明",
+  "original_title": "Rhoda Fleming",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "meiruidisi",
+  "author_name": "乔治·梅瑞狄斯",
+  "year_display": "1865年",
+  "year_sort": 1865,
+  "background": [
+    "成书（B550）：\"The next two novels, Rhoda Fleming (1865) and a sequel to Emilia, entitled Vittoria, added nothing to his reputation.\"",
+    "1865 至 1885 年间，梅瑞狄斯继续为出版商审读稿件，并每周为一位年迈的富孀朗读（B550）。"
+  ],
+  "outline": [
+    "1865 年出版（B550）。",
+    "与紧随其后的《维多利亚》一样，B550 说它没有增进梅瑞狄斯的名声（B550）。",
+    "情节内容 B550 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "罗达·弗莱明",
+      "identity": "题名中的人物",
+      "note": "身份与情节 B550 未载，待核。"
+    },
+    {
+      "name": "乔治·梅瑞狄斯",
+      "identity": "作者",
+      "note": "正靠为出版商审读稿件和为一位富孀朗读谋生（B550）。"
+    }
+  ],
+  "themes": [
+    "B550 未载主题，待核。",
+    "梅瑞狄斯 1865 至 1885 年间的长篇小说之一（B550）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Meredith: Mature works — Encyclopaedia Britannica》（B550）：\"The next two novels, Rhoda Fleming (1865) and a sequel to Emilia, entitled Vittoria, added nothing to his reputation.\"",
+      "source": "B550"
+    },
+    {
+      "text": "B550：此书与《维多利亚》被一并带过，评为于作者的名声无补。",
+      "source": "B550"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B550 仅载一句评语）。"
+    ],
+    "editions": [
+      "通行中译《罗达·弗莱明》为暂译名，版本待核。",
+      "英文原版 Rhoda Fleming（1865）（B550）。"
+    ],
+    "order": "非其代表作，可在读过主要小说后再看。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节待核（B550 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B549",
+    "B550"
+  ],
+  "year_source": "B550",
+  "author_source": "B549",
+  "related_works": [
+    "aomengtejueshi",
+    "bichemudeshiye",
+    "halilishimang"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "罗达·弗莱明",
+    "cards": [
+      {
+        "title": "1865",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "地位",
+        "text": "于名声无补"
+      },
+      {
+        "title": "同期",
+        "text": "续写《维多利亚》"
+      }
+    ]
+  }
+}

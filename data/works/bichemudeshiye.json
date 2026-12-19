@@ -1,0 +1,111 @@
+{
+  "id": "bichemudeshiye",
+  "title": "比彻姆的事业",
+  "original_title": "Beauchamp’s Career",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "meiruidisi",
+  "author_name": "乔治·梅瑞狄斯",
+  "year_display": "1875年（通说）",
+  "year_sort": 1875,
+  "background": [
+    "成书（B550）：\"After an interval of about four years came Beauchamp’s Career.\"",
+    "出版年份 B550 未载，只说距《哈里·里士满历险记》（1871）约四年；1875 年为通说。"
+  ],
+  "outline": [
+    "出版于《哈里·里士满历险记》约四年之后，通说为 1875 年（B550）。",
+    "主人公是一个自欺的理想主义者，后来转向激进主义；他的“考验”既是政治的，也是个人的（B550）。",
+    "B550 称之为梅瑞狄斯较好的小说之一，并确认了此时已很明白的一点：他最大的长处之一是塑造有胆识、有血有肉、自己思考的女性（B550）。",
+    "情节细节 B550 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "比彻姆",
+      "identity": "主人公",
+      "note": "自欺的理想主义者，转向激进主义；考验既是政治的也是个人的（B550）。"
+    },
+    {
+      "name": "乔治·梅瑞狄斯",
+      "identity": "作者",
+      "note": "以此书确认了塑造独立思考的女性形象的长处（B550）。"
+    }
+  ],
+  "themes": [
+    "政治与个人的双重“考验”（B550）。",
+    "理想主义与自欺（B550）。",
+    "独立思考的女性形象（B550）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Meredith: Mature works — Encyclopaedia Britannica》（B550）：\"Its hero is a self-deluded idealist who is converted to radicalism and whose ordeal is both political and personal. It is one of Meredith’s better novels and confirmed what was clear by now, that one of his greatest strengths was the creation of spirited, flesh-and-blood women who think for themselves.\"",
+      "source": "B550"
+    },
+    {
+      "text": "B550：论其身后的声名时说，此书与《哈里·里士满历险记》“may have limited appeal”。",
+      "source": "B550"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "政治主题与个人主题交织（据 B550 所述）。"
+    ],
+    "editions": [
+      "通行中译《比彻姆的事业》为暂译名，版本待核。",
+      "英文原版 Beauchamp’s Career（B550 未载年份；通说 1875 年）。"
+    ],
+    "order": "梅瑞狄斯较好的小说之一，可在读完主要两部之后接着看（B550）。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "出版年份 B550 未载，1875 年取通说。",
+    "情节细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B549",
+    "B550"
+  ],
+  "year_source": "B550",
+  "author_source": "B549",
+  "related_works": [
+    "aomengtejueshi",
+    "halilishimang",
+    "lijizhuyizhe"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "比彻姆的事业",
+    "cards": [
+      {
+        "title": "约1875",
+        "text": "出版（通说）"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "主人公",
+        "text": "自欺的理想主义者"
+      },
+      {
+        "title": "转变",
+        "text": "转向激进主义"
+      },
+      {
+        "title": "考验",
+        "text": "政治的、个人的"
+      },
+      {
+        "title": "长处",
+        "text": "有主见的女性形象"
+      }
+    ]
+  }
+}

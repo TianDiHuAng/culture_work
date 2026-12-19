@@ -1,0 +1,124 @@
+{
+  "id": "lijizhuyizhe",
+  "title": "利己主义者",
+  "original_title": "The Egoist",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "meiruidisi",
+  "author_name": "乔治·梅瑞狄斯",
+  "year_display": "1879年",
+  "year_sort": 1879,
+  "background": [
+    "成书（B550）：\"The next two novels of consequence, The Egoist (1879) and Diana of the Crossways (1885), marked the beginning of Meredith’s acceptance by a wider reading public and a more favourable reception by critics.\"",
+    "此前十五年为养家持续读稿、写作而声名迟迟不至（B549）；此书起才开始被更广大的读者接受（B550）。"
+  ],
+  "outline": [
+    "1879 年出版（B550）。",
+    "这是一部喜剧，满纸梅瑞狄斯式的机智和精彩的对话，以女性人物见长——她们证明自己有权被当作与男子平等的个体来接受，而不是傀儡（B550）。",
+    "在这部小说里，敌人是自我主义；利己主义者经受一连串考验之后，才加入人群的行列（B550）。",
+    "小说写的是婚前错误抉择的危险（B550）。",
+    "B550 也指出：在这两部小说里，梅瑞狄斯所赞许并把女主人公交给的那些男子相当扁平无趣（B550）。",
+    "人物姓名与情节细节 B550 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "“利己主义者”",
+      "identity": "主人公",
+      "note": "经受一连串考验后才加入人群的行列；B550 未载姓名。"
+    },
+    {
+      "name": "女主人公",
+      "identity": "觉醒者",
+      "note": "证明自己有权作为与男子平等的个体被接受；B550 未载姓名。"
+    },
+    {
+      "name": "被赞许的男子",
+      "identity": "女主人公的归宿",
+      "note": "梅瑞狄斯所认可的人物，B550 认为相当扁平无趣。"
+    },
+    {
+      "name": "乔治·梅瑞狄斯",
+      "identity": "作者",
+      "note": "以此书开始被更广大的读者接受（B550）。"
+    }
+  ],
+  "themes": [
+    "自我主义及其克服（B550）。",
+    "女性作为与男子平等的个体（B550）。",
+    "婚前抉择的危险与“考验”母题（B550）。",
+    "机智、精彩对话与格言式语言的喜剧（B549、B550）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Meredith: Mature works — Encyclopaedia Britannica》（B550）：\"In The Egoist the enemy is egoism, and the egoist is tested by a succession of ordeals before joining the ranks of humanity.\"",
+      "source": "B550"
+    },
+    {
+      "text": "B550：此书与《十字路口的黛安娜》一起“marked the beginning of Meredith’s acceptance by a wider reading public and a more favourable reception by critics”。",
+      "source": "B550"
+    },
+    {
+      "text": "B550：论其身后的声名时说，此书与《理查德·弗维莱尔的考验》将继续在大学课程中占有一席之地。",
+      "source": "B550"
+    },
+    {
+      "text": "B549：Britannica 把此书与《理查德·弗维莱尔的考验》并列为梅瑞狄斯最著名的作品。",
+      "source": "B549"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "高度风格化的机智、格言式语言与简约跳跃的对话（B549）。",
+      "讽刺的喜剧笔法须放慢速度体会。"
+    ],
+    "editions": [
+      "通行中译《利己主义者》，版本待核。",
+      "英文原版 The Egoist（1879）（B550）。"
+    ],
+    "order": "梅瑞狄斯最著名的两部小说之一（B549），可作入门。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "人物姓名与情节细节待核（B550 只载主题与评价）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B549",
+    "B550"
+  ],
+  "year_source": "B550",
+  "author_source": "B549",
+  "related_works": [
+    "aomengtejueshi",
+    "bichemudeshiye",
+    "halilishimang"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《利己主义者》：自我主义的考验",
+    "steps": [
+      {
+        "title": "自我主义",
+        "text": "这部喜剧的敌人"
+      },
+      {
+        "title": "连续考验",
+        "text": "利己主义者一一经受"
+      },
+      {
+        "title": "婚前抉择",
+        "text": "错误选择的危险"
+      },
+      {
+        "title": "加入人群",
+        "text": "被接纳为平等的人"
+      }
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "womendeyigezhengfuzhe",
+  "title": "我们的一个征服者",
+  "original_title": "One of Our Conquerors",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "meiruidisi",
+  "author_name": "乔治·梅瑞狄斯",
+  "year_display": "1891年",
+  "year_sort": 1891,
+  "background": [
+    "成书（B550）：\"One of Our Conquerors (1891) is probably the most difficult of his novels because of the indirect and cryptic style, metaphor, and long passages of interior monologue.\"",
+    "1885 年以后梅瑞狄斯只再写了三部小说和五卷诗（B550）。"
+  ],
+  "outline": [
+    "1891 年出版（B550）。",
+    "B550 说它大概是梅瑞狄斯最难懂的一部小说，原因在于间接而隐晦的文风、隐喻和大段的内心独白（B550）。",
+    "情节与人物 B550 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "“我们的一个征服者”",
+      "identity": "题名所指的人物",
+      "note": "姓名与情节 B550 未载，待核。"
+    },
+    {
+      "name": "乔治·梅瑞狄斯",
+      "identity": "作者",
+      "note": "写此书时已成名，耳聋与共济失调已使行动受限（B550）。"
+    }
+  ],
+  "themes": [
+    "内心独白与内心生活的呈现（B550）。",
+    "间接而隐晦的风格与隐喻（B550）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Meredith: Mature works — Encyclopaedia Britannica》（B550）：\"One of Our Conquerors (1891) is probably the most difficult of his novels because of the indirect and cryptic style, metaphor, and long passages of interior monologue.\"",
+      "source": "B550"
+    },
+    {
+      "text": "B550：作者大量使用内心独白，被认为预示了乔伊斯等人的意识流技巧。",
+      "source": "B550"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "间接而隐晦的文风、隐喻、大段内心独白，大概是梅瑞狄斯最难懂的小说（B550）。"
+    ],
+    "editions": [
+      "通行中译《我们的一个征服者》为暂译名，版本待核。",
+      "英文原版 One of Our Conquerors（1891）（B550）。"
+    ],
+    "order": "最难懂的一部，宜放在其主要小说之后读（B550）。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节与人物待核（B550 仅载风格评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B549",
+    "B550"
+  ],
+  "year_source": "B550",
+  "author_source": "B549",
+  "related_works": [
+    "aomengtejueshi",
+    "bichemudeshiye",
+    "halilishimang"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "我们的一个征服者",
+    "cards": [
+      {
+        "title": "1891",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "难度",
+        "text": "大概是最难懂的一部"
+      },
+      {
+        "title": "文风",
+        "text": "间接而隐晦"
+      },
+      {
+        "title": "手法",
+        "text": "隐喻、大段内心独白"
+      },
+      {
+        "title": "后续",
+        "text": "《奥蒙特爵士》"
+      }
+    ]
+  }
+}

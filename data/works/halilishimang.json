@@ -1,0 +1,109 @@
+{
+  "id": "halilishimang",
+  "title": "哈里·里士满历险记",
+  "original_title": "The Adventures of Harry Richmond",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "meiruidisi",
+  "author_name": "乔治·梅瑞狄斯",
+  "year_display": "1871年",
+  "year_sort": 1871,
+  "background": [
+    "成书（B550）：\"With The Adventures of Harry Richmond (1871), however, Meredith returned to what was his forte—romantic comedy.\""
+  ],
+  "outline": [
+    "1871 年出版（B550）。",
+    "梅瑞狄斯以此书回到他擅长的浪漫喜剧，又一次写了父子关系的细致研究，只是这回父亲是个冒充者，他相信总会有什么事“turn up”让自己发财，这一点比狄更斯的米考伯先生有过之而无不及（B550）。",
+    "儿子的“考验”在于他必须看清并拒绝父亲所生活的那种幻想世界，通过痛苦的经验达到成熟（B550）。",
+    "情节细节 B550 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "哈里·里士满",
+      "identity": "主人公",
+      "note": "冒充者之子；须识破并拒绝父亲的幻想世界，经由痛苦经验而成熟（B550）。"
+    },
+    {
+      "name": "哈里之父",
+      "identity": "父亲",
+      "note": "冒充者，相信时运会“turn up”；B550 未载其名。"
+    },
+    {
+      "name": "乔治·梅瑞狄斯",
+      "identity": "作者",
+      "note": "以此书回到他擅长的浪漫喜剧（B550）。"
+    }
+  ],
+  "themes": [
+    "父子关系：幻想中的父亲与清醒的儿子（B550）。",
+    "识破幻想、经受痛苦而走向成熟（B550）。",
+    "浪漫喜剧与“考验”母题（B550）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Meredith: Mature works — Encyclopaedia Britannica》（B550）：\"Once more he wrote a close study of a father–son relationship, only this time the father is an impostor who out-Micawbers Dickens’ Mr. Micawber in his belief that something will “turn up” to make his fortune. The son’s ordeal is that he must perceive and reject the world of fantasy in which his father lives and achieve maturity through painful experience.\"",
+      "source": "B550"
+    },
+    {
+      "text": "B550：论其身后的声名时说，此书与《比彻姆的事业》“may have limited appeal”。",
+      "source": "B550"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "浪漫喜剧的笔法与父子心理的辨析（据 B550 所述）。"
+    ],
+    "editions": [
+      "通行中译《哈里·里士满历险记》为暂译名，版本待核。",
+      "英文原版 The Adventures of Harry Richmond（1871）（B550）。"
+    ],
+    "order": "可与《理查德·弗维莱尔的考验》对读，两部都写父子关系。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B549",
+    "B550"
+  ],
+  "year_source": "B550",
+  "author_source": "B549",
+  "related_works": [
+    "aomengtejueshi",
+    "bichemudeshiye",
+    "lijizhuyizhe"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "哈里·里士满历险记",
+    "root": {
+      "label": "《哈里·里士满历险记》"
+    },
+    "children": [
+      {
+        "label": "父亲",
+        "sub": "冒充者、空想家"
+      },
+      {
+        "label": "儿子哈里",
+        "sub": "须识破并拒绝"
+      },
+      {
+        "label": "成长",
+        "sub": "经历痛苦而成熟"
+      },
+      {
+        "label": "笔法",
+        "sub": "回归浪漫喜剧"
+      }
+    ]
+  }
+}

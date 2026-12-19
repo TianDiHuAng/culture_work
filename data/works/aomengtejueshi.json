@@ -1,0 +1,108 @@
+{
+  "id": "aomengtejueshi",
+  "title": "奥蒙特爵士和他的阿明塔",
+  "original_title": "Lord Ormont and His Aminta",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "meiruidisi",
+  "author_name": "乔治·梅瑞狄斯",
+  "year_display": "1894年",
+  "year_sort": 1894,
+  "background": [
+    "成书（B550）：\"Lord Ormont and His Aminta (1894), unlike its predecessor, was praised for the brilliancy and clarity of its style.\""
+  ],
+  "outline": [
+    "1894 年出版（B550）。",
+    "与前一部长篇《我们的一个征服者》不同，它因文风的精彩与明晰受到称赞（B550）。",
+    "主题是：妻子有权离开一个不承认她与自己在地位上平等的丈夫；最后一部小说《奇妙的婚姻》（1895）重复了这一主题（B550）。",
+    "情节细节 B550 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "奥蒙特爵士",
+      "identity": "主人公",
+      "note": "不承认妻子与自己平等的丈夫；情节 B550 未载。"
+    },
+    {
+      "name": "阿明塔",
+      "identity": "妻子",
+      "note": "奥蒙特爵士之妻；B550 未载情节。"
+    },
+    {
+      "name": "乔治·梅瑞狄斯",
+      "identity": "作者",
+      "note": "晚年受耳聋与共济失调之苦，此书以文风的精彩明晰受到称赞（B550）。"
+    }
+  ],
+  "themes": [
+    "婚姻中的平等：妻子有权离开不承认她平等的丈夫（B550）。",
+    "文风的精彩与明晰（B550）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Meredith: Mature works — Encyclopaedia Britannica》（B550）：\"Lord Ormont and His Aminta (1894), unlike its predecessor, was praised for the brilliancy and clarity of its style.\"",
+      "source": "B550"
+    },
+    {
+      "text": "B550：“The final novel, The Amazing Marriage (1895), repeats the theme of Lord Ormont—that a wife is free to leave a husband who does not recognize her as an equal.”",
+      "source": "B550"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "文风清晰，难点主要在梅瑞狄斯式的机智对话（B549）。"
+    ],
+    "editions": [
+      "通行中译《奥蒙特爵士和他的阿明塔》为暂译名，版本待核。",
+      "英文原版 Lord Ormont and His Aminta（1894）（B550）。"
+    ],
+    "order": "可与《奇妙的婚姻》连读，两部主题相同。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B549",
+    "B550"
+  ],
+  "year_source": "B550",
+  "author_source": "B549",
+  "related_works": [
+    "bichemudeshiye",
+    "halilishimang",
+    "lijizhuyizhe"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "奥蒙特爵士和他的阿明塔",
+    "root": {
+      "label": "《奥蒙特爵士和他的阿明塔》"
+    },
+    "children": [
+      {
+        "label": "1894",
+        "sub": "出版"
+      },
+      {
+        "label": "文风",
+        "sub": "精彩而明晰"
+      },
+      {
+        "label": "主题",
+        "sub": "妻子有权离开"
+      },
+      {
+        "label": "后继",
+        "sub": "《奇妙的婚姻》"
+      }
+    ]
+  }
+}
