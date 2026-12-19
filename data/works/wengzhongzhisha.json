@@ -1,0 +1,97 @@
+{
+  "id": "wengzhongzhisha",
+  "title": "瓮中之沙",
+  "original_title": "Der Sand aus den Urnen（英译 The Sand from the Urns）",
+  "region": "罗马尼亚",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "德语",
+  "author_id": "celan",
+  "author_name": "保罗·策兰",
+  "year_display": "1948年",
+  "year_sort": 1948,
+  "background": [
+    "成书（B557）：\"Celan moved to Vienna, where he published his first collection of poems, Der Sand aus den Urnen (1948; “The Sand from the Urns”).\"",
+    "此前 1945—1947 年策兰在布加勒斯特任翻译和出版社审读（B557）。"
+  ],
+  "outline": [
+    "1948 年出版，是策兰的第一部诗集（B557）。",
+    "集中收有他最著名的诗《死亡赋格》（B557）。",
+    "其余各诗内容 B557 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "保罗·策兰",
+      "identity": "作者",
+      "note": "在维也纳出版第一部诗集（B557）。"
+    }
+  ],
+  "themes": [
+    "大屠杀的记忆（B557）。",
+    "诗人生涯的起点（B557）。"
+  ],
+  "influence": [
+    {
+      "text": "《Paul Celan — Encyclopaedia Britannica》（B557）：\"he published his first collection of poems, Der Sand aus den Urnen (1948; “The Sand from the Urns”). It contains his most well-known poem, “Todesfuge.”\"",
+      "source": "B557"
+    },
+    {
+      "text": "B557：从一开始，策兰的诗就以对现实的恐怖与创伤的幻影般的感知、以及意象与音韵的把握为标志。",
+      "source": "B557"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "幻影般的意象与密集的音韵（B557）。"
+    ],
+    "editions": [
+      "通行中译名《瓮中之沙》为暂译，版本待核。",
+      "德文原版 Der Sand aus den Urnen（1948）（B557）。"
+    ],
+    "order": "策兰诗歌的起点，可与《死亡赋格》《罂粟与记忆》连读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "其余各诗内容待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B557"
+  ],
+  "year_source": "B557",
+  "author_source": "B557",
+  "related_works": [
+    "siwangfuge",
+    "yingsuyuyiyi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "瓮中之沙",
+    "cards": [
+      {
+        "title": "1948",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "诗集"
+      },
+      {
+        "title": "地位",
+        "text": "第一部诗集"
+      },
+      {
+        "title": "名篇",
+        "text": "《死亡赋格》"
+      },
+      {
+        "title": "地点",
+        "text": "维也纳"
+      }
+    ]
+  }
+}

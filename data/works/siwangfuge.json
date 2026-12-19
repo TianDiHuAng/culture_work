@@ -1,0 +1,100 @@
+{
+  "id": "siwangfuge",
+  "title": "死亡赋格",
+  "original_title": "Todesfuge（英译 Death Fugue）",
+  "region": "罗马尼亚",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "诗歌",
+  "genre_group": "诗歌",
+  "language": "德语",
+  "author_id": "celan",
+  "author_name": "保罗·策兰",
+  "year_display": "1948年（收入《瓮中之沙》；写作年份 B557 未载）",
+  "year_sort": 1948,
+  "background": [
+    "成书（B557）：\"It contains his most well-known poem, “Todesfuge.” Often translated as “Death Fugue,” the poem is structured to mimic the music form named in the title\"",
+    "收入 1948 年在维也纳出版的第一部诗集《瓮中之沙》（B557）。"
+  ],
+  "outline": [
+    "策兰最著名的诗，收入 1948 年的第一部诗集（B557）。",
+    "诗的结构仿照题名所说的乐曲形式——赋格：其特点是一个主调在各条旋律线或声部（即对位）中系统地反复出现（B557）。",
+    "这首诗纪念纳粹集中营的生活，并把死亡阴森地称作“a Master from Deutschland”（B557）。",
+    "写作年份 B557 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "保罗·策兰",
+      "identity": "作者",
+      "note": "大屠杀的幸存者（B557）。"
+    },
+    {
+      "name": "a Master from Deutschland",
+      "identity": "诗中的死亡",
+      "note": "诗把死亡称作“来自德意志的大师”（B557）。"
+    }
+  ],
+  "themes": [
+    "对纳粹集中营生活的纪念（B557）。",
+    "音乐结构（赋格）入诗（B557）。",
+    "作为犹太人和大屠杀幸存者的哀伤（B557）。"
+  ],
+  "influence": [
+    {
+      "text": "《Paul Celan — Encyclopaedia Britannica》（B557）：\"The poem memorializes life in a Nazi concentration camp and hauntingly refers to death as “a Master from Deutschland.”\"",
+      "source": "B557"
+    },
+    {
+      "text": "B557：策兰的诗在风格上受法国超现实主义影响，题材上则源于他作为犹太人和大屠杀幸存者的哀伤。",
+      "source": "B557"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "对位式的结构与密集的意象。"
+    ],
+    "editions": [
+      "通行中译《死亡赋格》（版本待核）。",
+      "德文原作 Todesfuge，收入 Der Sand aus den Urnen（1948）（B557）。"
+    ],
+    "order": "策兰的代表作，可作入门。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "写作年份 B557 未载。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B557"
+  ],
+  "year_source": "B557",
+  "author_source": "B557",
+  "related_works": [
+    "wengzhongzhisha",
+    "yingsuyuyiyi"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《死亡赋格》",
+    "steps": [
+      {
+        "title": "赋格",
+        "text": "仿照乐曲的结构"
+      },
+      {
+        "title": "主题",
+        "text": "主调在各声部再现"
+      },
+      {
+        "title": "纪念",
+        "text": "纳粹集中营的生活"
+      },
+      {
+        "title": "死亡",
+        "text": "a Master from Deutschland"
+      }
+    ]
+  }
+}

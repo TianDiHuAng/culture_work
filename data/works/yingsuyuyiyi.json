@@ -1,0 +1,97 @@
+{
+  "id": "yingsuyuyiyi",
+  "title": "罂粟与记忆",
+  "original_title": "Mohn und Gedächtnis（英译 Poppy and Memory）",
+  "region": "罗马尼亚",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "德语",
+  "author_id": "celan",
+  "author_name": "保罗·策兰",
+  "year_display": "1952年",
+  "year_sort": 1952,
+  "background": [
+    "成书（B557）：\"Celan’s second volume of poems, Mohn und Gedächtnis (1952; “Poppy and Memory”), established his reputation in West Germany.\"",
+    "1948 年起策兰定居巴黎，在高等师范学院讲授语言（B557）。"
+  ],
+  "outline": [
+    "1952 年出版，是策兰的第二部诗集（B557）。",
+    "这部诗集确立了他在西德的声誉（B557）。",
+    "各诗内容 B557 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "保罗·策兰",
+      "identity": "作者",
+      "note": "1952 年结婚，同年出版第二部诗集（B557）。"
+    }
+  ],
+  "themes": [
+    "记忆（B557，据书名）。",
+    "确立声誉之作（B557）。"
+  ],
+  "influence": [
+    {
+      "text": "《Paul Celan — Encyclopaedia Britannica》（B557）：\"Celan’s second volume of poems, Mohn und Gedächtnis (1952; “Poppy and Memory”), established his reputation in West Germany. Six volumes of poetry followed, including Lichtzwang (1970; Lightduress).\"",
+      "source": "B557"
+    },
+    {
+      "text": "B557：此后又出版了六部诗集，包括 Lichtzwang（1970）。",
+      "source": "B557"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "幻影般的意象与对德语的实验（B557）。"
+    ],
+    "editions": [
+      "通行中译名《罂粟与记忆》与版本待核。",
+      "德文原版 Mohn und Gedächtnis（1952）（B557）。"
+    ],
+    "order": "可在《瓮中之沙》之后读，是他确立声誉之作。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "各诗内容待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B557"
+  ],
+  "year_source": "B557",
+  "author_source": "B557",
+  "related_works": [
+    "siwangfuge",
+    "wengzhongzhisha"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "罂粟与记忆",
+    "cards": [
+      {
+        "title": "1952",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "诗集"
+      },
+      {
+        "title": "地位",
+        "text": "第二部诗集"
+      },
+      {
+        "title": "作用",
+        "text": "确立在西德的声誉"
+      },
+      {
+        "title": "同年",
+        "text": "与莱斯特兰结婚"
+      }
+    ]
+  }
+}
