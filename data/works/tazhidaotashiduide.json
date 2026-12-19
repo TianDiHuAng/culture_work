@@ -1,0 +1,99 @@
+{
+  "id": "tazhidaotashiduide",
+  "title": "他知道他是对的",
+  "original_title": "He Knew He Was Right",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "teluopu",
+  "author_name": "安东尼·特罗洛普",
+  "year_display": "1869年（1868—1869年连载）",
+  "year_sort": 1869,
+  "background": [
+    "成书（B547）：\"In about 1869 Trollope’s last, and in some respects most interesting, period as a writer began. Traces of his new style are to be found in the slow-moving He Knew He Was Right (serially, 1868–69; 1869), a subtle account of a rich man’s jealous obsession with his innocent wife.\""
+  ],
+  "outline": [
+    "1868 至 1869 年连载，1869 年出版（B547）。",
+    "一部节奏缓慢的小说，细致地写一个富人对清白无辜的妻子的嫉妒执念（B547）。",
+    "B547 在此书中看到了他新风格的痕迹——约 1869 年起是他最后、在某些方面最有意思的创作时期（B547）。",
+    "人物姓名 B547 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "富人",
+      "identity": "主人公",
+      "note": "对清白的妻子怀有嫉妒的执念（B547 未载姓名）"
+    },
+    {
+      "name": "妻子",
+      "identity": "人物",
+      "note": "清白无辜（B547 未载姓名）"
+    }
+  ],
+  "themes": [
+    "嫉妒的执念（B547）。",
+    "新风格的开端（B547）。"
+  ],
+  "influence": [
+    {
+      "text": "《Anthony Trollope — Encyclopaedia Britannica》（B547）：\"Traces of his new style are to be found in the slow-moving He Knew He Was Right (serially, 1868–69; 1869), a subtle account of a rich man’s jealous obsession with his innocent wife.\"",
+      "source": "B547"
+    },
+    {
+      "text": "B547：\"he also wrote convincing novels of political life as well as studies that show great psychological penetration.\"",
+      "source": "B547"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "缓慢的节奏与心理描写。"
+    ],
+    "editions": [
+      "通行中译《他知道他是对的》（译名与版本待核）。",
+      "英文原版 He Knew He Was Right（1868—1869 年连载，1869 年出版）（B547）。"
+    ],
+    "order": "特罗洛普后期心理小说的入口。"
+  },
+  "pending": [
+    "通行中译名与版本待核；人物姓名 B547 未载。",
+    "情节细节待核（B547 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B547"
+  ],
+  "year_source": "B547",
+  "author_source": "B547",
+  "related_works": [
+    "aolinongchang",
+    "baqiesitetalou",
+    "basaitejunzuihoujishi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "他知道他是对的",
+    "cards": [
+      {
+        "title": "1868—1869",
+        "text": "连载"
+      },
+      {
+        "title": "主题",
+        "text": "嫉妒的执念"
+      },
+      {
+        "title": "节奏",
+        "text": "缓慢"
+      },
+      {
+        "title": "意义",
+        "text": "新风格的开端"
+      }
+    ]
+  }
+}

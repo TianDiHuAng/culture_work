@@ -1,0 +1,94 @@
+{
+  "id": "gongjuedehaizimen",
+  "title": "公爵的子女",
+  "original_title": "The Duke’s Children",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "teluopu",
+  "author_name": "安东尼·特罗洛普",
+  "year_display": "1880年（1879—1880年连载）",
+  "year_sort": 1880,
+  "background": [
+    "成书（B547）：\"Plantagenet Palliser, later duke of Omnium, whose saga was to stretch over many volumes down to The Duke’s Children (serially, 1879–80; 1880), a subtle study of the dangers and difficulties of marriage.\""
+  ],
+  "outline": [
+    "1879 至 1880 年连载，1880 年出版（B547）。",
+    "对婚姻的危险与困难的细致研究（B547）。",
+    "它是帕利瑟家世故事的终卷：这一家世自《你能原谅她吗？》（1865）首次引入帕利瑟（后为奥姆尼姆公爵）起延续多卷（B547）。",
+    "人物与情节细节 B547 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "奥姆尼姆公爵（帕利瑟）",
+      "identity": "人物",
+      "note": "其家世故事至此告终（B547）"
+    }
+  ],
+  "themes": [
+    "婚姻的危险与困难（B547）。",
+    "帕利瑟家世故事的终点（B547）。"
+  ],
+  "influence": [
+    {
+      "text": "《Anthony Trollope — Encyclopaedia Britannica》（B547）：\"The Duke’s Children (serially, 1879–80; 1880), a subtle study of the dangers and difficulties of marriage.\"",
+      "source": "B547"
+    },
+    {
+      "text": "B547：\"In about 1869 Trollope’s last, and in some respects most interesting, period as a writer began.\"",
+      "source": "B547"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "维多利亚时代贵族婚姻与财产的背景。"
+    ],
+    "editions": [
+      "通行中译《公爵的子女》（或译《公爵的孩子们》，译名与版本待核）。",
+      "英文原版 The Duke’s Children（1879—1880 年连载，1880 年出版）（B547）。"
+    ],
+    "order": "帕利瑟系列的终卷，宜在《你能原谅她吗？》之后读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节细节待核（B547 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B547"
+  ],
+  "year_source": "B547",
+  "author_source": "B547",
+  "related_works": [
+    "aolinongchang",
+    "baqiesitetalou",
+    "basaitejunzuihoujishi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "公爵的子女",
+    "cards": [
+      {
+        "title": "1879—1880",
+        "text": "连载"
+      },
+      {
+        "title": "主题",
+        "text": "婚姻的危险"
+      },
+      {
+        "title": "系列",
+        "text": "帕利瑟家世"
+      },
+      {
+        "title": "地位",
+        "text": "家世故事终卷"
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "yanglaoyuanyuanzhang",
+  "title": "养老院院长",
+  "original_title": "The Warden",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "teluopu",
+  "author_name": "安东尼·特罗洛普",
+  "year_display": "1855年",
+  "year_sort": 1855,
+  "background": [
+    "成书（B547）：\"The Warden (1855) was his first novel of distinction, a penetrating study of the warden of an old people’s home who is attacked for making too much profit from a charitable sinecure. During the next 12 years Trollope produced five other books set, like The Warden, in Barsetshire\"",
+    "系列（B547）：\"The Barsetshire novels excel in memorable characters, and they exude the atmosphere of the cathedral community and of the landed aristocracy.\""
+  ],
+  "outline": [
+    "1855 年出版，是特罗洛普第一部出色的小说（B547）。",
+    "对一个养老院院长的深刻研究：他因从一份慈善闲职中获取过多收益而受到攻击（B547）。",
+    "此书与随后 12 年间的另外五部小说同以虚构的巴塞特郡为背景，合为巴塞特郡小说（B547）。",
+    "巴塞特郡小说以令人难忘的人物见长，弥漫着大教堂社群和土地贵族的气息（B547）。",
+    "人物姓名 B547 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "养老院院长",
+      "identity": "主人公",
+      "note": "因从慈善闲职中获利过多而受到攻击（B547 未载姓名）"
+    }
+  ],
+  "themes": [
+    "教会的慈善与利益（B547）。",
+    "大教堂社群与土地贵族（B547，就系列而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Anthony Trollope — Encyclopaedia Britannica》（B547）：\"a penetrating study of the warden of an old people’s home who is attacked for making too much profit from a charitable sinecure.\"",
+      "source": "B547"
+    },
+    {
+      "text": "B547：\"A series of books set in the imaginary English county of Barsetshire remains his best loved and most famous work\"",
+      "source": "B547"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "维多利亚时代英国国教会的体制背景。"
+    ],
+    "editions": [
+      "通行中译《养老院院长》（译名与版本待核）。",
+      "英文原版 The Warden（1855）（B547）。"
+    ],
+    "order": "巴塞特郡小说的第一部，可依次读。"
+  },
+  "pending": [
+    "通行中译名与版本待核；人物姓名 B547 未载。",
+    "情节细节待核（B547 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B547"
+  ],
+  "year_source": "B547",
+  "author_source": "B547",
+  "related_works": [
+    "aolinongchang",
+    "baqiesitetalou",
+    "basaitejunzuihoujishi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "养老院院长",
+    "cards": [
+      {
+        "title": "1855",
+        "text": "出版"
+      },
+      {
+        "title": "地位",
+        "text": "第一部出色小说"
+      },
+      {
+        "title": "主人公",
+        "text": "养老院院长"
+      },
+      {
+        "title": "背景",
+        "text": "巴塞特郡"
+      }
+    ]
+  }
+}

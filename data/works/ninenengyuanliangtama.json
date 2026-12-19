@@ -1,0 +1,95 @@
+{
+  "id": "ninenengyuanliangtama",
+  "title": "你能原谅她吗？",
+  "original_title": "Can You Forgive Her?",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "teluopu",
+  "author_name": "安东尼·特罗洛普",
+  "year_display": "1865年（1864—1865年连载）",
+  "year_sort": 1865,
+  "background": [
+    "成书（B547）：\"Can You Forgive Her? (serially, 1864–65; 1865), the first of his political novels, which introduced Plantagenet Palliser, later duke of Omnium, whose saga was to stretch over many volumes down to The Duke’s Children\"",
+    "政治小说（B547）：\"In the political novels Trollope is less concerned with political ideas than with the practical working of the system—with the mechanics of power.\""
+  ],
+  "outline": [
+    "1864 至 1865 年连载，1865 年出版（B547）。",
+    "这是特罗洛普的第一部政治小说，首次引入帕利瑟（Plantagenet Palliser）——他后来成为奥姆尼姆公爵，其家世故事延续多卷，直到《公爵的子女》（B547）。",
+    "在政治小说中，特罗洛普关心的与其说是政治理念，不如说是体制的实际运作——权力的机制（B547）。",
+    "书名所指的“她”与具体情节 B547 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "帕利瑟（Plantagenet Palliser）",
+      "identity": "人物，后为奥姆尼姆公爵",
+      "note": "其家世故事自本书延续多卷，直至《公爵的子女》（B547）"
+    }
+  ],
+  "themes": [
+    "政治小说的开端（B547）。",
+    "权力的运作机制（B547，就政治小说整体而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Anthony Trollope — Encyclopaedia Britannica》（B547）：\"the first of his political novels, which introduced Plantagenet Palliser, later duke of Omnium, whose saga was to stretch over many volumes down to The Duke’s Children\"",
+      "source": "B547"
+    },
+    {
+      "text": "B547：\"he also wrote convincing novels of political life as well as studies that show great psychological penetration.\"",
+      "source": "B547"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "19 世纪 60 年代英国政治与议会生活的背景。"
+    ],
+    "editions": [
+      "通行中译《你能原谅她吗？》（译名与版本待核）。",
+      "英文原版 Can You Forgive Her?（1864—1865 年连载，1865 年出版）（B547）。"
+    ],
+    "order": "帕利瑟系列的第一部，可接读《公爵的子女》。"
+  },
+  "pending": [
+    "通行中译名与版本待核；主人公姓名 B547 未载。",
+    "情节细节待核（B547 仅载背景与总体评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B547"
+  ],
+  "year_source": "B547",
+  "author_source": "B547",
+  "related_works": [
+    "aolinongchang",
+    "baqiesitetalou",
+    "basaitejunzuihoujishi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "你能原谅她吗？",
+    "cards": [
+      {
+        "title": "1864—1865",
+        "text": "连载"
+      },
+      {
+        "title": "地位",
+        "text": "第一部政治小说"
+      },
+      {
+        "title": "人物",
+        "text": "帕利瑟"
+      },
+      {
+        "title": "后传",
+        "text": "公爵的子女"
+      }
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "womenxianzaideshenghuofangshi",
+  "title": "我们现在的生活方式",
+  "original_title": "The Way We Live Now",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "teluopu",
+  "author_name": "安东尼·特罗洛普",
+  "year_display": "1875年（1874—1875年连载）",
+  "year_sort": 1875,
+  "background": [
+    "成书（B547）：\"Some of the later works, however, were sharply satirical: The Way We Live Now (serially, 1874–75; 1875), remarkable for its villain-hero, the financier Melmotte\""
+  ],
+  "outline": [
+    "1874 至 1875 年连载，1875 年出版（B547）。",
+    "小说以反派英雄——金融家梅尔莫特——著称（B547）。",
+    "它属于特罗洛普后期作品中尖锐的讽刺之作（B547）。",
+    "其余情节 B547 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "梅尔莫特",
+      "identity": "主人公（反派英雄）",
+      "note": "金融家（B547）"
+    }
+  ],
+  "themes": [
+    "反派英雄：金融家梅尔莫特（B547）。",
+    "后期尖锐的讽刺（B547）。"
+  ],
+  "influence": [
+    {
+      "text": "《Anthony Trollope — Encyclopaedia Britannica》（B547）：\"The Way We Live Now (serially, 1874–75; 1875), remarkable for its villain-hero, the financier Melmotte\"",
+      "source": "B547"
+    },
+    {
+      "text": "B547：\"One of his greatest strengths was a steady, consistent vision of the social structures of Victorian England, which he re-created in his books with unusual solidity.\"",
+      "source": "B547"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "19 世纪 70 年代英国金融与上流社会的背景。"
+    ],
+    "editions": [
+      "通行中译《我们现在的生活方式》（译名与版本待核）。",
+      "英文原版 The Way We Live Now（1874—1875 年连载，1875 年出版）（B547）。"
+    ],
+    "order": "特罗洛普后期首选之一。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "其余情节待核（B547 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B547"
+  ],
+  "year_source": "B547",
+  "author_source": "B547",
+  "related_works": [
+    "aolinongchang",
+    "baqiesitetalou",
+    "basaitejunzuihoujishi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "我们现在的生活方式",
+    "cards": [
+      {
+        "title": "1874—1875",
+        "text": "连载"
+      },
+      {
+        "title": "主人公",
+        "text": "梅尔莫特"
+      },
+      {
+        "title": "身份",
+        "text": "金融家"
+      },
+      {
+        "title": "笔调",
+        "text": "尖锐的讽刺"
+      }
+    ]
+  }
+}

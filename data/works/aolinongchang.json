@@ -1,0 +1,94 @@
+{
+  "id": "aolinongchang",
+  "title": "奥利农场",
+  "original_title": "Orley Farm",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "teluopu",
+  "author_name": "安东尼·特罗洛普",
+  "year_display": "1862年（1861—1862年连载）",
+  "year_sort": 1862,
+  "background": [
+    "成书（B547）：\"Before then, however, he had produced some 18 novels apart from the Barsetshire group. He wrote mainly before breakfast at a fixed rate of 1,000 words an hour. Outstanding among works of that period were Orley Farm (serially, 1861–62; 1862), which made use of the traditional plot of a disputed will\""
+  ],
+  "outline": [
+    "1861 至 1862 年连载，1862 年出版；属于巴塞特郡系列之外的作品（B547）。",
+    "小说沿用了遗嘱之争的传统情节（B547）。",
+    "B547 把它列为那一时期的出色作品之一；当时特罗洛普主要在早餐前写作，固定每小时一千字（B547）。",
+    "情节与人物 B547 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B547 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "遗嘱之争（B547）。",
+    "巴塞特郡系列之外的作品（B547）。"
+  ],
+  "influence": [
+    {
+      "text": "《Anthony Trollope — Encyclopaedia Britannica》（B547）：\"Orley Farm (serially, 1861–62; 1862), which made use of the traditional plot of a disputed will\"",
+      "source": "B547"
+    },
+    {
+      "text": "B547：\"He wrote mainly before breakfast at a fixed rate of 1,000 words an hour.\"",
+      "source": "B547"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B547 未载更多情节，阅读难点待核。"
+    ],
+    "editions": [
+      "通行中译《奥利农场》（译名与版本待核）。",
+      "英文原版 Orley Farm（1861—1862 年连载，1862 年出版）（B547）。"
+    ],
+    "order": "可与《你能原谅她吗？》一起读，看巴塞特郡之外的特罗洛普。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节与人物待核（B547 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B547"
+  ],
+  "year_source": "B547",
+  "author_source": "B547",
+  "related_works": [
+    "baqiesitetalou",
+    "basaitejunzuihoujishi",
+    "gongjuedehaizimen"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "奥利农场",
+    "cards": [
+      {
+        "title": "1861—1862",
+        "text": "连载"
+      },
+      {
+        "title": "情节",
+        "text": "遗嘱之争"
+      },
+      {
+        "title": "地位",
+        "text": "同期出色之作"
+      },
+      {
+        "title": "系列",
+        "text": "巴塞特郡之外"
+      }
+    ]
+  }
+}

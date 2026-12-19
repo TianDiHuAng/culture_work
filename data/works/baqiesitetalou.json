@@ -1,0 +1,93 @@
+{
+  "id": "baqiesitetalou",
+  "title": "巴切斯特塔楼",
+  "original_title": "Barchester Towers",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "teluopu",
+  "author_name": "安东尼·特罗洛普",
+  "year_display": "1857年",
+  "year_sort": 1857,
+  "background": [
+    "成书（B547）：\"During the next 12 years Trollope produced five other books set, like The Warden, in Barsetshire: Barchester Towers (1857), Doctor Thorne (1858), Framley Parsonage (1861), The Small House at Allington (1864), and The Last Chronicle of Barset (serially 1866–67; 1867). Barchester Towers is the funniest of the series\""
+  ],
+  "outline": [
+    "1857 年出版，是巴塞特郡小说的第二部（B547）。",
+    "B547 称它是这个系列中最有趣的一部（B547）。",
+    "情节与人物 B547 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B547 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "系列中最有趣的一部（B547）。",
+    "巴塞特郡：大教堂社群（B547，就系列而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Anthony Trollope — Encyclopaedia Britannica》（B547）：\"Barchester Towers is the funniest of the series\"",
+      "source": "B547"
+    },
+    {
+      "text": "B547：\"The Barsetshire novels excel in memorable characters, and they exude the atmosphere of the cathedral community and of the landed aristocracy.\"",
+      "source": "B547"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "维多利亚时代英国国教会的体制背景。"
+    ],
+    "editions": [
+      "通行中译《巴切斯特塔楼》（或译《巴彻斯特养老院》，译名与版本待核）。",
+      "英文原版 Barchester Towers（1857）（B547）。"
+    ],
+    "order": "接在《养老院院长》之后读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节与人物待核（B547 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B547"
+  ],
+  "year_source": "B547",
+  "author_source": "B547",
+  "related_works": [
+    "aolinongchang",
+    "basaitejunzuihoujishi",
+    "gongjuedehaizimen"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "巴切斯特塔楼",
+    "cards": [
+      {
+        "title": "1857",
+        "text": "出版"
+      },
+      {
+        "title": "系列",
+        "text": "巴塞特郡第二部"
+      },
+      {
+        "title": "评价",
+        "text": "系列中最有趣"
+      },
+      {
+        "title": "情节",
+        "text": "B547未载"
+      }
+    ]
+  }
+}

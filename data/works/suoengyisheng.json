@@ -1,0 +1,93 @@
+{
+  "id": "suoengyisheng",
+  "title": "索恩医生",
+  "original_title": "Doctor Thorne",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "teluopu",
+  "author_name": "安东尼·特罗洛普",
+  "year_display": "1858年",
+  "year_sort": 1858,
+  "background": [
+    "成书（B547）：\"Doctor Thorne perhaps the best picture of a social system based on birth and the ownership of land\""
+  ],
+  "outline": [
+    "1858 年出版，是巴塞特郡小说的第三部（B547）。",
+    "B547 认为，它或许是关于一种以出身与土地所有权为基础的社会制度的最好图景（B547）。",
+    "情节细节 B547 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "索恩医生",
+      "identity": "主人公（据书名）",
+      "note": "B547 未载经历，待核"
+    }
+  ],
+  "themes": [
+    "以出身与土地所有权为基础的社会制度（B547）。",
+    "巴塞特郡：土地贵族（B547，就系列而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Anthony Trollope — Encyclopaedia Britannica》（B547）：\"Doctor Thorne perhaps the best picture of a social system based on birth and the ownership of land\"",
+      "source": "B547"
+    },
+    {
+      "text": "B547：\"One of his greatest strengths was a steady, consistent vision of the social structures of Victorian England, which he re-created in his books with unusual solidity.\"",
+      "source": "B547"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "维多利亚时代乡绅社会的等级与土地制度。"
+    ],
+    "editions": [
+      "通行中译《索恩医生》（译名与版本待核）。",
+      "英文原版 Doctor Thorne（1858）（B547）。"
+    ],
+    "order": "接在《巴切斯特塔楼》之后读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节细节待核（B547 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B547"
+  ],
+  "year_source": "B547",
+  "author_source": "B547",
+  "related_works": [
+    "aolinongchang",
+    "baqiesitetalou",
+    "basaitejunzuihoujishi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "索恩医生",
+    "cards": [
+      {
+        "title": "1858",
+        "text": "出版"
+      },
+      {
+        "title": "系列",
+        "text": "巴塞特郡第三部"
+      },
+      {
+        "title": "长处",
+        "text": "社会制度的图景"
+      },
+      {
+        "title": "基础",
+        "text": "出身与土地"
+      }
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "sikabolejiazu",
+  "title": "斯卡伯勒家族",
+  "original_title": "Mr. Scarborough’s Family",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "teluopu",
+  "author_name": "安东尼·特罗洛普",
+  "year_display": "1883年（身后出版）",
+  "year_sort": 1883,
+  "background": [
+    "成书（B547）：\"Mr. Scarborough’s Family (posthumously, 1883), which shows what can happen when the rights of property are wielded by a man of nihilistic temperament intent upon his legal rights.\""
+  ],
+  "outline": [
+    "1883 年，即特罗洛普去世次年出版（B547）。",
+    "小说显示：当财产权落到一个性情虚无、一心要行使自己法定权利的人手里，会发生什么（B547）。",
+    "它属于特罗洛普后期作品中尖锐的讽刺之作（B547）。",
+    "其余情节 B547 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "斯卡伯勒先生",
+      "identity": "人物（据书名）",
+      "note": "性情虚无，一心要行使自己的法定权利（B547）"
+    }
+  ],
+  "themes": [
+    "财产权被虚无者行使的后果（B547）。",
+    "后期尖锐的讽刺（B547）。"
+  ],
+  "influence": [
+    {
+      "text": "《Anthony Trollope — Encyclopaedia Britannica》（B547）：\"which shows what can happen when the rights of property are wielded by a man of nihilistic temperament intent upon his legal rights.\"",
+      "source": "B547"
+    },
+    {
+      "text": "B547：\"Trollope’s final years were spent in the seclusion of a small Sussex village, where he worked on in the face of gradually diminishing popularity, failing health, and increasing melancholy.\"",
+      "source": "B547"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "维多利亚时代财产法与继承的背景。"
+    ],
+    "editions": [
+      "暂译《斯卡伯勒家族》（通行中译名与版本待核）。",
+      "英文原版 Mr. Scarborough’s Family（1883 年身后出版）（B547）。"
+    ],
+    "order": "可与《我们现在的生活方式》一起读。"
+  },
+  "pending": [
+    "暂译名《斯卡伯勒家族》待核；通行版本待核。",
+    "其余情节待核（B547 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B547"
+  ],
+  "year_source": "B547",
+  "author_source": "B547",
+  "related_works": [
+    "aolinongchang",
+    "baqiesitetalou",
+    "basaitejunzuihoujishi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "斯卡伯勒家族",
+    "cards": [
+      {
+        "title": "1883",
+        "text": "身后出版"
+      },
+      {
+        "title": "人物",
+        "text": "斯卡伯勒先生"
+      },
+      {
+        "title": "问题",
+        "text": "财产权"
+      },
+      {
+        "title": "笔调",
+        "text": "尖锐的讽刺"
+      }
+    ]
+  }
+}
