@@ -1,0 +1,95 @@
+{
+  "id": "guojing_xigesi",
+  "title": "过境",
+  "original_title": "Transit（英译 Transit）",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "xigesi",
+  "author_name": "安娜·西格斯",
+  "year_display": "1944年",
+  "year_sort": 1944,
+  "background": [
+    "成书（B584）：\"By 1934 she had emigrated, via Zürich, to Paris. After German troops invaded the French Third Republic in 1940, she fled to Marseilles, seeking to leave Europe. Her 1944 novel, Transit follows the travails of a fictional character in Marseilles seeking to emigrate.\"",
+    "\"That year she was also awarded the Georg Büchner Prize for her novel Transit, written in German, and published in English in 1944.\""
+  ],
+  "outline": [
+    "1944 年出版的长篇，以德语写成，同年出版英译（B584）。",
+    "小说写马赛一个虚构人物试图移民他乡的磨难（B584）。",
+    "背景是作者本人的经历：1940 年德军入侵法国后，西格斯逃往马赛，寻求离开欧洲（B584）。",
+    "1947 年西格斯因《过境》获毕希纳奖（B584）。",
+    "人物姓名与情节细节 B584 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "安娜·西格斯",
+      "identity": "作者",
+      "note": "以探索和描绘第二次世界大战的道德经验著称（B584）。"
+    }
+  ],
+  "themes": [
+    "流亡与逃亡（B584）。",
+    "情节待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Anna Seghers — Wikipedia (EN)》（B584）：Her 1944 novel, Transit follows the travails of a fictional character in Marseilles seeking to emigrate.",
+      "source": "B584"
+    },
+    {
+      "text": "B584：它与《第七个十字架》同为对流亡文学的重要贡献。",
+      "source": "B584"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "情节待核（B584 仅一句）。"
+    ],
+    "editions": [
+      "中译名《过境》为暂定，版本待核。",
+      "英译 Transit（1944，B584）。"
+    ],
+    "order": "西格斯最著名的作品之一。"
+  },
+  "pending": [
+    "暂定译名，版本与情节待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B584"
+  ],
+  "year_source": "B584",
+  "author_source": "B584",
+  "related_works": [
+    "aergechuan",
+    "ateimisidechuanshuo",
+    "diqigeshizijia"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "过境",
+    "cards": [
+      {
+        "title": "1944",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "地点",
+        "text": "马赛"
+      },
+      {
+        "title": "人物",
+        "text": "想逃离欧洲的人"
+      }
+    ]
+  }
+}

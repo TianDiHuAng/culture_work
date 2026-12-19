@@ -1,0 +1,106 @@
+{
+  "id": "jeannedarc",
+  "title": "鲁昂的贞德审判",
+  "original_title": "Der Prozeß der Jeanne d'Arc zu Rouen 1431（英译题 The Trial of Joan of Arc in Rouen）",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "广播剧",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "xigesi",
+  "author_name": "安娜·西格斯",
+  "year_display": "1952年（舞台首演；作品列表标 1973）",
+  "year_sort": 1952,
+  "background": [
+    "成书（B584）：\"Her radio play The Trial of Joan of Arc at Rouen, 1431 was adapted to the stage by Bertolt Brecht. It was written in collaboration with Benno Besson and premiered at the Berliner Ensemble in November 1952, in a production directed by Besson (his first important production with the Ensemble), with Käthe Reichel as Joan.\"",
+    "作品列表（B584）：\"1973 - Der Prozeß der Jeanne d'Arc zu Rouen 1431 The Trial of Joan of Arc in Rouen (radio play, later adapted by Berthold Brecht)\""
+  ],
+  "outline": [
+    "西格斯的广播剧，写 1431 年鲁昂对贞德的审判（B584）。",
+    "它被布莱希特改编为舞台剧，与贝诺·贝松合作写成，1952 年 11 月在柏林剧团首演，由贝松导演（他在剧团的第一个重要制作），克特·赖歇尔饰贞德（B584）。",
+    "作品列表标 1973 年（B584）。",
+    "剧情细节 B584 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "贞德",
+      "identity": "主人公",
+      "note": "1431 年在鲁昂受审（B584）。"
+    },
+    {
+      "name": "贝尔特·布莱希特",
+      "identity": "舞台改编",
+      "note": "把广播剧搬上舞台（B584）。"
+    },
+    {
+      "name": "安娜·西格斯",
+      "identity": "作者",
+      "note": "广播剧的原作者（B584）。"
+    }
+  ],
+  "themes": [
+    "贞德的审判（B584，据题材）。",
+    "剧情待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Anna Seghers — Wikipedia (EN)》（B584）：Her radio play The Trial of Joan of Arc at Rouen, 1431 was adapted to the stage by Bertolt Brecht.",
+      "source": "B584"
+    },
+    {
+      "text": "B584：贝诺·贝松与西格斯合作改编并执导了首演。",
+      "source": "B584"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "剧情待核。"
+    ],
+    "editions": [
+      "中译名《鲁昂的贞德审判》为暂定，版本待核。",
+      "英译题 The Trial of Joan of Arc in Rouen（B584 作品列表）。"
+    ],
+    "order": "西格斯的戏剧作品。"
+  },
+  "pending": [
+    "暂定译名与版本待核。",
+    "写作年份与列表年份待核。",
+    "剧情待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B584"
+  ],
+  "year_source": "B584",
+  "author_source": "B584",
+  "related_works": [
+    "aergechuan",
+    "ateimisidechuanshuo",
+    "diqigeshizijia"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "鲁昂的贞德审判",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "广播剧"
+      },
+      {
+        "title": "改编",
+        "text": "布莱希特搬上舞台"
+      },
+      {
+        "title": "1952",
+        "text": "柏林剧团首演"
+      },
+      {
+        "title": "主演",
+        "text": "克特·赖歇尔"
+      }
+    ]
+  }
+}

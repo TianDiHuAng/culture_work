@@ -1,0 +1,100 @@
+{
+  "id": "diqigeshizijia",
+  "title": "第七个十字架",
+  "original_title": "Das siebte Kreuz（英译 The Seventh Cross）",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "xigesi",
+  "author_name": "安娜·西格斯",
+  "year_display": "1939年（英译 1942 年出版）",
+  "year_sort": 1939,
+  "background": [
+    "成书（B584）：\"While still in Paris, in 1939, she had written The Seventh Cross. The anti-fascist novel is set in 1936 and describes the escape of seven political prisoners from a Nazi concentration camp in Germany. It was published in English in the United States in 1942 and quickly adapted for an American movie of the same name featuring Spencer Tracy with the screenplay by Helen Deutsch and direction by Fred Zinnemann. The Seventh Cross was one of the very few depictions of Nazi concentration camps, in either literature or the cinema, during World War II. In 1947 Seghers was awarded the Georg Büchner-Prize for this novel.\""
+  ],
+  "outline": [
+    "西格斯 1939 年仍在巴黎时写成这部反法西斯小说（B584）。",
+    "故事发生在 1936 年，写七名政治犯逃出德国的一座纳粹集中营（B584）。",
+    "1942 年英译在美国出版，并迅速改编成同名美国电影，由斯宾塞·屈塞主演，海伦·多伊奇编剧，弗雷德·津纳曼导演（B584）。",
+    "它是二战期间文学和电影中对纳粹集中营极少的描写之一；1947 年西格斯因此书获毕希纳奖（另一段作因《过境》获奖，原文前后不一）（B584）。",
+    "人物姓名与情节细节 B584 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "安娜·西格斯",
+      "identity": "作者",
+      "note": "以探索和描绘第二次世界大战的道德经验著称（B584）。"
+    },
+    {
+      "name": "七名政治犯",
+      "identity": "主人公群",
+      "note": "从纳粹集中营逃出（B584；姓名 B584 未载）。"
+    }
+  ],
+  "themes": [
+    "反法西斯（B584）。",
+    "集中营与逃亡（B584）。"
+  ],
+  "influence": [
+    {
+      "text": "《Anna Seghers — Wikipedia (EN)》（B584）：The anti-fascist novel is set in 1936 and describes the escape of seven political prisoners from a Nazi concentration camp in Germany.",
+      "source": "B584"
+    },
+    {
+      "text": "B584：它是对流亡文学的重要贡献之一。",
+      "source": "B584"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需了解纳粹德国集中营的历史背景。"
+    ],
+    "editions": [
+      "通行中译《第七个十字架》（版本待核）。",
+      "英译 The Seventh Cross（1942，B584）。"
+    ],
+    "order": "西格斯最著名的作品，可作入门。"
+  },
+  "pending": [
+    "版本待核。",
+    "人物与情节细节待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B584"
+  ],
+  "year_source": "B584",
+  "author_source": "B584",
+  "related_works": [
+    "aergechuan",
+    "ateimisidechuanshuo",
+    "guojing_xigesi"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《第七个十字架》",
+    "steps": [
+      {
+        "title": "1936",
+        "text": "故事背景"
+      },
+      {
+        "title": "七人",
+        "text": "逃出集中营"
+      },
+      {
+        "title": "1942",
+        "text": "英译与美国电影"
+      },
+      {
+        "title": "1947",
+        "text": "毕希纳奖"
+      }
+    ]
+  }
+}

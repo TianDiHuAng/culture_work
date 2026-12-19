@@ -1,0 +1,96 @@
+{
+  "id": "siqudenvhaideyuanzu",
+  "title": "死去的女孩们的远足",
+  "original_title": "Der Ausflug der toten Mädchen（英译题 The Excursion of the Dead Girls / The Outing of the Dead Girls）",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "短篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "xigesi",
+  "author_name": "安娜·西格斯",
+  "year_display": "1946年（作品列表作 1943）",
+  "year_sort": 1946,
+  "background": [
+    "成书（B584）：\"Seghers's best-known short story, the title of her collection in The Outing of the Dead Girls (1946), was written in Mexico. It was partially autobiographical, drawn from her reminiscence and reimagining of a pre-World War I class excursion on the Rhine river. She explores the actions of the protagonist's classmates in light of their decisions and ultimate fates during both world wars. In describing them, the German countryside, and her hometown Mainz, which was soon destroyed in the second war, Seghers expresses lost innocence and ponders the senseless injustices of war. She shows there is no escape from such loss, whether or not one sympathized with the Nazi Party. Other notable Seghers novels include Sagen von Artemis (1938) and The Ship of the Argonauts (1953), both based on myths.\"",
+    "作品列表（B584）：\"1943 – Der Ausflug der toten Mädchen – \"The Excursion of the Dead Girls\" (story) (in German Women Writers of the Twentieth Century, Pergamon Press, 1978)\""
+  ],
+  "outline": [
+    "西格斯最著名的短篇，也是其所属集子的题名作，写于墨西哥（B584）。",
+    "它带有部分自传性，取材于她对战前一次莱茵河班级远足的回忆与重想（B584）。",
+    "小说从主人公的同班同学在两次世界大战中的抉择与结局来审视他们的行为；在描写他们、德国乡村和很快毁于二战的故乡美因茨时，西格斯表达了失落的纯真，思索战争无谓的不义——无论是否同情纳粹党，谁都逃不过这种损失（B584）。",
+    "人物姓名与情节细节 B584 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "安娜·西格斯",
+      "identity": "作者",
+      "note": "以探索和描绘第二次世界大战的道德经验著称（B584）。"
+    }
+  ],
+  "themes": [
+    "失落的纯真（B584）。",
+    "战争的不义与无处可逃（B584）。"
+  ],
+  "influence": [
+    {
+      "text": "《Anna Seghers — Wikipedia (EN)》（B584）：Seghers's best-known short story, the title of her collection in The Outing of the Dead Girls (1946), was written in Mexico.",
+      "source": "B584"
+    },
+    {
+      "text": "B584：2021 年 NYRB Classics 出版了她的短篇小说英译集。",
+      "source": "B584"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需了解两次世界大战之间的德国历史。"
+    ],
+    "editions": [
+      "中译名《死去的女孩们的远足》为暂定，版本待核。",
+      "英译题 The Excursion of the Dead Girls（收入 German Women Writers of the Twentieth Century，1978，B584 作品列表）。"
+    ],
+    "order": "西格斯最著名的短篇。"
+  },
+  "pending": [
+    "暂定译名与版本待核。",
+    "年份正文与列表不一（1946 / 1943）。",
+    "人物与情节细节待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B584"
+  ],
+  "year_source": "B584",
+  "author_source": "B584",
+  "related_works": [
+    "aergechuan",
+    "ateimisidechuanshuo",
+    "diqigeshizijia"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "死去的女孩们的远足",
+    "cards": [
+      {
+        "title": "1946",
+        "text": "所标年份"
+      },
+      {
+        "title": "体裁",
+        "text": "短篇小说"
+      },
+      {
+        "title": "背景",
+        "text": "战前莱茵河班级远足"
+      },
+      {
+        "title": "写作地",
+        "text": "墨西哥"
+      }
+    ]
+  }
+}

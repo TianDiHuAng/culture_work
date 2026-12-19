@@ -1,0 +1,89 @@
+{
+  "id": "shengbabaladeyuminqiyi",
+  "title": "圣巴巴拉的渔民起义",
+  "original_title": "Revolt of the Fishermen of Santa Barbara（Aufstand der Fischer von St. Barbara；作品列表标 1928）",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "xigesi",
+  "author_name": "安娜·西格斯",
+  "year_display": "1928年",
+  "year_sort": 1928,
+  "background": [
+    "成书（B584）：\"Her book, Revolt of the Fishermen of Santa Barbara, was banned and burned by the Nazi regime in 1933.\""
+  ],
+  "outline": [
+    "作品列表标为 1928 年出版的小说（B584）。",
+    "1933 年它被纳粹政权查禁并焚毁（B584）。",
+    "情节内容 B584 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "安娜·西格斯",
+      "identity": "作者",
+      "note": "以探索和描绘第二次世界大战的道德经验著称（B584）。"
+    }
+  ],
+  "themes": [
+    "B584 未载主题，待核。",
+    "被禁毁的命运（B584，据遭遇）。"
+  ],
+  "influence": [
+    {
+      "text": "《Anna Seghers — Wikipedia (EN)》（B584）：Her book, Revolt of the Fishermen of Santa Barbara, was banned and burned by the Nazi regime in 1933.",
+      "source": "B584"
+    },
+    {
+      "text": "B584：1932 年她还因《同伴们》被盖世太保逮捕。",
+      "source": "B584"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "情节待核（B584 仅一句）。"
+    ],
+    "editions": [
+      "中译名《圣巴巴拉的渔民起义》为暂定，版本待核。"
+    ],
+    "order": "西格斯的早期成名作。"
+  },
+  "pending": [
+    "暂定译名与版本待核。",
+    "体裁为通说（B584 仅称 book）。",
+    "情节待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B584"
+  ],
+  "year_source": "B584",
+  "author_source": "B584",
+  "related_works": [
+    "aergechuan",
+    "ateimisidechuanshuo",
+    "diqigeshizijia"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "圣巴巴拉的渔民起义",
+    "cards": [
+      {
+        "title": "1928",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "小说"
+      },
+      {
+        "title": "1933",
+        "text": "被纳粹查禁焚毁"
+      }
+    ]
+  }
+}

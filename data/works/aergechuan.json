@@ -1,0 +1,88 @@
+{
+  "id": "aergechuan",
+  "title": "阿尔戈船",
+  "original_title": "The Ship of the Argonauts（英译书名）",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "xigesi",
+  "author_name": "安娜·西格斯",
+  "year_display": "1953年",
+  "year_sort": 1953,
+  "background": [
+    "成书（B584）：\"Other notable Seghers novels include Sagen von Artemis (1938) and The Ship of the Argonauts (1953), both based on myths.\""
+  ],
+  "outline": [
+    "1953 年出版，是西格斯其他著名小说之一（B584）。",
+    "它取材于神话（B584）。",
+    "情节内容 B584 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "安娜·西格斯",
+      "identity": "作者",
+      "note": "以探索和描绘第二次世界大战的道德经验著称（B584）。"
+    }
+  ],
+  "themes": [
+    "神话（B584，据题材）。",
+    "情节待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Anna Seghers — Wikipedia (EN)》（B584）：Other notable Seghers novels include Sagen von Artemis (1938) and The Ship of the Argonauts (1953), both based on myths.",
+      "source": "B584"
+    },
+    {
+      "text": "B584：西格斯在民主德国时期出版的后期小说常与社会主义现实主义联系在一起。",
+      "source": "B584"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B584 仅一句）。"
+    ],
+    "editions": [
+      "中译名《阿尔戈船》为暂定（据英译书名），版本待核。"
+    ],
+    "order": "战后作品。"
+  },
+  "pending": [
+    "暂定译名与版本待核。",
+    "情节待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B584"
+  ],
+  "year_source": "B584",
+  "author_source": "B584",
+  "related_works": [
+    "ateimisidechuanshuo",
+    "diqigeshizijia",
+    "guojing_xigesi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "阿尔戈船",
+    "cards": [
+      {
+        "title": "1953",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "题材",
+        "text": "取材于神话"
+      }
+    ]
+  }
+}
