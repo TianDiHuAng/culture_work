@@ -1,0 +1,89 @@
+{
+  "id": "xingfuniandai",
+  "title": "幸福年代",
+  "original_title": "Den lykkelige alder（英译题 “The Happy Age”）",
+  "region": "挪威",
+  "era": "现当代",
+  "era_detail": "20世纪头十年",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "挪威语",
+  "author_id": "wensaite",
+  "author_name": "西格丽德·温塞特",
+  "year_display": "1908年（据“翌年”）",
+  "year_sort": 1908,
+  "background": [
+    "成书（B571）：\"The following year she published Den lykkelige alder (“The Happy Age”), a collection of short stories featuring schoolgirls and working women as their protagonists.\""
+  ],
+  "outline": [
+    "据“翌年”，1908 年出版的短篇小说集（B571）。",
+    "集子以女学生和劳动妇女为主人公（B571）。",
+    "各篇内容 B571 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "西格丽德·温塞特",
+      "identity": "作者",
+      "note": "许多早期小说处理当代下层中产阶级世界里女性的处境（B571）。"
+    }
+  ],
+  "themes": [
+    "女学生与劳动妇女（B571，据主人公）。",
+    "当代下层中产阶级世界里女性的处境（B571，早期小说的合并描述）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sigrid Undset — Encyclopaedia Britannica》（B571）：\"a collection of short stories featuring schoolgirls and working women as their protagonists.\"",
+      "source": "B571"
+    },
+    {
+      "text": "B571：此后《珍妮》（1911）等早期小说同样处理女性的处境。",
+      "source": "B571"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "各篇内容待核（B571 仅一句）。"
+    ],
+    "editions": [
+      "中译名《幸福年代》为暂定，版本待核。",
+      "英译题 The Happy Age（B571）。"
+    ],
+    "order": "早期短篇。"
+  },
+  "pending": [
+    "暂定译名，版本待核。",
+    "各篇内容待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B571"
+  ],
+  "year_source": "B571",
+  "author_source": "B571",
+  "related_works": [
+    "aolafuaodunsong",
+    "gongnaerde",
+    "huidaoweilai"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "幸福年代",
+    "cards": [
+      {
+        "title": "1908",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "短篇小说集"
+      },
+      {
+        "title": "主人公",
+        "text": "女学生与劳动妇女"
+      }
+    ]
+  }
+}

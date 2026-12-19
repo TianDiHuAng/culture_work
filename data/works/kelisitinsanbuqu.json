@@ -1,0 +1,105 @@
+{
+  "id": "kelisitinsanbuqu",
+  "title": "克里斯汀·拉夫兰斯达特三部曲",
+  "original_title": "Kristin Lavransdatter（英译 Kransen: The Bridal Wreath, U.K. title The Garland; Husfrue: The Mistress of Husaby; Korset: The Cross）",
+  "region": "挪威",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "挪威语",
+  "author_id": "wensaite",
+  "author_name": "西格丽德·温塞特",
+  "year_display": "1920—1922年",
+  "year_sort": 1920,
+  "background": [
+    "成书（B571）：\"Undset then created what is considered her masterpiece, the trilogy Kristin Lavransdatter (1920–22). Set in medieval Norway, the trilogy consists of Kransen (1920; The Bridal Wreath; U.K. title, The Garland), Husfrue (1921; The Mistress of Husaby), and Korset (1922; The Cross).\"",
+    "导语（B571）：\"She is best known for her trilogy Kristin Lavransdatter (1920–22), which is considered a masterpiece of Norwegian literature.\""
+  ],
+  "outline": [
+    "三部曲 1920 至 1922 年出版，以中世纪的挪威为背景，由《新娘的花冠》（1920）、《胡萨比的女主人》（1921）和《十字架》（1922）组成（B571）。",
+    "中世纪的氛围刻画得十分鲜明，但它仍是一个女人的命运的故事（B571）。",
+    "小说写高傲、独立的克里斯汀的成长：从童年经成年和婚姻——嫁给一个有魅力却不负责任的男人——变成一个坚强却谦卑、自我牺牲的女人（B571）。",
+    "罪、道德、救赎以及人与上帝的关系等宗教主题十分突出（B571）。",
+    "诺贝尔奖委员会 1928 年授奖时正是看中了这部三部曲与《奥拉夫·奥杜恩松》（B571）。"
+  ],
+  "characters": [
+    {
+      "name": "克里斯汀·拉夫兰斯达特",
+      "identity": "主人公",
+      "note": "高傲、独立，从童年成长为坚强而谦卑、自我牺牲的女人（B571）。"
+    },
+    {
+      "name": "丈夫",
+      "identity": "克里斯汀的丈夫",
+      "note": "有魅力却不负责任的男人（B571；姓名 B571 未载）。"
+    },
+    {
+      "name": "西格丽德·温塞特",
+      "identity": "作者",
+      "note": "1928 年获诺贝尔文学奖（B571）。"
+    }
+  ],
+  "themes": [
+    "女人的命运（B571）。",
+    "罪、道德、救赎与人和上帝的关系（B571）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sigrid Undset — Encyclopaedia Britannica》（B571）：\"Though the medieval climate of the novel is strikingly evoked, it is still a story of a woman’s fate, portraying the proud, independent Kristin’s growth, from childhood through her coming-of-age and her marriage to a charming but irresponsible man into a strong but humble and self-sacrificing woman.\"",
+      "source": "B571"
+    },
+    {
+      "text": "B571：这部三部曲被视为她的杰作、挪威文学的杰作。",
+      "source": "B571"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "中世纪挪威的宗教与社会背景。"
+    ],
+    "editions": [
+      "通行中译分册题《新娘的花冠》《胡萨比的女主人》《十字架》，三部曲名译法待核，版本待核。",
+      "英译 Kransen (The Bridal Wreath; U.K. title, The Garland), Husfrue (The Mistress of Husaby), Korset (The Cross)（B571）。"
+    ],
+    "order": "温塞特的代表作，可作入门。"
+  },
+  "pending": [
+    "三部曲名与各册译名、版本待核。",
+    "丈夫姓名 B571 未载。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B571"
+  ],
+  "year_source": "B571",
+  "author_source": "B571",
+  "related_works": [
+    "aolafuaodunsong",
+    "gongnaerde",
+    "huidaoweilai"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "克里斯汀·拉夫兰斯达特",
+    "root": {
+      "label": "三部曲"
+    },
+    "children": [
+      {
+        "label": "新娘的花冠",
+        "sub": "1920 年出版"
+      },
+      {
+        "label": "胡萨比的女主人",
+        "sub": "1921 年出版"
+      },
+      {
+        "label": "十字架",
+        "sub": "1922 年出版"
+      }
+    ]
+  }
+}

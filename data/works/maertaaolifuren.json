@@ -1,0 +1,100 @@
+{
+  "id": "maertaaolifuren",
+  "title": "玛尔塔·奥莉夫人",
+  "original_title": "Fru Marta Oulie（英译 Marta Oulie）",
+  "region": "挪威",
+  "era": "现当代",
+  "era_detail": "20世纪头十年",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "挪威语",
+  "author_id": "wensaite",
+  "author_name": "西格丽德·温塞特",
+  "year_display": "1907年",
+  "year_sort": 1907,
+  "background": [
+    "成书（B571）：\"Early on, she was interested in historical fiction, but the first publisher to whom she presented work of this type was uninterested and suggested that she try writing “something modern.” Thus, her first published novel, Fru Marta Oulie (1907; Marta Oulie), was about a modern woman who is unfaithful to her husband.\"",
+    "温塞特在克里斯蒂安尼亚（今奥斯陆）一家电气工程公司的办公室工作了十年，其间开始写作（B571）。"
+  ],
+  "outline": [
+    "1907 年出版，是温塞特第一部出版的小说（B571）。",
+    "她早期对历史小说感兴趣，但第一位出版商对此不感兴趣，建议她试写“现代”的东西，于是有了这部小说（B571）。",
+    "小说写一个对丈夫不忠的现代女性（B571）。",
+    "细节 B571 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "玛尔塔·奥莉",
+      "identity": "主人公",
+      "note": "对丈夫不忠的现代女性（B571）。"
+    },
+    {
+      "name": "西格丽德·温塞特",
+      "identity": "作者",
+      "note": "当时在一家电气工程公司的办公室工作，其间开始写作（B571）。"
+    }
+  ],
+  "themes": [
+    "现代女性的婚姻与不忠（B571）。",
+    "当代下层中产阶级世界里女性的处境（B571，早期小说的合并描述）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sigrid Undset — Encyclopaedia Britannica》（B571）：\"her first published novel, Fru Marta Oulie (1907; Marta Oulie), was about a modern woman who is unfaithful to her husband.\"",
+      "source": "B571"
+    },
+    {
+      "text": "B571：翌年她出版短篇小说集《幸福年代》。",
+      "source": "B571"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "篇幅与情节待核（B571 仅一句）。"
+    ],
+    "editions": [
+      "中译名《玛尔塔·奥莉夫人》为暂定，版本待核。",
+      "英译 Marta Oulie（B571）。"
+    ],
+    "order": "温塞特的起步之作。"
+  },
+  "pending": [
+    "暂定译名，版本待核。",
+    "细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B571"
+  ],
+  "year_source": "B571",
+  "author_source": "B571",
+  "related_works": [
+    "aolafuaodunsong",
+    "gongnaerde",
+    "huidaoweilai"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "玛尔塔·奥莉夫人",
+    "cards": [
+      {
+        "title": "1907",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "地位",
+        "text": "第一部出版的小说"
+      },
+      {
+        "title": "题材",
+        "text": "现代女性的不忠"
+      }
+    ]
+  }
+}

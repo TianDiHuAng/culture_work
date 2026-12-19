@@ -1,0 +1,95 @@
+{
+  "id": "shiyinian",
+  "title": "十一年",
+  "original_title": "Elleve aar（英译 Eleven Years）",
+  "region": "挪威",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "回忆录",
+  "genre_group": "散文",
+  "language": "挪威语",
+  "author_id": "wensaite",
+  "author_name": "西格丽德·温塞特",
+  "year_display": "1934年",
+  "year_sort": 1934,
+  "background": [
+    "成书（B571）：\"Both this influence and her own life story are constantly present in her works—from Elleve aar (1934; Eleven Years), in which she tells of her childhood, to the story of her flight from Nazi-occupied Norway, published originally in English as Return to the Future (1942; Norwegian Tillbake til fremtiden).\"",
+    "温塞特的父亲英瓦尔·马丁·温塞特是考古学家，她的家庭生活浸润着传说、民间故事和挪威的历史（B571）。"
+  ],
+  "outline": [
+    "1934 年出版（B571）。",
+    "书中她讲述了自己的童年（B571）。",
+    "家庭的影响与她自己的人生故事始终出现在她的作品中，此书是一端（B571）。",
+    "内容细节 B571 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "西格丽德·温塞特",
+      "identity": "作者",
+      "note": "父亲是考古学家（B571）。"
+    }
+  ],
+  "themes": [
+    "童年的回忆（B571）。",
+    "传说、民间故事与挪威历史的影响（B571）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sigrid Undset — Encyclopaedia Britannica》（B571）：\"Elleve aar (1934; Eleven Years), in which she tells of her childhood\"",
+      "source": "B571"
+    },
+    {
+      "text": "B571：同年她还出版了随笔集《旅途阶段》。",
+      "source": "B571"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B571 仅一句）。"
+    ],
+    "editions": [
+      "中译名《十一年》为暂定，版本待核。",
+      "英译 Eleven Years（B571）。"
+    ],
+    "order": "了解作家童年的自述。"
+  },
+  "pending": [
+    "暂定译名，版本待核。",
+    "内容细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B571"
+  ],
+  "year_source": "B571",
+  "author_source": "B571",
+  "related_works": [
+    "aolafuaodunsong",
+    "gongnaerde",
+    "huidaoweilai"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "十一年",
+    "cards": [
+      {
+        "title": "1934",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "回忆录"
+      },
+      {
+        "title": "内容",
+        "text": "讲述自己的童年"
+      },
+      {
+        "title": "家庭",
+        "text": "考古学家的女儿"
+      }
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "nuoweidexingfushiguang",
+  "title": "挪威的幸福时光",
+  "original_title": "Lykkelige dager（英译 Happy Times in Norway）",
+  "region": "挪威",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "儿童读物",
+  "genre_group": "故事集",
+  "language": "挪威语",
+  "author_id": "wensaite",
+  "author_name": "西格丽德·温塞特",
+  "year_display": "1942年",
+  "year_sort": 1942,
+  "background": [
+    "成书（B571）：\"During this time she wrote and edited several books for children, including Lykkelige dager (1942; Happy Times in Norway), which came about after a suggestion by then first lady Eleanor Roosevelt that exiled authors write stories in which Americans could learn about the lives of children in other countries.\""
+  ],
+  "outline": [
+    "1942 年出版，是温塞特流亡美国期间写下的几本儿童读物之一（B571）。",
+    "此书出自当时的总统夫人埃莉诺·罗斯福的建议：流亡作家写些让美国人了解别国儿童生活的故事（B571）。",
+    "内容细节 B571 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "西格丽德·温塞特",
+      "identity": "作者",
+      "note": "二战期间在美国讲学和写作（B571）。"
+    }
+  ],
+  "themes": [
+    "挪威儿童的生活（B571，据成书缘起）。",
+    "流亡中的故国记忆（B571，据成书背景）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sigrid Undset — Encyclopaedia Britannica》（B571）：\"Lykkelige dager (1942; Happy Times in Norway), which came about after a suggestion by then first lady Eleanor Roosevelt that exiled authors write stories in which Americans could learn about the lives of children in other countries.\"",
+      "source": "B571"
+    },
+    {
+      "text": "B571：温塞特 1945 年回到挪威。",
+      "source": "B571"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "各篇内容待核。"
+    ],
+    "editions": [
+      "中译名《挪威的幸福时光》据英译题，版本待核。",
+      "英译 Happy Times in Norway（B571）。"
+    ],
+    "order": "儿童读物，可作了解挪威生活的旁证。"
+  },
+  "pending": [
+    "译名与版本待核。",
+    "各篇内容待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B571"
+  ],
+  "year_source": "B571",
+  "author_source": "B571",
+  "related_works": [
+    "aolafuaodunsong",
+    "gongnaerde",
+    "huidaoweilai"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "挪威的幸福时光",
+    "cards": [
+      {
+        "title": "1942",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "儿童读物"
+      },
+      {
+        "title": "缘起",
+        "text": "总统夫人的建议"
+      },
+      {
+        "title": "目的",
+        "text": "让美国人了解别国儿童"
+      }
+    ]
+  }
+}

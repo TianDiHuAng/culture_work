@@ -1,0 +1,99 @@
+{
+  "id": "gongnaerde",
+  "title": "贡纳尔的女儿",
+  "original_title": "Fortællingen om Viga-Ljot og Vigdis（英译 Gunnar’s Daughter）",
+  "region": "挪威",
+  "era": "现当代",
+  "era_detail": "20世纪头十年",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "挪威语",
+  "author_id": "wensaite",
+  "author_name": "西格丽德·温塞特",
+  "year_display": "1909年",
+  "year_sort": 1909,
+  "background": [
+    "成书（B571）：\"In 1909, however, Undset turned to the distant past and published Fortællingen om Viga-Ljot og Vigdis (“The Tale of Viga-Ljot and Vigdis,” 1909; translated into English as Gunnar’s Daughter, 1936), a story about rape and revenge set in 11th-century Iceland and Norway. Although it does not measure up in quality to her later works of historical fiction, the novel captures her intimate understanding of the Middle Ages and of medieval women’s lives. Its publication led to a scholarship from the Norwegian Writers’ Association, which she used to quit her job and travel to Germany and Italy, where she met Norwegian painter Anders Castus Svarstad. They married in 1912 and had three children. In 1919 they separated, and Undset moved to Lillehammer, Norway.\""
+  ],
+  "outline": [
+    "1909 年出版，标志着温塞特转向遥远的过去（B571）。",
+    "小说以 11 世纪的冰岛和挪威为背景，写一个强暴与复仇的故事（B571）。",
+    "它虽比不上她后来的历史小说，却捕捉到她对中世纪和中世纪女性生活的深切理解（B571）。",
+    "它的出版使她获得挪威作家协会的奖学金，她借此辞去工作，游历德国和意大利，在那里结识挪威画家安德斯·卡斯图斯·斯瓦尔斯塔德；两人 1912 年结婚，育有三个孩子；1919 年分居，温塞特迁居利勒哈默尔（B571）。"
+  ],
+  "characters": [
+    {
+      "name": "西格丽德·温塞特",
+      "identity": "作者",
+      "note": "1909 年转向历史小说（B571）。"
+    },
+    {
+      "name": "维加-约特与维格迪丝",
+      "identity": "题名人物",
+      "note": "强暴与复仇故事中的人物（B571；事迹细节 B571 未载）。"
+    }
+  ],
+  "themes": [
+    "强暴与复仇（B571）。",
+    "中世纪女性的生活（B571）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sigrid Undset — Encyclopaedia Britannica》（B571）：\"a story about rape and revenge set in 11th-century Iceland and Norway. Although it does not measure up in quality to her later works of historical fiction, the novel captures her intimate understanding of the Middle Ages and of medieval women’s lives.\"",
+      "source": "B571"
+    },
+    {
+      "text": "B571：此书出版后获挪威作家协会奖学金，她得以辞职并游历德国、意大利。",
+      "source": "B571"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "中世纪北欧的社会背景。"
+    ],
+    "editions": [
+      "中译名《贡纳尔的女儿》据英译题，版本待核。",
+      "英译 Gunnar’s Daughter（1936，B571）。"
+    ],
+    "order": "温塞特历史小说的开端。"
+  },
+  "pending": [
+    "译名与版本待核。",
+    "人物与情节细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B571"
+  ],
+  "year_source": "B571",
+  "author_source": "B571",
+  "related_works": [
+    "aolafuaodunsong",
+    "huidaoweilai",
+    "kelisitinsanbuqu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "贡纳尔的女儿",
+    "cards": [
+      {
+        "title": "1909",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "历史小说"
+      },
+      {
+        "title": "背景",
+        "text": "11 世纪的冰岛和挪威"
+      },
+      {
+        "title": "题材",
+        "text": "强暴与复仇"
+      }
+    ]
+  }
+}

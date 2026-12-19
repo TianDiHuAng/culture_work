@@ -1,0 +1,94 @@
+{
+  "id": "aolafuaodunsong",
+  "title": "奥拉夫·奥杜恩松",
+  "original_title": "Olav Audunssøn（英译 The Master of Hestviken）",
+  "region": "挪威",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "挪威语",
+  "author_id": "wensaite",
+  "author_name": "西格丽德·温塞特",
+  "year_display": "1925—1927年",
+  "year_sort": 1925,
+  "background": [
+    "成书（B571）：\"Both in this and in the four-volume historical novel Olav Audunssøn (1925–27; The Master of Hestviken), religious subjects such as sin, morality, redemption, and humans’ relationship to God are prominent, reflecting Undset’s preoccupation with such matters. It is these two works that were singled out by the Nobel Prize committee when she was presented with the prize for literature in 1928.\""
+  ],
+  "outline": [
+    "四卷本历史小说，1925 至 1927 年出版，英译题 The Master of Hestviken（B571）。",
+    "与《克里斯汀·拉夫兰斯达特三部曲》一样，罪、道德、救赎以及人与上帝的关系等宗教主题十分突出，反映出温塞特对这些问题的关切（B571）。",
+    "诺贝尔奖委员会 1928 年授奖时正是看中了这两部作品（B571）。",
+    "情节 B571 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "西格丽德·温塞特",
+      "identity": "作者",
+      "note": "对宗教问题的关切贯穿这两部历史小说（B571）。"
+    }
+  ],
+  "themes": [
+    "罪、道德、救赎（B571）。",
+    "人与上帝的关系（B571）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sigrid Undset — Encyclopaedia Britannica》（B571）：\"Both in this and in the four-volume historical novel Olav Audunssøn (1925–27; The Master of Hestviken), religious subjects such as sin, morality, redemption, and humans’ relationship to God are prominent, reflecting Undset’s preoccupation with such matters.\"",
+      "source": "B571"
+    },
+    {
+      "text": "B571：这两部作品是 1928 年诺贝尔奖委员会点名之作。",
+      "source": "B571"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "中世纪挪威的宗教与社会背景。"
+    ],
+    "editions": [
+      "中译名《奥拉夫·奥杜恩松》待核，版本待核。",
+      "英译 The Master of Hestviken（B571）。"
+    ],
+    "order": "可在三部曲之后阅读。"
+  },
+  "pending": [
+    "译名与版本待核。",
+    "情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B571"
+  ],
+  "year_source": "B571",
+  "author_source": "B571",
+  "related_works": [
+    "gongnaerde",
+    "huidaoweilai",
+    "kelisitinsanbuqu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "奥拉夫·奥杜恩松",
+    "cards": [
+      {
+        "title": "1925—1927",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "四卷本历史小说"
+      },
+      {
+        "title": "英译",
+        "text": "海斯特维肯的主人"
+      },
+      {
+        "title": "主题",
+        "text": "罪、道德、救赎"
+      }
+    ]
+  }
+}

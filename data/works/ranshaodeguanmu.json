@@ -1,0 +1,94 @@
+{
+  "id": "ranshaodeguanmu",
+  "title": "燃烧的灌木",
+  "original_title": "Den brænnende busk（英译 The Burning Bush）",
+  "region": "挪威",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "挪威语",
+  "author_id": "wensaite",
+  "author_name": "西格丽德·温塞特",
+  "year_display": "1930年",
+  "year_sort": 1930,
+  "background": [
+    "成书（B571）：\"In her later novels, in which she returned to contemporary themes, her new religion continues to play an important role. These include Gymnadenia (1929; The Wild Orchid), Den brænnende busk (1930; The Burning Bush), Ida Elisabeth (1932), and Den trofaste hustru (1936; The Faithful Wife).\"",
+    "1924 年温塞特与斯瓦尔斯塔德的婚姻解除，她皈依罗马天主教；四年后成为多明我会在俗会员（B571）。"
+  ],
+  "outline": [
+    "1930 年出版，是温塞特回到当代主题的后期小说之一（B571）。",
+    "在这些后期小说里，她的新宗教继续起重要作用（B571，四部合并描述）。",
+    "情节内容 B571 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "西格丽德·温塞特",
+      "identity": "作者",
+      "note": "1924 年皈依罗马天主教（B571）。"
+    }
+  ],
+  "themes": [
+    "天主教信仰在小说中继续起重要作用（B571，四部后期小说的合并描述）。",
+    "回到当代主题（B571，四部后期小说的合并描述）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sigrid Undset — Encyclopaedia Britannica》（B571）：\"Den brænnende busk (1930; The Burning Bush)\"",
+      "source": "B571"
+    },
+    {
+      "text": "B571：前一年的《野兰花》同属后期小说。",
+      "source": "B571"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B571 仅合并描述）。"
+    ],
+    "editions": [
+      "中译名《燃烧的灌木》据英译题，版本待核。",
+      "英译 The Burning Bush（B571）。"
+    ],
+    "order": "后期小说之一。"
+  },
+  "pending": [
+    "译名与版本待核。",
+    "情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B571"
+  ],
+  "year_source": "B571",
+  "author_source": "B571",
+  "related_works": [
+    "aolafuaodunsong",
+    "gongnaerde",
+    "huidaoweilai"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "燃烧的灌木",
+    "cards": [
+      {
+        "title": "1930",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "主题",
+        "text": "回到当代"
+      },
+      {
+        "title": "宗教",
+        "text": "天主教信仰"
+      }
+    ]
+  }
+}

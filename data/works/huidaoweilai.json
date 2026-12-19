@@ -1,0 +1,90 @@
+{
+  "id": "huidaoweilai",
+  "title": "回到未来",
+  "original_title": "Return to the Future（挪威文 Tillbake til fremtiden）",
+  "region": "挪威",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "回忆录",
+  "genre_group": "散文",
+  "language": "挪威语",
+  "author_id": "wensaite",
+  "author_name": "西格丽德·温塞特",
+  "year_display": "1942年",
+  "year_sort": 1942,
+  "background": [
+    "成书（B571）：\"Both this influence and her own life story are constantly present in her works—from Elleve aar (1934; Eleven Years), in which she tells of her childhood, to the story of her flight from Nazi-occupied Norway, published originally in English as Return to the Future (1942; Norwegian Tillbake til fremtiden).\"",
+    "纳粹占领挪威期间，温塞特逃出该国，二战余下的时间在美国讲学和写作，支持她饱受战争之苦的国家和流亡政府；1945 年回到挪威（B571）。"
+  ],
+  "outline": [
+    "1942 年以英文初版，挪威文题 Tillbake til fremtiden（B571）。",
+    "书中讲述她从被纳粹占领的挪威出逃的故事（B571）。",
+    "内容细节 B571 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "西格丽德·温塞特",
+      "identity": "作者",
+      "note": "二战期间流亡美国（B571）。"
+    }
+  ],
+  "themes": [
+    "出逃与流亡（B571）。",
+    "对饱受战争之苦的祖国的支持（B571，据流亡活动）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sigrid Undset — Encyclopaedia Britannica》（B571）：\"the story of her flight from Nazi-occupied Norway, published originally in English as Return to the Future (1942; Norwegian Tillbake til fremtiden).\"",
+      "source": "B571"
+    },
+    {
+      "text": "B571：流亡期间她还编写了几本儿童读物。",
+      "source": "B571"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需了解挪威被占领的历史背景。"
+    ],
+    "editions": [
+      "中译名《回到未来》为暂定，版本待核。",
+      "英文原版 1942 年；挪威文 Tillbake til fremtiden（出版年份 B571 未载）。"
+    ],
+    "order": "了解作家流亡经历的自述。"
+  },
+  "pending": [
+    "暂定译名，版本待核。",
+    "内容细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B571"
+  ],
+  "year_source": "B571",
+  "author_source": "B571",
+  "related_works": [
+    "aolafuaodunsong",
+    "gongnaerde",
+    "kelisitinsanbuqu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《回到未来》",
+    "steps": [
+      {
+        "title": "纳粹占领",
+        "text": "挪威沦陷"
+      },
+      {
+        "title": "出逃",
+        "text": "离开被占领的祖国"
+      },
+      {
+        "title": "美国",
+        "text": "讲学与写作"
+      }
+    ]
+  }
+}
