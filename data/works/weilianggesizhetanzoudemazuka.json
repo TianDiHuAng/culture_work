@@ -1,0 +1,99 @@
+{
+  "id": "weilianggesizhetanzoudemazuka",
+  "title": "为两个死者弹奏的玛祖卡",
+  "original_title": "Mazurca para dos muertos",
+  "region": "西班牙",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "西班牙语",
+  "author_id": "saila",
+  "author_name": "塞拉",
+  "year_display": "1983年",
+  "year_sort": 1983,
+  "background": [
+    "定位（B521）：\"His later novels include Cristo versus Arizona (1988; “Christ Versus Arizona”) and the Galician trilogy—Mazurca para dos muertos (1983; Mazurka for Two Dead People), La cruz de San Andrés (1994; “St. Andrew’s Cross”), and Madera de boj (1999; Boxwood).\""
+  ],
+  "outline": [
+    "1983 年出版，属于他的后期小说，是加利西亚三部曲的第一部（B521）。",
+    "三部曲的另两部是《圣安德烈十字》（1994）与《黄杨木》（1999）（B521）。",
+    "人物与情节据通说，待核（B521 未载）。"
+  ],
+  "characters": [
+    {
+      "name": "两个死者",
+      "identity": "人物",
+      "note": "据书名（B521）；姓名待核"
+    }
+  ],
+  "themes": [
+    "加利西亚三部曲之一（B521）。",
+    "死亡（据书名与通说，待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《Camilo José Cela — Encyclopaedia Britannica》（B521）：\"Mazurca para dos muertos (1983; Mazurka for Two Dead People)\"——加利西亚三部曲之一",
+      "source": "B521"
+    },
+    {
+      "text": "B521：“His later novels include Cristo versus Arizona (1988; “Christ Versus Arizona”) and the Galician trilogy”。",
+      "source": "B521"
+    },
+    {
+      "text": "B521：他的创作“is characterized by experimentation and innovation in form and content”。",
+      "source": "B521"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "加利西亚的地方风物与实验性的结构。"
+    ],
+    "editions": [
+      "通行中译《为两个死者弹奏的玛祖卡》（书名待核）。",
+      "西班牙文原版 Mazurca para dos muertos（1983）；英译 Mazurka for Two Dead People。"
+    ],
+    "order": "对塞拉后期小说感兴趣的读者的延伸之选（通说建议）。"
+  },
+  "pending": [
+    "中译本书名、人物与情节待核（B521 未载）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B521"
+  ],
+  "year_source": "B521",
+  "author_source": "B521",
+  "related_works": [
+    "aerkaliyazhilv",
+    "fengchao",
+    "jiduduizhenyilisangna"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "为两个死者弹奏的玛祖卡",
+    "root": {
+      "label": "加利西亚三部曲"
+    },
+    "children": [
+      {
+        "label": "1983",
+        "sub": "出版"
+      },
+      {
+        "label": "三部曲之一",
+        "sub": "B521"
+      },
+      {
+        "label": "圣安德烈十字",
+        "sub": "1994"
+      },
+      {
+        "label": "黄杨木",
+        "sub": "1999"
+      }
+    ]
+  }
+}

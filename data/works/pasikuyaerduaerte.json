@@ -1,0 +1,107 @@
+{
+  "id": "pasikuyaerduaerte",
+  "title": "帕斯库亚尔·杜阿尔特一家",
+  "original_title": "La familia de Pascual Duarte",
+  "region": "西班牙",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "西班牙语",
+  "author_id": "saila",
+  "author_name": "塞拉",
+  "year_display": "1942年",
+  "year_sort": 1942,
+  "background": [
+    "地位（B521）：\"He is perhaps best known for his novel La familia de Pascual Duarte (1942; The Family of Pascual Duarte) and is considered to have given new life to Spanish literature.\"",
+    "评价（B521）：\"His first novel, Pascual Duarte, established his European reputation. Traditional in form, it was both a popular and a critical success.\"",
+    "风格（B521）：\"Cela is also credited by some critics with having established the narrative style known as tremendismo, a tendency to emphasize violence and grotesque imagery.\""
+  ],
+  "outline": [
+    "他的第一部小说，1942 年出版（B521）。",
+    "确立了塞拉在欧洲的声誉；形式传统，在通俗与批评两方面同样成功（B521）。",
+    "他或许最以这部小说闻名，并被认为是给西班牙文学带来新生命的人（B521）。",
+    "有些批评家认为他开创了被称为“骇人主义”（tremendismo）的叙事风格——强调暴力与怪诞意象的倾向（B521；Britannica 未把这一术语与此书直接挂钩）。",
+    "人物出身与情节据通说，待核（B521 未载）。"
+  ],
+  "characters": [
+    {
+      "name": "帕斯库亚尔·杜阿尔特",
+      "identity": "主人公",
+      "note": "据书名（B521）；出身与经历据通说待核"
+    }
+  ],
+  "themes": [
+    "暴力与怪诞的意象（B521，就骇人主义而言）。",
+    "形式传统、通俗与批评的双重成功（B521）。"
+  ],
+  "influence": [
+    {
+      "text": "《Camilo José Cela — Encyclopaedia Britannica》（B521）：\"He is perhaps best known for his novel La familia de Pascual Duarte (1942; The Family of Pascual Duarte)\"；\"Traditional in form, it was both a popular and a critical success.\"",
+      "source": "B521"
+    },
+    {
+      "text": "B521：“Cela is also credited by some critics with having established the narrative style known as tremendismo, a tendency to emphasize violence and grotesque imagery.”",
+      "source": "B521"
+    },
+    {
+      "text": "B521：“His first novel, Pascual Duarte, established his European reputation.”",
+      "source": "B521"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "暴力与怪诞的描写。"
+    ],
+    "editions": [
+      "通行中译《帕斯库亚尔·杜阿尔特一家》。",
+      "西班牙文原版 La familia de Pascual Duarte（1942）；英译 The Family of Pascual Duarte。"
+    ],
+    "order": "塞拉的首选。"
+  },
+  "pending": [
+    "人物出身、情节与中译本信息待核（B521 未载）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B521"
+  ],
+  "year_source": "B521",
+  "author_source": "B521",
+  "related_works": [
+    "aerkaliyazhilv",
+    "fengchao",
+    "jiduduizhenyilisangna"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "帕斯库亚尔·杜阿尔特一家",
+    "root": {
+      "label": "帕斯库亚尔·杜阿尔特"
+    },
+    "children": [
+      {
+        "label": "1942",
+        "sub": "出版"
+      },
+      {
+        "label": "第一部小说",
+        "sub": "B521"
+      },
+      {
+        "label": "形式传统",
+        "sub": "B521"
+      },
+      {
+        "label": "通俗与批评",
+        "sub": "双重成功"
+      },
+      {
+        "label": "骇人主义",
+        "sub": "tremendismo"
+      }
+    ]
+  }
+}

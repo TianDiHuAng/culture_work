@@ -1,0 +1,101 @@
+{
+  "id": "jiduduizhenyilisangna",
+  "title": "基督对阵亚利桑那",
+  "original_title": "Cristo versus Arizona",
+  "region": "西班牙",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "西班牙语",
+  "author_id": "saila",
+  "author_name": "塞拉",
+  "year_display": "1988年",
+  "year_sort": 1988,
+  "background": [
+    "定位（B521）：\"His later novels include Cristo versus Arizona (1988; “Christ Versus Arizona”) and the Galician trilogy\""
+  ],
+  "outline": [
+    "1988 年出版，属于他的后期小说（B521）。",
+    "英译题名 Christ Versus Arizona（B521）。",
+    "人物与情节据通说，待核（B521 未载）。"
+  ],
+  "characters": [
+    {
+      "name": "基督",
+      "identity": "人物",
+      "note": "据书名（B521）"
+    },
+    {
+      "name": "亚利桑那",
+      "identity": "人物或地名",
+      "note": "据书名（B521）；所指待核"
+    }
+  ],
+  "themes": [
+    "后期小说（B521）。",
+    "形式与内容的实验（B521）。"
+  ],
+  "influence": [
+    {
+      "text": "《Camilo José Cela — Encyclopaedia Britannica》（B521）：\"His later novels include Cristo versus Arizona (1988; “Christ Versus Arizona”)\"",
+      "source": "B521"
+    },
+    {
+      "text": "B521：他的创作“is characterized by experimentation and innovation in form and content”。",
+      "source": "B521"
+    },
+    {
+      "text": "B521：“Cela also wrote essays, poetry, and memoirs and in his later years made frequent television appearances.”",
+      "source": "B521"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "实验性的叙述结构。"
+    ],
+    "editions": [
+      "通行中译《基督对阵亚利桑那》（书名待核）。",
+      "西班牙文原版 Cristo versus Arizona（1988）。"
+    ],
+    "order": "对塞拉后期小说感兴趣的读者的延伸之选（通说建议）。"
+  },
+  "pending": [
+    "中译本书名、人物与情节待核（B521 未载）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B521"
+  ],
+  "year_source": "B521",
+  "author_source": "B521",
+  "related_works": [
+    "aerkaliyazhilv",
+    "fengchao",
+    "pasikuyaerduaerte"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "基督对阵亚利桑那",
+    "steps": [
+      {
+        "title": "1988",
+        "text": "出版"
+      },
+      {
+        "title": "Christ Versus Arizona",
+        "text": "英译题名"
+      },
+      {
+        "title": "后期小说",
+        "text": "B521"
+      },
+      {
+        "title": "实验",
+        "text": "形式与内容"
+      }
+    ]
+  }
+}

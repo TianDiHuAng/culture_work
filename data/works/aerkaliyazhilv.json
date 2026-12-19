@@ -1,0 +1,104 @@
+{
+  "id": "aerkaliyazhilv",
+  "title": "阿尔卡里亚之旅",
+  "original_title": "Viaje a la Alcarría",
+  "region": "西班牙",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "游记",
+  "genre_group": "散文",
+  "language": "西班牙语",
+  "author_id": "saila",
+  "author_name": "塞拉",
+  "year_display": "1948年",
+  "year_sort": 1948,
+  "background": [
+    "地位（B521）：\"The most noted of these are Viaje a la Alcarría (1948; Journey to the Alcarría), Del Miño al Bidasoa (1952; “From the Miño to the Bidasoa”), and Judíos, moros y cristianos (1956; “Jews, Moors, and Christians”).\"",
+    "特色（B521）：\"Cela’s acute powers of observation and skill in colourful description also are apparent in his travel books, based on his trips through rural Spain and his visits to Latin American countries.\"",
+    "重游（B521）：\"He retraced the itinerary of his first travel book for Nuevo viaje a la Alcarría (1986).\""
+  ],
+  "outline": [
+    "1948 年出版的游记，是他最著名的游记之一（B521）。",
+    "取材于他在西班牙乡村的旅行（B521）。",
+    "显示了他敏锐的观察力与生动的描写技巧（B521）。",
+    "1986 年他重走了这部游记的路线，写成《重游阿尔卡里亚》（B521）。",
+    "行程细节据通说，待核（B521 未载）。"
+  ],
+  "characters": [
+    {
+      "name": "塞拉",
+      "identity": "旅行者与叙述者",
+      "note": "穿行西班牙乡村（B521）"
+    }
+  ],
+  "themes": [
+    "西班牙乡村（B521）。",
+    "观察与描写（B521）。"
+  ],
+  "influence": [
+    {
+      "text": "《Camilo José Cela — Encyclopaedia Britannica》（B521）：\"The most noted of these are Viaje a la Alcarría (1948; Journey to the Alcarría)\"",
+      "source": "B521"
+    },
+    {
+      "text": "B521：“Cela’s acute powers of observation and skill in colourful description also are apparent in his travel books, based on his trips through rural Spain and his visits to Latin American countries.”",
+      "source": "B521"
+    },
+    {
+      "text": "B521：“He retraced the itinerary of his first travel book for Nuevo viaje a la Alcarría (1986).”",
+      "source": "B521"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "地方风物与方言词。"
+    ],
+    "editions": [
+      "通行中译《阿尔卡里亚之旅》（书名待核）。",
+      "西班牙文原版 Viaje a la Alcarría（1948）；英译 Journey to the Alcarría。"
+    ],
+    "order": "对西班牙风土感兴趣的读者的首选。"
+  },
+  "pending": [
+    "中译本书名与行程细节待核（B521 未载）；Britannica 把 Alcarría 拼作双 r，通行拼法待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B521"
+  ],
+  "year_source": "B521",
+  "author_source": "B521",
+  "related_works": [
+    "fengchao",
+    "jiduduizhenyilisangna",
+    "pasikuyaerduaerte"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "阿尔卡里亚之旅",
+    "steps": [
+      {
+        "title": "1948",
+        "text": "出版"
+      },
+      {
+        "title": "西班牙乡村",
+        "text": "旅行"
+      },
+      {
+        "title": "敏锐的观察",
+        "text": "B521"
+      },
+      {
+        "title": "生动的描写",
+        "text": "B521"
+      },
+      {
+        "title": "1986",
+        "text": "重走此路"
+      }
+    ]
+  }
+}

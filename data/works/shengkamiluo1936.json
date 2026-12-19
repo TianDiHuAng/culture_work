@@ -1,0 +1,98 @@
+{
+  "id": "shengkamiluo1936",
+  "title": "1936年的圣卡米洛",
+  "original_title": "San Camilo, 1936",
+  "region": "西班牙",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "西班牙语",
+  "author_id": "saila",
+  "author_name": "塞拉",
+  "year_display": "1969年",
+  "year_sort": 1969,
+  "background": [
+    "形式（B521）：\"Another of his better-known avant-garde novels, San Camilo, 1936 (1969), is one continuous stream of consciousness.\"",
+    "总体（B521）：\"His literary production—primarily novels, short narratives, and travel diaries—is characterized by experimentation and innovation in form and content.\""
+  ],
+  "outline": [
+    "1969 年出版，是他较著名的先锋小说之一（B521）。",
+    "通篇是一段连续不断的意识流（B521）。",
+    "书名中的 1936 年是西班牙内战爆发之年（B521）。",
+    "人物与情节据通说，待核（B521 未载）。"
+  ],
+  "characters": [
+    {
+      "name": "马德里人",
+      "identity": "人物群",
+      "note": "据通说以 1936 年的马德里为背景——待核（B521 未载内容）"
+    }
+  ],
+  "themes": [
+    "意识流：通篇是连续不断的意识流（B521）。",
+    "形式与内容的实验（B521）。"
+  ],
+  "influence": [
+    {
+      "text": "《Camilo José Cela — Encyclopaedia Britannica》（B521）：\"Another of his better-known avant-garde novels, San Camilo, 1936 (1969), is one continuous stream of consciousness.\"",
+      "source": "B521"
+    },
+    {
+      "text": "B521：“His literary production—primarily novels, short narratives, and travel diaries—is characterized by experimentation and innovation in form and content.”",
+      "source": "B521"
+    },
+    {
+      "text": "B521：“Cela attended the University of Madrid before and after the Spanish Civil War (1936–39), during which he served with Franco’s army.”",
+      "source": "B521"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "通篇意识流的叙述。"
+    ],
+    "editions": [
+      "通行中译《1936年的圣卡米洛》（书名待核）。",
+      "西班牙文原版 San Camilo, 1936（1969）。"
+    ],
+    "order": "对其实验性小说感兴趣的读者的延伸之选（通说建议）。"
+  },
+  "pending": [
+    "中译本书名、人物与情节待核（B521 未载）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B521"
+  ],
+  "year_source": "B521",
+  "author_source": "B521",
+  "related_works": [
+    "aerkaliyazhilv",
+    "fengchao",
+    "jiduduizhenyilisangna"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "1936年的圣卡米洛",
+    "cards": [
+      {
+        "title": "1969",
+        "text": "出版"
+      },
+      {
+        "title": "先锋小说",
+        "text": "B521"
+      },
+      {
+        "title": "意识流",
+        "text": "连续不断"
+      },
+      {
+        "title": "1936",
+        "text": "内战爆发之年"
+      }
+    ]
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "id": "fengchao",
+  "title": "蜂巢",
+  "original_title": "La colmena",
+  "region": "西班牙",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "西班牙语",
+  "author_id": "saila",
+  "author_name": "塞拉",
+  "year_display": "1951年",
+  "year_sort": 1951,
+  "background": [
+    "评价（B521）：\"His second novel, La colmena (1951; The Hive), with its fragmented chronology and large cast of characters, is an innovative and perceptive story of postwar Madrid. It solidified Cela’s critical and popular reputation.\""
+  ],
+  "outline": [
+    "他的第二部小说，1951 年出版（B521）。",
+    "以破碎的时序和众多的人物，写战后的马德里；Britannica 称之为一部富于创新、观察敏锐的作品（B521）。",
+    "巩固了塞拉在批评界与读者中的声誉（B521）。",
+    "人物姓名与情节据通说，待核（B521 未载）。"
+  ],
+  "characters": [
+    {
+      "name": "众多人物",
+      "identity": "主人公群",
+      "note": "人物众多（B521）；姓名据通说待核"
+    },
+    {
+      "name": "马德里",
+      "identity": "舞台",
+      "note": "战后的马德里（B521）"
+    }
+  ],
+  "themes": [
+    "战后的马德里（B521）。",
+    "形式创新：破碎的时序与众多的人物（B521）。"
+  ],
+  "influence": [
+    {
+      "text": "《Camilo José Cela — Encyclopaedia Britannica》（B521）：\"His second novel, La colmena (1951; The Hive), with its fragmented chronology and large cast of characters, is an innovative and perceptive story of postwar Madrid.\"",
+      "source": "B521"
+    },
+    {
+      "text": "B521：“It solidified Cela’s critical and popular reputation.”",
+      "source": "B521"
+    },
+    {
+      "text": "B521：“His literary production—primarily novels, short narratives, and travel diaries—is characterized by experimentation and innovation in form and content.”",
+      "source": "B521"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "破碎的时序与众多的人物。"
+    ],
+    "editions": [
+      "通行中译《蜂巢》（另有《蜂房》等译名，待核）。",
+      "西班牙文原版 La colmena（1951）；英译 The Hive。"
+    ],
+    "order": "读《帕斯库亚尔·杜阿尔特一家》之后的续读之选。"
+  },
+  "pending": [
+    "人物、情节与中译本书名待核（B521 未载）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B521"
+  ],
+  "year_source": "B521",
+  "author_source": "B521",
+  "related_works": [
+    "aerkaliyazhilv",
+    "jiduduizhenyilisangna",
+    "pasikuyaerduaerte"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "蜂巢",
+    "cards": [
+      {
+        "title": "1951",
+        "text": "出版"
+      },
+      {
+        "title": "The Hive",
+        "text": "英译题名"
+      },
+      {
+        "title": "战后的马德里",
+        "text": "背景"
+      },
+      {
+        "title": "破碎的时序",
+        "text": "B521"
+      },
+      {
+        "title": "众多人物",
+        "text": "B521"
+      }
+    ]
+  }
+}
