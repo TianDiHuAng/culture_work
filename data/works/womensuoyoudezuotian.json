@@ -1,0 +1,90 @@
+{
+  "id": "womensuoyoudezuotian",
+  "title": "我们所有的昨天",
+  "original_title": "Tutti i nostri ieri（英译：英国版题 Dead Yesterdays，美国版题 A Light for Fools）",
+  "region": "意大利",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "小说",
+  "genre_group": "小说",
+  "language": "意大利语",
+  "author_id": "jinzibao",
+  "author_name": "娜塔莉亚·金兹堡",
+  "year_display": "1952年",
+  "year_sort": 1952,
+  "background": [
+    "成书（B582）：\"In Tutti i nostri ieri (1952; U.K. title, Dead Yesterdays; U.S. title, A Light for Fools), Ginzburg portrayed the crises of the Italian younger generation during the fascist period.\""
+  ],
+  "outline": [
+    "1952 年出版；英译本英国版题 Dead Yesterdays，美国版题 A Light for Fools（B582）。",
+    "小说刻画了法西斯时期意大利年轻一代的危机（B582）。",
+    "人物与情节细节 B582 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "娜塔莉亚·金兹堡",
+      "identity": "作者",
+      "note": "1983 年起任意大利议会议员（B582）。"
+    }
+  ],
+  "themes": [
+    "法西斯时期青年一代的危机（B582）。",
+    "情节细节待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Natalia Ginzburg — Encyclopaedia Britannica》（B582）：\"Ginzburg portrayed the crises of the Italian younger generation during the fascist period.\"",
+      "source": "B582"
+    },
+    {
+      "text": "B582：十一年后她出版小说化的回忆录《家庭絮语》。",
+      "source": "B582"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需了解法西斯时期意大利的历史背景。"
+    ],
+    "editions": [
+      "中译名《我们所有的昨天》为暂定（据原题），版本待核。",
+      "英译 Dead Yesterdays（英国版）、A Light for Fools（美国版）（B582）。"
+    ],
+    "order": "可在两部中篇之后阅读。"
+  },
+  "pending": [
+    "暂定译名，版本待核。",
+    "体裁为通说（B582 未载）。",
+    "人物与情节细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B582"
+  ],
+  "year_source": "B582",
+  "author_source": "B582",
+  "related_works": [
+    "ganzedexin",
+    "jiatingxuyu",
+    "jinchengdelu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "我们所有的昨天",
+    "cards": [
+      {
+        "title": "1952",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "小说"
+      },
+      {
+        "title": "题材",
+        "text": "法西斯时期意大利青年一代的危机"
+      }
+    ]
+  }
+}

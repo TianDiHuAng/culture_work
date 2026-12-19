@@ -1,0 +1,98 @@
+{
+  "id": "ganzedexin",
+  "title": "干涸的心",
+  "original_title": "È stato così（英译题 “The Dry Heart”，收入 The Road to the City）",
+  "region": "意大利",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "意大利语",
+  "author_id": "jinzibao",
+  "author_name": "娜塔莉亚·金兹堡",
+  "year_display": "1947年",
+  "year_sort": 1947,
+  "background": [
+    "成书（B582）：\"A second novella, È stato così (1947; “The Dry Heart,” in The Road to the City), also deals with an unhappy marriage; the heroine, a former teacher, explains the circumstances that impelled her to murder her husband.\""
+  ],
+  "outline": [
+    "1947 年出版，是金兹堡的第二部中篇小说（B582）。",
+    "小说同样写一桩不幸的婚姻：女主人公是一位当过教师的女人，她讲述了促使自己杀死丈夫的种种情形（B582）。",
+    "人物姓名与情节细节 B582 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "前教师",
+      "identity": "女主人公",
+      "note": "讲述促使自己杀死丈夫的情形（B582；姓名 B582 未载）。"
+    },
+    {
+      "name": "娜塔莉亚·金兹堡",
+      "identity": "作者",
+      "note": "1983 年起任意大利议会议员（B582）。"
+    }
+  ],
+  "themes": [
+    "不幸的婚姻（B582）。",
+    "谋杀与自白（B582，据情节）。"
+  ],
+  "influence": [
+    {
+      "text": "《Natalia Ginzburg — Encyclopaedia Britannica》（B582）：\"A second novella, È stato così (1947; “The Dry Heart,” in The Road to the City), also deals with an unhappy marriage; the heroine, a former teacher, explains the circumstances that impelled her to murder her husband.\"",
+      "source": "B582"
+    },
+    {
+      "text": "B582：金兹堡在作品中不带感伤地处理家庭关系。",
+      "source": "B582"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "情节细节待核（B582 仅一句）。"
+    ],
+    "editions": [
+      "通行中译《干涸的心》（版本待核）。",
+      "英译 The Dry Heart，收入 The Road to the City（B582）。"
+    ],
+    "order": "可与《进城的路》连读。"
+  },
+  "pending": [
+    "版本待核。",
+    "人物姓名与情节细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B582"
+  ],
+  "year_source": "B582",
+  "author_source": "B582",
+  "related_works": [
+    "jiatingxuyu",
+    "jinchengdelu",
+    "manzhuoniyijia"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "干涸的心",
+    "cards": [
+      {
+        "title": "1947",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "中篇小说"
+      },
+      {
+        "title": "题材",
+        "text": "不幸的婚姻"
+      },
+      {
+        "title": "女主人公",
+        "text": "杀死丈夫的前教师"
+      }
+    ]
+  }
+}

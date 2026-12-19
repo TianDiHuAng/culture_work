@@ -1,0 +1,92 @@
+{
+  "id": "manzhuoniyijia",
+  "title": "曼佐尼一家",
+  "original_title": "La famiglia Manzoni",
+  "region": "意大利",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "传记",
+  "genre_group": "散文",
+  "language": "意大利语",
+  "author_id": "jinzibao",
+  "author_name": "娜塔莉亚·金兹堡",
+  "year_display": "1983年",
+  "year_sort": 1983,
+  "background": [
+    "成书（B582）：\"a biography of the poet and novelist Alessandro Manzoni, La famiglia Manzoni (1983).\""
+  ],
+  "outline": [
+    "1983 年出版的传记，传主是诗人、小说家亚历山德罗·曼佐尼（B582）。",
+    "各章内容 B582 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "亚历山德罗·曼佐尼",
+      "identity": "传主",
+      "note": "诗人、小说家（B582）。"
+    },
+    {
+      "name": "娜塔莉亚·金兹堡",
+      "identity": "作者",
+      "note": "1983 年起任意大利议会议员（B582）。"
+    }
+  ],
+  "themes": [
+    "曼佐尼其人（B582，据题材）。",
+    "内容待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Natalia Ginzburg — Encyclopaedia Britannica》（B582）：\"a biography of the poet and novelist Alessandro Manzoni, La famiglia Manzoni (1983).\"",
+      "source": "B582"
+    },
+    {
+      "text": "B582：同年金兹堡起任意大利议会议员。",
+      "source": "B582"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需了解曼佐尼与意大利浪漫主义文学。"
+    ],
+    "editions": [
+      "中译名《曼佐尼一家》为暂定（据原题），版本待核。"
+    ],
+    "order": "了解曼佐尼的辅助读物。"
+  },
+  "pending": [
+    "暂定译名，版本待核。",
+    "各章内容待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B582"
+  ],
+  "year_source": "B582",
+  "author_source": "B582",
+  "related_works": [
+    "ganzedexin",
+    "jiatingxuyu",
+    "jinchengdelu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "曼佐尼一家",
+    "cards": [
+      {
+        "title": "1983",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "传记"
+      },
+      {
+        "title": "传主",
+        "text": "诗人、小说家曼佐尼"
+      }
+    ]
+  }
+}
