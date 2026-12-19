@@ -1,0 +1,89 @@
+{
+  "id": "xiandaitupoederenmen",
+  "title": "现代突破的人们",
+  "original_title": "Det moderne gjennembruds mænd（英译题 “Men of the Modern Breakthrough”）",
+  "region": "丹麦",
+  "era": "近代",
+  "era_detail": "19世纪80年代",
+  "genre": "文学批评",
+  "genre_group": "散文",
+  "language": "丹麦语",
+  "author_id": "bulanduisi",
+  "author_name": "格奥尔格·勃兰兑斯",
+  "year_display": "1883年",
+  "year_sort": 1883,
+  "background": [
+    "成书（B573）：\"Notable among his critical works are Det moderne gjennembruds mænd (1883; “Men of the Modern Breakthrough”; i.e., his own followers) and Danske digtere (1877; “Danish Poets”).\""
+  ],
+  "outline": [
+    "1883 年出版，是布兰兑斯重要的批评著作之一（B573）。",
+    "书名所指的是“现代突破”中的人们——也就是他自己的追随者（B573）。",
+    "各篇内容 B573 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "格奥尔格·勃兰兑斯",
+      "identity": "作者",
+      "note": "斯堪的纳维亚文学自然主义运动的主要领袖（B573）。"
+    }
+  ],
+  "themes": [
+    "“现代突破”的作家群（B573，据书名注）。",
+    "阐明其激进思想的批评著作（B573，据前文的总评）。"
+  ],
+  "influence": [
+    {
+      "text": "《Georg Brandes — Encyclopaedia Britannica》（B573）：\"Det moderne gjennembruds mænd (1883; “Men of the Modern Breakthrough”; i.e., his own followers)\"",
+      "source": "B573"
+    },
+    {
+      "text": "B573：他交好并支持比约恩松、雅各布森、约纳斯·李、基兰德、斯特林堡等作家。",
+      "source": "B573"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需了解斯堪的纳维亚“现代突破”的背景。"
+    ],
+    "editions": [
+      "中译名《现代突破的人们》据英译题，版本待核。",
+      "英译题 Men of the Modern Breakthrough（B573）。"
+    ],
+    "order": "批评著作之一。"
+  },
+  "pending": [
+    "译名与版本待核。",
+    "各篇内容待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B573"
+  ],
+  "year_source": "B573",
+  "author_source": "B573",
+  "related_works": [
+    "danmaishiren",
+    "guizujijinzhuyi",
+    "shijiushijiwenxuezhuiliu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "现代突破的人们",
+    "cards": [
+      {
+        "title": "1883",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "批评著作"
+      },
+      {
+        "title": "对象",
+        "text": "他自己的追随者"
+      }
+    ]
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "shijiushijiwenxuezhuiliu",
+  "title": "十九世纪文学主流",
+  "original_title": "Hoved__strøm__ninger i det 19de aarhundredes litteratur, 6 vol.（英译 Main Currents in 19th Century Literature；单词中间的 __ 为提取瑕疵）",
+  "region": "丹麦",
+  "era": "近代",
+  "era_detail": "19世纪70至90年代",
+  "genre": "文学史讲演",
+  "genre_group": "散文",
+  "language": "丹麦语",
+  "author_id": "bulanduisi",
+  "author_name": "格奥尔格·勃兰兑斯",
+  "year_display": "1872—1890年",
+  "year_sort": 1872,
+  "background": [
+    "成书（B573）：\"In 1871 he began a series of lectures at the University of Copenhagen, published as Hoved__strøm__ninger i det 19de aarhundredes litteratur, 6 vol. (1872–90; Main Currents in 19th Century Literature). In these lectures, which catalyzed the breakthrough to realism in Danish literature, Brandes called for writers to reject the fantasy and abstract idealism of late Romanticism and instead work in the service of progressive ideas and the reform of modern society.\"",
+    "布兰兑斯把使丹麦摆脱文化上的孤立与狭隘视为自己的使命，以改革者的热忱把西欧自由主义的政治与文化潮流带给同胞（B573）。"
+  ],
+  "outline": [
+    "1871 年布兰兑斯在哥本哈根大学开始一系列讲演，后结集为六卷本的本书，1872 至 1890 年间出版（B573）。",
+    "这些讲演促成了丹麦文学向现实主义的突破（B573）。",
+    "他在其中号召作家抛弃晚期浪漫主义的幻想和抽象的理想主义，转而为进步观念和现代社会的改革服务（B573）。",
+    "各卷内容 B573 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "格奥尔格·勃兰兑斯",
+      "identity": "作者",
+      "note": "1870 年至世纪之交对斯堪的纳维亚文学界影响巨大（B573）。"
+    }
+  ],
+  "themes": [
+    "为进步观念与现代社会改革服务（B573）。",
+    "反对晚期浪漫主义的幻想与抽象理想主义（B573）。"
+  ],
+  "influence": [
+    {
+      "text": "《Georg Brandes — Encyclopaedia Britannica》（B573）：\"In these lectures, which catalyzed the breakthrough to realism in Danish literature, Brandes called for writers to reject the fantasy and abstract idealism of late Romanticism and instead work in the service of progressive ideas and the reform of modern society.\"",
+      "source": "B573"
+    },
+    {
+      "text": "B573：他由此成为斯堪的纳维亚文学自然主义运动的主要领袖。",
+      "source": "B573"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "六卷本的大部头，涉及多国文学。"
+    ],
+    "editions": [
+      "通行中译《十九世纪文学主流》（版本待核）。",
+      "丹麦文原版六卷（1872—1890）；英译 Main Currents in 19th Century Literature（B573）。"
+    ],
+    "order": "布兰兑斯的代表作，可作入门。"
+  },
+  "pending": [
+    "版本待核。",
+    "各卷内容待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B573"
+  ],
+  "year_source": "B573",
+  "author_source": "B573",
+  "related_works": [
+    "danmaishiren",
+    "guizujijinzhuyi",
+    "xiandaitupoederenmen"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《十九世纪文学主流》",
+    "steps": [
+      {
+        "title": "1871",
+        "text": "开始讲课"
+      },
+      {
+        "title": "六卷",
+        "text": "1872—1890 出版"
+      },
+      {
+        "title": "号召",
+        "text": "为进步观念服务"
+      },
+      {
+        "title": "影响",
+        "text": "丹麦文学的写实突破"
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "guizujijinzhuyi",
+  "title": "贵族激进主义",
+  "original_title": "Aristokratisk radicalisne（拼写照抓取文本，待核）",
+  "region": "丹麦",
+  "era": "近代",
+  "era_detail": "19世纪80年代",
+  "genre": "评论",
+  "genre_group": "散文",
+  "language": "丹麦语",
+  "author_id": "bulanduisi",
+  "author_name": "格奥尔格·勃兰兑斯",
+  "year_display": "1889年",
+  "year_sort": 1889,
+  "background": [
+    "成书（B573）：\"In the late 1880s, influenced by Friedrich Nietzsche, Brandes developed a philosophy of aristocratic radicalism, expressed in Aristokratisk radicalisne (1889) and also in his later biographies of William Shakespeare, J.W. von Goethe, Voltaire, Julius Caesar, and Michelangelo.\""
+  ],
+  "outline": [
+    "1889 年出版（B573）。",
+    "1880 年代后期，布兰兑斯受尼采影响，形成了贵族激进主义的哲学，此书是它的表达之一（B573）。",
+    "这一哲学也表达于他后来关于莎士比亚、歌德、伏尔泰、凯撒、米开朗琪罗的传记中（B573）。",
+    "内容细节 B573 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "格奥尔格·勃兰兑斯",
+      "identity": "作者",
+      "note": "1880 年代后期受尼采影响（B573）。"
+    },
+    {
+      "name": "弗里德里希·尼采",
+      "identity": "影响来源",
+      "note": "影响了布兰兑斯 1880 年代后期的思想（B573）。"
+    }
+  ],
+  "themes": [
+    "贵族激进主义（B573）。",
+    "对既定见解的挑战（B573，据“激进”之评）。"
+  ],
+  "influence": [
+    {
+      "text": "《Georg Brandes — Encyclopaedia Britannica》（B573）：\"Brandes developed a philosophy of aristocratic radicalism, expressed in Aristokratisk radicalisne (1889)\"",
+      "source": "B573"
+    },
+    {
+      "text": "B573：1902 年他回丹麦任哥本哈根大学教授，但始终是有争议的人物。",
+      "source": "B573"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需了解尼采思想的背景。"
+    ],
+    "editions": [
+      "通行中译名《贵族激进主义》待核，版本待核。",
+      "丹麦文原版 Aristokratisk radicalisne（1889，拼写照抓取文本，B573）。"
+    ],
+    "order": "了解布兰兑斯后期思想的入门。"
+  },
+  "pending": [
+    "译名与版本待核。",
+    "原题拼写待核。",
+    "内容细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B573"
+  ],
+  "year_source": "B573",
+  "author_source": "B573",
+  "related_works": [
+    "danmaishiren",
+    "shijiushijiwenxuezhuiliu",
+    "xiandaitupoederenmen"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "贵族激进主义",
+    "cards": [
+      {
+        "title": "1889",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "评论"
+      },
+      {
+        "title": "背景",
+        "text": "受尼采影响"
+      },
+      {
+        "title": "表达",
+        "text": "贵族激进主义的哲学"
+      }
+    ]
+  }
+}
