@@ -1,0 +1,93 @@
+{
+  "id": "huayuanjuhui",
+  "title": "花园聚会",
+  "original_title": "Zahradní slavnost（英译 The Garden Party）",
+  "region": "捷克",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "捷克语",
+  "author_id": "haweier",
+  "author_name": "瓦茨拉夫·哈维尔",
+  "year_display": "1963年",
+  "year_sort": 1963,
+  "background": [
+    "成书（B568）：\"Havel’s first solo play, Zahradní slavnost (1963; The Garden Party), typified his work in its absurdist, satirical examination of bureaucratic routines and their dehumanizing effects.\"",
+    "哈维尔 1959 年在布拉格一家剧团找到舞台工作人员的工作，不久开始与伊万·维斯科奇尔合写剧本；到 1968 年他已成为“栏杆剧院”（Theatre of the Balustrade，暂译）的驻团剧作家（B568）。"
+  ],
+  "outline": [
+    "1963 年问世，是哈维尔第一部独立完成的剧作（B568）。",
+    "它典型地体现了哈维尔作品的路数：以荒诞、讽刺的方式审视官僚机构的日常运作及其使人非人化的影响（B568）。",
+    "剧情与人物 B568 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "瓦茨拉夫·哈维尔",
+      "identity": "作者",
+      "note": "1968 年任“栏杆剧院”驻团剧作家（B568）。"
+    }
+  ],
+  "themes": [
+    "官僚运作及其非人化影响（B568）。",
+    "荒诞与讽刺（B568）。"
+  ],
+  "influence": [
+    {
+      "text": "《Václav Havel — Encyclopaedia Britannica》（B568）：\"Havel’s first solo play, Zahradní slavnost (1963; The Garden Party), typified his work in its absurdist, satirical examination of bureaucratic routines and their dehumanizing effects.\"",
+      "source": "B568"
+    },
+    {
+      "text": "B568：他最著名的剧作是《备忘录》（1965）。",
+      "source": "B568"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "荒诞派风格的讽刺剧（据 B568 所述）。"
+    ],
+    "editions": [
+      "中译名《花园聚会》待核（或译《游园会》），版本待核。",
+      "英译 The Garden Party（B568）。"
+    ],
+    "order": "哈维尔剧作的起点。"
+  },
+  "pending": [
+    "译名与版本待核。",
+    "剧情与人物待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B568"
+  ],
+  "year_source": "B568",
+  "author_source": "B568",
+  "related_works": [
+    "beiwanglu",
+    "likai"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "花园聚会",
+    "cards": [
+      {
+        "title": "1963",
+        "text": "问世"
+      },
+      {
+        "title": "体裁",
+        "text": "戏剧"
+      },
+      {
+        "title": "地位",
+        "text": "第一部独立完成的剧作"
+      },
+      {
+        "title": "路数",
+        "text": "荒诞、讽刺"
+      }
+    ]
+  }
+}

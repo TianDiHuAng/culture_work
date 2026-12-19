@@ -1,0 +1,89 @@
+{
+  "id": "beiwanglu",
+  "title": "备忘录",
+  "original_title": "Vyrozumění（英译 The Memorandum）",
+  "region": "捷克",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "捷克语",
+  "author_id": "haweier",
+  "author_name": "瓦茨拉夫·哈维尔",
+  "year_display": "1965年",
+  "year_sort": 1965,
+  "background": [
+    "成书（B568）：\"In his best-known play, Vyrozumění (1965; The Memorandum), an incomprehensible artificial language is imposed on a large bureaucratic enterprise, causing the breakdown of human relationships and their replacement by unscrupulous struggles for power.\"",
+    "在这部及其后的作品里，哈维尔探讨了极权政治制度下的生活所特有的自欺欺人的自我辩解与道德妥协（B568）。"
+  ],
+  "outline": [
+    "1965 年问世，是哈维尔最著名的剧作（B568）。",
+    "剧中一种无法理解的人工语言被强加于一个庞大的官僚机构，导致人际关系的崩溃，取而代之的是不择手段的权力斗争（B568）。",
+    "剧情细节与人物 B568 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "瓦茨拉夫·哈维尔",
+      "identity": "作者",
+      "note": "1968 年参加“布拉格之春”的自由化改革（B568）。"
+    }
+  ],
+  "themes": [
+    "人工语言与沟通的失败（B568，据剧情概述）。",
+    "极权制度下的自我辩解与道德妥协（B568）。"
+  ],
+  "influence": [
+    {
+      "text": "《Václav Havel — Encyclopaedia Britannica》（B568）：\"In his best-known play, Vyrozumění (1965; The Memorandum), an incomprehensible artificial language is imposed on a large bureaucratic enterprise, causing the breakdown of human relationships and their replacement by unscrupulous struggles for power.\"",
+      "source": "B568"
+    },
+    {
+      "text": "B568：此后哈维尔持续写剧，直到 1980 年代末。",
+      "source": "B568"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "荒诞派风格的讽刺剧（据 B568 所述）。"
+    ],
+    "editions": [
+      "通行中译《备忘录》（版本待核）。",
+      "英译 The Memorandum（B568）。"
+    ],
+    "order": "哈维尔的代表作，可作入门。"
+  },
+  "pending": [
+    "版本待核。",
+    "剧情细节与人物待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B568"
+  ],
+  "year_source": "B568",
+  "author_source": "B568",
+  "related_works": [
+    "huayuanjuhui",
+    "likai"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《备忘录》",
+    "steps": [
+      {
+        "title": "人工语言",
+        "text": "强加于官僚机构"
+      },
+      {
+        "title": "人际关系",
+        "text": "崩溃"
+      },
+      {
+        "title": "取而代之",
+        "text": "不择手段的权力斗争"
+      }
+    ]
+  }
+}

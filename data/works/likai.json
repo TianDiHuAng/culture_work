@@ -1,0 +1,98 @@
+{
+  "id": "likai",
+  "title": "离开",
+  "original_title": "Odcházení（英译 Leaving）",
+  "region": "捷克",
+  "era": "现当代",
+  "era_detail": "21世纪头十年",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "捷克语",
+  "author_id": "haweier",
+  "author_name": "瓦茨拉夫·哈维尔",
+  "year_display": "2008年（首演）",
+  "year_sort": 2008,
+  "background": [
+    "成书（B568）：\"Havel’s first new play in more than 20 years—Odchážení (Leaving), a tragicomedy that draws on his experiences as president and presents a chancellor leaving his post while grappling with a political enemy—premiered in 2008. Havel subsequently directed its film adaptation (2011).\""
+  ],
+  "outline": [
+    "2008 年首演，是哈维尔二十多年来的第一部新剧（B568）。",
+    "这部悲喜剧取材于他当总统的经历，写一位总理在与政敌角力之际离任（B568）。",
+    "哈维尔随后执导了它的电影改编版（2011，B568）。",
+    "剧情细节与人物姓名 B568 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "总理",
+      "identity": "主人公",
+      "note": "离任之际与政敌角力（B568；姓名 B568 未载）。"
+    },
+    {
+      "name": "瓦茨拉夫·哈维尔",
+      "identity": "作者",
+      "note": "曾任捷克斯洛伐克总统（1989—1992）与捷克共和国总统（1993—2003）（B568）。"
+    }
+  ],
+  "themes": [
+    "离任（B568，据情节概述）。",
+    "与政敌的角力（B568）。"
+  ],
+  "influence": [
+    {
+      "text": "《Václav Havel — Encyclopaedia Britannica》（B568）：\"a tragicomedy that draws on his experiences as president and presents a chancellor leaving his post while grappling with a political enemy\"",
+      "source": "B568"
+    },
+    {
+      "text": "B568：哈维尔随后执导了该剧的电影改编版（2011）。",
+      "source": "B568"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需了解哈维尔的政治经历。"
+    ],
+    "editions": [
+      "中译名《离开》待核（或译《离去》《告别》），版本待核。",
+      "英译 Leaving（B568）。"
+    ],
+    "order": "晚期剧作。"
+  },
+  "pending": [
+    "译名与版本待核。",
+    "剧情细节与人物待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B568"
+  ],
+  "year_source": "B568",
+  "author_source": "B568",
+  "related_works": [
+    "beiwanglu",
+    "huayuanjuhui"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "离开",
+    "cards": [
+      {
+        "title": "2008",
+        "text": "首演"
+      },
+      {
+        "title": "体裁",
+        "text": "悲喜剧"
+      },
+      {
+        "title": "意义",
+        "text": "二十多年来第一部新剧"
+      },
+      {
+        "title": "题材",
+        "text": "取材于总统经历"
+      }
+    ]
+  }
+}
