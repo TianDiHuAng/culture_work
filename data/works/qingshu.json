@@ -1,0 +1,104 @@
+{
+  "id": "qingshu",
+  "title": "情书",
+  "original_title": "Minnebrieven",
+  "region": "荷兰",
+  "era": "近代",
+  "era_detail": "19世纪60年代",
+  "genre": "书信体小说",
+  "genre_group": "小说",
+  "language": "荷兰语",
+  "author_id": "multatuli",
+  "author_name": "穆尔塔图里",
+  "year_display": "1861年",
+  "year_sort": 1861,
+  "background": [
+    "成书（B530）：\"Apart from Minnebrieven (1861; “Love Letters”), a fictitious romantic correspondence between Multatuli, his wife, and Fancy, his ideal soul mate\""
+  ],
+  "outline": [
+    "1861 年出版；英译题为 Love Letters（B530）。",
+    "一部虚构的浪漫通信，往来于穆尔塔图里、他的妻子与他理想的灵魂伴侣“幻想”（Fancy）之间（B530）。",
+    "情节与内容 B530 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "穆尔塔图里",
+      "identity": "通信者",
+      "note": "作者以本人身份出现在虚构的通信中（B530）"
+    },
+    {
+      "name": "他的妻子",
+      "identity": "通信者",
+      "note": "B530 未载姓名"
+    },
+    {
+      "name": "“幻想”（Fancy）",
+      "identity": "通信者",
+      "note": "穆尔塔图里理想的灵魂伴侣（B530）"
+    }
+  ],
+  "themes": [
+    "爱与理想：作者与理想灵魂伴侣的通信（B530）。",
+    "虚构的通信：作者本人与妻子都是通信者（B530）。"
+  ],
+  "influence": [
+    {
+      "text": "《Multatuli — Encyclopaedia Britannica》（B530）：\"Minnebrieven (1861; “Love Letters”), a fictitious romantic correspondence between Multatuli, his wife, and Fancy, his ideal soul mate\"",
+      "source": "B530"
+    },
+    {
+      "text": "B530：词条以“除《情书》之外”一语将其与主要作品《思想集》并举。",
+      "source": "B530"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "虚构通信中真实与幻想的交错。",
+      "B530 未载更多内容信息，其他难点待核。"
+    ],
+    "editions": [
+      "暂译《情书》（通行中译名与版本待核）。",
+      "荷兰文原版 Minnebrieven（1861）（B530 未载英译出版信息）。"
+    ],
+    "order": "可在《马格斯·哈弗拉尔》之后读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节与内容待核（B530 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B530"
+  ],
+  "year_source": "B530",
+  "author_source": "B530",
+  "related_works": [
+    "magesihafuleier",
+    "sixiangji",
+    "wulierteyebidejisi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "情书",
+    "cards": [
+      {
+        "title": "1861",
+        "text": "出版"
+      },
+      {
+        "title": "虚构通信",
+        "text": "三人"
+      },
+      {
+        "title": "妻子",
+        "text": "通信者"
+      },
+      {
+        "title": "幻想",
+        "text": "理想伴侣"
+      }
+    ]
+  }
+}

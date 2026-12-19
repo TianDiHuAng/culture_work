@@ -1,0 +1,116 @@
+{
+  "id": "magesihafuleier",
+  "title": "马格斯·哈弗拉尔",
+  "original_title": "Max Havelaar",
+  "region": "荷兰",
+  "era": "近代",
+  "era_detail": "19世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "荷兰语",
+  "author_id": "multatuli",
+  "author_name": "穆尔塔图里",
+  "year_display": "1860年",
+  "year_sort": 1860,
+  "background": [
+    "地位（B530）：\"Multatuli became internationally known with his most important work, the novel Max Havelaar (1860).\"",
+    "内容（B530）：\"Partly autobiographical, it concerns the vain efforts of an enlightened official in Indonesia to expose the Dutch exploitation of the natives.\"",
+    "结构与风格（B530）：\"The frame structure of the novel enabled him both to plead for justice in Java and to satirize unsparingly the Dutch middle-class mentality. The conversational style and type of humor were far in advance of Multatuli’s time, and the book long remained a solitary phenomenon in the Netherlands.\""
+  ],
+  "outline": [
+    "1860 年出版（B530）。",
+    "穆尔塔图里最重要的作品，使他闻名国际（B530）。",
+    "部分取材于自传：写一位开明的官员在印尼揭露荷兰人对当地人的剥削的徒劳努力（B530）。",
+    "小说的框架结构使他既能替爪哇伸张正义，又能毫不留情地讽刺荷兰中产阶级的心态（B530）。",
+    "谈话式的风格与幽默类型远远超前于时代，该书在荷兰长期是一个孤立的现象（B530）。",
+    "人物姓名与情节细节 B530 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "开明的官员",
+      "identity": "主人公",
+      "note": "试图揭露荷兰人对当地人的剥削而徒劳；B530 未载姓名"
+    }
+  ],
+  "themes": [
+    "殖民剥削与正义：揭露荷兰人对当地人的剥削（B530）。",
+    "讽刺荷兰中产阶级的心态（B530）。",
+    "自传性：与作者在荷属东印度的经历相关（B530）。"
+  ],
+  "influence": [
+    {
+      "text": "《Multatuli — Encyclopaedia Britannica》（B530）：\"Multatuli became internationally known with his most important work, the novel Max Havelaar (1860).\"",
+      "source": "B530"
+    },
+    {
+      "text": "B530：\"The frame structure of the novel enabled him both to plead for justice in Java and to satirize unsparingly the Dutch middle-class mentality.\"",
+      "source": "B530"
+    },
+    {
+      "text": "B530：\"The conversational style and type of humor were far in advance of Multatuli’s time, and the book long remained a solitary phenomenon in the Netherlands.\"",
+      "source": "B530"
+    },
+    {
+      "text": "B530：\"Partly autobiographical, it concerns the vain efforts of an enlightened official in Indonesia to expose the Dutch exploitation of the natives.\"",
+      "source": "B530"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "框架结构：多重叙述层次。",
+      "19 世纪荷属东印度的殖民制度背景。",
+      "谈话式的风格与幽默所依赖的语境（B530 未详述）。"
+    ],
+    "editions": [
+      "通行中译《马格斯·哈弗拉尔》（译名与版本待核）。",
+      "荷兰文原版 Max Havelaar（1860）（B530 未载英译出版信息）。"
+    ],
+    "order": "穆尔塔图里的首选。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "人物姓名与情节细节待核（B530 仅载概述）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B530"
+  ],
+  "year_source": "B530",
+  "author_source": "B530",
+  "related_works": [
+    "qingshu",
+    "sixiangji",
+    "wulierteyebidejisi"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "马格斯·哈弗拉尔",
+    "root": {
+      "label": "最重要的作品"
+    },
+    "children": [
+      {
+        "label": "1860",
+        "sub": "出版"
+      },
+      {
+        "label": "半自传",
+        "sub": "开明官员"
+      },
+      {
+        "label": "主题",
+        "sub": "殖民剥削"
+      },
+      {
+        "label": "框架结构",
+        "sub": "伸张正义"
+      },
+      {
+        "label": "讽刺",
+        "sub": "中产心态"
+      }
+    ]
+  }
+}

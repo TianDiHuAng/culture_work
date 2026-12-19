@@ -1,0 +1,101 @@
+{
+  "id": "sixiangji",
+  "title": "思想集",
+  "original_title": "Ideën",
+  "region": "荷兰",
+  "era": "近代",
+  "era_detail": "19世纪60—70年代",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "荷兰语",
+  "author_id": "multatuli",
+  "author_name": "穆尔塔图里",
+  "year_display": "1862—1877年（7卷）",
+  "year_sort": 1862,
+  "background": [
+    "成书（B530）：\"his main work was Ideën, 7 vol. (1862–77; “Ideas”), in which he gives his anachronistically radical views on woman’s position in society and on education, national politics, and other topics.\""
+  ],
+  "outline": [
+    "七卷本，1862 至 1877 年陆续出版；英译题为 Ideas（B530）。",
+    "除《情书》之外穆尔塔图里的主要作品（B530）。",
+    "其中提出他对妇女的社会地位、教育、国家政治等问题的激进观点——B530 称之为不合时宜地激进（B530）。",
+    "自传体小说《武尔特耶·彼得斯》即收录在其中（B530）。",
+    "各卷内容 B530 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "穆尔塔图里",
+      "identity": "作者",
+      "note": "就妇女地位、教育与政治等问题发表激进观点；B530 未载具体内容"
+    }
+  ],
+  "themes": [
+    "妇女在社会中的地位（B530）。",
+    "教育与国家政治（B530）。",
+    "激进思想的表达（B530）。"
+  ],
+  "influence": [
+    {
+      "text": "《Multatuli — Encyclopaedia Britannica》（B530）：\"his main work was Ideën, 7 vol. (1862–77; “Ideas”), in which he gives his anachronistically radical views on woman’s position in society and on education, national politics, and other topics.\"",
+      "source": "B530"
+    },
+    {
+      "text": "B530：\"Included in the Ideën is his autobiographical novel Woutertje Pieterse, an early work of realism.\"",
+      "source": "B530"
+    },
+    {
+      "text": "B530：\"one of the Netherlands’ greatest writers, whose radical ideas and freshness of style eclipsed the mediocre, self-satisfied Dutch literature of the mid-19th century\"（就作者整体而言）",
+      "source": "B530"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "七卷本的篇幅与庞杂的论题。",
+      "19 世纪荷兰社会与政治的背景。"
+    ],
+    "editions": [
+      "暂译《思想集》（通行中译名与版本待核）。",
+      "荷兰文原版 Ideën（7 卷，1862—1877）（B530 未载英译出版信息）。"
+    ],
+    "order": "了解穆尔塔图里思想的主要材料，可在《马格斯·哈弗拉尔》之后读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "各卷内容待核（B530 仅载概述）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B530"
+  ],
+  "year_source": "B530",
+  "author_source": "B530",
+  "related_works": [
+    "magesihafuleier",
+    "qingshu",
+    "wulierteyebidejisi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "思想集",
+    "cards": [
+      {
+        "title": "1862—1877",
+        "text": "七卷"
+      },
+      {
+        "title": "主要作品",
+        "text": "B530"
+      },
+      {
+        "title": "妇女地位",
+        "text": "教育政治"
+      },
+      {
+        "title": "内含",
+        "text": "自传体小说"
+      }
+    ]
+  }
+}

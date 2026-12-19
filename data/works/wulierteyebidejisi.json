@@ -1,0 +1,93 @@
+{
+  "id": "wulierteyebidejisi",
+  "title": "武尔特耶·彼得斯",
+  "original_title": "Woutertje Pieterse",
+  "region": "荷兰",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "自传体小说",
+  "genre_group": "小说",
+  "language": "荷兰语",
+  "author_id": "multatuli",
+  "author_name": "穆尔塔图里",
+  "year_display": "1896年前后（据通说，待核）",
+  "year_sort": 1896,
+  "background": [
+    "成书（B530）：\"Included in the Ideën is his autobiographical novel Woutertje Pieterse, an early work of realism.\""
+  ],
+  "outline": [
+    "收录在《思想集》中的自传体小说；出版年份 B530 未载，据通说约 1896 年，待核。",
+    "一部早期的现实主义作品（B530）。",
+    "情节与人物 B530 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "武尔特耶·彼得斯",
+      "identity": "主人公",
+      "note": "自传性人物；B530 未载经历"
+    }
+  ],
+  "themes": [
+    "自传性（B530）。",
+    "早期现实主义（B530）。"
+  ],
+  "influence": [
+    {
+      "text": "《Multatuli — Encyclopaedia Britannica》（B530）：\"Included in the Ideën is his autobiographical novel Woutertje Pieterse, an early work of realism.\"",
+      "source": "B530"
+    },
+    {
+      "text": "B530：该书写在《思想集》（1862—1877）之中，属穆尔塔图里的主要作品之列。",
+      "source": "B530"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B530 未载内容信息，阅读难点待核。"
+    ],
+    "editions": [
+      "暂译《武尔特耶·彼得斯》（通行中译名与版本待核）。",
+      "荷兰文原版 Woutertje Pieterse（B530 未载出版信息）。"
+    ],
+    "order": "可与《思想集》一起读。"
+  },
+  "pending": [
+    "出版年份 B530 未载，此处取通说约 1896 年，待核。",
+    "通行中译名与版本待核；情节与人物待核（B530 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B530"
+  ],
+  "year_source": "B530",
+  "author_source": "B530",
+  "related_works": [
+    "magesihafuleier",
+    "qingshu",
+    "sixiangji"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "武尔特耶·彼得斯",
+    "cards": [
+      {
+        "title": "收录",
+        "text": "《思想集》"
+      },
+      {
+        "title": "自传体",
+        "text": "小说"
+      },
+      {
+        "title": "早期现实主义",
+        "text": "B530"
+      },
+      {
+        "title": "年份",
+        "text": "B530 未载，待核"
+      }
+    ]
+  }
+}
