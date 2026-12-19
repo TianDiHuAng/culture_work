@@ -1,0 +1,96 @@
+{
+  "id": "sitile",
+  "title": "斯蒂勒",
+  "original_title": "Stiller",
+  "region": "瑞士",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "max_frisch",
+  "author_name": "马克斯·弗里施",
+  "year_display": "1954年",
+  "year_sort": 1954,
+  "background": [
+    "成书（B541）：\"Frisch’s early novels Stiller (1954; I’m Not Stiller), Homo Faber (1957), and Mein Name sei Gantenbein (1964; A Wilderness of Mirrors) portray aspects of modern intellectual life and examine the theme of identity.\"",
+    "时期（B541）：\"He abandoned architecture in 1955 to devote himself full-time to writing.\""
+  ],
+  "outline": [
+    "1954 年出版；英译题 I’m Not Stiller（B541）。",
+    "弗里施的早期小说之一（B541）。",
+    "它描写现代知识分子生活的若干方面，并考察认同这一主题（B541）。",
+    "出版次年（1955 年）弗里施放弃建筑、专事写作（B541）。",
+    "情节与人物细节 B541 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "斯蒂勒",
+      "identity": "主人公（据书名，待核）",
+      "note": "B541 未载经历"
+    }
+  ],
+  "themes": [
+    "认同：我是谁（B541）。",
+    "现代知识分子生活（B541）。"
+  ],
+  "influence": [
+    {
+      "text": "《Max Frisch — Encyclopaedia Britannica》（B541）：\"portray aspects of modern intellectual life and examine the theme of identity.\"",
+      "source": "B541"
+    },
+    {
+      "text": "B541：与《能干的法贝尔》（1957）、《我叫甘滕拜因》（1964）同为弗里施的早期小说。",
+      "source": "B541"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B541 未载情节，阅读难点待核。"
+    ],
+    "editions": [
+      "通行中译《斯蒂勒》（或译《我不是斯蒂勒》，译名与版本待核）。",
+      "德文原版 Stiller（1954）；英译题 I’m Not Stiller（B541）。"
+    ],
+    "order": "弗里施小说的入口，可与《能干的法贝尔》对读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节与人物待核（B541 仅载总体评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B541"
+  ],
+  "year_source": "B541",
+  "author_source": "B541",
+  "related_works": [
+    "nenggandefabeier",
+    "riji_1946_1949",
+    "riji_1966_1971"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "斯蒂勒",
+    "cards": [
+      {
+        "title": "1954",
+        "text": "出版"
+      },
+      {
+        "title": "地位",
+        "text": "早期小说"
+      },
+      {
+        "title": "题材",
+        "text": "现代知识分子生活"
+      },
+      {
+        "title": "主题",
+        "text": "认同"
+      }
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "riji_1966_1971",
+  "title": "日记（1966—1971）",
+  "original_title": "Tagebuch 1966–1971",
+  "region": "瑞士",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "日记",
+  "genre_group": "散文",
+  "language": "德语",
+  "author_id": "max_frisch",
+  "author_name": "马克斯·弗里施",
+  "year_display": "1972年（所记为 1966—1971 年）",
+  "year_sort": 1972,
+  "background": [
+    "成书（B541）：\"His autobiographical works included two noteworthy diaries, Tagebuch 1946–1949 (1950; Sketchbook 1946–1949) and Tagebuch 1966–1971 (1972; Sketchbook 1966–1971).\""
+  ],
+  "outline": [
+    "1972 年出版；英译题 Sketchbook 1966–1971（B541）。",
+    "弗里施两部值得注意的日记之一，属于他的自传性作品（B541）。",
+    "所记为 1966 至 1971 年，在《传记》（1967 年出版）前后（B541）。",
+    "内容细节 B541 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "弗里施",
+      "identity": "作者、记录者",
+      "note": "瑞士剧作家和小说家（B541）"
+    }
+  ],
+  "themes": [
+    "自传性记录（B541）。",
+    "后期创作阶段的自我观察（B541，就时期而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Max Frisch — Encyclopaedia Britannica》（B541）：\"two noteworthy diaries, Tagebuch 1946–1949 (1950; Sketchbook 1946–1949) and Tagebuch 1966–1971 (1972; Sketchbook 1966–1971)\"",
+      "source": "B541"
+    },
+    {
+      "text": "B541：另一部日记为 Tagebuch 1946–1949（1950 年出版）。",
+      "source": "B541"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "日记体随想式的写法；B541 未载内容。"
+    ],
+    "editions": [
+      "通行中译《日记（1966—1971）》（译名与版本待核，或收入日记合集）。",
+      "德文原版 Tagebuch 1966–1971（1972）；英译题 Sketchbook 1966–1971（B541）。"
+    ],
+    "order": "可与另一部日记《日记（1946—1949）》对读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "内容待核（B541 仅称其为值得注意的日记之一）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B541"
+  ],
+  "year_source": "B541",
+  "author_source": "B541",
+  "related_works": [
+    "nenggandefabeier",
+    "riji_1946_1949",
+    "sitile"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "日记 1966—1971",
+    "cards": [
+      {
+        "title": "1972",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "日记"
+      },
+      {
+        "title": "性质",
+        "text": "自传性作品"
+      },
+      {
+        "title": "英译题",
+        "text": "Sketchbook 1966–1971"
+      }
+    ]
+  }
+}
