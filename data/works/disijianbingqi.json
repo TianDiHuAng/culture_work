@@ -1,0 +1,89 @@
+{
+  "id": "disijianbingqi",
+  "title": "第四间冰期",
+  "original_title": "Daiyon kampyōki（英译 Inter Ice Age 4）",
+  "region": "日本",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "日语",
+  "author_id": "anbufang",
+  "author_name": "安部公房",
+  "year_display": "1959年",
+  "year_sort": 1959,
+  "background": [
+    "成书（B575）：\"From the mid-1960s his works were regularly translated on both sides of the Iron Curtain. They include Daiyon kampyōki (1959; Inter Ice Age 4), Tanin no kao (1964; The Face of Another), Moetsukita chizu (1967; The Ruined Map), Hako otoko (1973; The Box Man), Mikkai (1977; Secret Rendezvous), Hakobune Sakura-maru (1984; The Ark Sakura), and Kangarū nōto (1991; Kangaroo Notebook).\""
+  ],
+  "outline": [
+    "1959 年出版（B575）。",
+    "从 1960 年代中期起，它属于安部公房在铁幕两侧被定期翻译的作品之列（B575，合并描述）。",
+    "情节内容 B575 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "安部公房",
+      "identity": "作者",
+      "note": "1960 年代中期起作品在铁幕两侧被定期翻译（B575）。"
+    }
+  ],
+  "themes": [
+    "1960 年代中期起，安部公房的作品在铁幕两侧被定期翻译（B575，七部作品的合并描述）。",
+    "情节内容待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Abe Kōbō — Encyclopaedia Britannica》（B575）：\"Daiyon kampyōki (1959; Inter Ice Age 4)\"",
+      "source": "B575"
+    },
+    {
+      "text": "B575：安部公房以离奇而带寓言性的情境突出个人的孤立。",
+      "source": "B575"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B575 仅列书名）。"
+    ],
+    "editions": [
+      "通行中译《第四间冰期》（版本待核）。",
+      "英译 Inter Ice Age 4（B575）。"
+    ],
+    "order": "《砂女》之前的长篇。"
+  },
+  "pending": [
+    "版本待核。",
+    "情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B575"
+  ],
+  "year_source": "B575",
+  "author_source": "B575",
+  "related_works": [
+    "daishubiji",
+    "daolujintoudelubiao",
+    "mihui_anbufang"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "第四间冰期",
+    "cards": [
+      {
+        "title": "1959",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "背景",
+        "text": "1960 年代中期起被译"
+      }
+    ]
+  }
+}

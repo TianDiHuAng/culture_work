@@ -1,0 +1,94 @@
+{
+  "id": "daolujintoudelubiao",
+  "title": "道路尽头的路标",
+  "original_title": "Owarishi michi no shirube ni（英译题 “The Road Sign at the End of the Street”）",
+  "region": "日本",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "日语",
+  "author_id": "anbufang",
+  "author_name": "安部公房",
+  "year_display": "1948年（据“翌年”）",
+  "year_sort": 1948,
+  "background": [
+    "成书（B575）：\"in the following year his novel Owarishi michi no shirube ni (“The Road Sign at the End of the Street”), published commercially, was well received.\"",
+    "安部公房 1948 年以永不行医为条件获医学毕业，此时已深深投入文学活动（B575）。"
+  ],
+  "outline": [
+    "据“翌年”，1948 年商业出版，是安部公房最早的长篇小说之一（B575）。",
+    "出版后颇受好评（B575）。",
+    "情节内容 B575 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "安部公房",
+      "identity": "作者",
+      "note": "同年获医学毕业（B575）。"
+    }
+  ],
+  "themes": [
+    "B575 未载主题，待核。",
+    "情节内容待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Abe Kōbō — Encyclopaedia Britannica》（B575）：\"his novel Owarishi michi no shirube ni (“The Road Sign at the End of the Street”), published commercially, was well received.\"",
+      "source": "B575"
+    },
+    {
+      "text": "B575：1951 年他的中篇《墙》获芥川奖。",
+      "source": "B575"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "情节待核（B575 仅一句）。"
+    ],
+    "editions": [
+      "中译名《道路尽头的路标》为暂定（据英译题），版本待核。",
+      "日文原版 1948 年（B575）。"
+    ],
+    "order": "安部公房的起步之作。"
+  },
+  "pending": [
+    "暂定译名，版本待核。",
+    "情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B575"
+  ],
+  "year_source": "B575",
+  "author_source": "B575",
+  "related_works": [
+    "daishubiji",
+    "disijianbingqi",
+    "mihui_anbufang"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "道路尽头的路标",
+    "cards": [
+      {
+        "title": "1948",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "出版",
+        "text": "商业出版"
+      },
+      {
+        "title": "反响",
+        "text": "颇受好评"
+      }
+    ]
+  }
+}

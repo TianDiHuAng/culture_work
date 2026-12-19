@@ -1,0 +1,90 @@
+{
+  "id": "qiang_anbufang",
+  "title": "墙",
+  "original_title": "Kabe（英译题 “The Wall”）",
+  "region": "日本",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "日语",
+  "author_id": "anbufang",
+  "author_name": "安部公房",
+  "year_display": "1951年",
+  "year_sort": 1951,
+  "background": [
+    "成书（B575）：\"In 1951 his short novel Kabe (“The Wall”) was awarded the Akutagawa Prize, establishing his reputation.\""
+  ],
+  "outline": [
+    "1951 年问世，是一部中篇小说（B575）。",
+    "它当年获芥川奖，确立了安部公房的声誉（B575）。",
+    "情节内容 B575 未载，待核。",
+    "安部公房 1955 年写出最初的剧本，开始与戏剧的长期结缘（B575）。"
+  ],
+  "characters": [
+    {
+      "name": "安部公房",
+      "identity": "作者",
+      "note": "以《墙》确立声誉（B575）。"
+    }
+  ],
+  "themes": [
+    "B575 未载主题，待核。",
+    "情节内容待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Abe Kōbō — Encyclopaedia Britannica》（B575）：\"In 1951 his short novel Kabe (“The Wall”) was awarded the Akutagawa Prize, establishing his reputation.\"",
+      "source": "B575"
+    },
+    {
+      "text": "B575：1955 年安部公房写出最初的剧本。",
+      "source": "B575"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "情节待核（B575 仅一句）。"
+    ],
+    "editions": [
+      "通行中译《墙》（或译《墙——S·卡尔马氏的犯罪》，版本待核）。",
+      "英译题 The Wall（B575）。"
+    ],
+    "order": "安部公房的成名作。"
+  },
+  "pending": [
+    "译名与版本待核。",
+    "情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B575"
+  ],
+  "year_source": "B575",
+  "author_source": "B575",
+  "related_works": [
+    "daishubiji",
+    "daolujintoudelubiao",
+    "disijianbingqi"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《墙》",
+    "steps": [
+      {
+        "title": "1951",
+        "text": "获芥川奖"
+      },
+      {
+        "title": "体裁",
+        "text": "中篇小说"
+      },
+      {
+        "title": "效果",
+        "text": "确立声誉"
+      }
+    ]
+  }
+}
