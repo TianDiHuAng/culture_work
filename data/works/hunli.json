@@ -1,0 +1,93 @@
+{
+  "id": "hunli",
+  "title": "婚礼",
+  "original_title": "Ślub（英译 The Marriage）",
+  "region": "波兰",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "波兰语",
+  "author_id": "gongbuoluoweiqi",
+  "author_name": "维托尔德·贡布罗维奇",
+  "year_display": "1953年",
+  "year_sort": 1953,
+  "background": [
+    "成书（B570）：\"The style and language of his plays are unique and highly idiosyncratic, as can be seen in Iwona, księżniczka Burgunda (1938; Ivona, Princess of Burgundia) and Ślub (1953; The Marriage), and his diaries, Dziennik, 3 vol. (1953–66; Diaries), reflect similar peculiarities.\""
+  ],
+  "outline": [
+    "1953 年问世，是贡布罗维奇的剧作之一（B570）。",
+    "他的剧作风格与语言独特而极具个人色彩，此剧即是例证（B570）。",
+    "剧情 B570 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "维托尔德·贡布罗维奇",
+      "identity": "作者",
+      "note": "剧作风格与语言独特（B570）。"
+    }
+  ],
+  "themes": [
+    "剧作风格与语言的独特性（B570）。",
+    "剧情 B570 未载，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Witold Gombrowicz — Encyclopaedia Britannica》（B570）：\"The style and language of his plays are unique and highly idiosyncratic, as can be seen in Iwona, księżniczka Burgunda (1938; Ivona, Princess of Burgundia) and Ślub (1953; The Marriage)\"",
+      "source": "B570"
+    },
+    {
+      "text": "B570：1960 年代起，对他的作品尤其是剧作的兴趣开始复兴。",
+      "source": "B570"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "独特而极具个人色彩的语言（据 B570）。"
+    ],
+    "editions": [
+      "通行中译《婚礼》（版本待核）。",
+      "英译 The Marriage（B570）。"
+    ],
+    "order": "剧作入门之选。"
+  },
+  "pending": [
+    "版本待核。",
+    "剧情待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B570"
+  ],
+  "year_source": "B570",
+  "author_source": "B570",
+  "related_works": [
+    "feierdidukai",
+    "hengyudaxiyang",
+    "riji_gongbuoluoweiqi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "婚礼",
+    "cards": [
+      {
+        "title": "1953",
+        "text": "问世"
+      },
+      {
+        "title": "体裁",
+        "text": "戏剧"
+      },
+      {
+        "title": "风格",
+        "text": "独特而极具个人色彩"
+      },
+      {
+        "title": "地位",
+        "text": "荒诞派戏剧的先声"
+      }
+    ]
+  }
+}

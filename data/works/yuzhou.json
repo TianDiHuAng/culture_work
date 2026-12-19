@@ -1,0 +1,94 @@
+{
+  "id": "yuzhou",
+  "title": "宇宙",
+  "original_title": "Kosmos（英译 Cosmos）",
+  "region": "波兰",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "波兰语",
+  "author_id": "gongbuoluoweiqi",
+  "author_name": "维托尔德·贡布罗维奇",
+  "year_display": "1965年",
+  "year_sort": 1965,
+  "background": [
+    "成书（B570）：\"Because he was considered an émigré writer, the publication of his works was banned in Poland; Institut Littéraire, a Polish publisher in Paris, introduced his postwar novels: Trans-Atlantyk (1953; Eng. trans. Trans-Atlantyk), Pornografia (1960; Eng. trans. Pornografia), and Kosmos (1965; Cosmos).\"",
+    "1963 年贡布罗维奇回到西欧，定居法国（B570）。"
+  ],
+  "outline": [
+    "1965 年由巴黎的波兰出版机构 Institut Littéraire 推出，属于他的战后小说之一（B570）。",
+    "因被视为流亡作家，他的作品在波兰被禁止出版（B570）。",
+    "情节内容 B570 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "维托尔德·贡布罗维奇",
+      "identity": "作者",
+      "note": "1963 年定居法国，并在那里去世（B570）。"
+    }
+  ],
+  "themes": [
+    "B570 未载本书主题，待核。",
+    "其作品的主导主题是人类天生的不成熟（B570）。"
+  ],
+  "influence": [
+    {
+      "text": "《Witold Gombrowicz — Encyclopaedia Britannica》（B570）：\"Kosmos (1965; Cosmos)\"",
+      "source": "B570"
+    },
+    {
+      "text": "B570：他的小说与日记对现代人的处境提出了批评。",
+      "source": "B570"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B570 仅列书名）。"
+    ],
+    "editions": [
+      "通行中译《宇宙》（版本待核）。",
+      "英译 Cosmos（B570）。"
+    ],
+    "order": "可在《费尔迪杜凯》之后阅读。"
+  },
+  "pending": [
+    "版本待核。",
+    "情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B570"
+  ],
+  "year_source": "B570",
+  "author_source": "B570",
+  "related_works": [
+    "feierdidukai",
+    "hengyudaxiyang",
+    "hunli"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "宇宙",
+    "cards": [
+      {
+        "title": "1965",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "出版",
+        "text": "巴黎的波兰出版机构"
+      },
+      {
+        "title": "背景",
+        "text": "定居法国之后"
+      }
+    ]
+  }
+}
