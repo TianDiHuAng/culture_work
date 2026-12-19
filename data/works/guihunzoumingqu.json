@@ -1,0 +1,98 @@
+{
+  "id": "guihunzoumingqu",
+  "title": "鬼魂奏鸣曲",
+  "original_title": "The Ghost Sonata",
+  "region": "瑞典",
+  "era": "现当代",
+  "era_detail": "20世纪初",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "瑞典语",
+  "author_id": "strindberg",
+  "author_name": "斯特林堡",
+  "year_display": "1907年",
+  "year_sort": 1907,
+  "background": [
+    "地位（B535）：\"His chief works include The Father (1887), Miss Julie (1888), Creditors (1888), A Dream Play (1902), and The Ghost Sonata (1907).\"",
+    "成书（B535）：\"Kammarspel (“Chamber Plays”), written for the little Intima Theatre, which Strindberg ran for a time with a young producer, August Falck, embody further developments of his dramatic technique: of these, The Ghost Sonata is the most fantastic, anticipating much in later European drama.\""
+  ],
+  "outline": [
+    "1907 年出版，被 B535 列为主要作品之一（B535）。",
+    "它属于“室内剧”（Kammarspel）系列；这些剧是为小型的亲密剧院（Intima Theatre）写的，斯特林堡曾与青年制作人奥古斯特·法尔克一同经营这家剧院（B535）。",
+    "室内剧体现了他戏剧技巧的进一步发展；其中《鬼魂奏鸣曲》最为奇幻，预示了后来欧洲戏剧中的许多东西（B535）。",
+    "剧情与人物 B535 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B535 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "戏剧技巧的进一步发展（B535）。",
+    "奇幻与实验：预示后来欧洲戏剧（B535）。"
+  ],
+  "influence": [
+    {
+      "text": "《August Strindberg — Encyclopaedia Britannica》（B535）：\"of these, The Ghost Sonata is the most fantastic, anticipating much in later European drama.\"",
+      "source": "B535"
+    },
+    {
+      "text": "B535：\"Kammarspel (“Chamber Plays”), written for the little Intima Theatre, which Strindberg ran for a time with a young producer, August Falck, embody further developments of his dramatic technique\"",
+      "source": "B535"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "打破时间与因果的奇幻结构（通说）。"
+    ],
+    "editions": [
+      "通行中译《鬼魂奏鸣曲》（译名与版本待核；或译《幽灵奏鸣曲》）。",
+      "瑞典文原版（英译题 The Ghost Sonata，1907）（B535 未载原题）。"
+    ],
+    "order": "斯特林堡后期首选，可接在《一出梦的戏剧》之后读。"
+  },
+  "pending": [
+    "通行中译名与版本待核；原题 B535 未载。",
+    "剧情与人物待核（B535 仅载总体评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B535"
+  ],
+  "year_source": "B535",
+  "author_source": "B535",
+  "related_works": [
+    "dalu",
+    "daodamashigequ",
+    "digu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "鬼魂奏鸣曲",
+    "root": {
+      "label": "室内剧之一"
+    },
+    "children": [
+      {
+        "label": "1907",
+        "sub": "出版"
+      },
+      {
+        "label": "剧院",
+        "sub": "亲密剧院"
+      },
+      {
+        "label": "技巧",
+        "sub": "进一步发展"
+      },
+      {
+        "label": "地位",
+        "sub": "最奇幻的一部"
+      }
+    ]
+  }
+}

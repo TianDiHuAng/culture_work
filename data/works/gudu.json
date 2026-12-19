@@ -1,0 +1,94 @@
+{
+  "id": "gudu",
+  "title": "孤独",
+  "original_title": "Ensam",
+  "region": "瑞典",
+  "era": "现当代",
+  "era_detail": "20世纪初",
+  "genre": "自传",
+  "genre_group": "散文",
+  "language": "瑞典语",
+  "author_id": "strindberg",
+  "author_name": "斯特林堡",
+  "year_display": "1903年（通说；B535 未载年份）",
+  "year_sort": 1903,
+  "background": [
+    "成书（B535）：\"Yet his last marriage, this “spring in winter,” as he called it, inspired, among other works, the plays The Dance of Death and A Dream Play, as well as the charming autobiography Ensam (“Alone”) and some lyrical poems.\""
+  ],
+  "outline": [
+    "出版年份 B535 未载，通说为 1903 年（待核）。",
+    "斯特林堡的一部自传，B535 称之为“迷人的”；它与《死亡之舞》《一出梦的戏剧》及一些抒情诗一样，出自他称作“冬天的春天”的最后一次婚姻的激励（B535）。",
+    "瑞典文原题 Ensam，意为“孤独”（Alone）（B535）。",
+    "内容 B535 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "斯特林堡",
+      "identity": "作者、叙述者（据体裁推断）",
+      "note": "B535 未载内容"
+    }
+  ],
+  "themes": [
+    "最后一次婚姻的经验（B535，就创作缘起而言）。",
+    "孤独（据书名，待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《August Strindberg — Encyclopaedia Britannica》（B535）：\"the charming autobiography Ensam (“Alone”) and some lyrical poems\"",
+      "source": "B535"
+    },
+    {
+      "text": "B535：\"Yet his last marriage, this “spring in winter,” as he called it, inspired, among other works, the plays The Dance of Death and A Dream Play\"",
+      "source": "B535"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B535 未载内容，阅读难点待核。"
+    ],
+    "editions": [
+      "通行中译《孤独》（译名与版本待核）。",
+      "瑞典文原版 Ensam（B535 未载出版信息）。"
+    ],
+    "order": "可与《女仆的儿子》对读。"
+  },
+  "pending": [
+    "出版年份 B535 未载，通说 1903 年待核；通行中译名与版本待核。",
+    "内容待核（B535 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B535"
+  ],
+  "year_source": "B535",
+  "author_source": "B535",
+  "related_works": [
+    "dalu",
+    "daodamashigequ",
+    "digu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "孤独",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "自传"
+      },
+      {
+        "title": "评价",
+        "text": "B535称迷人"
+      },
+      {
+        "title": "灵感",
+        "text": "最后一次婚姻"
+      },
+      {
+        "title": "同期",
+        "text": "抒情诗"
+      }
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "dalu",
+  "title": "大路",
+  "original_title": "The Great Highway",
+  "region": "瑞典",
+  "era": "现当代",
+  "era_detail": "20世纪初",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "瑞典语",
+  "author_id": "strindberg",
+  "author_name": "斯特林堡",
+  "year_display": "1909年",
+  "year_sort": 1909,
+  "background": [
+    "成书（B535）：\"His last play, The Great Highway, a symbolic presentation of his own life, appeared in 1909.\""
+  ],
+  "outline": [
+    "1909 年问世，是斯特林堡的最后一部剧作（B535）。",
+    "它是对他自己一生的一次象征性的呈现（B535）。",
+    "人物与剧情 B535 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "以作者本人一生为蓝本（B535），姓名待核"
+    }
+  ],
+  "themes": [
+    "作者一生的象征性呈现（B535）。",
+    "晚期剧作（B535）。"
+  ],
+  "influence": [
+    {
+      "text": "《August Strindberg — Encyclopaedia Britannica》（B535）：\"His last play, The Great Highway, a symbolic presentation of his own life, appeared in 1909.\"",
+      "source": "B535"
+    },
+    {
+      "text": "B535：斯特林堡 1909 年的最后一部剧作，三年后（1912 年）去世。",
+      "source": "B535"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "象征性结构；B535 未载剧情，具体难点待核。"
+    ],
+    "editions": [
+      "暂译《大路》（通行中译名与版本待核；或译《大道》）。",
+      "瑞典文原版（英译题 The Great Highway，1909）（B535 未载原题）。"
+    ],
+    "order": "斯特林堡剧作的终点。"
+  },
+  "pending": [
+    "暂译名《大路》待核；通行版本待核。",
+    "剧情与人物待核（B535 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B535"
+  ],
+  "year_source": "B535",
+  "author_source": "B535",
+  "related_works": [
+    "daodamashigequ",
+    "digu",
+    "gudu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "大路",
+    "cards": [
+      {
+        "title": "1909",
+        "text": "问世"
+      },
+      {
+        "title": "地位",
+        "text": "最后一部剧作"
+      },
+      {
+        "title": "性质",
+        "text": "象征性的"
+      },
+      {
+        "title": "内容",
+        "text": "作者的一生"
+      }
+    ]
+  }
+}

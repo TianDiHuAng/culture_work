@@ -1,0 +1,94 @@
+{
+  "id": "siwangzhiwu",
+  "title": "死亡之舞",
+  "original_title": "The Dance of Death",
+  "region": "瑞典",
+  "era": "现当代",
+  "era_detail": "20世纪初",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "瑞典语",
+  "author_id": "strindberg",
+  "author_name": "斯特林堡",
+  "year_display": "1900年（通说；B535 未载年份）",
+  "year_sort": 1900,
+  "background": [
+    "成书（B535）：\"Yet his last marriage, this “spring in winter,” as he called it, inspired, among other works, the plays The Dance of Death and A Dream Play, as well as the charming autobiography Ensam (“Alone”) and some lyrical poems.\""
+  ],
+  "outline": [
+    "出版年份 B535 未载，通说为 1900 年写成、1901 年出版（待核）。",
+    "斯特林堡把最后一次婚姻称作“冬天的春天”；它激励他写出了《死亡之舞》《一出梦的戏剧》等剧作，以及自传《孤独》和一些抒情诗（B535）。",
+    "他于 1901 年与挪威女演员哈丽特·博塞结婚，1904 年两人分手（B535）。",
+    "剧情 B535 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B535 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "婚姻与两性冲突（据书名及创作缘起推断，B535 未载剧情）。",
+    "最后一次婚姻的激发（B535）。"
+  ],
+  "influence": [
+    {
+      "text": "《August Strindberg — Encyclopaedia Britannica》（B535）：\"his last marriage, this “spring in winter,” as he called it, inspired, among other works, the plays The Dance of Death and A Dream Play\"",
+      "source": "B535"
+    },
+    {
+      "text": "B535：与《一出梦的戏剧》《孤独》同受最后一次婚姻激发（1901 年结婚，1904 年分手）。",
+      "source": "B535"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B535 未载剧情，阅读难点待核。"
+    ],
+    "editions": [
+      "通行中译《死亡之舞》（译名与版本待核）。",
+      "瑞典文原版（英译题 The Dance of Death；B535 未载出版信息）。"
+    ],
+    "order": "斯特林堡后期剧作，可与《父亲》《朱丽小姐》对读其婚姻主题的演变。"
+  },
+  "pending": [
+    "出版年份 B535 未载，通说待核；通行中译名与版本待核。",
+    "剧情与人物待核（B535 仅载创作缘起）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B535"
+  ],
+  "year_source": "B535",
+  "author_source": "B535",
+  "related_works": [
+    "dalu",
+    "daodamashigequ",
+    "digu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "死亡之舞",
+    "cards": [
+      {
+        "title": "灵感",
+        "text": "最后一次婚姻"
+      },
+      {
+        "title": "作者称之为",
+        "text": "冬天的春天"
+      },
+      {
+        "title": "同期",
+        "text": "一出梦的戏剧"
+      },
+      {
+        "title": "后续",
+        "text": "1904年分手"
+      }
+    ]
+  }
+}

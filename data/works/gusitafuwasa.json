@@ -1,0 +1,94 @@
+{
+  "id": "gusitafuwasa",
+  "title": "古斯塔夫·瓦萨",
+  "original_title": "Gustav Vasa",
+  "region": "瑞典",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "历史剧",
+  "genre_group": "戏剧",
+  "language": "瑞典语",
+  "author_id": "strindberg",
+  "author_name": "斯特林堡",
+  "year_display": "1899年（通说；B535 未载年份）",
+  "year_sort": 1899,
+  "background": [
+    "成书（B535）：\"His view that life is ruled by the “Powers,” punitive but righteous, was reflected in a series of historical plays that he began in 1889. Of these, Gustav Vasa is the best, masterly in its firmness of construction, characterization, and its vigorous dialogue.\""
+  ],
+  "outline": [
+    "出版年份 B535 未载，通说为 1899 年（待核）。",
+    "斯特林堡认为生活受“权力”主宰——它们施行惩罚但正义；这一观点反映在他从 1889 年开始写的一系列历史剧中（B535）。",
+    "《古斯塔夫·瓦萨》是这些历史剧中最好的一部，结构坚实、人物刻画出色、对话有力，堪称高手之作（B535）。",
+    "剧情 B535 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "古斯塔夫·瓦萨",
+      "identity": "主人公（据书名）",
+      "note": "B535 未载经历，待核"
+    }
+  ],
+  "themes": [
+    "“权力”主宰生活（B535）。",
+    "历史题材（B535，就历史剧系列而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《August Strindberg — Encyclopaedia Britannica》（B535）：\"Of these, Gustav Vasa is the best, masterly in its firmness of construction, characterization, and its vigorous dialogue.\"",
+      "source": "B535"
+    },
+    {
+      "text": "B535：\"a series of historical plays that he began in 1889\"",
+      "source": "B535"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "16 世纪瑞典历史背景；B535 未载剧情，具体难点待核。"
+    ],
+    "editions": [
+      "暂译《古斯塔夫·瓦萨》（通行中译名与版本待核）。",
+      "瑞典文原版（B535 未载原题与出版信息）。"
+    ],
+    "order": "可与《奥洛夫老师》对读，看斯特林堡前后两期历史剧的差别。"
+  },
+  "pending": [
+    "出版年份 B535 未载，通说 1899 年待核；暂译名待核。",
+    "剧情与人物待核（B535 仅载评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B535"
+  ],
+  "year_source": "B535",
+  "author_source": "B535",
+  "related_works": [
+    "dalu",
+    "daodamashigequ",
+    "digu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "古斯塔夫·瓦萨",
+    "cards": [
+      {
+        "title": "系列",
+        "text": "1889年起"
+      },
+      {
+        "title": "评价",
+        "text": "系列中最佳"
+      },
+      {
+        "title": "长处",
+        "text": "结构坚实"
+      },
+      {
+        "title": "长处",
+        "text": "人物与对话"
+      }
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "haimusuodaomin",
+  "title": "海姆索岛居民",
+  "original_title": "The People of Hemsö",
+  "region": "瑞典",
+  "era": "近代",
+  "era_detail": "19世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "瑞典语",
+  "author_id": "strindberg",
+  "author_name": "斯特林堡",
+  "year_display": "1887年（通说；B535 未载年份）",
+  "year_sort": 1887,
+  "background": [
+    "成书（B535）：\"The People of Hemsö, a vigorous novel about the Stockholm skerries (rocky islands), always one of Strindberg’s happiest sources of inspiration, was also produced during this intensively creative phase.\""
+  ],
+  "outline": [
+    "出版年份 B535 未载，通说为 1887 年（待核）。",
+    "一部生气勃勃的小说，写斯德哥尔摩的群岛（多岩的岛屿）——那里一直是斯特林堡最快乐的灵感来源之一（B535）。",
+    "它也产生于他创作强度极高的这一阶段，即《父亲》《朱丽小姐》《债主们》问世的时期（B535）。",
+    "情节与人物 B535 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B535 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "群岛生活：斯德哥尔摩的多岩岛屿（B535）。",
+    "故乡风景作为灵感来源（B535）。"
+  ],
+  "influence": [
+    {
+      "text": "《August Strindberg — Encyclopaedia Britannica》（B535）：\"The People of Hemsö, a vigorous novel about the Stockholm skerries (rocky islands), always one of Strindberg’s happiest sources of inspiration\"",
+      "source": "B535"
+    },
+    {
+      "text": "B535：\"was also produced during this intensively creative phase.\"（与《父亲》《朱丽小姐》《债主们》同期）",
+      "source": "B535"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B535 未载内容信息，阅读难点待核。"
+    ],
+    "editions": [
+      "通行中译《海姆索岛居民》（译名与版本待核）。",
+      "瑞典文原版（B535 未载原题；英译题 The People of Hemsö）。"
+    ],
+    "order": "可与《红房间》对读，看斯特林堡小说的另一面。"
+  },
+  "pending": [
+    "出版年份 B535 未载，通说 1887 年待核；通行中译名与版本待核。",
+    "情节与人物待核（B535 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B535"
+  ],
+  "year_source": "B535",
+  "author_source": "B535",
+  "related_works": [
+    "dalu",
+    "daodamashigequ",
+    "digu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "海姆索岛居民",
+    "cards": [
+      {
+        "title": "1887",
+        "text": "通说"
+      },
+      {
+        "title": "体裁",
+        "text": "小说"
+      },
+      {
+        "title": "题材",
+        "text": "斯德哥尔摩群岛"
+      },
+      {
+        "title": "评价",
+        "text": "生气勃勃"
+      }
+    ]
+  }
+}

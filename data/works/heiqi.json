@@ -1,0 +1,94 @@
+{
+  "id": "heiqi",
+  "title": "黑旗",
+  "original_title": "Svarta Fanor",
+  "region": "瑞典",
+  "era": "现当代",
+  "era_detail": "20世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "瑞典语",
+  "author_id": "strindberg",
+  "author_name": "斯特林堡",
+  "year_display": "1907年",
+  "year_sort": 1907,
+  "background": [
+    "成书（B535）：\"Renewed bitterness after his parting from his last wife provoked the grotesquely satirical novel Svarta Fanor (1907; “Black Banners”), which attacked the vices and follies of Stockholm’s literary coteries, as Strindberg saw them.\""
+  ],
+  "outline": [
+    "1907 年出版；英译题为 Black Banners（B535）。",
+    "与最后一任妻子分手后重新泛起的怨愤，激出了这部怪诞的讽刺小说（B535）。",
+    "小说攻击了斯德哥尔摩文人小圈子的恶习与愚蠢——至少在斯特林堡眼中如此（B535）。",
+    "情节与人物 B535 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B535 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "对文人圈的讽刺（B535）。",
+    "怪诞的讽刺手法（B535）。"
+  ],
+  "influence": [
+    {
+      "text": "《August Strindberg — Encyclopaedia Britannica》（B535）：\"the grotesquely satirical novel Svarta Fanor (1907; “Black Banners”), which attacked the vices and follies of Stockholm’s literary coteries, as Strindberg saw them.\"",
+      "source": "B535"
+    },
+    {
+      "text": "B535：\"Renewed bitterness after his parting from his last wife provoked the grotesquely satirical novel Svarta Fanor\"",
+      "source": "B535"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "当时斯德哥尔摩文坛的人物影射（通说）。"
+    ],
+    "editions": [
+      "暂译《黑旗》（通行中译名与版本待核）。",
+      "瑞典文原版 Svarta Fanor（1907）（B535）。"
+    ],
+    "order": "可与《红房间》对读，看斯特林堡首尾两部讽刺小说。"
+  },
+  "pending": [
+    "暂译名《黑旗》待核；通行版本待核。",
+    "情节与人物待核（B535 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B535"
+  ],
+  "year_source": "B535",
+  "author_source": "B535",
+  "related_works": [
+    "dalu",
+    "daodamashigequ",
+    "digu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "黑旗",
+    "cards": [
+      {
+        "title": "1907",
+        "text": "出版"
+      },
+      {
+        "title": "诱因",
+        "text": "与末妻分手"
+      },
+      {
+        "title": "手法",
+        "text": "怪诞的讽刺"
+      },
+      {
+        "title": "对象",
+        "text": "斯德哥尔摩文人圈"
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "id": "daodamashigequ",
+  "title": "到大马士革去",
+  "original_title": "To Damascus",
+  "region": "瑞典",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "瑞典语",
+  "author_id": "strindberg",
+  "author_name": "斯特林堡",
+  "year_display": "1898年（通说，前两部；B535 未载年份）",
+  "year_sort": 1898,
+  "background": [
+    "成书（B535）：\"His new faith, coloured by mysticism, re-created him as a writer. The immediate result was a drama in three parts, To Damascus, in which he depicts himself as “the Stranger,” a wanderer seeking spiritual peace and finding it with another character, “the Lady,” who resembles both Siri and Frida.\""
+  ],
+  "outline": [
+    "出版年份 B535 未载，通说为 1898 至 1901 年分部发表（待核）。",
+    "带神秘主义色彩的新信仰使斯特林堡作为作家重获新生，直接成果就是这部三部的戏剧（B535）。",
+    "剧中他把自己写成“陌生人”——一个寻求心灵平静的流浪者，并在另一个人物“女士”那里找到了它；“女士”兼有西里与弗里达的影子（B535）。",
+    "其余情节 B535 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "“陌生人”",
+      "identity": "主人公，作者的自画像",
+      "note": "寻求心灵平静的流浪者（B535）"
+    },
+    {
+      "name": "“女士”",
+      "identity": "人物",
+      "note": "兼有西里与弗里达的影子（B535）"
+    }
+  ],
+  "themes": [
+    "信仰转变后的精神求索（B535）。",
+    "自传性投射：陌生人即作者（B535）。"
+  ],
+  "influence": [
+    {
+      "text": "《August Strindberg — Encyclopaedia Britannica》（B535）：\"a drama in three parts, To Damascus, in which he depicts himself as “the Stranger,” a wanderer seeking spiritual peace\"",
+      "source": "B535"
+    },
+    {
+      "text": "B535：\"His new faith, coloured by mysticism, re-created him as a writer. The immediate result was a drama in three parts, To Damascus\"",
+      "source": "B535"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "象征性与自传性交织的结构（通说）；B535 未载细节。"
+    ],
+    "editions": [
+      "通行中译《到大马士革去》（译名与版本待核）。",
+      "瑞典文原版（英译题 To Damascus；B535 未载出版信息）。"
+    ],
+    "order": "斯特林堡后期剧作的转折点，可接在《地狱》之后读。"
+  },
+  "pending": [
+    "出版年份 B535 未载，通说待核；通行中译名与版本待核。",
+    "情节细节待核（B535 仅载概述）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B535"
+  ],
+  "year_source": "B535",
+  "author_source": "B535",
+  "related_works": [
+    "dalu",
+    "digu",
+    "gudu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "到大马士革去",
+    "root": {
+      "label": "新信仰的产物"
+    },
+    "children": [
+      {
+        "label": "部数",
+        "sub": "三部剧"
+      },
+      {
+        "label": "作者",
+        "sub": "化身为陌生人"
+      },
+      {
+        "label": "流浪者",
+        "sub": "寻求心灵平静"
+      },
+      {
+        "label": "女士",
+        "sub": "兼有西里与弗里达"
+      }
+    ]
+  }
+}
