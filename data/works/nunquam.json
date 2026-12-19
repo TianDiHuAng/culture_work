@@ -1,0 +1,97 @@
+{
+  "id": "nunquam",
+  "title": "永不",
+  "original_title": "Nunquam",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "laolunsidaleier",
+  "author_name": "劳伦斯·达雷尔",
+  "year_display": "1970年",
+  "year_sort": 1970,
+  "background": [
+    "成书（B553）：\"Durrell’s later novels, Tunc (1968) and its sequel, Nunquam (1970), were less well received than his earlier fiction.\""
+  ],
+  "outline": [
+    "1970 年出版，是《那时》（1968）的续篇，同属达雷尔的后期小说（B553）。",
+    "与前作一样，它不如他早期的小说那样受到好评（B553）。",
+    "情节内容 B553 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "劳伦斯·达雷尔",
+      "identity": "作者",
+      "note": "后期小说不如早期作品受欢迎（B553）。"
+    }
+  ],
+  "themes": [
+    "B553 未载主题，待核。",
+    "达雷尔的后期小说（B553）。"
+  ],
+  "influence": [
+    {
+      "text": "《Lawrence Durrell — Encyclopaedia Britannica》（B553）：\"Durrell’s later novels, Tunc (1968) and its sequel, Nunquam (1970), were less well received than his earlier fiction.\"",
+      "source": "B553"
+    },
+    {
+      "text": "B553：达雷尔的《亚历山大四重奏》赢得批评界的高度推崇，后期两部小说的反响则逊于早期作品。",
+      "source": "B553"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B553 仅载一句评语）。"
+    ],
+    "editions": [
+      "书名 Nunquam 为拉丁文，中译《永不》为暂译，版本待核。",
+      "英文原版 Nunquam（1970）（B553）。"
+    ],
+    "order": "接在《那时》之后读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B553"
+  ],
+  "year_source": "B553",
+  "author_source": "B553",
+  "related_works": [
+    "aweiniwengwuchongzou",
+    "baertazha",
+    "chengshipingyuanyuren"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "永不",
+    "cards": [
+      {
+        "title": "1970",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "地位",
+        "text": "后期小说"
+      },
+      {
+        "title": "前作",
+        "text": "《那时》1968"
+      },
+      {
+        "title": "反响",
+        "text": "不如早期作品"
+      }
+    ]
+  }
+}

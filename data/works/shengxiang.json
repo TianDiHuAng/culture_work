@@ -1,0 +1,94 @@
+{
+  "id": "shengxiang",
+  "title": "圣像",
+  "original_title": "The Ikons",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "laolunsidaleier",
+  "author_name": "劳伦斯·达雷尔",
+  "year_display": "1966年",
+  "year_sort": 1966,
+  "background": [
+    "成书（B553）：\"his reputation was established by Cities, Plains and People (1946), The Tree of Idleness (1953), and The Ikons (1966)\""
+  ],
+  "outline": [
+    "1966 年出版（B553）。",
+    "与《城市、平原与人》（1946）和《闲憩之树》（1953）一起确立了达雷尔的声誉（B553）。",
+    "各诗内容 B553 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "劳伦斯·达雷尔",
+      "identity": "作者",
+      "note": "声誉由这部诗集等确立（B553）。"
+    }
+  ],
+  "themes": [
+    "B553 未载主题，待核。",
+    "确立声誉的诗集（B553）。"
+  ],
+  "influence": [
+    {
+      "text": "《Lawrence Durrell — Encyclopaedia Britannica》（B553）：\"his reputation was established by Cities, Plains and People (1946), The Tree of Idleness (1953), and The Ikons (1966)\"",
+      "source": "B553"
+    },
+    {
+      "text": "B553：许多批评家认为他的诗歌和非虚构书是他最持久的成就。",
+      "source": "B553"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B553 仅载一句）。"
+    ],
+    "editions": [
+      "通行中译名《圣像》为暂译，版本待核。",
+      "英文原版 The Ikons（1966）（B553）。"
+    ],
+    "order": "可与《私人国度》《城市、平原与人》《闲憩之树》对读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "诗集内容待核。",
+    "体裁（诗集）据 B553 上下文推断。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B553"
+  ],
+  "year_source": "B553",
+  "author_source": "B553",
+  "related_works": [
+    "aweiniwengwuchongzou",
+    "baertazha",
+    "chengshipingyuanyuren"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "圣像",
+    "cards": [
+      {
+        "title": "1966",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "诗集"
+      },
+      {
+        "title": "地位",
+        "text": "确立声誉之作"
+      },
+      {
+        "title": "同列",
+        "text": "《城市、平原与人》《闲憩之树》"
+      }
+    ]
+  }
+}

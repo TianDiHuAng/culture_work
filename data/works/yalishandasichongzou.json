@@ -1,0 +1,114 @@
+{
+  "id": "yalishandasichongzou",
+  "title": "亚历山大四重奏",
+  "original_title": "The Alexandria Quartet（含 Justine, Balthazar, Mountolive, Clea）",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪50—60年代",
+  "genre": "系列小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "laolunsidaleier",
+  "author_name": "劳伦斯·达雷尔",
+  "year_display": "1957—1960年（四部曲）",
+  "year_sort": 1957,
+  "background": [
+    "成书（B553）：\"Durrell wrote several books of poetry and prose before the publication of The Alexandria Quartet, composed of Justine (1957), Bal__thazar (1958), Mountolive (1958), and Clea (1960).\"",
+    "此前达雷尔已写了若干诗集和散文集；他 1935 年移居科孚岛，二战期间任英国驻开罗、亚历山大里亚使馆的新闻专员（B553）。"
+  ],
+  "outline": [
+    "四部相互关联的小说：Justine（1957）、Balthazar（1958）、Mountolive（1958）和 Clea（1960）（B553）。",
+    "前三卷从不同的视点描写二战前亚历山大里亚的一系列事件；第四卷把故事推进到战争年代（B553）。",
+    "四部曲以其主观的叙事结构显示它的主要主题之一：真理的相对性（B553）。",
+    "更重要的是隐含的主题：性经验、艺术的实践和爱情都是学会理解、并最终越过连续的发展阶段而走向终极真理与现实的途径（B553）。",
+    "这部华丽而感官化的四部曲成了畅销书，并赢得批评界的高度推崇（B553）。"
+  ],
+  "characters": [
+    {
+      "name": "劳伦斯·达雷尔",
+      "identity": "作者",
+      "note": "以四部曲最为知名（B553）。"
+    },
+    {
+      "name": "四部曲的人物",
+      "identity": "待核",
+      "note": "各卷人物与情节 B553 未载。"
+    }
+  ],
+  "themes": [
+    "真理的相对性（B553）。",
+    "性经验、艺术与爱作为通向终极真理的途径（B553）。",
+    "多视角的主观叙事结构（B553）。"
+  ],
+  "influence": [
+    {
+      "text": "《Lawrence Durrell — Encyclopaedia Britannica》（B553）：\"The lush and sensuous tetralogy became a best-seller and won high critical esteem. The first three volumes described, from different viewpoints, a series of events in Alexandria before World War II; the fourth carried the story forward into the war years.\"",
+      "source": "B553"
+    },
+    {
+      "text": "B553：“By its subjective narrative structure The Alexandria Quartet demonstrates one of its main themes: the relativity of truth.”",
+      "source": "B553"
+    },
+    {
+      "text": "B553：达雷尔“is best known as the author of The Alexandria Quartet, a series of four interconnected novels”。",
+      "source": "B553"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "四部卷帙浩繁，视角不断变换（B553 称其叙事结构是主观的）。"
+    ],
+    "editions": [
+      "通行中译《亚历山大四重奏》及各卷译名待核。",
+      "英文原版四卷 1957—1960 年出版（B553）。"
+    ],
+    "order": "按 Justine、Balthazar、Mountolive、Clea 的顺序读。"
+  },
+  "pending": [
+    "各卷通行中译名与版本待核。",
+    "四部曲合成一页，各卷另有薄页；人物与情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B553"
+  ],
+  "year_source": "B553",
+  "author_source": "B553",
+  "related_works": [
+    "aweiniwengwuchongzou",
+    "baertazha",
+    "chengshipingyuanyuren"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "亚历山大四重奏",
+    "cards": [
+      {
+        "title": "1957",
+        "text": "Justine 出版"
+      },
+      {
+        "title": "1958",
+        "text": "Balthazar、Mountolive"
+      },
+      {
+        "title": "1960",
+        "text": "Clea 出版"
+      },
+      {
+        "title": "结构",
+        "text": "多视角的主观叙事"
+      },
+      {
+        "title": "反响",
+        "text": "畅销、批评界推崇"
+      },
+      {
+        "title": "主题",
+        "text": "真理的相对性"
+      }
+    ]
+  }
+}

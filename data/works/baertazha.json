@@ -1,0 +1,102 @@
+{
+  "id": "baertazha",
+  "title": "巴尔塔扎",
+  "original_title": "Balthazar",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "laolunsidaleier",
+  "author_name": "劳伦斯·达雷尔",
+  "year_display": "1958年",
+  "year_sort": 1958,
+  "background": [
+    "成书（B553）：\"The Alexandria Quartet, composed of Justine (1957), Bal__thazar (1958), Mountolive (1958), and Clea (1960).\"（抓取时书名中的 Balthazar 作 Bal__thazar）"
+  ],
+  "outline": [
+    "1958 年出版，是《亚历山大四重奏》四部中的第二部（B553）。",
+    "属前三卷之一：从不同的视点描写二战前亚历山大里亚的一系列事件（B553）。",
+    "本卷单独的情节 B553 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "巴尔塔扎",
+      "identity": "题名中的人物",
+      "note": "身份与情节 B553 未载，待核。"
+    },
+    {
+      "name": "劳伦斯·达雷尔",
+      "identity": "作者",
+      "note": "以四部曲最为知名（B553）。"
+    }
+  ],
+  "themes": [
+    "真理的相对性：同一事件的不同视点（B553）。",
+    "战前的亚历山大里亚（B553）。"
+  ],
+  "influence": [
+    {
+      "text": "《Lawrence Durrell — Encyclopaedia Britannica》（B553）：\"composed of Justine (1957), Bal__thazar (1958), Mountolive (1958), and Clea (1960)\"",
+      "source": "B553"
+    },
+    {
+      "text": "B553：四部曲成了畅销书，并赢得批评界的高度推崇。",
+      "source": "B553"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "多视角叙事，须结合四部曲整体阅读。"
+    ],
+    "editions": [
+      "通行中译名《巴尔塔扎》为暂译，版本待核。",
+      "英文原版 Balthazar（1958）（B553）。"
+    ],
+    "order": "《亚历山大四重奏》的第二卷，接在《贾斯汀》之后。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "本卷情节待核（B553 只描述四部曲整体）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B553"
+  ],
+  "year_source": "B553",
+  "author_source": "B553",
+  "related_works": [
+    "aweiniwengwuchongzou",
+    "chengshipingyuanyuren",
+    "haiyangweinasidechensi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "巴尔塔扎",
+    "cards": [
+      {
+        "title": "1958",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "系列",
+        "text": "《亚历山大四重奏》之一"
+      },
+      {
+        "title": "写法",
+        "text": "多视角之一"
+      },
+      {
+        "title": "背景",
+        "text": "战前的亚历山大里亚"
+      }
+    ]
+  }
+}

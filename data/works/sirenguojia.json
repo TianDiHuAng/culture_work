@@ -1,0 +1,93 @@
+{
+  "id": "sirenguojia",
+  "title": "私人国度",
+  "original_title": "A Private Country",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "laolunsidaleier",
+  "author_name": "劳伦斯·达雷尔",
+  "year_display": "1943年",
+  "year_sort": 1943,
+  "background": [
+    "成书（B553）：\"He first gained recognition as a poet with A Private Country (1943)\""
+  ],
+  "outline": [
+    "1943 年出版（B553）。",
+    "达雷尔作为诗人最初就是凭这部诗集获得承认的（B553）。",
+    "各诗内容 B553 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "劳伦斯·达雷尔",
+      "identity": "作者",
+      "note": "凭此诗集最初获得诗人的名声（B553）。"
+    }
+  ],
+  "themes": [
+    "B553 未载主题，待核。",
+    "诗人生涯的起点（B553）。"
+  ],
+  "influence": [
+    {
+      "text": "《Lawrence Durrell — Encyclopaedia Britannica》（B553）：\"He first gained recognition as a poet with A Private Country (1943)\"",
+      "source": "B553"
+    },
+    {
+      "text": "B553：许多批评家认为他的诗歌和非虚构书是他最持久的成就。",
+      "source": "B553"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B553 仅载一句）。"
+    ],
+    "editions": [
+      "通行中译名《私人国度》为暂译，版本待核。",
+      "英文原版 A Private Country（1943）（B553）。"
+    ],
+    "order": "达雷尔诗歌的起点，可与《城市、平原与人》对读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "诗集内容待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B553"
+  ],
+  "year_source": "B553",
+  "author_source": "B553",
+  "related_works": [
+    "aweiniwengwuchongzou",
+    "baertazha",
+    "chengshipingyuanyuren"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "私人国度",
+    "cards": [
+      {
+        "title": "1943",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "诗集"
+      },
+      {
+        "title": "地位",
+        "text": "诗人声誉的起点"
+      },
+      {
+        "title": "后续",
+        "text": "《城市、平原与人》1946"
+      }
+    ]
+  }
+}

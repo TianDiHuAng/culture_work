@@ -1,0 +1,102 @@
+{
+  "id": "keliya",
+  "title": "克莉亚",
+  "original_title": "Clea",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "laolunsidaleier",
+  "author_name": "劳伦斯·达雷尔",
+  "year_display": "1960年",
+  "year_sort": 1960,
+  "background": [
+    "成书（B553）：\"The first three volumes described, from different viewpoints, a series of events in Alexandria before World War II; the fourth carried the story forward into the war years.\""
+  ],
+  "outline": [
+    "1960 年出版，是《亚历山大四重奏》的第四卷即末卷（B553）。",
+    "前三卷写二战前亚历山大里亚的一系列事件，这一卷把故事推进到战争年代（B553）。",
+    "本卷单独的情节 B553 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "克莉亚",
+      "identity": "题名中的人物",
+      "note": "身份与情节 B553 未载，待核。"
+    },
+    {
+      "name": "劳伦斯·达雷尔",
+      "identity": "作者",
+      "note": "以四部曲最为知名（B553）。"
+    }
+  ],
+  "themes": [
+    "故事进入战争年代（B553）。",
+    "四部曲的收束（B553）。"
+  ],
+  "influence": [
+    {
+      "text": "《Lawrence Durrell — Encyclopaedia Britannica》（B553）：\"the fourth carried the story forward into the war years\"",
+      "source": "B553"
+    },
+    {
+      "text": "B553：四部曲成了畅销书，并赢得批评界的高度推崇。",
+      "source": "B553"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "多视角叙事，须结合四部曲整体阅读。"
+    ],
+    "editions": [
+      "通行中译名《克莉亚》为暂译，版本待核。",
+      "英文原版 Clea（1960）（B553）。"
+    ],
+    "order": "《亚历山大四重奏》的末卷。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "本卷情节待核（B553 只描述四部曲整体）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B553"
+  ],
+  "year_source": "B553",
+  "author_source": "B553",
+  "related_works": [
+    "aweiniwengwuchongzou",
+    "baertazha",
+    "chengshipingyuanyuren"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "克莉亚",
+    "cards": [
+      {
+        "title": "1960",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "系列",
+        "text": "《亚历山大四重奏》末卷"
+      },
+      {
+        "title": "时段",
+        "text": "推进到战争年代"
+      },
+      {
+        "title": "完成后",
+        "text": "四部曲成畅销书"
+      }
+    ]
+  }
+}

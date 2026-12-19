@@ -1,0 +1,97 @@
+{
+  "id": "haiyangweinasidechensi",
+  "title": "海洋维纳斯的沉思",
+  "original_title": "Reflections on a Marine Venus",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "游记",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "laolunsidaleier",
+  "author_name": "劳伦斯·达雷尔",
+  "year_display": "1953年",
+  "year_sort": 1953,
+  "background": [
+    "成书（B553）：\"In the nonfiction works Prospero’s Cell (1945), Reflections on a Marine Venus (1953), and Bitter Lemons (1957), Durrell describes the Greek islands of Corfu, where he lived with his first wife in 1937–38; Rhodes, where in 1945–46 he acted as press officer to the Allied government; and Cyprus, his home from 1952 to 1956.\""
+  ],
+  "outline": [
+    "1953 年出版，是一部非虚构作品（B553）。",
+    "按 B553 的列举顺序，它对应罗得岛：达雷尔 1945—1946 年在那里任盟军政府的新闻官（B553 未逐本点明对应哪座岛）。",
+    "内容细节 B553 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "劳伦斯·达雷尔",
+      "identity": "作者",
+      "note": "1945—1946 年在罗得岛任盟军政府新闻官（B553）。"
+    }
+  ],
+  "themes": [
+    "希腊岛屿的地方风物（B553）。",
+    "战后居留地的写照（B553）。"
+  ],
+  "influence": [
+    {
+      "text": "《Lawrence Durrell — Encyclopaedia Britannica》（B553）：\"Durrell describes the Greek islands of Corfu, where he lived with his first wife in 1937–38; Rhodes, where in 1945–46 he acted as press officer to the Allied government\"",
+      "source": "B553"
+    },
+    {
+      "text": "B553：许多批评家认为他的诗歌和非虚构书是他最持久的成就。",
+      "source": "B553"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "地方风物书的趣味须对希腊岛屿略有了解。"
+    ],
+    "editions": [
+      "通行中译名《海洋维纳斯的沉思》为暂译，版本待核。",
+      "英文原版 Reflections on a Marine Venus（1953）（B553）。"
+    ],
+    "order": "达雷尔三部地方风物书的第二部。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "本书与罗得岛的对应按 B553 列举顺序推定。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B553"
+  ],
+  "year_source": "B553",
+  "author_source": "B553",
+  "related_works": [
+    "aweiniwengwuchongzou",
+    "baertazha",
+    "chengshipingyuanyuren"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "海洋维纳斯的沉思",
+    "cards": [
+      {
+        "title": "1953",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "非虚构"
+      },
+      {
+        "title": "地点",
+        "text": "罗得岛"
+      },
+      {
+        "title": "时期",
+        "text": "1945—1946 年"
+      },
+      {
+        "title": "身份",
+        "text": "盟军政府新闻官"
+      }
+    ]
+  }
+}
