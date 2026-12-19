@@ -1,0 +1,96 @@
+{
+  "id": "huimiezheabadong",
+  "title": "毁灭者阿巴东",
+  "original_title": "Abaddón el exterminador",
+  "region": "阿根廷",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "西班牙语",
+  "author_id": "sawato",
+  "author_name": "萨瓦托",
+  "year_display": "1974年（1978年修订）",
+  "year_sort": 1974,
+  "background": [
+    "成书（B529）：\"The novel Abaddón el exterminador (1974, corrected and revised, 1978; “Abaddón the Exterminator”; Eng. trans. The Angel of Darkness) contains the ironic statements on literature, art, philosophy, and the excesses of rationalism that characterize his work.\""
+  ],
+  "outline": [
+    "1974 年出版，1978 年修订；英译本题为 The Angel of Darkness（B529）。",
+    "小说中包含关于文学、艺术、哲学与理性主义的过分的反讽论述，这些论述是他的作品的特色（B529）。",
+    "人物与情节 B529 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B529 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "对理性主义的过分的反讽（B529）。",
+    "关于文学、艺术与哲学的论述（B529）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ernesto Sábato — Encyclopaedia Britannica》（B529）：\"The novel Abaddón el exterminador (1974, corrected and revised, 1978; “Abaddón the Exterminator”; Eng. trans. The Angel of Darkness) contains the ironic statements on literature, art, philosophy, and the excesses of rationalism that characterize his work.\"",
+      "source": "B529"
+    },
+    {
+      "text": "B529：其小说以关注哲学与心理问题见长（就作者整体而言）。",
+      "source": "B529"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "反讽的论述与理性主义批判的抽象性。"
+    ],
+    "editions": [
+      "通行中译《毁灭者阿巴东》（译名与版本待核）。",
+      "西班牙文原版 Abaddón el exterminador（1974；1978 年修订）；英译 The Angel of Darkness（B529）。"
+    ],
+    "order": "萨瓦托的第三部小说，可在《隧道》《英雄与坟墓》之后读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "人物与情节待核（B529 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B529"
+  ],
+  "year_source": "B529",
+  "author_source": "B529",
+  "related_works": [
+    "dikang",
+    "pilongzhuyidelingyifumian",
+    "renyuchilun"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "毁灭者阿巴东",
+    "root": {
+      "label": "小说"
+    },
+    "children": [
+      {
+        "label": "1974",
+        "sub": "出版"
+      },
+      {
+        "label": "1978",
+        "sub": "修订"
+      },
+      {
+        "label": "反讽",
+        "sub": "文学艺术哲学"
+      },
+      {
+        "label": "理性主义",
+        "sub": "其过分"
+      }
+    ]
+  }
+}

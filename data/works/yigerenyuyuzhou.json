@@ -1,0 +1,96 @@
+{
+  "id": "yigerenyuyuzhou",
+  "title": "一个人与宇宙",
+  "original_title": "Uno y el universo",
+  "region": "阿根廷",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "西班牙语",
+  "author_id": "sawato",
+  "author_name": "萨瓦托",
+  "year_display": "1945年",
+  "year_sort": 1945,
+  "background": [
+    "成书（B529）：\"Uno y el universo (1945; “One and the Universe”), a series of aphorisms, statements, and personal observations by Sábato on diverse philosophical, social, and political matters, was his first literary success.\""
+  ],
+  "outline": [
+    "1945 年出版；英译题为 One and the Universe（B529）。",
+    "由一系列格言、陈述和个人观察组成，谈论各种哲学、社会与政治问题（B529）。",
+    "是萨瓦托第一次文学上的成功（B529）。",
+    "出版同年，他因反对庇隆政府被免去教学职务（B529）。",
+    "具体篇目与内容 B529 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "萨瓦托",
+      "identity": "作者",
+      "note": "以格言与个人观察谈论哲学、社会与政治问题；B529 未载具体内容"
+    }
+  ],
+  "themes": [
+    "哲学、社会与政治问题的个人思考（B529）。",
+    "格言体的写作（B529）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ernesto Sábato — Encyclopaedia Britannica》（B529）：\"Uno y el universo (1945; “One and the Universe”), a series of aphorisms, statements, and personal observations by Sábato on diverse philosophical, social, and political matters, was his first literary success.\"",
+      "source": "B529"
+    },
+    {
+      "text": "B529：\"was his first literary success\"（他第一次文学上的成功）。",
+      "source": "B529"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "格言与个人观察的片断性。",
+      "B529 未载具体内容，其他难点待核。"
+    ],
+    "editions": [
+      "暂译《一个人与宇宙》（通行中译名与版本待核）。",
+      "西班牙文原版 Uno y el universo（1945）（B529 未载英译出版信息）。"
+    ],
+    "order": "萨瓦托的文学起点，可与他的小说对照读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "具体篇目与内容待核（B529 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B529"
+  ],
+  "year_source": "B529",
+  "author_source": "B529",
+  "related_works": [
+    "dikang",
+    "huimiezheabadong",
+    "pilongzhuyidelingyifumian"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "一个人与宇宙",
+    "cards": [
+      {
+        "title": "1945",
+        "text": "出版"
+      },
+      {
+        "title": "格言",
+        "text": "陈述与观察"
+      },
+      {
+        "title": "主题",
+        "text": "哲学社会政治"
+      },
+      {
+        "title": "地位",
+        "text": "首次文学成功"
+      }
+    ]
+  }
+}

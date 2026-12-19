@@ -1,0 +1,94 @@
+{
+  "id": "dikang",
+  "title": "抵抗",
+  "original_title": "La resistencia",
+  "region": "阿根廷",
+  "era": "现当代",
+  "era_detail": "20世纪与21世纪之交",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "西班牙语",
+  "author_id": "sawato",
+  "author_name": "萨瓦托",
+  "year_display": "2000年",
+  "year_sort": 2000,
+  "background": [
+    "成书（B529）：\"In 2000, in his 89th year, Sábato released a new work, a reflection on Western culture titled La resistencia (“The Resistance”), on the Internet prior to its print publication.\""
+  ],
+  "outline": [
+    "2000 年发布；英译题为 The Resistance（B529）。",
+    "萨瓦托 89 岁那年发表的新作，是对西方文化的反思（B529）。",
+    "先在互联网上发布，然后才有纸版出版（B529）。",
+    "具体内容 B529 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "萨瓦托",
+      "identity": "作者",
+      "note": "反思西方文化；B529 未载具体内容"
+    }
+  ],
+  "themes": [
+    "对西方文化的反思（B529）。",
+    "抵抗（据书名推断，待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ernesto Sábato — Encyclopaedia Britannica》（B529）：\"In 2000, in his 89th year, Sábato released a new work, a reflection on Western culture titled La resistencia (“The Resistance”), on the Internet prior to its print publication.\"",
+      "source": "B529"
+    },
+    {
+      "text": "B529：\"Sábato in 1984 received the Cervantes Prize, Hispanic literature’s most prestigious award.\"（就作者的地位而言）",
+      "source": "B529"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B529 未载具体内容，阅读难点待核。"
+    ],
+    "editions": [
+      "暂译《抵抗》（通行中译名与版本待核）。",
+      "西班牙文原版 La resistencia（2000，先在网上发布）（B529）。"
+    ],
+    "order": "萨瓦托晚年的作品，可在读完他的主要小说与随笔之后看。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "具体内容待核（B529 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B529"
+  ],
+  "year_source": "B529",
+  "author_source": "B529",
+  "related_works": [
+    "huimiezheabadong",
+    "pilongzhuyidelingyifumian",
+    "renyuchilun"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "抵抗",
+    "cards": [
+      {
+        "title": "2000",
+        "text": "发布"
+      },
+      {
+        "title": "89岁",
+        "text": "新作"
+      },
+      {
+        "title": "主题",
+        "text": "反思西方文化"
+      },
+      {
+        "title": "方式",
+        "text": "先上网后出版"
+      }
+    ]
+  }
+}

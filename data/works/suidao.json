@@ -1,0 +1,109 @@
+{
+  "id": "suidao",
+  "title": "隧道",
+  "original_title": "El túnel",
+  "region": "阿根廷",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "西班牙语",
+  "author_id": "sawato",
+  "author_name": "萨瓦托",
+  "year_display": "1948年",
+  "year_sort": 1948,
+  "background": [
+    "成书（B529）：\"The novel El túnel (1948; “The Tunnel”; Eng. trans. The Outsider) won Sábato national and international notice.\"",
+    "主人公（B529）：\"The protagonist of the novel is a typical existential antihero who is unable to communicate with anyone. Faced with the absurdity of the human condition, he withdraws from society.\""
+  ],
+  "outline": [
+    "1948 年出版；英译本题为 The Outsider（B529）。",
+    "为萨瓦托赢得国内外的注意（B529）。",
+    "主人公是一个典型的存在主义反英雄：他无法与任何人沟通（B529）。",
+    "面对人类境况的荒诞，他从社会中退离（B529）。",
+    "主人公姓名与情节细节 B529 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "主人公",
+      "identity": "存在主义反英雄",
+      "note": "无法与任何人沟通，面对人类境况的荒诞而退离社会；B529 未载姓名"
+    }
+  ],
+  "themes": [
+    "无法沟通的孤独（B529）。",
+    "人类境况的荒诞（B529）。",
+    "存在主义的反英雄（B529）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ernesto Sábato — Encyclopaedia Britannica》（B529）：\"The novel El túnel (1948; “The Tunnel”; Eng. trans. The Outsider) won Sábato national and international notice.\"",
+      "source": "B529"
+    },
+    {
+      "text": "B529：\"The protagonist of the novel is a typical existential antihero who is unable to communicate with anyone. Faced with the absurdity of the human condition, he withdraws from society.\"",
+      "source": "B529"
+    },
+    {
+      "text": "B529：其小说以关注哲学与心理问题见长（就作者整体而言）。",
+      "source": "B529"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "存在主义式的孤独与荒诞主题。",
+      "B529 未载更多情节信息，其他难点待核。"
+    ],
+    "editions": [
+      "通行中译《隧道》（译名与版本待核）。",
+      "西班牙文原版 El túnel（1948）；英译 The Outsider（B529）。"
+    ],
+    "order": "萨瓦托的首选，可按《隧道》→《英雄与坟墓》→《毁灭者阿巴东》的顺序读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "主人公姓名与情节细节待核（B529 仅载概述）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B529"
+  ],
+  "year_source": "B529",
+  "author_source": "B529",
+  "related_works": [
+    "dikang",
+    "huimiezheabadong",
+    "pilongzhuyidelingyifumian"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "隧道",
+    "root": {
+      "label": "存在主义反英雄"
+    },
+    "children": [
+      {
+        "label": "1948",
+        "sub": "出版"
+      },
+      {
+        "label": "无法沟通",
+        "sub": "主人公"
+      },
+      {
+        "label": "荒诞",
+        "sub": "人类境况"
+      },
+      {
+        "label": "退离",
+        "sub": "社会"
+      },
+      {
+        "label": "英译本",
+        "sub": "B529"
+      }
+    ]
+  }
+}

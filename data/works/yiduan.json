@@ -1,0 +1,94 @@
+{
+  "id": "yiduan",
+  "title": "异端",
+  "original_title": "Heterodoxia",
+  "region": "阿根廷",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "论著",
+  "genre_group": "散文",
+  "language": "西班牙语",
+  "author_id": "sawato",
+  "author_name": "萨瓦托",
+  "year_display": "1953年",
+  "year_sort": 1953,
+  "background": [
+    "成书（B529）：\"Sábato subsequently published nonfiction works such as Hombres y engranajes (1951; “Men and Gears”), examining the myth of progress and the use of machine technology as a model for social structures, and Heterodoxia (1953; “Heterodoxy”), on the problems of modern civilization and what Sábato saw as an attendant loss of earlier moral and metaphysical foundations.\""
+  ],
+  "outline": [
+    "1953 年出版；英译题为 Heterodoxy（B529）。",
+    "非虚构作品，讨论现代文明的问题，以及萨瓦托所认为的随之而来的早先道德与形而上基础的丧失（B529）。",
+    "具体篇目与内容 B529 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "萨瓦托",
+      "identity": "作者",
+      "note": "讨论现代文明的问题；B529 未载具体内容"
+    }
+  ],
+  "themes": [
+    "现代文明的问题（B529）。",
+    "道德与形而上基础的丧失（B529）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ernesto Sábato — Encyclopaedia Britannica》（B529）：\"Heterodoxia (1953; “Heterodoxy”), on the problems of modern civilization and what Sábato saw as an attendant loss of earlier moral and metaphysical foundations.\"",
+      "source": "B529"
+    },
+    {
+      "text": "B529：与《人与齿轮》（1951）并列为萨瓦托的非虚构作品（nonfiction works）。",
+      "source": "B529"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "哲学与文化批评的抽象性。",
+      "B529 未载具体内容，其他难点待核。"
+    ],
+    "editions": [
+      "暂译《异端》（通行中译名与版本待核）。",
+      "西班牙文原版 Heterodoxia（1953）（B529 未载英译出版信息）。"
+    ],
+    "order": "可与《人与齿轮》一起读，了解萨瓦托的哲学与社会观点。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "具体篇目与内容待核（B529 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B529"
+  ],
+  "year_source": "B529",
+  "author_source": "B529",
+  "related_works": [
+    "dikang",
+    "huimiezheabadong",
+    "pilongzhuyidelingyifumian"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "异端",
+    "cards": [
+      {
+        "title": "1953",
+        "text": "出版"
+      },
+      {
+        "title": "非虚构",
+        "text": "论著"
+      },
+      {
+        "title": "主题",
+        "text": "现代文明"
+      },
+      {
+        "title": "基础",
+        "text": "道德形而上丧失"
+      }
+    ]
+  }
+}

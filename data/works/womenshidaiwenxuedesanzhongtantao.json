@@ -1,0 +1,98 @@
+{
+  "id": "womenshidaiwenxuedesanzhongtantao",
+  "title": "对我们时代文学的三种探讨",
+  "original_title": "Tres aproximaciones a la literatura de nuestro tiempo",
+  "region": "阿根廷",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "文学批评",
+  "genre_group": "散文",
+  "language": "西班牙语",
+  "author_id": "sawato",
+  "author_name": "萨瓦托",
+  "year_display": "1968年",
+  "year_sort": 1968,
+  "background": [
+    "成书（B529）：\"Tres aproximaciones a la literatura de nuestro tiempo (1968; “Three Approximations to the Literature of Our Time”) are critical literary essays that deal specifically with the works of Alain Robbe-Grillet, Jorge Luis Borges, and Jean-Paul Sartre.\""
+  ],
+  "outline": [
+    "1968 年出版；英译题为 Three Approximations to the Literature of Our Time（B529）。",
+    "批评性的文学随笔，专门讨论阿兰·罗伯-格里耶、豪尔赫·路易斯·博尔赫斯与让-保罗·萨特的作品（B529）。",
+    "具体篇目与论点 B529 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "罗伯-格里耶、博尔赫斯、萨特",
+      "identity": "论述对象",
+      "note": "三位作家作品的研究；B529 未详述"
+    }
+  ],
+  "themes": [
+    "三位作家作品的批评研究（B529）。",
+    "我们时代的文学（B529，据书名与评语）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ernesto Sábato — Encyclopaedia Britannica》（B529）：\"Tres aproximaciones a la literatura de nuestro tiempo (1968; “Three Approximations to the Literature of Our Time”) are critical literary essays that deal specifically with the works of Alain Robbe-Grillet, Jorge Luis Borges, and Jean-Paul Sartre.\"",
+      "source": "B529"
+    },
+    {
+      "text": "B529：其政治与社会研究在 20 世纪下半叶的阿根廷影响很大（就作者整体而言）。",
+      "source": "B529"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需要对三位作家（罗伯-格里耶、博尔赫斯、萨特）的作品有所了解。",
+      "B529 未载具体论点，其他难点待核。"
+    ],
+    "editions": [
+      "暂译《对我们时代文学的三种探讨》（通行中译名与版本待核）。",
+      "西班牙文原版 Tres aproximaciones a la literatura de nuestro tiempo（1968）（B529 未载英译出版信息）。"
+    ],
+    "order": "了解萨瓦托文学观点的材料，可在读完他的小说之后看。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "具体篇目与论点待核（B529 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B529"
+  ],
+  "year_source": "B529",
+  "author_source": "B529",
+  "related_works": [
+    "dikang",
+    "huimiezheabadong",
+    "pilongzhuyidelingyifumian"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "对我们时代文学的三种探讨",
+    "cards": [
+      {
+        "title": "1968",
+        "text": "出版"
+      },
+      {
+        "title": "文学批评",
+        "text": "随笔"
+      },
+      {
+        "title": "罗伯-格里耶",
+        "text": "B529"
+      },
+      {
+        "title": "博尔赫斯",
+        "text": "B529"
+      },
+      {
+        "title": "萨特",
+        "text": "B529"
+      }
+    ]
+  }
+}

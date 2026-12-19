@@ -1,0 +1,95 @@
+{
+  "id": "pilongzhuyidelingyifumian",
+  "title": "庇隆主义的另一副面孔",
+  "original_title": "El otro rostro del peronismo",
+  "region": "阿根廷",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "论著",
+  "genre_group": "散文",
+  "language": "西班牙语",
+  "author_id": "sawato",
+  "author_name": "萨瓦托",
+  "year_display": "1956年",
+  "year_sort": 1956,
+  "background": [
+    "成书（B529）：\"After the fall of Perón in 1955, Sábato published El otro rostro del peronismo (1956; “The Other Face of Peronism”), which is an attempt to study the historical and political causes of the violence and unrest of Perón’s rule.\"",
+    "同期（B529）：\"The essay “El caso Sábato” (1956; “The Sábato Case”) is a plea for reconciliation of Peronist and anti-Peronist forces.\""
+  ],
+  "outline": [
+    "1956 年出版，即在庇隆 1955 年倒台之后（B529）。",
+    "试图研究庇隆统治时期暴力与动荡的历史和政治成因（B529）。",
+    "同年他还发表呼吁庇隆派与反庇隆派和解的随笔《萨瓦托事件》（B529）。",
+    "具体内容 B529 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "庇隆",
+      "identity": "论述对象",
+      "note": "其统治时期的暴力与动荡；B529 未详述"
+    }
+  ],
+  "themes": [
+    "庇隆统治时期暴力与动荡的历史与政治成因（B529）。",
+    "和解：呼吁庇隆派与反庇隆派和解（B529，就同期随笔而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ernesto Sábato — Encyclopaedia Britannica》（B529）：\"After the fall of Perón in 1955, Sábato published El otro rostro del peronismo (1956; “The Other Face of Peronism”), which is an attempt to study the historical and political causes of the violence and unrest of Perón’s rule.\"",
+      "source": "B529"
+    },
+    {
+      "text": "B529：\"The essay “El caso Sábato” (1956; “The Sábato Case”) is a plea for reconciliation of Peronist and anti-Peronist forces.\"（同期发表的随笔）",
+      "source": "B529"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "阿根廷庇隆时期的历史与政治背景。"
+    ],
+    "editions": [
+      "暂译《庇隆主义的另一副面孔》（通行中译名与版本待核）。",
+      "西班牙文原版 El otro rostro del peronismo（1956）（B529 未载英译出版信息）。"
+    ],
+    "order": "了解萨瓦托政治论述的材料，可在读完两部小说之后看。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "具体内容待核（B529 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B529"
+  ],
+  "year_source": "B529",
+  "author_source": "B529",
+  "related_works": [
+    "dikang",
+    "huimiezheabadong",
+    "renyuchilun"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "庇隆主义的另一副面孔",
+    "cards": [
+      {
+        "title": "1956",
+        "text": "出版"
+      },
+      {
+        "title": "背景",
+        "text": "庇隆倒台之后"
+      },
+      {
+        "title": "主题",
+        "text": "暴力与动荡"
+      },
+      {
+        "title": "同期",
+        "text": "《萨瓦托事件》"
+      }
+    ]
+  }
+}

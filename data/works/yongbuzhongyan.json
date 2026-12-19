@@ -1,0 +1,98 @@
+{
+  "id": "yongbuzhongyan",
+  "title": "永不重演",
+  "original_title": "Nunca más",
+  "region": "阿根廷",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "调查报告",
+  "genre_group": "散文",
+  "language": "西班牙语",
+  "author_id": "sawato",
+  "author_name": "萨瓦托",
+  "year_display": "1984年",
+  "year_sort": 1984,
+  "background": [
+    "成书（B529）：\"The award followed the publication in Spain of the “Sábato Report” (1984; Nunca más [“Never Again”]), an investigation of human rights violations in Argentina, of which Sábato was the principal author.\"",
+    "作用（B529）：\"The document was vital in aiding the prosecution of military leaders responsible for the killings of some 10,000–30,000 citizens during the country’s Dirty War (1976–83).\""
+  ],
+  "outline": [
+    "1984 年在西班牙发表，通称“萨瓦托报告”，萨瓦托是其主要作者（B529）。",
+    "一份对阿根廷侵犯人权状况的调查（B529）。",
+    "该文件对起诉“肮脏战争”（1976—1983）期间杀害约 1 万至 3 万公民的军方领导人起了关键作用（B529）。",
+    "它的发表先于萨瓦托 1984 年获塞万提斯奖（B529）。",
+    "报告的具体结论 B529 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "萨瓦托",
+      "identity": "主要作者",
+      "note": "调查阿根廷侵犯人权的状况；B529 未载其他参与者"
+    }
+  ],
+  "themes": [
+    "侵犯人权的调查（B529）。",
+    "“肮脏战争”的记忆与审判（B529）。",
+    "正义：对军方领导人的起诉（B529）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ernesto Sábato — Encyclopaedia Britannica》（B529）：\"The award followed the publication in Spain of the “Sábato Report” (1984; Nunca más [“Never Again”]), an investigation of human rights violations in Argentina, of which Sábato was the principal author.\"",
+      "source": "B529"
+    },
+    {
+      "text": "B529：\"The document was vital in aiding the prosecution of military leaders responsible for the killings of some 10,000–30,000 citizens during the country’s Dirty War (1976–83).\"",
+      "source": "B529"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "“肮脏战争”时期暴力事件的沉重内容。",
+      "阿根廷现代史与审判进程的背景。"
+    ],
+    "editions": [
+      "暂译《永不重演》（通行中译名与版本待核；通称“萨瓦托报告”）。",
+      "西班牙文原版 Nunca más（1984，在西班牙发表）（B529）。"
+    ],
+    "order": "了解阿根廷当代史的重要文件，可与萨瓦托的政治论述一起看。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "报告的具体结论与参与者待核（B529 仅载概述）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B529"
+  ],
+  "year_source": "B529",
+  "author_source": "B529",
+  "related_works": [
+    "dikang",
+    "huimiezheabadong",
+    "pilongzhuyidelingyifumian"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "永不重演",
+    "steps": [
+      {
+        "title": "1984",
+        "text": "西班牙发表"
+      },
+      {
+        "title": "内容",
+        "text": "人权调查"
+      },
+      {
+        "title": "作用",
+        "text": "助力起诉"
+      },
+      {
+        "title": "同年",
+        "text": "获塞万提斯奖"
+      }
+    ]
+  }
+}

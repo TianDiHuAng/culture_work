@@ -1,0 +1,94 @@
+{
+  "id": "renyuchilun",
+  "title": "人与齿轮",
+  "original_title": "Hombres y engranajes",
+  "region": "阿根廷",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "论著",
+  "genre_group": "散文",
+  "language": "西班牙语",
+  "author_id": "sawato",
+  "author_name": "萨瓦托",
+  "year_display": "1951年",
+  "year_sort": 1951,
+  "background": [
+    "成书（B529）：\"Sábato subsequently published nonfiction works such as Hombres y engranajes (1951; “Men and Gears”), examining the myth of progress and the use of machine technology as a model for social structures, and Heterodoxia (1953; “Heterodoxy”), on the problems of modern civilization and what Sábato saw as an attendant loss of earlier moral and metaphysical foundations.\""
+  ],
+  "outline": [
+    "1951 年出版；英译题为 Men and Gears（B529）。",
+    "非虚构作品，考察进步的神话以及把机器技术当作社会结构模型的做法（B529）。",
+    "具体篇目与内容 B529 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "萨瓦托",
+      "identity": "作者",
+      "note": "考察进步的神话与机器技术作为社会结构的模型；B529 未载具体内容"
+    }
+  ],
+  "themes": [
+    "进步的神话（B529）。",
+    "机器技术被当作社会结构的模型（B529）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ernesto Sábato — Encyclopaedia Britannica》（B529）：\"Hombres y engranajes (1951; “Men and Gears”), examining the myth of progress and the use of machine technology as a model for social structures\"",
+      "source": "B529"
+    },
+    {
+      "text": "B529：与《异端》（1953）并列为萨瓦托的非虚构作品（nonfiction works）。",
+      "source": "B529"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "哲学与社会论述的抽象性。",
+      "B529 未载具体内容，其他难点待核。"
+    ],
+    "editions": [
+      "暂译《人与齿轮》（通行中译名与版本待核）。",
+      "西班牙文原版 Hombres y engranajes（1951）（B529 未载英译出版信息）。"
+    ],
+    "order": "可与《异端》一起读，了解萨瓦托的哲学与社会观点。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "具体篇目与内容待核（B529 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B529"
+  ],
+  "year_source": "B529",
+  "author_source": "B529",
+  "related_works": [
+    "dikang",
+    "huimiezheabadong",
+    "pilongzhuyidelingyifumian"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "人与齿轮",
+    "cards": [
+      {
+        "title": "1951",
+        "text": "出版"
+      },
+      {
+        "title": "非虚构",
+        "text": "论著"
+      },
+      {
+        "title": "主题",
+        "text": "进步的神话"
+      },
+      {
+        "title": "机器技术",
+        "text": "社会结构模型"
+      }
+    ]
+  }
+}
