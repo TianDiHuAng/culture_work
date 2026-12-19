@@ -1,0 +1,98 @@
+{
+  "id": "yirichangyubainian",
+  "title": "一日长于百年",
+  "original_title": "I dolshe veka dlitsya den（英译 The Day Lasts More Than a Hundred Years）",
+  "region": "吉尔吉斯斯坦",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "aitematuofu",
+  "author_name": "钦吉兹·艾特玛托夫",
+  "year_display": "1981年",
+  "year_sort": 1981,
+  "background": [
+    "成书（B564）：\"Subsequent novels, written originally in Russian, include I dolshe veka dlitsya den (1981; The Day Lasts More Than a Hundred Years), which blends Central Asian folklore traditions with science fiction\"",
+    "此前艾特玛托夫最重要的作品多为最初用吉尔吉斯语写成的中短篇（B564）。"
+  ],
+  "outline": [
+    "1981 年出版，是艾特玛托夫后来原用俄语写作的小说之一（B564）。",
+    "小说把中亚民间传说传统与科幻结合起来（B564）。",
+    "情节细节 B564 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "钦吉兹·艾特玛托夫",
+      "identity": "作者",
+      "note": "兼用俄语和吉尔吉斯语写作（B564）。"
+    }
+  ],
+  "themes": [
+    "中亚民间传说传统（B564）。",
+    "科幻（B564）。"
+  ],
+  "influence": [
+    {
+      "text": "《Chingiz Aitmatov — Encyclopaedia Britannica》（B564）：\"I dolshe veka dlitsya den (1981; The Day Lasts More Than a Hundred Years), which blends Central Asian folklore traditions with science fiction\"",
+      "source": "B564"
+    },
+    {
+      "text": "B564：此后他又写了《断头台》（1986）和《卡桑德拉的印记》（1995）。",
+      "source": "B564"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "民间传说与科幻交织的结构。"
+    ],
+    "editions": [
+      "通行中译《一日长于百年》（版本待核）。",
+      "俄文原版 I dolshe veka dlitsya den（1981）；英译 The Day Lasts More Than a Hundred Years（B564）。"
+    ],
+    "order": "艾特玛托夫后期小说的代表作。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B564"
+  ],
+  "year_source": "B564",
+  "author_source": "B564",
+  "related_works": [
+    "bailunchuan",
+    "bielegulisalei",
+    "diyijiaolaoshi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "一日长于百年",
+    "cards": [
+      {
+        "title": "1981",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "语种",
+        "text": "原用俄语写作"
+      },
+      {
+        "title": "手法",
+        "text": "中亚民间传说 + 科幻"
+      },
+      {
+        "title": "时期",
+        "text": "后期小说"
+      }
+    ]
+  }
+}

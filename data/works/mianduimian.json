@@ -1,0 +1,93 @@
+{
+  "id": "mianduimian",
+  "title": "面对面",
+  "original_title": "Litsom k litsu（英译 Face to Face）",
+  "region": "吉尔吉斯斯坦",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "吉尔吉斯语",
+  "author_id": "aitematuofu",
+  "author_name": "钦吉兹·艾特玛托夫",
+  "year_display": "1957年",
+  "year_sort": 1957,
+  "background": [
+    "成书（B564）：\"Among Aytmatov’s most important works are Trudnaya pereprava (1956; “A Difficult Passage”), Litsom k litsu (1957; “Face to Face”), Jamila (1958; Eng. trans. Jamilia), Pervy uchitel (1967; “The First Teacher”), Proshchay, Gulsary! (1967; Farewell, Gulsary!), and Bely parokhod (1970; The White Ship, also published as The White Steamship).\""
+  ],
+  "outline": [
+    "1957 年出版，B564 把它列在艾特玛托夫最重要的作品之中（B564）。",
+    "本书的情节 B564 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "钦吉兹·艾特玛托夫",
+      "identity": "作者",
+      "note": "1952 年开始文学生涯（B564）。"
+    }
+  ],
+  "themes": [
+    "B564 未载本书主题，待核。",
+    "艾特玛托夫早期作品的共同主题：爱情与友谊、战时的考验、吉尔吉斯青年的解放（B564）。"
+  ],
+  "influence": [
+    {
+      "text": "《Chingiz Aitmatov — Encyclopaedia Britannica》（B564）：\"Litsom k litsu (1957; “Face to Face”)\"",
+      "source": "B564"
+    },
+    {
+      "text": "B564：他的许多故事有英译，收入 Piebald Dog Running Along the Shore, and Other Stories（1989）和 Mother Earth, and Other Stories（1989）。",
+      "source": "B564"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B564 仅列书名与总评）。"
+    ],
+    "editions": [
+      "通行中译名《面对面》与版本待核。",
+      "原文 Litsom k litsu（1957）；英译 Face to Face（B564）。"
+    ],
+    "order": "艾特玛托夫早期作品，可与《查米莉亚》连读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节待核。",
+    "体裁与原文语种据 B564 总述推断。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B564"
+  ],
+  "year_source": "B564",
+  "author_source": "B564",
+  "related_works": [
+    "bailunchuan",
+    "bielegulisalei",
+    "diyijiaolaoshi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "面对面",
+    "cards": [
+      {
+        "title": "1957",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "中短篇小说"
+      },
+      {
+        "title": "地位",
+        "text": "最重要的作品之一"
+      },
+      {
+        "title": "次年",
+        "text": "《查米莉亚》1958"
+      }
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "kasangdelayinji",
+  "title": "卡桑德拉的印记",
+  "original_title": "Tavro Kassandry（英译 The Mark of Cassandra）",
+  "region": "吉尔吉斯斯坦",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "aitematuofu",
+  "author_name": "钦吉兹·艾特玛托夫",
+  "year_display": "1995年",
+  "year_sort": 1995,
+  "background": [
+    "成书（B564）：\"as well as Plakha (1986; The Place of the Skull) and Tavro Kassandry (1995; “The Mark of Cassandra”)\"",
+    "B564 把它与《一日长于百年》《断头台》并列为艾特玛托夫后来原用俄语写作的小说（B564）。"
+  ],
+  "outline": [
+    "1995 年出版，是艾特玛托夫后来原用俄语写作的小说之一（B564）。",
+    "情节内容 B564 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "钦吉兹·艾特玛托夫",
+      "identity": "作者",
+      "note": "1990 年代起任吉尔吉斯驻欧盟及若干欧洲国家大使（B564）。"
+    }
+  ],
+  "themes": [
+    "B564 未载主题，待核。",
+    "后期小说（B564）。"
+  ],
+  "influence": [
+    {
+      "text": "《Chingiz Aitmatov — Encyclopaedia Britannica》（B564）：\"and Tavro Kassandry (1995; “The Mark of Cassandra”)\"",
+      "source": "B564"
+    },
+    {
+      "text": "B564：艾特玛托夫后来的小说原用俄语写作，此书是其中最晚的一部。",
+      "source": "B564"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B564 仅列书名）。"
+    ],
+    "editions": [
+      "通行中译名《卡桑德拉的印记》为暂译，版本待核。",
+      "俄文原版 Tavro Kassandry（1995）；英译 The Mark of Cassandra（B564）。"
+    ],
+    "order": "可在读《一日长于百年》《断头台》之后参看。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B564"
+  ],
+  "year_source": "B564",
+  "author_source": "B564",
+  "related_works": [
+    "bailunchuan",
+    "bielegulisalei",
+    "diyijiaolaoshi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "卡桑德拉的印记",
+    "cards": [
+      {
+        "title": "1995",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "语种",
+        "text": "原用俄语写作"
+      },
+      {
+        "title": "前作",
+        "text": "《断头台》1986"
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "pandengfushishan",
+  "title": "攀登富士山",
+  "original_title": "Voskhozhdenie na Fudziyamu（英译 The Ascent of Mount Fuji）",
+  "region": "吉尔吉斯斯坦",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "剧本",
+  "genre_group": "戏剧",
+  "language": "俄语",
+  "author_id": "aitematuofu",
+  "author_name": "钦吉兹·艾特玛托夫",
+  "year_display": "1973年（首演）",
+  "year_sort": 1973,
+  "background": [
+    "成书（B564）：\"He also cowrote, with Kaltai Mukhamedzhanov, Voskhozhdenie na Fudziyamu (first performed 1973; The Ascent of Mount Fuji), a play considered provocative during the Soviet era for its examination of the themes of authority and dissent.\""
+  ],
+  "outline": [
+    "1973 年首演，是艾特玛托夫与卡尔泰·穆哈梅德扎诺夫合写的剧本（B564）。",
+    "该剧因考察权威与异见的主题，在苏联时代被视为具有挑衅性（B564）。",
+    "情节内容 B564 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "钦吉兹·艾特玛托夫",
+      "identity": "作者之一",
+      "note": "与穆哈梅德扎诺夫合写此剧（B564）。"
+    },
+    {
+      "name": "卡尔泰·穆哈梅德扎诺夫",
+      "identity": "合作者",
+      "note": "与艾特玛托夫合写此剧（B564）。"
+    }
+  ],
+  "themes": [
+    "权威与异见（B564）。",
+    "B564 未载其余主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Chingiz Aitmatov — Encyclopaedia Britannica》（B564）：\"a play considered provocative during the Soviet era for its examination of the themes of authority and dissent\"",
+      "source": "B564"
+    },
+    {
+      "text": "B564：艾特玛托夫 1967 年成为苏联作家协会执行委员会成员，此剧仍因触及权威与异见而被视为挑衅。",
+      "source": "B564"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B564 仅载一句）。"
+    ],
+    "editions": [
+      "通行中译《攀登富士山》（版本待核）。",
+      "原文 Voskhozhdenie na Fudziyamu（1973 年首演）；英译 The Ascent of Mount Fuji（B564）。"
+    ],
+    "order": "可在读艾特玛托夫的小说之后参看。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "语种为通说（俄语），B564 未载。",
+    "情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B564"
+  ],
+  "year_source": "B564",
+  "author_source": "B564",
+  "related_works": [
+    "bailunchuan",
+    "bielegulisalei",
+    "diyijiaolaoshi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "攀登富士山",
+    "cards": [
+      {
+        "title": "1973",
+        "text": "首演"
+      },
+      {
+        "title": "体裁",
+        "text": "剧本"
+      },
+      {
+        "title": "合著",
+        "text": "卡尔泰·穆哈梅德扎诺夫"
+      },
+      {
+        "title": "主题",
+        "text": "权威与异见"
+      },
+      {
+        "title": "评价",
+        "text": "苏联时代的挑衅之作"
+      }
+    ]
+  }
+}

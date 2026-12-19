@@ -1,0 +1,100 @@
+{
+  "id": "qunshanyucaoyuandegushi",
+  "title": "群山与草原的故事",
+  "original_title": "Povesti gor i stepey（英译 Tales of the Mountains and Steppes）",
+  "region": "吉尔吉斯斯坦",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "吉尔吉斯语",
+  "author_id": "aitematuofu",
+  "author_name": "钦吉兹·艾特玛托夫",
+  "year_display": "1963年",
+  "year_sort": 1963,
+  "background": [
+    "成书（B564）：\"He achieved major recognition with the collection of short stories Povesti gor i stepey (1963; Tales of the Mountains and Steppes), for which he was awarded the Lenin Prize in 1963.\"",
+    "艾特玛托夫 1952 年开始文学生涯，1959 年起为《真理报》撰稿，任该报在吉尔吉斯的记者（B564）。"
+  ],
+  "outline": [
+    "1963 年出版，是一部短篇小说集（B564）。",
+    "艾特玛托夫以此书获得重大承认，并获 1963 年列宁奖（B564）。",
+    "他的作品多为长的短篇和中篇小说，许多最初用吉尔吉斯语写成；主题有爱情与友谊、战时的考验与英勇，以及吉尔吉斯青年从束缚性的习俗和传统中解放出来（B564）。",
+    "集中各篇 B564 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "钦吉兹·艾特玛托夫",
+      "identity": "作者",
+      "note": "以此书获得重大承认（B564）。"
+    }
+  ],
+  "themes": [
+    "爱情与友谊（B564，就其早期作品总评而言）。",
+    "吉尔吉斯青年从束缚性习俗中的解放（B564）。"
+  ],
+  "influence": [
+    {
+      "text": "《Chingiz Aitmatov — Encyclopaedia Britannica》（B564）：\"He achieved major recognition with the collection of short stories Povesti gor i stepey (1963; Tales of the Mountains and Steppes), for which he was awarded the Lenin Prize in 1963.\"",
+      "source": "B564"
+    },
+    {
+      "text": "B564：他最重要的作品中有多部中短篇，如《查米莉亚》《第一位教师》《别了，古利萨雷！》和《白轮船》。",
+      "source": "B564"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "各篇内容待核（B564 未分述）。"
+    ],
+    "editions": [
+      "通行中译名《群山与草原的故事》为暂译，版本待核。",
+      "原文 Povesti gor i stepey（1963）；英译 Tales of the Mountains and Steppes（B564）。"
+    ],
+    "order": "艾特玛托夫成名之作，可作入门。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "集中篇目待核。",
+    "原文语种据 B564 总述推断。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B564"
+  ],
+  "year_source": "B564",
+  "author_source": "B564",
+  "related_works": [
+    "bailunchuan",
+    "bielegulisalei",
+    "diyijiaolaoshi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "群山与草原的故事",
+    "cards": [
+      {
+        "title": "1963",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "短篇小说集"
+      },
+      {
+        "title": "作用",
+        "text": "获得重大承认"
+      },
+      {
+        "title": "同年",
+        "text": "获列宁奖"
+      },
+      {
+        "title": "时期",
+        "text": "文学生涯早期"
+      }
+    ]
+  }
+}
