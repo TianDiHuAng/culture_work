@@ -1,0 +1,111 @@
+{
+  "id": "guangkuodefuditiaotiaoxiaolu",
+  "title": "广阔的腹地：条条小路",
+  "original_title": "Grande Sertão: Veredas",
+  "region": "巴西",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "葡萄牙语",
+  "author_id": "jimaliangsiluosa",
+  "author_name": "吉马良斯·罗萨",
+  "year_display": "1956年",
+  "year_sort": 1956,
+  "background": [
+    "地位（B527）：\"His monumental epic novel, Grande Sertão: Veredas (1956; The Devil to Pay in the Backlands), firmly established his international reputation.\"",
+    "背景（B527）：\"His portrayal of the conflicts of the Brazilian backlanders in his native state of Minas Gerais reflects the problems of an isolated rural society in adjusting to a modern urban world.\""
+  ],
+  "outline": [
+    "1956 年出版；英译本题为 The Devil to Pay in the Backlands（B527）。",
+    "一部纪念碑式的史诗小说（B527）。",
+    "它牢固地确立了罗萨的国际声誉（B527）。",
+    "罗萨描写故乡米纳斯吉拉斯州巴西腹地居民的冲突，反映一个孤立的乡村社会在适应现代城市世界时的问题（B527，就作者整体而言）。",
+    "其散文风格源自腹地的口头传统（B527，就作者整体而言）。",
+    "情节与人物 B527 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B527 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "腹地居民的冲突（B527，就作者整体而言）。",
+    "孤立的乡村社会如何适应现代城市世界（B527）。",
+    "口头传统与创新的散文（B527）。"
+  ],
+  "influence": [
+    {
+      "text": "《João Guimarães Rosa — Encyclopaedia Britannica》（B527）：\"His monumental epic novel, Grande Sertão: Veredas (1956; The Devil to Pay in the Backlands), firmly established his international reputation.\"",
+      "source": "B527"
+    },
+    {
+      "text": "B527：\"His portrayal of the conflicts of the Brazilian backlanders in his native state of Minas Gerais reflects the problems of an isolated rural society in adjusting to a modern urban world.\"",
+      "source": "B527"
+    },
+    {
+      "text": "B527 快览栏：Notable Works 列“Sagarana”与“The Devil to Pay in the Backlands”。",
+      "source": "B527"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "源自口头传统的革新散文，语言实验性强。",
+      "篇幅宏大（B527 称之为纪念碑式的史诗小说，未载篇幅）。",
+      "巴西腹地的社会与历史背景。"
+    ],
+    "editions": [
+      "通行中译《广阔的腹地：条条小路》（译名与版本待核）。",
+      "葡萄牙文原版 Grande Sertão: Veredas（1956）；英译 The Devil to Pay in the Backlands（B527）。"
+    ],
+    "order": "罗萨的首选，是其国际声誉所系。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节与人物待核（B527 仅载评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B527"
+  ],
+  "year_source": "B527",
+  "author_source": "B527",
+  "related_works": [
+    "sajialana",
+    "wudaotuan",
+    "zuichudegushi"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "广阔的腹地：条条小路",
+    "root": {
+      "label": "史诗小说"
+    },
+    "children": [
+      {
+        "label": "1956",
+        "sub": "出版"
+      },
+      {
+        "label": "纪念碑式",
+        "sub": "史诗"
+      },
+      {
+        "label": "国际声誉",
+        "sub": "牢固确立"
+      },
+      {
+        "label": "腹地",
+        "sub": "米纳斯吉拉斯"
+      },
+      {
+        "label": "风格",
+        "sub": "口头传统"
+      }
+    ]
+  }
+}

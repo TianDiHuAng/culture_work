@@ -1,0 +1,104 @@
+{
+  "id": "jing",
+  "title": "井",
+  "original_title": "El pozo",
+  "region": "乌拉圭",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "西班牙语",
+  "author_id": "aoneidi",
+  "author_name": "奥内蒂",
+  "year_display": "1939年",
+  "year_sort": 1939,
+  "background": [
+    "成书（B526）：\"His first published work, the novella El pozo (1939; The Pit), treats the aimless life of a man lost within a city where he is unable to communicate with others.\"",
+    "地位（B526）：\"The book’s complex fusion of reality with fantasy and inner experience makes it one of the first distinctively modern Spanish American novels.\""
+  ],
+  "outline": [
+    "奥内蒂出版的第一部作品，1939 年问世；英译本题为 The Pit（B526）。",
+    "写一个在城市里迷失的男人漫无目的的生活：他无法与别人沟通（B526）。",
+    "该书把现实与幻想、内心经验复杂地融为一体，使它成为最早具有鲜明现代特色的西班牙语美洲小说之一（B526）。",
+    "主人公姓名与情节细节 B526 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "男人",
+      "identity": "主人公",
+      "note": "迷失在城市里，无法与他人沟通；B526 未载姓名"
+    }
+  ],
+  "themes": [
+    "孤独与无法沟通：一个迷失在城市中的人（B526）。",
+    "现实、幻想与内心经验的融合（B526）。",
+    "现代城市生活的衰败（B526，就作者整体而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Juan Carlos Onetti — Encyclopaedia Britannica》（B526）：\"His first published work, the novella El pozo (1939; The Pit), treats the aimless life of a man lost within a city where he is unable to communicate with others.\"",
+      "source": "B526"
+    },
+    {
+      "text": "B526：\"The book’s complex fusion of reality with fantasy and inner experience makes it one of the first distinctively modern Spanish American novels.\"",
+      "source": "B526"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "现实与幻想、内心经验交织的叙述。",
+      "B526 未载更多情节信息，其他难点待核。"
+    ],
+    "editions": [
+      "通行中译《井》（译名与版本待核）。",
+      "西班牙文原版 El pozo（1939）；英译 The Pit（B526）。"
+    ],
+    "order": "奥内蒂的起点，可按《井》→《短暂的生命》→《造船厂》的顺序读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "主人公姓名与情节待核（B526 仅载概述）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B526"
+  ],
+  "year_source": "B526",
+  "author_source": "B526",
+  "related_works": [
+    "duanzandeshengming",
+    "rucikepaodediyu",
+    "shoushiren"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "井",
+    "root": {
+      "label": "第一部作品"
+    },
+    "children": [
+      {
+        "label": "1939",
+        "sub": "出版"
+      },
+      {
+        "label": "中篇",
+        "sub": "小说"
+      },
+      {
+        "label": "孤独",
+        "sub": "无法沟通"
+      },
+      {
+        "label": "现实与幻想",
+        "sub": "融合"
+      },
+      {
+        "label": "现代",
+        "sub": "西语美洲小说"
+      }
+    ]
+  }
+}

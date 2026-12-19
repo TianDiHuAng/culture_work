@@ -1,0 +1,115 @@
+{
+  "id": "duanzandeshengming",
+  "title": "短暂的生命",
+  "original_title": "La vida breve",
+  "region": "乌拉圭",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "西班牙语",
+  "author_id": "aoneidi",
+  "author_name": "奥内蒂",
+  "year_display": "1950年",
+  "year_sort": 1950,
+  "background": [
+    "地位（B526）：\"In his best-known novel, La vida breve (1950; A Brief Life), he creates the mythical city of Santa María, which is also the setting of several subsequent novels.\"",
+    "情节（B526）：\"The book’s unhappy narrator fantasizes about living as another person but always encounters the same emptiness and helplessness that drove him to escape into fantasy in the first place.\"",
+    "技巧（B526）：\"This book, too, was technically innovative in its interweaving of fictions upon fictions as the main character’s personality progressively disintegrates.\""
+  ],
+  "outline": [
+    "1950 年出版；英译本题为 A Brief Life（B526）。",
+    "奥内蒂最著名的小说（B526）。",
+    "在书中他创造了神话般的城市圣玛丽亚（Santa María），此后好几部小说也以它为背景（B526）。",
+    "书中不幸福的叙述者幻想以另一个人的身份生活，却总是碰到当初逼他逃入幻想的同样的空虚与无助（B526）。",
+    "小说在技巧上也有创新：虚构叠着虚构地交织，主人公的人格逐步瓦解（B526）。",
+    "人物姓名与情节细节 B526 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "叙述者",
+      "identity": "主人公",
+      "note": "不幸福，幻想以另一个人的身份生活；B526 未载姓名"
+    }
+  ],
+  "themes": [
+    "幻想与逃避：幻想成为另一个人，却逃不出空虚与无助（B526）。",
+    "人格的瓦解：虚构叠着虚构（B526）。",
+    "圣玛丽亚：神话般的城市，一个虚构的文学地理（B526）。"
+  ],
+  "influence": [
+    {
+      "text": "《Juan Carlos Onetti — Encyclopaedia Britannica》（B526）：\"In his best-known novel, La vida breve (1950; A Brief Life), he creates the mythical city of Santa María, which is also the setting of several subsequent novels.\"",
+      "source": "B526"
+    },
+    {
+      "text": "B526：\"The book’s unhappy narrator fantasizes about living as another person but always encounters the same emptiness and helplessness that drove him to escape into fantasy in the first place.\"",
+      "source": "B526"
+    },
+    {
+      "text": "B526：\"This book, too, was technically innovative in its interweaving of fictions upon fictions as the main character’s personality progressively disintegrates.\"",
+      "source": "B526"
+    },
+    {
+      "text": "B526：创作此书时（1943—1955），奥内蒂住在布宜诺斯艾利斯，任记者。",
+      "source": "B526"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "虚构与真实层层交叠、叙述者人格逐步瓦解的结构。",
+      "人物不幸福、情绪压抑的基调。"
+    ],
+    "editions": [
+      "通行中译《短暂的生命》（译名与版本待核）。",
+      "西班牙文原版 La vida breve（1950）；英译 A Brief Life（B526）。"
+    ],
+    "order": "奥内蒂最著名的小说，建议作为首选；读完再读《造船厂》《收尸人》。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "人物姓名与情节细节待核（B526 仅载概述）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B526"
+  ],
+  "year_source": "B526",
+  "author_source": "B526",
+  "related_works": [
+    "jing",
+    "rucikepaodediyu",
+    "shoushiren"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "短暂的生命",
+    "root": {
+      "label": "圣玛丽亚"
+    },
+    "children": [
+      {
+        "label": "1950",
+        "sub": "出版"
+      },
+      {
+        "label": "最著名",
+        "sub": "小说"
+      },
+      {
+        "label": "叙述者",
+        "sub": "幻想成他人"
+      },
+      {
+        "label": "虚构",
+        "sub": "叠着虚构"
+      },
+      {
+        "label": "人格",
+        "sub": "逐步瓦解"
+      }
+    ]
+  }
+}

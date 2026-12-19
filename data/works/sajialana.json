@@ -1,0 +1,102 @@
+{
+  "id": "sajialana",
+  "title": "萨加拉纳",
+  "original_title": "Sagarana",
+  "region": "巴西",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "葡萄牙语",
+  "author_id": "jimaliangsiluosa",
+  "author_name": "吉马良斯·罗萨",
+  "year_display": "1946年",
+  "year_sort": 1946,
+  "background": [
+    "成书（B527）：\"With the publication of Sagarana (1946), a collection of short stories set in the sertão, Guimarães Rosa was hailed as a major force in Brazilian literature.\""
+  ],
+  "outline": [
+    "1946 年出版（B527）。",
+    "一部以巴西腹地为背景的短篇小说集（B527）。",
+    "随着该书的出版，罗萨被誉为巴西文学的一支主要力量（B527）。",
+    "快览栏把它列为代表作之一（B527）。",
+    "篇目与内容 B527 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B527 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "腹地：巴西内陆地区的生活（B527）。",
+    "口头传统滋养的创新散文风格（B527，就作者整体而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《João Guimarães Rosa — Encyclopaedia Britannica》（B527）：\"With the publication of Sagarana (1946), a collection of short stories set in the sertão, Guimarães Rosa was hailed as a major force in Brazilian literature.\"",
+      "source": "B527"
+    },
+    {
+      "text": "B527 快览栏：Notable Works 列“Sagarana”与“The Devil to Pay in the Backlands”。",
+      "source": "B527"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B527 未载篇目与内容信息，阅读难点待核。"
+    ],
+    "editions": [
+      "通行中译《萨加拉纳》（译名与版本待核）。",
+      "葡萄牙文原版 Sagarana（1946）（B527 未载英译出版信息）。"
+    ],
+    "order": "罗萨的起点，可与《广阔的腹地：条条小路》对读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "篇目与内容待核（B527 仅载书名与年份）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B527"
+  ],
+  "year_source": "B527",
+  "author_source": "B527",
+  "related_works": [
+    "guangkuodefuditiaotiaoxiaolu",
+    "wudaotuan",
+    "zuichudegushi"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "萨加拉纳",
+    "root": {
+      "label": "短篇小说集"
+    },
+    "children": [
+      {
+        "label": "1946",
+        "sub": "出版"
+      },
+      {
+        "label": "背景",
+        "sub": "巴西腹地"
+      },
+      {
+        "label": "赞誉",
+        "sub": "一支主要力量"
+      },
+      {
+        "label": "快览栏",
+        "sub": "代表作"
+      },
+      {
+        "label": "体裁",
+        "sub": "短篇"
+      }
+    ]
+  }
+}

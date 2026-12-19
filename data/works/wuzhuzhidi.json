@@ -1,0 +1,97 @@
+{
+  "id": "wuzhuzhidi",
+  "title": "无主之地",
+  "original_title": "Tierra de nadie",
+  "region": "乌拉圭",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "西班牙语",
+  "author_id": "aoneidi",
+  "author_name": "奥内蒂",
+  "year_display": "1942年",
+  "year_sort": 1942,
+  "background": [
+    "成书（B526）：\"In the novel Tierra de nadie (1942; No Man’s Land) Onetti again presents a nihilistic view of city life devoid of any spiritual meaning.\""
+  ],
+  "outline": [
+    "1942 年出版；英译本题为 No Man’s Land（B526）。",
+    "奥内蒂再次呈现一种虚无主义的城市生活图景：其中没有任何精神意义（B526）。",
+    "情节与人物 B526 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B526 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "城市生活的虚无：毫无精神意义（B526）。",
+    "存在的困境（B526，就作者整体而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Juan Carlos Onetti — Encyclopaedia Britannica》（B526）：\"In the novel Tierra de nadie (1942; No Man’s Land) Onetti again presents a nihilistic view of city life devoid of any spiritual meaning.\"",
+      "source": "B526"
+    },
+    {
+      "text": "B526：\"Onetti again presents a nihilistic view of city life\"（再次呈现虚无主义的城市生活图景）。",
+      "source": "B526"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B526 未载情节信息，阅读难点待核。"
+    ],
+    "editions": [
+      "暂译《无主之地》（通行中译名与版本待核）。",
+      "西班牙文原版 Tierra de nadie（1942）；英译 No Man’s Land（B526）。"
+    ],
+    "order": "奥内蒂的第二部小说，可在《井》之后读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节、人物与主题待核（B526 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B526"
+  ],
+  "year_source": "B526",
+  "author_source": "B526",
+  "related_works": [
+    "duanzandeshengming",
+    "jing",
+    "rucikepaodediyu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "无主之地",
+    "cards": [
+      {
+        "title": "1942",
+        "text": "出版"
+      },
+      {
+        "title": "长篇",
+        "text": "小说"
+      },
+      {
+        "title": "虚无",
+        "text": "城市生活"
+      },
+      {
+        "title": "无精神意义",
+        "text": "B526"
+      },
+      {
+        "title": "情节",
+        "text": "B526 未载，待核"
+      }
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "zuichudegushi",
+  "title": "最初的故事",
+  "original_title": "Primeiras Estórias",
+  "region": "巴西",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "葡萄牙语",
+  "author_id": "jimaliangsiluosa",
+  "author_name": "吉马良斯·罗萨",
+  "year_display": "1962年",
+  "year_sort": 1962,
+  "background": [
+    "成书（B527）：\"Turning exclusively to the short story, Guimarães Rosa published several more collections before his death, notably Primeiras Estórias (1962; The Third Bank of the River).\""
+  ],
+  "outline": [
+    "1962 年出版；英译本题为 The Third Bank of the River（B527）。",
+    "罗萨专门转向短篇小说之后，去世前出版的数部集子中最著名的一部（B527）。",
+    "篇目与内容 B527 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B527 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "短篇小说：罗萨晚年专门转向的体裁（B527）。",
+    "腹地与口头传统（B527，就作者整体而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《João Guimarães Rosa — Encyclopaedia Britannica》（B527）：\"Turning exclusively to the short story, Guimarães Rosa published several more collections before his death, notably Primeiras Estórias (1962; The Third Bank of the River).\"",
+      "source": "B527"
+    },
+    {
+      "text": "B527：\"Turning exclusively to the short story, Guimarães Rosa published several more collections before his death\"（去世前的数部短篇集之一）。",
+      "source": "B527"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B527 未载篇目与内容信息，阅读难点待核。"
+    ],
+    "editions": [
+      "暂译《最初的故事》（通行中译名与版本待核）。",
+      "葡萄牙文原版 Primeiras Estórias（1962）；英译 The Third Bank of the River（B527）。"
+    ],
+    "order": "可在《广阔的腹地：条条小路》之后读，看罗萨的短篇。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "篇目与内容待核（B527 仅载书名与年份）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B527"
+  ],
+  "year_source": "B527",
+  "author_source": "B527",
+  "related_works": [
+    "guangkuodefuditiaotiaoxiaolu",
+    "sajialana",
+    "wudaotuan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "最初的故事",
+    "cards": [
+      {
+        "title": "1962",
+        "text": "出版"
+      },
+      {
+        "title": "短篇集",
+        "text": "转向短篇后"
+      },
+      {
+        "title": "英译题",
+        "text": "“河的第三岸”"
+      },
+      {
+        "title": "篇目",
+        "text": "B527 未载，待核"
+      }
+    ]
+  }
+}

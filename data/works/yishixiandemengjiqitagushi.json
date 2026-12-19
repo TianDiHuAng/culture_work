@@ -1,0 +1,93 @@
+{
+  "id": "yishixiandemengjiqitagushi",
+  "title": "已实现的梦及其他故事",
+  "original_title": "Un sueño realizado y otros cuentos",
+  "region": "乌拉圭",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "西班牙语",
+  "author_id": "aoneidi",
+  "author_name": "奥内蒂",
+  "year_display": "1951年",
+  "year_sort": 1951,
+  "background": [
+    "成书（B526）：\"Onetti’s collections of short stories include Un sueño realizado y otros cuentos (1951; “A Dream Fulfilled and Other Stories”) and El infierno tan temido (1962; “The Most Feared Hell”).\""
+  ],
+  "outline": [
+    "1951 年出版；英译题为 A Dream Fulfilled and Other Stories（B526）。",
+    "B526 提到的奥内蒂两部短篇小说集之一（另一部为《如此可怕的地狱》）。",
+    "篇目与内容 B526 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B526 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "梦与幻想（据书名推断，待核）。",
+    "城市生活中的孤独与逃避（B526，就作者整体而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Juan Carlos Onetti — Encyclopaedia Britannica》（B526）：\"Onetti’s collections of short stories include Un sueño realizado y otros cuentos (1951; “A Dream Fulfilled and Other Stories”)\"",
+      "source": "B526"
+    },
+    {
+      "text": "B526：\"The protagonists of his novels lead unhappy, isolated lives in an absurd and sordid world from which they can escape only through memories, fantasies, or death.\"（就作者主人公的总体特征而言）",
+      "source": "B526"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B526 未载篇目与内容信息，阅读难点待核。"
+    ],
+    "editions": [
+      "暂译《已实现的梦及其他故事》（通行中译名与版本待核）。",
+      "西班牙文原版 Un sueño realizado y otros cuentos（1951）（B526 未载英译出版信息）。"
+    ],
+    "order": "可与《如此可怕的地狱》一起读，作为长篇之外的补充。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "篇目与内容待核（B526 仅载书名与年份）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B526"
+  ],
+  "year_source": "B526",
+  "author_source": "B526",
+  "related_works": [
+    "duanzandeshengming",
+    "jing",
+    "rucikepaodediyu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "已实现的梦及其他故事",
+    "cards": [
+      {
+        "title": "1951",
+        "text": "出版"
+      },
+      {
+        "title": "短篇集",
+        "text": "两部之一"
+      },
+      {
+        "title": "英译题",
+        "text": "B526"
+      },
+      {
+        "title": "篇目",
+        "text": "B526 未载，待核"
+      }
+    ]
+  }
+}

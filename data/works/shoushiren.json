@@ -1,0 +1,95 @@
+{
+  "id": "shoushiren",
+  "title": "收尸人",
+  "original_title": "Juntacadáveres",
+  "region": "乌拉圭",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "西班牙语",
+  "author_id": "aoneidi",
+  "author_name": "奥内蒂",
+  "year_display": "1964年",
+  "year_sort": 1964,
+  "background": [
+    "成书（B526）：\"The novel Juntacadáveres (1964; Body Snatcher) deals with Larsen’s earlier career as a brothel keeper and his concomitant loss of innocence.\""
+  ],
+  "outline": [
+    "1964 年出版；英译本题为 Body Snatcher（B526）。",
+    "写拉森早年的经历：他当过妓院老板，并随之失去了天真（B526）。",
+    "主人公拉森与《造船厂》中的反英雄同名，本书写的是他更早的生涯（B526）。",
+    "情节细节 B526 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "拉森",
+      "identity": "主人公",
+      "note": "早年当妓院老板，随之失去天真（B526）"
+    }
+  ],
+  "themes": [
+    "天真丧失：与拉森当妓院老板的生涯相伴（B526）。",
+    "圣玛丽亚系列中的人物前史（B526）。"
+  ],
+  "influence": [
+    {
+      "text": "《Juan Carlos Onetti — Encyclopaedia Britannica》（B526）：\"The novel Juntacadáveres (1964; Body Snatcher) deals with Larsen’s earlier career as a brothel keeper and his concomitant loss of innocence.\"",
+      "source": "B526"
+    },
+    {
+      "text": "B526：与《造船厂》共用主人公拉森（Larsen），写其更早的生涯。",
+      "source": "B526"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "妓院题材与道德上的暧昧。",
+      "B526 未载更多情节信息，其他难点待核。"
+    ],
+    "editions": [
+      "通行中译《收尸人》（译名与版本待核）。",
+      "西班牙文原版 Juntacadáveres（1964）；英译 Body Snatcher（B526）。"
+    ],
+    "order": "可与《造船厂》对读，看拉森的早年与晚景。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节细节待核（B526 仅载一句概述）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B526"
+  ],
+  "year_source": "B526",
+  "author_source": "B526",
+  "related_works": [
+    "duanzandeshengming",
+    "jing",
+    "rucikepaodediyu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "收尸人",
+    "cards": [
+      {
+        "title": "1964",
+        "text": "出版"
+      },
+      {
+        "title": "长篇小说",
+        "text": "B526"
+      },
+      {
+        "title": "拉森",
+        "text": "早年当妓院老板"
+      },
+      {
+        "title": "主题",
+        "text": "天真丧失"
+      }
+    ]
+  }
+}

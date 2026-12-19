@@ -1,0 +1,109 @@
+{
+  "id": "zaochuanchang",
+  "title": "造船厂",
+  "original_title": "El astillero",
+  "region": "乌拉圭",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "西班牙语",
+  "author_id": "aoneidi",
+  "author_name": "奥内蒂",
+  "year_display": "1961年",
+  "year_sort": 1961,
+  "background": [
+    "情节（B526）：\"In his next major novel, El astillero (1961; The Shipyard), an antihero named Larsen returns to Santa María to try to revive a useless and abandoned shipyard, ending his life in futility and unheroic defeat.\"",
+    "解读（B526）：\"The book has been viewed as an ironic allegory reflecting the decay and breakdown of Uruguayan society.\""
+  ],
+  "outline": [
+    "1961 年出版；英译本题为 The Shipyard（B526）。",
+    "《短暂的生命》之后的下一部重要小说（B526）。",
+    "反英雄拉森（Larsen）回到圣玛丽亚，试图让一座毫无用处、已被废弃的造船厂起死回生，最终在徒劳与非英雄式的失败中结束一生（B526）。",
+    "该书被视为一篇反讽的寓言，反映乌拉圭社会的衰败与瓦解（B526）。",
+    "情节细节 B526 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "拉森",
+      "identity": "反英雄",
+      "note": "回到圣玛丽亚，试图复兴废弃的造船厂，以徒劳与失败告终（B526）"
+    }
+  ],
+  "themes": [
+    "徒劳与失败：反英雄的非英雄式结局（B526）。",
+    "社会寓言：乌拉圭社会的衰败与瓦解（B526）。",
+    "圣玛丽亚系列：以神话般的城市为背景（B526）。"
+  ],
+  "influence": [
+    {
+      "text": "《Juan Carlos Onetti — Encyclopaedia Britannica》（B526）：\"In his next major novel, El astillero (1961; The Shipyard), an antihero named Larsen returns to Santa María to try to revive a useless and abandoned shipyard, ending his life in futility and unheroic defeat.\"",
+      "source": "B526"
+    },
+    {
+      "text": "B526：\"The book has been viewed as an ironic allegory reflecting the decay and breakdown of Uruguayan society.\"",
+      "source": "B526"
+    },
+    {
+      "text": "B526：以《短暂的生命》中创造的神话城市圣玛丽亚为背景。",
+      "source": "B526"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "反英雄式的压抑基调与非英雄式的结局。",
+      "寓言层面的读解需要乌拉圭现代史的背景（B526 未详述）。"
+    ],
+    "editions": [
+      "通行中译《造船厂》（译名与版本待核）。",
+      "西班牙文原版 El astillero（1961）；英译 The Shipyard（B526）。"
+    ],
+    "order": "奥内蒂的代表作之一，建议在《短暂的生命》之后读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节细节待核（B526 仅载概述）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B526"
+  ],
+  "year_source": "B526",
+  "author_source": "B526",
+  "related_works": [
+    "duanzandeshengming",
+    "jing",
+    "rucikepaodediyu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "造船厂",
+    "root": {
+      "label": "拉森"
+    },
+    "children": [
+      {
+        "label": "1961",
+        "sub": "出版"
+      },
+      {
+        "label": "反英雄",
+        "sub": "回到圣玛丽亚"
+      },
+      {
+        "label": "造船厂",
+        "sub": "废弃无用"
+      },
+      {
+        "label": "结局",
+        "sub": "徒劳与失败"
+      },
+      {
+        "label": "寓言",
+        "sub": "乌拉圭社会"
+      }
+    ]
+  }
+}
