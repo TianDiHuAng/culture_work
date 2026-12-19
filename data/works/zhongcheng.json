@@ -1,0 +1,93 @@
+{
+  "id": "zhongcheng",
+  "title": "忠诚",
+  "original_title": "Loyalties",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "剧本",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "gaoersihuayi",
+  "author_name": "约翰·高尔斯华绥",
+  "year_display": "1922年",
+  "year_sort": 1922,
+  "background": [
+    "成书（B551）：\"Loyalties (1922), the best of his later plays.\"",
+    "高尔斯华绥的剧作以自然主义风格写成，通常考察某个有争议的伦理或社会问题（B551）。"
+  ],
+  "outline": [
+    "1922 年问世，B551 称它是高尔斯华绥后期剧作中最好的一部（B551）。",
+    "情节与人物 B551 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "约翰·高尔斯华绥",
+      "identity": "作者",
+      "note": "后期剧作中最好的一部出自他手（B551）。"
+    }
+  ],
+  "themes": [
+    "B551 未载主题，待核。",
+    "后期剧作的最佳之作（B551）。"
+  ],
+  "influence": [
+    {
+      "text": "《John Galsworthy — Encyclopaedia Britannica》（B551）：\"Loyalties (1922), the best of his later plays.\"",
+      "source": "B551"
+    },
+    {
+      "text": "B551：它与《银匣》《斗争》《正义》并列为作者剧作的代表。",
+      "source": "B551"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B551 仅载一句评语）。"
+    ],
+    "editions": [
+      "通行中译《忠诚》（版本待核）。",
+      "英文原版 Loyalties（1922）（B551）。"
+    ],
+    "order": "读过高尔斯华绥的主要剧作后再看。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节与人物待核（B551 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B551"
+  ],
+  "year_source": "B551",
+  "author_source": "B551",
+  "related_works": [
+    "chuzu",
+    "daoguodefalisairen",
+    "douzheng"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "忠诚",
+    "cards": [
+      {
+        "title": "1922",
+        "text": "问世"
+      },
+      {
+        "title": "体裁",
+        "text": "剧本"
+      },
+      {
+        "title": "风格",
+        "text": "自然主义"
+      },
+      {
+        "title": "地位",
+        "text": "后期剧作中最好的一部"
+      }
+    ]
+  }
+}

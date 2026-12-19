@@ -1,0 +1,101 @@
+{
+  "id": "qiaosilin",
+  "title": "乔斯林",
+  "original_title": "Jocelyn",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "gaoersihuayi",
+  "author_name": "约翰·高尔斯华绥",
+  "year_display": "1898年",
+  "year_sort": 1898,
+  "background": [
+    "成书（B551）：\"For his first works, From the Four Winds (1897), a collection of short stories, and the novel Jocelyn (1898), both published at his own expense, he used the pseudonym John Sinjohn.\""
+  ],
+  "outline": [
+    "1898 年自费出版，是高尔斯华绥最早的著作之一，与短篇集《四面来风》一样署名笔名 John Sinjohn（B551）。",
+    "情节内容 B551 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "约翰·高尔斯华绥",
+      "identity": "作者",
+      "note": "以笔名自费出版早期作品（B551）。"
+    },
+    {
+      "name": "乔斯林",
+      "identity": "题名中的人物",
+      "note": "身份与情节 B551 未载，待核。"
+    }
+  ],
+  "themes": [
+    "最早的小说试笔（B551）。",
+    "自费出版、化名刊行的青年之作（B551）。"
+  ],
+  "influence": [
+    {
+      "text": "《John Galsworthy — Encyclopaedia Britannica》（B551）：\"For his first works, From the Four Winds (1897), a collection of short stories, and the novel Jocelyn (1898), both published at his own expense, he used the pseudonym John Sinjohn.\"",
+      "source": "B551"
+    },
+    {
+      "text": "B551：1904 年的《岛国的法利赛人》才是第一部以真名出版的书。",
+      "source": "B551"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B551 仅载一句）。"
+    ],
+    "editions": [
+      "通行中译名《乔斯林》为暂译，版本待核。",
+      "英文原版 Jocelyn（1898）（B551）。"
+    ],
+    "order": "非其代表作，可在读完主要作品后参看。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B551"
+  ],
+  "year_source": "B551",
+  "author_source": "B551",
+  "related_works": [
+    "chuzu",
+    "daoguodefalisairen",
+    "douzheng"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "乔斯林",
+    "cards": [
+      {
+        "title": "1898",
+        "text": "自费出版"
+      },
+      {
+        "title": "体裁",
+        "text": "小说"
+      },
+      {
+        "title": "署名",
+        "text": "John Sinjohn"
+      },
+      {
+        "title": "地位",
+        "text": "最早的著作之一"
+      },
+      {
+        "title": "真名",
+        "text": "1904 年起"
+      }
+    ]
+  }
+}

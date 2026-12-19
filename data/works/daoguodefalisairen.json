@@ -1,0 +1,92 @@
+{
+  "id": "daoguodefalisairen",
+  "title": "岛国的法利赛人",
+  "original_title": "The Island Pharisees",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "gaoersihuayi",
+  "author_name": "约翰·高尔斯华绥",
+  "year_display": "1904年",
+  "year_sort": 1904,
+  "background": [
+    "成书（B551）：\"The Island Pharisees (1904) was the first book to appear under his own name.\""
+  ],
+  "outline": [
+    "1904 年出版，是高尔斯华绥第一部以真名出版的书；此前的《四面来风》（1897）与《乔斯林》（1898）都署名 John Sinjohn（B551）。",
+    "情节内容 B551 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "约翰·高尔斯华绥",
+      "identity": "作者",
+      "note": "从此书起用真名出版（B551）。"
+    }
+  ],
+  "themes": [
+    "作者弃用笔名的转折之作（B551）。",
+    "内容 B551 未载，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《John Galsworthy — Encyclopaedia Britannica》（B551）：\"The Island Pharisees (1904) was the first book to appear under his own name.\"",
+      "source": "B551"
+    },
+    {
+      "text": "B551：两年后《有产业的人》（1906）开写《福尔赛世家》，作者由此留名后世。",
+      "source": "B551"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B551 仅载一句）。"
+    ],
+    "editions": [
+      "通行中译《岛国的法利赛人》（版本待核）。",
+      "英文原版 The Island Pharisees（1904）（B551）。"
+    ],
+    "order": "高尔斯华绥用真名的第一部书，可在读主要作品前后参看。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B551"
+  ],
+  "year_source": "B551",
+  "author_source": "B551",
+  "related_works": [
+    "chuzu",
+    "douzheng",
+    "qiaosilin"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "岛国的法利赛人",
+    "cards": [
+      {
+        "title": "1904",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "小说"
+      },
+      {
+        "title": "署名",
+        "text": "首次用真名"
+      },
+      {
+        "title": "此前",
+        "text": "笔名 John Sinjohn"
+      }
+    ]
+  }
+}

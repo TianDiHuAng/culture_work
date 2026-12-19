@@ -1,0 +1,102 @@
+{
+  "id": "chuzu",
+  "title": "出租",
+  "original_title": "To Let",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "gaoersihuayi",
+  "author_name": "约翰·高尔斯华绥",
+  "year_display": "1921年",
+  "year_sort": 1921,
+  "background": [
+    "成书（B551）：\"The other two novels of the saga, In Chancery and To Let, trace the subsequent divorce of Soames and Irene, the second marriages they make, and the eventual romantic entanglements of their children.\""
+  ],
+  "outline": [
+    "1921 年出版，是 B551 所列《福尔赛世家》的最后一部长篇（B551）。",
+    "与《骑虎》一起写索姆斯与艾琳此后的离婚、二人各自的再婚，以及他们的子女最终的恋爱纠葛（B551）。",
+    "本书单独的情节 B551 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "索姆斯·福尔赛",
+      "identity": "主人公",
+      "note": "其子女卷入恋爱纠葛（B551）。"
+    },
+    {
+      "name": "艾琳",
+      "identity": "女主人公",
+      "note": "其子女卷入恋爱纠葛（B551）。"
+    }
+  ],
+  "themes": [
+    "第二代人最终的恋爱纠葛（B551）。",
+    "离婚与再婚之后的两家关系（B551）。"
+  ],
+  "influence": [
+    {
+      "text": "《John Galsworthy — Encyclopaedia Britannica》（B551）：\"The other two novels of the saga, In Chancery and To Let, trace the subsequent divorce of Soames and Irene, the second marriages they make, and the eventual romantic entanglements of their children.\"",
+      "source": "B551"
+    },
+    {
+      "text": "B551：一战后的福尔赛家族故事在《现代喜剧》三部曲中延续。",
+      "source": "B551"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "须先读《有产业的人》与《骑虎》了解人物关系。"
+    ],
+    "editions": [
+      "通行中译《出租》（版本待核）。",
+      "英文原版 To Let（1921）（B551）。"
+    ],
+    "order": "《福尔赛世家》第三部，接在《骑虎》之后读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "单独情节待核（B551 与《骑虎》合并描述）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B551"
+  ],
+  "year_source": "B551",
+  "author_source": "B551",
+  "related_works": [
+    "daoguodefalisairen",
+    "douzheng",
+    "qiaosilin"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "出租",
+    "cards": [
+      {
+        "title": "1921",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "系列",
+        "text": "《福尔赛世家》末部"
+      },
+      {
+        "title": "内容",
+        "text": "子女的恋爱纠葛"
+      },
+      {
+        "title": "前情",
+        "text": "《骑虎》1920"
+      }
+    ]
+  }
+}

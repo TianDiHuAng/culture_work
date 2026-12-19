@@ -1,0 +1,98 @@
+{
+  "id": "yinxia",
+  "title": "银匣",
+  "original_title": "The Silver Box",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪初",
+  "genre": "剧本",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "gaoersihuayi",
+  "author_name": "约翰·高尔斯华绥",
+  "year_display": "1906年",
+  "year_sort": 1906,
+  "background": [
+    "成书（B551）：\"They include The Silver Box (1906), which, like many of his other works, has a legal theme and depicts a bitter contrast of the law’s treatment of the rich and the poor\"",
+    "高尔斯华绥的剧作以自然主义风格写成，通常考察某个有争议的伦理或社会问题（B551）。"
+  ],
+  "outline": [
+    "1906 年问世（B551）。",
+    "和作者的许多其他作品一样以法律为主题，描写法律对待富人与穷人的悬殊，对照辛辣（B551）。",
+    "情节与人物 B551 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "约翰·高尔斯华绥",
+      "identity": "作者",
+      "note": "成功的剧作家，剧作多以自然主义风格考察伦理或社会问题（B551）。"
+    }
+  ],
+  "themes": [
+    "法律面前贫富待遇的悬殊（B551）。",
+    "有争议的伦理与社会问题（B551）。"
+  ],
+  "influence": [
+    {
+      "text": "《John Galsworthy — Encyclopaedia Britannica》（B551）：\"They include The Silver Box (1906), which, like many of his other works, has a legal theme and depicts a bitter contrast of the law’s treatment of the rich and the poor\"",
+      "source": "B551"
+    },
+    {
+      "text": "B551：作者 1890 年取得律师资格，法律是他许多作品共同的主题。",
+      "source": "B551"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "社会问题剧的旨趣须结合当时的法律背景。"
+    ],
+    "editions": [
+      "通行中译《银匣》（版本待核）。",
+      "英文原版 The Silver Box（1906）（B551）。"
+    ],
+    "order": "高尔斯华绥剧作的入口，可与《斗争》《正义》连读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节与人物待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B551"
+  ],
+  "year_source": "B551",
+  "author_source": "B551",
+  "related_works": [
+    "chuzu",
+    "daoguodefalisairen",
+    "douzheng"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "银匣",
+    "cards": [
+      {
+        "title": "1906",
+        "text": "问世"
+      },
+      {
+        "title": "体裁",
+        "text": "剧本"
+      },
+      {
+        "title": "风格",
+        "text": "自然主义"
+      },
+      {
+        "title": "主题",
+        "text": "法律"
+      },
+      {
+        "title": "锋芒",
+        "text": "贫富待遇悬殊"
+      }
+    ]
+  }
+}

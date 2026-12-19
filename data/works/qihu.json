@@ -1,0 +1,103 @@
+{
+  "id": "qihu",
+  "title": "骑虎",
+  "original_title": "In Chancery",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "gaoersihuayi",
+  "author_name": "约翰·高尔斯华绥",
+  "year_display": "1920年",
+  "year_sort": 1920,
+  "background": [
+    "成书（B551）：\"The other two novels of the saga, In Chancery and To Let, trace the subsequent divorce of Soames and Irene, the second marriages they make, and the eventual romantic entanglements of their children.\"",
+    "与同年列出的 Awakening（1920）同属《福尔赛世家》系列（B551）。"
+  ],
+  "outline": [
+    "1920 年出版，是《福尔赛世家》中继《有产业的人》（1906）之后的两部长篇之一（B551）。",
+    "与《出租》一起写索姆斯与艾琳此后的离婚、二人各自的再婚，以及他们的子女最终的恋爱纠葛（B551）。",
+    "本书单独的情节 B551 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "索姆斯·福尔赛",
+      "identity": "主人公",
+      "note": "与艾琳离婚后再婚（B551）。"
+    },
+    {
+      "name": "艾琳",
+      "identity": "女主人公",
+      "note": "与索姆斯离婚后再婚（B551）。"
+    }
+  ],
+  "themes": [
+    "离婚与再婚：财产式婚姻的解体（B551）。",
+    "第二代人的情感纠葛（B551）。"
+  ],
+  "influence": [
+    {
+      "text": "《John Galsworthy — Encyclopaedia Britannica》（B551）：\"The other two novels of the saga, In Chancery and To Let, trace the subsequent divorce of Soames and Irene, the second marriages they make, and the eventual romantic entanglements of their children.\"",
+      "source": "B551"
+    },
+    {
+      "text": "B551：《福尔赛世家》是高尔斯华绥赖以留名后世的作品，此书是其中的一部。",
+      "source": "B551"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "须先读《有产业的人》了解人物关系。"
+    ],
+    "editions": [
+      "通行中译《骑虎》（版本待核）。",
+      "英文原版 In Chancery（1920）（B551）。"
+    ],
+    "order": "《福尔赛世家》第二部，接在《有产业的人》之后读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "单独情节待核（B551 与《出租》合并描述）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B551"
+  ],
+  "year_source": "B551",
+  "author_source": "B551",
+  "related_works": [
+    "chuzu",
+    "daoguodefalisairen",
+    "douzheng"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "骑虎",
+    "cards": [
+      {
+        "title": "1920",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "系列",
+        "text": "《福尔赛世家》"
+      },
+      {
+        "title": "内容",
+        "text": "离婚与再婚"
+      },
+      {
+        "title": "后续",
+        "text": "《出租》1921"
+      }
+    ]
+  }
+}

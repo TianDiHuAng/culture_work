@@ -1,0 +1,98 @@
+{
+  "id": "douzheng",
+  "title": "斗争",
+  "original_title": "Strife",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪初",
+  "genre": "剧本",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "gaoersihuayi",
+  "author_name": "约翰·高尔斯华绥",
+  "year_display": "1909年",
+  "year_sort": 1909,
+  "background": [
+    "成书（B551）：\"Strife (1909), a study of industrial relations\"",
+    "高尔斯华绥的剧作以自然主义风格写成，通常考察某个有争议的伦理或社会问题（B551）。"
+  ],
+  "outline": [
+    "1909 年问世（B551）。",
+    "B551 称它是对劳资关系的研究（B551）。",
+    "情节与人物 B551 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "约翰·高尔斯华绥",
+      "identity": "作者",
+      "note": "以此剧研究劳资关系（B551）。"
+    }
+  ],
+  "themes": [
+    "劳资关系（B551）。",
+    "有争议的社会问题（B551）。"
+  ],
+  "influence": [
+    {
+      "text": "《John Galsworthy — Encyclopaedia Britannica》（B551）：\"Strife (1909), a study of industrial relations\"",
+      "source": "B551"
+    },
+    {
+      "text": "B551：它与《银匣》《正义》《忠诚》并列为作者剧作的代表。",
+      "source": "B551"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "劳资冲突的背景（情节待核）。"
+    ],
+    "editions": [
+      "通行中译《斗争》（版本待核）。",
+      "英文原版 Strife（1909）（B551）。"
+    ],
+    "order": "可与《银匣》《正义》连读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节与人物待核（B551 仅载一句）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B551"
+  ],
+  "year_source": "B551",
+  "author_source": "B551",
+  "related_works": [
+    "chuzu",
+    "daoguodefalisairen",
+    "qiaosilin"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "斗争",
+    "cards": [
+      {
+        "title": "1909",
+        "text": "问世"
+      },
+      {
+        "title": "体裁",
+        "text": "剧本"
+      },
+      {
+        "title": "风格",
+        "text": "自然主义"
+      },
+      {
+        "title": "题材",
+        "text": "劳资关系"
+      },
+      {
+        "title": "同列",
+        "text": "《银匣》《正义》"
+      }
+    ]
+  }
+}

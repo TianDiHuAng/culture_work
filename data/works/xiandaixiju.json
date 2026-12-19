@@ -1,0 +1,107 @@
+{
+  "id": "xiandaixiju",
+  "title": "现代喜剧",
+  "original_title": "A Modern Comedy（含 The White Monkey, The Silver Spoon, Swan Song）",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "gaoersihuayi",
+  "author_name": "约翰·高尔斯华绥",
+  "year_display": "1929年（合集；三部分别出版于 1924、1926、1928 年）",
+  "year_sort": 1929,
+  "background": [
+    "成书（B551）：\"The story of the Forsyte family after World War I was continued in The White Monkey (1924), The Silver Spoon (1926), and Swan Song (1928), collected in A Modern Comedy (1929).\""
+  ],
+  "outline": [
+    "1929 年合集出版，含三部长篇小说：《白猿》（1924）、《银匙》（1926）和《天鹅曲》（1928）（B551）。",
+    "三部小说延续《福尔赛世家》的故事，写一战后的福尔赛家族（B551）。",
+    "各部情节 B551 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "福尔赛家族",
+      "identity": "主人公群",
+      "note": "一战后的福尔赛家族故事在此延续（B551）。"
+    },
+    {
+      "name": "约翰·高尔斯华绥",
+      "identity": "作者",
+      "note": "以三部曲续写《福尔赛世家》（B551）。"
+    }
+  ],
+  "themes": [
+    "一战后的福尔赛家族（B551）。",
+    "《福尔赛世家》故事的延续（B551）。",
+    "各部主题 B551 未载，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《John Galsworthy — Encyclopaedia Britannica》（B551）：\"The story of the Forsyte family after World War I was continued in The White Monkey (1924), The Silver Spoon (1926), and Swan Song (1928), collected in A Modern Comedy (1929).\"",
+      "source": "B551"
+    },
+    {
+      "text": "B551：《福尔赛世家》是高尔斯华绥赖以留名后世的作品，本三部曲是其续篇。",
+      "source": "B551"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "须先读《福尔赛世家》。"
+    ],
+    "editions": [
+      "通行中译名《现代喜剧》《白猿》《银匙》《天鹅曲》与版本待核。",
+      "英文原版 A Modern Comedy（1929）（B551）。"
+    ],
+    "order": "读完《福尔赛世家》三部正篇后接读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "各部情节待核（B551 仅载合集与书名）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B551"
+  ],
+  "year_source": "B551",
+  "author_source": "B551",
+  "related_works": [
+    "chuzu",
+    "daoguodefalisairen",
+    "douzheng"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "现代喜剧",
+    "cards": [
+      {
+        "title": "1929",
+        "text": "合集出版"
+      },
+      {
+        "title": "构成",
+        "text": "三部长篇小说"
+      },
+      {
+        "title": "第一部",
+        "text": "《白猿》1924"
+      },
+      {
+        "title": "第二部",
+        "text": "《银匙》1926"
+      },
+      {
+        "title": "第三部",
+        "text": "《天鹅曲》1928"
+      },
+      {
+        "title": "内容",
+        "text": "一战后的福尔赛家族"
+      }
+    ]
+  }
+}

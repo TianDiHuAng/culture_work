@@ -1,0 +1,90 @@
+{
+  "id": "zhengyi",
+  "title": "正义",
+  "original_title": "Justice",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪初",
+  "genre": "剧本",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "gaoersihuayi",
+  "author_name": "约翰·高尔斯华绥",
+  "year_display": "1910年",
+  "year_sort": 1910,
+  "background": [
+    "成书（B551）：\"Justice (1910), a realistic portrayal of prison life that roused so much feeling that it led to reform\"",
+    "高尔斯华绥的剧作以自然主义风格写成，通常考察某个有争议的伦理或社会问题（B551）。"
+  ],
+  "outline": [
+    "1910 年问世（B551）。",
+    "对监狱生活的如实描写，激起如此强烈的情感，以致促成了改革（B551）。",
+    "情节与人物 B551 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "约翰·高尔斯华绥",
+      "identity": "作者",
+      "note": "以此剧促成监狱改革（B551）。"
+    }
+  ],
+  "themes": [
+    "监狱生活的写实（B551）。",
+    "戏剧的社会效果：促成改革（B551）。"
+  ],
+  "influence": [
+    {
+      "text": "《John Galsworthy — Encyclopaedia Britannica》（B551）：\"Justice (1910), a realistic portrayal of prison life that roused so much feeling that it led to reform\"",
+      "source": "B551"
+    },
+    {
+      "text": "B551：它与《银匣》《斗争》《忠诚》并列为作者剧作的代表。",
+      "source": "B551"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "社会问题剧的旨趣须结合当时的监狱制度背景。"
+    ],
+    "editions": [
+      "通行中译《正义》（版本待核）。",
+      "英文原版 Justice（1910）（B551）。"
+    ],
+    "order": "可与《银匣》《斗争》连读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节与人物待核（B551 仅载一句）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B551"
+  ],
+  "year_source": "B551",
+  "author_source": "B551",
+  "related_works": [
+    "chuzu",
+    "daoguodefalisairen",
+    "douzheng"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《正义》：监狱生活的写实与改革",
+    "steps": [
+      {
+        "title": "如实描写",
+        "text": "对监狱生活"
+      },
+      {
+        "title": "激起强烈情感",
+        "text": "舆论为之震动"
+      },
+      {
+        "title": "促成改革",
+        "text": "监狱制度因之改动"
+      }
+    ]
+  }
+}
