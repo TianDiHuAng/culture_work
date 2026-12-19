@@ -1,0 +1,93 @@
+{
+  "id": "jinguo",
+  "title": "金果",
+  "original_title": "Les Fruits d’or",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "saluote",
+  "author_name": "娜塔莉·萨洛特",
+  "year_display": "1963年",
+  "year_sort": 1963,
+  "background": [
+    "成书（B543）：\"Within this aggregate of minute stirrings, Sarraute portrays a tyrannical father pushing his aging daughter into marriage (Portrait d’un inconnu), an elderly lady enamoured of furniture (Le Planétarium, 1959; The Planetarium), and a literary coterie reacting to a newly published novel (Les Fruits d’or, 1963; The Golden Fruits).\""
+  ],
+  "outline": [
+    "1963 年出版；英译题 The Golden Fruits（B543）。",
+    "在细微信号的总和中，萨洛特在此书里刻画了一个文人小圈子对一部新出版的小说的反应（B543）。",
+    "其余情节与人物 B543 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "文人小圈子",
+      "identity": "人物群体",
+      "note": "对一部新出版的小说作出反应（B543 未载姓名）"
+    }
+  ],
+  "themes": [
+    "文坛：围绕新作的议论（B543）。",
+    "细微信号中的人物（B543）。"
+  ],
+  "influence": [
+    {
+      "text": "《Nathalie Sarraute — Encyclopaedia Britannica》（B543）：\"a literary coterie reacting to a newly published novel (Les Fruits d’or, 1963; The Golden Fruits)\"",
+      "source": "B543"
+    },
+    {
+      "text": "B543：\"She was one of the most widely translated and discussed of the nouveau roman school.\"",
+      "source": "B543"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "不以传记式描写塑造人物的写法。"
+    ],
+    "editions": [
+      "通行中译《金果》（译名与版本待核）。",
+      "法文原版 Les Fruits d’or（1963）；英译题 The Golden Fruits（B543）。"
+    ],
+    "order": "可与《天象仪》对读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节与人物姓名待核（B543 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B543"
+  ],
+  "year_source": "B543",
+  "author_source": "B543",
+  "related_works": [
+    "huaiyideshidai",
+    "moshengrendexiaoxiang",
+    "tianxiangyi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "金果",
+    "cards": [
+      {
+        "title": "1963",
+        "text": "出版"
+      },
+      {
+        "title": "人物",
+        "text": "文人小圈子"
+      },
+      {
+        "title": "事件",
+        "text": "一部新作问世"
+      },
+      {
+        "title": "英译题",
+        "text": "The Golden Fruits"
+      }
+    ]
+  }
+}

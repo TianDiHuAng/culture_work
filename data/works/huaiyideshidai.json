@@ -1,0 +1,96 @@
+{
+  "id": "huaiyideshidai",
+  "title": "怀疑的时代",
+  "original_title": "L’Ère du soupçon",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "论著",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "saluote",
+  "author_name": "娜塔莉·萨洛特",
+  "year_display": "1956年",
+  "year_sort": 1956,
+  "background": [
+    "成书（B543）：\"Sarraute challenged the mystique of the traditional novel in her theoretical essay L’Ère du soupçon (1956; The Age of Suspicion)\"",
+    "主张（B543）：\"Her works reject the “admirable implements” forged by past realistic novelists such as Honoré de Balzac, particularly the use of biographical description to create full-bodied characters.\""
+  ],
+  "outline": [
+    "1956 年出版；英译题 The Age of Suspicion（B543）。",
+    "萨洛特的理论随笔（B543）。",
+    "她在书中向传统小说的神秘性发起挑战（B543）。",
+    "她的作品拒绝以往现实主义小说（如巴尔扎克）锻造的“出色的工具”，尤其拒绝用传记式描写来塑造丰满的人物（B543）。",
+    "其余论述 B543 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "萨洛特",
+      "identity": "作者",
+      "note": "法国小说家和随笔作家（B543）"
+    }
+  ],
+  "themes": [
+    "对传统小说的挑战（B543）。",
+    "新小说的理论（B543）。"
+  ],
+  "influence": [
+    {
+      "text": "《Nathalie Sarraute — Encyclopaedia Britannica》（B543）：\"Sarraute challenged the mystique of the traditional novel in her theoretical essay L’Ère du soupçon (1956; The Age of Suspicion)\"",
+      "source": "B543"
+    },
+    {
+      "text": "B543：\"She was one of the most widely translated and discussed of the nouveau roman school.\"",
+      "source": "B543"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "理论论述与其小说实践的对照。"
+    ],
+    "editions": [
+      "通行中译《怀疑的时代》（译名与版本待核）。",
+      "法文原版 L’Ère du soupçon（1956）；英译题 The Age of Suspicion（B543）。"
+    ],
+    "order": "读新小说的理论入口，可与《向性》对读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "其余论述 B543 未载，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B543"
+  ],
+  "year_source": "B543",
+  "author_source": "B543",
+  "related_works": [
+    "jinguo",
+    "moshengrendexiaoxiang",
+    "tianxiangyi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "怀疑的时代",
+    "cards": [
+      {
+        "title": "1956",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "理论随笔"
+      },
+      {
+        "title": "对象",
+        "text": "传统小说"
+      },
+      {
+        "title": "流派",
+        "text": "新小说"
+      }
+    ]
+  }
+}

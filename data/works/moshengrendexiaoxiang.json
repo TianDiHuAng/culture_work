@@ -1,0 +1,100 @@
+{
+  "id": "moshengrendexiaoxiang",
+  "title": "陌生人的肖像",
+  "original_title": "Portrait d’un inconnu",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "saluote",
+  "author_name": "娜塔莉·萨洛特",
+  "year_display": "1947年",
+  "year_sort": 1947,
+  "background": [
+    "地位（B543）：\"the French post–World War II “new novel,” or “antinovel,” a phrase applied by Jean-Paul Sartre to Sarraute’s Portrait d’un inconnu (1947; Portrait of a Man Unknown).\"",
+    "成书（B543）：\"Within this aggregate of minute stirrings, Sarraute portrays a tyrannical father pushing his aging daughter into marriage (Portrait d’un inconnu)\""
+  ],
+  "outline": [
+    "1947 年出版；英译题 Portrait of a Man Unknown（B543）。",
+    "萨特把“反小说”一语用于此书；“反小说”是法国二战后“新小说”的别称（B543）。",
+    "在细微信号的总和中，萨洛特刻画了一个专横的父亲，他把渐老的女儿硬推进一桩婚姻（B543）。",
+    "人物姓名 B543 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "父亲",
+      "identity": "主人公",
+      "note": "专横；把渐老的女儿硬推进婚姻（B543 未载姓名）"
+    },
+    {
+      "name": "女儿",
+      "identity": "人物",
+      "note": "年岁渐长，被父亲催促出嫁（B543 未载姓名）"
+    }
+  ],
+  "themes": [
+    "父女之间的隐微张力（B543）。",
+    "反小说：对传统小说的拒绝（B543）。"
+  ],
+  "influence": [
+    {
+      "text": "《Nathalie Sarraute — Encyclopaedia Britannica》（B543）：\"Sarraute portrays a tyrannical father pushing his aging daughter into marriage (Portrait d’un inconnu)\"",
+      "source": "B543"
+    },
+    {
+      "text": "B543：萨洛特是 \"one of the earliest practitioners and a leading theorist of the nouveau roman\"。",
+      "source": "B543"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "不以传记式描写塑造人物的写法。"
+    ],
+    "editions": [
+      "通行中译《陌生人的肖像》（译名与版本待核）。",
+      "法文原版 Portrait d’un inconnu（1947）；英译题 Portrait of a Man Unknown（B543）。"
+    ],
+    "order": "可与《向性》《天象仪》依次读。"
+  },
+  "pending": [
+    "通行中译名与版本待核；人物姓名 B543 未载。",
+    "情节细节待核（B543 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B543"
+  ],
+  "year_source": "B543",
+  "author_source": "B543",
+  "related_works": [
+    "huaiyideshidai",
+    "jinguo",
+    "tianxiangyi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "陌生人的肖像",
+    "cards": [
+      {
+        "title": "1947",
+        "text": "出版"
+      },
+      {
+        "title": "称呼",
+        "text": "反小说（萨特）"
+      },
+      {
+        "title": "人物",
+        "text": "专横的父亲"
+      },
+      {
+        "title": "人物",
+        "text": "渐老的女儿"
+      }
+    ]
+  }
+}

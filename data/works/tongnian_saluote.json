@@ -1,0 +1,96 @@
+{
+  "id": "tongnian_saluote",
+  "title": "童年（萨洛特）",
+  "original_title": "Enfance",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "自传",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "saluote",
+  "author_name": "娜塔莉·萨洛特",
+  "year_display": "1983年",
+  "year_sort": 1983,
+  "background": [
+    "成书（B543）：\"Later works include Elle est là (1978; “She Is There”), L’Usage de la parole (1980; “The Usage of Speech”), and an autobiography, Enfance (1983; Childhood).\"",
+    "经历（B543）：\"Sarraute was two years old when her parents were divorced, and her mother took her to Geneva and then to Paris. Except for brief visits to Russia and an extended stay in St. Petersburg (1908–10), she lived in Paris thereafter, and French was her first language.\""
+  ],
+  "outline": [
+    "1983 年出版；英译题 Childhood（B543）。",
+    "萨洛特的自传（B543）。",
+    "她两岁时父母离异，随母亲到日内瓦，后到巴黎；除短暂访俄和 1908 至 1910 年长住圣彼得堡外，此后一直住在巴黎，法语是她的第一语言（B543，就其童年经历而言）。",
+    "书名加“萨洛特”以区别于高尔基的自传体小说《童年》（库内约定）。",
+    "内容细节 B543 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "萨洛特",
+      "identity": "作者、叙述者",
+      "note": "法国小说家和随笔作家，生于俄国（B543）"
+    }
+  ],
+  "themes": [
+    "童年与家庭变故（B543，就作者经历而言）。",
+    "语言：法语作为第一语言（B543）。"
+  ],
+  "influence": [
+    {
+      "text": "《Nathalie Sarraute — Encyclopaedia Britannica》（B543）：\"an autobiography, Enfance (1983; Childhood)\"",
+      "source": "B543"
+    },
+    {
+      "text": "B543：与《她在那里》（1978）、《话语的用法》（1980）同列为后期作品。",
+      "source": "B543"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B543 未载内容，阅读难点待核。"
+    ],
+    "editions": [
+      "通行中译《童年》（译名与版本待核）。",
+      "法文原版 Enfance（1983）；英译题 Childhood（B543）。"
+    ],
+    "order": "了解萨洛特生平的第一手材料。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "内容待核（B543 仅称其为自传）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B543"
+  ],
+  "year_source": "B543",
+  "author_source": "B543",
+  "related_works": [
+    "huaiyideshidai",
+    "jinguo",
+    "moshengrendexiaoxiang"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "童年",
+    "cards": [
+      {
+        "title": "1983",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "自传"
+      },
+      {
+        "title": "英译题",
+        "text": "Childhood"
+      },
+      {
+        "title": "作者",
+        "text": "娜塔莉·萨洛特"
+      }
+    ]
+  }
+}
