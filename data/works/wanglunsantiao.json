@@ -1,0 +1,102 @@
+{
+  "id": "wanglunsantiao",
+  "title": "王伦三跳",
+  "original_title": "Die drei Sprünge des Wang-lun（英译 The Three Leaps of Wang-lun）",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪10年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "debulin",
+  "author_name": "阿尔弗雷德·德布林",
+  "year_display": "1915年",
+  "year_sort": 1915,
+  "background": [
+    "成书（B558）：\"His first successful novel, Die drei Sprünge des Wang-lun (1915; The Three Leaps of Wang-lun), is set in China and describes a rebellion that is crushed by the tyrannical power of the state.\""
+  ],
+  "outline": [
+    "1915 年出版，是德布林第一部成功的小说（B558）。",
+    "小说以中国为背景，写一场被国家暴虐的权力镇压下去的起义（B558）。",
+    "情节细节 B558 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "王伦",
+      "identity": "主人公",
+      "note": "题名中的人物；B558 未载其事迹细节。"
+    },
+    {
+      "name": "阿尔弗雷德·德布林",
+      "identity": "作者",
+      "note": "德国表现主义运动中最有才华的叙事作家（B558）。"
+    }
+  ],
+  "themes": [
+    "起义与国家的暴虐权力（B558）。",
+    "以中国为背景的历史想象（B558）。"
+  ],
+  "influence": [
+    {
+      "text": "《Alfred Döblin — Encyclopaedia Britannica》（B558）：\"His first successful novel, Die drei Sprünge des Wang-lun (1915; The Three Leaps of Wang-lun), is set in China and describes a rebellion that is crushed by the tyrannical power of the state.\"",
+      "source": "B558"
+    },
+    {
+      "text": "B558：德布林始终关注的一个题目是“the urge to expose the hollowness of a civilization heading toward its own destruction”。",
+      "source": "B558"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "表现主义的叙事与异国题材（据 B558 所述）。"
+    ],
+    "editions": [
+      "通行中译《王伦三跳》（版本待核）。",
+      "德文原版 Die drei Sprünge des Wang-lun（1915）（B558）。"
+    ],
+    "order": "德布林成名之作，可在读《柏林亚历山大广场》前后参看。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B558"
+  ],
+  "year_source": "B558",
+  "author_source": "B558",
+  "related_works": [
+    "balunmanyou",
+    "bolanzhilv",
+    "bolinyalishandadachang"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "王伦三跳",
+    "cards": [
+      {
+        "title": "1915",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "地位",
+        "text": "第一部成功的小说"
+      },
+      {
+        "title": "背景",
+        "text": "中国"
+      },
+      {
+        "title": "情节",
+        "text": "一场被镇压的起义"
+      }
+    ]
+  }
+}

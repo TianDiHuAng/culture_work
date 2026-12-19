@@ -1,0 +1,93 @@
+{
+  "id": "bolanzhilv",
+  "title": "波兰之旅",
+  "original_title": "Reise in Polen（英译 Journey to Poland）",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "游记",
+  "genre_group": "散文",
+  "language": "德语",
+  "author_id": "debulin",
+  "author_name": "阿尔弗雷德·德布林",
+  "year_display": "1926年",
+  "year_sort": 1926,
+  "background": [
+    "成书（B558）：\"his Reise in Polen (1926; Journey to Poland) is a stimulating travel account.\""
+  ],
+  "outline": [
+    "1926 年出版（B558）。",
+    "B558 称它是一部引人入胜的游记（B558）。",
+    "内容细节 B558 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "阿尔弗雷德·德布林",
+      "identity": "作者",
+      "note": "还写了政治与文学题材的随笔（B558）。"
+    }
+  ],
+  "themes": [
+    "波兰之行（B558）。",
+    "旅行记述（B558）。"
+  ],
+  "influence": [
+    {
+      "text": "《Alfred Döblin — Encyclopaedia Britannica》（B558）：\"his Reise in Polen (1926; Journey to Poland) is a stimulating travel account\"",
+      "source": "B558"
+    },
+    {
+      "text": "B558：德布林也写政治与文学题材的随笔。",
+      "source": "B558"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B558 仅载一句评语）。"
+    ],
+    "editions": [
+      "通行中译名《波兰之旅》为暂译，版本待核。",
+      "德文原版 Reise in Polen（1926）（B558）。"
+    ],
+    "order": "读德布林小说之余的旁证。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "内容待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B558"
+  ],
+  "year_source": "B558",
+  "author_source": "B558",
+  "related_works": [
+    "balunmanyou",
+    "bolinyalishandadachang",
+    "buyushemian"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "波兰之旅",
+    "cards": [
+      {
+        "title": "1926",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "游记"
+      },
+      {
+        "title": "评价",
+        "text": "引人入胜的记述"
+      },
+      {
+        "title": "同列",
+        "text": "政治与文学随笔"
+      }
+    ]
+  }
+}

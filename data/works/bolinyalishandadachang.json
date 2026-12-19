@@ -1,0 +1,99 @@
+{
+  "id": "bolinyalishandadachang",
+  "title": "柏林亚历山大广场",
+  "original_title": "Berlin Alexanderplatz（英译 Alexanderplatz, Berlin）",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "debulin",
+  "author_name": "阿尔弗雷德·德布林",
+  "year_display": "1929年",
+  "year_sort": 1929,
+  "background": [
+    "成书（B558）：\"Döblin’s best-known and most Expressionistic novel, Berlin Alexanderplatz (1929; Alexanderplatz, Berlin), tells the story of Franz Biberkopf, a Berlin proletarian who tries to rehabilitate himself after his release from jail but undergoes a series of vicissitudes, many of them violent and squalid, before he can finally attain a normal life.\"",
+    "德布林学医出身，曾在柏林亚历山大广场的工人区行医（B558）。"
+  ],
+  "outline": [
+    "1929 年出版，是德布林最著名、也最具表现主义色彩的小说（B558）。",
+    "写柏林无产者弗兰茨·比伯科普夫出狱后试图重新做人，却经历了一连串变故——其中许多是暴烈而污浊的——才终于过上正常的生活（B558）。",
+    "此书把内心独白（用口语和柏林俚语写成）与某种电影化的技巧结合起来，造成一种扣人心弦的节奏，戏剧化地表现一个正在瓦解的社会秩序中的人的处境（B558）。"
+  ],
+  "characters": [
+    {
+      "name": "弗兰茨·比伯科普夫",
+      "identity": "主人公",
+      "note": "柏林无产者，出狱后试图重新做人（B558）。"
+    },
+    {
+      "name": "阿尔弗雷德·德布林",
+      "identity": "作者",
+      "note": "曾在亚历山大广场的工人区做医生（B558）。"
+    }
+  ],
+  "themes": [
+    "个人在社会力量面前的挣扎（B558）。",
+    "正在瓦解的社会秩序（B558）。",
+    "表现主义的都市节奏（B558）。"
+  ],
+  "influence": [
+    {
+      "text": "《Alfred Döblin — Encyclopaedia Britannica》（B558）：\"The book combines interior monologue (in colloquial language and Berlin slang) with a somewhat cinematic technique to create a compelling rhythm that dramatizes the human condition in a disintegrating social order.\"",
+      "source": "B558"
+    },
+    {
+      "text": "B558：德布林此后的作品继续关注被对立的社会力量所毁灭的个人。",
+      "source": "B558"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "口语、柏林俚语写成的内心独白与电影化的节奏（B558）。"
+    ],
+    "editions": [
+      "通行中译《柏林亚历山大广场》（版本待核）。",
+      "德文原版 Berlin Alexanderplatz（1929）（B558）。"
+    ],
+    "order": "德布林的代表作，可作入门。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B558"
+  ],
+  "year_source": "B558",
+  "author_source": "B558",
+  "related_works": [
+    "balunmanyou",
+    "bolanzhilv",
+    "buyushemian"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《柏林亚历山大广场》",
+    "steps": [
+      {
+        "title": "出狱",
+        "text": "弗兰茨·比伯科普夫"
+      },
+      {
+        "title": "重新做人",
+        "text": "竭力改过自新"
+      },
+      {
+        "title": "变故",
+        "text": "暴烈而污浊"
+      },
+      {
+        "title": "结局",
+        "text": "终于过上正常生活"
+      }
+    ]
+  }
+}

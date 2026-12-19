@@ -1,0 +1,97 @@
+{
+  "id": "hualunsitan_debulin",
+  "title": "华伦斯坦（德布林）",
+  "original_title": "Wallenstein",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "debulin",
+  "author_name": "阿尔弗雷德·德布林",
+  "year_display": "1920年",
+  "year_sort": 1920,
+  "background": [
+    "成书（B558）：\"Wallenstein (1920) is a historical novel\""
+  ],
+  "outline": [
+    "1920 年出版，是一部历史小说（B558）。",
+    "情节内容 B558 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "阿尔弗雷德·德布林",
+      "identity": "作者",
+      "note": "技巧和风格多变（B558）。"
+    },
+    {
+      "name": "主人公",
+      "identity": "待核",
+      "note": "B558 未载人物与情节。"
+    }
+  ],
+  "themes": [
+    "历史题材（B558）。",
+    "内容 B558 未载，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Alfred Döblin — Encyclopaedia Britannica》（B558）：\"Wallenstein (1920) is a historical novel\"",
+      "source": "B558"
+    },
+    {
+      "text": "B558：德布林后来还写了两部不成功的历史小说三部曲。",
+      "source": "B558"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B558 仅载体裁）。"
+    ],
+    "editions": [
+      "通行中译《华伦斯坦》（版本待核）。",
+      "德文原版 Wallenstein（1920）（B558）。"
+    ],
+    "order": "读德布林时可先读《柏林亚历山大广场》，再参看此书。"
+  },
+  "pending": [
+    "库内另有席勒的同名剧作《华伦斯坦》，本书加作者后缀以示区别。",
+    "情节待核（B558 仅载体裁）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B558"
+  ],
+  "year_source": "B558",
+  "author_source": "B558",
+  "related_works": [
+    "balunmanyou",
+    "bolanzhilv",
+    "bolinyalishandadachang"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "华伦斯坦（德布林）",
+    "cards": [
+      {
+        "title": "1920",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "历史小说"
+      },
+      {
+        "title": "前作",
+        "text": "《王伦三跳》1915"
+      },
+      {
+        "title": "后作",
+        "text": "《山岭、海洋和巨人》"
+      }
+    ]
+  }
+}

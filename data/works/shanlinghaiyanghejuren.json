@@ -1,0 +1,102 @@
+{
+  "id": "shanlinghaiyanghejuren",
+  "title": "山岭、海洋和巨人",
+  "original_title": "Berge, Meere und Giganten（英译 Mountains, Seas, and Giants；1932 年以 Giganten 为题再版）",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "debulin",
+  "author_name": "阿尔弗雷德·德布林",
+  "year_display": "1924年",
+  "year_sort": 1924,
+  "background": [
+    "成书（B558）：\"Berge, Meere und Giganten (1924; “Mountains, Seas, and Giants”; republished as Giganten in 1932) is a merciless anti-utopian satire.\""
+  ],
+  "outline": [
+    "1924 年出版，1932 年以 Giganten（《巨人》）为题再版（B558）。",
+    "是一部毫不留情的反乌托邦讽刺作品（B558）。",
+    "情节内容 B558 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "阿尔弗雷德·德布林",
+      "identity": "作者",
+      "note": "技巧和风格多变（B558）。"
+    },
+    {
+      "name": "主人公",
+      "identity": "待核",
+      "note": "B558 未载人物与情节。"
+    }
+  ],
+  "themes": [
+    "反乌托邦（B558）。",
+    "走向自我毁灭的文明（B558）。"
+  ],
+  "influence": [
+    {
+      "text": "《Alfred Döblin — Encyclopaedia Britannica》（B558）：\"Berge, Meere und Giganten (1924; “Mountains, Seas, and Giants”; republished as Giganten in 1932) is a merciless anti-utopian satire.\"",
+      "source": "B558"
+    },
+    {
+      "text": "B558：揭露一个正走向自我毁灭的文明的空洞，是德布林始终不变的关注点之一。",
+      "source": "B558"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "讽刺性的乌托邦想象（据 B558 所述）。"
+    ],
+    "editions": [
+      "通行中译名《山岭、海洋和巨人》为暂译，版本待核。",
+      "德文原版 Berge, Meere und Giganten（1924；1932 年再版题 Giganten）（B558）。"
+    ],
+    "order": "可与《柏林亚历山大广场》对读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B558"
+  ],
+  "year_source": "B558",
+  "author_source": "B558",
+  "related_works": [
+    "balunmanyou",
+    "bolanzhilv",
+    "bolinyalishandadachang"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "山岭、海洋和巨人",
+    "cards": [
+      {
+        "title": "1924",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "笔法",
+        "text": "反乌托邦讽刺"
+      },
+      {
+        "title": "态度",
+        "text": "毫不留情"
+      },
+      {
+        "title": "再版",
+        "text": "1932 年题 Giganten"
+      }
+    ]
+  }
+}
