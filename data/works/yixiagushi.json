@@ -1,0 +1,96 @@
+{
+  "id": "yixiagushi",
+  "title": "以下故事",
+  "original_title": "Volgende verhaal",
+  "region": "荷兰",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "荷兰语",
+  "author_id": "nooteboom",
+  "author_name": "努特布姆",
+  "year_display": "1993年",
+  "year_sort": 1993,
+  "background": [
+    "成书（B532）：\"In Volgende verhaal (1993; The Following Story), a man falls asleep in Amsterdam but wakes up in Portugal; he must then examine his memories and regrets in order to understand why and how he arrived in this other place.\""
+  ],
+  "outline": [
+    "1993 年出版；英译本题为 The Following Story（B532）。",
+    "一个男人在阿姆斯特丹睡着，醒来却在葡萄牙（B532）。",
+    "他必须审视自己的记忆与悔恨，才能理解自己为何、如何到了这个别样的地方（B532）。",
+    "体裁与篇幅 B532 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "男人",
+      "identity": "主人公",
+      "note": "在阿姆斯特丹睡着，醒来在葡萄牙；B532 未载姓名"
+    }
+  ],
+  "themes": [
+    "记忆与悔恨（B532）。",
+    "移置：从阿姆斯特丹到葡萄牙（B532）。",
+    "自我审视（B532，据情节）。"
+  ],
+  "influence": [
+    {
+      "text": "《Cees Nooteboom — Encyclopaedia Britannica》（B532）：\"In Volgende verhaal (1993; The Following Story), a man falls asleep in Amsterdam but wakes up in Portugal; he must then examine his memories and regrets in order to understand why and how he arrived in this other place.\"",
+      "source": "B532"
+    },
+    {
+      "text": "B532：\"is a Dutch writer known for his novels and travel writing.\"（就作者整体而言）",
+      "source": "B532"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "梦境般的空间移置与记忆叙述。",
+      "B532 未载篇幅与结构，其他难点待核。"
+    ],
+    "editions": [
+      "通行中译《以下故事》（译名与版本待核）。",
+      "荷兰文原版 Volgende verhaal（1993）；英译 The Following Story（B532）。"
+    ],
+    "order": "努特布姆的首选之一。"
+  },
+  "pending": [
+    "通行中译名与版本待核；体裁 B532 未载，暂定为中篇小说。",
+    "人物姓名与情节细节待核（B532 仅载概述）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B532"
+  ],
+  "year_source": "B532",
+  "author_source": "B532",
+  "related_works": [
+    "felipuyuqitaren",
+    "tongwangshengdiyagezhilu",
+    "weicengjianzaodehelan"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "以下故事",
+    "steps": [
+      {
+        "title": "1993",
+        "text": "出版"
+      },
+      {
+        "title": "阿姆斯特丹",
+        "text": "睡着"
+      },
+      {
+        "title": "葡萄牙",
+        "text": "醒来"
+      },
+      {
+        "title": "记忆悔恨",
+        "text": "自我审视"
+      }
+    ]
+  }
+}

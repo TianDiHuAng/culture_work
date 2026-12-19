@@ -1,0 +1,94 @@
+{
+  "id": "tongwangshengdiyagezhilu",
+  "title": "通往圣地亚哥之路",
+  "original_title": "Omweg naar Santiago",
+  "region": "荷兰",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "游记",
+  "genre_group": "散文",
+  "language": "荷兰语",
+  "author_id": "nooteboom",
+  "author_name": "努特布姆",
+  "year_display": "1997年",
+  "year_sort": 1997,
+  "background": [
+    "成书（B532）：\"Having for many years lived part of each year in Spain, he produced an hour-long film on the pilgrimage to the Spanish commune of Santiago de Compostela and published Omweg naar Santiago (1997; The Roads to Santiago).\""
+  ],
+  "outline": [
+    "1997 年出版；英译本题为 The Roads to Santiago（B532）。",
+    "努特布姆多年间每年有一部分时间住在西班牙，拍摄了一部关于前往西班牙圣地亚哥-德孔波斯特拉朝圣的一小时影片，并出版了此书（B532）。",
+    "内容细节 B532 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "努特布姆",
+      "identity": "作者、旅人",
+      "note": "写前往圣地亚哥-德孔波斯特拉的朝圣之路；B532 未载具体内容"
+    }
+  ],
+  "themes": [
+    "朝圣之路（B532）。",
+    "西班牙：多年居住的国度（B532，就作者经历而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Cees Nooteboom — Encyclopaedia Britannica》（B532）：\"he produced an hour-long film on the pilgrimage to the Spanish commune of Santiago de Compostela and published Omweg naar Santiago (1997; The Roads to Santiago).\"",
+      "source": "B532"
+    },
+    {
+      "text": "B532：努特布姆为荷兰期刊《大道》（Avenue）与《埃尔塞维尔》（Elsevier）撰写旅行专栏，出版多部旅行随笔集（就作者旅行写作的整体而言）。",
+      "source": "B532"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "朝圣的历史与宗教背景。",
+      "B532 未载内容细节，其他难点待核。"
+    ],
+    "editions": [
+      "暂译《通往圣地亚哥之路》（通行中译名与版本待核）。",
+      "荷兰文原版 Omweg naar Santiago（1997）；英译 The Roads to Santiago（B532）。"
+    ],
+    "order": "努特布姆旅行写作的代表，可在其小说之后读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "内容细节待核（B532 仅载成书背景）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B532"
+  ],
+  "year_source": "B532",
+  "author_source": "B532",
+  "related_works": [
+    "felipuyuqitaren",
+    "weicengjianzaodehelan",
+    "yishi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "通往圣地亚哥之路",
+    "cards": [
+      {
+        "title": "1997",
+        "text": "出版"
+      },
+      {
+        "title": "朝圣",
+        "text": "圣地亚哥"
+      },
+      {
+        "title": "西班牙",
+        "text": "多年居住"
+      },
+      {
+        "title": "影片",
+        "text": "一小时"
+      }
+    ]
+  }
+}

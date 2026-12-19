@@ -1,0 +1,97 @@
+{
+  "id": "yishi",
+  "title": "仪式",
+  "original_title": "Rituelen",
+  "region": "荷兰",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "荷兰语",
+  "author_id": "nooteboom",
+  "author_name": "努特布姆",
+  "year_display": "1980年",
+  "year_sort": 1980,
+  "background": [
+    "成书（B532）：\"Nooteboom’s novel Rituelen (1980; Rituals) is a study of chaos, order, and obsession.\""
+  ],
+  "outline": [
+    "1980 年出版；英译本题为 Rituals（B532）。",
+    "对混乱、秩序与执念的研究（B532）。",
+    "人物与情节 B532 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B532 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "混乱与秩序（B532）。",
+    "执念（B532）。",
+    "仪式（据书名与评语推断，待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《Cees Nooteboom — Encyclopaedia Britannica》（B532）：\"Nooteboom’s novel Rituelen (1980; Rituals) is a study of chaos, order, and obsession.\"",
+      "source": "B532"
+    },
+    {
+      "text": "B532：\"is a Dutch writer known for his novels and travel writing.\"（就作者整体而言）",
+      "source": "B532"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B532 未载内容信息，阅读难点待核。"
+    ],
+    "editions": [
+      "通行中译《仪式》（译名与版本待核）。",
+      "荷兰文原版 Rituelen（1980）；英译 Rituals（B532）。"
+    ],
+    "order": "努特布姆小说的入口之一，可在《以下故事》之前读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "人物与情节待核（B532 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B532"
+  ],
+  "year_source": "B532",
+  "author_source": "B532",
+  "related_works": [
+    "felipuyuqitaren",
+    "tongwangshengdiyagezhilu",
+    "weicengjianzaodehelan"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "仪式",
+    "root": {
+      "label": "小说"
+    },
+    "children": [
+      {
+        "label": "1980",
+        "sub": "出版"
+      },
+      {
+        "label": "混乱",
+        "sub": "与秩序"
+      },
+      {
+        "label": "执念",
+        "sub": "研究"
+      },
+      {
+        "label": "英译本",
+        "sub": "B532"
+      }
+    ]
+  }
+}

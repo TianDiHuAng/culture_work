@@ -1,0 +1,90 @@
+{
+  "id": "weicengjianzaodehelan",
+  "title": "未曾建造的荷兰",
+  "original_title": "Nooit gebouwd Nederland",
+  "region": "荷兰",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "荷兰语",
+  "author_id": "nooteboom",
+  "author_name": "努特布姆",
+  "year_display": "1983年",
+  "year_sort": 1983,
+  "background": [
+    "成书（B532）：\"His other nonfiction includes Nooit gebouwd Nederland (1983; Unbuilt Netherlands), an account of several visionary design projects conceived by Dutch architects.\""
+  ],
+  "outline": [
+    "1983 年出版；英译本题为 Unbuilt Netherlands（B532）。",
+    "记述荷兰建筑师构想的若干富有远见的设计项目（B532）。",
+    "具体内容 B532 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "努特布姆",
+      "identity": "作者",
+      "note": "记述荷兰建筑师的设计构想；B532 未载具体内容"
+    }
+  ],
+  "themes": [
+    "未曾实现的设计（B532）。",
+    "建筑与想象（B532，据评语）。"
+  ],
+  "influence": [
+    {
+      "text": "《Cees Nooteboom — Encyclopaedia Britannica》（B532）：\"His other nonfiction includes Nooit gebouwd Nederland (1983; Unbuilt Netherlands), an account of several visionary design projects conceived by Dutch architects.\"",
+      "source": "B532"
+    },
+    {
+      "text": "B532：与旅行随笔集并列，属努特布姆的非虚构作品（nonfiction）。",
+      "source": "B532"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "建筑与设计的历史背景。",
+      "B532 未载具体内容，其他难点待核。"
+    ],
+    "editions": [
+      "暂译《未曾建造的荷兰》（通行中译名与版本待核）。",
+      "荷兰文原版 Nooit gebouwd Nederland（1983）；英译 Unbuilt Netherlands（B532）。"
+    ],
+    "order": "了解努特布姆非虚构写作的次要作品。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "具体内容待核（B532 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B532"
+  ],
+  "year_source": "B532",
+  "author_source": "B532",
+  "related_works": [
+    "felipuyuqitaren",
+    "tongwangshengdiyagezhilu",
+    "yishi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "未曾建造的荷兰",
+    "cards": [
+      {
+        "title": "1983",
+        "text": "出版"
+      },
+      {
+        "title": "非虚构",
+        "text": "随笔"
+      },
+      {
+        "title": "主题",
+        "text": "建筑师的设计构想"
+      }
+    ]
+  }
+}

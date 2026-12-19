@@ -1,0 +1,96 @@
+{
+  "id": "zaihelanshanzhong",
+  "title": "在荷兰山中",
+  "original_title": "In Nederland",
+  "region": "荷兰",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "寓言小说",
+  "genre_group": "小说",
+  "language": "荷兰语",
+  "author_id": "nooteboom",
+  "author_name": "努特布姆",
+  "year_display": "1984年",
+  "year_sort": 1984,
+  "background": [
+    "成书（B532）：\"Myth and reality are contrasted in Een lied van schijn en wezen (1981; A Song of Truth and Semblance) and in the fable-novel In Nederland (1984; In the Dutch Mountains); in both of these works, the lives of the narrators—who are authors—become interwoven with the lives of their characters.\""
+  ],
+  "outline": [
+    "1984 年出版；英译本题为 In the Dutch Mountains（B532）。",
+    "一部寓言小说（fable-novel），神话与现实在其中形成对照（B532）。",
+    "叙述者身为作家，其生活与人物的生活交织在一起（B532）。",
+    "人物与情节 B532 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "叙述者",
+      "identity": "主人公，身为作家",
+      "note": "其生活与人物的生活交织；B532 未载姓名"
+    }
+  ],
+  "themes": [
+    "神话与现实（B532）。",
+    "作者与人物：叙述者的生活与其人物的生活交织（B532）。",
+    "寓言（B532）。"
+  ],
+  "influence": [
+    {
+      "text": "《Cees Nooteboom — Encyclopaedia Britannica》（B532）：\"the fable-novel In Nederland (1984; In the Dutch Mountains); in both of these works, the lives of the narrators—who are authors—become interwoven with the lives of their characters.\"",
+      "source": "B532"
+    },
+    {
+      "text": "B532：\"Myth and reality are contrasted in Een lied van schijn en wezen (1981; A Song of Truth and Semblance) and in the fable-novel In Nederland (1984; In the Dutch Mountains)\"",
+      "source": "B532"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "寓言层面的读解。",
+      "作者、叙述者与人物之间界限模糊的后设结构。"
+    ],
+    "editions": [
+      "暂译《在荷兰山中》（通行中译名与版本待核；原题意为“在荷兰”）。 ",
+      "荷兰文原版 In Nederland（1984）；英译 In the Dutch Mountains（B532）。"
+    ],
+    "order": "可与《真实与表象之歌》对读。"
+  },
+  "pending": [
+    "通行中译名与版本待核：In Nederland 直译为“在荷兰”，英译本题为“在荷兰山中”。",
+    "人物与情节待核（B532 仅载概述）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B532"
+  ],
+  "year_source": "B532",
+  "author_source": "B532",
+  "related_works": [
+    "felipuyuqitaren",
+    "tongwangshengdiyagezhilu",
+    "weicengjianzaodehelan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "在荷兰山中",
+    "cards": [
+      {
+        "title": "1984",
+        "text": "出版"
+      },
+      {
+        "title": "寓言小说",
+        "text": "B532"
+      },
+      {
+        "title": "神话与现实",
+        "text": "对照"
+      },
+      {
+        "title": "叙述者",
+        "text": "与人物交织"
+      }
+    ]
+  }
+}

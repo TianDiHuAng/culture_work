@@ -1,0 +1,89 @@
+{
+  "id": "felipuyuqitaren",
+  "title": "菲利普与其他人",
+  "original_title": "Philip en de anderen",
+  "region": "荷兰",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "荷兰语",
+  "author_id": "nooteboom",
+  "author_name": "努特布姆",
+  "year_display": "1955年",
+  "year_sort": 1955,
+  "background": [
+    "成书（B532）：\"He wrote his first novel, Philip en de anderen (Philip and the Others), in 1955.\""
+  ],
+  "outline": [
+    "1955 年写成；英译本题为 Philip and the Others（B532）。",
+    "努特布姆的第一部小说（B532）。",
+    "情节与人物 B532 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "菲利普",
+      "identity": "主人公（据书名）",
+      "note": "B532 未载经历，待核"
+    }
+  ],
+  "themes": [
+    "第一部小说（B532）。",
+    "他人与自我（据书名推断，待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《Cees Nooteboom — Encyclopaedia Britannica》（B532）：\"He wrote his first novel, Philip en de anderen (Philip and the Others), in 1955.\"",
+      "source": "B532"
+    },
+    {
+      "text": "B532：\"is a Dutch writer known for his novels and travel writing.\"（就作者整体而言）",
+      "source": "B532"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B532 未载内容信息，阅读难点待核。"
+    ],
+    "editions": [
+      "暂译《菲利普与其他人》（通行中译名与版本待核）。",
+      "荷兰文原版 Philip en de anderen（1955）（B532 未载英译出版信息）。"
+    ],
+    "order": "努特布姆的起点，可在其成熟作品之后回看。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节与人物待核（B532 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B532"
+  ],
+  "year_source": "B532",
+  "author_source": "B532",
+  "related_works": [
+    "tongwangshengdiyagezhilu",
+    "weicengjianzaodehelan",
+    "yishi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "菲利普与其他人",
+    "cards": [
+      {
+        "title": "1955",
+        "text": "写成"
+      },
+      {
+        "title": "第一部小说",
+        "text": "B532"
+      },
+      {
+        "title": "情节",
+        "text": "B532 未载，待核"
+      }
+    ]
+  }
+}
