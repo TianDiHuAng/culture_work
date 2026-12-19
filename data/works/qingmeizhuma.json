@@ -1,0 +1,92 @@
+{
+  "id": "qingmeizhuma",
+  "title": "青梅竹马",
+  "original_title": "Takekurabe（英译 Growing Up）",
+  "region": "日本",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "小说",
+  "genre_group": "小说",
+  "language": "日语",
+  "author_id": "hukouyiye",
+  "author_name": "樋口一叶",
+  "year_display": "1895年",
+  "year_sort": 1895,
+  "background": [
+    "成书（B576）：\"Her works include Ōtsugomori (1894; The Last Day of the Year) and her masterpiece, Takekurabe (1895; Growing Up), a delicate story of children being reared on the fringes of the pleasure district.\"",
+    "樋口一叶以细腻的笔触主要写旧东京下町的女性，当时传统社会正让位于工业化（B576）。"
+  ],
+  "outline": [
+    "1895 年发表，是樋口一叶的杰作（B576）。",
+    "它是一个细腻的故事，写在花街边缘长大的孩子们（B576）。",
+    "情节细节与人物 B576 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "樋口一叶",
+      "identity": "作者",
+      "note": "同期的日本女作家中最重要的一位（B576）。"
+    }
+  ],
+  "themes": [
+    "花街边缘长大的孩子（B576）。",
+    "东京的游乐町（B576，据题材）。"
+  ],
+  "influence": [
+    {
+      "text": "《Higuchi Ichiyō — Encyclopaedia Britannica》（B576）：\"her masterpiece, Takekurabe (1895; Growing Up), a delicate story of children being reared on the fringes of the pleasure district.\"",
+      "source": "B576"
+    },
+    {
+      "text": "B576：樋口一叶 1896 年去世，年仅 24 岁。",
+      "source": "B576"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "古典文体（据 B576 所述的古典散文风格）。"
+    ],
+    "editions": [
+      "通行中译《青梅竹马》（或译《比身高》，版本待核）。",
+      "英译 Growing Up（B576）。"
+    ],
+    "order": "樋口一叶的代表作，可作入门。"
+  },
+  "pending": [
+    "译名与版本待核。",
+    "情节细节与人物待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B576"
+  ],
+  "year_source": "B576",
+  "author_source": "B576",
+  "related_works": [
+    "nenyeyin"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "青梅竹马",
+    "cards": [
+      {
+        "title": "1895",
+        "text": "发表"
+      },
+      {
+        "title": "体裁",
+        "text": "小说"
+      },
+      {
+        "title": "地位",
+        "text": "杰作"
+      },
+      {
+        "title": "人物",
+        "text": "花街边缘的孩子"
+      }
+    ]
+  }
+}

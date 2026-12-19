@@ -1,0 +1,94 @@
+{
+  "id": "nenyeyin",
+  "title": "嫩叶荫",
+  "original_title": "Wakabakage（英译题 “In the Shade of Spring Leaves”）",
+  "region": "日本",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "日记",
+  "genre_group": "散文",
+  "language": "日语",
+  "author_id": "hukouyiye",
+  "author_name": "樋口一叶",
+  "year_display": "1891—1896年（写作；出版年份 B576 未载）",
+  "year_sort": 1896,
+  "background": [
+    "成书（B576）：\"In 1891 she was introduced to a minor novelist, Nakarai Tōsui, who became an important inspiration for the literary diary that she kept from 1891 to 1896, published as Wakabakage (“In the Shade of Spring Leaves”).\""
+  ],
+  "outline": [
+    "樋口一叶 1891 至 1896 年间所写的文学日记，以《嫩叶荫》为题出版（出版年份 B576 未载）。",
+    "1891 年她经人介绍认识小说家 Nakarai Tōsui，他成了这部日记的重要灵感来源（B576）。",
+    "她没有采纳他最主要的建议——在写作中使用口语——而是继续打磨自己独特的古典散文风格（B576）。",
+    "内容细节 B576 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "樋口一叶",
+      "identity": "作者",
+      "note": "1891 至 1896 年坚持写文学日记（B576）。"
+    },
+    {
+      "name": "Nakarai Tōsui",
+      "identity": "小说家",
+      "note": "一位次要的小说家，是这部日记的重要灵感来源（B576）。"
+    }
+  ],
+  "themes": [
+    "文学生活的自省（B576，据“文学日记”）。",
+    "古典散文风格的锤炼（B576）。"
+  ],
+  "influence": [
+    {
+      "text": "《Higuchi Ichiyō — Encyclopaedia Britannica》（B576）：\"the literary diary that she kept from 1891 to 1896, published as Wakabakage (“In the Shade of Spring Leaves”)\"",
+      "source": "B576"
+    },
+    {
+      "text": "B576：她主要写旧东京下町的女性。",
+      "source": "B576"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "古典文体。"
+    ],
+    "editions": [
+      "中译名《嫩叶荫》为暂定（据英译题），版本待核。",
+      "英译题 In the Shade of Spring Leaves（B576）。"
+    ],
+    "order": "了解作家创作与生活的日记。"
+  },
+  "pending": [
+    "暂定译名，出版年份与版本待核。",
+    "Nakarai Tōsui 的通行汉字写法待核。",
+    "内容细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B576"
+  ],
+  "year_source": "B576",
+  "author_source": "B576",
+  "related_works": [
+    "qingmeizhuma"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《嫩叶荫》",
+    "steps": [
+      {
+        "title": "1891",
+        "text": "结识 Nakarai Tōsui"
+      },
+      {
+        "title": "日记",
+        "text": "1891—1896"
+      },
+      {
+        "title": "出版",
+        "text": "出版年份未载"
+      }
+    ]
+  }
+}
