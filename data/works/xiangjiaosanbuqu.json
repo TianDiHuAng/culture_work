@@ -1,0 +1,93 @@
+{
+  "id": "xiangjiaosanbuqu",
+  "title": "香蕉种植园三部曲",
+  "original_title": "Viento fuerte、El papa verde、Los ojos de los enterrados 三部曲（英译 The Cyclone、The Green Pope、The Eyes of the Interred；合集名为暂拟）",
+  "region": "危地马拉",
+  "era": "现当代",
+  "era_detail": "20世纪50至60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "西班牙语",
+  "author_id": "asitudaliyasi",
+  "author_name": "米格尔·安赫尔·阿斯图里亚斯",
+  "year_display": "1950—1960年",
+  "year_sort": 1950,
+  "background": [
+    "成书（B581）：\"Another aspect of that misery—the exploitation of Indians on the banana plantations—appears in the epic trilogy that comprises the novels Viento fuerte (1950; The Cyclone), El papa verde (1954; The Green Pope), and Los ojos de los enterrados (1960; The Eyes of the Interred).\""
+  ],
+  "outline": [
+    "一部史诗三部曲，由《强风》（Viento fuerte，1950；英译 The Cyclone）、《绿色教皇》（El papa verde，1954；英译 The Green Pope）和《被埋葬者的眼睛》（Los ojos de los enterrados，1960；英译 The Eyes of the Interred）三部小说组成（B581；中译名为暂定）。",
+    "它写的是《玉米人》所描绘的悲惨的另一面：印第安人在香蕉种植园遭受的剥削（B581）。",
+    "合集名“香蕉种植园三部曲”为暂拟，B581 未给三部曲名称。",
+    "各部情节 B581 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "米格尔·安赫尔·阿斯图里亚斯",
+      "identity": "作者",
+      "note": "1967 年获诺贝尔文学奖（B581）。"
+    }
+  ],
+  "themes": [
+    "香蕉种植园中对印第安人的剥削（B581）。",
+    "社会抗议（B581，据作品总评）。"
+  ],
+  "influence": [
+    {
+      "text": "《Miguel Ángel Asturias — Encyclopaedia Britannica》（B581）：\"Another aspect of that misery—the exploitation of Indians on the banana plantations—appears in the epic trilogy that comprises the novels Viento fuerte (1950; The Cyclone), El papa verde (1954; The Green Pope), and Los ojos de los enterrados (1960; The Eyes of the Interred).\"",
+      "source": "B581"
+    },
+    {
+      "text": "B581：阿斯图里亚斯的作品把玛雅的神秘主义与社会抗议的史诗冲动结合起来。",
+      "source": "B581"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "三部小说，各部内容待核。"
+    ],
+    "editions": [
+      "三部曲各部的中译名与版本待核。",
+      "英译 The Cyclone、The Green Pope、The Eyes of the Interred（B581）。"
+    ],
+    "order": "可在《玉米人》之后阅读。"
+  },
+  "pending": [
+    "合集名为暂拟。",
+    "各部的中译名、版本与情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B581"
+  ],
+  "year_source": "B581",
+  "author_source": "B581",
+  "related_works": [
+    "weidimalachuanshuo",
+    "yumiren",
+    "zongtongxiansheng"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "香蕉种植园三部曲",
+    "root": {
+      "label": "三部曲"
+    },
+    "children": [
+      {
+        "label": "强风",
+        "sub": "1950 年出版"
+      },
+      {
+        "label": "绿色教皇",
+        "sub": "1954 年出版"
+      },
+      {
+        "label": "被埋葬者的眼睛",
+        "sub": "1960 年出版"
+      }
+    ]
+  }
+}

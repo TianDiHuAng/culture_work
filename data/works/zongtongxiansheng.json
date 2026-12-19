@@ -1,0 +1,99 @@
+{
+  "id": "zongtongxiansheng",
+  "title": "总统先生",
+  "original_title": "El señor presidente（英译 The President）",
+  "region": "危地马拉",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "西班牙语",
+  "author_id": "asitudaliyasi",
+  "author_name": "米格尔·安赫尔·阿斯图里亚斯",
+  "year_display": "1946年",
+  "year_sort": 1946,
+  "background": [
+    "成书（B581）：\"In the 1940s Asturias’s talent and influence as a novelist began to emerge with his impassioned denunciation of the Guatemalan dictator Manuel Estrada Cabrera, El señor presidente (1946; The President).\"",
+    "同年阿斯图里亚斯开始外交官生涯，在中美洲和南美洲数国任职的同时继续写作（B581）。"
+  ],
+  "outline": [
+    "1946 年出版（B581）。",
+    "1940 年代，阿斯图里亚斯作为小说家的才华与影响开始显现，此书是他对危地马拉独裁者曼努埃尔·埃斯特拉达·卡布雷拉义愤的控诉（B581）。",
+    "情节细节与人名 B581 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "曼努埃尔·埃斯特拉达·卡布雷拉",
+      "identity": "原型",
+      "note": "被控诉的危地马拉独裁者（B581）。"
+    },
+    {
+      "name": "米格尔·安赫尔·阿斯图里亚斯",
+      "identity": "作者",
+      "note": "1967 年获诺贝尔文学奖（B581）。"
+    }
+  ],
+  "themes": [
+    "对独裁的控诉（B581）。",
+    "社会抗议（B581，据作品总评）。"
+  ],
+  "influence": [
+    {
+      "text": "《Miguel Ángel Asturias — Encyclopaedia Britannica》（B581）：\"his impassioned denunciation of the Guatemalan dictator Manuel Estrada Cabrera, El señor presidente (1946; The President)\"",
+      "source": "B581"
+    },
+    {
+      "text": "B581：阿斯图里亚斯的作品把玛雅的神秘主义与社会抗议的史诗冲动结合起来。",
+      "source": "B581"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需了解危地马拉独裁统治的历史背景。"
+    ],
+    "editions": [
+      "通行中译《总统先生》（版本待核）。",
+      "英译 The President（B581）。"
+    ],
+    "order": "阿斯图里亚斯的成名作。"
+  },
+  "pending": [
+    "版本待核。",
+    "情节细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B581"
+  ],
+  "year_source": "B581",
+  "author_source": "B581",
+  "related_works": [
+    "weidimalachuanshuo",
+    "xiangjiaosanbuqu",
+    "yumiren"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "总统先生",
+    "cards": [
+      {
+        "title": "1946",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "对象",
+        "text": "独裁者埃斯特拉达·卡布雷拉"
+      },
+      {
+        "title": "性质",
+        "text": "义愤的控诉"
+      }
+    ]
+  }
+}

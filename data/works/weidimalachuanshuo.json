@@ -1,0 +1,95 @@
+{
+  "id": "weidimalachuanshuo",
+  "title": "危地马拉传说",
+  "original_title": "Leyendas de Guatemala（英译题 “Legends of Guatemala”）",
+  "region": "危地马拉",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "传说集",
+  "genre_group": "故事集",
+  "language": "西班牙语",
+  "author_id": "asitudaliyasi",
+  "author_name": "米格尔·安赫尔·阿斯图里亚斯",
+  "year_display": "1930年",
+  "year_sort": 1930,
+  "background": [
+    "成书（B581）：\"His first major work, Leyendas de Guatemala (1930; “Legends of Guatemala”), describes the life and culture of the Maya before the arrival of the Spanish. It brought him critical acclaim in France as well as at home.\"",
+    "1923 年阿斯图里亚斯获危地马拉圣卡洛斯大学法学学位后定居巴黎，在索邦学习人种学，并在法国诗人、超现实主义运动领袖安德烈·布勒东的影响下成为激进的超现实主义者（B581）。"
+  ],
+  "outline": [
+    "1930 年出版，是阿斯图里亚斯第一部重要作品（B581）。",
+    "它描写西班牙人到来之前玛雅人的生活与文化（B581）。",
+    "它为他在法国和国内都赢得了评论界的赞誉（B581）。",
+    "各篇内容 B581 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "米格尔·安赫尔·阿斯图里亚斯",
+      "identity": "作者",
+      "note": "1967 年获诺贝尔文学奖（B581）。"
+    }
+  ],
+  "themes": [
+    "玛雅人的生活与文化（B581）。",
+    "玛雅的神秘主义（B581，据作品总评）。"
+  ],
+  "influence": [
+    {
+      "text": "《Miguel Ángel Asturias — Encyclopaedia Britannica》（B581）：\"His first major work, Leyendas de Guatemala (1930; “Legends of Guatemala”), describes the life and culture of the Maya before the arrival of the Spanish. It brought him critical acclaim in France as well as at home.\"",
+      "source": "B581"
+    },
+    {
+      "text": "B581：阿斯图里亚斯的作品把玛雅的神秘主义与社会抗议的史诗冲动结合起来。",
+      "source": "B581"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "玛雅文化背景。"
+    ],
+    "editions": [
+      "通行中译《危地马拉传说》（版本待核）。",
+      "英译题 Legends of Guatemala（B581）。"
+    ],
+    "order": "阿斯图里亚斯的起点，可作入门。"
+  },
+  "pending": [
+    "版本待核。",
+    "各篇内容待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B581"
+  ],
+  "year_source": "B581",
+  "author_source": "B581",
+  "related_works": [
+    "xiangjiaosanbuqu",
+    "yumiren",
+    "zongtongxiansheng"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "危地马拉传说",
+    "cards": [
+      {
+        "title": "1930",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "传说集"
+      },
+      {
+        "title": "内容",
+        "text": "西班牙人到来前的玛雅"
+      },
+      {
+        "title": "反响",
+        "text": "国内外好评"
+      }
+    ]
+  }
+}

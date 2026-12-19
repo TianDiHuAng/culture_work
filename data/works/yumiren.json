@@ -1,0 +1,93 @@
+{
+  "id": "yumiren",
+  "title": "玉米人",
+  "original_title": "Hombres de maíz（英译 Men of Maize）",
+  "region": "危地马拉",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "西班牙语",
+  "author_id": "asitudaliyasi",
+  "author_name": "米格尔·安赫尔·阿斯图里亚斯",
+  "year_display": "1949年",
+  "year_sort": 1949,
+  "background": [
+    "成书（B581）：\"In Hombres de maíz (1949; Men of Maize), the novel generally considered his masterpiece, Asturias depicts the seemingly irreversible wretchedness of the Indian peasant.\""
+  ],
+  "outline": [
+    "1949 年出版，通常被视为阿斯图里亚斯的代表作（B581）。",
+    "小说描写印第安农民看似不可逆转的悲惨境况（B581）。",
+    "情节细节与人名 B581 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "米格尔·安赫尔·阿斯图里亚斯",
+      "identity": "作者",
+      "note": "1967 年获诺贝尔文学奖（B581）。"
+    }
+  ],
+  "themes": [
+    "印第安农民的悲惨境况（B581）。",
+    "社会抗议（B581，据作品总评）。"
+  ],
+  "influence": [
+    {
+      "text": "《Miguel Ángel Asturias — Encyclopaedia Britannica》（B581）：\"In Hombres de maíz (1949; Men of Maize), the novel generally considered his masterpiece, Asturias depicts the seemingly irreversible wretchedness of the Indian peasant.\"",
+      "source": "B581"
+    },
+    {
+      "text": "B581：这种悲惨的另一面——印第安人在香蕉种植园遭受的剥削——出现在他的史诗三部曲中。",
+      "source": "B581"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需了解危地马拉印第安农民的处境。"
+    ],
+    "editions": [
+      "通行中译《玉米人》（版本待核）。",
+      "英译 Men of Maize（B581）。"
+    ],
+    "order": "阿斯图里亚斯的代表作，可作入门。"
+  },
+  "pending": [
+    "版本待核。",
+    "情节细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B581"
+  ],
+  "year_source": "B581",
+  "author_source": "B581",
+  "related_works": [
+    "weidimalachuanshuo",
+    "xiangjiaosanbuqu",
+    "zongtongxiansheng"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "玉米人",
+    "cards": [
+      {
+        "title": "1949",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "地位",
+        "text": "公认为代表作"
+      },
+      {
+        "title": "题材",
+        "text": "印第安农民的悲惨"
+      }
+    ]
+  }
+}
