@@ -1,0 +1,119 @@
+{
+  "id": "shiji_meiruidisi",
+  "title": "诗集",
+  "original_title": "Poems",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪50年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "meiruidisi",
+  "author_name": "乔治·梅瑞狄斯",
+  "year_display": "1851年",
+  "year_sort": 1851,
+  "background": [
+    "成书（B549）：\"he managed to pay the publication costs of a little collection of verse, entitled Poems, in 1851.\"",
+    "诗集由作者自付出版费用；1853 年前后一家已为债主所迫，不得不躲进皮科克家（B549）。"
+  ],
+  "outline": [
+    "1851 年出版，是梅瑞狄斯最早刊行的著作（B549；通说）。",
+    "威廉·迈克尔·罗塞蒂予以赞扬，小说家查尔斯·金斯利在其中看到“very high promise”，诗人丁尼生则善意地说但愿那首美丽的“Love in the Valley”是自己写的（B549）。",
+    "这些赞扬没有给家庭收入增添分文；诗不能养家，他后来转向散文（B549）。",
+    "集中各诗的内容 B549 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "乔治·梅瑞狄斯",
+      "identity": "作者",
+      "note": "时年二十三岁，尚无文名（B549）。"
+    },
+    {
+      "name": "威廉·迈克尔·罗塞蒂",
+      "identity": "评论者",
+      "note": "作家兼批评家，称赞这部诗集（B549）。"
+    },
+    {
+      "name": "查尔斯·金斯利",
+      "identity": "评论者",
+      "note": "小说家，认为诗集显示出“very high promise”（B549）。"
+    },
+    {
+      "name": "丁尼生",
+      "identity": "诗人",
+      "note": "说但愿那首美丽的“Love in the Valley”是自己写的（B549）。"
+    }
+  ],
+  "themes": [
+    "青年时代的抒情诗（B549 仅提及“Love in the Valley”一诗）。",
+    "赞誉与清贫并存：好评没有带来收入（B549）。",
+    "从诗转向散文的起点（B549）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Meredith — Encyclopaedia Britannica》（B549）：\"Though the writer and critic William Michael Rossetti praised it, Charles Kingsley, the novelist, found “very high promise” in it, and the poet Alfred Tennyson said kindly that he wished he might have written the beautiful “Love in the Valley,” praise added nothing to the family coffers.\"",
+      "source": "B549"
+    },
+    {
+      "text": "B549：诗集没有带来收入，“As poetry did not pay”，梅瑞狄斯绝望中转向散文，写了《沙格帕特的剃须》。",
+      "source": "B549"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "集中诗歌的内容 B549 未载，须据原书或别本核实。"
+    ],
+    "editions": [
+      "通行中译名《诗集》为暂定，版本待核。",
+      "英文原版 Poems（1851）（B549）。"
+    ],
+    "order": "梅瑞狄斯诗歌的起点，可先于《现代爱情》阅读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "诗集内容与篇目待核（B549 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B549"
+  ],
+  "year_source": "B549",
+  "author_source": "B549",
+  "related_works": [
+    "aiwenhalindun",
+    "richardfeverel",
+    "shagepatedetixu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "诗集",
+    "cards": [
+      {
+        "title": "1851",
+        "text": "自费刊行"
+      },
+      {
+        "title": "体裁",
+        "text": "抒情诗集"
+      },
+      {
+        "title": "知音",
+        "text": "罗塞蒂、金斯利"
+      },
+      {
+        "title": "丁尼生",
+        "text": "想写下“山谷中的爱”"
+      },
+      {
+        "title": "收益",
+        "text": "分文未进"
+      },
+      {
+        "title": "后续",
+        "text": "转向散文写作"
+      }
+    ]
+  }
+}

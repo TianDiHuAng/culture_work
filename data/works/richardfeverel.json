@@ -1,0 +1,120 @@
+{
+  "id": "richardfeverel",
+  "title": "理查德·弗维莱尔的考验",
+  "original_title": "The Ordeal of Richard Feverel",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "meiruidisi",
+  "author_name": "乔治·梅瑞狄斯",
+  "year_display": "1859年",
+  "year_sort": 1859,
+  "background": [
+    "成书（B549）：\"Work was Meredith’s only solace, and he was feverishly working upon a novel, The Ordeal of Richard Feverel (published in 1859), with which he hoped to win fame and fortune.\"",
+    "写作期间，前妻已于 1858 年生子后随画家亨利·沃利斯出走；1861 年她去世，留下八岁的儿子阿瑟（B549）。"
+  ],
+  "outline": [
+    "1859 年出版（B549）。",
+    "形式上是一部浪漫喜剧，但以悲剧收场——这在梅瑞狄斯作品中是常见的；小说写一个从男爵与儿子的关系：儿子爱上一个下层阶级的姑娘，被父亲置于一场“考验”之中，这是梅瑞狄斯反复出现的母题（B549）。",
+    "父子二人同受过度骄傲与自欺之苦——梅瑞狄斯视之为自我主义的形式；用他后来在《论喜剧》一文中的话说，喜剧的功用正是清除这些东西，代之以清醒（B549）。",
+    "小说富于典故、意象与隐喻，对话闪亮、机智、简约如生活，作者频频介入，其中三章以高度抒情性的散文写成，对动机与自我辩解的心理作了深入探索（B549）。",
+    "出版后被敏感的读者认为有伤风化，被有影响的流通图书馆禁售；梅瑞狄斯被迫受雇为出版商审读稿件、为外省报纸写社论和新闻（B549）。",
+    "具体情节与结局 B549 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "理查德·弗维莱尔",
+      "identity": "主人公",
+      "note": "从男爵之子，爱上一个下层阶级的姑娘，受父亲施与的“考验”（B549）。"
+    },
+    {
+      "name": "理查德之父",
+      "identity": "从男爵",
+      "note": "以“考验”磨砺儿子；父子同受过度骄傲与自欺之苦（B549 未载其名）。"
+    },
+    {
+      "name": "下层阶级的姑娘",
+      "identity": "恋人",
+      "note": "理查德所爱；B549 未载姓名。"
+    },
+    {
+      "name": "乔治·梅瑞狄斯",
+      "identity": "作者",
+      "note": "写此书时期望以此赢得名声与财富（B549）。"
+    }
+  ],
+  "themes": [
+    "父子关系与父权式的“考验”（B549）。",
+    "自我主义：过度的骄傲与自欺，以及喜剧对它们的净化（B549）。",
+    "浪漫喜剧形式中的悲剧结局（B549）。",
+    "动机与自我辩解的心理（B549）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Meredith — Encyclopaedia Britannica》（B549）：\"It was characteristic of his best work in many respects: in form it is a romantic comedy (but with a tragic ending, as is frequent in Meredith); it deals with the relationship between a baronet and his son; the son falls in love with a lower class girl and is subjected to an ordeal—a recurring motif in Meredith—by his father.\"",
+      "source": "B549"
+    },
+    {
+      "text": "B549：“Though not without faults, the novel nevertheless remains Meredith’s most moving and most widely read novel.”",
+      "source": "B549"
+    },
+    {
+      "text": "B549：小说因被认为有伤风化而被有影响的流通图书馆禁售，作者发财的希望随之破灭。",
+      "source": "B549"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "典故、意象与隐喻密集，对话简约跳跃（B549）。",
+      "作者频频介入叙述，其中三章为高度抒情性的散文（B549）。"
+    ],
+    "editions": [
+      "通行中译《理查德·弗维莱尔的考验》为暂译名，版本待核。",
+      "英文原版 The Ordeal of Richard Feverel（1859）（B549）。"
+    ],
+    "order": "梅瑞狄斯最动人、流传最广的小说，可作入门（B549）。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节细节与结局待核（B549 只概述父子关系与主题）。",
+    "父亲及恋人的姓名 B549 未载。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B549"
+  ],
+  "year_source": "B549",
+  "author_source": "B549",
+  "related_works": [
+    "aiwenhalindun",
+    "shagepatedetixu",
+    "shiji_meiruidisi"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《理查德·弗维莱尔的考验》：父子与“考验”",
+    "steps": [
+      {
+        "title": "从男爵与子",
+        "text": "写一对父子的关系"
+      },
+      {
+        "title": "儿子恋爱",
+        "text": "爱上一个下层阶级的姑娘"
+      },
+      {
+        "title": "父亲施考",
+        "text": "“考验”是作者反复出现的母题"
+      },
+      {
+        "title": "喜剧净化",
+        "text": "清除过度的骄傲与自欺"
+      }
+    ]
+  }
+}

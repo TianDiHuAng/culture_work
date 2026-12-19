@@ -1,0 +1,109 @@
+{
+  "id": "shagepatedetixu",
+  "title": "沙格帕特的剃须",
+  "original_title": "The Shaving of Shagpat: An Arabian Entertainment",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪50年代",
+  "genre": "幻想故事",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "meiruidisi",
+  "author_name": "乔治·梅瑞狄斯",
+  "year_display": "1855年",
+  "year_sort": 1855,
+  "background": [
+    "成书（B549）：\"As poetry did not pay, Meredith now in desperation turned his hand to prose, writing a fantasy entitled The Shaving of Shagpat: An Arabian Entertainment, published in 1855.\"",
+    "1853 年独子阿瑟出生前后，一家为债主所迫，躲进皮科克家（B549）。"
+  ],
+  "outline": [
+    "1855 年出版（B549）。",
+    "构思新颖而笔法模仿《一千零一夜》，多数读者大惑不解，不知该把它看作寓言还是童话（B549）。",
+    "最有眼力的批评家、小说家乔治·艾略特称赞它是“a work of genius, and of poetical genius”（B549）。",
+    "情节梗概 B549 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "乔治·梅瑞狄斯",
+      "identity": "作者",
+      "note": "在诗不能养家的绝境中转向散文（B549）。"
+    },
+    {
+      "name": "乔治·艾略特",
+      "identity": "评论者",
+      "note": "小说家，称此书为天才之作、诗的天才之作（B549）。"
+    },
+    {
+      "name": "沙格帕特",
+      "identity": "题名中的人物",
+      "note": "其身份与情节 B549 未载，待核。"
+    }
+  ],
+  "themes": [
+    "寓言与童话之间的暧昧（B549）。",
+    "对《一千零一夜》的模仿与创新（B549）。",
+    "诗的天才在散文中的表现（B549 引艾略特语）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Meredith — Encyclopaedia Britannica》（B549）：\"Original in conception but imitative of The Arabian Nights in manner, it baffled most readers, who did not know whether to regard it as allegory or fairy tale. But the most perceptive of the critics, the novelist George Eliot, praised it as “a work of genius, and of poetical genius.”\"",
+      "source": "B549"
+    },
+    {
+      "text": "B549：这是梅瑞狄斯绝望中转向散文的第一部作品，此后才写出《理查德·弗维莱尔的考验》。",
+      "source": "B549"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "仿东方故事集的笔法与寓言式人物需要耐心（据 B549 所述体裁）。"
+    ],
+    "editions": [
+      "通行中译名《沙格帕特的剃须》为暂译，版本待核。",
+      "英文原版 The Shaving of Shagpat: An Arabian Entertainment（1855）（B549）。"
+    ],
+    "order": "读梅瑞狄斯小说前可先看，了解他从诗转向散文的起点。"
+  },
+  "pending": [
+    "书名《沙格帕特的剃须》为暂译，通行译名待核。",
+    "情节与人物待核（B549 仅载体裁与评价）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B549"
+  ],
+  "year_source": "B549",
+  "author_source": "B549",
+  "related_works": [
+    "aiwenhalindun",
+    "richardfeverel",
+    "shiji_meiruidisi"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "沙格帕特的剃须",
+    "root": {
+      "label": "《沙格帕特的剃须》"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "散文幻想故事"
+      },
+      {
+        "label": "笔法",
+        "sub": "仿《一千零一夜》"
+      },
+      {
+        "label": "读法",
+        "sub": "寓言还是童话"
+      },
+      {
+        "label": "知音",
+        "sub": "乔治·艾略特"
+      }
+    ]
+  }
+}

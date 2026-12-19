@@ -1,0 +1,120 @@
+{
+  "id": "aiwenhalindun",
+  "title": "埃文·哈林顿",
+  "original_title": "Evan Harrington",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "meiruidisi",
+  "author_name": "乔治·梅瑞狄斯",
+  "year_display": "1860年",
+  "year_sort": 1860,
+  "background": [
+    "成书（B549）：\"Feverel was followed by Evan Harrington (1860), an amusing comedy in which Meredith used the family tailoring establishment and his own relatives for subject matter.\"",
+    "梅瑞狄斯自己是裁缝之子、裁缝之孙，出生在朴次茅斯家里裁缝店的楼上；约 11 岁时店铺破产（B549）。"
+  ],
+  "outline": [
+    "1860 年出版，紧随《理查德·弗维莱尔的考验》之后（B549）。",
+    "主人公是一个裁缝的儿子，在国外被当作“上等人”养大，爱上了一个从男爵的女儿（B549）。",
+    "他的“考验”是：回到家中发现父亲已死，自己成了裁缝店和一大笔债务的继承人（B549）。",
+    "B549 说，这部小说仿佛驱走了纠缠梅瑞狄斯的“裁缝幽灵”（B549）。",
+    "结局 B549 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "埃文·哈林顿",
+      "identity": "主人公",
+      "note": "裁缝之子，在国外被当作“上等人”养大，爱上一个从男爵的女儿（B549）。"
+    },
+    {
+      "name": "埃文之父",
+      "identity": "裁缝",
+      "note": "埃文归家时已死，留下裁缝店和一大笔债务（B549 未载其名）。"
+    },
+    {
+      "name": "从男爵之女",
+      "identity": "恋人",
+      "note": "埃文所爱；B549 未载姓名。"
+    },
+    {
+      "name": "乔治·梅瑞狄斯",
+      "identity": "作者",
+      "note": "取材于家族裁缝店和自己的亲属（B549）。"
+    }
+  ],
+  "themes": [
+    "身份与阶级：裁缝之子与“上等人”（B549）。",
+    "“考验”母题：继承店铺与债务（B549）。",
+    "自传性取材与喜剧的驱魔作用（B549）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Meredith — Encyclopaedia Britannica》（B549）：\"The hero is the son of a tailor who has been brought up abroad as a “gentleman” and has fallen in love with the daughter of a baronet. His ordeal comes when he returns home to find his father dead and himself heir to the tailor shop and a considerable debt.\"",
+      "source": "B549"
+    },
+    {
+      "text": "B549：“If Evan Harrington had exorcised the tailor demon that haunted him”——在梅瑞狄斯看来，这部喜剧有驱走家世幽灵之功。",
+      "source": "B549"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "梅瑞狄斯式的机智与跳跃的对话（B549）。"
+    ],
+    "editions": [
+      "通行中译《埃文·哈林顿》为暂译名，版本待核。",
+      "英文原版 Evan Harrington（1860）（B549）。"
+    ],
+    "order": "可作为理解梅瑞狄斯家世与“考验”母题的轻松入口。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节细节与结局待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B549"
+  ],
+  "year_source": "B549",
+  "author_source": "B549",
+  "related_works": [
+    "richardfeverel",
+    "shagepatedetixu",
+    "shiji_meiruidisi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "埃文·哈林顿",
+    "cards": [
+      {
+        "title": "1860",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "逗趣的喜剧"
+      },
+      {
+        "title": "题材",
+        "text": "裁缝店与亲属"
+      },
+      {
+        "title": "主人公",
+        "text": "在国外长大的裁缝之子"
+      },
+      {
+        "title": "恋人",
+        "text": "从男爵之女"
+      },
+      {
+        "title": "考验",
+        "text": "继承店铺与债务"
+      }
+    ]
+  }
+}

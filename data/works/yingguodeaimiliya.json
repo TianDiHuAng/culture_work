@@ -1,0 +1,109 @@
+{
+  "id": "yingguodeaimiliya",
+  "title": "英国的埃米莉亚",
+  "original_title": "Emilia in England (later renamed Sandra Belloni)",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "meiruidisi",
+  "author_name": "乔治·梅瑞狄斯",
+  "year_display": "1864年",
+  "year_sort": 1864,
+  "background": [
+    "成书（B549）：\"The theme of his next novel, Emilia in England (later renamed Sandra Belloni), was the contrast between a simple but passionate girl and some sentimental English social climbers—an excellent theme for Meredithian comedy.\"",
+    "1864 年出版时，爱尔兰记者、作家贾斯廷·麦卡锡在《威斯敏斯特评论》上发表文章，第一次对梅瑞狄斯截至此时的全部作品作总的考察（B549）。"
+  ],
+  "outline": [
+    "1864 年出版，后改名 Sandra Belloni（B549）。",
+    "主题是一个单纯而热情的姑娘与一些感伤的英国社交攀附者之间的对照——B549 称之为“an excellent theme for Meredithian comedy”（B549）。",
+    "它的出版促成了第一次对梅瑞狄斯已刊全部作品的总评：贾斯廷·麦卡锡在《威斯敏斯特评论》上的文章（B549）。",
+    "情节 B549 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "艾米莉亚",
+      "identity": "女主人公",
+      "note": "单纯而热情的姑娘，与感伤的英国社交攀附者相对照（B549）。"
+    },
+    {
+      "name": "英国社交攀附者",
+      "identity": "对立面",
+      "note": "感伤、向上爬的英国社交界人物；B549 未载姓名。"
+    },
+    {
+      "name": "贾斯廷·麦卡锡",
+      "identity": "评论者",
+      "note": "爱尔兰记者、作家，1864 年在《威斯敏斯特评论》上首次总评梅瑞狄斯的作品（B549）。"
+    }
+  ],
+  "themes": [
+    "单纯热情与感伤造作的对照（B549）。",
+    "英国社交界的攀附风气（B549）。",
+    "梅瑞狄斯式喜剧的锋芒（B549）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Meredith — Encyclopaedia Britannica》（B549）：\"The theme of his next novel, Emilia in England (later renamed Sandra Belloni), was the contrast between a simple but passionate girl and some sentimental English social climbers—an excellent theme for Meredithian comedy.\"",
+      "source": "B549"
+    },
+    {
+      "text": "B549：“Its publication in 1864 was made the occasion of the first general consideration of all his works up to this point in an article in the Westminster Review by the Irish journalist and writer Justin M’Carthy.”",
+      "source": "B549"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "讽刺的对象是英国社交界的感伤习气，需略知当时风气。"
+    ],
+    "editions": [
+      "通行中译《英国的埃米莉亚》为暂译名（后改名 Sandra Belloni），版本待核。",
+      "英文原版 Emilia in England（1864）（B549）。"
+    ],
+    "order": "可与其续篇《维多利亚》连读；先读《理查德·弗维莱尔的考验》更易进入其喜剧世界。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节细节待核（B549 仅载主题）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B549"
+  ],
+  "year_source": "B549",
+  "author_source": "B549",
+  "related_works": [
+    "aiwenhalindun",
+    "richardfeverel",
+    "shagepatedetixu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "英国的埃米莉亚",
+    "root": {
+      "label": "《英国的埃米莉亚》"
+    },
+    "children": [
+      {
+        "label": "艾米莉亚",
+        "sub": "单纯而热情的姑娘"
+      },
+      {
+        "label": "英国攀附者",
+        "sub": "感伤的社交向上爬者"
+      },
+      {
+        "label": "笔法",
+        "sub": "梅瑞狄斯式喜剧"
+      },
+      {
+        "label": "1864",
+        "sub": "首次总评其作品"
+      }
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "xiandaiqinggan",
+  "title": "现代爱情",
+  "original_title": "Modern Love, and Poems of the English Roadside, with Poems and Ballads",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪60年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "meiruidisi",
+  "author_name": "乔治·梅瑞狄斯",
+  "year_display": "1862年",
+  "year_sort": 1862,
+  "background": [
+    "成书（B549）：\"Taking up poetry again, Meredith next published a volume of poems, Modern Love, and Poems of the English Roadside, with Poems and Ballads, in 1862.\"",
+    "“Modern Love”处理的是他自己那次灾难性的婚姻：前妻于 1858 年生子后随画家沃利斯出走，1861 年去世（B549）。"
+  ],
+  "outline": [
+    "1862 年出版的一卷诗（B549）。",
+    "集中的“Modern Love”是半自传性质的作品，写婚姻不忠的悲剧及其报应（B549）。",
+    "据 B549，作者自己的伤口这时已愈合到足以使他下笔宽厚。",
+    "B549 的评语：这首诗在他对英语诗歌的永久贡献中应占一席之地。",
+    "组诗各节的内容 B549 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "乔治·梅瑞狄斯",
+      "identity": "作者",
+      "note": "以半自传的方式处理自己婚姻的破裂（B549）。"
+    },
+    {
+      "name": "玛丽·埃伦·尼科尔斯",
+      "identity": "前妻",
+      "note": "比梅瑞狄斯年长约八岁，随画家沃利斯出走，1861 年去世（B549）。"
+    }
+  ],
+  "themes": [
+    "婚姻不忠的悲剧及其报应（B549）。",
+    "自传经验与宽厚的自我审视（B549）。",
+    "写作作为自我疗愈：诗之于婚姻，如《埃文·哈林顿》之于家世（B549）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Meredith — Encyclopaedia Britannica》（B549）：\"Semi-autobiographical, it is concerned with the tragedy of marital infidelity and its nemesis, though his own wound was now sufficiently healed for him to write compassionately. The poem deserves a place among his permanent contributions to English poetry.\"",
+      "source": "B549"
+    },
+    {
+      "text": "B549：\"If Evan Harrington had exorcised the tailor demon that haunted him, “Modern Love” doubtless served a similar purpose for his own disastrous marriage.\"",
+      "source": "B549"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "组诗的结构与心理剖析的写法（细节待核）。"
+    ],
+    "editions": [
+      "通行中译名《现代爱情》待核。",
+      "英文原版 Modern Love, and Poems of the English Roadside, with Poems and Ballads（1862）（B549）。"
+    ],
+    "order": "梅瑞狄斯诗歌的代表作，可与《诗集》对读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "组诗的节数与内容待核（B549 仅载评语）。",
+    "同卷所收路边诗与歌谣的内容 B549 未载。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B549"
+  ],
+  "year_source": "B549",
+  "author_source": "B549",
+  "related_works": [
+    "aiwenhalindun",
+    "richardfeverel",
+    "shagepatedetixu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "现代爱情",
+    "cards": [
+      {
+        "title": "1862",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "诗集"
+      },
+      {
+        "title": "名篇",
+        "text": "“Modern Love”"
+      },
+      {
+        "title": "性质",
+        "text": "半自传"
+      },
+      {
+        "title": "主题",
+        "text": "婚姻不忠的悲剧"
+      },
+      {
+        "title": "地位",
+        "text": "对英语诗的永久贡献"
+      }
+    ]
+  }
+}
