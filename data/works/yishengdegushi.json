@@ -1,0 +1,92 @@
+{
+  "id": "yishengdegushi",
+  "title": "一生的故事",
+  "original_title": "Povest o zhizni（英译 The Story of a Life）",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪40—60年代",
+  "genre": "自传",
+  "genre_group": "散文",
+  "language": "俄语",
+  "author_id": "pawusituofusiji",
+  "author_name": "康斯坦丁·帕乌斯托夫斯基",
+  "year_display": "1946—1962年（分卷出版）",
+  "year_sort": 1946,
+  "background": [
+    "成书（B562）：\"His main work, Povest o zhizni (1946–62; The Story of a Life), published in several volumes, is an autobiographical cycle of reminiscences.\""
+  ],
+  "outline": [
+    "1946 至 1962 年分卷出版，是帕乌斯托夫斯基的主要作品（B562）。",
+    "一个自传性的回忆系列（B562）。",
+    "各卷内容 B562 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "康斯坦丁·帕乌斯托夫斯基",
+      "identity": "作者",
+      "note": "乌克兰哥萨克的后裔，在基辅、圣彼得堡和敖德萨上学（B562）。"
+    }
+  ],
+  "themes": [
+    "自传性回忆（B562）。",
+    "对自然与人的抒情关注（B562，就其作品总评而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Konstantin Georgiyevich Paustovsky — Encyclopaedia Britannica》（B562）：\"His main work, Povest o zhizni (1946–62; The Story of a Life), published in several volumes, is an autobiographical cycle of reminiscences.\"",
+      "source": "B562"
+    },
+    {
+      "text": "B562：他的作品显示出对自然的抒情兴趣和对人的强烈好奇心，他被评为 1920—1930 年代作家中最好的能手之一。",
+      "source": "B562"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "多卷篇幅长。"
+    ],
+    "editions": [
+      "通行中译《一生的故事》（版本待核）。",
+      "俄文原版 Povest o zhizni（1946—1962）；英译 The Story of a Life（B562）。"
+    ],
+    "order": "帕乌斯托夫斯基的主要作品，了解其生平与风格的入口。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "各卷内容待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B562"
+  ],
+  "year_source": "B562",
+  "author_source": "B562",
+  "related_works": [
+    "kalabujiaz",
+    "keerxida"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《一生的故事》：自传体回忆",
+    "steps": [
+      {
+        "title": "多卷",
+        "text": "1946—1962 年陆续出版"
+      },
+      {
+        "title": "体裁",
+        "text": "自传性回忆"
+      },
+      {
+        "title": "地位",
+        "text": "主要作品"
+      },
+      {
+        "title": "评价",
+        "text": "最好的能手之一"
+      }
+    ]
+  }
+}
