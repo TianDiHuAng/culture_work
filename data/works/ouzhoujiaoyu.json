@@ -1,0 +1,95 @@
+{
+  "id": "ouzhoujiaoyu",
+  "title": "欧洲教育",
+  "original_title": "L’Éducation européenne",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "luomanjiali",
+  "author_name": "罗曼·加里",
+  "year_display": "1945年",
+  "year_sort": 1945,
+  "background": [
+    "成书（B537）：\"whose first work, L’Éducation européenne (1945; Forest of Anger), won him immediate acclaim. Humanistic and optimistic despite its graphic depictions of the horrors of World War II, the novel was later revised and reissued in English as Nothing Important Ever Dies (1960).\""
+  ],
+  "outline": [
+    "1945 年出版；英译题 Forest of Anger（B537）。",
+    "加里的第一部作品，使他立即获得赞誉（B537）。",
+    "尽管形象地描写了第二次世界大战的恐怖，这部小说却是人道主义而乐观的（B537）。",
+    "它后来经过修订，以 Nothing Important Ever Dies 为题于 1960 年用英文重新出版（B537）。",
+    "情节与人物 B537 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B537 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "二战的恐怖（B537）。",
+    "人道主义与乐观（B537）。"
+  ],
+  "influence": [
+    {
+      "text": "《Romain Gary — Encyclopaedia Britannica》（B537）：\"Humanistic and optimistic despite its graphic depictions of the horrors of World War II\"",
+      "source": "B537"
+    },
+    {
+      "text": "B537：\"the novel was later revised and reissued in English as Nothing Important Ever Dies (1960).\"",
+      "source": "B537"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B537 未载内容，阅读难点待核。"
+    ],
+    "editions": [
+      "通行中译《欧洲教育》（译名与版本待核）。",
+      "法文原版 L’Éducation européenne（1945）；英译题 Forest of Anger，修订英文版 Nothing Important Ever Dies（1960）（B537）。"
+    ],
+    "order": "加里的起点。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节与人物待核（B537 仅载总体评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B537"
+  ],
+  "year_source": "B537",
+  "author_source": "B537",
+  "related_works": [
+    "bairidesecai",
+    "chengjisikenenzhiwu",
+    "dayichu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "欧洲教育",
+    "cards": [
+      {
+        "title": "1945",
+        "text": "出版"
+      },
+      {
+        "title": "地位",
+        "text": "第一部作品"
+      },
+      {
+        "title": "题材",
+        "text": "二战的恐怖"
+      },
+      {
+        "title": "基调",
+        "text": "人道而乐观"
+      }
+    ]
+  }
+}

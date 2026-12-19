@@ -1,0 +1,99 @@
+{
+  "id": "chengjisikenenzhiwu",
+  "title": "成吉思·科恩之舞",
+  "original_title": "La Danse de Gengis Cohn",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "luomanjiali",
+  "author_name": "罗曼·加里",
+  "year_display": "1967年",
+  "year_sort": 1967,
+  "background": [
+    "成书（B537）：\"La Danse de Gengis Cohn (1967; The Dance of Genghis Cohn), in which the ghost of a Jewish stand-up comedian takes possession of his Nazi executioner, are comic novels nonetheless informed by serious moral considerations.\""
+  ],
+  "outline": [
+    "1967 年出版；英译题 The Dance of Genghis Cohn（B537）。",
+    "书中，一位犹太单人喜剧演员的鬼魂附上了处死他的纳粹刽子手的身（B537）。",
+    "这是一部喜剧小说，却贯穿着严肃的道德考虑（B537）。",
+    "其余情节 B537 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "犹太单人喜剧演员",
+      "identity": "人物",
+      "note": "死后的鬼魂附身于处死他的刽子手（B537 未载姓名）"
+    },
+    {
+      "name": "纳粹刽子手",
+      "identity": "人物",
+      "note": "被鬼魂附身（B537 未载姓名）"
+    }
+  ],
+  "themes": [
+    "纳粹屠犹的幽灵与罪责（B537，就题材而言）。",
+    "喜剧与严肃的道德考虑（B537）。"
+  ],
+  "influence": [
+    {
+      "text": "《Romain Gary — Encyclopaedia Britannica》（B537）：\"in which the ghost of a Jewish stand-up comedian takes possession of his Nazi executioner\"",
+      "source": "B537"
+    },
+    {
+      "text": "B537：\"are comic novels nonetheless informed by serious moral considerations.\"（与《白日的色彩》并称）",
+      "source": "B537"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B537 未载更多情节，阅读难点待核。"
+    ],
+    "editions": [
+      "暂译《成吉思·科恩之舞》（通行中译名与版本待核）。",
+      "法文原版 La Danse de Gengis Cohn（1967）；英译题 The Dance of Genghis Cohn（B537）。"
+    ],
+    "order": "可与《白日的色彩》对读。"
+  },
+  "pending": [
+    "暂译名《成吉思·科恩之舞》待核；通行版本待核。",
+    "情节与人物姓名待核（B537 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B537"
+  ],
+  "year_source": "B537",
+  "author_source": "B537",
+  "related_works": [
+    "bairidesecai",
+    "dayichu",
+    "laidifuren"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "成吉思·科恩之舞",
+    "cards": [
+      {
+        "title": "1967",
+        "text": "出版"
+      },
+      {
+        "title": "构思",
+        "text": "鬼魂附身"
+      },
+      {
+        "title": "一方",
+        "text": "犹太喜剧演员"
+      },
+      {
+        "title": "另一方",
+        "text": "纳粹刽子手"
+      }
+    ]
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "dayichu",
+  "title": "大衣橱",
+  "original_title": "Le Grand Vestiare",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "luomanjiali",
+  "author_name": "罗曼·加里",
+  "year_display": "1948年",
+  "year_sort": 1948,
+  "background": [
+    "成书（B537）：\"Other works by Gary include Le Grand Vestiare (1948; The Company of Men), a novel set in postwar Paris\"",
+    "时期（B537）：\"For 20 years following the war, he served in French diplomatic service.\""
+  ],
+  "outline": [
+    "1948 年出版；英译题 The Company of Men（B537）。",
+    "一部以战后巴黎为背景的小说（B537）。",
+    "战后加里在法国外交界服务了 20 年，此书出版时他已入外交界（B537）。",
+    "情节与人物 B537 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B537 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "战后巴黎（B537，就背景而言）。",
+    "幽默与悲剧、信仰与愤世的混合（B537，就其小说整体而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Romain Gary — Encyclopaedia Britannica》（B537）：\"Le Grand Vestiare (1948; The Company of Men), a novel set in postwar Paris\"",
+      "source": "B537"
+    },
+    {
+      "text": "B537：\"Gary’s novels mix humour with tragedy and faith with cynicism.\"（就其小说整体而言）",
+      "source": "B537"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B537 未载内容，阅读难点待核。"
+    ],
+    "editions": [
+      "暂译《大衣橱》（通行中译名与版本待核；英译题意为“人的伙伴”）。",
+      "法文原版 Le Grand Vestiare（1948）；英译题 The Company of Men（B537）。"
+    ],
+    "order": "可与《欧洲教育》对读。"
+  },
+  "pending": [
+    "暂译名《大衣橱》待核；通行版本待核。",
+    "情节与人物待核（B537 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B537"
+  ],
+  "year_source": "B537",
+  "author_source": "B537",
+  "related_works": [
+    "bairidesecai",
+    "chengjisikenenzhiwu",
+    "laidifuren"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "大衣橱",
+    "cards": [
+      {
+        "title": "1948",
+        "text": "出版"
+      },
+      {
+        "title": "背景",
+        "text": "战后巴黎"
+      },
+      {
+        "title": "体裁",
+        "text": "小说"
+      },
+      {
+        "title": "英译题",
+        "text": "The Company of Men"
+      }
+    ]
+  }
+}

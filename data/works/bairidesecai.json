@@ -1,0 +1,94 @@
+{
+  "id": "bairidesecai",
+  "title": "白日的色彩",
+  "original_title": "Les Couleurs du jour",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "luomanjiali",
+  "author_name": "罗曼·加里",
+  "year_display": "1952年",
+  "year_sort": 1952,
+  "background": [
+    "成书（B537）：\"Gary’s novels mix humour with tragedy and faith with cynicism. Les Couleurs du jour (1952; The Colors of the Day), set in Nice at Carnival, and La Danse de Gengis Cohn (1967; The Dance of Genghis Cohn), in which the ghost of a Jewish stand-up comedian takes possession of his Nazi executioner, are comic novels nonetheless informed by serious moral considerations.\""
+  ],
+  "outline": [
+    "1952 年出版；英译题 The Colors of the Day（B537）。",
+    "故事以狂欢节期间的尼斯为背景（B537）。",
+    "这是一部喜剧小说，却贯穿着严肃的道德考虑（B537）。",
+    "情节与人物 B537 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B537 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "喜剧与严肃的道德考虑（B537）。",
+    "幽默与悲剧的混合（B537）。"
+  ],
+  "influence": [
+    {
+      "text": "《Romain Gary — Encyclopaedia Britannica》（B537）：\"Les Couleurs du jour (1952; The Colors of the Day), set in Nice at Carnival\"",
+      "source": "B537"
+    },
+    {
+      "text": "B537：\"are comic novels nonetheless informed by serious moral considerations.\"（与《成吉思·科恩之舞》并称）",
+      "source": "B537"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B537 未载内容，阅读难点待核。"
+    ],
+    "editions": [
+      "暂译《白日的色彩》（通行中译名与版本待核）。",
+      "法文原版 Les Couleurs du jour（1952）；英译题 The Colors of the Day（B537）。"
+    ],
+    "order": "可与《成吉思·科恩之舞》对读，看加里的喜剧小说。"
+  },
+  "pending": [
+    "暂译名《白日的色彩》待核；通行版本待核。",
+    "情节与人物待核（B537 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B537"
+  ],
+  "year_source": "B537",
+  "author_source": "B537",
+  "related_works": [
+    "chengjisikenenzhiwu",
+    "dayichu",
+    "laidifuren"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "白日的色彩",
+    "cards": [
+      {
+        "title": "1952",
+        "text": "出版"
+      },
+      {
+        "title": "背景",
+        "text": "尼斯狂欢节"
+      },
+      {
+        "title": "体裁",
+        "text": "喜剧小说"
+      },
+      {
+        "title": "底色",
+        "text": "严肃的道德"
+      }
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "lairifangchang",
+  "title": "来日方长",
+  "original_title": "La Promesse de l’aube",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "回忆录",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "luomanjiali",
+  "author_name": "罗曼·加里",
+  "year_display": "1960年",
+  "year_sort": 1960,
+  "background": [
+    "成书（B537）：\"La Promesse de l’aube (1960; Promise at Dawn), an autobiography\""
+  ],
+  "outline": [
+    "1960 年出版；英译题 Promise at Dawn（B537）。",
+    "加里的自传（B537）。",
+    "同年他结束法国驻洛杉矶总领事的任期（1956—1960）（B537）。",
+    "内容 B537 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "罗曼·加里",
+      "identity": "作者、叙述者",
+      "note": "立陶宛出生的法国小说家（B537）"
+    }
+  ],
+  "themes": [
+    "自传（B537）。",
+    "幽默与悲剧、信仰与愤世的混合（B537，就其作品整体而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Romain Gary — Encyclopaedia Britannica》（B537）：\"La Promesse de l’aube (1960; Promise at Dawn), an autobiography\"",
+      "source": "B537"
+    },
+    {
+      "text": "B537：\"Gary’s novels mix humour with tragedy and faith with cynicism.\"（就其作品整体而言）",
+      "source": "B537"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B537 未载内容，阅读难点待核。"
+    ],
+    "editions": [
+      "通行中译《来日方长》（译名与版本待核）。",
+      "法文原版 La Promesse de l’aube（1960）；英译题 Promise at Dawn（B537）。"
+    ],
+    "order": "了解加里生平的第一手材料。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "内容待核（B537 仅列书名并称其为自传）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B537"
+  ],
+  "year_source": "B537",
+  "author_source": "B537",
+  "related_works": [
+    "bairidesecai",
+    "chengjisikenenzhiwu",
+    "dayichu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "来日方长",
+    "cards": [
+      {
+        "title": "1960",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "自传"
+      },
+      {
+        "title": "身份",
+        "text": "外交官任内"
+      },
+      {
+        "title": "英译题",
+        "text": "Promise at Dawn"
+      }
+    ]
+  }
+}

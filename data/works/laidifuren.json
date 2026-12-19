@@ -1,0 +1,94 @@
+{
+  "id": "laidifuren",
+  "title": "莱迪夫人",
+  "original_title": "Lady L",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "讽刺作品",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "luomanjiali",
+  "author_name": "罗曼·加里",
+  "year_display": "1959年",
+  "year_sort": 1959,
+  "background": [
+    "成书（B537）：\"Lady L (French and English versions, 1959), a social satire\""
+  ],
+  "outline": [
+    "1959 年出版法文与英文两种版本（B537）。",
+    "一部社会讽刺作品（B537）。",
+    "出版时加里任法国驻洛杉矶总领事（1956—1960）（B537）。",
+    "情节与人物 B537 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "“Lady L”",
+      "identity": "主人公（据书名）",
+      "note": "B537 未载经历，待核"
+    }
+  ],
+  "themes": [
+    "社会讽刺（B537）。",
+    "法英双语写作（B537，就出版形式而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Romain Gary — Encyclopaedia Britannica》（B537）：\"Lady L (French and English versions, 1959), a social satire\"",
+      "source": "B537"
+    },
+    {
+      "text": "B537 把它与《大衣橱》《来日方长》等并列为 “Other works by Gary”。",
+      "source": "B537"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B537 未载内容，阅读难点待核。"
+    ],
+    "editions": [
+      "暂译《莱迪夫人》（通行中译名与版本待核）。",
+      "法文原版与英文版 Lady L（1959）（B537）。"
+    ],
+    "order": "可与《白日的色彩》对读，看加里的讽刺与喜剧。"
+  },
+  "pending": [
+    "暂译名《莱迪夫人》待核；通行版本待核。",
+    "情节与人物待核（B537 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B537"
+  ],
+  "year_source": "B537",
+  "author_source": "B537",
+  "related_works": [
+    "bairidesecai",
+    "chengjisikenenzhiwu",
+    "dayichu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "莱迪夫人",
+    "cards": [
+      {
+        "title": "1959",
+        "text": "出版"
+      },
+      {
+        "title": "版本",
+        "text": "法文与英文"
+      },
+      {
+        "title": "体裁",
+        "text": "社会讽刺"
+      },
+      {
+        "title": "内容",
+        "text": "B537未载"
+      }
+    ]
+  }
+}

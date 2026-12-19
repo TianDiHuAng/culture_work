@@ -1,0 +1,94 @@
+{
+  "id": "rucirensheng",
+  "title": "如此人生",
+  "original_title": "La Vie devant soi",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "luomanjiali",
+  "author_name": "罗曼·加里",
+  "year_display": "1975年",
+  "year_sort": 1975,
+  "background": [
+    "成书（B537）：\"Published under the name Émile Ajar, Gary’s novel La Vie devant soi (1975; The Life Before Us, or Momo) also won the Prix Goncourt—a violation of the rules of the prize, which allow an author to receive it only once.\""
+  ],
+  "outline": [
+    "1975 年出版；英译题 The Life Before Us 或 Momo（B537）。",
+    "以笔名埃米尔·阿雅尔（Émile Ajar）发表（B537）。",
+    "它再次获得龚古尔奖——这违反了该奖的规则，因为规则只允许一位作家获奖一次；加里 1956 年已凭《天根》获奖（B537）。",
+    "情节与人物 B537 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B537 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "笔名与双重身份（B537，就出版经过而言）。",
+    "两获龚古尔奖（B537）。"
+  ],
+  "influence": [
+    {
+      "text": "《Romain Gary — Encyclopaedia Britannica》（B537）：\"Published under the name Émile Ajar, Gary’s novel La Vie devant soi (1975; The Life Before Us, or Momo) also won the Prix Goncourt—a violation of the rules of the prize, which allow an author to receive it only once.\"",
+      "source": "B537"
+    },
+    {
+      "text": "B537 快览栏列出加里的其他笔名：Shatan Bogat、Lucien Brûlard、René Deville、Fosco Sinibaldi。",
+      "source": "B537"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B537 未载内容，阅读难点待核。"
+    ],
+    "editions": [
+      "通行中译《如此人生》（或译《来世》，译名与版本待核；中译本多署原名埃米尔·阿雅尔，待核）。",
+      "法文原版 La Vie devant soi（1975）；英译题 The Life Before Us 或 Momo（B537）。"
+    ],
+    "order": "可与《天根》对读，看同一作家相隔二十年的两种笔调。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节与人物待核（B537 仅载出版与获奖经过）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B537"
+  ],
+  "year_source": "B537",
+  "author_source": "B537",
+  "related_works": [
+    "bairidesecai",
+    "chengjisikenenzhiwu",
+    "dayichu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "如此人生",
+    "cards": [
+      {
+        "title": "1975",
+        "text": "出版"
+      },
+      {
+        "title": "署名",
+        "text": "埃米尔·阿雅尔"
+      },
+      {
+        "title": "荣誉",
+        "text": "再获龚古尔奖"
+      },
+      {
+        "title": "英译题",
+        "text": "The Life Before Us"
+      }
+    ]
+  }
+}

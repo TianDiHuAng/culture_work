@@ -1,0 +1,98 @@
+{
+  "id": "tiangen",
+  "title": "天根",
+  "original_title": "Les Racines du ciel",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "luomanjiali",
+  "author_name": "罗曼·加里",
+  "year_display": "1956年",
+  "year_sort": 1956,
+  "background": [
+    "成书（B537）：\"Les Racines du ciel (1956; The Roots of Heaven), winner of the Prix Goncourt, balances a visionary conception of freedom and justice against a pessimistic comprehension of man’s cruelty and greed.\""
+  ],
+  "outline": [
+    "1956 年出版，获龚古尔奖；英译题 The Roots of Heaven（B537）。",
+    "小说把对自由与正义的远见式观念，同对人的残酷与贪婪的悲观理解相权衡（B537）。",
+    "出版时加里正任法国驻洛杉矶总领事（1956—1960）（B537）。",
+    "情节与人物 B537 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B537 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "自由与正义（B537）。",
+    "人的残酷与贪婪（B537）。"
+  ],
+  "influence": [
+    {
+      "text": "《Romain Gary — Encyclopaedia Britannica》（B537）：\"balances a visionary conception of freedom and justice against a pessimistic comprehension of man’s cruelty and greed.\"",
+      "source": "B537"
+    },
+    {
+      "text": "B537：\"Gary’s novels mix humour with tragedy and faith with cynicism.\"（就其小说整体而言）",
+      "source": "B537"
+    },
+    {
+      "text": "B537 快览栏 Notable Works 列有 “The Roots of Heaven”。",
+      "source": "B537"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B537 未载内容，阅读难点待核。"
+    ],
+    "editions": [
+      "通行中译《天根》（译名与版本待核）。",
+      "法文原版 Les Racines du ciel（1956）；英译题 The Roots of Heaven（B537）。"
+    ],
+    "order": "加里的成名作，可与《如此人生》对读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节与人物待核（B537 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B537"
+  ],
+  "year_source": "B537",
+  "author_source": "B537",
+  "related_works": [
+    "bairidesecai",
+    "chengjisikenenzhiwu",
+    "dayichu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "天根",
+    "cards": [
+      {
+        "title": "1956",
+        "text": "出版"
+      },
+      {
+        "title": "荣誉",
+        "text": "龚古尔奖"
+      },
+      {
+        "title": "一端",
+        "text": "自由与正义"
+      },
+      {
+        "title": "另一端",
+        "text": "残酷与贪婪"
+      }
+    ]
+  }
+}
