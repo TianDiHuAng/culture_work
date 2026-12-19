@@ -1,0 +1,95 @@
+{
+  "id": "xiangpi",
+  "title": "橡皮",
+  "original_title": "Les Gommes",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "luobogeliye",
+  "author_name": "阿兰·罗伯-格里耶",
+  "year_display": "1953年",
+  "year_sort": 1953,
+  "background": [
+    "成书（B542）：\"If Robbe-Grillet’s fiction, with its timetables, careful inventories of things, and reports on arrivals and departures, owes anything to the traditional novel, it is to the detective story. His first work, Les Gommes (1953; The Erasers), deals with a murder committed by the man who has come to investigate it.\""
+  ],
+  "outline": [
+    "1953 年出版；英译题 The Erasers（B542）。",
+    "罗伯-格里耶的第一部作品（B542）。",
+    "小说写一桩谋杀案，而作案者正是前来调查此案的人（B542）。",
+    "B542 指出他的小说——有时刻表、细密的物件清单、到达与出发的记录——如果与传统小说有什么亲缘，那就是侦探小说（B542，就其小说整体而言）。",
+    "人物姓名 B542 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "调查者",
+      "identity": "主人公",
+      "note": "前来调查谋杀案，而作案者正是他本人（B542 未载姓名）"
+    }
+  ],
+  "themes": [
+    "侦探小说式的结构：调查者即凶手（B542）。",
+    "物件与测量：新小说的写法（B542，就其小说整体而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Alain Robbe-Grillet — Encyclopaedia Britannica》（B542）：\"His first work, Les Gommes (1953; The Erasers), deals with a murder committed by the man who has come to investigate it.\"",
+      "source": "B542"
+    },
+    {
+      "text": "B542：\"owes anything to the traditional novel, it is to the detective story.\"（就其小说与传统小说的亲缘而言）",
+      "source": "B542"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "反侦探小说式的结构（通说）。"
+    ],
+    "editions": [
+      "通行中译《橡皮》（译名与版本待核）。",
+      "法文原版 Les Gommes（1953）；英译题 The Erasers（B542）。"
+    ],
+    "order": "新小说的入门，可接读《窥视者》《嫉妒》。"
+  },
+  "pending": [
+    "通行中译名与版本待核；人物姓名 B542 未载。",
+    "情节细节待核（B542 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B542"
+  ],
+  "year_source": "B542",
+  "author_source": "B542",
+  "related_works": [
+    "chongxiandejingzi",
+    "jidu",
+    "kuishizhe"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "橡皮",
+    "cards": [
+      {
+        "title": "1953",
+        "text": "出版"
+      },
+      {
+        "title": "地位",
+        "text": "第一部作品"
+      },
+      {
+        "title": "案情",
+        "text": "调查者即凶手"
+      },
+      {
+        "title": "亲缘",
+        "text": "侦探小说"
+      }
+    ]
+  }
+}

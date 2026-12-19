@@ -1,0 +1,95 @@
+{
+  "id": "shanggandexiaoshuo",
+  "title": "伤感的小说",
+  "original_title": "Un Roman sentimental",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "luobogeliye",
+  "author_name": "阿兰·罗伯-格里耶",
+  "year_display": "2007年",
+  "year_sort": 2007,
+  "background": [
+    "成书（B542）：\"Robbe-Grillet continued to write into the early 21st century; novels from this period include La Reprise (2001; Repetition) and Un Roman sentimental (2007; “A Sentimental Novel”), the latter of which concerns incest and pedophilia.\""
+  ],
+  "outline": [
+    "2007 年出版；英译题 A Sentimental Novel（B542）。",
+    "罗伯-格里耶一直写到 21 世纪初；此书是他这一时期的小说之一，与《反复》（2001）并列（B542）。",
+    "小说涉及乱伦与恋童（B542）。",
+    "出版次年他在卡昂去世（B542）。",
+    "情节与人物 B542 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B542 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "乱伦与恋童（B542）。",
+    "晚期创作（B542）。"
+  ],
+  "influence": [
+    {
+      "text": "《Alain Robbe-Grillet — Encyclopaedia Britannica》（B542）：\"the latter of which concerns incest and pedophilia.\"",
+      "source": "B542"
+    },
+    {
+      "text": "B542：\"Robbe-Grillet continued to write into the early 21st century\"",
+      "source": "B542"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "题材令人不适。"
+    ],
+    "editions": [
+      "暂译《伤感的小说》（通行中译名与版本待核）。",
+      "法文原版 Un Roman sentimental（2007）；英译题 A Sentimental Novel（B542）。"
+    ],
+    "order": "罗伯-格里耶的晚期作品，宜在读过其早期小说之后。"
+  },
+  "pending": [
+    "暂译名《伤感的小说》待核；通行版本待核。",
+    "情节与人物待核（B542 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B542"
+  ],
+  "year_source": "B542",
+  "author_source": "B542",
+  "related_works": [
+    "chongxiandejingzi",
+    "jidu",
+    "kuishizhe"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "伤感的小说",
+    "cards": [
+      {
+        "title": "2007",
+        "text": "出版"
+      },
+      {
+        "title": "时期",
+        "text": "晚期小说"
+      },
+      {
+        "title": "题材",
+        "text": "乱伦与恋童"
+      },
+      {
+        "title": "前作",
+        "text": "反复（2001）"
+      }
+    ]
+  }
+}

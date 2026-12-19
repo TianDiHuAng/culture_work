@@ -1,0 +1,94 @@
+{
+  "id": "chongxiandejingzi",
+  "title": "重现的镜子",
+  "original_title": "Le Miroir qui revient",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "自传",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "luobogeliye",
+  "author_name": "阿兰·罗伯-格里耶",
+  "year_display": "1984年",
+  "year_sort": 1984,
+  "background": [
+    "成书（B542）：\"His autobiography, Le Miroir qui revient (Ghosts in the Mirror), was published in 1984.\""
+  ],
+  "outline": [
+    "1984 年出版；英译题 Ghosts in the Mirror（B542）。",
+    "罗伯-格里耶的自传（B542）。",
+    "B542 概括他的小说由反复出现的意象组成，“或由客观的眼睛如实记录，或取自回忆与梦”（B542，就其小说整体而言）。",
+    "内容 B542 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "罗伯-格里耶",
+      "identity": "作者、叙述者",
+      "note": "法国小说家、编剧和电影导演（B542）"
+    }
+  ],
+  "themes": [
+    "自传（B542）。",
+    "镜像：客观与主观的暧昧（B542，就其作品整体而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Alain Robbe-Grillet — Encyclopaedia Britannica》（B542）：\"His autobiography, Le Miroir qui revient (Ghosts in the Mirror), was published in 1984.\"",
+      "source": "B542"
+    },
+    {
+      "text": "B542：\"Ultimately, Robbe-Grillet’s work raises questions about the ambiguous relationship of objectivity and subjectivity.\"（就其作品整体而言）",
+      "source": "B542"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B542 未载内容，阅读难点待核。"
+    ],
+    "editions": [
+      "通行中译《重现的镜子》（译名与版本待核）。",
+      "法文原版 Le Miroir qui revient（1984）；英译题 Ghosts in the Mirror（B542）。"
+    ],
+    "order": "了解罗伯-格里耶生平的第一手材料。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "内容待核（B542 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B542"
+  ],
+  "year_source": "B542",
+  "author_source": "B542",
+  "related_works": [
+    "jidu",
+    "kuishizhe",
+    "shanggandexiaoshuo"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "重现的镜子",
+    "cards": [
+      {
+        "title": "1984",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "自传"
+      },
+      {
+        "title": "英译题",
+        "text": "Ghosts in the Mirror"
+      },
+      {
+        "title": "时期",
+        "text": "晚期"
+      }
+    ]
+  }
+}

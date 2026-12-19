@@ -1,0 +1,105 @@
+{
+  "id": "jidu",
+  "title": "嫉妒",
+  "original_title": "La Jalousie",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "luobogeliye",
+  "author_name": "阿兰·罗伯-格里耶",
+  "year_display": "1957年",
+  "year_sort": 1957,
+  "background": [
+    "成书（B542）：\"In La Jalousie (1957; Jealousy), a jealous husband views the actions of his wife and her suspected lover through a louvre shutter (jalousie).\""
+  ],
+  "outline": [
+    "1957 年出版；英译题 Jealousy（B542）。",
+    "一个嫉妒的丈夫透过百叶窗（法语 jalousie 兼有“嫉妒”与“百叶窗”二义，通说）窥看妻子与她的疑似情人的行动（B542）。",
+    "B542 概括他的小说：故事由反复出现的意象组成，或由客观的眼睛如实记录，或取自回忆与梦（B542，就其小说整体而言）。",
+    "人物姓名 B542 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "丈夫",
+      "identity": "主人公",
+      "note": "心怀嫉妒；透过百叶窗窥看妻子（B542 未载姓名）"
+    },
+    {
+      "name": "妻子",
+      "identity": "人物",
+      "note": "行动受到丈夫的窥看（B542 未载姓名）"
+    },
+    {
+      "name": "妻子的疑似情人",
+      "identity": "人物",
+      "note": "B542 未载姓名"
+    }
+  ],
+  "themes": [
+    "嫉妒（B542）。",
+    "观看：透过百叶窗的视线（B542）。",
+    "客观与主观的暧昧关系（B542，就其作品整体而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Alain Robbe-Grillet — Encyclopaedia Britannica》（B542）：\"a jealous husband views the actions of his wife and her suspected lover through a louvre shutter (jalousie).\"",
+      "source": "B542"
+    },
+    {
+      "text": "B542：\"Ultimately, Robbe-Grillet’s work raises questions about the ambiguous relationship of objectivity and subjectivity.\"",
+      "source": "B542"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "叙述者不露面的视角（通说）。"
+    ],
+    "editions": [
+      "通行中译《嫉妒》（译名与版本待核）。",
+      "法文原版 La Jalousie（1957）；英译题 Jealousy（B542）。"
+    ],
+    "order": "罗伯-格里耶首选，可接在《橡皮》之后读。"
+  },
+  "pending": [
+    "通行中译名与版本待核；人物姓名 B542 未载。",
+    "情节细节待核（B542 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B542"
+  ],
+  "year_source": "B542",
+  "author_source": "B542",
+  "related_works": [
+    "chongxiandejingzi",
+    "kuishizhe",
+    "shanggandexiaoshuo"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "嫉妒",
+    "cards": [
+      {
+        "title": "1957",
+        "text": "出版"
+      },
+      {
+        "title": "主人公",
+        "text": "嫉妒的丈夫"
+      },
+      {
+        "title": "视角",
+        "text": "透过百叶窗"
+      },
+      {
+        "title": "双关",
+        "text": "百叶窗与嫉妒"
+      }
+    ]
+  }
+}

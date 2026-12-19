@@ -1,0 +1,96 @@
+{
+  "id": "weileyizhongxinxiaoshuo",
+  "title": "为了一种新小说",
+  "original_title": "Pour un nouveau roman",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "论著",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "luobogeliye",
+  "author_name": "阿兰·罗伯-格里耶",
+  "year_display": "1963年",
+  "year_sort": 1963,
+  "background": [
+    "成书（B542）：\"He claimed to write novels for his time, especially attentive “to the ties that exist between objects, gestures, and situations, avoiding all psychological and ideological ‘commentary’ on the actions of the characters” (Pour un nouveau roman, 1963; Toward a New Novel; Essays on Fiction).\"",
+    "地位（B542）：\"a representative writer and leading theoretician of the nouveau roman (“new novel”), the French “anti-novel” that emerged in the 1950s.\""
+  ],
+  "outline": [
+    "1963 年出版；英译题 Toward a New Novel 或 Essays on Fiction（B542）。",
+    "罗伯-格里耶作为新小说主要理论家的理论著作（B542）。",
+    "书中他宣称要为自己的时代写小说：特别关注“物件、姿态与情境之间的联系，避免对人物的行动作一切心理和意识形态的‘评论’”（B542）。",
+    "新小说是 1950 年代出现的法国“反小说”，罗伯-格里耶是其代表作家（B542）。",
+    "其余论述 B542 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "罗伯-格里耶",
+      "identity": "作者",
+      "note": "新小说的代表作家和主要理论家（B542）"
+    }
+  ],
+  "themes": [
+    "新小说的理论纲领（B542）。",
+    "拒绝心理与意识形态的“评论”（B542）。"
+  ],
+  "influence": [
+    {
+      "text": "《Alain Robbe-Grillet — Encyclopaedia Britannica》（B542）：\"to the ties that exist between objects, gestures, and situations, avoiding all psychological and ideological ‘commentary’ on the actions of the characters\"",
+      "source": "B542"
+    },
+    {
+      "text": "B542：\"Robbe-Grillet’s world is neither meaningful nor absurd; it merely exists.\"",
+      "source": "B542"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "理论论述与其小说实践的对照。"
+    ],
+    "editions": [
+      "通行中译《为了一种新小说》（或译《为新小说辩护》，译名与版本待核）。",
+      "法文原版 Pour un nouveau roman（1963）；英译题 Toward a New Novel 或 Essays on Fiction（B542）。"
+    ],
+    "order": "读新小说的理论入口，可与《嫉妒》对读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "其余论述 B542 未载，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B542"
+  ],
+  "year_source": "B542",
+  "author_source": "B542",
+  "related_works": [
+    "chongxiandejingzi",
+    "jidu",
+    "kuishizhe"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "为了一种新小说",
+    "cards": [
+      {
+        "title": "1963",
+        "text": "出版"
+      },
+      {
+        "title": "性质",
+        "text": "理论著作"
+      },
+      {
+        "title": "流派",
+        "text": "新小说"
+      },
+      {
+        "title": "主张",
+        "text": "不作评论"
+      }
+    ]
+  }
+}

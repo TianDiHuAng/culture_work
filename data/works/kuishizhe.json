@@ -1,0 +1,99 @@
+{
+  "id": "kuishizhe",
+  "title": "窥视者",
+  "original_title": "Le Voyeur",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "luobogeliye",
+  "author_name": "阿兰·罗伯-格里耶",
+  "year_display": "1955年",
+  "year_sort": 1955,
+  "background": [
+    "成书（B542）：\"Le Voyeur (1955; The Voyeur) deals with the murder of a young girl by a passing stranger.\""
+  ],
+  "outline": [
+    "1955 年出版；英译题 The Voyeur（B542）。",
+    "小说写一个过路人谋杀一名幼女（B542）。",
+    "B542 称其小说“既不有意义也不荒诞，它只是存在”，物件压倒并取消了情节与人物（B542，就其小说整体而言）。",
+    "情节细节 B542 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "过路人",
+      "identity": "凶手",
+      "note": "谋杀了一名幼女（B542 未载姓名）"
+    },
+    {
+      "name": "幼女",
+      "identity": "受害者",
+      "note": "B542 未载姓名"
+    }
+  ],
+  "themes": [
+    "罪行：过路人谋杀幼女（B542）。",
+    "旁观与窥视（据书名，待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《Alain Robbe-Grillet — Encyclopaedia Britannica》（B542）：\"Le Voyeur (1955; The Voyeur) deals with the murder of a young girl by a passing stranger.\"",
+      "source": "B542"
+    },
+    {
+      "text": "B542：\"Robbe-Grillet’s world is neither meaningful nor absurd; it merely exists.\"（就其小说整体而言）",
+      "source": "B542"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "不作心理解释的叙述（B542 就其小说整体而言）。"
+    ],
+    "editions": [
+      "通行中译《窥视者》（译名与版本待核；或译《窥视》）。",
+      "法文原版 Le Voyeur（1955）；英译题 The Voyeur（B542）。"
+    ],
+    "order": "可与《橡皮》对读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节细节待核（B542 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B542"
+  ],
+  "year_source": "B542",
+  "author_source": "B542",
+  "related_works": [
+    "chongxiandejingzi",
+    "jidu",
+    "shanggandexiaoshuo"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "窥视者",
+    "cards": [
+      {
+        "title": "1955",
+        "text": "出版"
+      },
+      {
+        "title": "事件",
+        "text": "谋杀幼女"
+      },
+      {
+        "title": "凶手",
+        "text": "过路人"
+      },
+      {
+        "title": "英译题",
+        "text": "The Voyeur"
+      }
+    ]
+  }
+}
