@@ -1,0 +1,93 @@
+{
+  "id": "liangweinvxing",
+  "title": "两位女性",
+  "original_title": "Twee vrouwen",
+  "region": "荷兰",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "荷兰语",
+  "author_id": "mulisch",
+  "author_name": "穆里施",
+  "year_display": "1975年",
+  "year_sort": 1975,
+  "background": [
+    "成书（B531）：\"Twee vrouwen (1975; Two Women; filmed 1979) explored love between two women.\""
+  ],
+  "outline": [
+    "1975 年出版；英译本题为 Two Women；1979 年拍成电影（B531）。",
+    "探讨两个女人之间的爱情（B531）。",
+    "人物姓名与情节 B531 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "两个女人",
+      "identity": "主人公",
+      "note": "B531 未载姓名与经历，待核"
+    }
+  ],
+  "themes": [
+    "两个女人之间的爱情（B531）。",
+    "情感关系的探索（B531）。"
+  ],
+  "influence": [
+    {
+      "text": "《Harry Mulisch — Encyclopaedia Britannica》（B531）：\"Twee vrouwen (1975; Two Women; filmed 1979) explored love between two women.\"",
+      "source": "B531"
+    },
+    {
+      "text": "B531：1979 年拍成电影（filmed 1979）。",
+      "source": "B531"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B531 未载内容信息，阅读难点待核。"
+    ],
+    "editions": [
+      "暂译《两位女性》（通行中译名与版本待核；直译为“两个女人”，因与莫拉维亚《两个女人》同名而另拟）。",
+      "荷兰文原版 Twee vrouwen（1975）；英译 Two Women（B531）。"
+    ],
+    "order": "可与《袭击》对读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节与人物待核（B531 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B531"
+  ],
+  "year_source": "B531",
+  "author_source": "B531",
+  "related_works": [
+    "anjuan40_61",
+    "aqibodedesiteluohaermu",
+    "chengxu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "两位女性",
+    "cards": [
+      {
+        "title": "1975",
+        "text": "出版"
+      },
+      {
+        "title": "1979",
+        "text": "拍成电影"
+      },
+      {
+        "title": "主题",
+        "text": "两个女人的爱情"
+      },
+      {
+        "title": "情节",
+        "text": "B531 未载，待核"
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "anjuan40_61",
+  "title": "案卷40/61",
+  "original_title": "De zaak 40/61",
+  "region": "荷兰",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "纪实作品",
+  "genre_group": "散文",
+  "language": "荷兰语",
+  "author_id": "mulisch",
+  "author_name": "穆里施",
+  "year_display": "1962年",
+  "year_sort": 1962,
+  "background": [
+    "成书（B531）：\"De zaak 40/61 (1962; Criminal Case 40/61, the Trial of Adolf Eichman) details his experience watching the trial of the man who orchestrated the Holocaust.\""
+  ],
+  "outline": [
+    "1962 年出版；英译本题为 Criminal Case 40/61, the Trial of Adolf Eichman（B531）。",
+    "详述穆里施旁听阿道夫·艾希曼审判的亲历——艾希曼是大屠杀的策划者（B531）。",
+    "具体内容 B531 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "阿道夫·艾希曼",
+      "identity": "审判对象",
+      "note": "策划大屠杀的人；B531 未详述"
+    },
+    {
+      "name": "穆里施",
+      "identity": "作者、旁听者",
+      "note": "详述旁听审判的经历"
+    }
+  ],
+  "themes": [
+    "大屠杀与审判（B531）。",
+    "亲历见证：旁听审判的记录（B531）。"
+  ],
+  "influence": [
+    {
+      "text": "《Harry Mulisch — Encyclopaedia Britannica》（B531）：\"De zaak 40/61 (1962; Criminal Case 40/61, the Trial of Adolf Eichman) details his experience watching the trial of the man who orchestrated the Holocaust.\"",
+      "source": "B531"
+    },
+    {
+      "text": "B531：作者的外祖母与曾外祖母死于德国集中营，这些早期经历使他有条件写“分裂的忠诚”（就作者的创作准备而言）。",
+      "source": "B531"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "大屠杀与审判的沉重内容。",
+      "B531 未载更多内容信息，其他难点待核。"
+    ],
+    "editions": [
+      "暂译《案卷40/61》（通行中译名与版本待核）。",
+      "荷兰文原版 De zaak 40/61（1962）（B531 未载英译出版信息）。"
+    ],
+    "order": "了解穆里施战争经验的纪实材料，可与小说对读。"
+  },
+  "pending": [
+    "通行中译名与版本待核；体裁 B531 未明示，暂定为纪实作品。",
+    "具体内容待核（B531 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B531"
+  ],
+  "year_source": "B531",
+  "author_source": "B531",
+  "related_works": [
+    "aqibodedesiteluohaermu",
+    "chengxu",
+    "liangweinvxing"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "案卷40/61",
+    "steps": [
+      {
+        "title": "1962",
+        "text": "出版"
+      },
+      {
+        "title": "旁听",
+        "text": "艾希曼审判"
+      },
+      {
+        "title": "大屠杀",
+        "text": "策划者"
+      },
+      {
+        "title": "体裁",
+        "text": "纪实"
+      }
+    ]
+  }
+}

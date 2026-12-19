@@ -1,0 +1,96 @@
+{
+  "id": "tiantangdefaxian",
+  "title": "天堂的发现",
+  "original_title": "De ontdekking van de hemel",
+  "region": "荷兰",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "荷兰语",
+  "author_id": "mulisch",
+  "author_name": "穆里施",
+  "year_display": "1992年",
+  "year_sort": 1992,
+  "background": [
+    "成书（B531）：\"De ontdekking van de hemel (1992; The Discovery of Heaven; filmed 2001) increased Mulisch’s international presence with its discussion of the theological questions raised by science.\""
+  ],
+  "outline": [
+    "1992 年出版；英译本题为 The Discovery of Heaven；2001 年拍成电影（B531）。",
+    "以对科学提出的神学问题的讨论扩大了穆里施的国际影响（B531）。",
+    "人物与情节 B531 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B531 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "科学提出的神学问题（B531）。",
+    "天堂与信仰（据书名与评语推断，待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《Harry Mulisch — Encyclopaedia Britannica》（B531）：\"De ontdekking van de hemel (1992; The Discovery of Heaven; filmed 2001) increased Mulisch’s international presence with its discussion of the theological questions raised by science.\"",
+      "source": "B531"
+    },
+    {
+      "text": "B531：\"increased Mulisch’s international presence\"（扩大了穆里施的国际影响）。",
+      "source": "B531"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "科学提出的神学问题（B531 未详述）。"
+    ],
+    "editions": [
+      "通行中译《天堂的发现》（译名与版本待核）。",
+      "荷兰文原版 De ontdekking van de hemel（1992）；英译 The Discovery of Heaven（B531）。"
+    ],
+    "order": "穆里施后期扩大国际影响的作品，可在《袭击》之后读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "人物与情节待核（B531 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B531"
+  ],
+  "year_source": "B531",
+  "author_source": "B531",
+  "related_works": [
+    "anjuan40_61",
+    "aqibodedesiteluohaermu",
+    "chengxu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "天堂的发现",
+    "root": {
+      "label": "神学问题"
+    },
+    "children": [
+      {
+        "label": "1992",
+        "sub": "出版"
+      },
+      {
+        "label": "2001",
+        "sub": "拍成电影"
+      },
+      {
+        "label": "科学",
+        "sub": "提出的神学问题"
+      },
+      {
+        "label": "国际影响",
+        "sub": "B531"
+      }
+    ]
+  }
+}

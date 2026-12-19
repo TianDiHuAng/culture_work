@@ -1,0 +1,98 @@
+{
+  "id": "shitouxinniangdechuang",
+  "title": "石头新娘的床",
+  "original_title": "Het stenen bruidsbed",
+  "region": "荷兰",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "荷兰语",
+  "author_id": "mulisch",
+  "author_name": "穆里施",
+  "year_display": "1959年",
+  "year_sort": 1959,
+  "background": [
+    "成书（B531）：\"His novel Het stenen bruidsbed (1959; The Stone Bridal Bed), in which an American pilot involved in the bombing of Dresden returns to the city years later, won him an international audience.\""
+  ],
+  "outline": [
+    "1959 年出版；英译本题为 The Stone Bridal Bed（B531）。",
+    "写一名参与德累斯顿轰炸的美国飞行员多年后回到这座城市（B531）。",
+    "为穆里施赢得国际读者（B531）。",
+    "人物姓名与情节细节 B531 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "美国飞行员",
+      "identity": "主人公",
+      "note": "参与德累斯顿轰炸，多年后重返该城；B531 未载姓名"
+    }
+  ],
+  "themes": [
+    "德累斯顿轰炸与重返（B531）。",
+    "战争对个人的影响（B531，就作者许多作品而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Harry Mulisch — Encyclopaedia Britannica》（B531）：\"His novel Het stenen bruidsbed (1959; The Stone Bridal Bed), in which an American pilot involved in the bombing of Dresden returns to the city years later, won him an international audience.\"",
+      "source": "B531"
+    },
+    {
+      "text": "B531：\"Many of Mulisch’s works deal with the effects of war on the individual.\"（就作者许多作品而言）",
+      "source": "B531"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "德累斯顿轰炸的历史背景。",
+      "B531 未载更多情节信息，其他难点待核。"
+    ],
+    "editions": [
+      "暂译《石头新娘的床》（通行中译名与版本待核）。",
+      "荷兰文原版 Het stenen bruidsbed（1959）；英译 The Stone Bridal Bed（B531）。"
+    ],
+    "order": "穆里施早期赢得国际读者的小说，可在《袭击》之前读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "人物姓名与情节细节待核（B531 仅载概述）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B531"
+  ],
+  "year_source": "B531",
+  "author_source": "B531",
+  "related_works": [
+    "anjuan40_61",
+    "aqibodedesiteluohaermu",
+    "chengxu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "石头新娘的床",
+    "root": {
+      "label": "德累斯顿"
+    },
+    "children": [
+      {
+        "label": "1959",
+        "sub": "出版"
+      },
+      {
+        "label": "美国飞行员",
+        "sub": "主人公"
+      },
+      {
+        "label": "轰炸",
+        "sub": "多年后重返"
+      },
+      {
+        "label": "国际读者",
+        "sub": "B531"
+      }
+    ]
+  }
+}

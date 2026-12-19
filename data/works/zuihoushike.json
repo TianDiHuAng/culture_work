@@ -1,0 +1,90 @@
+{
+  "id": "zuihoushike",
+  "title": "最后时刻",
+  "original_title": "Hoogste tijd",
+  "region": "荷兰",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "荷兰语",
+  "author_id": "mulisch",
+  "author_name": "穆里施",
+  "year_display": "1985年",
+  "year_sort": 1985,
+  "background": [
+    "成书（B531）：\"Many of Mulisch’s works deal with the effects of war on the individual. Hoogste tijd (1985; Last Call) tells the story of an elderly actor who collaborated with the Nazis during the war.\""
+  ],
+  "outline": [
+    "1985 年出版；英译本题为 Last Call（B531）。",
+    "写一位年迈的演员，他在战争期间曾与纳粹合作（B531）。",
+    "人物姓名与情节 B531 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "年迈的演员",
+      "identity": "主人公",
+      "note": "战争期间曾与纳粹合作；B531 未载姓名"
+    }
+  ],
+  "themes": [
+    "与纳粹合作的过去（B531）。",
+    "战争对个人的影响（B531）。"
+  ],
+  "influence": [
+    {
+      "text": "《Harry Mulisch — Encyclopaedia Britannica》（B531）：\"Hoogste tijd (1985; Last Call) tells the story of an elderly actor who collaborated with the Nazis during the war.\"",
+      "source": "B531"
+    },
+    {
+      "text": "B531：\"Many of Mulisch’s works deal with the effects of war on the individual.\"",
+      "source": "B531"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "与纳粹合作者的道德困境。",
+      "B531 未载更多情节信息，其他难点待核。"
+    ],
+    "editions": [
+      "暂译《最后时刻》（通行中译名与版本待核）。",
+      "荷兰文原版 Hoogste tijd（1985）；英译 Last Call（B531）。"
+    ],
+    "order": "可与《袭击》对读，同属战争对个人影响的题材。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节与人物待核（B531 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B531"
+  ],
+  "year_source": "B531",
+  "author_source": "B531",
+  "related_works": [
+    "anjuan40_61",
+    "aqibodedesiteluohaermu",
+    "chengxu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "最后时刻",
+    "cards": [
+      {
+        "title": "1985",
+        "text": "出版"
+      },
+      {
+        "title": "年迈的演员",
+        "text": "主人公"
+      },
+      {
+        "title": "战时",
+        "text": "与纳粹合作"
+      }
+    ]
+  }
+}

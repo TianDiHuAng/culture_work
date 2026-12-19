@@ -1,0 +1,91 @@
+{
+  "id": "aqibodedesiteluohaermu",
+  "title": "阿奇博尔德·斯特罗哈尔姆",
+  "original_title": "Archibald Strohalm",
+  "region": "荷兰",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "荷兰语",
+  "author_id": "mulisch",
+  "author_name": "穆里施",
+  "year_display": "1952年",
+  "year_sort": 1952,
+  "background": [
+    "成书（B531）：\"His first novel, Archibald Strohalm (1952), won a literary prize.\"",
+    "背景（B531）：\"Mulisch began writing when the war interrupted his studies.\""
+  ],
+  "outline": [
+    "1952 年出版（B531）。",
+    "穆里施的第一部小说，获文学奖（B531 未载奖名）。",
+    "穆里施是在战争中断学业之后开始写作的（B531）。",
+    "情节与人物 B531 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "阿奇博尔德·斯特罗哈尔姆",
+      "identity": "主人公（据书名）",
+      "note": "B531 未载经历，待核"
+    }
+  ],
+  "themes": [
+    "第一部小说与获奖（B531）。",
+    "战争对个人的影响（B531，就作者许多作品而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Harry Mulisch — Encyclopaedia Britannica》（B531）：\"His first novel, Archibald Strohalm (1952), won a literary prize.\"",
+      "source": "B531"
+    },
+    {
+      "text": "B531：\"These early experiences equipped Mulisch to write about divided loyalties.\"（就作者的创作准备而言）",
+      "source": "B531"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B531 未载内容信息，阅读难点待核。"
+    ],
+    "editions": [
+      "暂译《阿奇博尔德·斯特罗哈尔姆》（通行中译名与版本待核）。",
+      "荷兰文原版 Archibald Strohalm（1952）（B531 未载英译出版信息）。"
+    ],
+    "order": "穆里施的起点，可在其代表作之后回看。"
+  },
+  "pending": [
+    "通行中译名与版本待核；所获奖项名称待核。",
+    "情节与人物待核（B531 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B531"
+  ],
+  "year_source": "B531",
+  "author_source": "B531",
+  "related_works": [
+    "anjuan40_61",
+    "chengxu",
+    "liangweinvxing"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "阿奇博尔德·斯特罗哈尔姆",
+    "cards": [
+      {
+        "title": "1952",
+        "text": "出版"
+      },
+      {
+        "title": "第一部小说",
+        "text": "获文学奖"
+      },
+      {
+        "title": "情节",
+        "text": "B531 未载，待核"
+      }
+    ]
+  }
+}

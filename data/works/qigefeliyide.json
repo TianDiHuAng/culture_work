@@ -1,0 +1,95 @@
+{
+  "id": "qigefeliyide",
+  "title": "齐格弗里德",
+  "original_title": "Siegfried",
+  "region": "荷兰",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "荷兰语",
+  "author_id": "mulisch",
+  "author_name": "穆里施",
+  "year_display": "2001年",
+  "year_sort": 2001,
+  "background": [
+    "成书（B531）：\"Siegfried (2001) is an alternate history novel in which it is revealed to the main character that Adolf Hitler had a son with Eva Braun.\""
+  ],
+  "outline": [
+    "2001 年出版（B531）。",
+    "一部架空历史小说：主人公得知阿道夫·希特勒与爱娃·布劳恩生有一个儿子（B531）。",
+    "人物与情节 B531 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "主人公",
+      "identity": "待核",
+      "note": "被告知希特勒有一个儿子；B531 未载姓名"
+    },
+    {
+      "name": "阿道夫·希特勒",
+      "identity": "历史人物",
+      "note": "书中被设定与爱娃·布劳恩生有一子（B531）"
+    }
+  ],
+  "themes": [
+    "架空历史：希特勒之子（B531）。",
+    "战争与纳粹的遗产（B531，就作者整体而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Harry Mulisch — Encyclopaedia Britannica》（B531）：\"Siegfried (2001) is an alternate history novel in which it is revealed to the main character that Adolf Hitler had a son with Eva Braun.\"",
+      "source": "B531"
+    },
+    {
+      "text": "B531：\"In addition to his many novels, Mulisch wrote plays, essays, short stories, and several books of poetry.\"（就作者整体创作而言）",
+      "source": "B531"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "涉及希特勒的架空历史设定。",
+      "B531 未载更多情节信息，其他难点待核。"
+    ],
+    "editions": [
+      "暂译《齐格弗里德》（通行中译名与版本待核）。",
+      "荷兰文原版 Siegfried（2001）（B531 未载英译出版信息）。"
+    ],
+    "order": "穆里施晚期的小说，可在其主要作品之后读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "人物与情节待核（B531 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B531"
+  ],
+  "year_source": "B531",
+  "author_source": "B531",
+  "related_works": [
+    "anjuan40_61",
+    "aqibodedesiteluohaermu",
+    "chengxu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "齐格弗里德",
+    "cards": [
+      {
+        "title": "2001",
+        "text": "出版"
+      },
+      {
+        "title": "架空历史",
+        "text": "小说"
+      },
+      {
+        "title": "希特勒",
+        "text": "生有一子"
+      }
+    ]
+  }
+}

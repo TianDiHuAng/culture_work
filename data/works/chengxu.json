@@ -1,0 +1,94 @@
+{
+  "id": "chengxu",
+  "title": "程序",
+  "original_title": "De procedure",
+  "region": "荷兰",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "荷兰语",
+  "author_id": "mulisch",
+  "author_name": "穆里施",
+  "year_display": "1998年",
+  "year_sort": 1998,
+  "background": [
+    "成书（B531）：\"De procedure (1998; The Procedure) echoes the Jewish golem myth with the story of a scientist who creates life from crystals found in clay.\""
+  ],
+  "outline": [
+    "1998 年出版；英译本题为 The Procedure（B531）。",
+    "借一位科学家从黏土中的晶体里创造生命的故事，呼应犹太的魔像（golem）传说（B531）。",
+    "人物与情节 B531 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "科学家",
+      "identity": "主人公",
+      "note": "从黏土中的晶体里创造生命；B531 未载姓名"
+    }
+  ],
+  "themes": [
+    "犹太魔像传说（B531）。",
+    "科学的创造及其后果（B531，据情节推断）。"
+  ],
+  "influence": [
+    {
+      "text": "《Harry Mulisch — Encyclopaedia Britannica》（B531）：\"De procedure (1998; The Procedure) echoes the Jewish golem myth with the story of a scientist who creates life from crystals found in clay.\"",
+      "source": "B531"
+    },
+    {
+      "text": "B531：\"Many of Mulisch’s works deal with the effects of war on the individual.\"（就作者许多作品而言；本书转向科学主题）",
+      "source": "B531"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "科学创造生命的伦理问题。",
+      "B531 未载更多情节信息，其他难点待核。"
+    ],
+    "editions": [
+      "暂译《程序》（通行中译名与版本待核）。",
+      "荷兰文原版 De procedure（1998）；英译 The Procedure（B531）。"
+    ],
+    "order": "穆里施后期的小说，可在《天堂的发现》之后读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "人物与情节待核（B531 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B531"
+  ],
+  "year_source": "B531",
+  "author_source": "B531",
+  "related_works": [
+    "anjuan40_61",
+    "aqibodedesiteluohaermu",
+    "liangweinvxing"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "程序",
+    "cards": [
+      {
+        "title": "1998",
+        "text": "出版"
+      },
+      {
+        "title": "科学家",
+        "text": "主人公"
+      },
+      {
+        "title": "黏土晶体",
+        "text": "创造生命"
+      },
+      {
+        "title": "魔像",
+        "text": "犹太传说"
+      }
+    ]
+  }
+}

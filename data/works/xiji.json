@@ -1,0 +1,109 @@
+{
+  "id": "xiji",
+  "title": "袭击",
+  "original_title": "De aanslag",
+  "region": "荷兰",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "荷兰语",
+  "author_id": "mulisch",
+  "author_name": "穆里施",
+  "year_display": "1982年",
+  "year_sort": 1982,
+  "background": [
+    "地位（B531）：\"Perhaps his most popular work is his novel De aanslag (1982; The Assault; filmed 1985), in which one family betrays another during the war.\"",
+    "情节（B531）：\"The reason for that betrayal is revealed to the only surviving member of the betrayed family over the following 35 years.\""
+  ],
+  "outline": [
+    "1982 年出版；英译本题为 The Assault；1985 年拍成电影（B531）。",
+    "或许是穆里施最受欢迎的作品（B531）。",
+    "写战争期间一个家庭出卖另一个家庭（B531）。",
+    "出卖的缘由在此后 35 年里逐渐向被出卖家庭唯一的幸存者揭开（B531）。",
+    "人物姓名与情节细节 B531 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "被出卖家庭的幸存者",
+      "identity": "主人公",
+      "note": "在此后 35 年里逐渐得知出卖的缘由；B531 未载姓名"
+    }
+  ],
+  "themes": [
+    "背叛：战时一个家庭出卖另一个家庭（B531）。",
+    "记忆与真相：35 年间缘由的揭开（B531）。",
+    "战争对个人的影响（B531）。"
+  ],
+  "influence": [
+    {
+      "text": "《Harry Mulisch — Encyclopaedia Britannica》（B531）：\"Perhaps his most popular work is his novel De aanslag (1982; The Assault; filmed 1985), in which one family betrays another during the war.\"",
+      "source": "B531"
+    },
+    {
+      "text": "B531：\"The reason for that betrayal is revealed to the only surviving member of the betrayed family over the following 35 years.\"",
+      "source": "B531"
+    },
+    {
+      "text": "B531：\"Many of Mulisch’s works deal with the effects of war on the individual.\"（就作者许多作品而言）",
+      "source": "B531"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "跨越 35 年的时序与真相的逐步揭开。",
+      "德占时期荷兰的家庭背叛这一沉重题材。"
+    ],
+    "editions": [
+      "通行中译《袭击》（译名与版本待核）。",
+      "荷兰文原版 De aanslag（1982）；英译 The Assault（B531）。"
+    ],
+    "order": "穆里施的首选。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "人物姓名与情节细节待核（B531 仅载概述）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B531"
+  ],
+  "year_source": "B531",
+  "author_source": "B531",
+  "related_works": [
+    "anjuan40_61",
+    "aqibodedesiteluohaermu",
+    "chengxu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "袭击",
+    "root": {
+      "label": "背叛"
+    },
+    "children": [
+      {
+        "label": "1982",
+        "sub": "出版"
+      },
+      {
+        "label": "1985",
+        "sub": "拍成电影"
+      },
+      {
+        "label": "一个家庭",
+        "sub": "出卖另一个"
+      },
+      {
+        "label": "35年",
+        "sub": "缘由渐明"
+      },
+      {
+        "label": "最受欢迎",
+        "sub": "或许"
+      }
+    ]
+  }
+}
