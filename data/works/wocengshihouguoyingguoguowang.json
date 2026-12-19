@@ -1,0 +1,95 @@
+{
+  "id": "wocengshihouguoyingguoguowang",
+  "title": "我曾侍候过英国国王",
+  "original_title": "Obsluhoval jsem anglického krále（英译 I Served the King of England）",
+  "region": "捷克",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "捷克语",
+  "author_id": "helabaer",
+  "author_name": "博胡米尔·赫拉巴尔",
+  "year_display": "1970年代（B567 未载出版年份）",
+  "year_sort": 1970,
+  "background": [
+    "成书（B567）：\"After his country achieved independence in 1989, Hrabal’s underground works from the 1970s were at last published there, including Obsluhoval jsem anglického krále (I Served the King of England) and Příliš hlučná samota (Too Loud a Solitude).\"",
+    "据 B567，苏联入侵捷克斯洛伐克（B567 作 1969 年）后，赫拉巴尔不合常规的作品被禁，他的自传性作品写出了他对秘密警察的恐惧。"
+  ],
+  "outline": [
+    "属赫拉巴尔 1970 年代的地下作品（出版年份 B567 未载）。",
+    "1989 年国家获得独立后，这部作品终于在国内出版（B567）。",
+    "体裁（中篇小说）为通说，B567 未载；情节 B567 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "博胡米尔·赫拉巴尔",
+      "identity": "作者",
+      "note": "地下作品在 1989 年后得以在国内出版（B567）。"
+    }
+  ],
+  "themes": [
+    "B567 未载主题，待核。",
+    "地下写作与出版（B567，据成书背景）。"
+  ],
+  "influence": [
+    {
+      "text": "《Bohumil Hrabal — Encyclopaedia Britannica》（B567）：\"including Obsluhoval jsem anglického krále (I Served the King of England)\"",
+      "source": "B567"
+    },
+    {
+      "text": "B567：同时在国内出版的还有《过于喧嚣的孤独》。",
+      "source": "B567"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "背景资料待核（B567 仅列书名）。"
+    ],
+    "editions": [
+      "通行中译《我曾侍候过英国国王》（版本待核）。",
+      "英译 I Served the King of England（B567）。"
+    ],
+    "order": "后期代表作之一。"
+  },
+  "pending": [
+    "出版年份 B567 未载。",
+    "体裁为通说。",
+    "情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B567"
+  ],
+  "year_source": "B567",
+  "author_source": "B567",
+  "related_works": [
+    "babidaier",
+    "dicengdezhenzhu",
+    "guoyuxuanxiaodegudu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "我曾侍候过英国国王",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "中篇小说"
+      },
+      {
+        "title": "归属",
+        "text": "1970 年代地下作品"
+      },
+      {
+        "title": "发表",
+        "text": "1989 年后在国内出版"
+      },
+      {
+        "title": "背景",
+        "text": "作品被禁之后"
+      }
+    ]
+  }
+}

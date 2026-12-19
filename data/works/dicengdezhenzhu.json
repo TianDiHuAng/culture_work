@@ -1,0 +1,93 @@
+{
+  "id": "dicengdezhenzhu",
+  "title": "底层的珍珠",
+  "original_title": "Perlička na dně（英译 A Pearl at the Bottom）",
+  "region": "捷克",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "捷克语",
+  "author_id": "helabaer",
+  "author_name": "博胡米尔·赫拉巴尔",
+  "year_display": "1963年",
+  "year_sort": 1963,
+  "background": [
+    "成书（B567）：\"His early short stories collected in Perlička na dně (1963; A Pearl at the Bottom), Pábitelé (1964; Palaverers), and Automat svět (1966; The Death of Mr. Baltisberger) are plotless, darkly humorous, free-association anecdotes, typically about social misfits and happily disreputable folk.\""
+  ],
+  "outline": [
+    "1963 年出版，是赫拉巴尔早期短篇集之一（B567）。",
+    "这些故事是无情节、黑色幽默的自由联想式轶事，通常写社会边缘人和快活的不检点之徒（B567，三集合并描述）。",
+    "各篇内容 B567 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "博胡米尔·赫拉巴尔",
+      "identity": "作者",
+      "note": "早期短篇多写社会边缘人与不检点之徒（B567）。"
+    }
+  ],
+  "themes": [
+    "无情节、黑色幽默的自由联想式轶事（B567，三集合并描述）。",
+    "社会边缘人与快活的不检点之徒（B567，三集合并描述）。"
+  ],
+  "influence": [
+    {
+      "text": "《Bohumil Hrabal — Encyclopaedia Britannica》（B567）：\"Perlička na dně (1963; A Pearl at the Bottom)\"",
+      "source": "B567"
+    },
+    {
+      "text": "B567：赫拉巴尔是写穷人、怪人、失意者和不随流俗者故事的捷克作家。",
+      "source": "B567"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "自由联想式的轶事没有情节（B567）。"
+    ],
+    "editions": [
+      "通行中译《底层的珍珠》（版本待核）。",
+      "英译 A Pearl at the Bottom（B567）。"
+    ],
+    "order": "早期短篇，可与《巴比代尔》《自动世界》连读。"
+  },
+  "pending": [
+    "版本待核。",
+    "各篇内容待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B567"
+  ],
+  "year_source": "B567",
+  "author_source": "B567",
+  "related_works": [
+    "babidaier",
+    "guoyuxuanxiaodegudu",
+    "wocengshihouguoyingguoguowang"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "底层的珍珠",
+    "cards": [
+      {
+        "title": "1963",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "早期短篇集"
+      },
+      {
+        "title": "写法",
+        "text": "自由联想的轶事"
+      },
+      {
+        "title": "人物",
+        "text": "社会边缘人与浪荡子"
+      }
+    ]
+  }
+}

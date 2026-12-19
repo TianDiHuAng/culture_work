@@ -1,0 +1,99 @@
+{
+  "id": "yanmijianshidelieche",
+  "title": "严密监视的列车",
+  "original_title": "Ostře sledované vlaky（英译 Closely Watched Trains）",
+  "region": "捷克",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "捷克语",
+  "author_id": "helabaer",
+  "author_name": "博胡米尔·赫拉巴尔",
+  "year_display": "1964年",
+  "year_sort": 1964,
+  "background": [
+    "成书（B567）：\"His best-known work is his most conventional in form: the novel Ostře sledované vlaky (1964; Closely Watched Trains), in which a youth’s comic problems end with heroic martyrdom. Hrabal subsequently adapted the work as a screenplay, which won the 1967 Academy Award for best foreign film.\""
+  ],
+  "outline": [
+    "1964 年出版的长篇小说，是赫拉巴尔最著名的作品，也是他形式上最合常规的作品（B567）。",
+    "小说中一个少年滑稽的烦恼以英勇的殉难告终（B567）。",
+    "赫拉巴尔随后把它改编成电影剧本，影片获 1967 年奥斯卡最佳外语片奖（B567）。",
+    "人物姓名与细节 B567 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "少年",
+      "identity": "主人公",
+      "note": "滑稽的烦恼以英勇的殉难告终（B567；姓名 B567 未载）。"
+    },
+    {
+      "name": "博胡米尔·赫拉巴尔",
+      "identity": "作者",
+      "note": "亲自把小说改编为电影剧本（B567）。"
+    }
+  ],
+  "themes": [
+    "滑稽的烦恼与英勇的殉难（B567）。",
+    "其余主题 B567 未载，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Bohumil Hrabal — Encyclopaedia Britannica》（B567）：\"His best-known work is his most conventional in form: the novel Ostře sledované vlaky (1964; Closely Watched Trains), in which a youth’s comic problems end with heroic martyrdom.\"",
+      "source": "B567"
+    },
+    {
+      "text": "B567：电影剧本获 1967 年奥斯卡最佳外语片奖。",
+      "source": "B567"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "历史背景 B567 未载（通说待核）。"
+    ],
+    "editions": [
+      "通行中译《严密监视的列车》（版本待核）。",
+      "英译 Closely Watched Trains（B567）。"
+    ],
+    "order": "赫拉巴尔的入门之作。"
+  },
+  "pending": [
+    "版本待核。",
+    "人物与情节细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B567"
+  ],
+  "year_source": "B567",
+  "author_source": "B567",
+  "related_works": [
+    "babidaier",
+    "dicengdezhenzhu",
+    "guoyuxuanxiaodegudu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《严密监视的列车》",
+    "steps": [
+      {
+        "title": "少年",
+        "text": "滑稽的烦恼"
+      },
+      {
+        "title": "结局",
+        "text": "英勇的殉难"
+      },
+      {
+        "title": "改编",
+        "text": "电影剧本"
+      },
+      {
+        "title": "1967",
+        "text": "奥斯卡最佳外语片"
+      }
+    ]
+  }
+}

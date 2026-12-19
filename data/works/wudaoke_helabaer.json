@@ -1,0 +1,95 @@
+{
+  "id": "wudaoke_helabaer",
+  "title": "给年长者和进阶者的舞蹈课",
+  "original_title": "Tanečni hodiny pro starší a pokrocǐilé（英译 Dancing Lessons for Seniors and the Advanced；抓取时 pokrocǐilé 含异常字母 ǐ）",
+  "region": "捷克",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "小说",
+  "genre_group": "小说",
+  "language": "捷克语",
+  "author_id": "helabaer",
+  "author_name": "博胡米尔·赫拉巴尔",
+  "year_display": "1964年",
+  "year_sort": 1964,
+  "background": [
+    "成书（B567）：\"In Tanečni hodiny pro starší a pokrocǐilé (1964; Dancing Lessons for Seniors and the Advanced), an elderly man tells his life story in one 90-page, unfinished sentence.\""
+  ],
+  "outline": [
+    "1964 年出版（B567）。",
+    "书中一位老人用一句话讲述自己的一生——这句话长达 90 页，而且没有结尾（B567）。",
+    "体裁（小说）为通说，B567 未载；其余内容 B567 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "老人",
+      "identity": "叙述者",
+      "note": "用一句 90 页未完的话讲述一生（B567；姓名 B567 未载）。"
+    },
+    {
+      "name": "博胡米尔·赫拉巴尔",
+      "identity": "作者",
+      "note": "早期短篇以自由联想的轶事著称（B567）。"
+    }
+  ],
+  "themes": [
+    "一句话讲完的一生（B567，据形式）。",
+    "其余主题 B567 未载，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Bohumil Hrabal — Encyclopaedia Britannica》（B567）：\"an elderly man tells his life story in one 90-page, unfinished sentence.\"",
+      "source": "B567"
+    },
+    {
+      "text": "B567：同年问世的长篇《严密监视的列车》成为他最著名的作品。",
+      "source": "B567"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "一句 90 页未完的长句（B567）。"
+    ],
+    "editions": [
+      "中译名《给年长者和进阶者的舞蹈课》为暂定，版本待核。",
+      "英译 Dancing Lessons for Seniors and the Advanced（B567）。"
+    ],
+    "order": "形式实验之作。"
+  },
+  "pending": [
+    "暂定译名，版本待核。",
+    "体裁为通说。",
+    "内容待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B567"
+  ],
+  "year_source": "B567",
+  "author_source": "B567",
+  "related_works": [
+    "babidaier",
+    "dicengdezhenzhu",
+    "guoyuxuanxiaodegudu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《舞蹈课》",
+    "steps": [
+      {
+        "title": "老人",
+        "text": "讲述自己的一生"
+      },
+      {
+        "title": "一句",
+        "text": "整整 90 页"
+      },
+      {
+        "title": "未完",
+        "text": "一句话没有结尾"
+      }
+    ]
+  }
+}
