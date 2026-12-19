@@ -1,0 +1,99 @@
+{
+  "id": "guichuan",
+  "title": "鬼船",
+  "original_title": "Spökskepp（英译题 “Ghost Ship”）",
+  "region": "瑞典",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "瑞典语",
+  "author_id": "madingsong",
+  "author_name": "哈里·马丁松",
+  "year_display": "1929年",
+  "year_sort": 1929,
+  "background": [
+    "成书（B572）：\"His first book of poetry, Spökskepp (“Ghost Ship”), much influenced by Rudyard Kipling’s Seven Seas, appeared in 1929.\"",
+    "马丁松在一系列寄养家庭中度过童年，青年和成年早期当过商船海员、劳工和流浪者（B572）。"
+  ],
+  "outline": [
+    "1929 年问世，是马丁松的第一部诗集（B572）。",
+    "它深受吉卜林《七海》的影响（B572）。",
+    "各篇内容 B572 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "哈里·马丁松",
+      "identity": "作者",
+      "note": "早年当过商船海员、劳工和流浪者（B572）。"
+    },
+    {
+      "name": "鲁德亚德·吉卜林",
+      "identity": "影响来源",
+      "note": "其《七海》影响了这部诗集（B572）。"
+    }
+  ],
+  "themes": [
+    "B572 未载主题，待核。",
+    "吉卜林式的海洋诗风（B572，据影响来源）。"
+  ],
+  "influence": [
+    {
+      "text": "《Harry Martinson — Encyclopaedia Britannica》（B572）：\"His first book of poetry, Spökskepp (“Ghost Ship”), much influenced by Rudyard Kipling’s Seven Seas, appeared in 1929.\"",
+      "source": "B572"
+    },
+    {
+      "text": "B572：同年他与另一位著名瑞典作家莫阿·马丁松结婚（婚姻持续到 1940 年）。",
+      "source": "B572"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "各篇内容待核。"
+    ],
+    "editions": [
+      "中译名《鬼船》为暂定（据英译题），版本待核。",
+      "瑞典文原版 1929 年（B572）。"
+    ],
+    "order": "马丁松的起点。"
+  },
+  "pending": [
+    "暂定译名，版本待核。",
+    "各篇内容待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B572"
+  ],
+  "year_source": "B572",
+  "author_source": "B572",
+  "related_works": [
+    "aniyala",
+    "chulu",
+    "haowangjiao"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "鬼船",
+    "cards": [
+      {
+        "title": "1929",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "诗集"
+      },
+      {
+        "title": "地位",
+        "text": "第一部诗集"
+      },
+      {
+        "title": "影响",
+        "text": "吉卜林《七海》"
+      }
+    ]
+  }
+}

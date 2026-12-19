@@ -1,0 +1,90 @@
+{
+  "id": "xunmakaihua",
+  "title": "荨麻开花",
+  "original_title": "Nässlorna blomma（英译 Flowering Nettle）",
+  "region": "瑞典",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "瑞典语",
+  "author_id": "madingsong",
+  "author_name": "哈里·马丁松",
+  "year_display": "1935年",
+  "year_sort": 1935,
+  "background": [
+    "成书（B572）：\"His early experiences are described in two autobiographical novels, Nässlorna blomma (1935; Flowering Nettle) and Vägen ut (1936; “The Way Out”), and in original and sensitive travel sketches, Resor utan mål (1932; “Aimless Journeys”) and Kap Farväl (1933; Cape Farewell).\"",
+    "马丁松在一系列寄养家庭中度过童年，青年和成年早期当过商船海员、劳工和流浪者（B572）。"
+  ],
+  "outline": [
+    "1935 年出版，是马丁松两部自传小说之一（B572）。",
+    "书中描述了他早年的经历（B572，两部合并描述）。",
+    "情节细节 B572 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "哈里·马丁松",
+      "identity": "作者",
+      "note": "童年在一系列寄养家庭中度过（B572）。"
+    }
+  ],
+  "themes": [
+    "早年的经历：寄养家庭、海员、劳工与流浪（B572，两部自传小说的合并描述）。",
+    "情节细节 B572 未载，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Harry Martinson — Encyclopaedia Britannica》（B572）：\"His early experiences are described in two autobiographical novels, Nässlorna blomma (1935; Flowering Nettle) and Vägen ut (1936; “The Way Out”)",
+      "source": "B572"
+    },
+    {
+      "text": "B572：次年出版另一部自传小说《出路》。",
+      "source": "B572"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "情节细节待核（B572 仅合并描述）。"
+    ],
+    "editions": [
+      "通行中译《荨麻开花》（版本待核）。",
+      "英译 Flowering Nettle（B572）。"
+    ],
+    "order": "了解马丁松早年经历的自传小说。"
+  },
+  "pending": [
+    "版本待核。",
+    "情节细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B572"
+  ],
+  "year_source": "B572",
+  "author_source": "B572",
+  "related_works": [
+    "aniyala",
+    "chulu",
+    "guichuan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "荨麻开花",
+    "cards": [
+      {
+        "title": "1935",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "自传长篇小说"
+      },
+      {
+        "title": "内容",
+        "text": "早年的经历"
+      }
+    ]
+  }
+}

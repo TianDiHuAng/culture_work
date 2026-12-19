@@ -1,0 +1,99 @@
+{
+  "id": "aniyala",
+  "title": "阿尼阿拉",
+  "original_title": "Aniara（英译 Aniara, A Review of Man in Time and Space）",
+  "region": "瑞典",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "叙事诗",
+  "genre_group": "诗歌",
+  "language": "瑞典语",
+  "author_id": "madingsong",
+  "author_name": "哈里·马丁松",
+  "year_display": "1956年",
+  "year_sort": 1956,
+  "background": [
+    "成书（B572）：\"Among his best-known works are Passad (1945; “Trade Wind”), a collection of poetry; Vägen till Klockrike (1948; The Road), a novel that sympathetically examines the lives of tramps and other social outcasts; and Aniara (1956; Aniara, A Review of Man in Time and Space), an epic poem about space travel that was turned into a successful opera in 1959 by Karl Birger Blomdahl.\""
+  ],
+  "outline": [
+    "1956 年出版，是马丁松最著名的作品之一（B572）。",
+    "它是一部关于太空旅行的史诗（B572）。",
+    "1959 年它被卡尔·比尔格·布洛姆达尔改编成一部成功的歌剧（B572）。",
+    "篇章与情节细节 B572 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "哈里·马丁松",
+      "identity": "作者",
+      "note": "1974 年获诺贝尔文学奖（B572）。"
+    },
+    {
+      "name": "卡尔·比尔格·布洛姆达尔",
+      "identity": "歌剧改编者",
+      "note": "1959 年把此诗改编成歌剧（B572）。"
+    }
+  ],
+  "themes": [
+    "太空旅行（B572，据题材）。",
+    "时空之中的人（B572，据副题）。"
+  ],
+  "influence": [
+    {
+      "text": "《Harry Martinson — Encyclopaedia Britannica》（B572）：\"Aniara (1956; Aniara, A Review of Man in Time and Space), an epic poem about space travel that was turned into a successful opera in 1959 by Karl Birger Blomdahl.\"",
+      "source": "B572"
+    },
+    {
+      "text": "B572：马丁松 1949 年当选瑞典学院院士。",
+      "source": "B572"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "有时晦涩的语言（据 B572 的风格评语）。"
+    ],
+    "editions": [
+      "中译名《阿尼阿拉》待核（或译《阿尼亚拉》），版本待核。",
+      "英译 Aniara, A Review of Man in Time and Space（B572）。"
+    ],
+    "order": "马丁松最著名的作品，可作入门。"
+  },
+  "pending": [
+    "译名与版本待核。",
+    "篇章与情节细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B572"
+  ],
+  "year_source": "B572",
+  "author_source": "B572",
+  "related_works": [
+    "chulu",
+    "guichuan",
+    "haowangjiao"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《阿尼阿拉》",
+    "steps": [
+      {
+        "title": "太空旅行",
+        "text": "史诗"
+      },
+      {
+        "title": "1956",
+        "text": "出版"
+      },
+      {
+        "title": "1959",
+        "text": "改编歌剧"
+      },
+      {
+        "title": "成功",
+        "text": "布洛姆达尔作曲"
+      }
+    ]
+  }
+}
