@@ -1,0 +1,97 @@
+{
+  "id": "xiwang",
+  "title": "希望",
+  "original_title": "L’Espoir",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "maluo",
+  "author_name": "马尔罗",
+  "year_display": "1937年",
+  "year_sort": 1937,
+  "background": [
+    "成书（B536）：\"Upon the outbreak of the Spanish Civil War in 1936, Malraux went to Spain, joined the Republican forces, and organized for them an international air squadron, becoming its colonel. After flying numerous aerial missions at the front, he visited the United States in order to collect money for medical assistance to Spain. His novel L’Espoir (Man’s Hope), based on his experiences in Spain, was published in 1937.\"",
+    "电影（B536）：\"A motion-picture version of L’Espoir that Malraux produced and directed in Barcelona in 1938 was not shown in France until after the country’s liberation at the end of World War II.\""
+  ],
+  "outline": [
+    "1937 年出版；英译题 Man’s Hope 或 Days of Hope（B536）。",
+    "西班牙内战于 1936 年爆发后，马尔罗赴西班牙加入共和派一方，为他们组织了一支国际空军中队并任其指挥（B536）。",
+    "小说基于他在西班牙的经历，是他最悲观的一部政治小说（B536）。",
+    "全书戏剧性地再现了西班牙内战的头九个月（B536）。",
+    "1938 年马尔罗在巴塞罗那制片并导演了同名电影，直到二战结束法国解放后才在法国上映（B536；电影不单独立目）。",
+    "人物姓名 B536 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B536 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "西班牙内战：共和派一方（B536）。",
+    "政治理想的悲观：马尔罗最悲观的政治小说（B536）。"
+  ],
+  "influence": [
+    {
+      "text": "《Andre Malraux — Encyclopaedia Britannica》（B536）：\"From his experience in the Spanish Civil War, Malraux constructed his most pessimistic political novel, L’Espoir (1937; Man’s Hope, or Days of Hope). This book dramatically re-creates the first nine months of the Spanish Civil War.\"",
+      "source": "B536"
+    },
+    {
+      "text": "B536：1938 年马尔罗在巴塞罗那制片并导演的同名电影 \"was not shown in France until after the country’s liberation at the end of World War II.\"",
+      "source": "B536"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "西班牙内战的派系与战局。"
+    ],
+    "editions": [
+      "通行中译《希望》（译名与版本待核；或译《人类的希望》）。",
+      "法文原版 L’Espoir（1937）；英译题 Man’s Hope 或 Days of Hope（B536）。"
+    ],
+    "order": "可与《轻蔑的时代》对读。"
+  },
+  "pending": [
+    "通行中译名与版本待核；人物姓名 B536 未载。",
+    "情节细节待核（B536 仅载概述）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B536"
+  ],
+  "year_source": "B536",
+  "author_source": "B536",
+  "related_works": [
+    "chenmozhisheng",
+    "fanhuiyilu",
+    "qingmeldeshidai"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "希望",
+    "steps": [
+      {
+        "title": "1936",
+        "text": "内战爆发"
+      },
+      {
+        "title": "赴西班牙",
+        "text": "组织国际空军中队"
+      },
+      {
+        "title": "1937",
+        "text": "小说出版"
+      },
+      {
+        "title": "1938",
+        "text": "电影拍摄"
+      }
+    ]
+  }
+}

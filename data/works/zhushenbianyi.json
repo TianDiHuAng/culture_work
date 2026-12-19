@@ -1,0 +1,93 @@
+{
+  "id": "zhushenbianyi",
+  "title": "诸神变异",
+  "original_title": "La Métamorphose des Dieux",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "论著",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "maluo",
+  "author_name": "马尔罗",
+  "year_display": "1957—1976年（三卷）",
+  "year_sort": 1957,
+  "background": [
+    "成书（B536）：\"Malraux continued to explore this approach in La Métamorphose des Dieux, 3 vol. (1957–76; The Metamorphosis of the Gods).\""
+  ],
+  "outline": [
+    "三卷，1957 至 1976 年陆续出版；英译题 The Metamorphosis of the Gods（B536）。",
+    "马尔罗在这部三卷本著作中继续探索《沉默之声》所取的路径——把艺术视为人类创造力的最高表现、使人得以超越自身境遇（B536）。",
+    "各卷内容 B536 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "马尔罗",
+      "identity": "作者",
+      "note": "战后转向艺术史与批评（B536）"
+    }
+  ],
+  "themes": [
+    "艺术与超越：延续《沉默之声》的路径（B536）。",
+    "诸神的变形（据书名，待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《Andre Malraux — Encyclopaedia Britannica》（B536）：\"Malraux continued to explore this approach in La Métamorphose des Dieux, 3 vol. (1957–76; The Metamorphosis of the Gods).\"",
+      "source": "B536"
+    },
+    {
+      "text": "B536：\"After 1945 Malraux virtually abandoned the writing of novels and turned instead to the history and criticism of art.\"",
+      "source": "B536"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "三卷的篇幅与艺术史例证；各卷内容 B536 未载。"
+    ],
+    "editions": [
+      "暂译《诸神变异》（通行中译名与版本待核）。",
+      "法文原版 La Métamorphose des Dieux（三卷，1957—1976）；英译题 The Metamorphosis of the Gods（B536）。"
+    ],
+    "order": "接在《沉默之声》之后读。"
+  },
+  "pending": [
+    "暂译名《诸神变异》待核；各卷内容 B536 未载。",
+    "是否有中译本待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B536"
+  ],
+  "year_source": "B536",
+  "author_source": "B536",
+  "related_works": [
+    "chenmozhisheng",
+    "fanhuiyilu",
+    "qingmeldeshidai"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "诸神变异",
+    "cards": [
+      {
+        "title": "三卷",
+        "text": "1957—1976"
+      },
+      {
+        "title": "体裁",
+        "text": "艺术论著"
+      },
+      {
+        "title": "路径",
+        "text": "延续沉默之声"
+      },
+      {
+        "title": "时期",
+        "text": "战后转向艺术史"
+      }
+    ]
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "xifangdeyouhuo",
+  "title": "西方的诱惑",
+  "original_title": "La Tentation de l’Occident",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "maluo",
+  "author_name": "马尔罗",
+  "year_display": "1926年",
+  "year_sort": 1926,
+  "background": [
+    "成书（B536）：\"After his second return from Indochina in 1926 he published his first novel, La Tentation de l’Occident (The Temptation of the West).\"",
+    "声誉（B536）：\"His novels Les Conquérants (The Conquerors), published in 1928, La Voie royale (The Royal Way), published in 1930, and the masterpiece La Condition humaine in 1933 (awarded the Prix Goncourt) established his reputation as a leading French novelist and a charismatic, politically committed intellectual.\""
+  ],
+  "outline": [
+    "1926 年出版，是马尔罗的第一部小说（B536）。",
+    "出版时他刚于同年第二次从印度支那回来（B536）。",
+    "它与后来的《征服者》《王家大道》《人的境遇》一道，确立了马尔罗作为法国一流小说家和富有魅力的、政治上投身的知识分子的声誉（B536）。",
+    "内容 B536 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B536 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "处女作：马尔罗小说生涯的起点（B536）。",
+    "东西方之问（据书名推断，B536 未载内容）。"
+  ],
+  "influence": [
+    {
+      "text": "《Andre Malraux — Encyclopaedia Britannica》（B536）：\"After his second return from Indochina in 1926 he published his first novel, La Tentation de l’Occident (The Temptation of the West).\"",
+      "source": "B536"
+    },
+    {
+      "text": "B536：与《征服者》（1928）、《王家大道》（1930）、《人的境遇》（1933）一道确立了马尔罗的声誉。",
+      "source": "B536"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B536 未载内容，阅读难点待核。"
+    ],
+    "editions": [
+      "通行中译《西方的诱惑》（译名与版本待核）。",
+      "法文原版 La Tentation de l’Occident（1926）；英译题 The Temptation of the West（B536）。"
+    ],
+    "order": "马尔罗小说的起点，可与《征服者》《王家大道》依次读。"
+  },
+  "pending": [
+    "通行中译名与版本待核；体裁 B536 仅称“第一部小说”。",
+    "内容待核（B536 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B536"
+  ],
+  "year_source": "B536",
+  "author_source": "B536",
+  "related_works": [
+    "chenmozhisheng",
+    "fanhuiyilu",
+    "qingmeldeshidai"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "西方的诱惑",
+    "cards": [
+      {
+        "title": "1926",
+        "text": "出版"
+      },
+      {
+        "title": "地位",
+        "text": "第一部小说"
+      },
+      {
+        "title": "背景",
+        "text": "自印度支那归来"
+      },
+      {
+        "title": "体裁",
+        "text": "小说"
+      }
+    ]
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "zhengfuzhe",
+  "title": "征服者",
+  "original_title": "Les Conquérants",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "maluo",
+  "author_name": "马尔罗",
+  "year_display": "1928年",
+  "year_sort": 1928,
+  "background": [
+    "成书（B536）：\"His first important novel, Les Conquérants (1928), is a tense and vivid description of a revolutionary strike in Guangzhou (Canton), China.\"",
+    "声誉（B536）：\"His novels Les Conquérants (The Conquerors), published in 1928, La Voie royale (The Royal Way), published in 1930, and the masterpiece La Condition humaine in 1933 (awarded the Prix Goncourt) established his reputation as a leading French novelist and a charismatic, politically committed intellectual.\""
+  ],
+  "outline": [
+    "1928 年出版，是马尔罗第一部重要小说（B536）。",
+    "小说紧张而生动地描写了中国广州（Canton）的一场革命罢工（B536）。",
+    "它与《王家大道》《人的境遇》一道确立了马尔罗的声誉（B536）。",
+    "B536 概括马尔罗的小说 \"dealing with the tragic ambiguities of political idealism and revolutionary struggle\"；人物与情节细节 B536 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B536 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "革命斗争：广州的革命罢工（B536）。",
+    "政治理想的悲剧性暧昧（B536，就马尔罗小说整体而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Andre Malraux — Encyclopaedia Britannica》（B536）：\"His first important novel, Les Conquérants (1928), is a tense and vivid description of a revolutionary strike in Guangzhou (Canton), China.\"",
+      "source": "B536"
+    },
+    {
+      "text": "B536：\"Between the acts of his dramatic and absorbing life, Malraux wrote several brilliant and powerful novels dealing with the tragic ambiguities of political idealism and revolutionary struggle.\"",
+      "source": "B536"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "1920 年代中国革命运动的历史背景（通说）。"
+    ],
+    "editions": [
+      "通行中译《征服者》（译名与版本待核）。",
+      "法文原版 Les Conquérants（1928）；英译题 The Conquerors（B536）。"
+    ],
+    "order": "可与《王家大道》《人的境遇》依次读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节与人物待核（B536 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B536"
+  ],
+  "year_source": "B536",
+  "author_source": "B536",
+  "related_works": [
+    "chenmozhisheng",
+    "fanhuiyilu",
+    "qingmeldeshidai"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "征服者",
+    "steps": [
+      {
+        "title": "1928",
+        "text": "第一部重要小说"
+      },
+      {
+        "title": "地点",
+        "text": "中国广州"
+      },
+      {
+        "title": "事件",
+        "text": "革命罢工"
+      },
+      {
+        "title": "笔法",
+        "text": "紧张而生动"
+      }
+    ]
+  }
+}

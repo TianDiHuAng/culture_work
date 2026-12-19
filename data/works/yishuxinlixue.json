@@ -1,0 +1,96 @@
+{
+  "id": "yishuxinlixue",
+  "title": "艺术心理学",
+  "original_title": "Psychologie de l’art",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "论著",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "maluo",
+  "author_name": "马尔罗",
+  "year_display": "1947—1950年（三卷）",
+  "year_sort": 1947,
+  "background": [
+    "成书（B536）：\"At the same time, he began to write his Psychologie de l’art (3 vol., 1947–50; The Psychology of Art), an activity that bore a relationship to his other interests, for to Malraux aesthetic ideas, like the philosophy of action expressed in his own novels, would always be part of man’s eternal questioning of destiny and his response to it.\"",
+    "修订（B536）：\"His Les Voix du silence was a revised version of his Psychologie de l’art.\""
+  ],
+  "outline": [
+    "三卷，1947 至 1950 年出版；英译题 The Psychology of Art（B536）。",
+    "马尔罗在 1935 年发表《轻蔑的时代》的同时就开始写作此书（B536）。",
+    "在马尔罗看来，审美观念正像他自己小说中表达的行动哲学一样，始终是人对命运的永恒追问及其回应的一部分（B536）。",
+    "1951 年的《沉默之声》即由这部《艺术心理学》修订而成（B536）。",
+    "各卷内容 B536 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "马尔罗",
+      "identity": "作者",
+      "note": "小说家兼艺术史家，战后转向艺术史与批评（B536）"
+    }
+  ],
+  "themes": [
+    "艺术与创造力：审美观念（B536）。",
+    "艺术是对命运的追问与回应（B536）。"
+  ],
+  "influence": [
+    {
+      "text": "《Andre Malraux — Encyclopaedia Britannica》（B536）：\"to Malraux aesthetic ideas, like the philosophy of action expressed in his own novels, would always be part of man’s eternal questioning of destiny and his response to it.\"",
+      "source": "B536"
+    },
+    {
+      "text": "B536：\"His Les Voix du silence was a revised version of his Psychologie de l’art.\"（1951 年修订为《沉默之声》）",
+      "source": "B536"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "艺术史术语与跨文化的例证；各卷内容 B536 未载。"
+    ],
+    "editions": [
+      "通行中译《艺术心理学》（译名与版本待核）。",
+      "法文原版 Psychologie de l’art（三卷，1947—1950）；英译题 The Psychology of Art（B536）。"
+    ],
+    "order": "可与《沉默之声》对读，后者是它的修订本。"
+  },
+  "pending": [
+    "通行中译名与版本待核；各卷内容 B536 未载。",
+    "是否另有中译单行本待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B536"
+  ],
+  "year_source": "B536",
+  "author_source": "B536",
+  "related_works": [
+    "chenmozhisheng",
+    "fanhuiyilu",
+    "qingmeldeshidai"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "艺术心理学",
+    "cards": [
+      {
+        "title": "三卷",
+        "text": "1947—1950"
+      },
+      {
+        "title": "体裁",
+        "text": "艺术论著"
+      },
+      {
+        "title": "起点",
+        "text": "1930年代中期动笔"
+      },
+      {
+        "title": "修订",
+        "text": "沉默之声"
+      }
+    ]
+  }
+}

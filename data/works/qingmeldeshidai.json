@@ -1,0 +1,102 @@
+{
+  "id": "qingmeldeshidai",
+  "title": "轻蔑的时代",
+  "original_title": "Le Temps du mépris",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "maluo",
+  "author_name": "马尔罗",
+  "year_display": "1935年",
+  "year_sort": 1935,
+  "background": [
+    "成书（B536）：\"in 1935—before the world in general had learned that concentration camps existed—published Le Temps du mépris (Days of Wrath), a short novel describing the brutal imprisonment of a communist by the Nazis.\"",
+    "内容（B536）：\"In the novel Le Temps du mépris (1935; Days of Contempt, or Days of Wrath), Malraux tells a story of the underground resistance to the Nazis within Hitler’s Germany. Despite Malraux’s evident Marxist sympathies and his bitter criticisms of fascism, this was the only one of his books that was allowed to be published inside the Soviet Union.\""
+  ],
+  "outline": [
+    "1935 年出版；英译题 Days of Wrath 或 Days of Contempt（B536）。",
+    "一部中篇小说，描写一名共产主义者被纳粹残酷监禁（B536）。",
+    "小说讲的是希特勒德国境内反纳粹的地下抵抗的故事（B536）。",
+    "它出版于世人普遍尚不知集中营存在之时（B536）。",
+    "尽管马尔罗显然同情马克思主义、痛批法西斯主义，这却是他唯一获准在苏联境内出版的书（B536）。",
+    "人物姓名 B536 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "一名共产主义者",
+      "identity": "主人公（B536 未载姓名）",
+      "note": "被纳粹残酷监禁（B536）"
+    },
+    {
+      "name": "地下抵抗者",
+      "identity": "人物群体",
+      "note": "希特勒德国境内反纳粹的地下抵抗（B536）"
+    }
+  ],
+  "themes": [
+    "纳粹暴政与监禁（B536）。",
+    "地下抵抗（B536）。"
+  ],
+  "influence": [
+    {
+      "text": "《Andre Malraux — Encyclopaedia Britannica》（B536）：\"a short novel describing the brutal imprisonment of a communist by the Nazis.\"",
+      "source": "B536"
+    },
+    {
+      "text": "B536：\"this was the only one of his books that was allowed to be published inside the Soviet Union.\"",
+      "source": "B536"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "1930 年代德国政治背景。"
+    ],
+    "editions": [
+      "通行中译《轻蔑的时代》（译名与版本待核；或译《蔑视的时代》）。",
+      "法文原版 Le Temps du mépris（1935）；英译题 Days of Wrath 或 Days of Contempt（B536）。"
+    ],
+    "order": "可与《希望》对读，看马尔罗 1930 年代的政治小说。"
+  },
+  "pending": [
+    "通行中译名与版本待核；人物姓名 B536 未载。",
+    "情节细节待核（B536 仅载概述）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B536"
+  ],
+  "year_source": "B536",
+  "author_source": "B536",
+  "related_works": [
+    "chenmozhisheng",
+    "fanhuiyilu",
+    "rendejingyu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "轻蔑的时代",
+    "cards": [
+      {
+        "title": "1935",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "中篇小说"
+      },
+      {
+        "title": "题材",
+        "text": "监禁与地下抵抗"
+      },
+      {
+        "title": "出版之时",
+        "text": "世人尚不知集中营"
+      }
+    ]
+  }
+}

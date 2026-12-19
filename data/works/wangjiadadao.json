@@ -1,0 +1,95 @@
+{
+  "id": "wangjiadadao",
+  "title": "王家大道",
+  "original_title": "La Voie royale",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "maluo",
+  "author_name": "马尔罗",
+  "year_display": "1930年",
+  "year_sort": 1930,
+  "background": [
+    "成书（B536）：\"La Voie royale (The Royal Way), published in 1930\"；\"La Voie royale (1930) is a thriller set among the Khmer temples of Cambodia that Malraux himself explored.\"",
+    "作者经历（B536）：\"At the age of 21 he left France in search of a Khmer temple of whose discovery he had read in an archaeological bulletin. Plunging into the Cambodian forest, he reached the temple, which was not then being considered for restoration. He had some bas-reliefs removed from it and took them back to Phnom Penh, the capital of Cambodia. Arrested at once and sentenced to imprisonment, he appealed to Paris and was released.\""
+  ],
+  "outline": [
+    "1930 年出版；英译题 The Royal Way（B536）。",
+    "一部以柬埔寨高棉寺庙为背景的惊险小说，那些寺庙正是马尔罗本人探险过的地方（B536）。",
+    "作者经历：21 岁时他离开法国去寻找一座高棉古庙，深入柬埔寨森林找到此庙，让人取下一些浮雕带回金边，随即被捕判刑，上诉巴黎后获释（B536）。",
+    "情节与人物 B536 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B536 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "探险：西方人与高棉古庙（B536，就背景而言）。",
+    "殖民与反抗：狱中遭遇使他成为反殖民主义者（B536，就作者经历而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Andre Malraux — Encyclopaedia Britannica》（B536）：\"La Voie royale (1930) is a thriller set among the Khmer temples of Cambodia that Malraux himself explored.\"",
+      "source": "B536"
+    },
+    {
+      "text": "B536：\"Malraux’s mistreatment in jail by the French colonial authorities turned him into a fervent anticolonialist and an advocate of social change.\"（就其柬埔寨经历而言）",
+      "source": "B536"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "柬埔寨吴哥古迹与殖民时代的背景。"
+    ],
+    "editions": [
+      "通行中译《王家大道》（译名与版本待核）。",
+      "法文原版 La Voie royale（1930）；英译题 The Royal Way（B536）。"
+    ],
+    "order": "可与《征服者》《人的境遇》依次读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节与人物待核（B536 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B536"
+  ],
+  "year_source": "B536",
+  "author_source": "B536",
+  "related_works": [
+    "chenmozhisheng",
+    "fanhuiyilu",
+    "qingmeldeshidai"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "王家大道",
+    "cards": [
+      {
+        "title": "1930",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "惊险小说"
+      },
+      {
+        "title": "背景",
+        "text": "柬埔寨高棉寺庙"
+      },
+      {
+        "title": "蓝本",
+        "text": "作者亲身探险"
+      }
+    ]
+  }
+}

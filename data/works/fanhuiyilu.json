@@ -1,0 +1,93 @@
+{
+  "id": "fanhuiyilu",
+  "title": "反回忆录",
+  "original_title": "Antimémoires",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "回忆录",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "maluo",
+  "author_name": "马尔罗",
+  "year_display": "1967年",
+  "year_sort": 1967,
+  "background": [
+    "成书（B536）：\"He published his autobiography, Antimémoires, in 1967.\""
+  ],
+  "outline": [
+    "1967 年出版，是马尔罗的自传（B536）。",
+    "出版时他正任戴高乐政府的文化部长（1958 年起任职十年）（B536）。",
+    "内容 B536 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "马尔罗",
+      "identity": "作者、叙述者",
+      "note": "小说家、艺术史家、政治家（B536）"
+    }
+  ],
+  "themes": [
+    "自传（B536）。",
+    "“反回忆录”：书名所示的对回忆录文体的逆反（据书名，待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《Andre Malraux — Encyclopaedia Britannica》（B536）：\"He published his autobiography, Antimémoires, in 1967.\"",
+      "source": "B536"
+    },
+    {
+      "text": "B536：马尔罗的一生 \"dramatic and absorbing\"（戏剧性而引人入胜），此书为其自述。",
+      "source": "B536"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B536 未载内容，阅读难点待核。"
+    ],
+    "editions": [
+      "通行中译《反回忆录》（译名与版本待核）。",
+      "法文原版 Antimémoires（1967）（B536）。"
+    ],
+    "order": "了解马尔罗生平的第一手材料。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "内容待核（B536 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B536"
+  ],
+  "year_source": "B536",
+  "author_source": "B536",
+  "related_works": [
+    "chenmozhisheng",
+    "qingmeldeshidai",
+    "rendejingyu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "反回忆录",
+    "cards": [
+      {
+        "title": "1967",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "自传"
+      },
+      {
+        "title": "身份",
+        "text": "文化部长任内"
+      },
+      {
+        "title": "内容",
+        "text": "B536未载"
+      }
+    ]
+  }
+}

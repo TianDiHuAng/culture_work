@@ -1,0 +1,97 @@
+{
+  "id": "chenmozhisheng",
+  "title": "沉默之声",
+  "original_title": "Les Voix du silence",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "论著",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "maluo",
+  "author_name": "马尔罗",
+  "year_display": "1951年",
+  "year_sort": 1951,
+  "background": [
+    "地位（B536）：\"Les Voix du silence (1951; The Voices of Silence), a history and philosophy of world art\"",
+    "成书（B536）：\"Withdrawing to his villa at Boulogne in northern France, he devoted himself to composing his monumental meditation on art, Les Voix du Silence, which was published in 1951.\"",
+    "评价（B536）：\"His Les Voix du silence was a revised version of his Psychologie de l’art. Les Voix du silence is a brilliant and well-documented synthesis of the history of art in all countries and through all ages. The work is also a philosophical meditation on art as a supreme expression of human creativity and as one that enables man to transcend the meaningless absurdity and insignificance of his own condition.\""
+  ],
+  "outline": [
+    "1951 年出版；英译题 The Voices of Silence（B536）。",
+    "它是《艺术心理学》的修订本（B536）。",
+    "一部关于世界艺术的历史与哲学，是对一切国家、一切时代的艺术史的出色而文献翔实的综合（B536）。",
+    "它也是一篇关于艺术的哲学沉思：艺术是人类创造力的最高表现，并使人得以超越自身境遇那无意义的荒诞与渺小（B536）。",
+    "成书：随戴高乐退隐后，马尔罗退居法国北部布洛涅的别墅，专心撰写这部关于艺术的宏大沉思（B536）。"
+  ],
+  "characters": [
+    {
+      "name": "马尔罗",
+      "identity": "作者",
+      "note": "小说家兼艺术史家（B536）"
+    }
+  ],
+  "themes": [
+    "世界艺术史的综合（B536）。",
+    "艺术使人超越人的境遇（B536）。"
+  ],
+  "influence": [
+    {
+      "text": "《Andre Malraux — Encyclopaedia Britannica》（B536）：\"The work is also a philosophical meditation on art as a supreme expression of human creativity and as one that enables man to transcend the meaningless absurdity and insignificance of his own condition.\"",
+      "source": "B536"
+    },
+    {
+      "text": "B536 把它列为三大主要作品之一：\"a history and philosophy of world art\"。",
+      "source": "B536"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "旁征博引的世界艺术史例证。"
+    ],
+    "editions": [
+      "通行中译《沉默之声》（译名与版本待核）。",
+      "法文原版 Les Voix du silence（1951）；英译题 The Voices of Silence（B536）。"
+    ],
+    "order": "马尔罗艺术论著的首选，可先读《艺术心理学》的来龙去脉。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "章节结构 B536 未载，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B536"
+  ],
+  "year_source": "B536",
+  "author_source": "B536",
+  "related_works": [
+    "fanhuiyilu",
+    "qingmeldeshidai",
+    "rendejingyu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "沉默之声",
+    "cards": [
+      {
+        "title": "1951",
+        "text": "出版"
+      },
+      {
+        "title": "性质",
+        "text": "世界艺术史与哲学"
+      },
+      {
+        "title": "蓝本",
+        "text": "艺术心理学修订本"
+      },
+      {
+        "title": "写法",
+        "text": "文献翔实的综合"
+      }
+    ]
+  }
+}

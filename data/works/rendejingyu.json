@@ -1,0 +1,110 @@
+{
+  "id": "rendejingyu",
+  "title": "人的境遇",
+  "original_title": "La Condition humaine",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "maluo",
+  "author_name": "马尔罗",
+  "year_display": "1933年",
+  "year_sort": 1933,
+  "background": [
+    "地位（B536）：\"the masterpiece La Condition humaine in 1933 (awarded the Prix Goncourt) established his reputation as a leading French novelist and a charismatic, politically committed intellectual.\"",
+    "成书（B536）：\"Malraux’s masterpiece is La Condition humaine (1933), which made him known to readers all over the world. This novel is set in Shanghai during the crushing by Chiang Kai-shek and the Nationalists of their former communist allies in 1927. Its main characters are several Chinese communist conspirators and European adventurers who are betrayed both by the Nationalists and by emissaries of Soviet Russia. Each of these complex, introspective personalities is affected differently by the tragic fate awaiting him, but the brotherhood arising out of a common political activity seems to them the only antidote to the meaningless solitude that is the hallmark of the human condition.\""
+  ],
+  "outline": [
+    "1933 年出版，获龚古尔奖，是马尔罗的杰作，使他闻名于全世界的读者（B536）。",
+    "故事发生在 1927 年的上海，正当蒋介石与国民党镇压其先前的共产党盟友之时（B536）。",
+    "主要人物是几名中国共产党员密谋者和欧洲冒险家，他们既遭国民党出卖，也遭苏联的代表出卖（B536）。",
+    "这些复杂而内省的人物，各自以不同的方式受到等待着自己的悲剧命运的影响；但在他们看来，出于共同政治活动而产生的兄弟情谊，是对抗“人的境遇”之标志——无意义的孤独——的唯一解药（B536）。",
+    "人物姓名 B536 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "中国共产党员密谋者",
+      "identity": "主要人物群体",
+      "note": "遭国民党与苏联代表双方出卖（B536 未载姓名）"
+    },
+    {
+      "name": "欧洲冒险家",
+      "identity": "主要人物群体",
+      "note": "与中国人一同卷入 1927 年上海的事变（B536 未载姓名）"
+    },
+    {
+      "name": "蒋介石与国民党",
+      "identity": "对立面（历史人物与势力）",
+      "note": "1927 年镇压先前的共产党盟友（B536）"
+    }
+  ],
+  "themes": [
+    "人的境遇：无意义的孤独与共同行动中的兄弟情谊（B536）。",
+    "革命的背叛与悲剧：1927 年的上海（B536）。"
+  ],
+  "influence": [
+    {
+      "text": "《Andre Malraux — Encyclopaedia Britannica》（B536）：\"the brotherhood arising out of a common political activity seems to them the only antidote to the meaningless solitude that is the hallmark of the human condition.\"",
+      "source": "B536"
+    },
+    {
+      "text": "B536：\"awarded the Prix Goncourt\"（1933 年获龚古尔奖）；\"which made him known to readers all over the world.\"",
+      "source": "B536"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "1927 年中国大革命失败的历史背景。",
+      "内省人物的内心独白。"
+    ],
+    "editions": [
+      "通行中译《人的境遇》（或译《人的命运》《人类的命运》，译名与版本待核）。",
+      "法文原版 La Condition humaine（1933）；英译题 Man’s Fate（B536）。"
+    ],
+    "order": "马尔罗首选。"
+  },
+  "pending": [
+    "通行中译名与版本待核；人物姓名 B536 未载。",
+    "情节细节待核（B536 仅载概述）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B536"
+  ],
+  "year_source": "B536",
+  "author_source": "B536",
+  "related_works": [
+    "chenmozhisheng",
+    "fanhuiyilu",
+    "qingmeldeshidai"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "人的境遇",
+    "root": {
+      "label": "1927年上海"
+    },
+    "children": [
+      {
+        "label": "密谋者",
+        "sub": "中国共产党员"
+      },
+      {
+        "label": "冒险家",
+        "sub": "欧洲人"
+      },
+      {
+        "label": "背叛",
+        "sub": "国民党与苏联"
+      },
+      {
+        "label": "解药",
+        "sub": "兄弟情谊"
+      }
+    ]
+  }
+}
