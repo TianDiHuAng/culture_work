@@ -1,0 +1,94 @@
+{
+  "id": "shenqihuoxiandegongji",
+  "title": "神气活现的公鸡",
+  "original_title": "Cock-a-Doodle Dandy",
+  "region": "爱尔兰",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "aokaisi",
+  "author_name": "肖恩·奥凯西",
+  "year_display": "1949年",
+  "year_sort": 1949,
+  "background": [
+    "成书（B545）：\"His later plays, given to fantasy and ritual and directed against the life-denying puritanism he thought had beset Ireland, include Cock-a-Doodle Dandy (1949), The Bishop’s Bonfire (1955), and The Drums of Father Ned (1958).\""
+  ],
+  "outline": [
+    "1949 年问世（B545）。",
+    "属于奥凯西的后期剧作：这些剧倾向于幻想与仪式，矛头指向他认为毒害了爱尔兰的那种否定生命的清教主义（B545）。",
+    "B545 认为后期剧作不如早期的现实主义剧作有力、动人，有时因说教而受损（B545）。",
+    "剧情与人物 B545 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B545 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "幻想与仪式（B545）。",
+    "反对否定生命的清教主义（B545）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sean OCasey — Encyclopaedia Britannica》（B545）：\"His later plays, given to fantasy and ritual and directed against the life-denying puritanism he thought had beset Ireland, include Cock-a-Doodle Dandy (1949)\"",
+      "source": "B545"
+    },
+    {
+      "text": "B545：\"In his later plays he tended to abandon vigorous characterization in favour of expressionism and symbolism, and sometimes the drama is marred by didacticism.\"",
+      "source": "B545"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "幻想与仪式化的象征场面。"
+    ],
+    "editions": [
+      "暂译《神气活现的公鸡》（通行中译名与版本待核）。",
+      "英文原版 Cock-a-Doodle Dandy（1949）（B545）。"
+    ],
+    "order": "可在三部伟大剧作之后读。"
+  },
+  "pending": [
+    "暂译名《神气活现的公鸡》待核；通行版本待核。",
+    "剧情与人物待核（B545 仅给出后期剧作的总体评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B545"
+  ],
+  "year_source": "B545",
+  "author_source": "B545",
+  "related_works": [
+    "geiwohongmeigui",
+    "lvyweimuzhihou",
+    "neideshenfudegu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "神气活现的公鸡",
+    "cards": [
+      {
+        "title": "1949",
+        "text": "问世"
+      },
+      {
+        "title": "时期",
+        "text": "后期剧作"
+      },
+      {
+        "title": "手法",
+        "text": "幻想与仪式"
+      },
+      {
+        "title": "矛头",
+        "text": "否定生命的清教"
+      }
+    ]
+  }
+}

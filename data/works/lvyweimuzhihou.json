@@ -1,0 +1,93 @@
+{
+  "id": "lvyweimuzhihou",
+  "title": "绿帷幕之后",
+  "original_title": "Behind the Green Curtains",
+  "region": "爱尔兰",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "aokaisi",
+  "author_name": "肖恩·奥凯西",
+  "year_display": "1961年（出版）",
+  "year_sort": 1961,
+  "background": [
+    "成书（B545）：\"His last full-length play was a satire on Dublin intellectuals, Behind the Green Curtains (published 1961).\""
+  ],
+  "outline": [
+    "1961 年出版（B545）。",
+    "奥凯西最后一部全本剧作，是一部讽刺都柏林知识分子的戏（B545）。",
+    "剧情与人物 B545 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "都柏林的知识分子",
+      "identity": "被讽刺的对象（人物群体）",
+      "note": "B545 未载姓名"
+    }
+  ],
+  "themes": [
+    "讽刺都柏林的知识分子（B545）。",
+    "最后一部全本剧作（B545）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sean OCasey — Encyclopaedia Britannica》（B545）：\"His last full-length play was a satire on Dublin intellectuals, Behind the Green Curtains (published 1961).\"",
+      "source": "B545"
+    },
+    {
+      "text": "B545：三年后（1964 年）奥凯西在英格兰德文郡的托基去世。",
+      "source": "B545"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B545 未载剧情，阅读难点待核。"
+    ],
+    "editions": [
+      "暂译《绿帷幕之后》（通行中译名与版本待核）。",
+      "英文原版 Behind the Green Curtains（1961 年出版）（B545）。"
+    ],
+    "order": "可在三部伟大剧作之后读。"
+  },
+  "pending": [
+    "暂译名《绿帷幕之后》待核；通行版本待核。",
+    "剧情与人物待核（B545 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B545"
+  ],
+  "year_source": "B545",
+  "author_source": "B545",
+  "related_works": [
+    "geiwohongmeigui",
+    "neideshenfudegu",
+    "shenqihuoxiandegongji"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "绿帷幕之后",
+    "cards": [
+      {
+        "title": "1961",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "讽刺剧"
+      },
+      {
+        "title": "对象",
+        "text": "都柏林知识分子"
+      },
+      {
+        "title": "地位",
+        "text": "最后一部全本剧"
+      }
+    ]
+  }
+}

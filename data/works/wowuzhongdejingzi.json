@@ -1,0 +1,95 @@
+{
+  "id": "wowuzhongdejingzi",
+  "title": "我屋中的镜子",
+  "original_title": "Mirror in My House",
+  "region": "爱尔兰",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "自传",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "aokaisi",
+  "author_name": "肖恩·奥凯西",
+  "year_display": "1939—1956年（六卷）",
+  "year_sort": 1939,
+  "background": [
+    "成书（B545）：\"Six volumes of O’Casey’s autobiography appeared from 1939 to 1956; they were later collected as Mirror in My House (1956) in the United States and as Autobiographies (1963) in Great Britain.\"",
+    "提示（B545）：\"(O’Casey would later exaggerate the hardships and poverty he had experienced during childhood.)\""
+  ],
+  "outline": [
+    "自传六卷，1939 至 1956 年间问世（B545）。",
+    "六卷后在美国以《我屋中的镜子》（Mirror in My House，1956）为题、在英国以《自传》（Autobiographies，1963）为题合集出版（B545）。",
+    "B545 提示：奥凯西日后会夸大自己童年经历的艰辛与贫困（B545）。",
+    "各卷内容 B545 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "肖恩·奥凯西",
+      "identity": "作者、叙述者",
+      "note": "爱尔兰剧作家（B545）"
+    }
+  ],
+  "themes": [
+    "自传：从都柏林贫民窟到剧坛（B545，就作者经历而言）。",
+    "记忆的夸大（B545）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sean OCasey — Encyclopaedia Britannica》（B545）：\"Six volumes of O’Casey’s autobiography appeared from 1939 to 1956; they were later collected as Mirror in My House (1956) in the United States and as Autobiographies (1963) in Great Britain.\"",
+      "source": "B545"
+    },
+    {
+      "text": "B545：\"O’Casey’s letters from 1910 to 1941 were edited by David Krause in two volumes (1975, 1980).\"",
+      "source": "B545"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "六卷的篇幅；各卷内容 B545 未载。"
+    ],
+    "editions": [
+      "暂译《我屋中的镜子》（通行中译名与版本待核，或译《我家中之镜》）。",
+      "英国版 Autobiographies（1963）；美国版 Mirror in My House（1956）（B545）。"
+    ],
+    "order": "了解奥凯西生平的第一手材料，注意 B545 所说的夸大。"
+  },
+  "pending": [
+    "暂译名《我屋中的镜子》待核；通行版本待核。",
+    "各卷内容待核（B545 仅载出版情况）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B545"
+  ],
+  "year_source": "B545",
+  "author_source": "B545",
+  "related_works": [
+    "geiwohongmeigui",
+    "lvyweimuzhihou",
+    "neideshenfudegu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "我屋中的镜子",
+    "cards": [
+      {
+        "title": "1939—1956",
+        "text": "六卷"
+      },
+      {
+        "title": "体裁",
+        "text": "自传"
+      },
+      {
+        "title": "美国版",
+        "text": "Mirror in My House"
+      },
+      {
+        "title": "英国版",
+        "text": "Autobiographies"
+      }
+    ]
+  }
+}

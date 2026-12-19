@@ -1,0 +1,94 @@
+{
+  "id": "geiwohongmeigui",
+  "title": "给我红玫瑰",
+  "original_title": "Red Roses for Me",
+  "region": "爱尔兰",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "aokaisi",
+  "author_name": "肖恩·奥凯西",
+  "year_display": "1946年",
+  "year_sort": 1946,
+  "background": [
+    "成书（B545）：\"The Star Turns Red (1940) is an antifascist play, and the semiautobiographical Red Roses for Me (1946) is set in Dublin at the time of the Irish railways strike of 1911.\""
+  ],
+  "outline": [
+    "1946 年问世（B545）。",
+    "一部半自传性的剧作，以 1911 年爱尔兰铁路罢工时期的都柏林为背景（B545）。",
+    "奥凯西 14 岁起做工，其中包括在爱尔兰铁路上工作数年（B545，就其经历而言）。",
+    "剧情与人物 B545 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B545 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "半自传（B545）。",
+    "1911 年爱尔兰铁路罢工（B545，就背景而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sean OCasey — Encyclopaedia Britannica》（B545）：\"the semiautobiographical Red Roses for Me (1946) is set in Dublin at the time of the Irish railways strike of 1911.\"",
+      "source": "B545"
+    },
+    {
+      "text": "B545：\"He started work at 14, mostly at manual labour, including several years with the Irish railways.\"（就作者经历而言）",
+      "source": "B545"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "1911 年爱尔兰铁路罢工的历史背景。"
+    ],
+    "editions": [
+      "通行中译《给我红玫瑰》（译名与版本待核）。",
+      "英文原版 Red Roses for Me（1946）（B545）。"
+    ],
+    "order": "可与《星星变红了》一起读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "剧情与人物待核（B545 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B545"
+  ],
+  "year_source": "B545",
+  "author_source": "B545",
+  "related_works": [
+    "lvyweimuzhihou",
+    "neideshenfudegu",
+    "shenqihuoxiandegongji"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "给我红玫瑰",
+    "cards": [
+      {
+        "title": "1946",
+        "text": "问世"
+      },
+      {
+        "title": "性质",
+        "text": "半自传"
+      },
+      {
+        "title": "背景",
+        "text": "1911年铁路罢工"
+      },
+      {
+        "title": "地点",
+        "text": "都柏林"
+      }
+    ]
+  }
+}
