@@ -1,0 +1,98 @@
+{
+  "id": "digengsipingzhuan",
+  "title": "狄更斯评传",
+  "original_title": "Charles Dickens: A Critical Study",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "文学批评",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "jixin",
+  "author_name": "乔治·吉辛",
+  "year_display": "1898年",
+  "year_sort": 1898,
+  "background": [
+    "成书（B548）：\"He also wrote Charles Dickens: A Critical Study (1898), a perceptive piece of literary criticism.\""
+  ],
+  "outline": [
+    "1898 年出版（B548）。",
+    "吉辛的一部文学批评著作，B548 称之为有见地的作品（B548）。",
+    "内容细节 B548 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "查尔斯·狄更斯",
+      "identity": "传主",
+      "note": "英国小说家（B548）"
+    },
+    {
+      "name": "乔治·吉辛",
+      "identity": "作者",
+      "note": "英国小说家（B548）"
+    }
+  ],
+  "themes": [
+    "狄更斯研究（B548）。",
+    "文学批评（B548）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Gissing — Encyclopaedia Britannica》（B548）：\"He also wrote Charles Dickens: A Critical Study (1898), a perceptive piece of literary criticism.\"",
+      "source": "B548"
+    },
+    {
+      "text": "B548：库内另有狄更斯的作家页，可对照阅读。",
+      "source": "B548"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需先熟悉狄更斯的主要小说。"
+    ],
+    "editions": [
+      "通行中译《狄更斯评传》（译名与版本待核）。",
+      "英文原版 Charles Dickens: A Critical Study（1898）（B548）。"
+    ],
+    "order": "读狄更斯时的参考书。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "内容待核（B548 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B548"
+  ],
+  "year_source": "B548",
+  "author_source": "B548",
+  "related_works": [
+    "guguaidenvren",
+    "hengdailaikeluofutesiji",
+    "limingshidegongren"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "狄更斯评传",
+    "cards": [
+      {
+        "title": "1898",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "文学批评"
+      },
+      {
+        "title": "对象",
+        "text": "狄更斯"
+      },
+      {
+        "title": "评价",
+        "text": "有见地的批评"
+      }
+    ]
+  }
+}

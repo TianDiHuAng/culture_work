@@ -1,0 +1,94 @@
+{
+  "id": "guguaidenvren",
+  "title": "古怪的女人",
+  "original_title": "The Odd Women",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "jixin",
+  "author_name": "乔治·吉辛",
+  "year_display": "1893年",
+  "year_sort": 1893,
+  "background": [
+    "成书（B548）：\"On the social position and psychology of women he is particularly acute: The Odd Women (1893) is a powerful study of female frustration.\""
+  ],
+  "outline": [
+    "1893 年出版（B548）。",
+    "对女性挫败感的有力研究（B548）。",
+    "在妇女的社会地位与心理方面吉辛尤为敏锐，此书是他的例证（B548）。",
+    "人物与情节 B548 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "女性人物群",
+      "identity": "主人公群体（据题材推断）",
+      "note": "B548 未载姓名"
+    }
+  ],
+  "themes": [
+    "女性的挫败（B548）。",
+    "妇女的社会地位与心理（B548）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Gissing — Encyclopaedia Britannica》（B548）：\"The Odd Women (1893) is a powerful study of female frustration.\"",
+      "source": "B548"
+    },
+    {
+      "text": "B548：\"On the social position and psychology of women he is particularly acute\"",
+      "source": "B548"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "维多利亚时代后期“过剩女性”的社会背景（通说）。"
+    ],
+    "editions": [
+      "暂译《古怪的女人》（通行中译名与版本待核；或译《怪女人》）。",
+      "英文原版 The Odd Women（1893）（B548）。"
+    ],
+    "order": "可与《新格鲁勃街》对读。"
+  },
+  "pending": [
+    "暂译名《古怪的女人》待核；通行版本待核。",
+    "人物与情节待核（B548 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B548"
+  ],
+  "year_source": "B548",
+  "author_source": "B548",
+  "related_works": [
+    "digengsipingzhuan",
+    "hengdailaikeluofutesiji",
+    "limingshidegongren"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "古怪的女人",
+    "cards": [
+      {
+        "title": "1893",
+        "text": "出版"
+      },
+      {
+        "title": "题材",
+        "text": "女性的挫败"
+      },
+      {
+        "title": "评价",
+        "text": "有力的研究"
+      },
+      {
+        "title": "长处",
+        "text": "妇女心理"
+      }
+    ]
+  }
+}

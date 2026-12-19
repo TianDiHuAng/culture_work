@@ -1,0 +1,93 @@
+{
+  "id": "hengdailaikeluofutesiji",
+  "title": "亨利·赖克罗夫特私记",
+  "original_title": "The Private Papers of Henry Ryecroft",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪初",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "jixin",
+  "author_name": "乔治·吉辛",
+  "year_display": "1903年",
+  "year_sort": 1903,
+  "background": [
+    "成书（B548）：\"The life of near poverty and constant drudgery—writing and teaching—that he led until the mid-1880s is described in the novels New Grub Street (1891) and The Private Papers of Henry Ryecroft (1903).\""
+  ],
+  "outline": [
+    "1903 年出版，即吉辛去世之年（B548）。",
+    "B548 把它与《新格鲁勃街》并提，称吉辛直到 1880 年代中期那种近乎贫困、以写作与教书为常事的生活在这两部书里有描述（B548）。",
+    "B548 将其列在“小说”之下；本页暂按随笔集归类，体裁与内容细节待核。"
+  ],
+  "characters": [
+    {
+      "name": "亨利·赖克罗夫特",
+      "identity": "主人公（据书名）",
+      "note": "B548 未载经历，待核"
+    }
+  ],
+  "themes": [
+    "贫困与劳苦的写作生活（B548）。",
+    "文人自记（据书名，待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Gissing — Encyclopaedia Britannica》（B548）：\"The life of near poverty and constant drudgery—writing and teaching—that he led until the mid-1880s is described in the novels New Grub Street (1891) and The Private Papers of Henry Ryecroft (1903).\"",
+      "source": "B548"
+    },
+    {
+      "text": "B548：\"His work is serious—though not without a good deal of comic observation—interesting, scrupulously honest, and rather flat.\"（就其整体而言）",
+      "source": "B548"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B548 未载内容，阅读难点待核。"
+    ],
+    "editions": [
+      "通行中译《亨利·赖克罗夫特私记》（或译《四季随笔》，译名与版本待核）。",
+      "英文原版 The Private Papers of Henry Ryecroft（1903）（B548）。"
+    ],
+    "order": "了解吉辛清苦写作生活的第一手材料。"
+  },
+  "pending": [
+    "通行中译名与版本待核；体裁 B548 称小说，待核。",
+    "内容待核（B548 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B548"
+  ],
+  "year_source": "B548",
+  "author_source": "B548",
+  "related_works": [
+    "digengsipingzhuan",
+    "guguaidenvren",
+    "limingshidegongren"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "赖克罗夫特私记",
+    "cards": [
+      {
+        "title": "1903",
+        "text": "出版"
+      },
+      {
+        "title": "人物",
+        "text": "亨利·赖克罗夫特"
+      },
+      {
+        "title": "内容",
+        "text": "清苦的写作生活"
+      },
+      {
+        "title": "体裁",
+        "text": "B548 称小说"
+      }
+    ]
+  }
+}

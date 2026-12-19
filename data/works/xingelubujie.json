@@ -1,0 +1,100 @@
+{
+  "id": "xingelubujie",
+  "title": "新格鲁勃街",
+  "original_title": "New Grub Street",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "jixin",
+  "author_name": "乔治·吉辛",
+  "year_display": "1891年",
+  "year_sort": 1891,
+  "background": [
+    "成书（B548）：\"The life of near poverty and constant drudgery—writing and teaching—that he led until the mid-1880s is described in the novels New Grub Street (1891) and The Private Papers of Henry Ryecroft (1903).\"",
+    "评价（B548）：\"Of his novels, New Grub Street, considered by some critics to be his only great book, is unique in its merciless analysis of the compromises required by the literary life.\""
+  ],
+  "outline": [
+    "1891 年出版（B548）。",
+    "一些批评家认为它是吉辛唯一的一部大书；它对文学生活所要求的种种妥协作了无情的剖析，在他的小说中独一无二（B548）。",
+    "吉辛直到 1880 年代中期所过的那种近乎贫困、以写作与教书为常事的生活，在此书中有描述（B548）。",
+    "吉辛对当代社会持深刻的、几乎全然否定的批判态度；他的作品因对伦敦中下层生活的细致而准确的记述具有相当多的文献价值（B548，就其整体而言）。",
+    "人物与情节 B548 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B548 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "文学生活的妥协（B548）。",
+    "贫困与劳苦：写作者的生计（B548）。"
+  ],
+  "influence": [
+    {
+      "text": "《George Gissing — Encyclopaedia Britannica》（B548）：\"New Grub Street, considered by some critics to be his only great book, is unique in its merciless analysis of the compromises required by the literary life.\"",
+      "source": "B548"
+    },
+    {
+      "text": "B548：\"Gissing was deeply critical, in an almost wholly negative way, of contemporary society.\"",
+      "source": "B548"
+    },
+    {
+      "text": "B548：\"Between 1886 and 1895 he published one or more novels every year.\"",
+      "source": "B548"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "19 世纪末伦敦文学出版界的背景。"
+    ],
+    "editions": [
+      "通行中译《新格鲁勃街》（或译《新格拉布街》《新寒士街》，译名与版本待核）。",
+      "英文原版 New Grub Street（1891）（B548）。"
+    ],
+    "order": "吉辛首选。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "人物与情节待核（B548 仅载评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B548"
+  ],
+  "year_source": "B548",
+  "author_source": "B548",
+  "related_works": [
+    "digengsipingzhuan",
+    "guguaidenvren",
+    "hengdailaikeluofutesiji"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "新格鲁勃街",
+    "cards": [
+      {
+        "title": "1891",
+        "text": "出版"
+      },
+      {
+        "title": "地位",
+        "text": "唯一的大书"
+      },
+      {
+        "title": "剖析",
+        "text": "文学生活的妥协"
+      },
+      {
+        "title": "笔法",
+        "text": "无情的写实"
+      }
+    ]
+  }
+}
