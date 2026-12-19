@@ -1,0 +1,100 @@
+{
+  "id": "bideimanyuzonghuofan",
+  "title": "比德曼与纵火犯",
+  "original_title": "Biedermann und die Brandstifter",
+  "region": "瑞士",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "max_frisch",
+  "author_name": "马克斯·弗里施",
+  "year_display": "1958年",
+  "year_sort": 1958,
+  "background": [
+    "成书（B541）：\"In his powerful parable play Biedermann und die Brandstifter (1958; The Firebugs, also published as The Fire Raisers), arsonists insinuate themselves into the house of the weak-willed, complacent Biedermann, who allows them to destroy his home and his world rather than confront them.\""
+  ],
+  "outline": [
+    "1958 年问世；英译题 The Firebugs，又作 The Fire Raisers（B541）。",
+    "一部有力的寓言剧（B541）。",
+    "纵火犯们钻进了意志薄弱、自满的比德曼的住宅；他宁可让他们毁掉自己的家与世界，也不肯同他们正面对抗（B541）。",
+    "问世时弗里施已放弃建筑三年，专事写作（B541）。",
+    "细节 B541 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "比德曼",
+      "identity": "主人公",
+      "note": "意志薄弱、自满；宁可被毁也不对抗（B541）"
+    },
+    {
+      "name": "纵火犯们",
+      "identity": "对立面",
+      "note": "钻进比德曼的住宅并最终烧毁它（B541 未载姓名）"
+    }
+  ],
+  "themes": [
+    "寓言：纵火与纵容（B541）。",
+    "自满与软弱：不肯对抗的代价（B541）。"
+  ],
+  "influence": [
+    {
+      "text": "《Max Frisch — Encyclopaedia Britannica》（B541）：\"arsonists insinuate themselves into the house of the weak-willed, complacent Biedermann, who allows them to destroy his home and his world rather than confront them.\"",
+      "source": "B541"
+    },
+    {
+      "text": "B541 称之为 \"his powerful parable play\"（他有力的一部寓言剧）。",
+      "source": "B541"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "寓言剧的象征层次。"
+    ],
+    "editions": [
+      "通行中译《比德曼与纵火犯》（或译《纵火犯》，译名与版本待核）。",
+      "德文原版 Biedermann und die Brandstifter（1958）；英译题 The Firebugs 或 The Fire Raisers（B541）。"
+    ],
+    "order": "弗里施剧作的首选之一。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "细节待核（B541 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B541"
+  ],
+  "year_source": "B541",
+  "author_source": "B541",
+  "related_works": [
+    "anduoer",
+    "aodelanbojue",
+    "shengkelusi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "比德曼与纵火犯",
+    "cards": [
+      {
+        "title": "1958",
+        "text": "问世"
+      },
+      {
+        "title": "体裁",
+        "text": "寓言剧"
+      },
+      {
+        "title": "主人公",
+        "text": "自满的比德曼"
+      },
+      {
+        "title": "结局",
+        "text": "家与世界被毁"
+      }
+    ]
+  }
+}

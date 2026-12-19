@@ -1,0 +1,98 @@
+{
+  "id": "aodelanbojue",
+  "title": "奥德兰伯爵",
+  "original_title": "Graf Öderland",
+  "region": "瑞士",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "max_frisch",
+  "author_name": "马克斯·弗里施",
+  "year_display": "1951年",
+  "year_sort": 1951,
+  "background": [
+    "成书（B541）：\"Reality and dream are used to depict the terrorist fantasies of a responsible government prosecutor in Graf Öderland (1951; Count Oederland)\""
+  ],
+  "outline": [
+    "1951 年问世；英译题 Count Oederland（B541）。",
+    "剧中以现实与梦境，描写一位尽责的政府检察官的恐怖主义幻想（B541）。",
+    "其余情节 B541 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "政府检察官",
+      "identity": "主人公",
+      "note": "尽责；怀有恐怖主义的幻想（B541 未载姓名）"
+    },
+    {
+      "name": "奥德兰伯爵",
+      "identity": "人物（据书名）",
+      "note": "B541 未载其与检察官的关系，待核"
+    }
+  ],
+  "themes": [
+    "现实与梦（B541）。",
+    "体面者内心的暴力幻想（B541）。"
+  ],
+  "influence": [
+    {
+      "text": "《Max Frisch — Encyclopaedia Britannica》（B541）：\"Reality and dream are used to depict the terrorist fantasies of a responsible government prosecutor in Graf Öderland (1951; Count Oederland)\"",
+      "source": "B541"
+    },
+    {
+      "text": "B541：此剧处于《战争结束时》（1949）与《唐璜，或对几何学的爱》（1953）之间。",
+      "source": "B541"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "现实与梦境交错的结构。"
+    ],
+    "editions": [
+      "暂译《奥德兰伯爵》（通行中译名与版本待核）。",
+      "德文原版 Graf Öderland（1951）；英译题 Count Oederland（B541）。"
+    ],
+    "order": "可与《比德曼与纵火犯》对读，看弗里施写体面人的两面。"
+  },
+  "pending": [
+    "暂译名《奥德兰伯爵》待核；通行版本待核。",
+    "情节与人物姓名待核（B541 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B541"
+  ],
+  "year_source": "B541",
+  "author_source": "B541",
+  "related_works": [
+    "anduoer",
+    "bideimanyuzonghuofan",
+    "shengkelusi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "奥德兰伯爵",
+    "cards": [
+      {
+        "title": "1951",
+        "text": "问世"
+      },
+      {
+        "title": "手法",
+        "text": "现实与梦境"
+      },
+      {
+        "title": "主人公",
+        "text": "政府检察官"
+      },
+      {
+        "title": "内心",
+        "text": "恐怖主义幻想"
+      }
+    ]
+  }
+}

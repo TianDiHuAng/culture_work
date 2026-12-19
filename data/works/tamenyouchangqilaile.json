@@ -1,0 +1,96 @@
+{
+  "id": "tamenyouchangqilaile",
+  "title": "他们又唱起来了",
+  "original_title": "Nun singen sie wieder",
+  "region": "瑞士",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "max_frisch",
+  "author_name": "马克斯·弗里施",
+  "year_display": "1946年",
+  "year_sort": 1946,
+  "background": [
+    "成书（B541）：\"One of Frisch’s earliest dramas was the morality play Nun singen sie wieder (1946; Now They Sing Again), in which Surrealistic tableaux reveal the effects caused by hostages being assassinated by German Nazis.\"",
+    "时期（B541）：\"He abandoned architecture in 1955 to devote himself full-time to writing.\""
+  ],
+  "outline": [
+    "1946 年问世；英译题 Now They Sing Again（B541）。",
+    "弗里施最早的剧作之一，是一部道德剧（B541）。",
+    "剧中以超现实主义的一幕幕场景，揭示德国纳粹暗杀人质所造成的后果（B541）。",
+    "问世时弗里施尚未专事写作——他到 1955 年才放弃建筑（B541）。",
+    "人物细节 B541 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人质",
+      "identity": "受害者群体",
+      "note": "被德国纳粹暗杀（B541 未载姓名）"
+    }
+  ],
+  "themes": [
+    "纳粹暴行及其后果（B541）。",
+    "道德剧：以寓言化场景作道德评判（B541，就体裁而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《Max Frisch — Encyclopaedia Britannica》（B541）：\"in which Surrealistic tableaux reveal the effects caused by hostages being assassinated by German Nazis.\"",
+      "source": "B541"
+    },
+    {
+      "text": "B541：此剧是弗里施最早的剧作之一，早于确立其中心主题的《圣克鲁斯》（1947）。",
+      "source": "B541"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "超现实主义场景的读法；B541 未载更多情节。"
+    ],
+    "editions": [
+      "暂译《他们又唱起来了》（通行中译名与版本待核；或译《他们又在唱了》）。",
+      "德文原版 Nun singen sie wieder（1946）；英译题 Now They Sing Again（B541）。"
+    ],
+    "order": "可与《圣克鲁斯》一起读，看弗里施的起点。"
+  },
+  "pending": [
+    "暂译名《他们又唱起来了》待核；通行版本待核。",
+    "情节与人物待核（B541 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B541"
+  ],
+  "year_source": "B541",
+  "author_source": "B541",
+  "related_works": [
+    "anduoer",
+    "aodelanbojue",
+    "bideimanyuzonghuofan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "他们又唱起来了",
+    "cards": [
+      {
+        "title": "1946",
+        "text": "问世"
+      },
+      {
+        "title": "体裁",
+        "text": "道德剧"
+      },
+      {
+        "title": "手法",
+        "text": "超现实主义场景"
+      },
+      {
+        "title": "题材",
+        "text": "人质被暗杀"
+      }
+    ]
+  }
+}

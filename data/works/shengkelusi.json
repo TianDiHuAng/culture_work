@@ -1,0 +1,93 @@
+{
+  "id": "shengkelusi",
+  "title": "圣克鲁斯",
+  "original_title": "Santa Cruz",
+  "region": "瑞士",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "max_frisch",
+  "author_name": "马克斯·弗里施",
+  "year_display": "1947年",
+  "year_sort": 1947,
+  "background": [
+    "成书（B541）：\"Frisch’s play Santa Cruz (1947) established the central theme found throughout his subsequent works: the predicament of the complicated, skeptical individual in modern society.\""
+  ],
+  "outline": [
+    "1947 年问世；B541 未载英译题（B541）。",
+    "此剧确立了弗里施此后全部作品中的中心主题：复杂、多疑的个人在现代社会中的困境（B541）。",
+    "剧情与人物 B541 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B541 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "复杂、多疑的个人在现代社会中的困境（B541）。",
+    "中心主题的确立（B541）。"
+  ],
+  "influence": [
+    {
+      "text": "《Max Frisch — Encyclopaedia Britannica》（B541）：\"Frisch’s play Santa Cruz (1947) established the central theme found throughout his subsequent works: the predicament of the complicated, skeptical individual in modern society.\"",
+      "source": "B541"
+    },
+    {
+      "text": "B541：弗里施 \"noted for his depictions of the moral dilemmas of 20th-century life.\"（就其整体而言）",
+      "source": "B541"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B541 未载剧情，阅读难点待核。"
+    ],
+    "editions": [
+      "通行中译《圣克鲁斯》（译名与版本待核）。",
+      "德文原版 Santa Cruz（1947）（B541 未载英译题）。"
+    ],
+    "order": "理解弗里施全部作品主题的入口。"
+  },
+  "pending": [
+    "通行中译名与版本待核；英译题 B541 未载。",
+    "剧情与人物待核（B541 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B541"
+  ],
+  "year_source": "B541",
+  "author_source": "B541",
+  "related_works": [
+    "anduoer",
+    "aodelanbojue",
+    "bideimanyuzonghuofan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "圣克鲁斯",
+    "cards": [
+      {
+        "title": "1947",
+        "text": "问世"
+      },
+      {
+        "title": "地位",
+        "text": "确立中心主题"
+      },
+      {
+        "title": "主题",
+        "text": "个人在社会的困境"
+      },
+      {
+        "title": "后续",
+        "text": "贯穿全部作品"
+      }
+    ]
+  }
+}

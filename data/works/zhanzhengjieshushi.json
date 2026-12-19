@@ -1,0 +1,93 @@
+{
+  "id": "zhanzhengjieshushi",
+  "title": "战争结束时",
+  "original_title": "Als der Krieg zu Ende war",
+  "region": "瑞士",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "max_frisch",
+  "author_name": "马克斯·弗里施",
+  "year_display": "1949年",
+  "year_sort": 1949,
+  "background": [
+    "成书（B541）：\"His other historical melodramas included Die chinesische Mauer (1947; The Chinese Wall) and the bleak Als der Krieg zu Ende war (1949; When the War Was Over).\""
+  ],
+  "outline": [
+    "1949 年问世；英译题 When the War Was Over（B541）。",
+    "B541 把它称为一部阴郁的历史情节剧，与《中国长城》并列（B541）。",
+    "剧情与人物 B541 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B541 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "战争及其终结（据书名，待核）。",
+    "阴郁的历史情节剧（B541）。"
+  ],
+  "influence": [
+    {
+      "text": "《Max Frisch — Encyclopaedia Britannica》（B541）：\"the bleak Als der Krieg zu Ende war (1949; When the War Was Over)\"",
+      "source": "B541"
+    },
+    {
+      "text": "B541：弗里施二战期间曾在瑞士军队服役，战后以建筑为业（B541，就其经历而言）。",
+      "source": "B541"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B541 未载剧情，阅读难点待核。"
+    ],
+    "editions": [
+      "暂译《战争结束时》（通行中译名与版本待核）。",
+      "德文原版 Als der Krieg zu Ende war（1949）；英译题 When the War Was Over（B541）。"
+    ],
+    "order": "可与《中国长城》一起读。"
+  },
+  "pending": [
+    "暂译名《战争结束时》待核；通行版本待核。",
+    "剧情与人物待核（B541 仅载体裁归类）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B541"
+  ],
+  "year_source": "B541",
+  "author_source": "B541",
+  "related_works": [
+    "anduoer",
+    "aodelanbojue",
+    "bideimanyuzonghuofan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "战争结束时",
+    "cards": [
+      {
+        "title": "1949",
+        "text": "问世"
+      },
+      {
+        "title": "体裁",
+        "text": "历史情节剧"
+      },
+      {
+        "title": "基调",
+        "text": "阴郁"
+      },
+      {
+        "title": "英译题",
+        "text": "When the War Was Over"
+      }
+    ]
+  }
+}

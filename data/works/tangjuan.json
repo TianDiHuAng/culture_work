@@ -1,0 +1,93 @@
+{
+  "id": "tangjuan",
+  "title": "唐璜，或对几何学的爱",
+  "original_title": "Don Juan oder die Liebe zur Geometrie",
+  "region": "瑞士",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "max_frisch",
+  "author_name": "马克斯·弗里施",
+  "year_display": "1953年",
+  "year_sort": 1953,
+  "background": [
+    "成书（B541）：\"Don Juan oder die Liebe zur Geometrie (1953; Don Juan, or The Love of Geometry) is a reinterpretation of the legend of the famous lover of that name.\""
+  ],
+  "outline": [
+    "1953 年问世；英译题 Don Juan, or The Love of Geometry（B541）。",
+    "它是对那位著名情人的传说的一次重新解释（B541）。",
+    "剧情细节 B541 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "唐璜",
+      "identity": "主人公",
+      "note": "著名情人传说中的人物，在此被重新解释（B541 未载细节）"
+    }
+  ],
+  "themes": [
+    "唐璜传说的重写（B541）。",
+    "爱情与几何学（据书名，待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《Max Frisch — Encyclopaedia Britannica》（B541）：\"is a reinterpretation of the legend of the famous lover of that name.\"",
+      "source": "B541"
+    },
+    {
+      "text": "B541：此剧处于《奥德兰伯爵》（1951）与《比德曼与纵火犯》（1958）之间。",
+      "source": "B541"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "唐璜传说的来历；B541 未载剧情。"
+    ],
+    "editions": [
+      "通行中译《唐璜，或对几何学的爱》（译名与版本待核）。",
+      "德文原版 Don Juan oder die Liebe zur Geometrie（1953）；英译题 Don Juan, or The Love of Geometry（B541）。"
+    ],
+    "order": "可与莫里哀、拜伦笔下的唐璜对读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "剧情待核（B541 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B541"
+  ],
+  "year_source": "B541",
+  "author_source": "B541",
+  "related_works": [
+    "anduoer",
+    "aodelanbojue",
+    "bideimanyuzonghuofan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "唐璜与几何学",
+    "cards": [
+      {
+        "title": "1953",
+        "text": "问世"
+      },
+      {
+        "title": "题材",
+        "text": "唐璜传说"
+      },
+      {
+        "title": "做法",
+        "text": "重新解释"
+      },
+      {
+        "title": "英译题",
+        "text": "The Love of Geometry"
+      }
+    ]
+  }
+}
