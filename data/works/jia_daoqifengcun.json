@@ -1,0 +1,95 @@
+{
+  "id": "jia_daoqifengcun",
+  "title": "家（岛崎藤村）",
+  "original_title": "Ie（英译 The Family）",
+  "region": "日本",
+  "era": "现当代",
+  "era_detail": "20世纪头十年",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "日语",
+  "author_id": "daoqifengcun",
+  "author_name": "岛崎藤村",
+  "year_display": "1910—1911年",
+  "year_sort": 1910,
+  "background": [
+    "成书（B577）：\"Ie (1910–11; The Family) depicts the stresses Japan’s modernization brought to his own family.\"",
+    "他的小说照亮了在明治时代（1868—1912）狂热地自我现代化的日本中新旧价值的冲突（B577）。"
+  ],
+  "outline": [
+    "1910 至 1911 年出版（B577）。",
+    "小说描写了日本的现代化给作者自己的家庭带来的压力（B577）。",
+    "情节细节与人物 B577 未载，待核。",
+    "书名与巴金《家》相同，加作者后缀区分。"
+  ],
+  "characters": [
+    {
+      "name": "岛崎藤村",
+      "identity": "作者",
+      "note": "以自己的家庭为小说题材（B577）。"
+    }
+  ],
+  "themes": [
+    "现代化对家庭的压力（B577）。",
+    "新旧价值的冲突（B577）。"
+  ],
+  "influence": [
+    {
+      "text": "《Shimazaki Tōson — Encyclopaedia Britannica》（B577）：\"Ie (1910–11; The Family) depicts the stresses Japan’s modernization brought to his own family.\"",
+      "source": "B577"
+    },
+    {
+      "text": "B577：八年后他出版《新生》。",
+      "source": "B577"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "情节待核（B577 仅一句）。"
+    ],
+    "editions": [
+      "通行中译《家》（版本待核）。",
+      "英译 The Family（B577）。"
+    ],
+    "order": "可在《破戒》之后阅读。"
+  },
+  "pending": [
+    "版本待核。",
+    "情节细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B577"
+  ],
+  "year_source": "B577",
+  "author_source": "B577",
+  "related_works": [
+    "chun",
+    "dongfangzhimen",
+    "limingqian"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "家（岛崎藤村）",
+    "cards": [
+      {
+        "title": "1910—1911",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "题材",
+        "text": "日本现代化带来的压力"
+      },
+      {
+        "title": "原型",
+        "text": "作者自己的家庭"
+      }
+    ]
+  }
+}

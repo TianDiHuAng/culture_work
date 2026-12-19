@@ -1,0 +1,94 @@
+{
+  "id": "chun",
+  "title": "春",
+  "original_title": "Haru（英译题 “Spring”）",
+  "region": "日本",
+  "era": "现当代",
+  "era_detail": "20世纪头十年",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "日语",
+  "author_id": "daoqifengcun",
+  "author_name": "岛崎藤村",
+  "year_display": "1908年",
+  "year_sort": 1908,
+  "background": [
+    "成书（B577）：\"In the early 1890s he began to write poetry and joined the short-lived romantic movement of young poets and writers, which he later described in his novel Haru (1908; “Spring”).\"",
+    "他的小说照亮了在明治时代（1868—1912）狂热地自我现代化的日本中新旧价值的冲突（B577）。"
+  ],
+  "outline": [
+    "1908 年出版（B577）。",
+    "小说描写了 1890 年代初他开始写诗时加入的那个短命的青年诗人作家浪漫主义运动（B577）。",
+    "情节细节与人物 B577 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "岛崎藤村",
+      "identity": "作者",
+      "note": "1890 年代初加入青年诗人的浪漫主义运动（B577）。"
+    }
+  ],
+  "themes": [
+    "青年诗人的浪漫主义运动（B577）。",
+    "情节细节待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Shimazaki Tōson — Encyclopaedia Britannica》（B577）：\"the short-lived romantic movement of young poets and writers, which he later described in his novel Haru (1908; “Spring”)\"",
+      "source": "B577"
+    },
+    {
+      "text": "B577：此前 1906 年的《破戒》是他的第一部重要长篇。",
+      "source": "B577"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B577 仅一句）。"
+    ],
+    "editions": [
+      "通行中译《春》（版本待核）。",
+      "英译题 Spring（B577）。"
+    ],
+    "order": "了解明治青年诗人生活的一章。"
+  },
+  "pending": [
+    "版本待核。",
+    "情节细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B577"
+  ],
+  "year_source": "B577",
+  "author_source": "B577",
+  "related_works": [
+    "dongfangzhimen",
+    "jia_daoqifengcun",
+    "limingqian"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "春",
+    "cards": [
+      {
+        "title": "1908",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "内容",
+        "text": "青年诗人的浪漫主义运动"
+      },
+      {
+        "title": "时间",
+        "text": "1890 年代初"
+      }
+    ]
+  }
+}

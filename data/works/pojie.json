@@ -1,0 +1,101 @@
+{
+  "id": "pojie",
+  "title": "破戒",
+  "original_title": "Hakai（英译 The Broken Commandment）",
+  "region": "日本",
+  "era": "现当代",
+  "era_detail": "20世纪头十年",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "日语",
+  "author_id": "daoqifengcun",
+  "author_name": "岛崎藤村",
+  "year_display": "1906年",
+  "year_sort": 1906,
+  "background": [
+    "成书（B577）：\"The first of his major novels, Hakai (1906; The Broken Commandment), the story of a young outcast schoolteacher’s struggle for self-realization, has been called representative of the naturalist school, then the vogue in Japan, although it more clearly reflects the influence of Jean-Jacques Rousseau than of Émile Zola.\"",
+    "他的小说照亮了在明治时代（1868—1912）狂热地自我现代化的日本中新旧价值的冲突（B577）。"
+  ],
+  "outline": [
+    "1906 年出版，是岛崎藤村第一部重要长篇小说（B577）。",
+    "小说写一个受排斥的年轻教员为自我实现而挣扎（“outcast schoolteacher”；通说指受歧视的部落民出身，待核）。",
+    "它被称为当时日本盛行的自然主义流派的代表作，不过它更清楚地反映的是卢梭而非左拉的影响（B577）。",
+    "情节细节与人名 B577 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "青年教师",
+      "identity": "主人公",
+      "note": "受排斥的教员，为自我实现而挣扎（B577；姓名 B577 未载）。"
+    },
+    {
+      "name": "岛崎藤村",
+      "identity": "作者",
+      "note": "1890 年代初开始写诗（B577）。"
+    }
+  ],
+  "themes": [
+    "自我实现（B577）。",
+    "社会排斥与身份（B577，据主人公的处境）。"
+  ],
+  "influence": [
+    {
+      "text": "《Shimazaki Tōson — Encyclopaedia Britannica》（B577）：\"Hakai (1906; The Broken Commandment), the story of a young outcast schoolteacher’s struggle for self-realization, has been called representative of the naturalist school, then the vogue in Japan, although it more clearly reflects the influence of Jean-Jacques Rousseau than of Émile Zola.\"",
+      "source": "B577"
+    },
+    {
+      "text": "B577：两年后他出版长篇《春》。",
+      "source": "B577"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需了解明治时代日本的社会歧视与自然主义文学。"
+    ],
+    "editions": [
+      "通行中译《破戒》（版本待核）。",
+      "英译 The Broken Commandment（B577）。"
+    ],
+    "order": "岛崎藤村的成名作，可作入门。"
+  },
+  "pending": [
+    "版本待核。",
+    "主人公的出身背景为通说，待核。",
+    "情节细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B577"
+  ],
+  "year_source": "B577",
+  "author_source": "B577",
+  "related_works": [
+    "chun",
+    "dongfangzhimen",
+    "jia_daoqifengcun"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《破戒》",
+    "steps": [
+      {
+        "title": "青年教师",
+        "text": "受排斥的教员"
+      },
+      {
+        "title": "挣扎",
+        "text": "追求自我实现"
+      },
+      {
+        "title": "评价",
+        "text": "自然主义代表作"
+      },
+      {
+        "title": "底色",
+        "text": "卢梭的影响"
+      }
+    ]
+  }
+}

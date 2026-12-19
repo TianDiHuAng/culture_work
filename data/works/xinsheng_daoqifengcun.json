@@ -1,0 +1,99 @@
+{
+  "id": "xinsheng_daoqifengcun",
+  "title": "新生（岛崎藤村）",
+  "original_title": "Shinsei（英译题 “New Life”）",
+  "region": "日本",
+  "era": "现当代",
+  "era_detail": "20世纪10年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "日语",
+  "author_id": "daoqifengcun",
+  "author_name": "岛崎藤村",
+  "year_display": "1918—1919年",
+  "year_sort": 1918,
+  "background": [
+    "成书（B577）：\"Shinsei (1918–19; “New Life”) narrates the unsavoury affair of a writer with his niece in a manner that carries the confessional principle to embarrassing excesses.\"",
+    "书名与但丁《新生》相同，加作者后缀区分。"
+  ],
+  "outline": [
+    "1918 至 1919 年出版（B577）。",
+    "小说叙述一个作家与侄女的不体面之事，其写法把忏悔原则推到了令人难堪的极端（B577）。",
+    "情节细节 B577 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "作家",
+      "identity": "主人公",
+      "note": "与侄女发生不伦之事（B577；姓名 B577 未载）。"
+    },
+    {
+      "name": "岛崎藤村",
+      "identity": "作者",
+      "note": "其小说常以自身经历为题材（B577）。"
+    }
+  ],
+  "themes": [
+    "忏悔与自我暴露（B577）。",
+    "不伦（B577，据题材）。"
+  ],
+  "influence": [
+    {
+      "text": "《Shimazaki Tōson — Encyclopaedia Britannica》（B577）：\"Shinsei (1918–19; “New Life”) narrates the unsavoury affair of a writer with his niece in a manner that carries the confessional principle to embarrassing excesses.\"",
+      "source": "B577"
+    },
+    {
+      "text": "B577：十年后他为《黎明前》开始做研究。",
+      "source": "B577"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "题材涉及不伦。"
+    ],
+    "editions": [
+      "通行中译《新生》（版本待核）。",
+      "英译题 New Life（B577）。"
+    ],
+    "order": "带有自传色彩的忏悔小说。"
+  },
+  "pending": [
+    "版本待核。",
+    "情节细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B577"
+  ],
+  "year_source": "B577",
+  "author_source": "B577",
+  "related_works": [
+    "chun",
+    "dongfangzhimen",
+    "jia_daoqifengcun"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "新生（岛崎藤村）",
+    "cards": [
+      {
+        "title": "1918—1919",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "题材",
+        "text": "作家与侄女的不伦之事"
+      },
+      {
+        "title": "写法",
+        "text": "忏悔原则走到难堪的极端"
+      }
+    ]
+  }
+}

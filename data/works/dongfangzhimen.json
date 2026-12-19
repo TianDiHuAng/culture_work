@@ -1,0 +1,93 @@
+{
+  "id": "dongfangzhimen",
+  "title": "东方之门",
+  "original_title": "Tōhō no Mon（英译题 “Gate to the East”）",
+  "region": "日本",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "日语",
+  "author_id": "daoqifengcun",
+  "author_name": "岛崎藤村",
+  "year_display": "未完成（1943 年作者去世时；出版年份 B577 未载）",
+  "year_sort": 1943,
+  "background": [
+    "成书（B577）：\"A final novel, Tōhō no Mon (“Gate to the East”), incomplete at his death, seems to invoke the Buddhist wisdom of medieval Japan as a way out of the impasse of the present.\""
+  ],
+  "outline": [
+    "岛崎藤村的最后一部长篇，1943 年他去世时尚未完成（出版年份 B577 未载）。",
+    "它似乎在援引中世日本的佛教智慧，作为走出当下僵局的一条路（B577）。",
+    "内容细节 B577 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "岛崎藤村",
+      "identity": "作者",
+      "note": "1943 年 8 月去世（B577）。"
+    }
+  ],
+  "themes": [
+    "中世日本的佛教智慧（B577）。",
+    "当下的僵局（B577）。"
+  ],
+  "influence": [
+    {
+      "text": "《Shimazaki Tōson — Encyclopaedia Britannica》（B577）：\"A final novel, Tōhō no Mon (“Gate to the East”), incomplete at his death, seems to invoke the Buddhist wisdom of medieval Japan as a way out of the impasse of the present.\"",
+      "source": "B577"
+    },
+    {
+      "text": "B577：他此前的《黎明前》被其称为最伟大的作品。",
+      "source": "B577"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "未完成的作品，出版年份待核。"
+    ],
+    "editions": [
+      "通行中译名《东方之门》待核，版本待核。",
+      "英译题 Gate to the East（B577）。"
+    ],
+    "order": "最后的未完成之作。"
+  },
+  "pending": [
+    "译名、出版年份与版本待核。",
+    "内容细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B577"
+  ],
+  "year_source": "B577",
+  "author_source": "B577",
+  "related_works": [
+    "chun",
+    "jia_daoqifengcun",
+    "limingqian"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "东方之门",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "状态",
+        "text": "未完成"
+      },
+      {
+        "title": "意旨",
+        "text": "中世日本的佛教智慧"
+      },
+      {
+        "title": "用意",
+        "text": "走出当下的僵局"
+      }
+    ]
+  }
+}

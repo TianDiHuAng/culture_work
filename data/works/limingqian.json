@@ -1,0 +1,99 @@
+{
+  "id": "limingqian",
+  "title": "黎明前",
+  "original_title": "Yoake mae（英译题 “Before the Dawn”）",
+  "region": "日本",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "日语",
+  "author_id": "daoqifengcun",
+  "author_name": "岛崎藤村",
+  "year_display": "1935年",
+  "year_sort": 1935,
+  "background": [
+    "成书（B577）：\"Tōson began research in 1928 for Yoake mae (1935; “Before the Dawn”), his greatest work and one of the masterpieces of modern Japanese literature. This is a story of the struggle for the Imperial Restoration in the 1860s as mirrored in a rural community. The tragic hero of the novel, modeled after the writer’s own father, eventually dies an embittered death, convinced that the cause of pure patriotism had been betrayed by the glib modernizers of post-Restoration Japan.\""
+  ],
+  "outline": [
+    "岛崎藤村 1928 年开始为这部小说做研究，1935 年出版（B577）。",
+    "B577 称它为作家最伟大的作品、现代日本文学的杰作之一。",
+    "小说通过一个乡村共同体来反映 1860 年代王政复古之争（“the struggle for the Imperial Restoration”，译名待核）。",
+    "悲剧主人公以作家自己的父亲为原型，最终含恨而死，确信纯粹的爱国事业已被王政复古后日本那些油嘴滑舌的现代化者出卖（B577）。"
+  ],
+  "characters": [
+    {
+      "name": "悲剧主人公",
+      "identity": "主人公",
+      "note": "以作家自己的父亲为原型，含恨而死（B577；姓名 B577 未载）。"
+    },
+    {
+      "name": "岛崎藤村",
+      "identity": "作者",
+      "note": "1928 年起为小说做研究（B577）。"
+    }
+  ],
+  "themes": [
+    "新旧价值的冲突（B577）。",
+    "纯粹的爱国心与现代化（B577）。"
+  ],
+  "influence": [
+    {
+      "text": "《Shimazaki Tōson — Encyclopaedia Britannica》（B577）：\"Tōson began research in 1928 for Yoake mae (1935; “Before the Dawn”), his greatest work and one of the masterpieces of modern Japanese literature. This is a story of the struggle for the Imperial Restoration in the 1860s as mirrored in a rural community.\"",
+      "source": "B577"
+    },
+    {
+      "text": "B577：他最后的长篇《东方之门》未完成。",
+      "source": "B577"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需了解幕末维新的历史背景。"
+    ],
+    "editions": [
+      "通行中译《黎明前》（或译《夜明前》，版本待核）。",
+      "英译题 Before the Dawn（B577）。"
+    ],
+    "order": "岛崎藤村的代表作，可作入门。"
+  },
+  "pending": [
+    "译名与版本待核。",
+    "主人公姓名 B577 未载。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B577"
+  ],
+  "year_source": "B577",
+  "author_source": "B577",
+  "related_works": [
+    "chun",
+    "dongfangzhimen",
+    "jia_daoqifengcun"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《黎明前》",
+    "steps": [
+      {
+        "title": "1928",
+        "text": "开始研究"
+      },
+      {
+        "title": "1860 年代",
+        "text": "王政复古之争"
+      },
+      {
+        "title": "悲剧英雄",
+        "text": "以作者父亲为原型"
+      },
+      {
+        "title": "1935",
+        "text": "出版"
+      }
+    ]
+  }
+}
