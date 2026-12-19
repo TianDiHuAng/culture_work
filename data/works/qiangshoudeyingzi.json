@@ -1,0 +1,97 @@
+{
+  "id": "qiangshoudeyingzi",
+  "title": "枪手的影子",
+  "original_title": "The Shadow of a Gunman",
+  "region": "爱尔兰",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "aokaisi",
+  "author_name": "肖恩·奥凯西",
+  "year_display": "1923年（首演）",
+  "year_sort": 1923,
+  "background": [
+    "成书（B545）：\"After several of his plays had been rejected, the Abbey Theatre in Dublin produced The Shadow of a Gunman (1923), set during the guerrilla strife between the Irish Republican Army and British forces.\"",
+    "地位（B545）：\"O’Casey’s three indisputably great plays are The Shadow of a Gunman, Juno and the Paycock, and The Plough and the Stars. All are tragicomedies set in the slums of Dublin during times of war and revolution.\""
+  ],
+  "outline": [
+    "1923 年由都柏林的阿贝剧院上演，此前他的多部剧作都被退稿（B545）。",
+    "背景是爱尔兰共和军与英国军队之间的游击冲突（B545）。",
+    "B545 把它与《朱诺与孔雀》《犁与星》并列为奥凯西“三种无可争议的伟大剧作”：都是设在战时与革命时期都柏林贫民窟的悲喜剧（B545）。",
+    "在这三部剧里，暴烈的死亡与公寓生活的日常现实，衬出卷入爱尔兰独立斗争的人们的夸夸其谈与爱国的豪言；喜剧与悲剧的反讽并置揭示了战争的浪费与贫困的腐蚀作用（B545）。",
+    "人物姓名 B545 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "都柏林贫民窟的居民（B545 未载姓名）"
+    }
+  ],
+  "themes": [
+    "独立战争中的贫民窟生活（B545）。",
+    "夸夸其谈与日常现实（B545）。",
+    "悲剧与喜剧的并置（B545）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sean OCasey — Encyclopaedia Britannica》（B545）：\"After several of his plays had been rejected, the Abbey Theatre in Dublin produced The Shadow of a Gunman (1923), set during the guerrilla strife between the Irish Republican Army and British forces.\"",
+      "source": "B545"
+    },
+    {
+      "text": "B545：\"When first produced in the 1920s, these plays had an explosive effect on the audiences at the Abbey and helped to enlarge that theatre’s reputation.\"",
+      "source": "B545"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "爱尔兰独立战争的历史背景与都柏林方言。"
+    ],
+    "editions": [
+      "通行中译《枪手的影子》（译名与版本待核；或译《枪手的阴影》）。",
+      "英文原版 The Shadow of a Gunman（1923 年首演）（B545）。"
+    ],
+    "order": "奥凯西首选之一，可依次读三部伟大剧作。"
+  },
+  "pending": [
+    "通行中译名与版本待核；人物姓名 B545 未载。",
+    "情节细节待核（B545 仅载背景与总体评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B545"
+  ],
+  "year_source": "B545",
+  "author_source": "B545",
+  "related_works": [
+    "damenzhinei",
+    "liyuxing",
+    "xingxingbianhongle"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "枪手的影子",
+    "cards": [
+      {
+        "title": "1923",
+        "text": "阿贝剧院上演"
+      },
+      {
+        "title": "背景",
+        "text": "共和军对英军游击战"
+      },
+      {
+        "title": "体裁",
+        "text": "悲喜剧"
+      },
+      {
+        "title": "地点",
+        "text": "都柏林贫民窟"
+      }
+    ]
+  }
+}

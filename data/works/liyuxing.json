@@ -1,0 +1,98 @@
+{
+  "id": "liyuxing",
+  "title": "犁与星",
+  "original_title": "The Plough and the Stars",
+  "region": "爱尔兰",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "aokaisi",
+  "author_name": "肖恩·奥凯西",
+  "year_display": "1926年（首演）",
+  "year_sort": 1926,
+  "background": [
+    "成书（B545）：\"The Plough and the Stars (1926), with the 1916 Easter Rising as its background, caused riots at the Abbey by patriots who thought the play denigrated Irish heroes. When first produced in the 1920s, these plays had an explosive effect on the audiences at the Abbey and helped to enlarge that theatre’s reputation.\"",
+    "地位（B545）：\"O’Casey’s three indisputably great plays are The Shadow of a Gunman, Juno and the Paycock, and The Plough and the Stars.\""
+  ],
+  "outline": [
+    "1926 年首演，以 1916 年复活节起义为背景（B545）。",
+    "此剧在阿贝剧院引发骚乱，起因是爱国者认为它贬低了爱尔兰的英雄（B545）。",
+    "它与《枪手的影子》《朱诺与孔雀》并列为奥凯西三种无可争议的伟大剧作（B545）。",
+    "这些剧在 1920 年代首演时对阿贝的观众有爆炸性的效果，帮助扩大了该院的声誉（B545）。",
+    "同年奥凯西前往英格兰，此后以英格兰为家（B545）。",
+    "人物姓名 B545 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B545 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "1916 年复活节起义（B545，就背景而言）。",
+    "争议：是否贬低了爱尔兰英雄（B545）。",
+    "悲剧与喜剧的并置（B545）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sean OCasey — Encyclopaedia Britannica》（B545）：\"The Plough and the Stars (1926), with the 1916 Easter Rising as its background, caused riots at the Abbey by patriots who thought the play denigrated Irish heroes.\"",
+      "source": "B545"
+    },
+    {
+      "text": "B545：奥凯西本人没有参加 1916 年的复活节起义。",
+      "source": "B545"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "复活节起义与爱尔兰独立斗争的历史背景。"
+    ],
+    "editions": [
+      "通行中译《犁与星》（译名与版本待核；或译《犁和星》）。",
+      "英文原版 The Plough and the Stars（1926 年首演）（B545）。"
+    ],
+    "order": "奥凯西首选之一，可接在《枪手的影子》《朱诺与孔雀》之后读。"
+  },
+  "pending": [
+    "通行中译名与版本待核；人物姓名 B545 未载。",
+    "情节细节待核（B545 仅载背景与总体评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B545"
+  ],
+  "year_source": "B545",
+  "author_source": "B545",
+  "related_works": [
+    "damenzhinei",
+    "qiangshoudeyingzi",
+    "xingxingbianhongle"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "犁与星",
+    "cards": [
+      {
+        "title": "1926",
+        "text": "首演"
+      },
+      {
+        "title": "背景",
+        "text": "1916年复活节起义"
+      },
+      {
+        "title": "风波",
+        "text": "阿贝剧院骚乱"
+      },
+      {
+        "title": "体裁",
+        "text": "悲喜剧"
+      }
+    ]
+  }
+}

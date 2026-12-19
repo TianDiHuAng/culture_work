@@ -1,0 +1,94 @@
+{
+  "id": "yinbei",
+  "title": "银杯",
+  "original_title": "The Silver Tassie",
+  "region": "爱尔兰",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "aokaisi",
+  "author_name": "肖恩·奥凯西",
+  "year_display": "1929年（在英格兰上演）",
+  "year_sort": 1929,
+  "background": [
+    "成书（B545）：\"His decision to live outside Ireland was motivated in part by the Abbey’s rejection of The Silver Tassie, a partly Expressionist antiwar drama produced in England in 1929.\""
+  ],
+  "outline": [
+    "1929 年在英格兰上演（B545）。",
+    "一部部分采用表现主义手法的反战剧（B545）。",
+    "阿贝剧院拒演此剧，这是奥凯西决定定居爱尔兰之外的部分原因（B545）。",
+    "情节与人物 B545 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B545 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "反战（B545）。",
+    "表现主义：从现实主义转向（B545）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sean OCasey — Encyclopaedia Britannica》（B545）：\"a partly Expressionist antiwar drama produced in England in 1929\"",
+      "source": "B545"
+    },
+    {
+      "text": "B545：\"In his later plays he tended to abandon vigorous characterization in favour of expressionism and symbolism, and sometimes the drama is marred by didacticism.\"",
+      "source": "B545"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "表现主义的场面。"
+    ],
+    "editions": [
+      "通行中译《银杯》（译名与版本待核；或译《银质酒杯》）。",
+      "英文原版 The Silver Tassie（1929 年在英格兰上演）（B545）。"
+    ],
+    "order": "可在三部伟大剧作之后读，看奥凯西的转向。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节与人物待核（B545 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B545"
+  ],
+  "year_source": "B545",
+  "author_source": "B545",
+  "related_works": [
+    "damenzhinei",
+    "liyuxing",
+    "qiangshoudeyingzi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "银杯",
+    "cards": [
+      {
+        "title": "1929",
+        "text": "英格兰上演"
+      },
+      {
+        "title": "体裁",
+        "text": "反战剧"
+      },
+      {
+        "title": "手法",
+        "text": "部分表现主义"
+      },
+      {
+        "title": "遭遇",
+        "text": "阿贝剧院拒演"
+      }
+    ]
+  }
+}

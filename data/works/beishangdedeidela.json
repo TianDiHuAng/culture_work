@@ -1,0 +1,93 @@
+{
+  "id": "beishangdedeidela",
+  "title": "悲伤的黛德拉",
+  "original_title": "Deirdre of the Sorrows",
+  "region": "爱尔兰",
+  "era": "现当代",
+  "era_detail": "20世纪初",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "xinge",
+  "author_name": "约翰·辛格",
+  "year_display": "1910年（首演；遗作）",
+  "year_sort": 1910,
+  "background": [
+    "成书（B544）：\"His unfinished Deirdre of the Sorrows, a vigorous poetic dramatization of one of the great love stories of Celtic mythology, was performed there in 1910.\""
+  ],
+  "outline": [
+    "1910 年在阿贝剧院上演，是辛格的遗作（他 1909 年去世）（B544）。",
+    "一部未完成的作品，是对凯尔特神话中一个伟大爱情故事的有力的诗剧化（B544）。",
+    "剧情与人物细节 B544 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "黛德拉",
+      "identity": "女主人公（据书名，待核）",
+      "note": "凯尔特神话爱情故事中的人物（B544 未载细节）"
+    }
+  ],
+  "themes": [
+    "凯尔特神话的爱情故事（B544）。",
+    "遗作（B544）。"
+  ],
+  "influence": [
+    {
+      "text": "《J.M. Synge — Encyclopaedia Britannica》（B544）：\"His unfinished Deirdre of the Sorrows, a vigorous poetic dramatization of one of the great love stories of Celtic mythology, was performed there in 1910.\"",
+      "source": "B544"
+    },
+    {
+      "text": "B544：辛格共写了七部剧作，B544 仅点名六部；此剧在他 1909 年去世后于 1910 年上演。",
+      "source": "B544"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "凯尔特神话的背景。"
+    ],
+    "editions": [
+      "暂译《悲伤的黛德拉》（通行中译名与版本待核；或译《黛尔德拉的悲伤》）。",
+      "英文原版 Deirdre of the Sorrows（1910 年首演）（B544）。"
+    ],
+    "order": "可接在《西方世界的花花公子》之后读。"
+  },
+  "pending": [
+    "暂译名《悲伤的黛德拉》待核；通行版本待核。",
+    "剧情与人物细节待核（B544 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B544"
+  ],
+  "year_source": "B544",
+  "author_source": "B544",
+  "related_works": [
+    "alanqundao",
+    "qimaxiahaideren",
+    "shengquan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "悲伤的黛德拉",
+    "cards": [
+      {
+        "title": "1910",
+        "text": "首演"
+      },
+      {
+        "title": "性质",
+        "text": "未完成的遗作"
+      },
+      {
+        "title": "题材",
+        "text": "凯尔特神话爱情"
+      },
+      {
+        "title": "体裁",
+        "text": "诗剧"
+      }
+    ]
+  }
+}

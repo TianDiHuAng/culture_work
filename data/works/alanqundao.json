@@ -1,0 +1,96 @@
+{
+  "id": "alanqundao",
+  "title": "阿兰群岛",
+  "original_title": "The Aran Islands",
+  "region": "爱尔兰",
+  "era": "现当代",
+  "era_detail": "20世纪初",
+  "genre": "游记",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "xinge",
+  "author_name": "约翰·辛格",
+  "year_display": "1907年",
+  "year_sort": 1907,
+  "background": [
+    "成书（B544）：\"Yeats inspired him with enthusiasm for the Irish renaissance and advised him to stop writing critical essays and instead to go to the Aran Islands and draw material from life.\"；\"recording his impressions in The Aran Islands (1907)\"",
+    "地位（B544）：\"a poetic dramatist of great power who portrayed the harsh rural conditions of the Aran Islands and the western Irish seaboard with sophisticated craftsmanship.\""
+  ],
+  "outline": [
+    "1907 年出版（B544）。",
+    "辛格记录他在阿兰群岛的印象的书（B544）。",
+    "1898 至 1902 年他每年有一部分时间住在岛上，观察民众、学习他们的语言（B544）。",
+    "去岛上生活取材是叶芝的建议——叶芝劝他停止写批评文章，到阿兰群岛从生活中取材（B544）。",
+    "章节与内容 B544 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "约翰·辛格",
+      "identity": "作者、观察者",
+      "note": "爱尔兰文艺复兴的剧作家（B544）"
+    }
+  ],
+  "themes": [
+    "阿兰群岛：严酷的乡村状况（B544）。",
+    "从生活中取材（B544）。"
+  ],
+  "influence": [
+    {
+      "text": "《J.M. Synge — Encyclopaedia Britannica》（B544）：\"recording his impressions in The Aran Islands (1907)\"",
+      "source": "B544"
+    },
+    {
+      "text": "B544：\"a leading figure in the Irish literary renaissance\"（就作者地位而言）",
+      "source": "B544"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "19 世纪末阿兰群岛的生活与语言背景。"
+    ],
+    "editions": [
+      "通行中译《阿兰群岛》（译名与版本待核；或译《阿拉恩岛》）。",
+      "英文原版 The Aran Islands（1907）（B544）。"
+    ],
+    "order": "了解辛格剧作素材来源的第一手材料。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "章节与内容待核（B544 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B544"
+  ],
+  "year_source": "B544",
+  "author_source": "B544",
+  "related_works": [
+    "beishangdedeidela",
+    "qimaxiahaideren",
+    "shengquan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "阿兰群岛",
+    "cards": [
+      {
+        "title": "1907",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "游记"
+      },
+      {
+        "title": "内容",
+        "text": "岛上的印象"
+      },
+      {
+        "title": "时间",
+        "text": "1898—1902"
+      }
+    ]
+  }
+}

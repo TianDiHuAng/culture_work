@@ -1,0 +1,95 @@
+{
+  "id": "xiagudeyingzi",
+  "title": "峡谷的阴影",
+  "original_title": "In the Shadow of the Glen",
+  "region": "爱尔兰",
+  "era": "现当代",
+  "era_detail": "20世纪初",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "xinge",
+  "author_name": "约翰·辛格",
+  "year_display": "1903年（首演）",
+  "year_sort": 1903,
+  "background": [
+    "成书（B544）：\"Already struggling against the progression of a lymphatic sarcoma that was to cause his death, Synge lived in the islands during part of each year (1898–1902), observing the people and learning their language, recording his impressions in The Aran Islands (1907) and basing his one-act plays In the Shadow of the Glen (first performed 1903) and Riders to the Sea (1904) on islanders’ stories.\""
+  ],
+  "outline": [
+    "1903 年首演（B544）。",
+    "辛格的独幕剧，取材于阿兰岛民的故事（B544）。",
+    "创作背景：1898 至 1902 年他每年有一部分时间住在阿兰群岛，观察民众、学习他们的语言（B544）。",
+    "此时他已在同最终夺去他生命的淋巴肉瘤搏斗（B544）。",
+    "剧情与人物 B544 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B544 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "阿兰岛民的故事（B544）。",
+    "严酷的乡村状况（B544，就作者整体题材而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《J.M. Synge — Encyclopaedia Britannica》（B544）：\"basing his one-act plays In the Shadow of the Glen (first performed 1903) and Riders to the Sea (1904) on islanders’ stories.\"",
+      "source": "B544"
+    },
+    {
+      "text": "B544：\"In the process, he created a new, musical dramatic idiom, spoken in English but vitalized by Irish syntax, ways of thought, and imagery.\"（就其剧作整体而言）",
+      "source": "B544"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "阿兰群岛的方言与民俗背景。"
+    ],
+    "editions": [
+      "暂译《峡谷的阴影》（通行中译名与版本待核；或译《幽谷之影》）。",
+      "英文原版 In the Shadow of the Glen（1903 年首演）（B544）。"
+    ],
+    "order": "可与《骑马下海的人》一起读，看辛格的独幕剧。"
+  },
+  "pending": [
+    "暂译名《峡谷的阴影》待核；通行版本待核。",
+    "剧情与人物待核（B544 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B544"
+  ],
+  "year_source": "B544",
+  "author_source": "B544",
+  "related_works": [
+    "alanqundao",
+    "beishangdedeidela",
+    "qimaxiahaideren"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "峡谷的阴影",
+    "cards": [
+      {
+        "title": "1903",
+        "text": "首演"
+      },
+      {
+        "title": "体裁",
+        "text": "独幕剧"
+      },
+      {
+        "title": "取材",
+        "text": "阿兰岛民的故事"
+      },
+      {
+        "title": "地点",
+        "text": "阿兰群岛"
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "zhunuoyukongque",
+  "title": "朱诺与孔雀",
+  "original_title": "Juno and the Paycock",
+  "region": "爱尔兰",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "aokaisi",
+  "author_name": "肖恩·奥凯西",
+  "year_display": "1924年（首演）",
+  "year_sort": 1924,
+  "background": [
+    "成书（B545）：\"In 1924 the Abbey staged Juno and the Paycock, his most popular play, set during the period of civil war over the terms of Irish independence.\"",
+    "地位（B545）：\"O’Casey’s three indisputably great plays are The Shadow of a Gunman, Juno and the Paycock, and The Plough and the Stars. All are tragicomedies set in the slums of Dublin during times of war and revolution.\""
+  ],
+  "outline": [
+    "1924 年由阿贝剧院上演，是奥凯西最受欢迎的剧作（B545）。",
+    "背景是围绕爱尔兰独立条件而起的内战时期（B545）。",
+    "它与《枪手的影子》《犁与星》并列为奥凯西三种无可争议的伟大剧作，都是设在战时与革命时期都柏林贫民窟的悲喜剧（B545）。",
+    "奥凯西的天赋在于鲜明的人物塑造和工人阶级的语言；他虽写战争与贫困，却写出了现代戏剧中最好笑的一些场面（B545）。",
+    "人物姓名 B545 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "朱诺",
+      "identity": "主人公（据书名，待核）",
+      "note": "B545 未载经历"
+    }
+  ],
+  "themes": [
+    "内战时期的都柏林贫民窟（B545）。",
+    "战与贫中的喜剧（B545）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sean OCasey — Encyclopaedia Britannica》（B545）：\"In 1924 the Abbey staged Juno and the Paycock, his most popular play, set during the period of civil war over the terms of Irish independence.\"",
+      "source": "B545"
+    },
+    {
+      "text": "B545：\"O’Casey’s gifts were for vivid characterization and working-class language, and, though he portrayed war and poverty, he wrote some of the funniest scenes in modern drama.\"",
+      "source": "B545"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "爱尔兰内战的历史背景与都柏林方言。"
+    ],
+    "editions": [
+      "通行中译《朱诺与孔雀》（译名与版本待核；或译《朱诺和孔雀》）。",
+      "英文原版 Juno and the Paycock（1924 年首演）（B545）。"
+    ],
+    "order": "奥凯西首选之一。"
+  },
+  "pending": [
+    "通行中译名与版本待核；人物姓名 B545 未载。",
+    "情节细节待核（B545 仅载背景与总体评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B545"
+  ],
+  "year_source": "B545",
+  "author_source": "B545",
+  "related_works": [
+    "damenzhinei",
+    "liyuxing",
+    "qiangshoudeyingzi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "朱诺与孔雀",
+    "cards": [
+      {
+        "title": "1924",
+        "text": "阿贝剧院上演"
+      },
+      {
+        "title": "背景",
+        "text": "爱尔兰内战"
+      },
+      {
+        "title": "地位",
+        "text": "最受欢迎的剧作"
+      },
+      {
+        "title": "体裁",
+        "text": "悲喜剧"
+      }
+    ]
+  }
+}

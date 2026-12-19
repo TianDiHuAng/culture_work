@@ -1,0 +1,94 @@
+{
+  "id": "damenzhinei",
+  "title": "大门之内",
+  "original_title": "Within the Gates",
+  "region": "爱尔兰",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "aokaisi",
+  "author_name": "肖恩·奥凯西",
+  "year_display": "1934年",
+  "year_sort": 1934,
+  "background": [
+    "成书（B545）：\"Another Expressionist play, Within the Gates (1934), followed, in which the modern world is symbolized by the happenings in a public park.\""
+  ],
+  "outline": [
+    "1934 年问世（B545）。",
+    "又一部表现主义戏剧：现代世界由一座公园里发生的事情来象征（B545）。",
+    "B545 认为奥凯西的后期剧作不如早期现实主义剧作有力、动人，有时因说教而受损（B545）。",
+    "情节与人物 B545 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B545 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "现代世界的象征：公园里发生的事（B545）。",
+    "表现主义（B545）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sean OCasey — Encyclopaedia Britannica》（B545）：\"Another Expressionist play, Within the Gates (1934), followed, in which the modern world is symbolized by the happenings in a public park.\"",
+      "source": "B545"
+    },
+    {
+      "text": "B545：\"O’Casey’s later plays are not considered as powerful or moving as his earlier realistic plays.\"",
+      "source": "B545"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "象征性场面与寓言化的人物。"
+    ],
+    "editions": [
+      "暂译《大门之内》（通行中译名与版本待核）。",
+      "英文原版 Within the Gates（1934）（B545）。"
+    ],
+    "order": "可与《银杯》一起读，看奥凯西的表现主义剧作。"
+  },
+  "pending": [
+    "暂译名《大门之内》待核；通行版本待核。",
+    "情节与人物待核（B545 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B545"
+  ],
+  "year_source": "B545",
+  "author_source": "B545",
+  "related_works": [
+    "liyuxing",
+    "qiangshoudeyingzi",
+    "xingxingbianhongle"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "大门之内",
+    "cards": [
+      {
+        "title": "1934",
+        "text": "问世"
+      },
+      {
+        "title": "体裁",
+        "text": "表现主义戏剧"
+      },
+      {
+        "title": "场景",
+        "text": "一座公园"
+      },
+      {
+        "title": "象征",
+        "text": "现代世界"
+      }
+    ]
+  }
+}

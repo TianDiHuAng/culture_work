@@ -1,0 +1,94 @@
+{
+  "id": "xingxingbianhongle",
+  "title": "星星变红了",
+  "original_title": "The Star Turns Red",
+  "region": "爱尔兰",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "aokaisi",
+  "author_name": "肖恩·奥凯西",
+  "year_display": "1940年",
+  "year_sort": 1940,
+  "background": [
+    "成书（B545）：\"The Star Turns Red (1940) is an antifascist play\""
+  ],
+  "outline": [
+    "1940 年问世（B545）。",
+    "一部反法西斯戏剧（B545）。",
+    "当时奥凯西已旅居英国十余年（B545）。",
+    "剧情与人物 B545 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B545 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "反法西斯（B545）。",
+    "后期剧作（B545）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sean OCasey — Encyclopaedia Britannica》（B545）：\"The Star Turns Red (1940) is an antifascist play\"",
+      "source": "B545"
+    },
+    {
+      "text": "B545：\"O’Casey’s later plays are not considered as powerful or moving as his earlier realistic plays.\"",
+      "source": "B545"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B545 未载剧情，阅读难点待核。"
+    ],
+    "editions": [
+      "暂译《星星变红了》（通行中译名与版本待核）。",
+      "英文原版 The Star Turns Red（1940）（B545）。"
+    ],
+    "order": "可与《银杯》《大门之内》一起读。"
+  },
+  "pending": [
+    "暂译名《星星变红了》待核；通行版本待核。",
+    "剧情与人物待核（B545 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B545"
+  ],
+  "year_source": "B545",
+  "author_source": "B545",
+  "related_works": [
+    "damenzhinei",
+    "liyuxing",
+    "qiangshoudeyingzi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "星星变红了",
+    "cards": [
+      {
+        "title": "1940",
+        "text": "问世"
+      },
+      {
+        "title": "体裁",
+        "text": "反法西斯剧"
+      },
+      {
+        "title": "时期",
+        "text": "旅居英国"
+      },
+      {
+        "title": "剧情",
+        "text": "B545未载"
+      }
+    ]
+  }
+}
