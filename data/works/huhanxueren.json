@@ -1,0 +1,90 @@
+{
+  "id": "huhanxueren",
+  "title": "呼唤雪人",
+  "original_title": "Wołanie do Yeti（英译题 “Calling Out to Yeti”）",
+  "region": "波兰",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "波兰语",
+  "author_id": "xinbosika",
+  "author_name": "维斯瓦娃·辛波丝卡",
+  "year_display": "1957年",
+  "year_sort": 1957,
+  "background": [
+    "成书（B569）：\"Her third volume, Wołanie do Yeti (1957; “Calling Out to Yeti”), marked a clear shift to a more personal style of poetry and expressed her dissatisfaction with communism (Stalinism in particular).\""
+  ],
+  "outline": [
+    "1957 年出版，是辛波丝卡的第三部诗集（B569）。",
+    "它标志着明显转向更个人化的诗风（B569）。",
+    "它表达了诗人对共产主义（尤其是斯大林主义）的不满（B569）。",
+    "各篇内容 B569 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "维斯瓦娃·辛波丝卡",
+      "identity": "作者",
+      "note": "1953 至 1981 年在《文学生活》周刊编辑部工作（B569）。"
+    }
+  ],
+  "themes": [
+    "更个人化的诗风（B569）。",
+    "对共产主义（尤其是斯大林主义）的不满（B569）。"
+  ],
+  "influence": [
+    {
+      "text": "《Wisława Szymborska — Encyclopaedia Britannica》（B569）：\"Her third volume, Wołanie do Yeti (1957; “Calling Out to Yeti”), marked a clear shift to a more personal style of poetry and expressed her dissatisfaction with communism (Stalinism in particular).\"",
+      "source": "B569"
+    },
+    {
+      "text": "B569：其后的诗集以精确、具体的语言和反讽的疏离见长。",
+      "source": "B569"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需了解斯大林时期波兰的背景。"
+    ],
+    "editions": [
+      "中译名《呼唤雪人》待核，版本待核。",
+      "英译题 Calling Out to Yeti（B569）。"
+    ],
+    "order": "诗人诗风转变的标志。"
+  },
+  "pending": [
+    "译名与版本待核。",
+    "各篇内容待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B569"
+  ],
+  "year_source": "B569",
+  "author_source": "B569",
+  "related_works": [
+    "womenweicihuozhe",
+    "wujinquanle",
+    "yan"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《呼唤雪人》",
+    "steps": [
+      {
+        "title": "第三部诗集",
+        "text": "1957 年出版"
+      },
+      {
+        "title": "转向",
+        "text": "更个人化的诗风"
+      },
+      {
+        "title": "态度",
+        "text": "对共产主义不满"
+      }
+    ]
+  }
+}

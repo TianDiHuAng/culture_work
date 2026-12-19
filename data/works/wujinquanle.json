@@ -1,0 +1,93 @@
+{
+  "id": "wujinquanle",
+  "title": "无尽的乐趣",
+  "original_title": "Sto pociech（英译题 “No End of Fun”）",
+  "region": "波兰",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "波兰语",
+  "author_id": "xinbosika",
+  "author_name": "维斯瓦娃·辛波丝卡",
+  "year_display": "1967年",
+  "year_sort": 1967,
+  "background": [
+    "成书（B569）：\"Subsequent volumes, such as Sól (1962; “Salt”), Sto pociech (1967; “No End of Fun”), and Wszelki wypadek (1972; “Could Have”), contain poems noteworthy for their precise, concrete language and ironic detachment.\""
+  ],
+  "outline": [
+    "1967 年出版的诗集（B569）。",
+    "它属于《呼唤雪人》之后的诗集，其中的诗以精确、具体的语言和反讽的疏离见长（B569，三集合并描述）。",
+    "各篇内容 B569 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "维斯瓦娃·辛波丝卡",
+      "identity": "作者",
+      "note": "1952 至 1993 年间出版十余部诗集（B569）。"
+    }
+  ],
+  "themes": [
+    "精确、具体的语言与反讽的疏离（B569，三集合并描述）。",
+    "各篇内容 B569 未载，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Wisława Szymborska — Encyclopaedia Britannica》（B569）：\"Sto pociech (1967; “No End of Fun”)\"",
+      "source": "B569"
+    },
+    {
+      "text": "B569：辛波丝卡 1996 年获诺贝尔文学奖。",
+      "source": "B569"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "各篇内容待核（B569 仅合并描述三部诗集）。"
+    ],
+    "editions": [
+      "中译名《无尽的乐趣》为暂定（据英译题），版本待核。",
+      "英译题 No End of Fun（B569）。"
+    ],
+    "order": "成熟诗风的代表作之一。"
+  },
+  "pending": [
+    "暂定译名，版本待核。",
+    "各篇内容待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B569"
+  ],
+  "year_source": "B569",
+  "author_source": "B569",
+  "related_works": [
+    "huhanxueren",
+    "womenweicihuozhe",
+    "yan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "无尽的乐趣",
+    "cards": [
+      {
+        "title": "1967",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "诗集"
+      },
+      {
+        "title": "语言",
+        "text": "精确、具体"
+      },
+      {
+        "title": "态度",
+        "text": "反讽的疏离"
+      }
+    ]
+  }
+}
