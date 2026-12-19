@@ -1,0 +1,103 @@
+{
+  "id": "airuihuang",
+  "title": "埃瑞璜",
+  "original_title": "Erewhon",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "samuel_butler",
+  "author_name": "塞缪尔·巴特勒",
+  "year_display": "1872年",
+  "year_sort": 1872,
+  "background": [
+    "地位（B546）：\"was an English novelist, essayist, and critic whose satire Erewhon (1872) foreshadowed the collapse of the Victorian illusion of eternal progress.\"",
+    "成书（B546）：\"Erewhon (1872) made whatever reputation as a writer Butler enjoyed in his lifetime; it was the only one of his many books on which he made any profit worth mentioning, and he made only £69 3s. 10d. on that. Yet Erewhon (“nowhere” rearranged) was received by many as the best thing of its kind since Gulliver’s Travels—that is to say, as a satire on contemporary life and thought conveyed by the time-honoured convention of travel in an imaginary country. The opening chapters, based upon Butler’s recollections of the upper Rangitoto Mountains in New Zealand, are in an excellent narrative style; and a description of the hollow statues at the top of the pass, vibrating in the wind with unearthly chords, makes a highly effective transition to the strange land beyond. The landscape and people of Erewhon are idealized from northern Italy; its institutions are partly utopian and partly satiric inversions of our own world. Butler’s two main themes, religion and evolution, appear respectively in “The Musical Banks” (churches) and in chapters called “Some Erewhonian Trials” and “The Book of the Machines.” The Erewhonians have long ago abolished machines as dangerous competitors in the struggle for existence, and by punishing disease as a crime they have produced a race of great physical beauty and strength.\""
+  ],
+  "outline": [
+    "1872 年出版；书名 Erewhon 是把 “nowhere”（乌有之地）的字母重新排列而成（B546）。",
+    "《埃瑞璜》带来了巴特勒在世时作为作家的名声，也是他众多著作中唯一让他赚到一点钱的一本——总共 69 英镑 3 先令 10 便士（B546）。",
+    "许多人把它当作《格列佛游记》以来同类作品中最好的一部：以游历虚构国度这一历史悠久的套路，写成的对当代生活与思想的讽刺（B546）。",
+    "开头几章取材于巴特勒对新西兰朗伊托托山上部的回忆，叙事风格极佳；山口顶端在风中以非人间的和弦震动的空心雕像，有效地过渡到关外的陌生国度（B546）。",
+    "埃瑞璜的风景与人物以意大利北部为蓝本加以理想化；它的制度一半是乌托邦，一半是对我们这个世界的讽刺性颠倒（B546）。",
+    "巴特勒的两大主题宗教与进化，分别见于“音乐银行”（指教会）和题为“埃瑞璜的若干审判”“机器书”的章节：埃瑞璜人早已把机器当作生存竞争中危险的对手而废除，又把疾病当作罪行来惩罚，由此造就了体魄极为健美的种族（B546）。",
+    "他早年的两篇文章《机器中的达尔文》（1863）与 “Lucubratio Ebria”（1865）后来被加工进此书（B546）。"
+  ],
+  "characters": [
+    {
+      "name": "旅人",
+      "identity": "叙述者（据“游历虚构国度”的套路推断，待核）",
+      "note": "B546 未载姓名"
+    }
+  ],
+  "themes": [
+    "宗教与进化：两大主题（B546）。",
+    "机器：机械与生命的关系（B546）。",
+    "维多利亚时代“永恒进步”幻象的破灭（B546）。"
+  ],
+  "influence": [
+    {
+      "text": "《Samuel Butler — Encyclopaedia Britannica》（B546）：\"its institutions are partly utopian and partly satiric inversions of our own world. Butler’s two main themes, religion and evolution, appear respectively in “The Musical Banks” (churches) and in chapters called “Some Erewhonian Trials” and “The Book of the Machines.”\"",
+      "source": "B546"
+    },
+    {
+      "text": "B546：\"Erewhon (“nowhere” rearranged) was received by many as the best thing of its kind since Gulliver’s Travels\"",
+      "source": "B546"
+    },
+    {
+      "text": "B546：巴特勒的讽刺 \"foreshadowed the collapse of the Victorian illusion of eternal progress\"（预示了维多利亚时代永恒进步幻象的破灭）。",
+      "source": "B546"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "维多利亚时代的宗教与科学争论背景。"
+    ],
+    "editions": [
+      "通行中译《埃瑞璜》（或译《乌有乡》《虚幻国》，译名与版本待核）。",
+      "英文原版 Erewhon（1872）（B546）。"
+    ],
+    "order": "巴特勒的入口，可接读《众生之路》。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "人物与后段情节 B546 未载，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B546"
+  ],
+  "year_source": "B546",
+  "author_source": "B546",
+  "related_works": [
+    "aodexiandenvzuozhe",
+    "gongpinggang",
+    "jiqizhongdedaerwen"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "埃瑞璜",
+    "cards": [
+      {
+        "title": "1872",
+        "text": "出版"
+      },
+      {
+        "title": "书名",
+        "text": "乌有之地的变位"
+      },
+      {
+        "title": "体裁",
+        "text": "讽刺小说"
+      },
+      {
+        "title": "范式",
+        "text": "格列佛游记"
+      }
+    ]
+  }
+}

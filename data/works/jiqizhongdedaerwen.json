@@ -1,0 +1,93 @@
+{
+  "id": "jiqizhongdedaerwen",
+  "title": "机器中的达尔文",
+  "original_title": "Darwin Among the Machines",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪60年代",
+  "genre": "随笔",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "samuel_butler",
+  "author_name": "塞缪尔·巴特勒",
+  "year_display": "1863年",
+  "year_sort": 1863,
+  "background": [
+    "成书（B546）：\"To the New Zealand Press he contributed several articles on Darwinian topics, of which two—“Darwin Among the Machines” (1863) and “Lucubratio Ebria” (1865)—were later worked up in Erewhon. Both show him already grappling with the central problem of his later thought: the relationship between mechanism and life. In the former he tries out the consequences of regarding machines as living organisms competing with man in the struggle for existence. In the “Lucubratio” he takes the opposite view that machines are extracorporeal limbs and that the more of these a man can tack on to himself the more highly evolved an organism he will be.\""
+  ],
+  "outline": [
+    "1863 年发表于新西兰的 Press 报，是巴特勒投给该报的几篇达尔文题材文章之一（B546）。",
+    "文章试着推演把机器看作生物、在生存竞争中与人相对抗会带来什么后果（B546）。",
+    "它与 1865 年的 “Lucubratio Ebria” 都显示巴特勒已在同他日后思想的中心问题——机械与生命的关系——搏斗；后一篇持相反的看法：机器是身体之外的肢体，一个人能给自己接上的这类肢体越多，他就越是高度进化的生物（B546）。",
+    "两篇后来都被加工进《埃瑞璜》（B546）。"
+  ],
+  "characters": [
+    {
+      "name": "塞缪尔·巴特勒",
+      "identity": "作者",
+      "note": "时为新西兰的牧场主（B546）"
+    }
+  ],
+  "themes": [
+    "机械与生命的关系（B546）。",
+    "机器作为生存竞争中的对手（B546）。"
+  ],
+  "influence": [
+    {
+      "text": "《Samuel Butler — Encyclopaedia Britannica》（B546）：\"In the former he tries out the consequences of regarding machines as living organisms competing with man in the struggle for existence.\"",
+      "source": "B546"
+    },
+    {
+      "text": "B546：巴特勒到新西兰后不久读到《物种起源》，成为达尔文的热忱仰慕者；此时他尚未转向批判达尔文。",
+      "source": "B546"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "19 世纪进化论争论的背景。"
+    ],
+    "editions": [
+      "暂译《机器中的达尔文》（通行中译名与版本待核，或译《机器中的达尔文主义》）。"
+    ],
+    "order": "读《埃瑞璜》“机器书”章节的前导。"
+  },
+  "pending": [
+    "暂译名与版本待核；B546 未载是否有中译。",
+    "全文内容待核（B546 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B546"
+  ],
+  "year_source": "B546",
+  "author_source": "B546",
+  "related_works": [
+    "airuihuang",
+    "aodexiandenvzuozhe",
+    "gongpinggang"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "机器中的达尔文",
+    "cards": [
+      {
+        "title": "1863",
+        "text": "发表"
+      },
+      {
+        "title": "载体",
+        "text": "新西兰 Press 报"
+      },
+      {
+        "title": "设想",
+        "text": "机器是生物"
+      },
+      {
+        "title": "去向",
+        "text": "加工进埃瑞璜"
+      }
+    ]
+  }
+}

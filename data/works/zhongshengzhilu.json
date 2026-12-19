@@ -1,0 +1,116 @@
+{
+  "id": "zhongshengzhilu",
+  "title": "众生之路",
+  "original_title": "The Way of All Flesh",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "samuel_butler",
+  "author_name": "塞缪尔·巴特勒",
+  "year_display": "1903年（作者去世次年）",
+  "year_sort": 1903,
+  "background": [
+    "地位（B546）：\"The Way of All Flesh (1903), his autobiographical novel, is generally considered his masterpiece.\"",
+    "成书（B546）：\"Many regard The Way of All Flesh, published in 1903, the year after Butler’s death, as his masterpiece. It certainly contains much of the quintessence of Butlerism. This largely autobiographical novel tells, with ruthless wit, realism, and lack of sentiment, the story of Butler’s escape from the suffocating moral atmosphere of his home circle.\""
+  ],
+  "outline": [
+    "1903 年，即巴特勒去世的次年出版；许多人视之为他的杰作，认为它集中体现了“巴特勒主义”的精华（B546）。",
+    "这部大体上自传性的小说以无情的机智、写实和不动感情，讲述巴特勒逃离家庭圈子里令人窒息的道德氛围的故事（B546）。",
+    "书中人物欧内斯特·蓬蒂费克斯代表巴特勒的早年自我，奥弗顿代表他成熟的自我；西奥博尔德和克里斯蒂娜是他的父母；汤利和阿莉西娅代表“好人”——在巴特勒的特殊意义上，“爱上帝”意味着“有健康的身体、好看的相貌、良好的判断力、经验和手头相当平衡的现金”（B546）。",
+    "此书在反维多利亚反应之初很有影响，有助于扭转潮流，反对过分的家长支配和宗教僵化（B546）。"
+  ],
+  "characters": [
+    {
+      "name": "欧内斯特·蓬蒂费克斯",
+      "identity": "主人公，作者早年自我的化身",
+      "note": "出身令人窒息的牧师家庭（B546）"
+    },
+    {
+      "name": "奥弗顿",
+      "identity": "人物，作者成熟自我的化身",
+      "note": "B546 未载更多细节"
+    },
+    {
+      "name": "西奥博尔德",
+      "identity": "欧内斯特的父亲",
+      "note": "以巴特勒的父亲为原型（B546）"
+    },
+    {
+      "name": "克里斯蒂娜",
+      "identity": "欧内斯特的母亲",
+      "note": "以巴特勒的母亲为原型（B546）"
+    },
+    {
+      "name": "汤利与阿莉西娅",
+      "identity": "“好人”",
+      "note": "巴特勒特殊意义上“爱上帝”的人（B546）"
+    }
+  ],
+  "themes": [
+    "家庭与家长支配（B546）。",
+    "宗教僵化（B546）。",
+    "自传与自我审视（B546）。"
+  ],
+  "influence": [
+    {
+      "text": "《Samuel Butler — Encyclopaedia Britannica》（B546）：\"In it, the character Ernest Pontifex stands for Butler’s early self and Overton for his mature self; Theobald and Christina are his parents\"",
+      "source": "B546"
+    },
+    {
+      "text": "B546：\"The book was influential at the beginning of the anti-Victorian reaction and helped turn the tide against excessive parental dominance and religious rigidity.\"",
+      "source": "B546"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "维多利亚时代中产阶级家庭的道德氛围。"
+    ],
+    "editions": [
+      "通行中译《众生之路》（译名与版本待核）。",
+      "英文原版 The Way of All Flesh（1903 年出版）（B546）。"
+    ],
+    "order": "巴特勒首选。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节细节 B546 未载，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B546"
+  ],
+  "year_source": "B546",
+  "author_source": "B546",
+  "related_works": [
+    "airuihuang",
+    "aodexiandenvzuozhe",
+    "gongpinggang"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "众生之路",
+    "cards": [
+      {
+        "title": "1903",
+        "text": "身后出版"
+      },
+      {
+        "title": "性质",
+        "text": "自传性小说"
+      },
+      {
+        "title": "手法",
+        "text": "无情机智与写实"
+      },
+      {
+        "title": "影响",
+        "text": "反维多利亚思潮"
+      }
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "gongpinggang",
+  "title": "公平港",
+  "original_title": "The Fair Haven",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪70年代",
+  "genre": "论著",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "samuel_butler",
+  "author_name": "塞缪尔·巴特勒",
+  "year_display": "1873年",
+  "year_sort": 1873,
+  "background": [
+    "成书（B546）：\"The Fair Haven (1873) is an ironical defense of Christianity, which under the guise of orthodox zeal undermines its miraculous foundations.\""
+  ],
+  "outline": [
+    "1873 年出版（B546）。",
+    "对基督教的一次反讽式的辩护：以正统热忱的外观，掏空其神迹的基础（B546）。",
+    "内容细节 B546 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "塞缪尔·巴特勒",
+      "identity": "作者",
+      "note": "英国小说家、随笔作家和批评家（B546）"
+    }
+  ],
+  "themes": [
+    "宗教：反讽的辩护（B546）。",
+    "神迹的根基（B546）。"
+  ],
+  "influence": [
+    {
+      "text": "《Samuel Butler — Encyclopaedia Britannica》（B546）：\"an ironical defense of Christianity, which under the guise of orthodox zeal undermines its miraculous foundations\"",
+      "source": "B546"
+    },
+    {
+      "text": "B546：巴特勒既得罪教会，也得罪正统的达尔文派，一生是“一个以实玛利”——孤独的局外人。",
+      "source": "B546"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "神学论争的背景与反讽的语调。"
+    ],
+    "editions": [
+      "暂译《公平港》（通行中译名与版本待核）。",
+      "英文原版 The Fair Haven（1873）（B546）。"
+    ],
+    "order": "可与《生命与习惯》对读，看巴特勒对宗教的两面态度。"
+  },
+  "pending": [
+    "暂译名《公平港》待核；通行版本待核。",
+    "内容待核（B546 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B546"
+  ],
+  "year_source": "B546",
+  "author_source": "B546",
+  "related_works": [
+    "airuihuang",
+    "aodexiandenvzuozhe",
+    "jiqizhongdedaerwen"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "公平港",
+    "cards": [
+      {
+        "title": "1873",
+        "text": "出版"
+      },
+      {
+        "title": "做法",
+        "text": "反讽式辩护"
+      },
+      {
+        "title": "对象",
+        "text": "基督教"
+      },
+      {
+        "title": "矛头",
+        "text": "神迹的基础"
+      }
+    ]
+  }
+}

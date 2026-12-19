@@ -1,0 +1,94 @@
+{
+  "id": "aodexiandenvzuozhe",
+  "title": "奥德赛的女作者",
+  "original_title": "The Authoress of the Odyssey",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "论著",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "samuel_butler",
+  "author_name": "塞缪尔·巴特勒",
+  "year_display": "1897年",
+  "year_sort": 1897,
+  "background": [
+    "成书（B546）：\"hence, later, his attempt to prove that the Odyssey was written in Sicily by a woman (The Authoress of the Odyssey, 1897)\""
+  ],
+  "outline": [
+    "1897 年出版（B546）。",
+    "巴特勒试图证明《奥德赛》是在西西里由一个女人写成的（B546）。",
+    "B546 把它列为这位“精明的业余爱好者”向体制巨人投掷石子的例子之一（B546）。",
+    "论证细节 B546 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "“女作者”",
+      "identity": "假定的作者",
+      "note": "西西里的一个女人（B546 的假说，未载姓名）"
+    }
+  ],
+  "themes": [
+    "《奥德赛》的作者问题（B546）。",
+    "向权威挑战（B546）。"
+  ],
+  "influence": [
+    {
+      "text": "《Samuel Butler — Encyclopaedia Britannica》（B546）：\"his attempt to prove that the Odyssey was written in Sicily by a woman (The Authoress of the Odyssey, 1897)\"",
+      "source": "B546"
+    },
+    {
+      "text": "B546：\"“I have never,” he said, “written on any subject unless I believed that the authorities on it were hopelessly wrong”\"",
+      "source": "B546"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "荷马问题的学术背景。"
+    ],
+    "editions": [
+      "通行中译《奥德赛的女作者》（译名与版本待核）。",
+      "英文原版 The Authoress of the Odyssey（1897）（B546）。"
+    ],
+    "order": "可与库内荷马《奥德赛》对读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "论证细节待核（B546 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B546"
+  ],
+  "year_source": "B546",
+  "author_source": "B546",
+  "related_works": [
+    "airuihuang",
+    "gongpinggang",
+    "jiqizhongdedaerwen"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "奥德赛的女作者",
+    "cards": [
+      {
+        "title": "1897",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "考证著作"
+      },
+      {
+        "title": "主旨",
+        "text": "奥德赛出自西西里女子"
+      },
+      {
+        "title": "态度",
+        "text": "向权威挑战"
+      }
+    ]
+  }
+}

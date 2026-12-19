@@ -1,0 +1,95 @@
+{
+  "id": "shengmingyuxiguan",
+  "title": "生命与习惯",
+  "original_title": "Life and Habit",
+  "region": "英国",
+  "era": "近代",
+  "era_detail": "19世纪70年代",
+  "genre": "论著",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "samuel_butler",
+  "author_name": "塞缪尔·巴特勒",
+  "year_display": "1878年",
+  "year_sort": 1878,
+  "background": [
+    "成书（B546）：\"This was the suspicion that dawned upon him while writing Life and Habit (1878) and envenomed the series of evolutionary books that followed: Evolution, Old and New (1879), Unconscious Memory (1880), and Luck or Cunning (1887). Darwin had not really explained evolution at all, Butler reasoned, because he had not accounted for the variations on which natural selection worked. Where Darwin saw only chance, Butler saw the effort on the part of creatures to respond to felt needs. He conceived creatures as acquiring necessary habits (and organs to perform them) and transmitting these to their offspring as unconscious memories. He thus restored teleology to a world from which purpose had been excluded by Darwin, but instead of attributing the purpose to God he placed it within the creatures themselves as the life force.\""
+  ],
+  "outline": [
+    "1878 年出版，是巴特勒一系列进化论著作的第一部；其后有《进化，旧与新》（1879）、《无意识的记忆》（1880）与《运气或狡诈》（1887）（B546）。",
+    "写作此书时，他萌生了这样的疑心：把他从兰加牧师住宅的世界里救出来的达尔文，会不会也是个骗子（B546）。",
+    "巴特勒推论：达尔文其实根本没有解释进化，因为他没有说明自然选择所作用的变异从何而来；达尔文只看到偶然，巴特勒却看到生物为回应感知到的需要而作的努力（B546）。",
+    "他把生物设想为获得必要的习性（以及执行这些习性的器官），并把它们作为无意识的记忆传给后代；这样，他把目的论重新带回一个被达尔文排除了目的的世界，只是不把目的归于上帝，而是作为生命力置于生物自身之内（B546）。"
+  ],
+  "characters": [
+    {
+      "name": "塞缪尔·巴特勒",
+      "identity": "作者",
+      "note": "英国小说家、随笔作家和批评家（B546）"
+    }
+  ],
+  "themes": [
+    "对达尔文主义的批判（B546）。",
+    "习性与无意识的记忆：获得性遗传式的思路（通说）。",
+    "生命力与目的论（B546）。"
+  ],
+  "influence": [
+    {
+      "text": "《Samuel Butler — Encyclopaedia Britannica》（B546）：\"Darwin had not really explained evolution at all, Butler reasoned, because he had not accounted for the variations on which natural selection worked.\"",
+      "source": "B546"
+    },
+    {
+      "text": "B546：\"He thus restored teleology to a world from which purpose had been excluded by Darwin, but instead of attributing the purpose to God he placed it within the creatures themselves as the life force.\"",
+      "source": "B546"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "19 世纪进化论争论的背景。"
+    ],
+    "editions": [
+      "通行中译《生命与习惯》（译名与版本待核）。",
+      "英文原版 Life and Habit（1878）（B546）。"
+    ],
+    "order": "可与《埃瑞璜》中的“机器书”章节对读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "细节待核（B546 仅载其对达尔文的批评）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B546"
+  ],
+  "year_source": "B546",
+  "author_source": "B546",
+  "related_works": [
+    "airuihuang",
+    "aodexiandenvzuozhe",
+    "gongpinggang"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "生命与习惯",
+    "cards": [
+      {
+        "title": "1878",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "进化论著作"
+      },
+      {
+        "title": "对象",
+        "text": "达尔文主义"
+      },
+      {
+        "title": "核心",
+        "text": "习性与无意识记忆"
+      }
+    ]
+  }
+}
