@@ -1,0 +1,89 @@
+{
+  "id": "xingyunerpeierdelvxing",
+  "title": "幸运儿佩尔的旅行",
+  "original_title": "Lucky Peter’s Travels",
+  "region": "瑞典",
+  "era": "近代",
+  "era_detail": "19世纪80年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "瑞典语",
+  "author_id": "strindberg",
+  "author_name": "斯特林堡",
+  "year_display": "1881年",
+  "year_sort": 1881,
+  "background": [
+    "成书（B535）：\"He also wrote more plays, of which Lucky Peter’s Travels (1881) contains the most biting social criticism.\""
+  ],
+  "outline": [
+    "1881 年出版（B535）。",
+    "在斯特林堡此期的剧作中，它包含最尖刻的社会批评（B535）。",
+    "情节与人物 B535 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "幸运儿佩尔",
+      "identity": "主人公（据书名）",
+      "note": "B535 未载经历，待核"
+    }
+  ],
+  "themes": [
+    "社会批评（B535）。",
+    "旅行（据书名推断，待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《August Strindberg — Encyclopaedia Britannica》（B535）：\"He also wrote more plays, of which Lucky Peter’s Travels (1881) contains the most biting social criticism.\"",
+      "source": "B535"
+    },
+    {
+      "text": "B535：与《新王国》（1882）同属斯特林堡 19 世纪 80 年代初的讽刺作品。",
+      "source": "B535"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B535 未载内容信息，阅读难点待核。"
+    ],
+    "editions": [
+      "通行中译《幸运儿佩尔的旅行》（译名与版本待核）。",
+      "瑞典文原版（B535 未载原题；英译题 Lucky Peter’s Travels，1881）。"
+    ],
+    "order": "可与《红房间》《新王国》一起读。"
+  },
+  "pending": [
+    "通行中译名与版本待核；原题与体裁细节 B535 未载。",
+    "情节与人物待核（B535 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B535"
+  ],
+  "year_source": "B535",
+  "author_source": "B535",
+  "related_works": [
+    "aoluofulaoshi",
+    "fuqin",
+    "hongfangjian"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "幸运儿佩尔的旅行",
+    "cards": [
+      {
+        "title": "1881",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "戏剧"
+      },
+      {
+        "title": "特点",
+        "text": "最尖刻的社会批评"
+      }
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "xinwangguo",
+  "title": "新王国",
+  "original_title": "Det nya riket",
+  "region": "瑞典",
+  "era": "近代",
+  "era_detail": "19世纪80年代",
+  "genre": "讽刺作品",
+  "genre_group": "散文",
+  "language": "瑞典语",
+  "author_id": "strindberg",
+  "author_name": "斯特林堡",
+  "year_display": "1882年",
+  "year_sort": 1882,
+  "background": [
+    "成书（B535）：\"In 1883, the year after he published Det nya riket (“The New Kingdom”), a withering satire on contemporary Sweden, Strindberg left Stockholm with his family and for six years moved restlessly about the Continent.\""
+  ],
+  "outline": [
+    "1882 年出版；英译题为 The New Kingdom（B535）。",
+    "对当代瑞典的一篇尖刻的讽刺（B535）。",
+    "次年（1883 年）斯特林堡便携家离开斯德哥尔摩，在欧洲大陆辗转六年（B535）。",
+    "内容细节与体裁 B535 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B535 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "对当代瑞典的讽刺（B535）。",
+    "流亡：出版次年离开瑞典（B535，就背景而言）。"
+  ],
+  "influence": [
+    {
+      "text": "《August Strindberg — Encyclopaedia Britannica》（B535）：\"Det nya riket (“The New Kingdom”), a withering satire on contemporary Sweden\"",
+      "source": "B535"
+    },
+    {
+      "text": "B535：\"Strindberg left Stockholm with his family and for six years moved restlessly about the Continent.\"（出版次年）",
+      "source": "B535"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "19 世纪 80 年代瑞典社会与政治的背景。"
+    ],
+    "editions": [
+      "暂译《新王国》（通行中译名与版本待核）。",
+      "瑞典文原版 Det nya riket（1882）（B535 未载英译出版信息）。"
+    ],
+    "order": "可与《红房间》一起读。"
+  },
+  "pending": [
+    "通行中译名与版本待核；体裁 B535 未明示，暂定为讽刺作品。",
+    "内容待核（B535 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B535"
+  ],
+  "year_source": "B535",
+  "author_source": "B535",
+  "related_works": [
+    "aoluofulaoshi",
+    "fuqin",
+    "hongfangjian"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "新王国",
+    "cards": [
+      {
+        "title": "1882",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "讽刺作品"
+      },
+      {
+        "title": "对象",
+        "text": "当代瑞典"
+      },
+      {
+        "title": "次年",
+        "text": "离开瑞典"
+      }
+    ]
+  }
+}

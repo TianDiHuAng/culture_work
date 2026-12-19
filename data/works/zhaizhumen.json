@@ -1,0 +1,95 @@
+{
+  "id": "zhaizhumen",
+  "title": "债主们",
+  "original_title": "Creditors",
+  "region": "瑞典",
+  "era": "近代",
+  "era_detail": "19世纪80年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "瑞典语",
+  "author_id": "strindberg",
+  "author_name": "斯特林堡",
+  "year_display": "1888年",
+  "year_sort": 1888,
+  "background": [
+    "地位（B535）：\"His chief works include The Father (1887), Miss Julie (1888), Creditors (1888), A Dream Play (1902), and The Ghost Sonata (1907).\"",
+    "成书（B535）：\"the conflict between the sexes inspired some of the outstanding works written at this time, such as The Father, Miss Julie, and The Creditors.\""
+  ],
+  "outline": [
+    "1888 年出版，被 B535 列为主要作品之一（正文另作 The Creditors）（B535）。",
+    "两性之间的冲突激发了这一时期的杰出作品，《债主们》是其中之一（B535）。",
+    "这些作品都是在对社会习俗的全面反叛中写成的，并把戏剧自然主义的技巧与斯特林堡自己的心理学观念结合起来（B535）。",
+    "情节与人物 B535 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B535 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "两性冲突（B535）。",
+    "自然主义戏剧（B535）。"
+  ],
+  "influence": [
+    {
+      "text": "《August Strindberg — Encyclopaedia Britannica》（B535）：\"His chief works include The Father (1887), Miss Julie (1888), Creditors (1888), A Dream Play (1902), and The Ghost Sonata (1907).\"",
+      "source": "B535"
+    },
+    {
+      "text": "B535：\"All of these were written in total revolt against contemporary social conventions.\"",
+      "source": "B535"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B535 未载更多情节信息，阅读难点待核。"
+    ],
+    "editions": [
+      "通行中译《债主们》（译名与版本待核；或译《债权人》）。",
+      "瑞典文原版（B535 未载原题；英译题 Creditors，1888）。"
+    ],
+    "order": "可与《父亲》《朱丽小姐》一起读。"
+  },
+  "pending": [
+    "通行中译名与版本待核；原题 B535 未载。",
+    "情节与人物待核（B535 仅载总体评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B535"
+  ],
+  "year_source": "B535",
+  "author_source": "B535",
+  "related_works": [
+    "aoluofulaoshi",
+    "fuqin",
+    "hongfangjian"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "债主们",
+    "cards": [
+      {
+        "title": "1888",
+        "text": "出版"
+      },
+      {
+        "title": "主要作品",
+        "text": "B535"
+      },
+      {
+        "title": "主题",
+        "text": "两性冲突"
+      },
+      {
+        "title": "手法",
+        "text": "自然主义与心理"
+      }
+    ]
+  }
+}

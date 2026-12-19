@@ -1,0 +1,99 @@
+{
+  "id": "aoluofulaoshi",
+  "title": "奥洛夫老师",
+  "original_title": "Mäster Olof",
+  "region": "瑞典",
+  "era": "近代",
+  "era_detail": "19世纪70年代",
+  "genre": "历史剧",
+  "genre_group": "戏剧",
+  "language": "瑞典语",
+  "author_id": "strindberg",
+  "author_name": "斯特林堡",
+  "year_display": "1872年（出版）",
+  "year_sort": 1872,
+  "background": [
+    "成书（B535）：\"Meanwhile he struggled to complete his first important work, the historical drama Mäster Olof (published in 1872), on the theme of the Swedish Reformation, influenced by Shakespeare and by Henrik Ibsen’s Brand.\"",
+    "遭遇与地位（B535）：\"The Royal Theatre’s rejection of Mäster Olof deepened his pessimism and sharpened his contempt for official institutions and traditions. For several years he continued revising the play—later recognized as the first modern Swedish drama—thus delaying his development as a dramatist of contemporary problems.\""
+  ],
+  "outline": [
+    "1872 年出版（B535）。",
+    "斯特林堡的第一部重要作品，一部以瑞典宗教改革为主题的历史剧，受莎士比亚与易卜生《布朗德》的影响（B535）。",
+    "皇家剧院拒演此剧，加深了他的悲观，也加深了他对官方制度与传统的蔑视（B535）。",
+    "此后数年他不断修改此剧——它后来被公认为第一部现代瑞典戏剧——这也延误了他作为当代问题剧作家的发展（B535）。",
+    "情节与人物 B535 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "奥洛夫老师",
+      "identity": "主人公（据书名）",
+      "note": "与瑞典宗教改革相关；B535 未载经历"
+    }
+  ],
+  "themes": [
+    "瑞典宗教改革（B535）。",
+    "与官方制度冲突的历史题材（B535）。"
+  ],
+  "influence": [
+    {
+      "text": "《August Strindberg — Encyclopaedia Britannica》（B535）：\"his first important work, the historical drama Mäster Olof (published in 1872), on the theme of the Swedish Reformation, influenced by Shakespeare and by Henrik Ibsen’s Brand.\"",
+      "source": "B535"
+    },
+    {
+      "text": "B535：\"later recognized as the first modern Swedish drama\"（后来被公认为第一部现代瑞典戏剧）。",
+      "source": "B535"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "16 世纪瑞典宗教改革的历史背景。"
+    ],
+    "editions": [
+      "通行中译《奥洛夫老师》（译名与版本待核）。",
+      "瑞典文原版 Mäster Olof（1872 年出版）（B535）。"
+    ],
+    "order": "斯特林堡的起点，可在其自然主义剧作之前或之后读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节与人物待核（B535 仅载成书经过与地位）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B535"
+  ],
+  "year_source": "B535",
+  "author_source": "B535",
+  "related_works": [
+    "fuqin",
+    "hongfangjian",
+    "jiehunji"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "奥洛夫老师",
+    "root": {
+      "label": "第一部重要作品"
+    },
+    "children": [
+      {
+        "label": "1872",
+        "sub": "出版"
+      },
+      {
+        "label": "主题",
+        "sub": "瑞典宗教改革"
+      },
+      {
+        "label": "皇家剧院",
+        "sub": "拒演"
+      },
+      {
+        "label": "地位",
+        "sub": "瑞典现代戏剧之始"
+      }
+    ]
+  }
+}

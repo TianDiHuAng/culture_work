@@ -1,0 +1,110 @@
+{
+  "id": "nupudederzi",
+  "title": "女仆的儿子",
+  "original_title": "Tjänstekvinnans son",
+  "region": "瑞典",
+  "era": "近代",
+  "era_detail": "19世纪80年代",
+  "genre": "自传",
+  "genre_group": "散文",
+  "language": "瑞典语",
+  "author_id": "strindberg",
+  "author_name": "斯特林堡",
+  "year_display": "1886—1887年",
+  "year_sort": 1886,
+  "background": [
+    "成书（B535）：\"His childhood was marred by emotional insecurity, poverty, his grandmother’s religious fanaticism, and neglect, as he relates in his remarkable autobiography Tjänstekvinnans son (1886–87; The Son of a Servant, 1913).\""
+  ],
+  "outline": [
+    "1886 至 1887 年出版；英译本题为 The Son of a Servant（1913）（B535）。",
+    "斯特林堡出色的自传（B535）。",
+    "书中讲述了他的童年：情感上的不安全感、贫穷、祖母的宗教狂热与被忽视（B535）。",
+    "他的父亲卡尔·奥斯卡·斯特林堡是破了产的贵族，做轮船公司代理人；母亲曾是女招待（B535）。",
+    "具体篇章 B535 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "斯特林堡",
+      "identity": "作者、叙述者",
+      "note": "回顾自己不安的童年（B535）"
+    },
+    {
+      "name": "卡尔·奥斯卡·斯特林堡",
+      "identity": "作者的父亲",
+      "note": "破了产的贵族，做轮船公司代理人（B535）"
+    },
+    {
+      "name": "母亲",
+      "identity": "人物",
+      "note": "曾是女招待（B535 未载姓名）"
+    },
+    {
+      "name": "祖母",
+      "identity": "人物",
+      "note": "宗教狂热（B535）"
+    }
+  ],
+  "themes": [
+    "童年创伤：不安全感、贫穷与忽视（B535）。",
+    "出身：女仆的儿子（据书名）。"
+  ],
+  "influence": [
+    {
+      "text": "《August Strindberg — Encyclopaedia Britannica》（B535）：\"his remarkable autobiography Tjänstekvinnans son (1886–87; The Son of a Servant, 1913)\"",
+      "source": "B535"
+    },
+    {
+      "text": "B535：\"His childhood was marred by emotional insecurity, poverty, his grandmother’s religious fanaticism, and neglect.\"",
+      "source": "B535"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "自传的篇幅与 19 世纪瑞典的社会背景。"
+    ],
+    "editions": [
+      "通行中译《女仆的儿子》（译名与版本待核）。",
+      "瑞典文原版 Tjänstekvinnans son（1886—1887）；英译 The Son of a Servant（1913）（B535）。"
+    ],
+    "order": "了解斯特林堡生平与心理的第一手材料。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "具体篇章待核（B535 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B535"
+  ],
+  "year_source": "B535",
+  "author_source": "B535",
+  "related_works": [
+    "aoluofulaoshi",
+    "fuqin",
+    "hongfangjian"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "女仆的儿子",
+    "cards": [
+      {
+        "title": "1886—1887",
+        "text": "出版"
+      },
+      {
+        "title": "自传",
+        "text": "B535"
+      },
+      {
+        "title": "内容",
+        "text": "不幸的童年"
+      },
+      {
+        "title": "英译本",
+        "text": "1913年"
+      }
+    ]
+  }
+}

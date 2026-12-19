@@ -1,0 +1,95 @@
+{
+  "id": "hongfangjian",
+  "title": "红房间",
+  "original_title": "The Red Room",
+  "region": "瑞典",
+  "era": "近代",
+  "era_detail": "19世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "瑞典语",
+  "author_id": "strindberg",
+  "author_name": "斯特林堡",
+  "year_display": "1879年",
+  "year_sort": 1879,
+  "background": [
+    "成书（B535）：\"At first, however, marriage stimulated his writing, and in 1879 he published his first novel, The Red Room, a satirical account of abuses and frauds in Stockholm society: this was something new in Swedish fiction and made its author nationally famous.\""
+  ],
+  "outline": [
+    "1879 年出版（B535）。",
+    "斯特林堡的第一部小说，讽刺地记述了斯德哥尔摩社会中的种种弊端与欺诈（B535）。",
+    "这在瑞典小说中是新东西，使作者全国闻名（B535）。",
+    "写作受到婚姻的激励（B535）。",
+    "情节与人物 B535 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B535 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "社会讽刺：弊端与欺诈（B535）。",
+    "瑞典小说中的新事物（B535）。"
+  ],
+  "influence": [
+    {
+      "text": "《August Strindberg — Encyclopaedia Britannica》（B535）：\"in 1879 he published his first novel, The Red Room, a satirical account of abuses and frauds in Stockholm society: this was something new in Swedish fiction and made its author nationally famous.\"",
+      "source": "B535"
+    },
+    {
+      "text": "B535：\"this was something new in Swedish fiction and made its author nationally famous.\"",
+      "source": "B535"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "19 世纪斯德哥尔摩社会生活的背景。"
+    ],
+    "editions": [
+      "通行中译《红房间》（译名与版本待核）。",
+      "瑞典文原版（B535 未载原题；英译题 The Red Room，1879）。"
+    ],
+    "order": "斯特林堡小说的入口。"
+  },
+  "pending": [
+    "通行中译名与版本待核；瑞典文原题 B535 未载。",
+    "情节与人物待核（B535 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B535"
+  ],
+  "year_source": "B535",
+  "author_source": "B535",
+  "related_works": [
+    "aoluofulaoshi",
+    "fuqin",
+    "jiehunji"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "红房间",
+    "cards": [
+      {
+        "title": "1879",
+        "text": "出版"
+      },
+      {
+        "title": "第一部小说",
+        "text": "讽刺"
+      },
+      {
+        "title": "对象",
+        "text": "斯德哥尔摩社会"
+      },
+      {
+        "title": "效果",
+        "text": "全国闻名"
+      }
+    ]
+  }
+}

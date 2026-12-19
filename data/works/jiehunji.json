@@ -1,0 +1,94 @@
+{
+  "id": "jiehunji",
+  "title": "结婚集",
+  "original_title": "Married",
+  "region": "瑞典",
+  "era": "近代",
+  "era_detail": "19世纪80年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "瑞典语",
+  "author_id": "strindberg",
+  "author_name": "斯特林堡",
+  "year_display": "1884年",
+  "year_sort": 1884,
+  "background": [
+    "成书（B535）：\"The publication in 1884 of the first volume of his collected stories, Married, led to a prosecution for blasphemy. He was acquitted, but the case affected his mind, and he imagined himself persecuted, even by Siri.\""
+  ],
+  "outline": [
+    "1884 年出版的是短篇集的第一卷（B535）。",
+    "此书的出版招致一桩亵渎罪的起诉（B535）。",
+    "他被判无罪，但此案影响了他的精神，他觉得自己受人迫害，甚至连西里也被他列入其中（B535）。",
+    "篇目与内容 B535 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B535 未载人物姓名与身份"
+    }
+  ],
+  "themes": [
+    "婚姻（据书名与短篇集的性质推断，待核）。",
+    "宗教与亵渎：出版引发的风波（B535）。"
+  ],
+  "influence": [
+    {
+      "text": "《August Strindberg — Encyclopaedia Britannica》（B535）：\"The publication in 1884 of the first volume of his collected stories, Married, led to a prosecution for blasphemy.\"",
+      "source": "B535"
+    },
+    {
+      "text": "B535：\"He was acquitted, but the case affected his mind, and he imagined himself persecuted, even by Siri.\"",
+      "source": "B535"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B535 未载篇目与内容，阅读难点待核。"
+    ],
+    "editions": [
+      "通行中译《结婚集》（译名与版本待核）。",
+      "瑞典文原版（B535 未载原题；英译题 Married，1884 年出第一卷）。"
+    ],
+    "order": "斯特林堡 19 世纪 80 年代短篇的代表，可与自传《女仆的儿子》对读。"
+  },
+  "pending": [
+    "通行中译名与版本待核；原题 B535 未载。",
+    "篇目与内容待核（B535 仅载出版风波）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B535"
+  ],
+  "year_source": "B535",
+  "author_source": "B535",
+  "related_works": [
+    "aoluofulaoshi",
+    "fuqin",
+    "hongfangjian"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "结婚集",
+    "cards": [
+      {
+        "title": "1884",
+        "text": "第一卷出版"
+      },
+      {
+        "title": "短篇集",
+        "text": "第一卷"
+      },
+      {
+        "title": "风波",
+        "text": "亵渎罪起诉"
+      },
+      {
+        "title": "结果",
+        "text": "无罪开释"
+      }
+    ]
+  }
+}
