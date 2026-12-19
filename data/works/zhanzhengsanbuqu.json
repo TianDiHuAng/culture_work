@@ -1,0 +1,107 @@
+{
+  "id": "zhanzhengsanbuqu",
+  "title": "二战三部曲",
+  "original_title": "Men at Arms（1952）、Officers and Gentlemen（1955）、Unconditional Surrender（1961）；通称 Sword of Honour（《荣誉之剑》）",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪50—60年代",
+  "genre": "系列小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "yifulinwo",
+  "author_name": "伊夫林·沃",
+  "year_display": "1952—1961年（三部曲）",
+  "year_sort": 1952,
+  "background": [
+    "成书（B556）：\"In a trilogy—Men at Arms (1952), Officers and Gentlemen (1955), and Unconditional Surrender (1961)—he analyzed the character of World War II, in particular its relationship with the eternal struggle between good and evil and the temporal struggle between civilization and barbarism.\"",
+    "沃在第二次世界大战期间曾在皇家海军陆战队和皇家近卫骑兵团服役，1944 年加入英国驻南斯拉夫游击队的军事使团（B556）。"
+  ],
+  "outline": [
+    "三部曲，由 Men at Arms（1952）、Officers and Gentlemen（1955）和 Unconditional Surrender（1961）组成（B556）。",
+    "沃在三部曲中分析第二次世界大战的性质，特别是它与善恶之间的永恒斗争、文明与野蛮之间的现世斗争的关系（B556）。",
+    "各部情节 B556 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "伊夫林·沃",
+      "identity": "作者",
+      "note": "二战期间服役，战后写成三部曲（B556）。"
+    },
+    {
+      "name": "三部曲的主人公",
+      "identity": "待核",
+      "note": "B556 未载姓名与情节。"
+    }
+  ],
+  "themes": [
+    "第二次世界大战的性质（B556）。",
+    "善与恶、文明与野蛮的斗争（B556）。"
+  ],
+  "influence": [
+    {
+      "text": "《Evelyn Waugh — Encyclopaedia Britannica》（B556）：\"In a trilogy—Men at Arms (1952), Officers and Gentlemen (1955), and Unconditional Surrender (1961)—he analyzed the character of World War II, in particular its relationship with the eternal struggle between good and evil and the temporal struggle between civilization and barbarism.\"",
+      "source": "B556"
+    },
+    {
+      "text": "B556：三部曲属于战争期间沃转向更严肃、更有雄心的作品之列。",
+      "source": "B556"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "三部篇幅长，军事背景与宗教寓意交织。"
+    ],
+    "editions": [
+      "通行中译名《荣誉之剑》及各部译名待核。",
+      "英文原版三部 1952—1961 年出版（B556）。"
+    ],
+    "order": "按 Men at Arms、Officers and Gentlemen、Unconditional Surrender 的顺序读。"
+  },
+  "pending": [
+    "各部通行中译名与版本待核；“荣誉之剑”为通称。",
+    "三部曲合成一页；各部情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B556"
+  ],
+  "year_source": "B556",
+  "author_source": "B556",
+  "related_works": [
+    "beiaideren",
+    "beibidetiqu",
+    "dujianxinwen"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "二战三部曲",
+    "cards": [
+      {
+        "title": "1952",
+        "text": "Men at Arms"
+      },
+      {
+        "title": "1955",
+        "text": "Officers and Gentlemen"
+      },
+      {
+        "title": "1961",
+        "text": "Unconditional Surrender"
+      },
+      {
+        "title": "分析",
+        "text": "二战的性质"
+      },
+      {
+        "title": "永恒之争",
+        "text": "善与恶"
+      },
+      {
+        "title": "现世之争",
+        "text": "文明与野蛮"
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "jiudichongyou",
+  "title": "旧地重游",
+  "original_title": "Brideshead Revisited",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "yifulinwo",
+  "author_name": "伊夫林·沃",
+  "year_display": "1945年",
+  "year_sort": 1945,
+  "background": [
+    "成书（B556）：\"During the war Waugh’s writing took a more serious and ambitious turn. In Brideshead Revisited (1945) he studied the workings of providence and the recovery of faith among the members of a Roman Catholic landed family.\"",
+    "沃本人于 1930 年皈依罗马天主教（B556）。"
+  ],
+  "outline": [
+    "1945 年出版（B556）。",
+    "战争期间沃的写作转向更严肃、更有雄心的路子，此书是这一转向的代表（B556）。",
+    "小说考察一个罗马天主教地主家庭的成员中天意的运作与信仰的恢复（B556）。",
+    "人物姓名与情节细节 B556 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "伊夫林·沃",
+      "identity": "作者",
+      "note": "1930 年皈依罗马天主教（B556）。"
+    },
+    {
+      "name": "地主家庭的成员",
+      "identity": "主人公群",
+      "note": "一个罗马天主教地主家庭的成员；B556 未载姓名。"
+    }
+  ],
+  "themes": [
+    "天意的运作（B556）。",
+    "信仰的恢复（B556）。"
+  ],
+  "influence": [
+    {
+      "text": "《Evelyn Waugh — Encyclopaedia Britannica》（B556）：\"In Brideshead Revisited (1945) he studied the workings of providence and the recovery of faith among the members of a Roman Catholic landed family.\"",
+      "source": "B556"
+    },
+    {
+      "text": "B556：与早期的讽刺小说不同，此书属于战争期间更严肃、更有雄心的作品。",
+      "source": "B556"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "天主教题材与天意的观念（B556）。"
+    ],
+    "editions": [
+      "通行中译《旧地重游》（另有译名《故园风雨后》，通说），版本待核。",
+      "英文原版 Brideshead Revisited（1945）（B556）。"
+    ],
+    "order": "沃的代表作之一，可在读完早期讽刺小说后读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "人物姓名与情节细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B556"
+  ],
+  "year_source": "B556",
+  "author_source": "B556",
+  "related_works": [
+    "beiaideren",
+    "beibidetiqu",
+    "dujianxinwen"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "旧地重游",
+    "root": {
+      "label": "《旧地重游》"
+    },
+    "children": [
+      {
+        "label": "题材",
+        "sub": "天主教地主家庭"
+      },
+      {
+        "label": "天意",
+        "sub": "在家庭成员中运作"
+      },
+      {
+        "label": "信仰",
+        "sub": "失而复得"
+      },
+      {
+        "label": "转折",
+        "sub": "更严肃、更有雄心"
+      }
+    ]
+  }
+}

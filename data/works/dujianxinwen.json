@@ -1,0 +1,101 @@
+{
+  "id": "dujianxinwen",
+  "title": "独家新闻",
+  "original_title": "Scoop",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "yifulinwo",
+  "author_name": "伊夫林·沃",
+  "year_display": "1938年",
+  "year_sort": 1938,
+  "background": [
+    "成书（B556）：\"Those written before 1939 may be described as satirical. The most noteworthy are Decline and Fall (1928), Vile Bodies (1930), Black Mischief (1932), A Handful of Dust (1934), and Scoop (1938).\""
+  ],
+  "outline": [
+    "1938 年出版，是沃 1939 年以前最值得注意的讽刺小说中最后的一部（B556）。",
+    "情节内容 B556 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "伊夫林·沃",
+      "identity": "作者",
+      "note": "很快以尖刻的机智和精湛的技巧赢得广泛声誉（B556）。"
+    },
+    {
+      "name": "主人公",
+      "identity": "待核",
+      "note": "B556 未载姓名与情节。"
+    }
+  ],
+  "themes": [
+    "讽刺（B556）。",
+    "取自亲身经历的素材（B556）。"
+  ],
+  "influence": [
+    {
+      "text": "《Evelyn Waugh — Encyclopaedia Britannica》（B556）：\"The most noteworthy are Decline and Fall (1928), Vile Bodies (1930), Black Mischief (1932), A Handful of Dust (1934), and Scoop (1938).\"",
+      "source": "B556"
+    },
+    {
+      "text": "B556：十年后的《被爱的人》（1948）仍是同一讽刺路数的作品。",
+      "source": "B556"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "尖刻的讽刺笔法（B556）。"
+    ],
+    "editions": [
+      "通行中译名《独家新闻》与版本待核。",
+      "英文原版 Scoop（1938）（B556）。"
+    ],
+    "order": "沃早期讽刺小说的代表作之一。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节待核（B556 仅列为最值得注意的讽刺小说之一）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B556"
+  ],
+  "year_source": "B556",
+  "author_source": "B556",
+  "related_works": [
+    "beiaideren",
+    "beibidetiqu",
+    "hailunna"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "独家新闻",
+    "cards": [
+      {
+        "title": "1938",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "讽刺小说"
+      },
+      {
+        "title": "地位",
+        "text": "1939 年前最值得注意的"
+      },
+      {
+        "title": "笔法",
+        "text": "高度打磨、精确"
+      },
+      {
+        "title": "素材",
+        "text": "亲身经历"
+      }
+    ]
+  }
+}

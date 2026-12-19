@@ -1,0 +1,92 @@
+{
+  "id": "yizhibanjie",
+  "title": "一知半解",
+  "original_title": "A Little Learning",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "自传",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "yifulinwo",
+  "author_name": "伊夫林·沃",
+  "year_display": "1964年",
+  "year_sort": 1964,
+  "background": [
+    "成书（B556）：\"the first part of an autobiography, A Little Learning (1964)\""
+  ],
+  "outline": [
+    "1964 年出版，是沃自传的第一部分（B556）。",
+    "内容细节 B556 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "伊夫林·沃",
+      "identity": "作者",
+      "note": "晚年出版自传的第一部分（B556）。"
+    }
+  ],
+  "themes": [
+    "B556 未载内容，待核。",
+    "自传（B556）。"
+  ],
+  "influence": [
+    {
+      "text": "《Evelyn Waugh — Encyclopaedia Britannica》（B556）：\"the first part of an autobiography, A Little Learning (1964)\"",
+      "source": "B556"
+    },
+    {
+      "text": "B556：沃日记（Michael Davie 编）1976 年初版、1995 年再版；Mark Amory 编的书信选 1980 年出版。",
+      "source": "B556"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B556 仅载一句）。"
+    ],
+    "editions": [
+      "通行中译《一知半解》（版本待核）。",
+      "英文原版 A Little Learning（1964）（B556）。"
+    ],
+    "order": "了解沃生平的入口。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "内容待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B556"
+  ],
+  "year_source": "B556",
+  "author_source": "B556",
+  "related_works": [
+    "beiaideren",
+    "beibidetiqu",
+    "dujianxinwen"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "一知半解",
+    "cards": [
+      {
+        "title": "1964",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "自传"
+      },
+      {
+        "title": "地位",
+        "text": "自传的第一部"
+      },
+      {
+        "title": "此前",
+        "text": "罗纳德·诺克斯传 1959"
+      }
+    ]
+  }
+}

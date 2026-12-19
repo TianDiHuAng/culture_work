@@ -1,0 +1,98 @@
+{
+  "id": "beiaideren",
+  "title": "被爱的人",
+  "original_title": "The Loved One",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "yifulinwo",
+  "author_name": "伊夫林·沃",
+  "year_display": "1948年",
+  "year_sort": 1948,
+  "background": [
+    "成书（B556）：\"A later work in that vein is The Loved One (1948), a satire on the morticians’ industry in California.\""
+  ],
+  "outline": [
+    "1948 年出版（B556）。",
+    "是对加利福尼亚殡葬业的讽刺，属于沃早期讽刺小说一路的后期作品（B556）。",
+    "情节内容 B556 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "伊夫林·沃",
+      "identity": "作者",
+      "note": "战后回到早期讽刺小说的路数（B556）。"
+    },
+    {
+      "name": "主人公",
+      "identity": "待核",
+      "note": "B556 未载姓名与情节。"
+    }
+  ],
+  "themes": [
+    "对殡葬业的讽刺（B556）。",
+    "加利福尼亚（B556）。"
+  ],
+  "influence": [
+    {
+      "text": "《Evelyn Waugh — Encyclopaedia Britannica》（B556）：\"A later work in that vein is The Loved One (1948), a satire on the morticians’ industry in California.\"",
+      "source": "B556"
+    },
+    {
+      "text": "B556：它介于《旧地重游》（1945）与《海伦娜》（1950）之间，但笔法仍属讽刺。",
+      "source": "B556"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "讽刺的对象是美国的殡葬业，须略知其背景。"
+    ],
+    "editions": [
+      "通行中译名《被爱的人》为暂译，版本待核。",
+      "英文原版 The Loved One（1948）（B556）。"
+    ],
+    "order": "可与早期讽刺小说连读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B556"
+  ],
+  "year_source": "B556",
+  "author_source": "B556",
+  "related_works": [
+    "beibidetiqu",
+    "dujianxinwen",
+    "hailunna"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "被爱的人",
+    "cards": [
+      {
+        "title": "1948",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "讽刺小说"
+      },
+      {
+        "title": "对象",
+        "text": "加利福尼亚的殡葬业"
+      },
+      {
+        "title": "路数",
+        "text": "同早期的讽刺小说"
+      }
+    ]
+  }
+}
