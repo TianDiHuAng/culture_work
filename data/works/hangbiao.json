@@ -1,0 +1,94 @@
+{
+  "id": "hangbiao",
+  "title": "航标",
+  "original_title": "Amers",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "法语",
+  "author_id": "shengqiongpeisi",
+  "author_name": "圣琼·佩斯",
+  "year_display": "1957年",
+  "year_sort": 1957,
+  "background": [
+    "成书（B539）：\"In the poems written in exile—Exile (1942; Exile, and Other Poems), Vents (1946; Winds), Amers (1957; Seamarks), Chronique (1960), and Oiseaux (1962; Birds)—he achieved a deeply personal note.\"",
+    "背景（B539）：\"He returned to France in 1957.\""
+  ],
+  "outline": [
+    "1957 年出版；英译题 Seamarks（B539）。",
+    "B539 把它列为佩斯“流亡中写的诗”之一，并称这些诗达到了深切个人化的音调；而其出版之年（1957）正是他回到法国之年（B539）。",
+    "篇目与内容 B539 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "佩斯",
+      "identity": "抒情主人公（据体裁推断）",
+      "note": "B539 未载具体形象"
+    }
+  ],
+  "themes": [
+    "海与航行（据英译题 Seamarks，待核）。",
+    "深切个人化的音调（B539）。"
+  ],
+  "influence": [
+    {
+      "text": "《Saint-John Perse — Encyclopaedia Britannica》（B539）：\"In the poems written in exile—Exile (1942; Exile, and Other Poems), Vents (1946; Winds), Amers (1957; Seamarks), Chronique (1960), and Oiseaux (1962; Birds)—he achieved a deeply personal note.\"",
+      "source": "B539"
+    },
+    {
+      "text": "B539：\"The language of his poetry, admired especially by poets for its precision and purity, is difficult, and he made little appeal to the general public.\"",
+      "source": "B539"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "艰深的语言；B539 称其诗对普通读者吸引力不大。"
+    ],
+    "editions": [
+      "通行中译《航标》（译名与版本待核）。",
+      "法文原版 Amers（1957）；英译题 Seamarks（B539）。"
+    ],
+    "order": "可与《风》一起读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "篇目与内容待核（B539 仅给出流亡时期诗作的总体评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B539"
+  ],
+  "year_source": "B539",
+  "author_source": "B539",
+  "related_works": [
+    "anabasi",
+    "feng",
+    "jinianshi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "航标",
+    "cards": [
+      {
+        "title": "1957",
+        "text": "出版"
+      },
+      {
+        "title": "同年",
+        "text": "回到法国"
+      },
+      {
+        "title": "体裁",
+        "text": "诗"
+      },
+      {
+        "title": "英译题",
+        "text": "Seamarks"
+      }
+    ]
+  }
+}

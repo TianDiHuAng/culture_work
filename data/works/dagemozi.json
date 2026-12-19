@@ -1,0 +1,99 @@
+{
+  "id": "dagemozi",
+  "title": "大个子莫兰",
+  "original_title": "Le Grand Meaulnes",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪10年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "alanfuniye",
+  "author_name": "阿兰-傅尼埃",
+  "year_display": "1913年",
+  "year_sort": 1913,
+  "background": [
+    "成书（B538）：\"Based on his happy childhood in a remote village in central France, Alain-Fournier’s novel reflects his longing for a lost world of delight.\"",
+    "地位（B538）：\"a French writer whose only completed novel, Le Grand Meaulnes (1913; The Wanderer, or The Lost Domain), is a modern classic.\""
+  ],
+  "outline": [
+    "1913 年出版；英译题 The Wanderer 或 The Lost Domain（B538）。",
+    "阿兰-傅尼埃唯一完成的小说，被称为现代经典（B538）。",
+    "小说以他在法国中部一个偏远村庄的快乐童年为基础，反映了他对一个失落的欢乐世界的渴望（B538）。",
+    "主人公是一个理想主义而又有力的男学生，他离家出走，在一座破败乡舍的儿童聚会上遇见一位美丽的姑娘（B538）。",
+    "小说其余部分写他寻找她和那座房子的过程，以及他在那里体验过的惊奇之情（B538）。",
+    "次要人物与结局 B538 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "男学生（莫兰）",
+      "identity": "主人公",
+      "note": "理想主义而又有力；离家出走，在儿童聚会上遇见美丽的姑娘（B538 未载姓名细节）"
+    },
+    {
+      "name": "美丽的姑娘",
+      "identity": "人物",
+      "note": "在破败乡舍的儿童聚会上与主人公相遇（B538 未载姓名）"
+    }
+  ],
+  "themes": [
+    "对一个失落的欢乐世界的渴望（B538）。",
+    "在写实观察的乡村背景上的超世怀旧（B538）。",
+    "寻找：对人与对旧地的追寻（B538）。"
+  ],
+  "influence": [
+    {
+      "text": "《Alain-Fournier — Encyclopaedia Britannica》（B538）：\"Its outstanding quality is evocation of an atmosphere of otherworldly nostalgia, against a realistically observed rural background.\"",
+      "source": "B538"
+    },
+    {
+      "text": "B538：\"a French writer whose only completed novel, Le Grand Meaulnes (1913; The Wanderer, or The Lost Domain), is a modern classic.\"",
+      "source": "B538"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "1910 年代法国外省生活的背景。"
+    ],
+    "editions": [
+      "通行中译《大个子莫兰》（或译《莫兰的奇遇》《大个子莫纳》，译名与版本待核）。",
+      "法文原版 Le Grand Meaulnes（1913）；英译题 The Wanderer 或 The Lost Domain（B538）。"
+    ],
+    "order": "法国现代小说的经典入门；作者只有这一部完成的小说。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "次要人物与结局待核（B538 仅载概述）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B538"
+  ],
+  "year_source": "B538",
+  "author_source": "B538",
+  "related_works": [],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "大个子莫兰",
+    "steps": [
+      {
+        "title": "童年",
+        "text": "法国中部乡村"
+      },
+      {
+        "title": "出走",
+        "text": "儿童聚会"
+      },
+      {
+        "title": "相遇",
+        "text": "美丽的姑娘"
+      },
+      {
+        "title": "寻找",
+        "text": "人与旧宅"
+      }
+    ]
+  }
+}
