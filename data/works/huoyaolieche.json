@@ -1,0 +1,98 @@
+{
+  "id": "huoyaolieche",
+  "title": "火药列车",
+  "original_title": "A Train of Powder",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "报道文集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "libeikaweisite",
+  "author_name": "丽贝卡·韦斯特",
+  "year_display": "1955年",
+  "year_sort": 1955,
+  "background": [
+    "成书（B554）：\"Her brilliant reports on the Nürnberg trials were collected in A Train of Powder (1955).\"",
+    "韦斯特也许最以她对 1945—1946 年纳粹战犯纽伦堡审判的报道知名（B554）。"
+  ],
+  "outline": [
+    "1955 年出版，收录韦斯特对纽伦堡审判的报道（B554）。",
+    "B554 称这些报道出色，并认为她也许最以此知名（B554）。",
+    "各篇内容 B554 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "丽贝卡·韦斯特",
+      "identity": "作者",
+      "note": "1945—1946 年报道纽伦堡审判（B554）。"
+    }
+  ],
+  "themes": [
+    "纳粹战犯的审判（B554）。",
+    "审判报道与社会观察（B554）。"
+  ],
+  "influence": [
+    {
+      "text": "《Rebecca West — Encyclopaedia Britannica》（B554）：\"Her brilliant reports on the Nürnberg trials were collected in A Train of Powder (1955).\"",
+      "source": "B554"
+    },
+    {
+      "text": "B554：韦斯特“perhaps best known for her reports on the Nürnberg trials of Nazi war criminals (1945–46)”。",
+      "source": "B554"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "涉及纽伦堡审判的历史背景。"
+    ],
+    "editions": [
+      "通行中译名《火药列车》为暂译，版本待核。",
+      "英文原版 A Train of Powder（1955）（B554）。"
+    ],
+    "order": "可与《叛国的含义》对读，同属审判报道。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "各篇内容待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B554"
+  ],
+  "year_source": "B554",
+  "author_source": "B554",
+  "related_works": [
+    "heiyangyuhuiying",
+    "henglizhanshipingzhuan",
+    "panguodehanyi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "火药列车",
+    "cards": [
+      {
+        "title": "1955",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "报道文集"
+      },
+      {
+        "title": "内容",
+        "text": "纽伦堡审判报道"
+      },
+      {
+        "title": "时期",
+        "text": "1945—1946 年"
+      },
+      {
+        "title": "评价",
+        "text": "出色的报道"
+      }
+    ]
+  }
+}

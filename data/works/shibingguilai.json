@@ -1,0 +1,101 @@
+{
+  "id": "shibingguilai",
+  "title": "士兵归来",
+  "original_title": "The Return of the Soldier",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪10年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "libeikaweisite",
+  "author_name": "丽贝卡·韦斯特",
+  "year_display": "1918年",
+  "year_sort": 1918,
+  "background": [
+    "成书（B554）：\"she then embarked on a career as a novelist with an outstanding—and Jamesian—novel, The Return of the Soldier (1918).\"",
+    "此前韦斯特已从 1911 年起投身新闻业，1916 年出版亨利·詹姆斯的批评性传记（B554）。"
+  ],
+  "outline": [
+    "1918 年出版，是韦斯特小说生涯的开端，B554 称之为一部杰出而“詹姆斯式的”小说（B554）。",
+    "小说写一个患弹震症的士兵从第一次世界大战归来（B554）。",
+    "它细致地探问性别与阶级、身份与记忆的问题（B554）。",
+    "人物姓名与情节细节 B554 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "归来的士兵",
+      "identity": "主人公",
+      "note": "患弹震症，从一战归来；B554 未载姓名。"
+    },
+    {
+      "name": "丽贝卡·韦斯特",
+      "identity": "作者",
+      "note": "以此书开始小说家生涯（B554）。"
+    }
+  ],
+  "themes": [
+    "战争创伤与归来（B554）。",
+    "性别与阶级（B554）。",
+    "身份与记忆（B554）。"
+  ],
+  "influence": [
+    {
+      "text": "《Rebecca West — Encyclopaedia Britannica》（B554）：\"Describing the return of a shell-shocked soldier from World War I, the novel subtly explores questions of gender and class, identity and memory.\"",
+      "source": "B554"
+    },
+    {
+      "text": "B554：韦斯特生前小说所受的关注远少于她的社会与文化写作；20 世纪末，女性主义批评家令人信服地指出，她的小说在形式上与同时代女性现代主义者的作品一样富于创新。",
+      "source": "B554"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "“詹姆斯式”的心理描写与含蓄的探问（B554）。"
+    ],
+    "editions": [
+      "通行中译《士兵归来》（版本待核）。",
+      "英文原版 The Return of the Soldier（1918）（B554）。"
+    ],
+    "order": "韦斯特小说的入口。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "人物姓名与情节细节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B554"
+  ],
+  "year_source": "B554",
+  "author_source": "B554",
+  "related_works": [
+    "heiyangyuhuiying",
+    "henglizhanshipingzhuan",
+    "huoyaolieche"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《士兵归来》",
+    "steps": [
+      {
+        "title": "归来",
+        "text": "患弹震症的士兵"
+      },
+      {
+        "title": "一战",
+        "text": "从战场回家"
+      },
+      {
+        "title": "探问",
+        "text": "性别与阶级"
+      },
+      {
+        "title": "追问",
+        "text": "身份与记忆"
+      }
+    ]
+  }
+}

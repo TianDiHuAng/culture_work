@@ -1,0 +1,98 @@
+{
+  "id": "heiyangyuhuiying",
+  "title": "黑羊与灰鹰",
+  "original_title": "Black Lamb and Grey Falcon（2 卷）",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "游记",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "libeikaweisite",
+  "author_name": "丽贝卡·韦斯特",
+  "year_display": "1942年",
+  "year_sort": 1942,
+  "background": [
+    "成书（B554）：\"In 1937 West visited Yugoslavia and later wrote Black Lamb and Grey Falcon, 2 vol. (1942), an examination of Balkan politics, culture, and history.\""
+  ],
+  "outline": [
+    "1942 年出版，两卷（B554）。",
+    "源于韦斯特 1937 年的南斯拉夫之行（B554）。",
+    "全书是对巴尔干政治、文化和历史的考察（B554）。",
+    "各章内容 B554 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "丽贝卡·韦斯特",
+      "identity": "作者",
+      "note": "1937 年访问南斯拉夫，其后写成此书（B554）。"
+    }
+  ],
+  "themes": [
+    "巴尔干的政治、文化与历史（B554）。",
+    "旅行见闻与历史考察的结合（B554）。"
+  ],
+  "influence": [
+    {
+      "text": "《Rebecca West — Encyclopaedia Britannica》（B554）：\"an examination of Balkan politics, culture, and history\"",
+      "source": "B554"
+    },
+    {
+      "text": "B554：韦斯特的社会与文化写作在她生前比小说更受关注，此书是其代表之一。",
+      "source": "B554"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "两卷篇幅大，涉及巴尔干历史与政治。"
+    ],
+    "editions": [
+      "通行中译《黑羊与灰鹰》（版本待核）。",
+      "英文原版 Black Lamb and Grey Falcon, 2 vol.（1942）（B554）。"
+    ],
+    "order": "韦斯特非虚构的代表作，可在读小说前后参看。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "各章内容待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B554"
+  ],
+  "year_source": "B554",
+  "author_source": "B554",
+  "related_works": [
+    "henglizhanshipingzhuan",
+    "huoyaolieche",
+    "panguodehanyi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "黑羊与灰鹰",
+    "cards": [
+      {
+        "title": "1942",
+        "text": "出版，两卷"
+      },
+      {
+        "title": "体裁",
+        "text": "游记/论著"
+      },
+      {
+        "title": "缘起",
+        "text": "1937 年访问南斯拉夫"
+      },
+      {
+        "title": "对象",
+        "text": "巴尔干"
+      },
+      {
+        "title": "内容",
+        "text": "政治、文化与历史"
+      }
+    ]
+  }
+}

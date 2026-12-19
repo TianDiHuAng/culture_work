@@ -1,0 +1,103 @@
+{
+  "id": "henglizhanshipingzhuan",
+  "title": "亨利·詹姆斯评传",
+  "original_title": "Henry James（书名 B554 未载，取通说）",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪10年代",
+  "genre": "文学批评",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "libeikaweisite",
+  "author_name": "丽贝卡·韦斯特",
+  "year_display": "1916年",
+  "year_sort": 1916,
+  "background": [
+    "成书（B554）：\"In 1916 she published a critical biography of Henry James that revealed something of her lively intellectual curiosity\"",
+    "韦斯特从 1911 年起投身新闻业，常为左翼报刊撰稿，以争取妇女参政闻名（B554）。"
+  ],
+  "outline": [
+    "1916 年出版，是一部关于亨利·詹姆斯的批评性传记（B554）。",
+    "B554 说它显示出她活泼的求知欲（B554）。",
+    "书名与内容 B554 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "亨利·詹姆斯",
+      "identity": "传主",
+      "note": "小说家；B554 仅称之为 Henry James，未载其身份。"
+    },
+    {
+      "name": "丽贝卡·韦斯特",
+      "identity": "作者",
+      "note": "两年后以《士兵归来》开始小说家生涯（B554）。"
+    }
+  ],
+  "themes": [
+    "亨利·詹姆斯研究（B554）。",
+    "批评性传记（B554）。"
+  ],
+  "influence": [
+    {
+      "text": "《Rebecca West — Encyclopaedia Britannica》（B554）：\"In 1916 she published a critical biography of Henry James that revealed something of her lively intellectual curiosity\"",
+      "source": "B554"
+    },
+    {
+      "text": "B554：库内另有亨利·詹姆斯的作家页，可对照阅读。",
+      "source": "B554"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B554 仅载一句）。"
+    ],
+    "editions": [
+      "通行中译《亨利·詹姆斯评传》为暂定书名，版本待核。",
+      "英文原版 Henry James（1916）（书名取通说）。"
+    ],
+    "order": "读韦斯特时可与其《士兵归来》对看，体会“詹姆斯式”的渊源。"
+  },
+  "pending": [
+    "书名取通说，通行译名与版本待核。",
+    "内容待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B554"
+  ],
+  "year_source": "B554",
+  "author_source": "B554",
+  "related_works": [
+    "heiyangyuhuiying",
+    "huoyaolieche",
+    "panguodehanyi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "亨利·詹姆斯评传",
+    "cards": [
+      {
+        "title": "1916",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "批评性传记"
+      },
+      {
+        "title": "对象",
+        "text": "亨利·詹姆斯"
+      },
+      {
+        "title": "显示",
+        "text": "活泼的求知欲"
+      },
+      {
+        "title": "之后",
+        "text": "转向小说"
+      }
+    ]
+  }
+}
