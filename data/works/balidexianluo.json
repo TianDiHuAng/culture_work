@@ -1,0 +1,97 @@
+{
+  "id": "balidexianluo",
+  "title": "巴黎的陷落",
+  "original_title": "Padeniye Parizha（英译 The Fall of Paris）",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "ailunbao",
+  "author_name": "伊利亚·爱伦堡",
+  "year_display": "1941年",
+  "year_sort": 1941,
+  "background": [
+    "成书（B565）：\"In 1941 he returned to the Soviet Union, where his Padeniye Parizha (The Fall of Paris)—a bitter attack on the West—was published that year, winning the 1942 Stalin Prize.\""
+  ],
+  "outline": [
+    "1941 年出版，同年爱伦堡回到苏联（B565）。",
+    "小说是对西方的猛烈攻击，获 1942 年斯大林奖（B565）。",
+    "情节内容 B565 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "伊利亚·爱伦堡",
+      "identity": "作者",
+      "note": "1941 年回到苏联（B565）。"
+    }
+  ],
+  "themes": [
+    "对西方的攻击（B565）。",
+    "巴黎的陷落（B565，据书名）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ilya Grigoryevich Ehrenburg — Encyclopaedia Britannica》（B565）：\"his Padeniye Parizha (The Fall of Paris)—a bitter attack on the West—was published that year, winning the 1942 Stalin Prize.\"",
+      "source": "B565"
+    },
+    {
+      "text": "B565：1936—1940 年爱伦堡大部分时间在西班牙和法国任《消息报》战地记者。",
+      "source": "B565"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "战时宣传背景下的小说（据 B565 所述）。"
+    ],
+    "editions": [
+      "通行中译《巴黎的陷落》（版本待核）。",
+      "俄文原版 Padeniye Parizha（1941）；英译 The Fall of Paris（B565）。"
+    ],
+    "order": "可在读《解冻》之前参看。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B565"
+  ],
+  "year_source": "B565",
+  "author_source": "B565",
+  "related_works": [
+    "baofengyu_ailunbao",
+    "hulienituo",
+    "jiedong"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "巴黎的陷落",
+    "cards": [
+      {
+        "title": "1941",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "性质",
+        "text": "对西方的猛烈攻击"
+      },
+      {
+        "title": "1942",
+        "text": "获斯大林奖"
+      },
+      {
+        "title": "背景",
+        "text": "1941 年回到苏联"
+      }
+    ]
+  }
+}

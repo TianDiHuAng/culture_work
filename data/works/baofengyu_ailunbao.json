@@ -1,0 +1,94 @@
+{
+  "id": "baofengyu_ailunbao",
+  "title": "暴风雨（爱伦堡）",
+  "original_title": "Burya（英译 The Storm）",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "ailunbao",
+  "author_name": "伊利亚·爱伦堡",
+  "year_display": "1946—1947年",
+  "year_sort": 1946,
+  "background": [
+    "成书（B565）：\"In 1946–47 he won a second Stalin Prize with Burya (The Storm)\"",
+    "爱伦堡接受苏联政权后，使自己的写作适应苏联的文学要求，成功躲过了摧毁许多作家、艺术家生涯的政治清洗（B565）。"
+  ],
+  "outline": [
+    "1946—1947 年出版（B565）。",
+    "爱伦堡以此书第二次获斯大林奖（B565）。",
+    "情节内容 B565 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "伊利亚·爱伦堡",
+      "identity": "作者",
+      "note": "以此书第二次获斯大林奖（B565）。"
+    }
+  ],
+  "themes": [
+    "B565 未载主题，待核。",
+    "适应苏联文学要求的写作（B565）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ilya Grigoryevich Ehrenburg — Encyclopaedia Britannica》（B565）：\"In 1946–47 he won a second Stalin Prize with Burya (The Storm)\"",
+      "source": "B565"
+    },
+    {
+      "text": "B565：此后 1951—1952 年又出版重要小说《九级浪》。",
+      "source": "B565"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B565 仅载一句）。"
+    ],
+    "editions": [
+      "通行中译名《暴风雨（爱伦堡）》与版本待核。",
+      "俄文原版 Burya（1946—1947）；英译 The Storm（B565）。"
+    ],
+    "order": "可与《巴黎的陷落》《九级浪》连读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B565"
+  ],
+  "year_source": "B565",
+  "author_source": "B565",
+  "related_works": [
+    "balidexianluo",
+    "hulienituo",
+    "jiedong"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "暴风雨（爱伦堡）",
+    "cards": [
+      {
+        "title": "1946—1947",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "荣誉",
+        "text": "第二次斯大林奖"
+      },
+      {
+        "title": "此前",
+        "text": "接受苏联政权后的写作"
+      }
+    ]
+  }
+}

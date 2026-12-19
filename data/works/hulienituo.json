@@ -1,0 +1,103 @@
+{
+  "id": "hulienituo",
+  "title": "胡利奥·胡列尼托及其门徒的奇遇",
+  "original_title": "Neobychaynyye khozhdeniya Khulio Khurenito i yego uchenikov（英译 The Extraordinary Adventures of Julio Jurenito and His Disciples；抓取时 Jurenito 处作 Khure__nito）",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "ailunbao",
+  "author_name": "伊利亚·爱伦堡",
+  "year_display": "1922年",
+  "year_sort": 1922,
+  "background": [
+    "成书（B565）：\"He returned to Europe, living in France, Belgium, and Germany, and published his first novel—generally considered his best work—the philosophical-satirical Neobychaynyye khozhdeniya Khulio Khure__nito i yego uchenikov (1922; The Extraordinary Adventures of Julio Jurenito and His Disciples).\"",
+    "1917—1921 年间爱伦堡在支持与反对布尔什维克之间摇摆；此后回到欧洲，住在法国、比利时和德国（B565）。"
+  ],
+  "outline": [
+    "1922 年出版，是爱伦堡的第一部小说，通常被视为他最好的作品（B565）。",
+    "一部哲理讽刺小说（B565）。",
+    "情节内容 B565 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "胡利奥·胡列尼托",
+      "identity": "主人公",
+      "note": "题名中的人物；B565 未载其事迹。"
+    },
+    {
+      "name": "伊利亚·爱伦堡",
+      "identity": "作者",
+      "note": "多产的作家和记者（B565）。"
+    }
+  ],
+  "themes": [
+    "哲理讽刺（B565）。",
+    "内容 B565 未载，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Ilya Grigoryevich Ehrenburg — Encyclopaedia Britannica》（B565）：\"his first novel—generally considered his best work—the philosophical-satirical Neobychaynyye khozhdeniya Khulio Khure__nito i yego uchenikov (1922; The Extraordinary Adventures of Julio Jurenito and His Disciples)\"",
+      "source": "B565"
+    },
+    {
+      "text": "B565：爱伦堡是最有效的面向西方世界的苏联发言人之一。",
+      "source": "B565"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "哲理讽刺小说的写法（据 B565 所述）。"
+    ],
+    "editions": [
+      "通行中译名《胡利奥·胡列尼托及其门徒的奇遇》为暂定，版本待核。",
+      "俄文原版 1922 年；英译 The Extraordinary Adventures of Julio Jurenito and His Disciples（B565）。"
+    ],
+    "order": "爱伦堡的成名之作，可作入门。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B565"
+  ],
+  "year_source": "B565",
+  "author_source": "B565",
+  "related_works": [
+    "balidexianluo",
+    "baofengyu_ailunbao",
+    "jiedong"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "胡利奥·胡列尼托及其门徒的奇遇",
+    "cards": [
+      {
+        "title": "1922",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "地位",
+        "text": "第一部小说"
+      },
+      {
+        "title": "评价",
+        "text": "通常被视为最好的作品"
+      },
+      {
+        "title": "性质",
+        "text": "哲理讽刺"
+      }
+    ]
+  }
+}

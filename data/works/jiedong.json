@@ -1,0 +1,95 @@
+{
+  "id": "jiedong",
+  "title": "解冻",
+  "original_title": "Ottepel（英译 The Thaw）",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "ailunbao",
+  "author_name": "伊利亚·爱伦堡",
+  "year_display": "1954年",
+  "year_sort": 1954,
+  "background": [
+    "成书（B565）：\"Shortly after Joseph Stalin’s death Ehrenburg produced the novel Ottepel (1954; The Thaw), which provoked intense controversy in the Soviet press, and the title of which has become descriptive of that period in Soviet literature.\""
+  ],
+  "outline": [
+    "1954 年出版，距斯大林去世不久（B565）。",
+    "小说在苏联报刊上引起激烈的争论（B565）。",
+    "它对苏联生活的描写比前一个时期官方认可的文学更现实（B565）。",
+    "书名成了对苏联文学中那个时期的描述语（B565）。",
+    "人物与情节 B565 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "伊利亚·爱伦堡",
+      "identity": "作者",
+      "note": "此后数年致力于提倡新的、不同的写作倾向（B565）。"
+    }
+  ],
+  "themes": [
+    "对苏联生活的现实主义描写（B565）。",
+    "“解冻”：苏联文学一个时期的名称（B565）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ilya Grigoryevich Ehrenburg — Encyclopaedia Britannica》（B565）：\"It dealt with Soviet life in a more realistic way than had the officially approved literature of the preceding period.\"",
+      "source": "B565"
+    },
+    {
+      "text": "B565：小说在苏联报刊上引起激烈争论，书名成了对那一时期苏联文学的描述语。",
+      "source": "B565"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "须了解斯大林去世后的苏联文坛背景。"
+    ],
+    "editions": [
+      "通行中译《解冻》（版本待核）。",
+      "俄文原版 Ottepel（1954）；英译 The Thaw（B565）。"
+    ],
+    "order": "爱伦堡最有影响的小说，可作入门。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "人物与情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B565"
+  ],
+  "year_source": "B565",
+  "author_source": "B565",
+  "related_works": [
+    "balidexianluo",
+    "baofengyu_ailunbao",
+    "hulienituo"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《解冻》",
+    "steps": [
+      {
+        "title": "斯大林去世",
+        "text": "此后不久出版"
+      },
+      {
+        "title": "争论",
+        "text": "苏联报刊激烈争论"
+      },
+      {
+        "title": "写法",
+        "text": "比官方文学更写实"
+      },
+      {
+        "title": "书名",
+        "text": "一个时期的名称"
+      }
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "jiujilang",
+  "title": "九级浪",
+  "original_title": "Devyaty val（英译 The Ninth Wave）",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "ailunbao",
+  "author_name": "伊利亚·爱伦堡",
+  "year_display": "1951—1952年",
+  "year_sort": 1951,
+  "background": [
+    "成书（B565）：\"in 1951–52 another major novel was published, Devyaty val (The Ninth Wave).\""
+  ],
+  "outline": [
+    "1951—1952 年出版，是爱伦堡的又一部重要小说（B565）。",
+    "情节内容 B565 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "伊利亚·爱伦堡",
+      "identity": "作者",
+      "note": "1950 年代初的重要小说（B565）。"
+    }
+  ],
+  "themes": [
+    "B565 未载主题，待核。",
+    "战后的重要小说（B565）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ilya Grigoryevich Ehrenburg — Encyclopaedia Britannica》（B565）：\"in 1951–52 another major novel was published, Devyaty val (The Ninth Wave).\"",
+      "source": "B565"
+    },
+    {
+      "text": "B565：两年后《解冻》（1954）问世，在苏联报刊上引起激烈争论。",
+      "source": "B565"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B565 仅载一句）。"
+    ],
+    "editions": [
+      "通行中译《九级浪》（版本待核）。",
+      "俄文原版 Devyaty val（1951—1952）；英译 The Ninth Wave（B565）。"
+    ],
+    "order": "可与《暴风雨（爱伦堡）》《解冻》连读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B565"
+  ],
+  "year_source": "B565",
+  "author_source": "B565",
+  "related_works": [
+    "balidexianluo",
+    "baofengyu_ailunbao",
+    "hulienituo"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "九级浪",
+    "cards": [
+      {
+        "title": "1951—1952",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "地位",
+        "text": "又一部重要小说"
+      },
+      {
+        "title": "此前",
+        "text": "《暴风雨（爱伦堡）》获斯大林奖"
+      }
+    ]
+  }
+}

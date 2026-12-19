@@ -1,0 +1,95 @@
+{
+  "id": "rensuiyueshenghuo",
+  "title": "人·岁月·生活",
+  "original_title": "Lyudi, gody, zhizn（英译 People, Years, Life）",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "自传",
+  "genre_group": "散文",
+  "language": "俄语",
+  "author_id": "ailunbao",
+  "author_name": "伊利亚·爱伦堡",
+  "year_display": "1963年前后（B565 未载出版年份）",
+  "year_sort": 1963,
+  "background": [
+    "成书（B565）：\"In his autobiography, Lyudi, gody, zhizn (“People, Years, Life”), Ehrenburg ranged over many topics (e.g., Western art) and people (e.g., writers lost in the purges of the 1930s) normally not considered proper material for Soviet authors.\"",
+    "出版年份 B565 未载；1963 年“解冻”开始逆转，这种态度给他招来官方的谴责（B565）。"
+  ],
+  "outline": [
+    "这是爱伦堡的自传（B565）。",
+    "书中涉及的题目（如西方艺术）和人物（如 1930 年代清洗中失踪的作家），通常不被认为是苏联作家的正当素材（B565）。",
+    "这种态度在 1963 年“解冻”开始逆转时给他招来官方的谴责（B565）。",
+    "出版年份与各卷内容 B565 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "伊利亚·爱伦堡",
+      "identity": "作者",
+      "note": "经历清洗与谴责仍在苏联文学界保持显赫直到去世（B565）。"
+    }
+  ],
+  "themes": [
+    "西方艺术等“不正当”的题目（B565）。",
+    "1930 年代清洗中失踪的作家（B565）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ilya Grigoryevich Ehrenburg — Encyclopaedia Britannica》（B565）：\"Ehrenburg ranged over many topics (e.g., Western art) and people (e.g., writers lost in the purges of the 1930s) normally not considered proper material for Soviet authors. This attitude brought official censure upon him in 1963\"",
+      "source": "B565"
+    },
+    {
+      "text": "B565：爱伦堡挺了过来，直到去世一直是苏联文学界的显赫人物。",
+      "source": "B565"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "涉及的西方艺术与苏联文坛人物众多。"
+    ],
+    "editions": [
+      "通行中译《人·岁月·生活》（版本待核）。",
+      "俄文原版 Lyudi, gody, zhizn；英译 People, Years, Life（B565）。"
+    ],
+    "order": "了解爱伦堡与同时代人的回忆录。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "出版年份 B565 未载。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B565"
+  ],
+  "year_source": "B565",
+  "author_source": "B565",
+  "related_works": [
+    "balidexianluo",
+    "baofengyu_ailunbao",
+    "hulienituo"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "人·岁月·生活",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "自传"
+      },
+      {
+        "title": "范围",
+        "text": "西方艺术等题目"
+      },
+      {
+        "title": "人物",
+        "text": "1930 年代清洗中失踪的作家"
+      },
+      {
+        "title": "后果",
+        "text": "1963 年受官方谴责"
+      }
+    ]
+  }
+}
