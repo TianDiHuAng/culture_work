@@ -1,0 +1,104 @@
+{
+  "id": "mixixibixianshendehunyin",
+  "title": "密西西比先生的婚姻",
+  "original_title": "Die Ehe des Herrn Mississippi",
+  "region": "瑞士",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "dilunmate",
+  "author_name": "迪伦马特",
+  "year_display": "1952年",
+  "year_sort": 1952,
+  "background": [
+    "成书（B540）：\"Die Ehe des Herrn Mississippi (1952; The Marriage of Mr. Mississippi), a serious play in the guise of an old-fashioned melodrama, established his international reputation, being produced in the United States as Fools Are Passing Through in 1958.\""
+  ],
+  "outline": [
+    "1952 年问世；英译题 The Marriage of Mr. Mississippi（B540）。",
+    "一部披着老式情节剧外衣的严肃剧（B540）。",
+    "它确立了迪伦马特的国际声誉（B540）。",
+    "1958 年在美国上演时题为 Fools Are Passing Through（B540）。",
+    "情节与人物 B540 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "密西西比先生",
+      "identity": "主人公（据书名）",
+      "note": "B540 未载姓名与经历，待核"
+    },
+    {
+      "name": "人物",
+      "identity": "待核",
+      "note": "B540 未载其余人物"
+    }
+  ],
+  "themes": [
+    "外衣与内核：以情节剧形式写严肃剧（B540）。",
+    "国际声誉的确立（B540）。"
+  ],
+  "influence": [
+    {
+      "text": "《Friedrich Durrenmatt — Encyclopaedia Britannica》（B540）：\"a serious play in the guise of an old-fashioned melodrama, established his international reputation, being produced in the United States as Fools Are Passing Through in 1958.\"",
+      "source": "B540"
+    },
+    {
+      "text": "B540：1958 年美国上演本题为 Fools Are Passing Through。",
+      "source": "B540"
+    },
+    {
+      "text": "B540：\"His technique was clearly influenced by the German expatriate writer Bertolt Brecht\"（就其手法整体而言）",
+      "source": "B540"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "B540 未载剧情，阅读难点待核。"
+    ],
+    "editions": [
+      "通行中译《密西西比先生的婚姻》（译名与版本待核）。",
+      "德文原版 Die Ehe des Herrn Mississippi（1952）；英译题 The Marriage of Mr. Mississippi（B540）。"
+    ],
+    "order": "迪伦马特成名作，可与《物理学家》对读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节与人物待核（B540 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B540"
+  ],
+  "year_source": "B540",
+  "author_source": "B540",
+  "related_works": [
+    "luomulusidadi",
+    "mangren",
+    "wulixuejia"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "密西西比先生的婚姻",
+    "cards": [
+      {
+        "title": "1952",
+        "text": "问世"
+      },
+      {
+        "title": "外衣",
+        "text": "老式情节剧"
+      },
+      {
+        "title": "内核",
+        "text": "严肃剧"
+      },
+      {
+        "title": "效果",
+        "text": "国际声誉"
+      }
+    ]
+  }
+}

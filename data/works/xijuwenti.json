@@ -1,0 +1,94 @@
+{
+  "id": "xijuwenti",
+  "title": "戏剧问题",
+  "original_title": "Theaterprobleme",
+  "region": "瑞士",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "论著",
+  "genre_group": "散文",
+  "language": "德语",
+  "author_id": "dilunmate",
+  "author_name": "迪伦马特",
+  "year_display": "1955年",
+  "year_sort": 1955,
+  "background": [
+    "成书（B540）：\"Writing on the theatre in Theaterprobleme (1955; Problems of the Theatre), he described the primary conflict in his tragicomedies as humanity’s comic attempts to escape from the tragic fate inherent in the human condition.\""
+  ],
+  "outline": [
+    "1955 年出版；英译题 Problems of the Theatre（B540）。",
+    "迪伦马特关于戏剧的论著（B540）。",
+    "书中他把其悲喜剧的首要冲突描述为：人类以可笑的方式，逃避人的境遇中固有的悲剧命运（B540）。",
+    "其余论述 B540 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "迪伦马特",
+      "identity": "作者",
+      "note": "瑞士剧作家、小说家和随笔作家（B540）"
+    }
+  ],
+  "themes": [
+    "悲喜剧的首要冲突（B540）。",
+    "人的境遇及其固有的悲剧命运（B540）。"
+  ],
+  "influence": [
+    {
+      "text": "《Friedrich Durrenmatt — Encyclopaedia Britannica》（B540）：\"he described the primary conflict in his tragicomedies as humanity’s comic attempts to escape from the tragic fate inherent in the human condition.\"",
+      "source": "B540"
+    },
+    {
+      "text": "B540：\"In addition to plays, Dürrenmatt wrote detective novels, radio plays, and critical essays.\"",
+      "source": "B540"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "戏剧理论术语。"
+    ],
+    "editions": [
+      "通行中译《戏剧问题》（译名与版本待核）。",
+      "德文原版 Theaterprobleme（1955）；英译题 Problems of the Theatre（B540）。"
+    ],
+    "order": "读迪伦马特剧作的理论入口，可与《物理学家》对读。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "其余论述 B540 未载，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B540"
+  ],
+  "year_source": "B540",
+  "author_source": "B540",
+  "related_works": [
+    "luomulusidadi",
+    "mangren",
+    "mixixibixianshendehunyin"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "戏剧问题",
+    "cards": [
+      {
+        "title": "1955",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "戏剧论著"
+      },
+      {
+        "title": "议题",
+        "text": "悲喜剧的冲突"
+      },
+      {
+        "title": "英译题",
+        "text": "Problems of the Theatre"
+      }
+    ]
+  }
+}

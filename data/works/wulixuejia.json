@@ -1,0 +1,95 @@
+{
+  "id": "wulixuejia",
+  "title": "物理学家",
+  "original_title": "Die Physiker",
+  "region": "瑞士",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "dilunmate",
+  "author_name": "迪伦马特",
+  "year_display": "1962年",
+  "year_sort": 1962,
+  "background": [
+    "成书（B540）：\"Die Physiker (1962; The Physicists), a modern morality play about science, generally considered his best play\""
+  ],
+  "outline": [
+    "1962 年问世；英译题 The Physicists（B540）。",
+    "一部关于科学的现代道德剧（B540）。",
+    "通常被视为迪伦马特最好的剧作（B540）。",
+    "它属于《密西西比先生的婚姻》之后问世的剧作（B540）。",
+    "情节与人物 B540 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "物理学家",
+      "identity": "主人公群体（据书名）",
+      "note": "B540 未载姓名，待核"
+    }
+  ],
+  "themes": [
+    "科学与道德：关于科学的现代道德剧（B540）。",
+    "代表作（B540）。"
+  ],
+  "influence": [
+    {
+      "text": "《Friedrich Durrenmatt — Encyclopaedia Britannica》（B540）：\"Die Physiker (1962; The Physicists), a modern morality play about science, generally considered his best play\"",
+      "source": "B540"
+    },
+    {
+      "text": "B540：\"he described the primary conflict in his tragicomedies as humanity’s comic attempts to escape from the tragic fate inherent in the human condition.\"（见《戏剧问题》）",
+      "source": "B540"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "20 世纪物理学与科学家伦理的背景；B540 未载剧情，具体难点待核。"
+    ],
+    "editions": [
+      "通行中译《物理学家》（译名与版本待核）。",
+      "德文原版 Die Physiker（1962）；英译题 The Physicists（B540）。"
+    ],
+    "order": "迪伦马特首选。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "情节与人物待核（B540 仅载一句评语）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B540"
+  ],
+  "year_source": "B540",
+  "author_source": "B540",
+  "related_works": [
+    "luomulusidadi",
+    "mangren",
+    "mixixibixianshendehunyin"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "物理学家",
+    "cards": [
+      {
+        "title": "1962",
+        "text": "问世"
+      },
+      {
+        "title": "体裁",
+        "text": "现代道德剧"
+      },
+      {
+        "title": "主题",
+        "text": "科学"
+      },
+      {
+        "title": "地位",
+        "text": "公认为最佳剧作"
+      }
+    ]
+  }
+}
