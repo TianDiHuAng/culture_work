@@ -1,0 +1,100 @@
+{
+  "id": "luosumuwannengjiqiren",
+  "title": "罗素姆万能机器人",
+  "original_title": "R.U.R.: Rossum’s Universal Robots",
+  "region": "捷克",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "捷克语",
+  "author_id": "qiaopeike",
+  "author_name": "卡雷尔·恰佩克",
+  "year_display": "1920年（1921年上演）",
+  "year_sort": 1920,
+  "background": [
+    "成书（B566）：\"Thus, in the play R.U.R.: Rossum’s Universal Robots (published 1920, performed 1921), a scientist discovers the secret of creating humanlike machines that are more precise and reliable than human beings.\"",
+    "另一组作品呈现恰佩克的“黑色乌托邦”，展示科学发现和技术进步如何诱使人进行巨人式的反叛（B566）。"
+  ],
+  "outline": [
+    "剧本 1920 年出版、1921 年上演（B566）。",
+    "剧中一位科学家发现了制造类人机器的秘密，这种机器比人更精确、更可靠（B566）。",
+    "多年以后，机器统治了人类并威胁要使之灭绝，不过在最后关头人类得救了（B566）。",
+    "分幕与人物 B566 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "科学家",
+      "identity": "剧中人物",
+      "note": "发现制造类人机器的秘密（B566；姓名 B566 未载）。"
+    },
+    {
+      "name": "卡雷尔·恰佩克",
+      "identity": "作者",
+      "note": "为此剧发明了“机器人”一词（B566）。"
+    }
+  ],
+  "themes": [
+    "科学发现与技术进步诱使人进行巨人式的反叛（“黑色乌托邦”，B566）。",
+    "人造的机器超越并威胁人类（B566，据剧情概述）。"
+  ],
+  "influence": [
+    {
+      "text": "《Karel Čapek — Encyclopaedia Britannica》（B566）：\"For this play Čapek invented the word “robot,” deriving it from the Czech word for forced labour.\"",
+      "source": "B566"
+    },
+    {
+      "text": "B566：此后《绝对者工厂》《克拉卡蒂特》《鲵鱼之祸》沿用 R.U.R. 的模式。",
+      "source": "B566"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "带“黑色乌托邦”色彩的科幻剧（据 B566 所述）。"
+    ],
+    "editions": [
+      "通行中译《罗素姆万能机器人》（版本待核）。",
+      "捷克文原版 1920 年出版、1921 年上演（B566）。"
+    ],
+    "order": "恰佩克的成名剧，可作入门。"
+  },
+  "pending": [
+    "通行中译名与版本待核。",
+    "分幕与人物待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B566"
+  ],
+  "year_source": "B566",
+  "author_source": "B566",
+  "related_works": [
+    "baisebing",
+    "diyijiuyuandui",
+    "huodubaer"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《罗素姆万能机器人》",
+    "steps": [
+      {
+        "title": "科学家",
+        "text": "造出类人机器"
+      },
+      {
+        "title": "机器人",
+        "text": "比人更精确可靠"
+      },
+      {
+        "title": "多年以后",
+        "text": "机器统治人类"
+      },
+      {
+        "title": "最后关头",
+        "text": "人类得救"
+      }
+    ]
+  }
+}

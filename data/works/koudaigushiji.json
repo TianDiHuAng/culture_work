@@ -1,0 +1,92 @@
+{
+  "id": "koudaigushiji",
+  "title": "口袋故事集",
+  "original_title": "Povídky z jedné kapsy 与 Povídky z druhé kapsy（两集，1929；英译合刊 Tales from Two Pockets）",
+  "region": "捷克",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "捷克语",
+  "author_id": "qiaopeike",
+  "author_name": "卡雷尔·恰佩克",
+  "year_display": "1929年",
+  "year_sort": 1929,
+  "background": [
+    "成书（B566）：\"The quest for justice inspired most of the stories in Povídky z jedné kapsy and Povídky z druhé kapsy (both 1929; published together as Tales from Two Pockets).\""
+  ],
+  "outline": [
+    "两集短篇均于 1929 年出版，英译合刊为 Tales from Two Pockets（B566）。",
+    "对正义的追求是其中大多数故事的灵感来源（B566）。",
+    "各篇内容 B566 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "卡雷尔·恰佩克",
+      "identity": "作者",
+      "note": "对正义的追求启发了这两集中的大多数故事（B566）。"
+    }
+  ],
+  "themes": [
+    "正义（B566）。",
+    "各篇内容 B566 未载，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Karel Čapek — Encyclopaedia Britannica》（B566）：\"The quest for justice inspired most of the stories in Povídky z jedné kapsy and Povídky z druhé kapsy (both 1929; published together as Tales from Two Pockets).\"",
+      "source": "B566"
+    },
+    {
+      "text": "B566：恰佩克因信仰民主而支持朋友马萨里克并为他作传。",
+      "source": "B566"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "各篇内容待核。"
+    ],
+    "editions": [
+      "通行中译《第一个口袋里的故事》《第二个口袋里的故事》或合刊《口袋故事集》，版本待核。",
+      "英译 Tales from Two Pockets（B566）。"
+    ],
+    "order": "短篇入门之选。"
+  },
+  "pending": [
+    "译名与版本待核。",
+    "各篇内容待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B566"
+  ],
+  "year_source": "B566",
+  "author_source": "B566",
+  "related_works": [
+    "baisebing",
+    "diyijiuyuandui",
+    "huodubaer"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "口袋故事集",
+    "root": {
+      "label": "两集（1929）"
+    },
+    "children": [
+      {
+        "label": "第一个口袋的故事",
+        "sub": "1929 年出版"
+      },
+      {
+        "label": "第二个口袋的故事",
+        "sub": "1929 年出版"
+      },
+      {
+        "label": "英译两集合刊",
+        "sub": "1929 年"
+      }
+    ]
+  }
+}

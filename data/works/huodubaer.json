@@ -1,0 +1,99 @@
+{
+  "id": "huodubaer",
+  "title": "霍杜巴尔",
+  "original_title": "Hordubal",
+  "region": "捷克",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "捷克语",
+  "author_id": "qiaopeike",
+  "author_name": "卡雷尔·恰佩克",
+  "year_display": "1933年",
+  "year_sort": 1933,
+  "background": [
+    "成书（B566）：\"Hordubal (1933) contrasts an inarticulate man’s awareness of the causes of his actions with the world’s incomprehension.\"",
+    "身份问题与人隐秘的动机之谜是恰佩克最成熟作品的主题——一部由三部小说组成、共同呈现知的三个方面的三部曲（B566）。"
+  ],
+  "outline": [
+    "1933 年出版，是三部曲的第一部（B566；次序据年份）。",
+    "小说把一个不善言辞的人对自己行为原因的觉知，与世人的不理解相对照（B566）。",
+    "三部曲共同探讨身份问题与人隐秘的动机之谜（B566）。",
+    "情节 B566 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "霍杜巴尔",
+      "identity": "主人公",
+      "note": "不善言辞的人，对自身行为的原因有所觉知（B566）。"
+    },
+    {
+      "name": "卡雷尔·恰佩克",
+      "identity": "作者",
+      "note": "三部曲被视为其最成熟的作品（B566）。"
+    }
+  ],
+  "themes": [
+    "身份问题与人隐秘的动机（B566，三部曲主题）。",
+    "自我觉知与世人的不理解（B566）。"
+  ],
+  "influence": [
+    {
+      "text": "《Karel Čapek — Encyclopaedia Britannica》（B566）：\"Hordubal (1933) contrasts an inarticulate man’s awareness of the causes of his actions with the world’s incomprehension.\"",
+      "source": "B566"
+    },
+    {
+      "text": "B566：其后《流星》（1934）说明客观判断的主观原因，《平凡的生活》（1934）探索人格的复杂层次。",
+      "source": "B566"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "三部曲之一，宜连读。"
+    ],
+    "editions": [
+      "中译名《霍杜巴尔》待核，版本待核。"
+    ],
+    "order": "三部曲的第一部，可依次读《流星》《平凡的生活》。"
+  },
+  "pending": [
+    "译名与版本待核。",
+    "情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B566"
+  ],
+  "year_source": "B566",
+  "author_source": "B566",
+  "related_works": [
+    "baisebing",
+    "diyijiuyuandui",
+    "jueduozhegongchang"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "霍杜巴尔",
+    "cards": [
+      {
+        "title": "1933",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "归属",
+        "text": "最成熟的三部曲之一"
+      },
+      {
+        "title": "角度",
+        "text": "知的三个方面之一"
+      }
+    ]
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "pingfandeshenghuo",
+  "title": "平凡的生活",
+  "original_title": "Obyčejný život（英译 An Ordinary Life）",
+  "region": "捷克",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "捷克语",
+  "author_id": "qiaopeike",
+  "author_name": "卡雷尔·恰佩克",
+  "year_display": "1934年",
+  "year_sort": 1934,
+  "background": [
+    "成书（B566）：\"Obyčejný život (1934; An Ordinary Life) explores the complex layers of personality underlying the “self” an “ordinary” man thinks himself to be.\"",
+    "身份问题与人隐秘的动机之谜是恰佩克最成熟作品的主题——一部由三部小说组成、共同呈现知的三个方面的三部曲（B566）。"
+  ],
+  "outline": [
+    "1934 年出版，是三部曲的第三部（B566；次序据原文列举）。",
+    "小说探索一个“平凡”人自以为的“自我”背后人格的复杂层次（B566）。",
+    "三部曲共同探讨身份问题与人隐秘的动机之谜（B566）。",
+    "情节 B566 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "卡雷尔·恰佩克",
+      "identity": "作者",
+      "note": "三部曲被视为其最成熟的作品（B566）。"
+    }
+  ],
+  "themes": [
+    "“自我”背后人格的复杂层次（B566）。",
+    "身份问题与人隐秘的动机（B566，三部曲主题）。"
+  ],
+  "influence": [
+    {
+      "text": "《Karel Čapek — Encyclopaedia Britannica》（B566）：\"Obyčejný život (1934; An Ordinary Life) explores the complex layers of personality underlying the “self” an “ordinary” man thinks himself to be.\"",
+      "source": "B566"
+    },
+    {
+      "text": "B566：三部曲的另两部为《霍杜巴尔》（1933）与《流星》（1934）。",
+      "source": "B566"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "三部曲之一，宜连读。"
+    ],
+    "editions": [
+      "中译名《平凡的生活》待核，版本待核。",
+      "英译 An Ordinary Life（B566）。"
+    ],
+    "order": "三部曲的第三部。"
+  },
+  "pending": [
+    "译名与版本待核。",
+    "情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B566"
+  ],
+  "year_source": "B566",
+  "author_source": "B566",
+  "related_works": [
+    "baisebing",
+    "diyijiuyuandui",
+    "huodubaer"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "平凡的生活",
+    "cards": [
+      {
+        "title": "1934",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "归属",
+        "text": "最成熟的三部曲之一"
+      },
+      {
+        "title": "角度",
+        "text": "知的三个方面之一"
+      }
+    ]
+  }
+}

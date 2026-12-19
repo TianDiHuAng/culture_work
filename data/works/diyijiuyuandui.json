@@ -1,0 +1,94 @@
+{
+  "id": "diyijiuyuandui",
+  "title": "第一救援队",
+  "original_title": "Prvni parta（英译 The First Rescue Party）",
+  "region": "捷克",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "捷克语",
+  "author_id": "qiaopeike",
+  "author_name": "卡雷尔·恰佩克",
+  "year_display": "1937年",
+  "year_sort": 1937,
+  "background": [
+    "成书（B566）：\"The growing threat posed by Nazi Germany to Czechoslovakia’s independent existence in the mid-1930s prompted Čapek to write several works intended to warn and mobilize his countrymen. The realistic novel Prvni parta (1937; The First Rescue Party) stressed the need for solidarity.\""
+  ],
+  "outline": [
+    "1937 年出版，是一部现实主义长篇小说（B566）。",
+    "30 年代中期纳粹德国对捷克斯洛伐克独立生存的威胁日增，促使恰佩克写下几部意在警告并动员同胞的作品，此为其中之一（B566）。",
+    "小说强调团结的必要（B566）。",
+    "情节 B566 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "卡雷尔·恰佩克",
+      "identity": "作者",
+      "note": "写下多部警告并动员同胞的作品（B566）。"
+    }
+  ],
+  "themes": [
+    "团结的必要（B566）。",
+    "面对纳粹威胁的警告与动员（B566）。"
+  ],
+  "influence": [
+    {
+      "text": "《Karel Čapek — Encyclopaedia Britannica》（B566）：\"The realistic novel Prvni parta (1937; The First Rescue Party) stressed the need for solidarity.\"",
+      "source": "B566"
+    },
+    {
+      "text": "B566：同年的剧作《白色病》把呼吁表达得更直接。",
+      "source": "B566"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需了解 30 年代中期捷克斯洛伐克的处境。"
+    ],
+    "editions": [
+      "中译名《第一救援队》为暂定，版本待核。",
+      "英译 The First Rescue Party（B566）。"
+    ],
+    "order": "晚期警告作品之一。"
+  },
+  "pending": [
+    "暂定译名，版本待核。",
+    "情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B566"
+  ],
+  "year_source": "B566",
+  "author_source": "B566",
+  "related_works": [
+    "baisebing",
+    "huodubaer",
+    "jueduozhegongchang"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "第一救援队",
+    "cards": [
+      {
+        "title": "1937",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "现实主义长篇小说"
+      },
+      {
+        "title": "背景",
+        "text": "30 年代中期纳粹威胁"
+      },
+      {
+        "title": "主旨",
+        "text": "强调团结的必要"
+      }
+    ]
+  }
+}

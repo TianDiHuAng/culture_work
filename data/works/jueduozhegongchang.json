@@ -1,0 +1,94 @@
+{
+  "id": "jueduozhegongchang",
+  "title": "绝对者工厂",
+  "original_title": "Továrna na absolutno（英译 The Absolute at Large）",
+  "region": "捷克",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "捷克语",
+  "author_id": "qiaopeike",
+  "author_name": "卡雷尔·恰佩克",
+  "year_display": "1922年",
+  "year_sort": 1922,
+  "background": [
+    "成书（B566）：\"Other works, following the pattern of R.U.R., include the novel Továrna na absolutno (1922; The Absolute at Large); Krakatit (1924; An Atomic Phantasy); and Válka s mloky (1936; The War with the Newts).\"",
+    "“黑色乌托邦”系列展示科学发现和技术进步如何诱使人进行巨人式的反叛（B566）。"
+  ],
+  "outline": [
+    "1922 年出版，是沿用 R.U.R. 模式的长篇小说之一（B566）。",
+    "属于恰佩克的“黑色乌托邦”，写科学发现与技术进步诱使人进行巨人式的反叛（B566，系列概述）。",
+    "情节内容 B566 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "卡雷尔·恰佩克",
+      "identity": "作者",
+      "note": "多部长篇沿袭 R.U.R. 的模式（B566）。"
+    }
+  ],
+  "themes": [
+    "科学发现与技术进步诱使人进行巨人式的反叛（“黑色乌托邦”，B566，系列概述）。",
+    "内容 B566 未载，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Karel Čapek — Encyclopaedia Britannica》（B566）：\"Other works, following the pattern of R.U.R., include the novel Továrna na absolutno (1922; The Absolute at Large)\"",
+      "source": "B566"
+    },
+    {
+      "text": "B566：与《克拉卡蒂特》《鲵鱼之祸》同属沿用 R.U.R. 模式的作品。",
+      "source": "B566"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "内容待核（B566 仅列书名并归入系列）。"
+    ],
+    "editions": [
+      "中译名《绝对者工厂》为暂定，版本待核。",
+      "英译 The Absolute at Large（B566）。"
+    ],
+    "order": "可在《罗素姆万能机器人》之后阅读。"
+  },
+  "pending": [
+    "暂定译名，版本待核。",
+    "情节待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B566"
+  ],
+  "year_source": "B566",
+  "author_source": "B566",
+  "related_works": [
+    "baisebing",
+    "diyijiuyuandui",
+    "huodubaer"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "绝对者工厂",
+    "cards": [
+      {
+        "title": "1922",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "归类",
+        "text": "黑色乌托邦"
+      },
+      {
+        "title": "模式",
+        "text": "沿用 R.U.R."
+      }
+    ]
+  }
+}

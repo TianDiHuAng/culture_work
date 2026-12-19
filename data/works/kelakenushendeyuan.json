@@ -1,0 +1,99 @@
+{
+  "id": "kelakenushendeyuan",
+  "title": "克拉科诺什的花园",
+  "original_title": "Kra__ko__no__šova za__hra__da（与约瑟夫合写；英译题 “The Garden of Krakonoš”；单词中间的 __ 为提取瑕疵）",
+  "region": "捷克",
+  "era": "现当代",
+  "era_detail": "20世纪10年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "捷克语",
+  "author_id": "qiaopeike",
+  "author_name": "卡雷尔·恰佩克",
+  "year_display": "1918年",
+  "year_sort": 1918,
+  "background": [
+    "成书（B566）：\"The early short stories—in Zářivé hlubiny (with Josef, 1916; “The Luminous Depths”), Kra__ko__no__šova za__hra__da (with Josef, 1918; “The Garden of Krakonoš”), and Trapné povídky (1921; in Money and Other Stories, 1929)—are mainly concerned with man’s efforts to break out of the narrow circle of destiny and grasp ultimate values.\"",
+    "从 1907 年直到 1920 年代很长一段时间，恰佩克的大部分作品都与当画家的兄弟约瑟夫合写，约瑟夫为卡雷尔的几本书画了插图（B566）。"
+  ],
+  "outline": [
+    "1918 年出版，与约瑟夫合写（B566）。",
+    "属于早期短篇，主要写人努力冲破命运的狭小圈子、把握终极价值（B566，三集合并描述）。",
+    "各篇内容 B566 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "约瑟夫·恰佩克",
+      "identity": "合写者",
+      "note": "画家的兄弟，为卡雷尔几本书画了插图（B566）。"
+    },
+    {
+      "name": "卡雷尔·恰佩克",
+      "identity": "作者",
+      "note": "早期短篇多与约瑟夫合写（B566）。"
+    }
+  ],
+  "themes": [
+    "人努力冲破命运的狭小圈子（B566，早期短篇的共同主题）。",
+    "把握终极价值（B566，早期短篇的共同主题）。"
+  ],
+  "influence": [
+    {
+      "text": "《Karel Čapek — Encyclopaedia Britannica》（B566）：\"Kra__ko__no__šova za__hra__da (with Josef, 1918; “The Garden of Krakonoš”)\"",
+      "source": "B566"
+    },
+    {
+      "text": "B566：早期短篇三集合并描述，主要写人冲破命运的狭小圈子、把握终极价值。",
+      "source": "B566"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "早期短篇，背景资料少（据 B566）。"
+    ],
+    "editions": [
+      "中译名《克拉科诺什的花园》为暂定，版本待核。",
+      "英译题 The Garden of Krakonoš（B566）。"
+    ],
+    "order": "对早期短篇感兴趣者可读。"
+  },
+  "pending": [
+    "暂定译名，版本待核。",
+    "各篇内容待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B566"
+  ],
+  "year_source": "B566",
+  "author_source": "B566",
+  "related_works": [
+    "baisebing",
+    "diyijiuyuandui",
+    "huodubaer"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "克拉科诺什的花园",
+    "cards": [
+      {
+        "title": "1918",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "短篇小说集"
+      },
+      {
+        "title": "合写",
+        "text": "与约瑟夫"
+      },
+      {
+        "title": "主题",
+        "text": "把握终极价值"
+      }
+    ]
+  }
+}

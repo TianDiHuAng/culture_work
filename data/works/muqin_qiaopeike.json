@@ -1,0 +1,94 @@
+{
+  "id": "muqin_qiaopeike",
+  "title": "母亲（恰佩克）",
+  "original_title": "Matka（英译 The Mother）",
+  "region": "捷克",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "捷克语",
+  "author_id": "qiaopeike",
+  "author_name": "卡雷尔·恰佩克",
+  "year_display": "1938年",
+  "year_sort": 1938,
+  "background": [
+    "成书（B566）：\"Matka (1938; The Mother) vindicated armed resistance to barbaric invasion.\""
+  ],
+  "outline": [
+    "1938 年问世，属恰佩克最后几部剧作，其中的呼吁更为直接（B566）。",
+    "剧本为反抗野蛮侵略的武装抵抗辩护（B566）。",
+    "剧情与人物 B566 未载，待核。",
+    "书名与高尔基《母亲》、布莱希特《母亲（布莱希特）》相同，加作者后缀区分。"
+  ],
+  "characters": [
+    {
+      "name": "卡雷尔·恰佩克",
+      "identity": "作者",
+      "note": "1938 年去世（B566）。"
+    }
+  ],
+  "themes": [
+    "反抗野蛮侵略的武装抵抗（B566）。",
+    "面对侵略的呼吁（B566）。"
+  ],
+  "influence": [
+    {
+      "text": "《Karel Čapek — Encyclopaedia Britannica》（B566）：\"Matka (1938; The Mother) vindicated armed resistance to barbaric invasion.\"",
+      "source": "B566"
+    },
+    {
+      "text": "B566：前一年的《白色病》表现了高尚的和平主义者的悲剧。",
+      "source": "B566"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需了解 30 年代中期捷克斯洛伐克的处境。"
+    ],
+    "editions": [
+      "中译名《母亲》待核，版本待核。",
+      "英译 The Mother（B566）。"
+    ],
+    "order": "晚期剧作之一。"
+  },
+  "pending": [
+    "译名与版本待核。",
+    "剧情与人物待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B566"
+  ],
+  "year_source": "B566",
+  "author_source": "B566",
+  "related_works": [
+    "baisebing",
+    "diyijiuyuandui",
+    "huodubaer"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "母亲（恰佩克）",
+    "cards": [
+      {
+        "title": "1938",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "戏剧"
+      },
+      {
+        "title": "主旨",
+        "text": "为武装抵抗辩护"
+      },
+      {
+        "title": "背景",
+        "text": "纳粹威胁日增"
+      }
+    ]
+  }
+}

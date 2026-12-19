@@ -1,0 +1,93 @@
+{
+  "id": "baisebing",
+  "title": "白色病",
+  "original_title": "Bílá nemoc（英译 Power and Glory）",
+  "region": "捷克",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "捷克语",
+  "author_id": "qiaopeike",
+  "author_name": "卡雷尔·恰佩克",
+  "year_display": "1937年",
+  "year_sort": 1937,
+  "background": [
+    "成书（B566）：\"In his last plays the appeal became more direct. Bílá nemoc (1937; Power and Glory) presented the tragedy of the noble pacifist; and Matka (1938; The Mother) vindicated armed resistance to barbaric invasion.\""
+  ],
+  "outline": [
+    "1937 年问世，属恰佩克最后几部剧作，其中的呼吁更为直接（B566）。",
+    "剧本表现了高尚的和平主义者的悲剧（B566）。",
+    "剧情与人物 B566 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "卡雷尔·恰佩克",
+      "identity": "作者",
+      "note": "最后几部剧作的呼吁更为直接（B566）。"
+    }
+  ],
+  "themes": [
+    "高尚的和平主义者的悲剧（B566）。",
+    "面对侵略的呼吁（B566）。"
+  ],
+  "influence": [
+    {
+      "text": "《Karel Čapek — Encyclopaedia Britannica》（B566）：\"Bílá nemoc (1937; Power and Glory) presented the tragedy of the noble pacifist\"",
+      "source": "B566"
+    },
+    {
+      "text": "B566：翌年的《母亲》为反抗野蛮侵略辩护。",
+      "source": "B566"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需了解 30 年代中期捷克斯洛伐克的处境。"
+    ],
+    "editions": [
+      "中译名《白色病》待核（英译题 Power and Glory）。",
+      "捷克文原版 Bílá nemoc（1937，B566）。"
+    ],
+    "order": "晚期剧作之一。"
+  },
+  "pending": [
+    "译名与版本待核。",
+    "剧情与人物待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B566"
+  ],
+  "year_source": "B566",
+  "author_source": "B566",
+  "related_works": [
+    "diyijiuyuandui",
+    "huodubaer",
+    "jueduozhegongchang"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "白色病",
+    "cards": [
+      {
+        "title": "1937",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "戏剧"
+      },
+      {
+        "title": "主题",
+        "text": "高尚的和平主义者的悲剧"
+      },
+      {
+        "title": "背景",
+        "text": "纳粹威胁日增"
+      }
+    ]
+  }
+}
