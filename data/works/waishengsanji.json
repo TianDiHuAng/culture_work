@@ -1,0 +1,91 @@
+{
+  "id": "waishengsanji",
+  "title": "外省散记",
+  "original_title": "Gubernskiye ocherki（英译选本题 Tchinovnicks. Sketches of Provincial Life）",
+  "region": "俄国",
+  "era": "近代",
+  "era_detail": "19世纪50年代",
+  "genre": "散文集",
+  "genre_group": "散文",
+  "language": "俄语",
+  "author_id": "saertuokefu",
+  "author_name": "米哈伊尔·萨尔蒂科夫-谢德林",
+  "year_display": "1856—1857年",
+  "year_sort": 1856,
+  "background": [
+    "1855 年回到圣彼得堡后，他出版了第一部成功的书《外省散记》（1856—1857），讽刺维亚特卡的官员；英译选本题作 Tchinovnicks. Sketches of Provincial Life（1861）（B599）。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：对维亚特卡官员的讽刺（B599）。",
+    "条目未载篇章细节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "维亚特卡的官员们",
+      "identity": "讽刺的对象",
+      "note": "条目所载（B599）；具体人物未载，待核。"
+    }
+  ],
+  "themes": [
+    "对外省官场的讽刺（B599）。",
+    "流放经验的文学转化（B599）。"
+  ],
+  "influence": [
+    {
+      "text": "《Mikhail Yevgrafovich, Count Saltykov — Encyclopaedia Britannica》（B599）：After he returned to St. Petersburg in 1855, he published his first successful book, Gubernskiye ocherki (1856–57; selections in English translation, Tchinovnicks. Sketches of Provincial Life, 1861), in which he satirized Vyatka officials.",
+      "source": "B599"
+    },
+    {
+      "text": "（B599）：Mikhail Yevgrafovich, Count Saltykov (born Jan. 27 [Jan. 15, old style], 1826, Spas-Ugol, Russia—died May 10 [April 28, O.S.], 1889, St. Petersburg) was a novelist of radical sympathies and one of the greatest of all Russian satirists.",
+      "source": "B599"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "特写体，需了解外省官僚制度。"
+    ],
+    "editions": [
+      "俄文本 Gubernskiye ocherki（1856—1857；英译选本 Tchinovnicks. Sketches of Provincial Life，1861，B599）。",
+      "通行中译《外省散记》（版本待核）。"
+    ],
+    "order": "其成名之作。"
+  },
+  "pending": [
+    "中译本版本待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B599"
+  ],
+  "year_source": "B599",
+  "author_source": "B599",
+  "related_works": [
+    "boxiehongniyeyifeng",
+    "fuzaideshijian",
+    "geluofuliaofuyijia"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "外省散记：流放的收获",
+    "steps": [
+      {
+        "title": "维亚特卡",
+        "text": "流放之地"
+      },
+      {
+        "title": "1855",
+        "text": "回到圣彼得堡"
+      },
+      {
+        "title": "1856—1857",
+        "text": "第一部成功的书"
+      },
+      {
+        "title": "对象",
+        "text": "维亚特卡的官员"
+      }
+    ]
+  }
+}

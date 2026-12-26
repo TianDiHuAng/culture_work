@@ -1,0 +1,91 @@
+{
+  "id": "tonghuaji_xiedelin",
+  "title": "童话集",
+  "original_title": "Skazki（英译 Fables）",
+  "region": "俄国",
+  "era": "近代",
+  "era_detail": "19世纪80年代",
+  "genre": "寓言集",
+  "genre_group": "散文",
+  "language": "俄语",
+  "author_id": "saertuokefu",
+  "author_name": "米哈伊尔·萨尔蒂科夫-谢德林",
+  "year_display": "1880—1885年",
+  "year_sort": 1880,
+  "background": [
+    "条目把《童话集》（1880—1885）与《戈洛夫廖夫一家》并列入他的晚期作品，称它是“对社会的尖锐评论”；英译本题作 Fables（1931）（B599）。"
+  ],
+  "outline": [
+    "条目未载各篇内容，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载人物",
+      "identity": "各篇人物",
+      "note": "条目未载具体人物，待核。"
+    }
+  ],
+  "themes": [
+    "对社会的尖锐评论（B599）。",
+    "以童话、寓言为体的讽刺（据题名与英译题 Fables）。"
+  ],
+  "influence": [
+    {
+      "text": "《Mikhail Yevgrafovich, Count Saltykov — Encyclopaedia Britannica》（B599）：His last works include a novel that traces the falling fortunes of a family of landed gentry, Gospoda Golovlyovy (1876; The Golovlyov Family, 1955); and Skazki (1880–85; Fables, 1931), a trenchant commentary on society.",
+      "source": "B599"
+    },
+    {
+      "text": "（B599）：Mikhail Yevgrafovich, Count Saltykov (born Jan. 27 [Jan. 15, old style], 1826, Spas-Ugol, Russia—died May 10 [April 28, O.S.], 1889, St. Petersburg) was a novelist of radical sympathies and one of the greatest of all Russian satirists.",
+      "source": "B599"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "俄文本 Skazki（1880—1885；英译 Fables，1931，B599）。",
+      "通行中译《童话集》（版本待核）。"
+    ],
+    "order": "其晚期的讽刺寓言。"
+  },
+  "pending": [
+    "体裁据英译题 Fables 暂定为寓言集，待核；排序年取 1880。",
+    "条目未载各篇内容。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B599"
+  ],
+  "year_source": "B599",
+  "author_source": "B599",
+  "related_works": [
+    "boxiehongniyeyifeng",
+    "fuzaideshijian",
+    "geluofuliaofuyijia"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "童话集：对社会的尖锐评论",
+    "steps": [
+      {
+        "title": "1880—1885",
+        "text": "写作年份"
+      },
+      {
+        "title": "体裁",
+        "text": "童话、寓言"
+      },
+      {
+        "title": "性质",
+        "text": "对社会的尖锐评论"
+      },
+      {
+        "title": "英译",
+        "text": "Fables，1931"
+      }
+    ]
+  }
+}

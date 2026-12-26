@@ -1,0 +1,96 @@
+{
+  "id": "boxiehongniyeyifeng",
+  "title": "波谢洪尼耶遗风",
+  "original_title": "Poshekhonskaya starina（英译 Old Times in Poshekhona）",
+  "region": "俄国",
+  "era": "近代",
+  "era_detail": "19世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "saertuokefu",
+  "author_name": "米哈伊尔·萨尔蒂科夫-谢德林",
+  "year_display": "1887—1889年",
+  "year_sort": 1887,
+  "background": [
+    "条目称他小时候因母亲残酷对待农民而深受震动，后来在他最重要的作品之一《波谢洪尼耶遗风》（1887—1889）里写到这件事（B599）。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：写母亲对农民的残酷对待（B599）。",
+    "条目未载更多细节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "母亲",
+      "identity": "残酷对待农民的地主太太",
+      "note": "条目所载（B599）；姓名未载，待核。"
+    },
+    {
+      "name": "敏感的少年",
+      "identity": "作者童年的影子",
+      "note": "条目所载：a sensitive boy（B599）。"
+    }
+  ],
+  "themes": [
+    "童年创伤：母亲对农民的残酷（B599）。",
+    "地主家庭生活的回顾（B599）。"
+  ],
+  "influence": [
+    {
+      "text": "《Mikhail Yevgrafovich, Count Saltykov — Encyclopaedia Britannica》（B599）：A sensitive boy, he was deeply shocked by his mother’s cruel treatment of peasants, which he later described in one of his most important works, Poshekhonskaya starina (1887–89; “Old Times in Poshekhona”).",
+      "source": "B599"
+    },
+    {
+      "text": "（B599）：Mikhail Yevgrafovich, Count Saltykov (born Jan. 27 [Jan. 15, old style], 1826, Spas-Ugol, Russia—died May 10 [April 28, O.S.], 1889, St. Petersburg) was a novelist of radical sympathies and one of the greatest of all Russian satirists.",
+      "source": "B599"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载更多内容。"
+    ],
+    "editions": [
+      "俄文本 Poshekhonskaya starina（1887—1889；英译 Old Times in Poshekhona，B599）。",
+      "通行中译《波谢洪尼耶遗风》（版本待核）。"
+    ],
+    "order": "其最重要的作品之一。"
+  },
+  "pending": [
+    "条目未载更多情节。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B599"
+  ],
+  "year_source": "B599",
+  "author_source": "B599",
+  "related_works": [
+    "fuzaideshijian",
+    "geluofuliaofuyijia",
+    "pangbaduer"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "波谢洪尼耶遗风：童年创伤的回写",
+    "steps": [
+      {
+        "title": "童年",
+        "text": "敏感的孩子"
+      },
+      {
+        "title": "母亲",
+        "text": "残酷对待农民"
+      },
+      {
+        "title": "1887—1889",
+        "text": "出版年份"
+      },
+      {
+        "title": "地位",
+        "text": "最重要的作品之一"
+      }
+    ]
+  }
+}

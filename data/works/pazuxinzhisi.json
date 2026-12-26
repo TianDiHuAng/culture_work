@@ -1,0 +1,91 @@
+{
+  "id": "pazuxinzhisi",
+  "title": "帕祖欣之死",
+  "original_title": "Smert Pazukhina（英译 The Death of Pazukhin）",
+  "region": "俄国",
+  "era": "近代",
+  "era_detail": "19世纪50年代",
+  "genre": "喜剧",
+  "genre_group": "戏剧",
+  "language": "俄语",
+  "author_id": "saertuokefu",
+  "author_name": "米哈伊尔·萨尔蒂科夫-谢德林",
+  "year_display": "1857年（写作；1893年上演）",
+  "year_sort": 1857,
+  "background": [
+    "条目称 1857 年他写了唯一的喜剧《帕祖欣之死》，写俄国的商人；1893 年上演，英译本 1924 年出版（B599）。"
+  ],
+  "outline": [
+    "条目未载剧情，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "帕祖欣",
+      "identity": "据题名的人物",
+      "note": "条目未载人物；题材为俄国商人，待核。"
+    }
+  ],
+  "themes": [
+    "俄国商人（B599）。",
+    "他唯一的喜剧（B599）。"
+  ],
+  "influence": [
+    {
+      "text": "《Mikhail Yevgrafovich, Count Saltykov — Encyclopaedia Britannica》（B599）：In 1857 he wrote his only comedy, Smert Pazukhina (performed 1893; The Death of Pazukhin, 1924), about Russian merchants.",
+      "source": "B599"
+    },
+    {
+      "text": "（B599）：Mikhail Yevgrafovich, Count Saltykov (born Jan. 27 [Jan. 15, old style], 1826, Spas-Ugol, Russia—died May 10 [April 28, O.S.], 1889, St. Petersburg) was a novelist of radical sympathies and one of the greatest of all Russian satirists.",
+      "source": "B599"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载剧情。"
+    ],
+    "editions": [
+      "俄文本 Smert Pazukhina（1893 年上演；英译 The Death of Pazukhin，1924，B599）。",
+      "中译名暂拟，中译本情况待核。"
+    ],
+    "order": "了解其剧作的一面。"
+  },
+  "pending": [
+    "中译名为暂拟，待核；排序年取写作年份 1857。",
+    "条目未载剧情。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B599"
+  ],
+  "year_source": "B599",
+  "author_source": "B599",
+  "related_works": [
+    "boxiehongniyeyifeng",
+    "fuzaideshijian",
+    "geluofuliaofuyijia"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "帕祖欣之死：唯一的喜剧",
+    "steps": [
+      {
+        "title": "1857",
+        "text": "写成"
+      },
+      {
+        "title": "商人",
+        "text": "写俄国的商人"
+      },
+      {
+        "title": "1893",
+        "text": "上演"
+      },
+      {
+        "title": "1924",
+        "text": "英译出版"
+      }
+    ]
+  }
+}

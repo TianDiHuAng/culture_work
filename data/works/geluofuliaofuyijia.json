@@ -1,0 +1,94 @@
+{
+  "id": "geluofuliaofuyijia",
+  "title": "戈洛夫廖夫一家",
+  "original_title": "Gospoda Golovlyovy（英译 The Golovlyov Family）",
+  "region": "俄国",
+  "era": "近代",
+  "era_detail": "19世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "saertuokefu",
+  "author_name": "米哈伊尔·萨尔蒂科夫-谢德林",
+  "year_display": "1876年",
+  "year_sort": 1876,
+  "background": [
+    "条目把《戈洛夫廖夫一家》（1876）列在他的晚期作品之中：一部追踪一个地主家族败落命运的长篇；英译本 The Golovlyov Family 1955 年出版（B599）。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一个地主家族走向衰败的命运（B599）。",
+    "条目未载人物与细节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "戈洛夫廖夫一家",
+      "identity": "书中的地主家族",
+      "note": "条目所载：一个地主家族，家道中落（B599）；具体人物未载，待核。"
+    }
+  ],
+  "themes": [
+    "地主家族的败落（B599）。",
+    "对社会的尖锐评论（B599）。"
+  ],
+  "influence": [
+    {
+      "text": "《Mikhail Yevgrafovich, Count Saltykov — Encyclopaedia Britannica》（B599）：His last works include a novel that traces the falling fortunes of a family of landed gentry, Gospoda Golovlyovy (1876; The Golovlyov Family, 1955); and Skazki (1880–85; Fables, 1931), a trenchant commentary on society.",
+      "source": "B599"
+    },
+    {
+      "text": "（B599）：Mikhail Yevgrafovich, Count Saltykov (born Jan. 27 [Jan. 15, old style], 1826, Spas-Ugol, Russia—died May 10 [April 28, O.S.], 1889, St. Petersburg) was a novelist of radical sympathies and one of the greatest of all Russian satirists.",
+      "source": "B599"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "俄文本 Gospoda Golovlyovy（1876；英译 The Golovlyov Family，1955，B599）。",
+      "通行中译《戈洛夫廖夫一家》（版本待核）。"
+    ],
+    "order": "其长篇的代表作。"
+  },
+  "pending": [
+    "条目未载人物与细节。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B599"
+  ],
+  "year_source": "B599",
+  "author_source": "B599",
+  "related_works": [
+    "boxiehongniyeyifeng",
+    "fuzaideshijian",
+    "pangbaduer"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "戈洛夫廖夫一家：地主家族的败落",
+    "root": {
+      "label": "1876 年"
+    },
+    "children": [
+      {
+        "label": "对象",
+        "sub": "一个地主家族"
+      },
+      {
+        "label": "命运",
+        "sub": "家道中落"
+      },
+      {
+        "label": "位置",
+        "sub": "他的晚期作品"
+      },
+      {
+        "label": "英译",
+        "sub": "1955 年出版"
+      }
+    ]
+  }
+}

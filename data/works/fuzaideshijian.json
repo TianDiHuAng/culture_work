@@ -1,0 +1,91 @@
+{
+  "id": "fuzaideshijian",
+  "title": "复杂的事件",
+  "original_title": "Zaputannoye delo（英译 A Complicated Affair）",
+  "region": "俄国",
+  "era": "近代",
+  "era_detail": "19世纪40年代",
+  "genre": "短篇小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "saertuokefu",
+  "author_name": "米哈伊尔·萨尔蒂科夫-谢德林",
+  "year_display": "1848年",
+  "year_sort": 1848,
+  "background": [
+    "1847 年他开始在激进刊物《现代人》与《祖国纪事》当评论员，走上文学生涯；条目称由于他在短篇《复杂的事件》（1848）中表达了对法国空想社会主义者的同情，他被流放到维亚特卡，在省长的办公室里做事（B599）。"
+  ],
+  "outline": [
+    "条目未载情节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载人物",
+      "identity": "小说人物",
+      "note": "条目未载具体人物，待核。"
+    }
+  ],
+  "themes": [
+    "对法国空想社会主义者的同情（B599）。",
+    "因文获罪：导致作者流放的一篇（B599）。"
+  ],
+  "influence": [
+    {
+      "text": "《Mikhail Yevgrafovich, Count Saltykov — Encyclopaedia Britannica》（B599）：As a result of the sympathy he expressed for French utopian socialists in his story Zaputannoye delo (1848; “A Complicated Affair”), he was exiled to Vyatka (now Kirov), where he worked in the provincial governor’s office.",
+      "source": "B599"
+    },
+    {
+      "text": "（B599）：Mikhail Yevgrafovich, Count Saltykov (born Jan. 27 [Jan. 15, old style], 1826, Spas-Ugol, Russia—died May 10 [April 28, O.S.], 1889, St. Petersburg) was a novelist of radical sympathies and one of the greatest of all Russian satirists.",
+      "source": "B599"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "俄文本 Zaputannoye delo（1848；英译 A Complicated Affair，B599）。",
+      "中译名暂拟，中译本情况待核。"
+    ],
+    "order": "其文学生涯的起点，招致流放的一篇。"
+  },
+  "pending": [
+    "中译名为暂拟，待核。",
+    "条目未载情节。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B599"
+  ],
+  "year_source": "B599",
+  "author_source": "B599",
+  "related_works": [
+    "boxiehongniyeyifeng",
+    "geluofuliaofuyijia",
+    "pangbaduer"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "复杂的事件：因文获罪",
+    "steps": [
+      {
+        "title": "1847",
+        "text": "任激进刊物评论员"
+      },
+      {
+        "title": "1848",
+        "text": "短篇发表"
+      },
+      {
+        "title": "同情",
+        "text": "法国空想社会主义者"
+      },
+      {
+        "title": "流放",
+        "text": "维亚特卡"
+      }
+    ]
+  }
+}

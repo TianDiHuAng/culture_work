@@ -1,0 +1,95 @@
+{
+  "id": "pangbaduer",
+  "title": "庞巴杜尔和庞巴杜尔卡",
+  "original_title": "Pompadury i pompadurshi（英译 Pompadours and Pompadouresses）",
+  "region": "俄国",
+  "era": "近代",
+  "era_detail": "19世纪60年代",
+  "genre": "短篇小说集",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "saertuokefu",
+  "author_name": "米哈伊尔·萨尔蒂科夫-谢德林",
+  "year_display": "1863—1874年（写作）",
+  "year_sort": 1863,
+  "background": [
+    "条目把《庞巴杜尔和庞巴杜尔卡》（写于 1863 至 1874 年间）与《一个城市的历史》并称他的主要作品，是对俄国最高层官员的两部辛辣讽刺（B599）。"
+  ],
+  "outline": [
+    "条目未载内容，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载人物",
+      "identity": "书中人物",
+      "note": "条目未载具体人物，待核。"
+    }
+  ],
+  "themes": [
+    "对俄国最高层官员的辛辣讽刺（B599）。",
+    "借宠臣之名讽喻权贵（据题名，通说待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《Mikhail Yevgrafovich, Count Saltykov — Encyclopaedia Britannica》（B599）：His major works include Istoriya odnogo goroda (written 1869–70; “History of One Town”) and Pompadury i pompadurshi (written between 1863 and 1874; “Pompadours and Pompadouresses”), two biting satires on the highest Russian officials.",
+      "source": "B599"
+    },
+    {
+      "text": "（B599）：Mikhail Yevgrafovich, Count Saltykov (born Jan. 27 [Jan. 15, old style], 1826, Spas-Ugol, Russia—died May 10 [April 28, O.S.], 1889, St. Petersburg) was a novelist of radical sympathies and one of the greatest of all Russian satirists.",
+      "source": "B599"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "俄文本 Pompadury i pompadurshi（写于 1863—1874；英译 Pompadours and Pompadouresses，B599）。",
+      "中译名暂拟，中译本情况待核。"
+    ],
+    "order": "与《一个城市的历史》对读。"
+  },
+  "pending": [
+    "中译名为暂拟，待核；体裁为暂定。",
+    "排序年取条目所记写作年份的起点 1863。",
+    "条目未载内容。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B599"
+  ],
+  "year_source": "B599",
+  "author_source": "B599",
+  "related_works": [
+    "boxiehongniyeyifeng",
+    "fuzaideshijian",
+    "geluofuliaofuyijia"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "庞巴杜尔和庞巴杜尔卡：辛辣的讽刺",
+    "root": {
+      "label": "写于 1863—1874"
+    },
+    "children": [
+      {
+        "label": "对象",
+        "sub": "俄国最高层官员"
+      },
+      {
+        "label": "并称",
+        "sub": "条目所称主要作品"
+      },
+      {
+        "label": "体裁",
+        "sub": "讽刺"
+      },
+      {
+        "label": "年代",
+        "sub": "前后写了约十年"
+      }
+    ]
+  }
+}
