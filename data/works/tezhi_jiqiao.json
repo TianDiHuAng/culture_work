@@ -1,0 +1,102 @@
+{
+  "id": "tezhi_jiqiao",
+  "title": "特质与技巧：两次讲演",
+  "original_title": "Idiosyncrasy and Technique: Two Lectures",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "演讲文",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "malian_moore",
+  "author_name": "玛丽安·摩尔",
+  "year_display": "1958年",
+  "year_sort": 1958,
+  "background": [
+    "条目载：摩尔出版了《特质与技巧：两次讲演》（Idiosyncrasy and Technique: Two Lectures，1958）（B603）。",
+    "它紧接在《拉封丹寓言》译本（1954）与评论集《偏爱》（1955）之后（B603）。",
+    "条目未载讲演内容，中译名为暂拟，待核。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：两次讲演，1958 年出版（B603）。",
+    "题目点出“特质”与“技巧”两个概念（B603）。",
+    "条目未载讲演内容，待核。"
+  ],
+  "characters": [
+    {
+      "name": "玛丽安·摩尔",
+      "identity": "讲演者",
+      "note": "条目称她是有纪律的工匠（B603）。"
+    }
+  ],
+  "themes": [
+    "诗人的特质与技巧（据书名，B603）。",
+    "条目未载讲演论点，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Marianne Moore — Encyclopaedia Britannica》（B603）：She also published a translation of The Fables of La Fontaine (1954); a volume of critical papers, Predilections (1955); and Idiosyncrasy and Technique: Two Lectures (1958).",
+      "source": "B603"
+    },
+    {
+      "text": "A disciplined craftsman, Moore won the admiration of fellow poets throughout her long career. The poet and critic T.S. Eliot called her one of the few producers of durable poetry in his time.",
+      "source": "B603"
+    },
+    {
+      "text": "（B603）：Marianne Moore (born November 15, 1887, St. Louis, Missouri, U.S.—died February 5, 1972, New York, New York) was an American poet whose work distilled moral and intellectual insights from the close and accurate observation of objective detail.",
+      "source": "B603"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "英文本 Idiosyncrasy and Technique: Two Lectures（1958，B603）。",
+      "通行中译《特质与技巧：两次讲演》（译名暂拟，版本待核）。"
+    ],
+    "order": "可与评论集《偏爱》对读。"
+  },
+  "pending": [
+    "条目未载讲演内容与场合。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B603"
+  ],
+  "year_source": "B603",
+  "author_source": "B603",
+  "related_works": [
+    "guancha",
+    "pianai",
+    "shi_moore"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "特质与技巧：两次讲演",
+    "root": {
+      "label": "1958 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "讲演"
+      },
+      {
+        "label": "篇数",
+        "sub": "两次"
+      },
+      {
+        "label": "前此",
+        "sub": "偏爱（1955）"
+      },
+      {
+        "label": "作者",
+        "sub": "玛丽安·摩尔"
+      }
+    ]
+  }
+}

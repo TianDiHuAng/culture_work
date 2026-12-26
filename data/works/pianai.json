@@ -1,0 +1,101 @@
+{
+  "id": "pianai",
+  "title": "偏爱",
+  "original_title": "Predilections",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "批评文集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "malian_moore",
+  "author_name": "玛丽安·摩尔",
+  "year_display": "1955年",
+  "year_sort": 1955,
+  "background": [
+    "条目载：《诗全集》之后，摩尔出版了《拉封丹寓言》译本（1954）、一卷评论文章《偏爱》（Predilections，1955）和《特质与技巧：两次讲演》（1958）（B603）。",
+    "本页所据为这一句；条目未载篇目，中译名为暂拟，待核。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一卷评论文章，1955 年出版（B603）。",
+    "它介于《拉封丹寓言》译本（1954）与《特质与技巧》（1958）之间（B603）。",
+    "条目未载篇目，待核。"
+  ],
+  "characters": [
+    {
+      "name": "玛丽安·摩尔",
+      "identity": "作者",
+      "note": "条目载她除写诗外还向许多期刊供稿评论（B603）。"
+    }
+  ],
+  "themes": [
+    "诗歌批评（B603）。",
+    "条目未载具体论点，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Marianne Moore — Encyclopaedia Britannica》（B603）：She also published a translation of The Fables of La Fontaine (1954); a volume of critical papers, Predilections (1955); and Idiosyncrasy and Technique: Two Lectures (1958).",
+      "source": "B603"
+    },
+    {
+      "text": "After 1919, living in Brooklyn, New York, with her mother, Moore devoted herself to writing, contributing poetry and criticism to many journals in the United States and England.",
+      "source": "B603"
+    },
+    {
+      "text": "（B603）：Marianne Moore (born November 15, 1887, St. Louis, Missouri, U.S.—died February 5, 1972, New York, New York) was an American poet whose work distilled moral and intellectual insights from the close and accurate observation of objective detail.",
+      "source": "B603"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "英文本 Predilections（1955，B603）。",
+      "通行中译《偏爱》（译名暂拟，版本待核）。"
+    ],
+    "order": "可与她的两次讲演《特质与技巧》对读。"
+  },
+  "pending": [
+    "条目未载篇目与篇幅。",
+    "中译名《偏爱》为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B603"
+  ],
+  "year_source": "B603",
+  "author_source": "B603",
+  "related_works": [
+    "guancha",
+    "shi_moore",
+    "shiji_moore"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "偏爱：评论文章集",
+    "root": {
+      "label": "1955 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "批评文集"
+      },
+      {
+        "label": "前此",
+        "sub": "拉封丹寓言译本"
+      },
+      {
+        "label": "其后",
+        "sub": "两次讲演"
+      },
+      {
+        "label": "作者",
+        "sub": "玛丽安·摩尔"
+      }
+    ]
+  }
+}

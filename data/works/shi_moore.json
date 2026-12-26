@@ -1,0 +1,101 @@
+{
+  "id": "shi_moore",
+  "title": "诗",
+  "original_title": "“Poetry”",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "短诗",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "malian_moore",
+  "author_name": "玛丽安·摩尔",
+  "year_display": "1921年",
+  "year_sort": 1921,
+  "background": [
+    "条目载：摩尔早期两部诗集收有她最著名的诗，包括《诗》（“Poetry”）；Quick Facts 的 Notable Works 一栏也列了 “Poetry”（B603）。",
+    "这首诗是她常被引用的告诫的出处——诗人应当呈现“其中有真蟾蜍的想象花园”（B603）。",
+    "同列的名篇还有《致蒸汽压路机》《鱼》《当我买画时》《彼得》《赫拉克勒斯的功绩》；条目未录诗句，本页年份取首部《诗集》的出版年，待核。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：她最著名的诗之一，收在早期诗集中（B603）。",
+    "诗中有常被引用的告诫：诗人应呈现其中有真蟾蜍的想象花园（B603）。",
+    "条目未录诗句，待核。"
+  ],
+  "characters": [
+    {
+      "name": "诗人",
+      "identity": "诗中告诫的对象",
+      "note": "条目引述的告诫：诗人应当呈现其中有真蟾蜍的想象花园（B603）。"
+    }
+  ],
+  "themes": [
+    "诗的法则：想象花园与真蟾蜍（B603）。",
+    "虚构与真实的并置（B603）。"
+  ],
+  "influence": [
+    {
+      "text": "《Marianne Moore — Encyclopaedia Britannica》（B603）：The last named is the source of her often-quoted admonition that poets should present imaginary gardens with real toads in them.",
+      "source": "B603"
+    },
+    {
+      "text": "These initial collections exhibited Moore’s conciseness and her ability to create a mosaic of juxtaposed images that lead unerringly to a conclusion that, at its best, is both surprising and inevitable.",
+      "source": "B603"
+    },
+    {
+      "text": "（B603）：Marianne Moore (born November 15, 1887, St. Louis, Missouri, U.S.—died February 5, 1972, New York, New York) was an American poet whose work distilled moral and intellectual insights from the close and accurate observation of objective detail.",
+      "source": "B603"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未录诗句，待核。"
+    ],
+    "editions": [
+      "英文原诗 “Poetry”，见 Poems（1921）与 Observations（1924，B603）。",
+      "通行中译《诗》（版本待核）。"
+    ],
+    "order": "可作为读摩尔的起点。"
+  },
+  "pending": [
+    "条目未录诗句，也未载写作与发表年份；本页以首部《诗集》的出版年系年，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B603"
+  ],
+  "year_source": "B603",
+  "author_source": "B603",
+  "related_works": [
+    "guancha",
+    "pianai",
+    "shiji_moore"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "诗：名篇与一句告诫",
+    "root": {
+      "label": "1921 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "短诗"
+      },
+      {
+        "label": "位置",
+        "sub": "早期诗集"
+      },
+      {
+        "label": "名句",
+        "sub": "想象花园与真蟾蜍"
+      },
+      {
+        "label": "作者",
+        "sub": "玛丽安·摩尔"
+      }
+    ]
+  }
+}

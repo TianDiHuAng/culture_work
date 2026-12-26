@@ -1,0 +1,102 @@
+{
+  "id": "shiji_moore",
+  "title": "诗集（摩尔）",
+  "original_title": "Poems",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "malian_moore",
+  "author_name": "玛丽安·摩尔",
+  "year_display": "1921年",
+  "year_sort": 1921,
+  "background": [
+    "条目载：1921 年，摩尔的第一部书《诗集》（Poems）由希尔达·杜利特尔（Hilda Doolittle）与温妮弗雷德·埃勒曼（Winifred Ellerman，笔名布里赫）在伦敦出版（B603）。",
+    "她第一部美国版诗集是《观察》（1924）；条目说这些早期集子显示出摩尔的简练，以及创造并置意象镶嵌画的能力（B603）。",
+    "库内另有梅瑞狄斯的《诗集》，本书加作者后缀区分；条目未载集内诗篇，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：她的第一部书，1921 年在伦敦出版（B603）。",
+    "出版者是希尔达·杜利特尔与温妮弗雷德·埃勒曼（B603）。",
+    "条目未载集内诗篇，待核。"
+  ],
+  "characters": [
+    {
+      "name": "玛丽安·摩尔",
+      "identity": "作者",
+      "note": "条目称这是她的第一部书（B603）。"
+    }
+  ],
+  "themes": [
+    "客观细节的精确观察（B603）。",
+    "条目未载集内主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Marianne Moore — Encyclopaedia Britannica》（B603）：In 1921 her first book, Poems, was published in London by Hilda Doolittle and Winifred Ellerman (byname Bryher).",
+      "source": "B603"
+    },
+    {
+      "text": "（B603）：Marianne Moore (born November 15, 1887, St. Louis, Missouri, U.S.—died February 5, 1972, New York, New York) was an American poet whose work distilled moral and intellectual insights from the close and accurate observation of objective detail.",
+      "source": "B603"
+    },
+    {
+      "text": "These initial collections exhibited Moore’s conciseness and her ability to create a mosaic of juxtaposed images that lead unerringly to a conclusion that, at its best, is both surprising and inevitable.",
+      "source": "B603"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "英文本 Poems（London，1921，B603）。",
+      "通行中译待核。"
+    ],
+    "order": "她的第一部书，可与《观察》对读。"
+  },
+  "pending": [
+    "条目未载集内诗篇与篇幅。",
+    "书名与梅瑞狄斯的《诗集》相同，加作者后缀区分。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B603"
+  ],
+  "year_source": "B603",
+  "author_source": "B603",
+  "related_works": [
+    "guancha",
+    "pianai",
+    "shi_moore"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "诗集：她的第一部书",
+    "root": {
+      "label": "1921 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "第一部书"
+      },
+      {
+        "label": "出版地",
+        "sub": "伦敦"
+      },
+      {
+        "label": "出版者",
+        "sub": "杜利特尔等"
+      },
+      {
+        "label": "后续",
+        "sub": "观察（1924）"
+      }
+    ]
+  }
+}
