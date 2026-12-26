@@ -1,0 +1,101 @@
+{
+  "id": "yong_cha_huizhi_de_fengjing",
+  "title": "用茶绘制的风景",
+  "original_title": "Predeo slikan čajem (Landscape Painted with Tea)",
+  "region": "塞尔维亚",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "塞尔维亚语",
+  "author_id": "paweiqi",
+  "author_name": "米洛拉德·帕维奇",
+  "year_display": "1988年",
+  "year_sort": 1988,
+  "background": [
+    "Britannica 条目载：在以非线性叙事向读者挑战的其他长篇小说中，有《用茶绘制的风景》（Predeo slikan čajem，1988；英译 Landscape Painted with Tea），此书按纵横填字游戏的结构写成（B668）。"
+  ],
+  "outline": [
+    "长篇小说，1988 年出版（B668）。",
+    "以非线性叙事写成（B668）。",
+    "结构取自纵横填字游戏（B668）。",
+    "具体内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "米洛拉德·帕维奇",
+      "identity": "作者",
+      "note": "欧洲后现代主义的领军人物之一（B668）"
+    }
+  ],
+  "themes": [
+    "非线性叙事（B668）。",
+    "条目未载更具体的主题。"
+  ],
+  "influence": [
+    {
+      "text": "《Milorad Pavić | Serbian Author, Literary Historian & Poet》（B668）：Other novels in which Pavić challenged his audience with nonlinear narrative include Predeo slikan čajem (1988; Landscape Painted with Tea), which is structured as a crossword puzzle; Unutrašnja strana vetra (1991; The Inner Side of the Wind), which is modelled after a clepsydra, or water clock; Poslednja ljubav u Carigradu (1994; Last Love in Constantinople), a “tarot novel”;",
+      "source": "B668"
+    },
+    {
+      "text": "Regarded as a leader of European postmodernism, Pavić used his Borgesian-style novels to reshape the manner in which the novel communicates with its reader. He believed that classical linear narrative slows language, which, in turn, should be upgraded with pictures and sounds.",
+      "source": "B668"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "塞尔维亚文原作 Predeo slikan čajem（1988，B668）；英译 Landscape Painted with Tea。"
+    ],
+    "order": "可接在《哈扎尔辞典》之后读（B668）。"
+  },
+  "pending": [
+    "条目仅记其结构，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B668"
+  ],
+  "year_source": "B668",
+  "author_source": "B668",
+  "related_works": [
+    "chongxieben",
+    "duanpianji_sizhong",
+    "duyiwuer_zhiwu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《用茶绘制的风景》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "年份",
+        "text": "1988 年"
+      },
+      {
+        "title": "所为",
+        "text": "以非线性叙事向读者挑战"
+      },
+      {
+        "title": "结构",
+        "text": "按纵横填字游戏来安排"
+      },
+      {
+        "title": "英译",
+        "text": "Landscape Painted with Tea"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

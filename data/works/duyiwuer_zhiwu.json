@@ -1,0 +1,101 @@
+{
+  "id": "duyiwuer_zhiwu",
+  "title": "独一无二之物",
+  "original_title": "Unikat (Unique Item)",
+  "region": "塞尔维亚",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "塞尔维亚语",
+  "author_id": "paweiqi",
+  "author_name": "米洛拉德·帕维奇",
+  "year_display": "2004年",
+  "year_sort": 2004,
+  "background": [
+    "Britannica 条目载：在以非线性叙事向读者挑战的其他长篇小说中，有《独一无二之物》（Unikat，2004；英译 Unique Item），读者在书中可在多种结局之间选择（B668）。"
+  ],
+  "outline": [
+    "长篇小说，2004 年出版（B668）。",
+    "以非线性叙事写成（B668）。",
+    "读者可在多种结局之间选择（B668）。",
+    "具体内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "读者",
+      "identity": "参与者",
+      "note": "在多种结局之间作出选择（B668）"
+    }
+  ],
+  "themes": [
+    "非线性叙事（B668）。",
+    "读者与故事的互动（B668）。"
+  ],
+  "influence": [
+    {
+      "text": "《Milorad Pavić | Serbian Author, Literary Historian & Poet》（B668）：Zvezdani plašt (2000; “Star Cape”), written as an astrology guide; Unikat (2004; Unique Item), in which the reader chooses between multiple endings; Priča koja je ubila Emiliju Knor (2005; “The Tale That Killed Emilija Knor”), in which the story kills its reader; and Veštački mlade (2009; “False Beauty Mark”).",
+      "source": "B668"
+    },
+    {
+      "text": "Regarded as a leader of European postmodernism, Pavić used his Borgesian-style novels to reshape the manner in which the novel communicates with its reader. He believed that classical linear narrative slows language, which, in turn, should be upgraded with pictures and sounds.",
+      "source": "B668"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "塞尔维亚文原作 Unikat（2004，B668）；英译 Unique Item。"
+    ],
+    "order": "可与其其他非线性叙事的小说并读（B668）。"
+  },
+  "pending": [
+    "条目仅记其特点，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B668"
+  ],
+  "year_source": "B668",
+  "author_source": "B668",
+  "related_works": [
+    "chongxieben",
+    "duanpianji_sizhong",
+    "feng_de_neice"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《独一无二之物》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "年份",
+        "text": "2004 年"
+      },
+      {
+        "title": "所为",
+        "text": "以非线性叙事向读者挑战"
+      },
+      {
+        "title": "特点",
+        "text": "读者可在多种结局之间选择"
+      },
+      {
+        "title": "其前",
+        "text": "《星斗篷》（2000）"
+      },
+      {
+        "title": "其后",
+        "text": "《杀死埃米莉娅·克诺尔的故事》（2005）"
+      }
+    ]
+  }
+}

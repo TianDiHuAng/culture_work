@@ -1,0 +1,98 @@
+{
+  "id": "liuzhong_xijuji",
+  "title": "姆罗热克六种戏剧集",
+  "original_title": "Six Plays by Sławomir Mrożek",
+  "region": "波兰",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "戏剧集",
+  "genre_group": "戏剧",
+  "language": "波兰语",
+  "author_id": "muluoreke",
+  "author_name": "斯瓦沃米尔·姆罗热克",
+  "year_display": "1967年",
+  "year_sort": 1967,
+  "background": [
+    "Britannica 条目载：姆罗热克的六种剧作——《警察》（Policja，1958）、《彼得鲁·奥赫伊的殉难》（Męczeństwo Piotru Oheya，1959）、《在远海上》（Na pełnym morzu，1961）、《卡罗尔》（Karol，1962）、《聚会》（Zabawa，1963）与《魔夜》（Czarowna noc，1963）——由尼古拉斯·贝塞尔译成英文，收入《姆罗热克六种戏剧集》（Six Plays by Sławomir Mrożek，1967）（B667）。",
+    "条目并称：1950 与 1960 年代他成为波兰文学界的显著人物，其剧作以十足的荒诞帮他规避了共产主义审查的严苛（B667）。"
+  ],
+  "outline": [
+    "六种剧作均作于 1958 至 1963 年间（B667）。",
+    "1967 年由尼古拉斯·贝塞尔译成英文，结为一集（B667）。",
+    "各剧内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "斯瓦沃米尔·姆罗热克",
+      "identity": "作者",
+      "note": "波兰剧作家与讽刺作家（B667）"
+    }
+  ],
+  "themes": [
+    "条目未载各剧主题。",
+    "荒诞与规避审查（B667）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sławomir Mrożek | Polish dramatist, writer, satirist, cartoonist》（B667）：Six of Mrożek’s plays—Policja (1958; “Police”), Męczeństwo Piotru Oheya (1959; “The Martyrdom of Peter Ohey”), Na pełnym morzu (1961; “Out at Sea”), Karol (1962; “Charlie”), Zabawa (1963; “The Party”), and Czarowna noc (1963; “Enchanted Night”)—were translated into English by Nicholas Bethell in Six Plays by Sławomir Mrożek (1967).",
+      "source": "B667"
+    },
+    {
+      "text": "Mrożek entered journalism as a cartoonist and an author of short humorous articles filled with wordplay and grotesque situations. During the 1950s and ’60s he became a prominent figure in Polish literature, and the sheer absurdity of his plays helped him evade the rigours of communist censorship. He left Poland in 1963 and went eventually to Paris, becoming a French citizen in 1978. After living in Mexico from 1989 to 1996, Mrożek returned to Poland for several years, but in 2008 he reestablished his residency in France.",
+      "source": "B667"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "波兰文原作六种（1958—1963，B667）；Nicholas Bethell 英译 Six Plays by Sławomir Mrożek（1967）。"
+    ],
+    "order": "可与其最成功的《探戈》并读（B667）。"
+  },
+  "pending": [
+    "本页为六种早期剧作的合页，条目未载各剧内容，多为存目式导读。",
+    "集名与各剧中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B667"
+  ],
+  "year_source": "B667",
+  "author_source": "B667",
+  "related_works": [
+    "tanguo"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "贝塞尔英译的六种剧作",
+    "root": {
+      "label": "尼古拉斯·贝塞尔英译"
+    },
+    "children": [
+      {
+        "label": "1958 年",
+        "sub": "《警察》"
+      },
+      {
+        "label": "1959 年",
+        "sub": "《彼得鲁·奥赫伊的殉难》"
+      },
+      {
+        "label": "1961 年",
+        "sub": "《在远海上》"
+      },
+      {
+        "label": "1962 年",
+        "sub": "《卡罗尔》"
+      },
+      {
+        "label": "1963 年",
+        "sub": "《聚会》《魔夜》"
+      }
+    ]
+  }
+}

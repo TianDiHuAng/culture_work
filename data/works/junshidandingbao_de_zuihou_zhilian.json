@@ -1,0 +1,101 @@
+{
+  "id": "junshidandingbao_de_zuihou_zhilian",
+  "title": "君士坦丁堡的最后之恋",
+  "original_title": "Poslednja ljubav u Carigradu (Last Love in Constantinople)",
+  "region": "塞尔维亚",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "塞尔维亚语",
+  "author_id": "paweiqi",
+  "author_name": "米洛拉德·帕维奇",
+  "year_display": "1994年",
+  "year_sort": 1994,
+  "background": [
+    "Britannica 条目载：在以非线性叙事向读者挑战的其他长篇小说中，有《君士坦丁堡的最后之恋》（Poslednja ljubav u Carigradu，1994；英译 Last Love in Constantinople），条目称之为一部“塔罗牌小说”（B668）。"
+  ],
+  "outline": [
+    "长篇小说，1994 年出版（B668）。",
+    "以非线性叙事写成（B668）。",
+    "条目称之为“塔罗牌小说”（B668）。",
+    "具体内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "米洛拉德·帕维奇",
+      "identity": "作者",
+      "note": "欧洲后现代主义的领军人物之一（B668）"
+    }
+  ],
+  "themes": [
+    "非线性叙事（B668）。",
+    "条目未载更具体的主题。"
+  ],
+  "influence": [
+    {
+      "text": "《Milorad Pavić | Serbian Author, Literary Historian & Poet》（B668）：Other novels in which Pavić challenged his audience with nonlinear narrative include Predeo slikan čajem (1988; Landscape Painted with Tea), which is structured as a crossword puzzle; Unutrašnja strana vetra (1991; The Inner Side of the Wind), which is modelled after a clepsydra, or water clock; Poslednja ljubav u Carigradu (1994; Last Love in Constantinople), a “tarot novel”;",
+      "source": "B668"
+    },
+    {
+      "text": "Regarded as a leader of European postmodernism, Pavić used his Borgesian-style novels to reshape the manner in which the novel communicates with its reader. He believed that classical linear narrative slows language, which, in turn, should be upgraded with pictures and sounds.",
+      "source": "B668"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "塞尔维亚文原作 Poslednja ljubav u Carigradu（1994，B668）；英译 Last Love in Constantinople。"
+    ],
+    "order": "可接在《风的内侧》之后读（B668）。"
+  },
+  "pending": [
+    "条目仅记其性质，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B668"
+  ],
+  "year_source": "B668",
+  "author_source": "B668",
+  "related_works": [
+    "chongxieben",
+    "duanpianji_sizhong",
+    "duyiwuer_zhiwu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《君士坦丁堡的最后之恋》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "年份",
+        "text": "1994 年"
+      },
+      {
+        "title": "所为",
+        "text": "以非线性叙事向读者挑战"
+      },
+      {
+        "title": "性质",
+        "text": "一部“塔罗牌小说”"
+      },
+      {
+        "title": "英译",
+        "text": "Last Love in Constantinople"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

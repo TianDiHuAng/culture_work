@@ -1,0 +1,100 @@
+{
+  "id": "yongyuan_youduo_yitian",
+  "title": "永远又多一天",
+  "original_title": "Zauvek i dan više (For Ever and a Day)",
+  "region": "塞尔维亚",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "塞尔维亚语",
+  "author_id": "paweiqi",
+  "author_name": "米洛拉德·帕维奇",
+  "year_display": "1993年",
+  "year_sort": 1993,
+  "background": [
+    "Britannica 条目载：帕维奇是一位多面的作者，还出版过多种互动小说、儿童故事与戏剧，例如《永远又多一天》（Zauvek i dan više，1993；英译 For Ever and a Day），其形式是一家剧院餐厅的菜单（B668）。"
+  ],
+  "outline": [
+    "1993 年问世（B668）。",
+    "形式是一家剧院餐厅的菜单（B668）。",
+    "内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "米洛拉德·帕维奇",
+      "identity": "作者",
+      "note": "欧洲后现代主义的领军人物之一（B668）"
+    }
+  ],
+  "themes": [
+    "形式的实验（B668）。",
+    "条目未载更具体的主题。"
+  ],
+  "influence": [
+    {
+      "text": "《Milorad Pavić | Serbian Author, Literary Historian & Poet》（B668）：Ever a versatile author, Pavić also published several interactive novels, children’s stories, and plays (e.g., Zauvek i dan više [1993; For Ever and a Day], which is in the form of a theatre restaurant’s menu).",
+      "source": "B668"
+    },
+    {
+      "text": "Regarded as a leader of European postmodernism, Pavić used his Borgesian-style novels to reshape the manner in which the novel communicates with its reader. He believed that classical linear narrative slows language, which, in turn, should be upgraded with pictures and sounds. As a result, he became the first Serbian novelist to create a Web site and, in 1998, post his works online. He was motivated, he said, by the belief that there are more gifted readers in the world than there are gifted writers. Ever a versatile author, Pavić also published several interactive novels, children’s stories, and plays (e.g., Zauvek i dan više [1993; For Ever and a Day], which is in the form of a theatre restaurant’s menu).",
+      "source": "B668"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "塞尔维亚文原作 Zauvek i dan više（1993，B668）；英译 For Ever and a Day。"
+    ],
+    "order": "可与其小说的形式实验并观（B668）。"
+  },
+  "pending": [
+    "条目仅记其形式，本页为存目式导读。",
+    "体裁据条目列举的次序推断，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B668"
+  ],
+  "year_source": "B668",
+  "author_source": "B668",
+  "related_works": [
+    "chongxieben",
+    "duanpianji_sizhong",
+    "duyiwuer_zhiwu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《永远又多一天》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "条目归入戏剧"
+      },
+      {
+        "title": "年份",
+        "text": "1993 年"
+      },
+      {
+        "title": "形式",
+        "text": "一家剧院餐厅的菜单"
+      },
+      {
+        "title": "并称",
+        "text": "多种互动小说、儿童故事与戏剧"
+      },
+      {
+        "title": "英译",
+        "text": "For Ever and a Day"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

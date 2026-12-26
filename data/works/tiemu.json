@@ -1,0 +1,100 @@
+{
+  "id": "tiemu",
+  "title": "铁幕",
+  "original_title": "Gvozdena zavesa (Iron Curtain)",
+  "region": "塞尔维亚",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "塞尔维亚语",
+  "author_id": "paweiqi",
+  "author_name": "米洛拉德·帕维奇",
+  "year_display": "1973年",
+  "year_sort": 1973,
+  "background": [
+    "Britannica 条目载：1973 年帕维奇出版第一部短篇集《铁幕》（Gvozdena zavesa，英译 “Iron Curtain”），其后又有多部短篇集接踵而至（B668）。"
+  ],
+  "outline": [
+    "作者的第一部短篇集，1973 年出版（B668）。",
+    "此后转而专事散文体的创作（B668）。",
+    "各篇内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "米洛拉德·帕维奇",
+      "identity": "作者",
+      "note": "其时由诗歌转向散文（B668）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅记其地位。"
+  ],
+  "influence": [
+    {
+      "text": "《Milorad Pavić | Serbian Author, Literary Historian & Poet》（B668）：In 1973 Pavić issued his first short-story collection, Gvozdena zavesa (“Iron Curtain”), followed by a host of others, including Konji svetoga Marka (1976; “Saint Mark’s Horses”), Ruski hrt (1979; “Russian Greyhound”), Duše se kupaju poslednji put (1982; “Souls Bathe for the Last Time”), and Izvrnuta rukavica (1989; “Glove Turned Inside Out”).",
+      "source": "B668"
+    },
+    {
+      "text": "Pavić also authored two volumes of his own erudite meditative poetry, renewing the tradition of Serbian-Byzantine poetic style in the form of sonnets and mixing songs with fantasy tales (Palimpsesti [1967; “Palimpsests”], Mesečev kamen [1971; “Moon Rock”]), after which he turned his attention exclusively to prose.",
+      "source": "B668"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "塞尔维亚文原作 Gvozdena zavesa（1973，B668）。"
+    ],
+    "order": "可与其后的几部短篇集并读（B668）。"
+  },
+  "pending": [
+    "条目仅记其地位，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B668"
+  ],
+  "year_source": "B668",
+  "author_source": "B668",
+  "related_works": [
+    "chongxieben",
+    "duanpianji_sizhong",
+    "duyiwuer_zhiwu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《铁幕》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "短篇故事集"
+      },
+      {
+        "title": "年份",
+        "text": "1973 年"
+      },
+      {
+        "title": "地位",
+        "text": "作者的第一部短篇集"
+      },
+      {
+        "title": "其后",
+        "text": "多部短篇集接踵而至"
+      },
+      {
+        "title": "其后",
+        "text": "《圣马可的马》等四种"
+      },
+      {
+        "title": "其前",
+        "text": "两部诗集（1967、1971）"
+      }
+    ]
+  }
+}

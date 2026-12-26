@@ -1,0 +1,101 @@
+{
+  "id": "chongxieben",
+  "title": "重写本",
+  "original_title": "Palimpsesti (Palimpsests)",
+  "region": "塞尔维亚",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "塞尔维亚语",
+  "author_id": "paweiqi",
+  "author_name": "米洛拉德·帕维奇",
+  "year_display": "1967年",
+  "year_sort": 1967,
+  "background": [
+    "Britannica 条目载：帕维奇还写过两卷博学的沉思性的诗集，以十四行诗的形式复兴塞尔维亚—拜占庭诗风的传统，并把歌与奇幻故事相混，其中之一是《重写本》（Palimpsesti，1967；英译 “Palimpsests”）；此后他把注意力完全转向散文（B668）。"
+  ],
+  "outline": [
+    "诗集，1967 年出版（B668）。",
+    "作者两卷诗中的一卷（B668）。",
+    "以十四行诗复兴塞尔维亚—拜占庭诗风，并把歌与奇幻故事相混（B668）。",
+    "各篇内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "米洛拉德·帕维奇",
+      "identity": "作者",
+      "note": "早年写诗，后专事散文（B668）"
+    }
+  ],
+  "themes": [
+    "塞尔维亚—拜占庭诗风（B668）。",
+    "条目未载更具体的主题。"
+  ],
+  "influence": [
+    {
+      "text": "《Milorad Pavić | Serbian Author, Literary Historian & Poet》（B668）：Pavić also authored two volumes of his own erudite meditative poetry, renewing the tradition of Serbian-Byzantine poetic style in the form of sonnets and mixing songs with fantasy tales (Palimpsesti [1967; “Palimpsests”], Mesečev kamen [1971; “Moon Rock”]), after which he turned his attention exclusively to prose.",
+      "source": "B668"
+    },
+    {
+      "text": "Pavić’s earliest publications, in newspapers and periodicals, date to 1949. His first literary works were translations of classic Russian and English authors such as Aleksandr Pushkin (Yevgeny Onegin and Boris Godunov) and Lord Byron (selected works). In subsequent years he translated modern French and American writers as well. Pavić also authored two volumes of his own erudite meditative poetry, renewing the tradition of Serbian-Byzantine poetic style in the form of sonnets and mixing songs with fantasy tales (Palimpsesti [1967; “Palimpsests”], Mesečev kamen [1971; “Moon Rock”]), after which he turned his attention exclusively to prose.",
+      "source": "B668"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "塞尔维亚文原作 Palimpsesti（1967，B668）。"
+    ],
+    "order": "可与《月亮石》并读，其后作者转向散文（B668）。"
+  },
+  "pending": [
+    "条目仅记两卷诗的共同特点，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B668"
+  ],
+  "year_source": "B668",
+  "author_source": "B668",
+  "related_works": [
+    "duanpianji_sizhong",
+    "duyiwuer_zhiwu",
+    "feng_de_neice"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《重写本》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "诗集"
+      },
+      {
+        "title": "年份",
+        "text": "1967 年"
+      },
+      {
+        "title": "性质",
+        "text": "博学的沉思性的诗"
+      },
+      {
+        "title": "所为",
+        "text": "复兴塞尔维亚—拜占庭诗风"
+      },
+      {
+        "title": "形式",
+        "text": "十四行诗，并把歌与奇幻故事相混"
+      },
+      {
+        "title": "其后",
+        "text": "《月亮石》（1971）"
+      }
+    ]
+  }
+}

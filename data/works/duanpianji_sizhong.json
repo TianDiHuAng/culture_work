@@ -1,0 +1,97 @@
+{
+  "id": "duanpianji_sizhong",
+  "title": "帕维奇短篇集四种",
+  "original_title": "Konji svetoga Marka / Ruski hrt / Duše se kupaju poslednji put / Izvrnuta rukavica",
+  "region": "塞尔维亚",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "塞尔维亚语",
+  "author_id": "paweiqi",
+  "author_name": "米洛拉德·帕维奇",
+  "year_display": "1976—1989年",
+  "year_sort": 1976,
+  "background": [
+    "Britannica 条目载：第一部短篇集《铁幕》（1973）之后，帕维奇又有多部短篇集问世，其中有《圣马可的马》（Konji svetoga Marka，1976）、《俄罗斯灵缇》（Ruski hrt，1979）、《灵魂最后一次沐浴》（Duše se kupaju poslednji put，1982）与《翻过来的手套》（Izvrnuta rukavica，1989）（B668）。",
+    "条目称：通过这些书，帕维奇被公认为一位想象力奇绝、风格热烈而有力的作家，其讲故事的特点是可能与现实、清醒与做梦、生与死永远交织在一起（B668）。"
+  ],
+  "outline": [
+    "《圣马可的马》，1976 年（B668）。",
+    "《俄罗斯灵缇》，1979 年（B668）。",
+    "《灵魂最后一次沐浴》，1982 年（B668）。",
+    "《翻过来的手套》，1989 年（B668）。"
+  ],
+  "characters": [
+    {
+      "name": "米洛拉德·帕维奇",
+      "identity": "作者",
+      "note": "想象力奇绝的讲故事者（B668）"
+    }
+  ],
+  "themes": [
+    "可能与现实（B668）。",
+    "清醒与做梦、生与死（B668）。"
+  ],
+  "influence": [
+    {
+      "text": "《Milorad Pavić | Serbian Author, Literary Historian & Poet》（B668）：Through these books Pavić became recognized as an author of wondrous imagination and of passionate and energetic style whose storytelling is characterized by the perpetual intertwinement of the possible and the real, of waking and dreaming, and of life and death.",
+      "source": "B668"
+    },
+    {
+      "text": "In 1973 Pavić issued his first short-story collection, Gvozdena zavesa (“Iron Curtain”), followed by a host of others, including Konji svetoga Marka (1976; “Saint Mark’s Horses”), Ruski hrt (1979; “Russian Greyhound”), Duše se kupaju poslednji put (1982; “Souls Bathe for the Last Time”), and Izvrnuta rukavica (1989; “Glove Turned Inside Out”).",
+      "source": "B668"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "塞尔维亚文原作四种（1976、1979、1982、1989，B668）。"
+    ],
+    "order": "可依年代顺序读四部（B668）。"
+  },
+  "pending": [
+    "本页为四部短篇集的合页，条目未载各篇内容，多为存目式导读。",
+    "各集中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B668"
+  ],
+  "year_source": "B668",
+  "author_source": "B668",
+  "related_works": [
+    "chongxieben",
+    "duyiwuer_zhiwu",
+    "feng_de_neice"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "帕维奇的短篇集",
+    "root": {
+      "label": "《铁幕》之后"
+    },
+    "children": [
+      {
+        "label": "1976 年",
+        "sub": "《圣马可的马》"
+      },
+      {
+        "label": "1979 年",
+        "sub": "《俄罗斯灵缇》"
+      },
+      {
+        "label": "1982 年",
+        "sub": "《灵魂最后一次沐浴》"
+      },
+      {
+        "label": "1989 年",
+        "sub": "《翻过来的手套》"
+      }
+    ]
+  }
+}

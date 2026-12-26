@@ -1,0 +1,94 @@
+{
+  "id": "hazhaer_cidian",
+  "title": "哈扎尔辞典",
+  "original_title": "Hazarski rečnik (Dictionary of the Khazars)",
+  "region": "塞尔维亚",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "塞尔维亚语",
+  "author_id": "paweiqi",
+  "author_name": "米洛拉德·帕维奇",
+  "year_display": "1984年",
+  "year_sort": 1984,
+  "background": [
+    "Britannica 条目载：帕维奇以《哈扎尔辞典》（Hazarski rečnik，1984；英译 Dictionary of the Khazars）赢得国际声誉，这是一部辞典形式的小说，显示出他对传统叙事形式独特的实验风格（B668）。",
+    "条目又称：这是他最广为人知的长篇小说，是其小说的典型范例——主题是身份在历史中的丧失，它把幻想与科学结合在一起，又以辞典这一非文学的形式打破了传统的小说风格；此书 1984 年出版后不久就成为全球畅销书（B668）。"
+  ],
+  "outline": [
+    "长篇小说，1984 年出版（B668）。",
+    "全书以辞典的形式写成（B668）。",
+    "主题是身份在历史中的丧失（B668）。",
+    "把幻想与科学结合在一起（B668）。",
+    "出版后不久成为全球畅销书（B668）。"
+  ],
+  "characters": [
+    {
+      "name": "哈扎尔人",
+      "identity": "书中所写的民族",
+      "note": "条目未载具体人物，仅以书题见之（B668）"
+    }
+  ],
+  "themes": [
+    "身份在历史中的丧失（B668）。",
+    "幻想与科学（B668）。"
+  ],
+  "influence": [
+    {
+      "text": "《Milorad Pavić | Serbian Author, Literary Historian & Poet》（B668）：His most widely known novel, Dictionary of the Khazars, is a quintessential example of his fiction: its theme is the loss of identity through history, and it brings together fantasy and science while also breaking from traditional novelistic style by using a nonliterary form—in this case, a dictionary. Dictionary of the Khazars became a global best seller soon after it was published, in 1984.",
+      "source": "B668"
+    },
+    {
+      "text": "He attained international acclaim with Hazarski rečnik (1984; Dictionary of the Khazars), a novel in the form of a dictionary that shows his unique style of experimentation with traditional narrative form.",
+      "source": "B668"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "塞尔维亚文原作 Hazarski rečnik（1984，B668）；英译 Dictionary of the Khazars。"
+    ],
+    "order": "可先读此书，再读其其他以非线性叙事写成的小说（B668）。"
+  },
+  "pending": [
+    "条目未载具体内容与结构细节，中译名从通行译名。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B668"
+  ],
+  "year_source": "B668",
+  "author_source": "B668",
+  "related_works": [
+    "chongxieben",
+    "duanpianji_sizhong",
+    "duyiwuer_zhiwu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《哈扎尔辞典》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "辞典形式的小说"
+      },
+      {
+        "title": "主题",
+        "text": "身份在历史中的丧失"
+      },
+      {
+        "title": "手法",
+        "text": "幻想与科学并置"
+      },
+      {
+        "title": "反响",
+        "text": "出版不久即成全球畅销书"
+      }
+    ]
+  }
+}
