@@ -1,0 +1,101 @@
+{
+  "id": "huangmo_yinyue_ji_qita_shige",
+  "title": "荒漠音乐及其他诗歌",
+  "original_title": "The Desert Music and Other Poems",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "weilian_kaluosi_weiliansi",
+  "author_name": "威廉·卡洛斯·威廉斯",
+  "year_display": "1954年",
+  "year_sort": 1954,
+  "background": [
+    "维基条目把《荒漠音乐及其他诗歌》（The Desert Music and Other Poems，1954）列为威廉斯的主要诗集之一（B626）。",
+    "条目未载此书内容；中译名为直译暂拟，待核。"
+  ],
+  "outline": [
+    "诗集出版于 1954 年，是威廉斯的主要诗集之一（B626）。",
+    "内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "威廉·卡洛斯·威廉斯",
+      "identity": "诗人",
+      "note": "晚年仍出版主要诗集（B626）。"
+    }
+  ],
+  "themes": [
+    "晚期诗艺（B626）。",
+    "音乐与诗（B626）。"
+  ],
+  "influence": [
+    {
+      "text": "《William Carlos Williams — Wikipedia (EN)》（B626）：Williams's major collections are Spring and All (1923), The Desert Music and Other Poems (1954), Pictures from Brueghel and Other Poems (1962), and Paterson (1963, repr. 1992). His most anthologized poem is \"The Red Wheelbarrow\", an example of the Imagist movement's style and principles (see also \"This Is Just to Say\"). However, Williams, like his peer and friend Ezra Pound, had rejected the Imagist movement by the time this poem was published as part of Spring and All in 1923.",
+      "source": "B626"
+    },
+    {
+      "text": "Williams suffered a heart attack in 1948, and after 1949, a series of strokes. Severe depression after one such stroke caused him to be confined to Hillside Hospital, New York, for four months in 1953. He died on March 4, 1963, at age 79 at his home in Rutherford. He was buried in Hillside Cemetery in Lyndhurst, New Jersey.",
+      "source": "B626"
+    },
+    {
+      "text": "（B626）：William Carlos Williams (September 17, 1883 – March 4, 1963) was an American poet and physician closely associated with modernism and imagism. His Spring and All (1923) was written in the wake of T. S. Eliot's The Waste Land (1922).",
+      "source": "B626"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 The Desert Music and Other Poems（1954，B626）。",
+      "中译名《荒漠音乐及其他诗歌》为直译暂拟，版本待核。"
+    ],
+    "order": "可与《布鲁盖尔画作及其他诗歌》对读，同属晚期诗集（B626）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B626"
+  ],
+  "year_source": "B626",
+  "author_source": "B626",
+  "related_works": [
+    "bai_luozi",
+    "bulugaier_huazuo",
+    "chuntian_ji_yiqie"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "荒漠音乐及其他诗歌",
+    "cards": [
+      {
+        "title": "年份",
+        "text": "1954"
+      },
+      {
+        "title": "体裁",
+        "text": "诗集"
+      },
+      {
+        "title": "地位",
+        "text": "主要诗集之一"
+      },
+      {
+        "title": "时期",
+        "text": "晚年"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

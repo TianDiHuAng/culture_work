@@ -1,0 +1,110 @@
+{
+  "id": "diyu_li_de_kela",
+  "title": "地狱里的科拉",
+  "original_title": "Kora in Hell: Improvisations",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "散文诗集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "weilian_kaluosi_weiliansi",
+  "author_name": "威廉·卡洛斯·威廉斯",
+  "year_display": "1920年",
+  "year_sort": 1920,
+  "background": [
+    "维基条目载：1920 年威廉斯出版较为实验性的《地狱里的科拉》（Kora in Hell: Improvisations），受到许多同侪（包括 H.D.、庞德与华莱士·史蒂文斯）的尖锐批评；庞德称这部作品“不连贯”，H.D. 认为它“轻浮”（B626）。",
+    "达达主义艺术家、诗人“女男爵”埃尔莎在 1921 年 3 月的《小评论》上发表实验性散文诗式评论，批评威廉斯的性爱与艺术立场（B626）。",
+    "书目表把它描述为“散文诗即兴”；中译名为通行译名，副题“即兴”从略，待核。"
+  ],
+  "outline": [
+    "这是一部散文诗式的即兴之作（B626）。",
+    "它因实验性而遭到同侪的尖锐批评（B626）。",
+    "条目未录原文，待核。"
+  ],
+  "characters": [
+    {
+      "name": "威廉·卡洛斯·威廉斯",
+      "identity": "作者",
+      "note": "此时正经历意象主义之后的转向（B626）。"
+    }
+  ],
+  "themes": [
+    "实验与批评（B626）。",
+    "即兴（B626）。"
+  ],
+  "influence": [
+    {
+      "text": "《William Carlos Williams — Wikipedia (EN)》（B626）：In 1920, Williams was sharply criticized by many of his peers (including H.D., Pound and Wallace Stevens) when he published one of his more experimental books Kora in Hell: Improvisations. Pound called the work \"incoherent\" and H.D. thought the book was \"flippant\". The Dada artist and poet Baroness Elsa criticized Williams's sexual and artistic politics in her experimental prose poem review titled \"Thee I call 'Hamlet of Wedding Ring'\", published in The Little Review in March 1921. Williams had an affair with the Baroness, and published three poems in Contact, describing the forty-year-old as \"an old lady\" with \"broken teeth [and] syphilis\".",
+      "source": "B626"
+    },
+    {
+      "text": "Although his primary occupation was as a family doctor, Williams had a successful literary career as a poet. His work has a great affinity with painting, in which he had a lifelong interest. In addition to poetry (his main literary focus), he occasionally wrote short stories, plays, novels, essays, and translations. He practiced medicine by day and wrote at night. Early in his career, he briefly became involved in the Imagist movement through his friendships with Pound and H.D. (whom he had befriended during his medical studies at Penn), but soon he began to develop opinions that differed from theirs and his style changed to express his commitment to a modernist expression of his immediate environment. He was influenced by the \"inarticulate poems\" of his patients.",
+      "source": "B626"
+    },
+    {
+      "text": "Kora in Hell: Improvisations (1920) – Prose-poem improvisations.",
+      "source": "B626"
+    },
+    {
+      "text": "（B626）：William Carlos Williams (September 17, 1883 – March 4, 1963) was an American poet and physician closely associated with modernism and imagism. His Spring and All (1923) was written in the wake of T. S. Eliot's The Waste Land (1922).",
+      "source": "B626"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 Kora in Hell: Improvisations（1920，B626）。",
+      "通行中译《地狱里的科拉》（版本待核）。"
+    ],
+    "order": "可与《春天及一切》对读，看其前后的实验（B626）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B626"
+  ],
+  "year_source": "B626",
+  "author_source": "B626",
+  "related_works": [
+    "bai_luozi",
+    "bulugaier_huazuo",
+    "chuntian_ji_yiqie"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "地狱里的科拉",
+    "root": {
+      "label": "1920 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "散文诗即兴"
+      },
+      {
+        "label": "争议",
+        "sub": "同侪尖锐批评"
+      },
+      {
+        "label": "庞德",
+        "sub": "称其“不连贯”"
+      },
+      {
+        "label": "H.D.",
+        "sub": "认为它“轻浮”"
+      },
+      {
+        "label": "性质",
+        "sub": "实验之作"
+      }
+    ]
+  }
+}

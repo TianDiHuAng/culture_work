@@ -1,0 +1,103 @@
+{
+  "id": "diyiren_zongtong",
+  "title": "第一任总统",
+  "original_title": "The First President",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "歌剧脚本",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "weilian_kaluosi_weiliansi",
+  "author_name": "威廉·卡洛斯·威廉斯",
+  "year_display": "1936年",
+  "year_sort": 1936,
+  "background": [
+    "维基条目载：1930 年代威廉斯开始写一部歌剧，题为《第一任总统》（The First President），以乔治·华盛顿及其对美国历史的影响为中心，意在“激励我们认识到我们今天是什么”（B626）；书目表记为 1936 年的歌剧（B626）。",
+    "条目另载：作为终身的激进民主派，威廉斯常与左翼和反法西斯的团体、刊物合作，大萧条时期尤其如此（B626）。",
+    "中译名为直译暂拟，待核。"
+  ],
+  "outline": [
+    "这是一部以乔治·华盛顿为主人公的歌剧（B626）。",
+    "它的用意是让观众认清“我们今天是什么”（B626）。",
+    "条目未载剧情与音乐，待核。"
+  ],
+  "characters": [
+    {
+      "name": "乔治·华盛顿",
+      "identity": "剧名人物",
+      "note": "对美国历史有深远影响（B626）。"
+    }
+  ],
+  "themes": [
+    "美国建国（B626）。",
+    "艺术与民主（B626）。"
+  ],
+  "influence": [
+    {
+      "text": "《William Carlos Williams — Wikipedia (EN)》（B626）：During the 1930s, Williams began working on an opera. Titled The First President, it was focused on George Washington and his influence on the history of the United States of America and was intended to \"galvanize us into a realization of what we are today.\" As a lifelong radical democrat, Williams often collaborated with left-wing and anti-fascist circles and magazines, particularly during the Great Depression.",
+      "source": "B626"
+    },
+    {
+      "text": "The First President (opera, 1936)",
+      "source": "B626"
+    },
+    {
+      "text": "（B626）：William Carlos Williams (September 17, 1883 – March 4, 1963) was an American poet and physician closely associated with modernism and imagism. His Spring and All (1923) was written in the wake of T. S. Eliot's The Waste Land (1922).",
+      "source": "B626"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "The First President（歌剧，1936，B626）；条目未载演出情况。",
+      "中译名《第一任总统》为直译暂拟，版本待核。"
+    ],
+    "order": "可与《美国本色》对读，同以美国历史为题材（B626）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B626"
+  ],
+  "year_source": "B626",
+  "author_source": "B626",
+  "related_works": [
+    "bai_luozi",
+    "bulugaier_huazuo",
+    "chuntian_ji_yiqie"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "第一任总统",
+    "steps": [
+      {
+        "title": "1930 年代",
+        "text": "开始创作"
+      },
+      {
+        "title": "体裁",
+        "text": "歌剧"
+      },
+      {
+        "title": "对象",
+        "text": "乔治·华盛顿"
+      },
+      {
+        "title": "用意",
+        "text": "认清我们今日为何"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

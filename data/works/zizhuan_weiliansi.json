@@ -1,0 +1,106 @@
+{
+  "id": "zizhuan_weiliansi",
+  "title": "自传",
+  "original_title": "Autobiography",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "自传",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "weilian_kaluosi_weiliansi",
+  "author_name": "威廉·卡洛斯·威廉斯",
+  "year_display": "1951年",
+  "year_sort": 1951,
+  "background": [
+    "维基条目的书目表载有《自传》（Autobiography，1951；W. W. Norton 公司出版，1967 年 2 月 1 日版）（B626）。",
+    "威廉斯在《自传》中写到艾略特《荒原》问世是“我们文字的一场大灾难”（B626）。",
+    "条目未载此书内容；中译名为通行译名。"
+  ],
+  "outline": [
+    "这是一部自传，1951 年出版（B626）。",
+    "书中论及《荒原》对同时代诗人的冲击（B626）。",
+    "内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "威廉·卡洛斯·威廉斯",
+      "identity": "自传主人公",
+      "note": "医生与诗人，白天行医，夜里写作（B626）。"
+    }
+  ],
+  "themes": [
+    "诗人的自我回顾（B626）。",
+    "美国现代主义的道路（B626）。"
+  ],
+  "influence": [
+    {
+      "text": "《William Carlos Williams — Wikipedia (EN)》（B626）：Autobiography (1951) W. W. Norton & Co. (1 February 1967)",
+      "source": "B626"
+    },
+    {
+      "text": "In 1923, Williams published Spring and All, one of his seminal books of poetry, which contained the classics \"By the road to the contagious hospital\", \"The Red Wheelbarrow\" and \"To Elsie\". However, in 1922, the publication of T. S. Eliot's The Waste Land had become a literary sensation that overshadowed Williams's very different brand of poetic modernism. In his Autobiography, Williams later wrote of \"the great catastrophe to our letters—the appearance of T. S. Eliot's The Waste Land.\" He said,",
+      "source": "B626"
+    },
+    {
+      "text": "Although his primary occupation was as a family doctor, Williams had a successful literary career as a poet. His work has a great affinity with painting, in which he had a lifelong interest. In addition to poetry (his main literary focus), he occasionally wrote short stories, plays, novels, essays, and translations. He practiced medicine by day and wrote at night. Early in his career, he briefly became involved in the Imagist movement through his friendships with Pound and H.D. (whom he had befriended during his medical studies at Penn), but soon he began to develop opinions that differed from theirs and his style changed to express his commitment to a modernist expression of his immediate environment. He was influenced by the \"inarticulate poems\" of his patients.",
+      "source": "B626"
+    },
+    {
+      "text": "（B626）：William Carlos Williams (September 17, 1883 – March 4, 1963) was an American poet and physician closely associated with modernism and imagism. His Spring and All (1923) was written in the wake of T. S. Eliot's The Waste Land (1922).",
+      "source": "B626"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 Autobiography（1951；W. W. Norton & Co.，1967 年版，B626）。",
+      "通行中译《自传》（版本待核）。"
+    ],
+    "order": "可与《春天及一切》《帕特森》参看（B626）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B626"
+  ],
+  "year_source": "B626",
+  "author_source": "B626",
+  "related_works": [
+    "bai_luozi",
+    "bulugaier_huazuo",
+    "chuntian_ji_yiqie"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "自传",
+    "root": {
+      "label": "1951 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "自传"
+      },
+      {
+        "label": "出版",
+        "sub": "1951 年"
+      },
+      {
+        "label": "名句",
+        "sub": "论《荒原》之灾"
+      },
+      {
+        "label": "内容",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

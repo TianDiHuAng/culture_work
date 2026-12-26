@@ -1,0 +1,105 @@
+{
+  "id": "meiguo_bense",
+  "title": "美国本色",
+  "original_title": "In the American Grain",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "散文集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "weilian_kaluosi_weiliansi",
+  "author_name": "威廉·卡洛斯·威廉斯",
+  "year_display": "1925年",
+  "year_sort": 1925,
+  "background": [
+    "维基条目的书目表载有《美国本色》（In the American Grain，1925），称它是关于历史人物与事件的散文；1967 年重印，2004 年由 New Directions 再版（B626）。",
+    "书名直译为“顺着美国的纹理”，中译为暂拟，待核；条目未载具体篇目。"
+  ],
+  "outline": [
+    "这是一部关于美国历史人物与事件的散文集（B626）。",
+    "条目未载具体篇目，待核。"
+  ],
+  "characters": [
+    {
+      "name": "威廉·卡洛斯·威廉斯",
+      "identity": "作者",
+      "note": "以散文重写美国历史人物与事件（B626）。"
+    }
+  ],
+  "themes": [
+    "美国的历史纹理（B626）。",
+    "本地经验（B626）。"
+  ],
+  "influence": [
+    {
+      "text": "《William Carlos Williams — Wikipedia (EN)》（B626）：In the American Grain (1925), 1967, repr. New Directions 2004 – Prose on historical figures and events.",
+      "source": "B626"
+    },
+    {
+      "text": "Williams is strongly associated with the American modernist movement in literature and saw his poetic project as a distinctly American one; he sought to renew language through the fresh, raw idiom that grew out of United States cultural and social heterogeneity, at the same time freeing it from what he saw as the worn-out language of British and European culture. \"No one believes that poetry can exist in his own life,\" Williams said. \"The purpose of an artist, whatever it is, is to take the life, whatever he sees, and to raise it up to an elevated position where it has dignity.\"",
+      "source": "B626"
+    },
+    {
+      "text": "In 1920, Williams turned his attentions to Contact, a periodical launched by Williams and fellow writer Robert McAlmon: \"The two editors sought American cultural renewal in the local condition in clear opposition to the internationalists—Pound, The Little Review, and the Baroness.\" Yvor Winters, the poet/critic, judged that Williams's verse bears a certain resemblance to the best lyric poets of the 13th century.",
+      "source": "B626"
+    },
+    {
+      "text": "（B626）：William Carlos Williams (September 17, 1883 – March 4, 1963) was an American poet and physician closely associated with modernism and imagism. His Spring and All (1923) was written in the wake of T. S. Eliot's The Waste Land (1922).",
+      "source": "B626"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 In the American Grain（1925；1967 年重印；New Directions 2004 年再版，B626）。",
+      "中译名《美国本色》为直译暂拟，版本待核。"
+    ],
+    "order": "可与《帕特森》对读，两者都以本地为出发点（B626）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B626"
+  ],
+  "year_source": "B626",
+  "author_source": "B626",
+  "related_works": [
+    "bai_luozi",
+    "bulugaier_huazuo",
+    "chuntian_ji_yiqie"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "美国本色",
+    "steps": [
+      {
+        "title": "1925",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "散文"
+      },
+      {
+        "title": "对象",
+        "text": "历史人物与事件"
+      },
+      {
+        "title": "重印",
+        "text": "1967 / 2004"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

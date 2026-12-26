@@ -1,0 +1,108 @@
+{
+  "id": "jinyaoju_jia_de_nvermen",
+  "title": "金药局家的女儿们",
+  "original_title": "김 약국의 딸들（Kim Yakgukui Ttaldeul；The Daughters of Pharmacist Kim）",
+  "region": "韩国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "小说",
+  "genre_group": "小说",
+  "language": "韩语",
+  "author_id": "piaojingli",
+  "author_name": "朴景利",
+  "year_display": "1962年",
+  "year_sort": 1962,
+  "background": [
+    "维基条目载：在后期作品《金药局家的女儿们》（김 약국의 딸들，The Daughters of Pharmacist Kim）中，朴景利着力写克服自身困难的人物（B627）。",
+    "条目的译本清单列有中文书名“金药局家的女儿们 (김 약국의 딸들)”，另有俄文、英文等译本；本页书名即据该清单（B627）。",
+    "正文将罗马字写作 Kimyakgukui Ddaldeul，作品清单作 Kim Yakgukui Ttaldeul，两处照录；条目未载情节，待核。"
+  ],
+  "outline": [
+    "小说出版于 1962 年，属作者的后期作品（B627）。",
+    "它着力写克服自身困难的人物（B627）。",
+    "此后作者的视点趋于客观，虚构的背景从朝鲜战争时期转向日常生活（B627）。",
+    "情节待核。"
+  ],
+  "characters": [
+    {
+      "name": "金药局的女儿们",
+      "identity": "书名人物",
+      "note": "克服各自的困难（B627）。"
+    }
+  ],
+  "themes": [
+    "克服困难（B627）。",
+    "日常生活中的坚韧（B627）。"
+  ],
+  "influence": [
+    {
+      "text": "《Pak Kyongni — Wikipedia (EN)》（B627）：She started her career as a writer with the novel, Calculations (계산, Gyesan) and her early work was heavily influenced by her personal circumstances. The narrators in her novels like Time of Distrust (불신 시대, Boolsin Sidae) and Time of Darkness (암흑 시대, Amheuk Sidae) are often women living with their mothers who lost a husband and son, reflecting her own life. In her later work, The Daughters of Pharmacist Kim (김 약국의 딸들, Kimyakgukui Ddaldeul), she emphasizes characters who overcome their difficulties. Later, her point of view became more objective in that her fictional setting moved from the Korean War period to everyday life; employing more varied styles and topics.",
+      "source": "B627"
+    },
+    {
+      "text": "1962 The Daughters of Pharmacist Kim (김 약국의 딸들, Kim Yakgukui Ttaldeul)",
+      "source": "B627"
+    },
+    {
+      "text": "金药局家的女儿们 (김 약국의 딸들)",
+      "source": "B627"
+    },
+    {
+      "text": "（B627）：Pak Kyongni or Bak Kyoungli (Korean: 박경리; October 28, 1926 – May 5, 2008) was a prominent South Korean novelist. She was born in Tōei, Korea, Empire of Japan (today Tongyeong, South Korea); later she lived in Wonju, Gangwon Province. Bak made her literary debut in 1955, with Gyesan (계산, Calculations).",
+      "source": "B627"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "韩文原作 김 약국의 딸들（1962；英译 The Daughters of Pharmacist Kim，B627）。",
+      "中译《金药局家的女儿们》（条目译本清单所列书名，版本待核）。"
+    ],
+    "order": "可与《土地》对读，看作者由早期到后期视点的变化（B627）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "书名据条目译本清单；正文与清单的罗马字拼法不同，已照录。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B627"
+  ],
+  "year_source": "B627",
+  "author_source": "B627",
+  "related_works": [
+    "buxinren_de_shidai",
+    "heian_shidai",
+    "jisuan_piaojingli"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "金药局家的女儿们",
+    "steps": [
+      {
+        "title": "1962",
+        "text": "出版"
+      },
+      {
+        "title": "时期",
+        "text": "后期作品"
+      },
+      {
+        "title": "着眼",
+        "text": "克服困难的人物"
+      },
+      {
+        "title": "译本",
+        "text": "中文·俄文·德文等"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

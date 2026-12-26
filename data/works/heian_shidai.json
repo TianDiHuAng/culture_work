@@ -1,0 +1,110 @@
+{
+  "id": "heian_shidai",
+  "title": "黑暗时代",
+  "original_title": "Amheuk Sidae（암흑 시대；Time of Darkness）",
+  "region": "韩国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "小说",
+  "genre_group": "小说",
+  "language": "韩语",
+  "author_id": "piaojingli",
+  "author_name": "朴景利",
+  "year_display": "1958年",
+  "year_sort": 1958,
+  "background": [
+    "维基条目载：像《黑暗时代》（암흑 시대，Amheuk Sidae；Time of Darkness）这类小说的叙述者，常常是与母亲同住、失去了丈夫和儿子的女人，反映出作者自己的生活（B627）。",
+    "作者本人在丈夫被指为共产党人、失踪并死于狱中的那一年，失去三岁的儿子，独自抚养女儿和母亲（年份条目未载）（B627）。",
+    "条目未载情节；中译名为直译暂拟，待核。"
+  ],
+  "outline": [
+    "小说出版于 1958 年，属作者深受个人境遇影响的早期作品（B627）。",
+    "叙述者常是与母亲同住、丧夫失子的女人（B627）。",
+    "情节待核。"
+  ],
+  "characters": [
+    {
+      "name": "叙述者",
+      "identity": "与母亲同住的女人",
+      "note": "失去了丈夫和儿子，映出作者自己的生活（B627）。"
+    }
+  ],
+  "themes": [
+    "丧失与黑暗的年代（B627）。",
+    "女人独自支撑的家庭（B627）。"
+  ],
+  "influence": [
+    {
+      "text": "《Pak Kyongni — Wikipedia (EN)》（B627）：She started her career as a writer with the novel, Calculations (계산, Gyesan) and her early work was heavily influenced by her personal circumstances. The narrators in her novels like Time of Distrust (불신 시대, Boolsin Sidae) and Time of Darkness (암흑 시대, Amheuk Sidae) are often women living with their mothers who lost a husband and son, reflecting her own life. In her later work, The Daughters of Pharmacist Kim (김 약국의 딸들, Kimyakgukui Ddaldeul), she emphasizes characters who overcome their difficulties. Later, her point of view became more objective in that her fictional setting moved from the Korean War period to everyday life; employing more varied styles and topics.",
+      "source": "B627"
+    },
+    {
+      "text": "1958 Time of Darkness (암흑 시대, Amheuk Sidae)",
+      "source": "B627"
+    },
+    {
+      "text": "In 1946, one year after her graduation from Jinju Girls' High school (진주 고등 여학교), she married Gim Hangdo (김행도), a clerk of the Office of Monopoly (전매부, now the Korea Tobacco & Ginseng Corporation). However, her problems did not end with her marriage. Her husband was accused of being a communist, then went missing during the Korean War and eventually died in Seodaemun Prison. She lost her 3 year-old baby son in the same year. As a widow, she provided the sole financial support for her daughter and mother.",
+      "source": "B627"
+    },
+    {
+      "text": "（B627）：Pak Kyongni or Bak Kyoungli (Korean: 박경리; October 28, 1926 – May 5, 2008) was a prominent South Korean novelist. She was born in Tōei, Korea, Empire of Japan (today Tongyeong, South Korea); later she lived in Wonju, Gangwon Province. Bak made her literary debut in 1955, with Gyesan (계산, Calculations).",
+      "source": "B627"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "韩文原作 암흑 시대（1958；英译 Time of Darkness，B627）。",
+      "中译名《黑暗时代》为直译暂拟，版本待核。"
+    ],
+    "order": "可与《不信任的时代》对读，两部同写丧夫失子的女人（B627）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B627"
+  ],
+  "year_source": "B627",
+  "author_source": "B627",
+  "related_works": [
+    "buxinren_de_shidai",
+    "jinyaoju_jia_de_nvermen",
+    "jisuan_piaojingli"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "黑暗时代",
+    "root": {
+      "label": "1958 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "小说"
+      },
+      {
+        "label": "时期",
+        "sub": "早期作品"
+      },
+      {
+        "label": "叙述者",
+        "sub": "丧夫失子的女人"
+      },
+      {
+        "label": "底色",
+        "sub": "作者自身经历"
+      },
+      {
+        "label": "内容",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

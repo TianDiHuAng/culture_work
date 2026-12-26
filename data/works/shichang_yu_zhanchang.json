@@ -1,0 +1,101 @@
+{
+  "id": "shichang_yu_zhanchang",
+  "title": "市场与战场",
+  "original_title": "Sijang gwa Jeonjang（시장과 전장；The Market and War field）",
+  "region": "韩国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "小说",
+  "genre_group": "小说",
+  "language": "韩语",
+  "author_id": "piaojingli",
+  "author_name": "朴景利",
+  "year_display": "1965年",
+  "year_sort": 1965,
+  "background": [
+    "维基条目的作品清单载有《市场与战场》（시장과 전장，Sijang gwa Jeonjang；The Market and War field，1965），译本清单列有德译 Markt und Krieg（시장과 전장）（B627）。",
+    "此书出于《土地》1969 年开始连载之前；体裁与内容条目未载，待核。中译名为直译暂拟。"
+  ],
+  "outline": [
+    "条目只在清单中列出此书及其德译本（B627）。",
+    "内容与体裁待核。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载",
+      "identity": "待核",
+      "note": "条目未录人物（B627）。"
+    }
+  ],
+  "themes": [
+    "市场与战场（B627）。",
+    "现代韩国的生活（B627）。"
+  ],
+  "influence": [
+    {
+      "text": "《Pak Kyongni — Wikipedia (EN)》（B627）：1965 The Market and War field (시장과 전장, Sijang gwa Jeonjang)",
+      "source": "B627"
+    },
+    {
+      "text": "She started her career as a writer with the novel, Calculations (계산, Gyesan) and her early work was heavily influenced by her personal circumstances. The narrators in her novels like Time of Distrust (불신 시대, Boolsin Sidae) and Time of Darkness (암흑 시대, Amheuk Sidae) are often women living with their mothers who lost a husband and son, reflecting her own life. In her later work, The Daughters of Pharmacist Kim (김 약국의 딸들, Kimyakgukui Ddaldeul), she emphasizes characters who overcome their difficulties. Later, her point of view became more objective in that her fictional setting moved from the Korean War period to everyday life; employing more varied styles and topics.",
+      "source": "B627"
+    },
+    {
+      "text": "（B627）：Pak Kyongni or Bak Kyoungli (Korean: 박경리; October 28, 1926 – May 5, 2008) was a prominent South Korean novelist. She was born in Tōei, Korea, Empire of Japan (today Tongyeong, South Korea); later she lived in Wonju, Gangwon Province. Bak made her literary debut in 1955, with Gyesan (계산, Calculations).",
+      "source": "B627"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "韩文原作 시장과 전장（1965；英译 The Market and War field，德译 Markt und Krieg，B627）。",
+      "中译名《市场与战场》为直译暂拟，版本待核。"
+    ],
+    "order": "可与《金药局家的女儿们》对读，同属《土地》之前的作品（B627）。"
+  },
+  "pending": [
+    "条目未载内容与体裁，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B627"
+  ],
+  "year_source": "B627",
+  "author_source": "B627",
+  "related_works": [
+    "buxinren_de_shidai",
+    "heian_shidai",
+    "jinyaoju_jia_de_nvermen"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "市场与战场",
+    "cards": [
+      {
+        "title": "年份",
+        "text": "1965"
+      },
+      {
+        "title": "体裁",
+        "text": "条目未载"
+      },
+      {
+        "title": "时期",
+        "text": "《土地》之前"
+      },
+      {
+        "title": "译本",
+        "text": "德文 Markt und Krieg"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

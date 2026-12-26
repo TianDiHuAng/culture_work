@@ -1,0 +1,107 @@
+{
+  "id": "jisuan_piaojingli",
+  "title": "计算",
+  "original_title": "Gyesan（계산；Calculations）",
+  "region": "韩国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "小说",
+  "genre_group": "小说",
+  "language": "韩语",
+  "author_id": "piaojingli",
+  "author_name": "朴景利",
+  "year_display": "1955年",
+  "year_sort": 1955,
+  "background": [
+    "维基条目载：朴景利 1955 年以《计算》（Gyesan，계산；Calculations）登上文坛，这是她以作家身份起步的小说；同年经小说家、诗人金东里推荐成为职业作家（B627）。",
+    "她的早期作品深受个人境遇的影响；出道时她说：“如果我曾幸福，我就不会开始写作。”（B627）",
+    "条目未载此书内容；中译名为直译暂拟，待核。"
+  ],
+  "outline": [
+    "这是作者的文坛出道作，1955 年发表（B627）。",
+    "它属于深受作者个人境遇影响的早期作品（B627）。",
+    "内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "朴景利",
+      "identity": "作者",
+      "note": "以写作走出逆境（B627）。"
+    }
+  ],
+  "themes": [
+    "写作与逆境（B627）。",
+    "个人境遇的投射（B627）。"
+  ],
+  "influence": [
+    {
+      "text": "《Pak Kyongni — Wikipedia (EN)》（B627）：（B627）：Pak Kyongni or Bak Kyoungli (Korean: 박경리; October 28, 1926 – May 5, 2008) was a prominent South Korean novelist. She was born in Tōei, Korea, Empire of Japan (today Tongyeong, South Korea); later she lived in Wonju, Gangwon Province. Bak made her literary debut in 1955, with Gyesan (계산, Calculations).",
+      "source": "B627"
+    },
+    {
+      "text": "She began her career as a professional writer in 1955 after a recommendation by the novelist and poet, Kim Tong-ni (김동리).",
+      "source": "B627"
+    },
+    {
+      "text": "When she debuted, she said \"If I had been happy, I would have not begun writing.\" She also said later, \"I live with my mother and daughter and had to support them financially by myself. I began writing since I had hope to get away from her adversity.\"",
+      "source": "B627"
+    },
+    {
+      "text": "She started her career as a writer with the novel, Calculations (계산, Gyesan) and her early work was heavily influenced by her personal circumstances. The narrators in her novels like Time of Distrust (불신 시대, Boolsin Sidae) and Time of Darkness (암흑 시대, Amheuk Sidae) are often women living with their mothers who lost a husband and son, reflecting her own life. In her later work, The Daughters of Pharmacist Kim (김 약국의 딸들, Kimyakgukui Ddaldeul), she emphasizes characters who overcome their difficulties. Later, her point of view became more objective in that her fictional setting moved from the Korean War period to everyday life; employing more varied styles and topics.",
+      "source": "B627"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "韩文原作 Gyesan（계산，1955；英译 Calculations，B627）。",
+      "中译名《计算》为直译暂拟，版本待核。"
+    ],
+    "order": "可与《不信任的时代》《黑暗时代》连读，同属早期作品（B627）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B627"
+  ],
+  "year_source": "B627",
+  "author_source": "B627",
+  "related_works": [
+    "buxinren_de_shidai",
+    "heian_shidai",
+    "jinyaoju_jia_de_nvermen"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "计算",
+    "steps": [
+      {
+        "title": "1955",
+        "text": "文坛出道作"
+      },
+      {
+        "title": "契机",
+        "text": "金东里推荐"
+      },
+      {
+        "title": "性质",
+        "text": "小说"
+      },
+      {
+        "title": "底色",
+        "text": "个人境遇"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

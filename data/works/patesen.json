@@ -1,0 +1,126 @@
+{
+  "id": "patesen",
+  "title": "帕特森",
+  "original_title": "Paterson",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "长诗",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "weilian_kaluosi_weiliansi",
+  "author_name": "威廉·卡洛斯·威廉斯",
+  "year_display": "1946—1958年",
+  "year_sort": 1946,
+  "background": [
+    "维基条目载：在五卷本长诗《帕特森》（Paterson，1946—1958）中，威廉斯把新泽西州的帕特森当作他“要处理的‘病例’”：它要求一种他所不知道的诗，发现或造出这样一种立足于“思想”的语境是他的责任（B626）。",
+    "这是一部关于帕特森的历史、人民与本质的记述，是他自己的现代史诗，比以往任何作品都更大规模地聚焦于“本地”；他也考察了诗人在美国社会中的角色，并以“除事物外别无意念”（No ideas but in things）一句著名地概括了自己的诗学方法，这句话见于他的诗《一种歌》（“A Sort of a Song”），并在《帕特森》中一再重复（B626）。",
+    "各卷依次为第一卷 1946 年、第二卷 1948 年、第三卷 1949 年、第四卷 1951 年、第五卷 1958 年，1963 年出合卷（B626）。",
+    "书名与地名中译为通行译名，诗句中译为暂译，待核。"
+  ],
+  "outline": [
+    "全诗五卷，1946 至 1958 年间陆续出版，1963 年出合卷（B626）。",
+    "它记述帕特森的历史、人民与本质，聚焦“本地”（B626）。",
+    "第一卷有句：“说吧，除事物外别无意念——/只有房屋空白的脸/和圆筒形的树”（暂译）（B626）。",
+    "诗集收入了艾伦·金斯堡的几封书信，其中一封促成了第五部分（B626）。",
+    "1950 年的首届美国国家图书奖（诗歌）同时表彰《帕特森》第三卷与《诗选》（B626）。"
+  ],
+  "characters": [
+    {
+      "name": "帕特森",
+      "identity": "诗所处理的“病例”",
+      "note": "新泽西州的一座城，全诗以它的历史、人民与本质为对象（B626）。"
+    },
+    {
+      "name": "威廉·卡洛斯·威廉斯",
+      "identity": "诗人",
+      "note": "以“除事物外别无意念”为方法，考察诗人在美国社会中的角色（B626）。"
+    }
+  ],
+  "themes": [
+    "本地与“病例”（B626）。",
+    "除事物外别无意念（B626）。"
+  ],
+  "influence": [
+    {
+      "text": "《William Carlos Williams — Wikipedia (EN)》（B626）：In Paterson (published between 1946 and 1958), an account of the history, people, and essence of Paterson, New Jersey, Williams wrote his own modern epic poem, focusing on \"the local\" on a wider scale than he had previously attempted. He also examined the role of the poet in American society and famously summarized his poetic method in the phrase \"No ideas but in things\" (found in his poem \"A Sort of a Song\" and repeated again and again in Paterson).",
+      "source": "B626"
+    },
+    {
+      "text": "—Say it, no ideas but in things—\nnothing but the blank faces of the houses\nand cylindrical trees\nbent, forked by preconception and accident—\nsplit, furrowed, creased, mottled, stained—\nsecret—into the body of the light!\n\nfrom Paterson: Book I",
+      "source": "B626"
+    },
+    {
+      "text": "One of Williams's more dynamic relationships as a mentor was with fellow New Jersey poet Allen Ginsberg. Williams included several of Ginsberg's letters in Paterson, stating that one of them helped inspire the fifth section of that work. Williams also wrote the introduction to Ginsberg's first book, Howl and Other Poems in 1956.",
+      "source": "B626"
+    },
+    {
+      "text": "The U.S. National Book Award was reestablished in 1950 with awards by the book industry to authors of books published in 1949 in three categories. Williams won the first National Book Award for Poetry, recognizing both the third volume of Paterson and Selected Poems.",
+      "source": "B626"
+    },
+    {
+      "text": "Paterson Book I (1946); Book II (1948); Book III (1949); Book IV (1951); Book V (1958)",
+      "source": "B626"
+    },
+    {
+      "text": "（B626）：William Carlos Williams (September 17, 1883 – March 4, 1963) was an American poet and physician closely associated with modernism and imagism. His Spring and All (1923) was written in the wake of T. S. Eliot's The Waste Land (1922).",
+      "source": "B626"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "长诗拼贴书信等材料，条目未论及译难点；中译待核。"
+    ],
+    "editions": [
+      "美国文本 Paterson，五卷本 1946—1958；合卷 1963 年（1992 年重印，B626）。",
+      "通行中译《帕特森》（版本待核）。"
+    ],
+    "order": "先读《春天及一切》中的短诗，再进入《帕特森》（B626）。"
+  },
+  "pending": [
+    "条目未载各卷结构与具体篇章；所引诗行为暂译。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B626"
+  ],
+  "year_source": "B626",
+  "author_source": "B626",
+  "related_works": [
+    "bai_luozi",
+    "bulugaier_huazuo",
+    "chuntian_ji_yiqie"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "帕特森",
+    "root": {
+      "label": "1946—1958"
+    },
+    "children": [
+      {
+        "label": "规模",
+        "sub": "五卷本长诗"
+      },
+      {
+        "label": "对象",
+        "sub": "新泽西州帕特森"
+      },
+      {
+        "label": "性质",
+        "sub": "现代史诗"
+      },
+      {
+        "label": "名句",
+        "sub": "除事物别无意念"
+      },
+      {
+        "label": "合卷",
+        "sub": "1963 年"
+      }
+    ]
+  }
+}

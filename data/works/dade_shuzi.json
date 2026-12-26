@@ -1,0 +1,105 @@
+{
+  "id": "dade_shuzi",
+  "title": "大数字",
+  "original_title": "“The Great Figure”",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "短诗",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "weilian_kaluosi_weiliansi",
+  "author_name": "威廉·卡洛斯·威廉斯",
+  "year_display": "1921年",
+  "year_sort": 1921,
+  "background": [
+    "维基条目载：威廉斯的诗《大数字》（“The Great Figure”，1921）启发了查尔斯·德穆斯的画作《我看到金色中的数字 5》（I Saw the Figure 5 in Gold，1928），该画是德穆斯向这首诗的致敬；条目并全文引录了此诗（B626）。",
+    "条目所引诗末署“William Carlos Williams 1920”，正文则记诗出于 1921 年，年份前后不一，此处从正文（B626）。",
+    "中译名《大数字》为通行译名，另有《伟大的数字》等译法，待核。"
+  ],
+  "outline": [
+    "诗写在雨与灯光中看见金色数字 5 的瞬间：数字在一辆红色消防车上，“紧张/无人理会/伴着锣声/警笛呼啸/和车轮隆隆/穿过黑暗的城市”（暂译）（B626）。",
+    "此诗启发了德穆斯 1928 年的画作《我看到金色中的数字 5》（B626）。"
+  ],
+  "characters": [
+    {
+      "name": "威廉·卡洛斯·威廉斯",
+      "identity": "诗人",
+      "note": "以视觉意象入诗，又反过来影响绘画（B626）。"
+    }
+  ],
+  "themes": [
+    "都市夜间的视觉瞬间（B626）。",
+    "诗与画的相互启发（B626）。"
+  ],
+  "influence": [
+    {
+      "text": "《William Carlos Williams — Wikipedia (EN)》（B626）：Precisionism emerged in response to such thinking. In her study of the influence of painting on Williams, Ruth Grogan devoted several paragraphs to the dependency of some of his poems on the paintings of Charles Sheeler in this style, singling out in particular the description of a power house in Williams's \"Classic Scene\". But the close relationship with Charles Demuth was more overt. Williams's poem \"The Pot of Flowers\" (1923) references Demuth's painting \"Tuberoses\" (1922), which he owned. On his side, Demuth created his \"I saw the figure 5 in gold\" (1928) as a homage to Williams's poem \"The Great Figure\" (1921). Williams's collection Spring and All (1923) was dedicated to the artist and, after his early death, he dedicated the long poem \"The Crimson Cyclamen.\" (1936) to Demuth's memory.",
+      "source": "B626"
+    },
+    {
+      "text": "Among the rain\nand lights\nI saw the figure 5\nin gold\non a red\nfiretruck\nmoving\ntense\nunheeded\nto gong clangs\nsiren howls\nand wheels rumbling\nthrough the dark city.\n\nWilliam Carlos Williams 1920.",
+      "source": "B626"
+    },
+    {
+      "text": "William Carlos Williams (September 17, 1883 – March 4, 1963) was an American poet and physician closely associated with modernism and imagism. His Spring and All (1923) was written in the wake of T. S. Eliot's The Waste Land (1922). In his five-volume poem Paterson (1946–1958), he took Paterson, New Jersey as \"my 'case' to work up. It called for a poetry such as I did not know, it was my duty to discover or make such a context on the 'thought.'\" Some of his best known poems, \"This Is Just to Say\" and \"The Red Wheelbarrow\", are reflections on the everyday. Other poems reflect the influence of the visual arts. He, in turn, influenced the visual arts; his poem \"The Great Figure\" inspired the painting I Saw the Figure 5 in Gold by Charles Demuth. Williams was awarded a posthumous Pulitzer Prize for Poetry for Pictures from Brueghel and Other Poems (1962).",
+      "source": "B626"
+    },
+    {
+      "text": "（B626）：William Carlos Williams (September 17, 1883 – March 4, 1963) was an American poet and physician closely associated with modernism and imagism. His Spring and All (1923) was written in the wake of T. S. Eliot's The Waste Land (1922).",
+      "source": "B626"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目已录全诗，中译为暂译，待核。"
+    ],
+    "editions": [
+      "英文原文见条目所引（署 1920，B626）。",
+      "通行中译《大数字》（版本待核）。"
+    ],
+    "order": "可与《红色手推车》对读，并参看德穆斯的画（B626）。"
+  },
+  "pending": [
+    "条目所记年份前后不一（1920 / 1921）。",
+    "中译名除通行译名外为暂拟，所引诗行中译为暂译，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B626"
+  ],
+  "year_source": "B626",
+  "author_source": "B626",
+  "related_works": [
+    "bai_luozi",
+    "bulugaier_huazuo",
+    "chuntian_ji_yiqie"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "大数字",
+    "root": {
+      "label": "1921 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "短诗"
+      },
+      {
+        "label": "对象",
+        "sub": "雨夜中的数字 5"
+      },
+      {
+        "label": "影响",
+        "sub": "德穆斯的画"
+      },
+      {
+        "label": "画题",
+        "sub": "金色中的 5"
+      }
+    ]
+  }
+}

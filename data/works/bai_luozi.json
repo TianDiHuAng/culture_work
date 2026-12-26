@@ -1,0 +1,115 @@
+{
+  "id": "bai_luozi",
+  "title": "白骡子",
+  "original_title": "White Mule",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "weilian_kaluosi_weiliansi",
+  "author_name": "威廉·卡洛斯·威廉斯",
+  "year_display": "1937年",
+  "year_sort": 1937,
+  "background": [
+    "维基条目的书目表载有长篇小说《白骡子》（White Mule，1937）；它是“斯特彻三部曲”（Stecher trilogy）的第一部，续集《有钱》（In the Money，1940），1952 年的《建起》（The Build-Up）完成三部曲（B626）。",
+    "条目另载：威廉斯除诗之外偶尔写短篇、剧本、小说、随笔与翻译（B626）。",
+    "书名与各题中译为暂拟，待核；条目未载内容。"
+  ],
+  "outline": [
+    "这是一部长篇小说，1937 年出版（B626）。",
+    "它是三部曲的第一部（B626）。",
+    "内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载",
+      "identity": "待核",
+      "note": "条目未录人物（B626）。"
+    }
+  ],
+  "themes": [
+    "小说中的美国（B626）。",
+    "三部曲（B626）。"
+  ],
+  "influence": [
+    {
+      "text": "《William Carlos Williams — Wikipedia (EN)》（B626）：White Mule (1937) – A novel.",
+      "source": "B626"
+    },
+    {
+      "text": "In the Money (1940) – Sequel to White Mule.",
+      "source": "B626"
+    },
+    {
+      "text": "The Build-Up (1952) – Completes the \"Stecher trilogy\" begun with White Mule.",
+      "source": "B626"
+    },
+    {
+      "text": "Although his primary occupation was as a family doctor, Williams had a successful literary career as a poet. His work has a great affinity with painting, in which he had a lifelong interest. In addition to poetry (his main literary focus), he occasionally wrote short stories, plays, novels, essays, and translations. He practiced medicine by day and wrote at night. Early in his career, he briefly became involved in the Imagist movement through his friendships with Pound and H.D. (whom he had befriended during his medical studies at Penn), but soon he began to develop opinions that differed from theirs and his style changed to express his commitment to a modernist expression of his immediate environment. He was influenced by the \"inarticulate poems\" of his patients.",
+      "source": "B626"
+    },
+    {
+      "text": "（B626）：William Carlos Williams (September 17, 1883 – March 4, 1963) was an American poet and physician closely associated with modernism and imagism. His Spring and All (1923) was written in the wake of T. S. Eliot's The Waste Land (1922).",
+      "source": "B626"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 White Mule（1937，B626）。",
+      "中译名《白骡子》为直译暂拟，版本待核。"
+    ],
+    "order": "可与《有钱》《建起》连读，完成三部曲（B626）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B626"
+  ],
+  "year_source": "B626",
+  "author_source": "B626",
+  "related_works": [
+    "bulugaier_huazuo",
+    "chuntian_ji_yiqie",
+    "dade_shuzi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "白骡子",
+    "cards": [
+      {
+        "title": "年份",
+        "text": "1937"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "续集",
+        "text": "In the Money"
+      },
+      {
+        "title": "终卷",
+        "text": "The Build-Up"
+      },
+      {
+        "title": "系列",
+        "text": "斯特彻三部曲"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

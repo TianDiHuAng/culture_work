@@ -1,0 +1,112 @@
+{
+  "id": "hongse_shoutuche",
+  "title": "红色手推车",
+  "original_title": "“The Red Wheelbarrow”",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "短诗",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "weilian_kaluosi_weiliansi",
+  "author_name": "威廉·卡洛斯·威廉斯",
+  "year_display": "1923年",
+  "year_sort": 1923,
+  "background": [
+    "维基条目载：《红色手推车》（“The Red Wheelbarrow”）是威廉斯被选入选本最多的一首诗，是意象主义运动风格与原则的一个范例；它与《这只是想说》（“This Is Just to Say”）同为其最著名的诗，都是对日常的凝思（B626）。",
+    "不过，与其同行和朋友埃兹拉·庞德一样，到这首诗随《春天及一切》于 1923 年发表时，威廉斯已经拒绝了意象主义运动（B626）。",
+    "中译名《红色手推车》为通行译名，另有他译；条目未录诗句，本页不作补充，待核。"
+  ],
+  "outline": [
+    "此诗作为《春天及一切》的一部分于 1923 年发表（B626）。",
+    "它是威廉斯被选入选本最多的诗，常被当作意象主义的范例（B626）。",
+    "作者本人此时已拒绝意象主义，转向以美国口语表达直接的环境（B626）。",
+    "条目未录诗句，待核。"
+  ],
+  "characters": [
+    {
+      "name": "威廉·卡洛斯·威廉斯",
+      "identity": "诗人",
+      "note": "以日常事物为诗的对象（B626）。"
+    }
+  ],
+  "themes": [
+    "日常事物（B626）。",
+    "意象与美国口语（B626）。"
+  ],
+  "influence": [
+    {
+      "text": "《William Carlos Williams — Wikipedia (EN)》（B626）：Williams's major collections are Spring and All (1923), The Desert Music and Other Poems (1954), Pictures from Brueghel and Other Poems (1962), and Paterson (1963, repr. 1992). His most anthologized poem is \"The Red Wheelbarrow\", an example of the Imagist movement's style and principles (see also \"This Is Just to Say\"). However, Williams, like his peer and friend Ezra Pound, had rejected the Imagist movement by the time this poem was published as part of Spring and All in 1923.",
+      "source": "B626"
+    },
+    {
+      "text": "In 1923, Williams published Spring and All, one of his seminal books of poetry, which contained the classics \"By the road to the contagious hospital\", \"The Red Wheelbarrow\" and \"To Elsie\". However, in 1922, the publication of T. S. Eliot's The Waste Land had become a literary sensation that overshadowed Williams's very different brand of poetic modernism. In his Autobiography, Williams later wrote of \"the great catastrophe to our letters—the appearance of T. S. Eliot's The Waste Land.\" He said,",
+      "source": "B626"
+    },
+    {
+      "text": "Although he respected the work of Eliot, Williams became openly critical of Eliot's highly intellectual style with its frequent use of foreign languages and allusions to classical and European literature. Instead, Williams preferred colloquial American English.",
+      "source": "B626"
+    },
+    {
+      "text": "（B626）：William Carlos Williams (September 17, 1883 – March 4, 1963) was an American poet and physician closely associated with modernism and imagism. His Spring and All (1923) was written in the wake of T. S. Eliot's The Waste Land (1922).",
+      "source": "B626"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未录诗句，译难点无从判断；中译待核。"
+    ],
+    "editions": [
+      "所收 Spring and All（1923，B626）。",
+      "通行中译《红色手推车》（版本待核）。"
+    ],
+    "order": "可与《大数字》对读，两首都以日常与视觉意象为诗（B626）。"
+  },
+  "pending": [
+    "条目未录诗句，本页仅为存目式导读。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B626"
+  ],
+  "year_source": "B626",
+  "author_source": "B626",
+  "related_works": [
+    "bai_luozi",
+    "bulugaier_huazuo",
+    "chuntian_ji_yiqie"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "红色手推车",
+    "cards": [
+      {
+        "title": "年份",
+        "text": "1923"
+      },
+      {
+        "title": "体裁",
+        "text": "短诗"
+      },
+      {
+        "title": "所收",
+        "text": "春天及一切"
+      },
+      {
+        "title": "地位",
+        "text": "选本收录最多"
+      },
+      {
+        "title": "风格",
+        "text": "意象主义范式"
+      },
+      {
+        "title": "主题",
+        "text": "日常事物"
+      }
+    ]
+  }
+}
