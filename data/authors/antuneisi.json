@@ -1,0 +1,161 @@
+{
+  "foreign_name": "António Lobo Antunes（安东尼奥·洛博·安图内斯，1942-09-01 — 2026-03-05）",
+  "country": "葡萄牙",
+  "birth": "1942-09-01",
+  "death": "2026-03-05",
+  "birth_year": 1942,
+  "death_year": 2026,
+  "era": "现当代",
+  "summary": "葡萄牙小说家与医生（B590）。1942 年生于里斯本，神经学家之子，六个儿子中的长子；1969 年获医师资格，后专攻精神病学；1970—1973 年被征入葡萄牙军队参加殖民战争，在安哥拉的军医院里开始关注死亡与“他者”；十三四岁开始写作，第一部长篇被退稿三年多，1979 年出版最初的两部长篇《大象的记忆》与《犹大的屁股》，1985 年离开医院专事文学；此后出版二十多部长篇，最重要的有《亚历山德里诺的法多》（1983）、《大帆船》（1988）与《审判官手册》（1996），作品译成三十多种语言；获 2000 年奥地利国家奖、2005 年耶路撒冷奖、2007 年卡蒙斯奖等，多次被视为诺贝尔文学奖候选人；晚年患进行性痴呆，被迫停笔；2026 年 3 月 5 日在里斯本去世（B590）。",
+  "timeline": [
+    {
+      "year": 1942,
+      "text": "9月1日生于里斯本，是六个儿子中的长子；父亲若昂·阿尔弗雷多·德·菲格雷多·洛博·安图内斯是著名神经学家、教授，诺贝尔生理学奖得主埃加斯·莫尼兹的亲密合作者（B590）。",
+      "src": "B590"
+    },
+    {
+      "year": 1969,
+      "text": "毕业于里斯本大学，获医师资格，后专攻精神病学（B590）。",
+      "src": "B590"
+    },
+    {
+      "year": 1970,
+      "text": "与第一任妻子玛丽亚·若泽·沙维尔·达·丰塞卡·伊·科斯塔结婚；同年起在葡萄牙军队服役，任中尉军医（至 1973 年）（B590）。",
+      "src": "B590"
+    },
+    {
+      "year": 1973,
+      "text": "从安哥拉返回；殖民战争（1961—1974）期间他在安哥拉的一所军医院服役，开始关注死亡与“他者”的主题（B590）。",
+      "src": "B590"
+    },
+    {
+      "year": 1979,
+      "text": "出版最初的两部长篇《大象的记忆》与《犹大的屁股》（B590）。",
+      "src": "B590"
+    },
+    {
+      "year": 1980,
+      "text": "出版长篇 Conhecimento do Inferno（B590）。",
+      "src": "B590"
+    },
+    {
+      "year": 1983,
+      "text": "出版《亚历山德里诺的法多》（Fado Alexandrino）（B590）。",
+      "src": "B590"
+    },
+    {
+      "year": 1985,
+      "text": "离开主要执业的里斯本米格尔·邦巴尔达医院，专事文学（B590）。",
+      "src": "B590"
+    },
+    {
+      "year": 1988,
+      "text": "出版《大帆船》（As Naus）（B590）。",
+      "src": "B590"
+    },
+    {
+      "year": 1996,
+      "text": "出版《审判官手册》（O Manual dos Inquisidores）（B590）。",
+      "src": "B590"
+    },
+    {
+      "year": 2000,
+      "text": "获奥地利国家欧洲文学奖（The Austrian State Prize for European Literature）（B590）。",
+      "src": "B590"
+    },
+    {
+      "year": 2005,
+      "text": "获耶路撒冷奖（Jerusalem Prize）（B590）。",
+      "src": "B590"
+    },
+    {
+      "year": 2007,
+      "text": "获卡蒙斯奖（Camões Prize）；同年透露自己已因肠癌接受手术（B590）。",
+      "src": "B590"
+    },
+    {
+      "year": 2008,
+      "text": "获胡安·鲁尔福奖（Juan Rulfo Premio de Literatura en Lengua Romances）（B590）。",
+      "src": "B590"
+    },
+    {
+      "year": 2010,
+      "text": "与第三任妻子克里斯蒂娜·费雷拉·德·阿尔梅达结婚（B590）。",
+      "src": "B590"
+    },
+    {
+      "year": 2026,
+      "text": "3月5日在里斯本去世，享年 83 岁；3月7日为全国哀悼日，葬礼在热罗尼莫斯修道院举行，总统马塞洛·雷贝洛·德·索萨追授卡蒙斯勋章（B590）。",
+      "src": "B590"
+    }
+  ],
+  "major_works": [
+    {
+      "work_id": "fado_yalishandelinuo",
+      "note": "条目列为最重要的作品之一（1983，B590）"
+    },
+    {
+      "work_id": "dafanchuan",
+      "note": "条目列为最重要的作品之一（1988，B590）"
+    },
+    {
+      "work_id": "shenpanguanshouce",
+      "note": "条目列为最重要的作品之一（1996，B590）"
+    },
+    {
+      "work_id": "daxiangdejiyi",
+      "note": "最初的两部长篇之一（1979，B590）"
+    },
+    {
+      "work_id": "youshadepigu",
+      "note": "最初的两部长篇之一，有两个英译名（1979，B590）"
+    },
+    {
+      "title": "Conhecimento do Inferno（1980）、Explicação dos Pássaros（1981）",
+      "note": "条目只记书名与年份（B590）；是否立目待定"
+    },
+    {
+      "title": "Act of the Damned（Auto dos Danados，1985；Richard Zenith 英译 1993）",
+      "note": "仅见清单与英译（B590）；是否立目待定"
+    },
+    {
+      "title": "Tratado das Paixões da Alma（1990）、A Ordem Natural das Coisas（1992）、A Morte de Carlos Gardel（1994）",
+      "note": "仅见清单（B590）；是否立目待定"
+    },
+    {
+      "title": "The Splendor of Portugal（O Esplendor de Portugal，1997；Rhett McNeil 英译 2011）",
+      "note": "仅见清单与英译（B590）；是否立目待定"
+    },
+    {
+      "title": "Exortação aos Crocodilos（1999）、Não Entres Tão Depressa Nessa Noite Escura（2000）、Que Farei Quando Tudo Arde?（2001）、Boa Tarde às Coisas Aqui em Baixo（2003）、Eu Hei-de Amar uma Pedra（2004）、Ontem Não te vi em Babilónia（2006）、O Meu Nome é Legião（2007）、O Arquipélago da Insónia（2008）、Que Cavalos São Aqueles Que Fazem Sombra no Mar?（2009）",
+      "note": "1999—2009 年间的九部长篇，仅见清单（B590）；是否立目待定"
+    },
+    {
+      "title": "By the Rivers of Babylon（Sôbolos Rios Que Vão，2010；Margaret Jull Costa 英译 2023）、Until Stones Become Lighter Than Water（Até Que as Pedras Se Tornem Mais Leves Que a Água，2016；Jeff Love 英译 2019）、Midnight Is Not in Everyone’s Reach（Não é Meia-Noite quem quer，2012；Elizabeth Lowe 英译 2025）",
+      "note": "仅见清单与英译（B590）；是否立目待定"
+    },
+    {
+      "title": "Comissão das Lágrimas（2011）、Caminha Como Numa Casa em Chamas（2014）、Da Natureza dos Deuses（2015）、Para Aquela que Está Sentada no Escuro à Minha Espera（2016）、A Última Porta Antes da Noite（2018）、A Outra Margem do Mar（2019）、Diccionario da Linguagem das Flores（2020）、O Tamanho do Mundo（2022）",
+      "note": "仅见清单（B590）；是否立目待定"
+    }
+  ],
+  "style": [
+    "条目引《纽约时报》说，他描绘了葡萄牙从萨拉查独裁（1932—1968）之下艰难走出、以及在非洲失败的殖民战争（B590）。",
+    "非洲的经历塑造了他的文学生涯；在安哥拉的军医院里，他开始关注死亡与“他者”（B590）。",
+    "精神病医生与小说家的双重身份：1985 年离开医院专事写作（B590）。",
+    "作品已译成三十多种语言；他多次被提名为诺贝尔文学奖候选人（B590）。",
+    "条目未载其文风的具体描述，待补。"
+  ],
+  "status": "维基百科定位：葡萄牙小说家与医生；获 2000 年奥地利国家奖、2003 年奥维德奖、2005 年耶路撒冷奖、2007 年卡蒙斯奖、2008 年胡安·鲁尔福奖；多次被视为诺贝尔文学奖候选人；2026 年 3 月 5 日去世（B590）。",
+  "sources": [
+    "B590"
+  ],
+  "dates_source": "B590",
+  "pending": [
+    "来源为维基百科英文版（Britannica 仅有目录存根页），细节以权威版本核实为准。",
+    "条目篇幅短、未载各书情节，五个作品页都属薄页；通说部分待核。",
+    "各作品中译名为暂拟，待据中译本核定；《犹大的屁股》为直译。"
+  ],
+  "id": "antuneisi",
+  "name": "安东尼奥·洛博·安图内斯"
+}

@@ -1,0 +1,94 @@
+{
+  "id": "youshadepigu",
+  "title": "犹大的屁股",
+  "original_title": "Os Cus de Judas（英译 South of Nowhere／The Land at the End of the World）",
+  "region": "葡萄牙",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "葡萄牙语",
+  "author_id": "antuneisi",
+  "author_name": "安东尼奥·洛博·安图内斯",
+  "year_display": "1979年",
+  "year_sort": 1979,
+  "background": [
+    "条目称 1979 年他出版最初的两部长篇，《犹大的屁股》（Os Cus de Judas）是其中之一（B590）。",
+    "本书有两个英译名：Elizabeth Lowe 译作 South of Nowhere（1983），Margaret Jull Costa 后译作 The Land at the End of the World（2011）（B590）。"
+  ],
+  "outline": [
+    "条目未载情节，本页不作补充。",
+    "通说：叙述者是一名殖民战争的归来者，向一位陌生听者讲述自己的一生，待核。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载人物",
+      "identity": "小说人物",
+      "note": "条目未载具体人物；通说叙述者是殖民战争的归来者，待核。"
+    }
+  ],
+  "themes": [
+    "条目称它是作者最初的两部长篇之一（B590）。",
+    "殖民战争归来者的经历（通说，待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《António Lobo Antunes — Wikipedia (EN)》（B590）：He began to write at the age of 13 or 14. His first novel was rejected for more than 3 years by various publishers. In 1979, Lobo Antunes published his first novels, Memória de Elefante (Elephant's Memory) and Os Cus de Judas; in 1980, he published another novel, Conhecimento do Inferno.",
+      "source": "B590"
+    },
+    {
+      "text": "《António Lobo Antunes — Wikipedia (EN)》（B590）：Os Cus de Judas (1979). Translated by Elizabeth Lowe as South of Nowhere (1983); and later by Margaret Jull Costa as The Land at the End of the World (2011).",
+      "source": "B590"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容；通说其叙述为长段独白，待核。"
+    ],
+    "editions": [
+      "葡萄牙文本 Os Cus de Judas（1979，B590）。",
+      "英译 South of Nowhere（Elizabeth Lowe 译，1983）；The Land at the End of the World（Margaret Jull Costa 译，2011）（B590）。",
+      "中译名为直译暂拟，中译本情况待核。"
+    ],
+    "order": "作者的起点，可与《大象的记忆》对读。"
+  },
+  "pending": [
+    "中译名为直译暂拟，待核。",
+    "条目未载情节与人物；通说部分待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B590"
+  ],
+  "year_source": "B590",
+  "author_source": "B590",
+  "related_works": [
+    "dafanchuan",
+    "daxiangdejiyi",
+    "fado_yalishandelinuo"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "犹大的屁股：一部小说的两个英译名",
+    "steps": [
+      {
+        "title": "1979",
+        "text": "葡文本出版"
+      },
+      {
+        "title": "1983",
+        "text": "Lowe 译作 South of Nowhere"
+      },
+      {
+        "title": "2011",
+        "text": "Jull Costa 译作 The Land at the End of the World"
+      },
+      {
+        "title": "归来者",
+        "text": "殖民战争的经历（通说）"
+      }
+    ]
+  }
+}

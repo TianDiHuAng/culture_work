@@ -1,0 +1,96 @@
+{
+  "id": "dafanchuan",
+  "title": "大帆船",
+  "original_title": "As Naus（英译 The Return of the Caravels）",
+  "region": "葡萄牙",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "葡萄牙语",
+  "author_id": "antuneisi",
+  "author_name": "安东尼奥·洛博·安图内斯",
+  "year_display": "1988年",
+  "year_sort": 1988,
+  "background": [
+    "条目称他出版了二十多部长篇，其中最重要的有《亚历山德里诺的法多》（1983）、《大帆船》（As Naus，1988）与《审判官手册》（1996）；他的作品已译成三十多种语言（B590）。",
+    "英译本 The Return of the Caravels 由 Gregory Rabassa 翻译，2003 年出版（B590）。"
+  ],
+  "outline": [
+    "条目未载情节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载人物",
+      "identity": "小说人物",
+      "note": "条目未载具体人物，待核。"
+    }
+  ],
+  "themes": [
+    "条目把它列为其最重要的作品之一（B590）。",
+    "葡萄牙从独裁与殖民战争中走出的历程，是其作品的总主题（B590）。"
+  ],
+  "influence": [
+    {
+      "text": "《António Lobo Antunes — Wikipedia (EN)》（B590）：He published more than twenty novels, among the most important are Fado Alexandrino (1983), As Naus (1988) and O Manual dos Inquisidores (1996). His works have been translated into more than thirty languages.",
+      "source": "B590"
+    },
+    {
+      "text": "《António Lobo Antunes — Wikipedia (EN)》（B590）：As Naus (1988). The Return of the Caravels, trans. Gregory Rabassa (2003).",
+      "source": "B590"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，阅读前宜参看译本导言。"
+    ],
+    "editions": [
+      "葡萄牙文本 As Naus（1988，B590）。",
+      "英译 The Return of the Caravels（Gregory Rabassa 译，2003，B590）。",
+      "中译名暂拟，中译本情况待核。"
+    ],
+    "order": "作者 1980 年代的代表作之一。"
+  },
+  "pending": [
+    "中译名暂拟，待核。",
+    "条目未载情节与人物。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B590"
+  ],
+  "year_source": "B590",
+  "author_source": "B590",
+  "related_works": [
+    "daxiangdejiyi",
+    "fado_yalishandelinuo",
+    "shenpanguanshouce"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "大帆船：条目所记的坐标",
+    "root": {
+      "label": "1988年出版"
+    },
+    "children": [
+      {
+        "label": "最重要",
+        "sub": "条目并举的三部之一"
+      },
+      {
+        "label": "Gregory Rabassa",
+        "sub": "2003 年英译本"
+      },
+      {
+        "label": "英译名",
+        "sub": "直译“帆船的归来”"
+      },
+      {
+        "label": "非洲经历",
+        "sub": "塑造其文学生涯"
+      }
+    ]
+  }
+}

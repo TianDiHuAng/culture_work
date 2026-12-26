@@ -1,0 +1,94 @@
+{
+  "id": "daxiangdejiyi",
+  "title": "大象的记忆",
+  "original_title": "Memória de Elefante（英译 Elephant's Memory）",
+  "region": "葡萄牙",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "葡萄牙语",
+  "author_id": "antuneisi",
+  "author_name": "安东尼奥·洛博·安图内斯",
+  "year_display": "1979年",
+  "year_sort": 1979,
+  "background": [
+    "条目称他十三四岁开始写作，第一部长篇被各家出版社退了三年多；1979 年他出版最初的两部长篇——《大象的记忆》（Memória de Elefante，英译 Elephant’s Memory）与《犹大的屁股》（B590）。",
+    "他同时行医，主要在里斯本的米格尔·邦巴尔达医院，1985 年离开医院专事文学（B590）。",
+    "非洲的经历塑造了他的文学生涯：殖民战争期间他在安哥拉的一所军医院里开始关注死亡与“他者”（B590）。"
+  ],
+  "outline": [
+    "条目未载情节，本页不作补充。",
+    "通说：全书由一位精神科医生的独白式的回忆构成，待核。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载人物",
+      "identity": "小说人物",
+      "note": "条目未载具体人物；通说叙述者是一名精神科医生，待核。"
+    }
+  ],
+  "themes": [
+    "条目称它是作者最初的两部长篇之一（B590）。",
+    "非洲经历塑造其文学生涯：军医院里的死亡与“他者”是作者关注的核心主题（B590）。"
+  ],
+  "influence": [
+    {
+      "text": "《António Lobo Antunes — Wikipedia (EN)》（B590）：He began to write at the age of 13 or 14. His first novel was rejected for more than 3 years by various publishers. In 1979, Lobo Antunes published his first novels, Memória de Elefante (Elephant's Memory) and Os Cus de Judas; in 1980, he published another novel, Conhecimento do Inferno.",
+      "source": "B590"
+    },
+    {
+      "text": "《António Lobo Antunes — Wikipedia (EN)》（B590）：By the end of his education, Lobo Antunes had to serve with the Portuguese Army to take part in the Portuguese Colonial War (1961–1974). In a military hospital in Angola, he became interested in the subjects of death and \"the other.\" Lobo Antunes came back from Africa in 1973. His experience in Africa shaped his literary career- according to The New York Times, he \"charted Portugal’s halting emergence from the crippling dictatorship of Dr. António de Oliveira Salazar from 1932 to 1968, and its failed colonial wars in Africa.\"",
+      "source": "B590"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容；通说其叙述为不加分段的独白，待核。"
+    ],
+    "editions": [
+      "葡萄牙文本 Memória de Elefante（1979，B590）。",
+      "中译名据英译名暂拟，中译本情况待核。"
+    ],
+    "order": "作者的起点，可与《犹大的屁股》对读。"
+  },
+  "pending": [
+    "中译名暂拟，待核。",
+    "条目未载情节与人物；通说部分待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B590"
+  ],
+  "year_source": "B590",
+  "author_source": "B590",
+  "related_works": [
+    "dafanchuan",
+    "fado_yalishandelinuo",
+    "shenpanguanshouce"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "大象的记忆：从医院到小说",
+    "steps": [
+      {
+        "title": "少年",
+        "text": "十三四岁开始写作"
+      },
+      {
+        "title": "退稿",
+        "text": "三年多无人肯出"
+      },
+      {
+        "title": "1979",
+        "text": "最初两部长篇问世"
+      },
+      {
+        "title": "1985",
+        "text": "离开医院专事写作"
+      }
+    ]
+  }
+}

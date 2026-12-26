@@ -1,0 +1,102 @@
+{
+  "id": "shenpanguanshouce",
+  "title": "审判官手册",
+  "original_title": "O Manual dos Inquisidores（英译 The Inquisitors' Manual）",
+  "region": "葡萄牙",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "葡萄牙语",
+  "author_id": "antuneisi",
+  "author_name": "安东尼奥·洛博·安图内斯",
+  "year_display": "1996年",
+  "year_sort": 1996,
+  "background": [
+    "条目称他出版了二十多部长篇，其中最重要的有《亚历山德里诺的法多》（1983）、《大帆船》（1988）与《审判官手册》（O Manual dos Inquisidores，1996）；他的作品已译成三十多种语言（B590）。",
+    "英译本 The Inquisitors’ Manual 由 Richard Zenith 翻译，2004 年出版（B590）。"
+  ],
+  "outline": [
+    "条目未载情节，本页不作补充。",
+    "通说：全书以一位老审判官的回忆独白和一位年轻医生对他的访谈交织而成，待核。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载人物",
+      "identity": "小说人物",
+      "note": "条目未载具体人物，待核。"
+    },
+    {
+      "name": "老审判官",
+      "identity": "通说：回忆独白的讲述者",
+      "note": "条目未载，待核。"
+    }
+  ],
+  "themes": [
+    "条目把它列为其最重要的作品之一（B590）。",
+    "独裁、审讯与记忆（通说，待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《António Lobo Antunes — Wikipedia (EN)》（B590）：He published more than twenty novels, among the most important are Fado Alexandrino (1983), As Naus (1988) and O Manual dos Inquisidores (1996). His works have been translated into more than thirty languages.",
+      "source": "B590"
+    },
+    {
+      "text": "《António Lobo Antunes — Wikipedia (EN)》（B590）：O Manual dos Inquisidores (1996). The Inquisitors' Manual, trans. Richard Zenith (2004).",
+      "source": "B590"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，阅读前宜参看译本导言。"
+    ],
+    "editions": [
+      "葡萄牙文本 O Manual dos Inquisidores（1996，B590）。",
+      "英译 The Inquisitors’ Manual（Richard Zenith 译，2004，B590）。",
+      "中译名暂拟，中译本情况待核。"
+    ],
+    "order": "作者 1990 年代的代表作。"
+  },
+  "pending": [
+    "中译名暂拟，待核。",
+    "条目未载情节与人物；通说部分待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B590"
+  ],
+  "year_source": "B590",
+  "author_source": "B590",
+  "related_works": [
+    "dafanchuan",
+    "daxiangdejiyi",
+    "fado_yalishandelinuo"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "审判官手册：条目所记的坐标",
+    "root": {
+      "label": "1996年出版"
+    },
+    "children": [
+      {
+        "label": "最重要",
+        "sub": "条目并举的三部之一"
+      },
+      {
+        "label": "Richard Zenith",
+        "sub": "2004 年英译本"
+      },
+      {
+        "label": "三十多种",
+        "sub": "作品译成的语种数"
+      },
+      {
+        "label": "诺贝尔奖",
+        "sub": "多次被提名"
+      }
+    ]
+  }
+}
