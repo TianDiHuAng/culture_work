@@ -1,0 +1,101 @@
+{
+  "id": "xuenvlang",
+  "title": "雪女郎",
+  "original_title": "Snegurochka（英译 The Snow Maiden）",
+  "region": "俄国",
+  "era": "近代",
+  "era_detail": "19世纪70年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "俄语",
+  "author_id": "aositeluofusiji",
+  "author_name": "亚历山大·尼古拉耶维奇·奥斯特洛夫斯基",
+  "year_display": "1873年",
+  "year_sort": 1873,
+  "background": [
+    "条目载：他的《雪女郎》（Snegurochka，1873；英译 The Snow Maiden）于 1880—1881 年被尼古拉·里姆斯基-科萨科夫改编为歌剧（B600）。",
+    "条目未载剧情、人物与体裁，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：这是一部 1873 年的剧作，剧名 Snegurochka（B600）。",
+    "1880—1881 年，里姆斯基-科萨科夫把它改编为歌剧（B600）。",
+    "条目未载剧情与人物，待核。"
+  ],
+  "characters": [
+    {
+      "name": "雪女郎",
+      "identity": "剧名所示的人物",
+      "note": "条目未载其身份与情节，待核。"
+    }
+  ],
+  "themes": [
+    "舞台作品的再生命：由剧作到歌剧（B600）。",
+    "条目未载剧本自身的主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Aleksandr Nikolayevich Ostrovsky — Encyclopaedia Britannica》（B600）：His Snegurochka (1873; “The Snow Maiden”) was adapted as an opera by Nikolay Rimsky-Korsakov in 1880–81.",
+      "source": "B600"
+    },
+    {
+      "text": "Ostrovsky was closely associated with the Maly (“Little”) Theatre, Moscow’s only dramatic state theatre, where all his plays were first performed under his supervision.",
+      "source": "B600"
+    },
+    {
+      "text": "（B600）：Aleksandr Nikolayevich Ostrovsky (born March 31 [April 12, New Style], 1823, Moscow, Russia—died June 2 [June 14], 1886, Shchelykovo) was a Russian dramatist who is generally considered the greatest representative of the Russian realistic period.",
+      "source": "B600"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "俄文本 Snegurochka（1873；英译 The Snow Maiden，B600）。",
+      "通行中译《雪女郎》（一译《雪姑娘》，通说；版本待核）。"
+    ],
+    "order": "其 19 世纪 70 年代的剧作，可与里姆斯基-科萨科夫的歌剧对读。"
+  },
+  "pending": [
+    "条目未载剧本体裁、剧情与人物。",
+    "中译名一作《雪姑娘》，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B600"
+  ],
+  "year_source": "B600",
+  "author_source": "B600",
+  "related_works": [
+    "jiatingxingfutu",
+    "pinfeizui",
+    "zijiren_haosuanzhang"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "雪女郎：被改编为歌剧的剧作",
+    "root": {
+      "label": "1873 年"
+    },
+    "children": [
+      {
+        "label": "剧作",
+        "sub": "Snegurochka"
+      },
+      {
+        "label": "改编",
+        "sub": "里姆斯基-科萨科夫"
+      },
+      {
+        "label": "体裁",
+        "sub": "歌剧"
+      },
+      {
+        "label": "时间",
+        "sub": "1880—1881 年"
+      }
+    ]
+  }
+}

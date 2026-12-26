@@ -1,0 +1,102 @@
+{
+  "id": "jiatingxingfutu",
+  "title": "家庭幸福图",
+  "original_title": "Kartiny semeynogo schastya（英译 Scenes of Family Happiness）",
+  "region": "俄国",
+  "era": "近代",
+  "era_detail": "19世纪40年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "俄语",
+  "author_id": "aositeluofusiji",
+  "author_name": "亚历山大·尼古拉耶维奇·奥斯特洛夫斯基",
+  "year_display": "1847年",
+  "year_sort": 1847,
+  "background": [
+    "条目载：奥斯特洛夫斯基 1847 年写出第一部剧作《家庭幸福图》（Kartiny semeynogo schastya，英译 Scenes of Family Happiness）（B600）。",
+    "此前他就读于莫斯科大学法律系，1843 至 1848 年在莫斯科少年法院任文书；这部剧作写于任文书的时期（B600）。",
+    "条目未载剧情、人物与上演情况，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：这是他写的第一部剧作，作于 1847 年（B600）。",
+    "剧名直点“家庭幸福”的图景；条目未载情节，待核。",
+    "条目把下一部《破产者》称为“next play”；本剧只是起点（B600）。"
+  ],
+  "characters": [
+    {
+      "name": "莫斯科少年法院文书",
+      "identity": "作者当时的身份",
+      "note": "条目载他 1843 至 1848 年任此职，本剧写于这一时期（B600）；剧中人物未载，待核。"
+    }
+  ],
+  "themes": [
+    "家庭幸福（据剧名，B600）。",
+    "作者剧作生涯的起点（B600）。"
+  ],
+  "influence": [
+    {
+      "text": "《Aleksandr Nikolayevich Ostrovsky — Encyclopaedia Britannica》（B600）：He wrote his first play, Kartiny semeynogo schastya (“Scenes of Family Happiness”), in 1847.",
+      "source": "B600"
+    },
+    {
+      "text": "The son of a government clerk, Ostrovsky attended the University of Moscow law school. From 1843 to 1848 he was employed as a clerk at the Moscow juvenile court.",
+      "source": "B600"
+    },
+    {
+      "text": "（B600）：Aleksandr Nikolayevich Ostrovsky (born March 31 [April 12, New Style], 1823, Moscow, Russia—died June 2 [June 14], 1886, Shchelykovo) was a Russian dramatist who is generally considered the greatest representative of the Russian realistic period.",
+      "source": "B600"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "俄文本 Kartiny semeynogo schastya（1847；英译 Scenes of Family Happiness，B600）。",
+      "通行中译《家庭幸福图》（译名暂拟，版本待核）。"
+    ],
+    "order": "他的第一部剧作，可作其戏剧生涯的起点。"
+  },
+  "pending": [
+    "条目未载剧情、人物与上演情况。",
+    "中译名《家庭幸福图》为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B600"
+  ],
+  "year_source": "B600",
+  "author_source": "B600",
+  "related_works": [
+    "pinfeizui",
+    "xuenvlang",
+    "zijiren_haosuanzhang"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "家庭幸福图：他的第一部剧作",
+    "root": {
+      "label": "1847 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "他写的第一部剧作"
+      },
+      {
+        "label": "题材",
+        "sub": "家庭幸福"
+      },
+      {
+        "label": "作者",
+        "sub": "奥斯特洛夫斯基"
+      },
+      {
+        "label": "阶段",
+        "sub": "法院文书任内"
+      }
+    ]
+  }
+}

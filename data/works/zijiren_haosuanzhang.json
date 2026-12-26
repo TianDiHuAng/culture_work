@@ -1,0 +1,102 @@
+{
+  "id": "zijiren_haosuanzhang",
+  "title": "自己人——好算账",
+  "original_title": "Bankrot（“The Bankrupt”；后改名 Svoi lyudi sochtemsya，英译 It’s a Family Affair, We’ll Settle It Among Ourselves）",
+  "region": "俄国",
+  "era": "近代",
+  "era_detail": "19世纪50年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "俄语",
+  "author_id": "aositeluofusiji",
+  "author_name": "亚历山大·尼古拉耶维奇·奥斯特洛夫斯基",
+  "year_display": "1850年",
+  "year_sort": 1850,
+  "background": [
+    "条目载：他的下一部剧作 Bankrot（“The Bankrupt”），后改名 Svoi lyudi sochtemsya（英译 It’s a Family Affair, We’ll Settle It Among Ourselves），写于 1850 年；Quick Facts 的 Notable Works 一栏只列了 Bankrot（B600）。",
+    "这部剧因揭露莫斯科商人中的假破产案而引起风波，并使他被免去公职；该剧被禁 13 年（B600）。",
+    "中译名《自己人——好算账》据通行译名，待核。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：剧本揭露莫斯科商人中的假破产案（B600）。",
+    "它引起风波，作者因此被免去公职（B600）。",
+    "剧本随后被禁 13 年；条目未载情节与人物，待核（B600）。"
+  ],
+  "characters": [
+    {
+      "name": "莫斯科商人",
+      "identity": "剧本揭露的对象",
+      "note": "条目所载：商人中的假破产案（B600）；具体人物未载，待核。"
+    }
+  ],
+  "themes": [
+    "商人阶层中的假破产（B600）。",
+    "剧作引起的社会反应：风波、免职与禁演（B600）。"
+  ],
+  "influence": [
+    {
+      "text": "《Aleksandr Nikolayevich Ostrovsky — Encyclopaedia Britannica》（B600）：His next play, Bankrot (“The Bankrupt”), later renamed Svoi lyudi sochtemsya (It’s a Family Affair, We’ll Settle It Among Ourselves), written in 1850, provoked an outcry because it exposed bogus bankruptcy cases among Moscow merchants and brought about Ostrovsky’s dismissal from the civil service. The play was banned for 13 years.",
+      "source": "B600"
+    },
+    {
+      "text": "Quick Facts：Notable Works “Bankrot”。",
+      "source": "B600"
+    },
+    {
+      "text": "（B600）：Aleksandr Nikolayevich Ostrovsky (born March 31 [April 12, New Style], 1823, Moscow, Russia—died June 2 [June 14], 1886, Shchelykovo) was a Russian dramatist who is generally considered the greatest representative of the Russian realistic period.",
+      "source": "B600"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "俄文本 Bankrot（1850；后改名 Svoi lyudi sochtemsya；英译 It’s a Family Affair, We’ll Settle It Among Ourselves，B600）。",
+      "通行中译《自己人——好算账》（译名待核）。"
+    ],
+    "order": "他的第二部剧作，Quick Facts 所列的代表作。"
+  },
+  "pending": [
+    "条目未载剧情、人物与人物关系。",
+    "剧本首演与解禁年份条目未载，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B600"
+  ],
+  "year_source": "B600",
+  "author_source": "B600",
+  "related_works": [
+    "jiatingxingfutu",
+    "pinfeizui",
+    "xuenvlang"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "自己人——好算账：招致免职的下一部剧作",
+    "root": {
+      "label": "1850 年"
+    },
+    "children": [
+      {
+        "label": "原名",
+        "sub": "Bankrot"
+      },
+      {
+        "label": "风波",
+        "sub": "揭露假破产"
+      },
+      {
+        "label": "后果",
+        "sub": "被免去公职"
+      },
+      {
+        "label": "禁演",
+        "sub": "长达 13 年"
+      }
+    ]
+  }
+}

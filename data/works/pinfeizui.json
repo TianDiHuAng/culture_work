@@ -1,0 +1,101 @@
+{
+  "id": "pinfeizui",
+  "title": "贫非罪",
+  "original_title": "Bednost ne porok（英译 Poverty Is No Disgrace）",
+  "region": "俄国",
+  "era": "近代",
+  "era_detail": "19世纪50年代",
+  "genre": "喜剧",
+  "genre_group": "戏剧",
+  "language": "俄语",
+  "author_id": "aositeluofusiji",
+  "author_name": "亚历山大·尼古拉耶维奇·奥斯特洛夫斯基",
+  "year_display": "1853年",
+  "year_sort": 1853,
+  "background": [
+    "条目载：他的主要戏剧作品以俄国商人阶层为题材，包括两部悲剧和大量喜剧，其中有杰作《贫非罪》（Bednost ne porok，1853；英译 Poverty Is No Disgrace）（B600）。",
+    "同一段还提到他在 19 世纪 60 年代写了若干部历史剧，但主要戏剧作品仍以商人阶层为中心（B600）。",
+    "条目未载剧情与人物，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：这是他大量商人题材喜剧中的杰作，作于 1853 年（B600）。",
+    "剧名意为“贫穷不是耻辱”（据英译 Poverty Is No Disgrace）；条目未载情节，待核。",
+    "它与《自己人——好算账》同属商人阶层的题材（B600）。"
+  ],
+  "characters": [
+    {
+      "name": "俄国商人阶层",
+      "identity": "剧本所属的题材对象",
+      "note": "条目未载具体人物，待核。"
+    }
+  ],
+  "themes": [
+    "商人阶层的生活（B600）。",
+    "贫穷与耻辱之辨（据剧名与英译，B600）。"
+  ],
+  "influence": [
+    {
+      "text": "《Aleksandr Nikolayevich Ostrovsky — Encyclopaedia Britannica》（B600）：His main dramatic work, however, was concerned with the Russian merchant class and included two tragedies and numerous comedies, including the masterpiece Bednost ne porok (1853; “Poverty Is No Disgrace”).",
+      "source": "B600"
+    },
+    {
+      "text": "Ostrovsky wrote several historical plays in the 1860s.",
+      "source": "B600"
+    },
+    {
+      "text": "（B600）：Aleksandr Nikolayevich Ostrovsky (born March 31 [April 12, New Style], 1823, Moscow, Russia—died June 2 [June 14], 1886, Shchelykovo) was a Russian dramatist who is generally considered the greatest representative of the Russian realistic period.",
+      "source": "B600"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "俄文本 Bednost ne porok（1853；英译 Poverty Is No Disgrace，B600）。",
+      "通行中译《贫非罪》（版本待核）。"
+    ],
+    "order": "条目称为杰作，可作其商人题材喜剧的代表。"
+  },
+  "pending": [
+    "条目未载剧情、人物与上演情况。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B600"
+  ],
+  "year_source": "B600",
+  "author_source": "B600",
+  "related_works": [
+    "jiatingxingfutu",
+    "xuenvlang",
+    "zijiren_haosuanzhang"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "贫非罪：商人题材喜剧中的杰作",
+    "root": {
+      "label": "1853 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "杰作"
+      },
+      {
+        "label": "类别",
+        "sub": "喜剧"
+      },
+      {
+        "label": "题材",
+        "sub": "俄国商人阶层"
+      },
+      {
+        "label": "位置",
+        "sub": "其主要戏剧作品"
+      }
+    ]
+  }
+}
