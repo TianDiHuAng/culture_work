@@ -1,0 +1,111 @@
+{
+  "id": "yesong",
+  "title": "夜颂",
+  "original_title": "Hymnen an die Nacht（Hymns to the Night）",
+  "region": "德国",
+  "era": "近代",
+  "era_detail": "18世纪末",
+  "genre": "散文诗集",
+  "genre_group": "诗歌",
+  "language": "德语",
+  "author_id": "nuowalisi",
+  "author_name": "诺瓦利斯",
+  "year_display": "1800年",
+  "year_sort": 1800,
+  "background": [
+    "条目载：诺瓦利斯 1794 年与 12 岁的索菲·冯·屈恩相恋，1795 年订婚，两年后她死于肺结核；诺瓦利斯在《夜颂》（Hymnen an die Nacht，1800；Hymns to the Night）中抒写哀思，这是六首散文诗，其间穿插诗行（B619）。",
+    "条目称此书出版于 1800 年，在作者生前；中译名《夜颂》为通行译名，另有他译，待核。"
+  ],
+  "outline": [
+    "作品由六首散文诗组成，中间穿插诗行（B619）。",
+    "诺瓦利斯在书中礼赞夜，也就是死，把它当作进入上帝临在的更高生命的入口（B619）。",
+    "作者预期在自己死后与索菲、也与整个宇宙达成神秘的、爱的结合（B619）。",
+    "条目未载各首的次序与具体内容，待核。"
+  ],
+  "characters": [
+    {
+      "name": "索菲·冯·屈恩",
+      "identity": "作者的未婚妻",
+      "note": "1794 年与作者相恋，1795 年订婚，两年后死于肺结核（B619）。"
+    },
+    {
+      "name": "诺瓦利斯",
+      "identity": "抒情主人公",
+      "note": "在作品中抒写丧亡之痛，预期死后与索菲及宇宙结合（B619）。"
+    }
+  ],
+  "themes": [
+    "夜与死是进入更高生命的入口（B619）。",
+    "哀悼与神秘的合一（B619）。"
+  ],
+  "influence": [
+    {
+      "text": "《Novalis — Encyclopaedia Britannica》（B619）：Novalis expressed his grief in Hymnen an die Nacht (1800; Hymns to the Night), six prose poems interspersed with verse.",
+      "source": "B619"
+    },
+    {
+      "text": "In this work Novalis celebrates night, or death, as an entry into a higher life in the presence of God and anticipates a mystical and loving union with Sophie and with the universe as a whole after his own death.",
+      "source": "B619"
+    },
+    {
+      "text": "In 1794 Novalis met and fell in love with 12-year-old Sophie von Kühn. They were engaged in 1795, but she died of tuberculosis two years later.",
+      "source": "B619"
+    },
+    {
+      "text": "（B619）：Novalis (born May 2, 1772, Oberwiederstedt, Prussian Saxony [Germany]—died March 25, 1801, Weissenfels, Saxony [Germany]) was an early German Romantic poet and theorist who greatly influenced later Romantic thought.",
+      "source": "B619"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "原文为散文与诗行相间的文体，条目未论及翻译难点；中译待核。"
+    ],
+    "editions": [
+      "德文本 Hymnen an die Nacht（1800；英译 Hymns to the Night，B619）。",
+      "通行中译《夜颂》（版本待核）。"
+    ],
+    "order": "可与其断片集《花粉》《信仰与爱》对读。"
+  },
+  "pending": [
+    "条目未载六首的次序、篇幅与具体内容。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B619"
+  ],
+  "year_source": "B619",
+  "author_source": "B619",
+  "related_works": [
+    "aofutinggen_haoyinlixi",
+    "huafen",
+    "jidujiao_ouluoba"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "夜颂",
+    "root": {
+      "label": "1800 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "六首散文诗"
+      },
+      {
+        "label": "契机",
+        "sub": "悼念未婚妻"
+      },
+      {
+        "label": "写法",
+        "sub": "散文间以诗行"
+      },
+      {
+        "label": "主题",
+        "sub": "夜与死"
+      }
+    ]
+  }
+}

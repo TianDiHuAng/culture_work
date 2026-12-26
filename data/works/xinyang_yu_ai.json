@@ -1,0 +1,99 @@
+{
+  "id": "xinyang_yu_ai",
+  "title": "信仰与爱",
+  "original_title": "Glauben und Liebe（“Faith and Love”）",
+  "region": "德国",
+  "era": "近代",
+  "era_detail": "18世纪90年代",
+  "genre": "断片集",
+  "genre_group": "散文",
+  "language": "德语",
+  "author_id": "nuowalisi",
+  "author_name": "诺瓦利斯",
+  "year_display": "1798年",
+  "year_sort": 1798,
+  "background": [
+    "条目载：诺瓦利斯生前出版了两部断片集，《花粉》（1798）与《信仰与爱》（Glauben und Liebe，1798；“Faith and Love”），它们表明他试图在一种寓言式的世界观解释中把诗、哲学与科学结合起来（B619）。",
+    "《信仰与爱》属于作者晚年惊人多产的时期：百科式的研习、以唯心主义为基础的哲学体系草稿与诗艺创作并行（B619）。",
+    "中译名《信仰与爱》为暂拟，另有他译，待核。"
+  ],
+  "outline": [
+    "这是一部作者生前出版的断片集（B619）。",
+    "条目未录任何一则原文，也未载篇数与主题侧重（B619）。",
+    "与《花粉》一样，它表明作者试图把诗、哲学与科学结合在一个寓言式的世界观里（B619）。"
+  ],
+  "characters": [
+    {
+      "name": "诺瓦利斯",
+      "identity": "作者",
+      "note": "1798 年出版《信仰与爱》与《花粉》两部断片集（B619）。"
+    }
+  ],
+  "themes": [
+    "信仰、爱与诗的统一（B619）。",
+    "诗、哲学与科学的结合（B619）。"
+  ],
+  "influence": [
+    {
+      "text": "《Novalis — Encyclopaedia Britannica》（B619）：Two collections of fragments that appeared during his lifetime, Blütenstaub (1798; “Pollen”) and Glauben und Liebe (1798; “Faith and Love”), indicate his attempt to unite poetry, philosophy, and science in an allegorical interpretation of the world.",
+      "source": "B619"
+    },
+    {
+      "text": "Novalis’s last years were astonishingly creative, filled with encyclopaedic studies, the draft of a philosophical system based on idealism, and poetic work.",
+      "source": "B619"
+    },
+    {
+      "text": "（B619）：Novalis (born May 2, 1772, Oberwiederstedt, Prussian Saxony [Germany]—died March 25, 1801, Weissenfels, Saxony [Germany]) was an early German Romantic poet and theorist who greatly influenced later Romantic thought.",
+      "source": "B619"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "断片体跳跃大，条目未论及译难点；中译待核。"
+    ],
+    "editions": [
+      "德文本 Glauben und Liebe（1798；英译 “Faith and Love”，B619）。",
+      "中译名《信仰与爱》为暂拟，版本待核。"
+    ],
+    "order": "与同年的《花粉》对读。"
+  },
+  "pending": [
+    "条目未载断片篇数、原文与主题侧重。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B619"
+  ],
+  "year_source": "B619",
+  "author_source": "B619",
+  "related_works": [
+    "aofutinggen_haoyinlixi",
+    "huafen",
+    "jidujiao_ouluoba"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "信仰与爱",
+    "steps": [
+      {
+        "title": "1798",
+        "text": "作者生前出版"
+      },
+      {
+        "title": "体裁",
+        "text": "断片集"
+      },
+      {
+        "title": "要旨",
+        "text": "诗·哲学·科学"
+      },
+      {
+        "title": "读法",
+        "text": "寓言式解释世界"
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "jidujiao_ouluoba",
+  "title": "基督教或欧罗巴",
+  "original_title": "Die Christenheit oder Europa（“Christendom or Europe”）",
+  "region": "德国",
+  "era": "近代",
+  "era_detail": "18世纪90年代",
+  "genre": "论文",
+  "genre_group": "散文",
+  "language": "德语",
+  "author_id": "nuowalisi",
+  "author_name": "诺瓦利斯",
+  "year_display": "1799年",
+  "year_sort": 1799,
+  "background": [
+    "条目载：在论文《基督教或欧罗巴》（Die Christenheit oder Europa，1799；“Christendom or Europe”）中，诺瓦利斯呼吁建立一个普世的基督教会，以便在一个新的时代里恢复欧洲——它的中世纪文化、社会与思想统一已被宗教改革与启蒙运动摧毁（B619）。",
+    "条目把它称为 essay；中译名《基督教或欧罗巴》为暂拟，另有《基督教世界或欧洲》等译法，待核。"
+  ],
+  "outline": [
+    "论文的出发点是欧洲中世纪在文化、社会与思想上的统一（B619）。",
+    "条目称这种统一已被宗教改革与启蒙运动摧毁（B619）。",
+    "诺瓦利斯呼吁建立一个普世的基督教会，在新时代恢复这种统一（B619）。",
+    "条目未载论文的论证过程与结构，待核。"
+  ],
+  "characters": [
+    {
+      "name": "诺瓦利斯",
+      "identity": "作者",
+      "note": "在论文中呼吁建立普世基督教会（B619）。"
+    }
+  ],
+  "themes": [
+    "欧洲的中世纪统一及其失落（B619）。",
+    "宗教与新时代（B619）。"
+  ],
+  "influence": [
+    {
+      "text": "《Novalis — Encyclopaedia Britannica》（B619）：In the essay Die Christenheit oder Europa (1799; “Christendom or Europe”), Novalis calls for a universal Christian church to restore, in a new age, a Europe whose medieval cultural, social, and intellectual unity had been destroyed by the Reformation and the Enlightenment.",
+      "source": "B619"
+    },
+    {
+      "text": "（B619）：Novalis (born May 2, 1772, Oberwiederstedt, Prussian Saxony [Germany]—died March 25, 1801, Weissenfels, Saxony [Germany]) was an early German Romantic poet and theorist who greatly influenced later Romantic thought.",
+      "source": "B619"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未论及翻译难点；中译待核。"
+    ],
+    "editions": [
+      "德文本 Die Christenheit oder Europa（1799；英译 “Christendom or Europe”，B619）。",
+      "中译名《基督教或欧罗巴》为暂拟，版本待核。"
+    ],
+    "order": "可与《奥夫特丁根的海因里希》的理想化中世纪对读。"
+  },
+  "pending": [
+    "条目未载论文结构、论证与发表情况。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B619"
+  ],
+  "year_source": "B619",
+  "author_source": "B619",
+  "related_works": [
+    "aofutinggen_haoyinlixi",
+    "huafen",
+    "xinyang_yu_ai"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "基督教或欧罗巴",
+    "steps": [
+      {
+        "title": "1799",
+        "text": "论文"
+      },
+      {
+        "title": "断裂",
+        "text": "宗教改革与启蒙"
+      },
+      {
+        "title": "所失",
+        "text": "中世纪的统一"
+      },
+      {
+        "title": "主张",
+        "text": "普世基督教会"
+      },
+      {
+        "title": "指向",
+        "text": "一个新的时代"
+      }
+    ]
+  }
+}

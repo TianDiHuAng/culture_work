@@ -1,0 +1,113 @@
+{
+  "id": "aofutinggen_haoyinlixi",
+  "title": "奥夫特丁根的海因里希",
+  "original_title": "Heinrich von Ofterdingen",
+  "region": "德国",
+  "era": "近代",
+  "era_detail": "19世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "nuowalisi",
+  "author_name": "诺瓦利斯",
+  "year_display": "1802年",
+  "year_sort": 1802,
+  "background": [
+    "条目载：诺瓦利斯的神话式罗曼司《奥夫特丁根的海因里希》（Heinrich von Ofterdingen，1802）以理想化的欧洲中世纪为背景，写一位青年诗人神秘的、浪漫的追寻（B619）。",
+    "书出版于 1802 年，而作者已于 1801 年去世，故为身后出版之作（据条目年份与卒年推算）；条目未说明是否为未完成稿，待核。",
+    "中译名《奥夫特丁根的海因里希》为通行译名，另有他译，待核。"
+  ],
+  "outline": [
+    "小说以理想化的欧洲中世纪为背景（B619）。",
+    "它写一位青年诗人神秘的、浪漫的追寻（B619）。",
+    "主人公幻象的中心意象是一朵蓝花，蓝花由此成为诺瓦利斯同时代浪漫派诗人中广为人知的浪漫主义渴望的象征（B619）。",
+    "条目未载情节细节与章节结构，待核。"
+  ],
+  "characters": [
+    {
+      "name": "海因里希·冯·奥夫特丁根",
+      "identity": "青年诗人主人公",
+      "note": "在理想化的中世纪背景中进行神秘而浪漫的追寻（B619）。"
+    },
+    {
+      "name": "蓝花",
+      "identity": "主人公幻象的中心意象",
+      "note": "成为浪漫主义渴望的著名象征（B619）。"
+    }
+  ],
+  "themes": [
+    "对远方的浪漫渴望（B619）。",
+    "中世纪作为理想世界（B619）。",
+    "青年诗人的追寻（B619）。"
+  ],
+  "influence": [
+    {
+      "text": "《Novalis — Encyclopaedia Britannica》（B619）：His mythical romance Heinrich von Ofterdingen (1802), set in an idealized vision of the European Middle Ages, describes the mystical and romantic searchings of a young poet.",
+      "source": "B619"
+    },
+    {
+      "text": "The central image of his visions, a blue flower, became a widely recognized symbol of Romantic longing among Novalis’s fellow Romantics.",
+      "source": "B619"
+    },
+    {
+      "text": "（B619）：Novalis (born May 2, 1772, Oberwiederstedt, Prussian Saxony [Germany]—died March 25, 1801, Weissenfels, Saxony [Germany]) was an early German Romantic poet and theorist who greatly influenced later Romantic thought.",
+      "source": "B619"
+    },
+    {
+      "text": "Novalis’s last years were astonishingly creative, filled with encyclopaedic studies, the draft of a philosophical system based on idealism, and poetic work.",
+      "source": "B619"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未论及翻译难点；人名、地名中译待核。"
+    ],
+    "editions": [
+      "德文本 Heinrich von Ofterdingen（1802，B619）。",
+      "通行中译《奥夫特丁根的海因里希》（版本待核）。"
+    ],
+    "order": "可与《夜颂》及两部断片集对读。"
+  },
+  "pending": [
+    "条目未载情节与章节结构，也未说明是否为未完成稿。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B619"
+  ],
+  "year_source": "B619",
+  "author_source": "B619",
+  "related_works": [
+    "huafen",
+    "jidujiao_ouluoba",
+    "xinyang_yu_ai"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "奥夫特丁根的海因里希",
+    "root": {
+      "label": "1802 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "神话式罗曼司"
+      },
+      {
+        "label": "背景",
+        "sub": "理想化的中世纪"
+      },
+      {
+        "label": "主人公",
+        "sub": "青年诗人"
+      },
+      {
+        "label": "核心意象",
+        "sub": "蓝花"
+      }
+    ]
+  }
+}
