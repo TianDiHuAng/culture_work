@@ -1,0 +1,98 @@
+{
+  "id": "xiehe_beideerdin_shishi",
+  "title": "谢赫·贝德尔丁史诗",
+  "original_title": "Şeyh Bedreddin destanı（“The Epic of Shaykh Bedreddin”）",
+  "region": "土耳其",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "史诗",
+  "genre_group": "诗歌",
+  "language": "土耳其语",
+  "author_id": "xikemeite",
+  "author_name": "纳齐姆·希克梅特",
+  "year_display": "1936年",
+  "year_sort": 1936,
+  "background": [
+    "条目载：纳齐姆·希克梅特后期风格转趋平静，出版了《谢赫·贝德尔丁史诗》（Şeyh Bedreddin destanı，1936；“The Epic of Shaykh Bedreddin”），写 15 世纪安纳托利亚一位革命的宗教领袖（B618）。",
+    "同一句还提到另一部两万行的史诗《故乡的人间肖像》（条目未载年份，见作者页存目）（B618）。",
+    "中译名为暂拟，待核；条目未录诗句，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：1936 年出版的史诗，写 15 世纪安纳托利亚的一位革命宗教领袖（B618）。",
+    "它出现在作者风格转趋平静之后（B618）。",
+    "条目未录诗句，待核。"
+  ],
+  "characters": [
+    {
+      "name": "谢赫·贝德尔丁",
+      "identity": "史诗所写的 15 世纪宗教领袖",
+      "note": "条目称他是安纳托利亚的革命宗教领袖（B618）；细节未载，待核。"
+    }
+  ],
+  "themes": [
+    "革命者与信仰（B618）。",
+    "安纳托利亚的历史（B618）。"
+  ],
+  "influence": [
+    {
+      "text": "《Nazım Hikmet — Encyclopaedia Britannica》（B618）：Later his style became quieter, and he published Şeyh Bedreddin destanı (1936; “The Epic of Shaykh Bedreddin”), about a 15th-century revolutionary religious leader in Anatolia; and Memleketimden insan manzaraları (“Portraits of People from My Land”), a 20,000-line epic.",
+      "source": "B618"
+    },
+    {
+      "text": "After early recognition with his patriotic poems in syllabic metre, in Moscow he came under the influence of the Russian Futurists, and by abandoning traditional poetic forms, indulging in exaggerated imagery, and using unexpected associations, he attempted to “depoetize” poetry.",
+      "source": "B618"
+    },
+    {
+      "text": "（B618）：Nazım Hikmet (born 1902, Salonika, Ottoman Empire [now Thessaloníki, Greece]—died June 2, 1963, Moscow) was a poet who was one of the most important and influential figures in 20th-century Turkish literature.",
+      "source": "B618"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "土耳其文本 Şeyh Bedreddin destanı（1936；英译 “The Epic of Shaykh Bedreddin”，B618）。",
+      "通行中译《谢赫·贝德尔丁史诗》（译名暂拟，版本待核）。"
+    ],
+    "order": "可与其早期自由诗对读。"
+  },
+  "pending": [
+    "条目未录诗句与篇幅。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B618"
+  ],
+  "year_source": "B618",
+  "author_source": "B618",
+  "related_works": [],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "谢赫·贝德尔丁史诗",
+    "root": {
+      "label": "1936 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "史诗"
+      },
+      {
+        "label": "人物",
+        "sub": "15 世纪的宗教领袖"
+      },
+      {
+        "label": "位置",
+        "sub": "风格转趋平静之后"
+      },
+      {
+        "label": "作者",
+        "sub": "纳齐姆·希克梅特"
+      }
+    ]
+  }
+}
