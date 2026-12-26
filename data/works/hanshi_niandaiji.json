@@ -1,0 +1,96 @@
+{
+  "id": "hanshi_niandaiji",
+  "title": "韩氏年代记",
+  "original_title": "한씨연대기（Hanssi yeondaegi；英译 Mr. Han's Chronicle）",
+  "region": "韩国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "韩语",
+  "author_id": "huangxizheng",
+  "author_name": "黄皙暎",
+  "year_display": "1970年（正文；作品清单作1972）",
+  "year_sort": 1970,
+  "background": [
+    "条目称这是他的第一部长篇，1970 年出版，写一个因朝鲜战争而离散的家庭（B588）。",
+    "金大中访朝、会见金正日之后，离散家庭得以团聚、统一成为话题，条目说这部小说至今仍有现实意义；法译本 2002 年由 Zulma 出版（B588）。",
+    "朝鲜文作品清单把本书列在 1972 年（B588）。"
+  ],
+  "outline": [
+    "条目给出的全部情节是：一个因朝鲜战争而离散的家庭的故事（B588）。",
+    "条目未载人物与细节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "韩氏一家",
+      "identity": "因战争离散的家庭",
+      "note": "条目未载具体人物，待核。"
+    }
+  ],
+  "themes": [
+    "朝鲜战争造成的家庭离散（B588）。",
+    "分裂与统一的现实议题：条目称其在南北离散家庭团聚的背景下仍具现实意义（B588）。"
+  ],
+  "influence": [
+    {
+      "text": "《Hwang Sok-yong — Wikipedia (EN)》（B588）：His first novel Mr. Han's Chronicle, the story of a family separated by the Korean War, was published in 1970. The novel is still relevant after Kim Dae-jung's visit to North Korea and meeting with Kim Jong Il led to reunions of separated families and talk of reunification. Mr. Han's Chronicle was translated into French by Zulma in 2002.",
+      "source": "B588"
+    },
+    {
+      "text": "《Hwang Sok-yong — Wikipedia (EN)》（B588）：Hwang's work can be divided into three categories. The first deals with the loss of humanity and devastation of life due to modernization, war, and the military system; The second category expresses the desire to reclaim healthy life and rejuvenate damaged values and; the third are in the category of historical novel.",
+      "source": "B588"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需了解朝鲜战争与南北分裂的背景。"
+    ],
+    "editions": [
+      "朝鲜文本 한씨연대기（1970／1972，B588）。",
+      "法译本（Zulma，2002，B588）。",
+      "中译名暂拟，中译本情况待核。"
+    ],
+    "order": "作者的第一部长篇，可作了解其起点。"
+  },
+  "pending": [
+    "中译名暂拟，待核。",
+    "出版年份条目内部不一：正文作 1970，作品清单作 1972。",
+    "条目未载人物与情节。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B588"
+  ],
+  "year_source": "B588",
+  "author_source": "B588",
+  "related_works": [
+    "keren_huangxizheng",
+    "laohuayuan",
+    "wuqideyingying"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "韩氏年代记：一部家族离散史",
+    "steps": [
+      {
+        "title": "战争",
+        "text": "朝鲜战争使一个家庭离散"
+      },
+      {
+        "title": "1970",
+        "text": "作者的第一部长篇"
+      },
+      {
+        "title": "2000年前后",
+        "text": "南北离散家庭团聚的背景"
+      },
+      {
+        "title": "法译本",
+        "text": "2002 年由 Zulma 出版"
+      }
+    ]
+  }
+}

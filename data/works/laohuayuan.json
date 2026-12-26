@@ -1,0 +1,95 @@
+{
+  "id": "laohuayuan",
+  "title": "老花园",
+  "original_title": "오래된 정원（Oraedoen jeongwon；英译 The Old Garden，英国版题 The Ancient Garden）",
+  "region": "韩国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "韩语",
+  "author_id": "huangxizheng",
+  "author_name": "黄皙暎",
+  "year_display": "2000年",
+  "year_sort": 2000,
+  "background": [
+    "条目称 2000 年他出版了长篇《老花园》；德译本 2005 年秋由 DTV 出版，法译本由 Zulma 出版；英译本 2009 年 9 月由 Seven Stories Press 出版，英国版由 Picador Asia 以 The Ancient Garden 为题出版（B588）。",
+    "条目成文时，本书开头几章正在网上连载（B588）。"
+  ],
+  "outline": [
+    "条目未载情节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载人物",
+      "identity": "小说人物",
+      "note": "条目未载具体人物，待核。"
+    }
+  ],
+  "themes": [
+    "失去“家园”者的心理：条目对作者主题的总述（B588）。",
+    "重获健康生命、修复受损的价值：条目对作者作品的总述，本书的具体主题待核（B588）。"
+  ],
+  "influence": [
+    {
+      "text": "《Hwang Sok-yong — Wikipedia (EN)》（B588）：Hwang Sok-yong published his next novel, The Old Garden, in 2000. It was published in German in fall 2005 by DTV and in French by Zulma. The English-language edition, called The Old Garden, was published in September 2009 by Seven Stories Press and subsequently in the UK by Picador Asia under the title The Ancient Garden.",
+      "source": "B588"
+    },
+    {
+      "text": "《Hwang Sok-yong — Wikipedia (EN)》（B588）：Hwang defined the reality of Korea as a \"nation-wide state of homelessness\", and has continuously explored the psychology of the people who have lost their \"homes\", symbolic or real. \"Home\", to Hwang Sok-yong, is not simply a place where you were born and raised but a community life rooted in the feeling of solidarity.",
+      "source": "B588"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需了解 1980 年代韩国的民主运动背景（通说，本书以其为背景，待核）。"
+    ],
+    "editions": [
+      "朝鲜文本 오래된 정원（2000，B588）。",
+      "德译本（DTV，2005）、法译本（Zulma，B588）。",
+      "英译 The Old Garden（Seven Stories Press 2009；英国版题 The Ancient Garden，B588）。",
+      "中译名暂拟，中译本情况待核。"
+    ],
+    "order": "作者获释之后出版的重要长篇。"
+  },
+  "pending": [
+    "中译名暂拟，待核。",
+    "英版的年份与书名在条目的正文和作品清单里各不相同（2009 年 Seven Stories 的 The Old Garden／清单的 The Old Garden 2012 与 The Ancient Garden 2009）。",
+    "条目未载情节与人物。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B588"
+  ],
+  "year_source": "B588",
+  "author_source": "B588",
+  "related_works": [
+    "hanshi_niandaiji",
+    "keren_huangxizheng",
+    "wuqideyingying"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "老花园：出版与译本",
+    "steps": [
+      {
+        "title": "2000",
+        "text": "朝鲜文本出版"
+      },
+      {
+        "title": "2005",
+        "text": "德译本与法译本"
+      },
+      {
+        "title": "2009",
+        "text": "英译本出版"
+      },
+      {
+        "title": "英国版",
+        "text": "题作 The Ancient Garden"
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "wuqideyingying",
+  "title": "武器的阴影",
+  "original_title": "무기의 그늘（Mugiui geuneul；英译 The Shadow of Arms）",
+  "region": "韩国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "韩语",
+  "author_id": "huangxizheng",
+  "author_name": "黄皙暎",
+  "year_display": "1985年",
+  "year_sort": 1985,
+  "background": [
+    "条目称这是一部篇幅可观、屡获奖项的长篇，以他在越南战争中的痛苦经历为基础，1985 年出版；英译本 1994 年、法译本 2003 年问世（B588）。",
+    "条目另处说它写作者在韩国军中替美国打仗的经历，揭示了大冷战格局之下这场冲突的地区经济动机；2013 年 12 月由 Seven Stories 出版（B588）。",
+    "条目未载他所获奖项的具体名称。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一部以作者本人在越南战争中的痛苦经历为基础的长篇，写韩国军队替美国打仗的经历，并揭示这场冲突的地区经济动机（B588）。",
+    "作者在越战中负责“清理”——抹去屠杀平民的痕迹、掩埋尸体（B588）；条目未载小说人物与情节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "韩国军人与越南平民",
+      "identity": "小说人物（据题材概括）",
+      "note": "条目未载具体人物，待核。"
+    }
+  ],
+  "themes": [
+    "越南战争中韩国军队的经历（B588）。",
+    "冷战大格局之下的地区经济动机（B588）。"
+  ],
+  "influence": [
+    {
+      "text": "《Hwang Sok-yong — Wikipedia (EN)》（B588）：Hwang's substantial and award-winning novel based on his bitter experience of the Vietnam War, The Shadow of Arms was published in 1985. It was translated into English in 1994 and French in 2003.",
+      "source": "B588"
+    },
+    {
+      "text": "《Hwang Sok-yong — Wikipedia (EN)》（B588）：A novel based on the author's experience in Korea's military corps fighting America's war in Vietnam, it reveals the regional economic motivations for the conflict within the larger Cold War.",
+      "source": "B588"
+    },
+    {
+      "text": "《Hwang Sok-yong — Wikipedia (EN)》（B588）：In December 2013, Seven Stories published his novel The Shadow of Arms.",
+      "source": "B588"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需了解韩国参加越南战争的历史。"
+    ],
+    "editions": [
+      "朝鲜文本 무기의 그늘（1985，B588）。",
+      "英译 The Shadow of Arms（正文称英译 1994 年；作品清单列 Seven Stories 2014，B588）。",
+      "法译本（2003，B588）。",
+      "中译名暂拟，中译本情况待核。"
+    ],
+    "order": "了解作者越战经历的核心作品。"
+  },
+  "pending": [
+    "中译名暂拟，待核。",
+    "英译本年份条目内部不一（正文 1994；清单 2014；另称 2013 年 12 月出版）。",
+    "“屡获奖项”而未载奖项名称。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B588"
+  ],
+  "year_source": "B588",
+  "author_source": "B588",
+  "related_works": [
+    "hanshi_niandaiji",
+    "keren_huangxizheng",
+    "laohuayuan"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "武器的阴影：从经历到作品",
+    "steps": [
+      {
+        "title": "越南",
+        "text": "海军陆战队，负责“清理”"
+      },
+      {
+        "title": "1985",
+        "text": "长篇出版"
+      },
+      {
+        "title": "1994／2003",
+        "text": "英译与法译"
+      },
+      {
+        "title": "2013",
+        "text": "Seven Stories 出版"
+      }
+    ]
+  }
+}

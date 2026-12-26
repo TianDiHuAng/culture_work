@@ -1,0 +1,97 @@
+{
+  "id": "zhanggilsan",
+  "title": "张吉山",
+  "original_title": "장길산（Jang Gilsan；正文另拼作 Chang Kil-san）",
+  "region": "韩国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "韩语",
+  "author_id": "huangxizheng",
+  "author_name": "黄皙暎",
+  "year_display": "1974—1984年（日报连载十年）",
+  "year_sort": 1974,
+  "background": [
+    "条目称他凭史诗式的《张吉山》成为家喻户晓的作家：这部作品在一家日报上连载了十年（1974—1984）（B588）。",
+    "它借一个古代强盗的寓言来描写当代的独裁——用作者的话说，“寓言是蒙过检查官的唯一办法”；它在韩国和朝鲜都大获成功，估计售出约一百万册，至今仍是韩国小说中的畅销书（B588）。"
+  ],
+  "outline": [
+    "条目给出的全部情节是：一个古代强盗的寓言，借以描写当代的独裁统治（B588）。",
+    "条目未载人物与细节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "古代的强盗",
+      "identity": "寓言的主角",
+      "note": "条目未载姓名与事迹，待核。"
+    }
+  ],
+  "themes": [
+    "以古代寓言影射当代独裁（B588）。",
+    "民间传奇的巨大吸引力：条目称其估计售出百万册，在南北双方都受欢迎（B588）。"
+  ],
+  "influence": [
+    {
+      "text": "《Hwang Sok-yong — Wikipedia (EN)》（B588）：Using the parable of a bandit from olden times (\"parables are the only way to foil the censors\") to describe the contemporary dictatorship, Chang Kil-san was a huge success in North as well as South Korea. It sold an estimated million copies and remains a bestseller in Korean fiction.",
+      "source": "B588"
+    },
+    {
+      "text": "《Hwang Sok-yong — Wikipedia (EN)》（B588）：Hwang published a collection of stories, On the Road to Sampo in 1974, and became a household name with his epic, Jang Gilsan, which was serialized in a daily newspaper over a period of ten years (1974-84).",
+      "source": "B588"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "篇幅巨大（连载十年的多卷作品）。",
+      "需了解作品发表时的检查制度与独裁背景。"
+    ],
+    "editions": [
+      "朝鲜文本 장길산（1974—1984 连载，B588）。",
+      "中译名暂拟，中译本情况待核。"
+    ],
+    "order": "作者流传最广的作品。"
+  },
+  "pending": [
+    "中译名暂拟，待核。",
+    "条目未载人物与情节；连载起讫年份正文作 1974-84、清单作 1974-1984。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B588"
+  ],
+  "year_source": "B588",
+  "author_source": "B588",
+  "related_works": [
+    "hanshi_niandaiji",
+    "keren_huangxizheng",
+    "laohuayuan"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "张吉山：一个寓言的传播",
+    "root": {
+      "label": "连载十年"
+    },
+    "children": [
+      {
+        "label": "古代强盗",
+        "sub": "寓言的外壳"
+      },
+      {
+        "label": "当代独裁",
+        "sub": "寓言所指"
+      },
+      {
+        "label": "南北两地",
+        "sub": "都大获成功"
+      },
+      {
+        "label": "百万册",
+        "sub": "估计销量"
+      }
+    ]
+  }
+}

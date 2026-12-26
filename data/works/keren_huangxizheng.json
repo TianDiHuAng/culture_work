@@ -1,0 +1,103 @@
+{
+  "id": "keren_huangxizheng",
+  "title": "客人",
+  "original_title": "손님（Sonnim；英译 The Guest）",
+  "region": "韩国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "韩语",
+  "author_id": "huangxizheng",
+  "author_name": "黄皙暎",
+  "year_display": "2001年（作品清单与获奖年份；正文作2002）",
+  "year_sort": 2001,
+  "background": [
+    "条目称这部小说写朝鲜境内一场被错误地归咎于美国人的屠杀，实际上由信奉基督教的朝鲜人所为；法译本 2004 年出版，英译本 2005 年由 Seven Stories 出版，广受好评（B588）。",
+    "“客人”是对天花的委婉说法，也指带来死亡与毁灭的不速之客（B588）。",
+    "奖项表记 2001 年他凭 The Guest 获大山文学奖（Daesan Literature Prize）（B588）；出版年份正文作 2002，作品清单作 2001（B588）。"
+  ],
+  "outline": [
+    "条目给出的全部情节是：写朝鲜境内一场被错误地归咎于美国人的屠杀，实际上由信奉基督教的朝鲜人所为（B588）。",
+    "条目未载人物与细节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "信奉基督教的村民",
+      "identity": "屠杀的施行者（据条目概括）",
+      "note": "条目未载具体人物，待核。"
+    }
+  ],
+  "themes": [
+    "历史创伤的清算：把被误归的罪责还给具体的人（B588）。",
+    "“客人”的双重含义：天花与带来死亡的不速之客（B588）。"
+  ],
+  "influence": [
+    {
+      "text": "《Hwang Sok-yong — Wikipedia (EN)》（B588）：The Guest, a novel about a massacre in North Korea wrongly attributed to Americans that was carried out by Christian Koreans, was published in 2002. It was translated into French in 2004 and Seven Stories brought out the English-language edition to critical acclaim in 2005. The \"guest\" is a euphemism for smallpox, or an unwanted visitor that brings death and destruction.",
+      "source": "B588"
+    },
+    {
+      "text": "《Hwang Sok-yong — Wikipedia (EN)》（B588）：Daesan Literature Prize (2001, for The Guest)",
+      "source": "B588"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需了解朝鲜战争期间半岛内部的屠杀与宗教冲突背景。"
+    ],
+    "editions": [
+      "朝鲜文本 손님（2001／2002，B588）。",
+      "法译本（2004）、英译 The Guest（Seven Stories，正文作 2005，清单作 2006，B588）。",
+      "中译名暂拟（又译《客》），中译本情况待核。"
+    ],
+    "order": "作者 2000 年之后最受好评的作品之一。"
+  },
+  "pending": [
+    "中译名暂拟，待核。",
+    "出版年份条目内部不一：正文作 2002，作品清单作 2001。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B588"
+  ],
+  "year_source": "B588",
+  "author_source": "B588",
+  "related_works": [
+    "hanshi_niandaiji",
+    "laohuayuan",
+    "wuqideyingying"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "客人：四个关键词",
+    "cards": [
+      {
+        "title": "客人",
+        "text": "天花的委婉说法"
+      },
+      {
+        "title": "不速之客",
+        "text": "带来死亡与毁灭"
+      },
+      {
+        "title": "屠杀",
+        "text": "被错误地归咎于美国人"
+      },
+      {
+        "title": "信教的村民",
+        "text": "实际的施行者"
+      },
+      {
+        "title": "英译本",
+        "text": "2005 年出版，广受好评"
+      },
+      {
+        "title": "大山文学奖",
+        "text": "2001 年"
+      }
+    ]
+  }
+}
