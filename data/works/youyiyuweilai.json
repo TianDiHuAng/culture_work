@@ -1,0 +1,104 @@
+{
+  "id": "youyiyuweilai",
+  "title": "有益于未来",
+  "original_title": "Впрок（英译 For Future Use）",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "puladongnuofu",
+  "author_name": "安德烈·普拉东诺夫",
+  "year_display": "1930年（写作；1931年3月发表）",
+  "year_sort": 1930,
+  "background": [
+    "写于第一个五年计划初期。",
+    "条目称 1931 年 3 月这篇小说的发表是他生活与创作道路的转折点：据档案材料（国家政治保卫总局密探 1931 年 7 月 11 日的报告），斯大林读到后在自己那份杂志上写下关于作者的旁注；报告还称他此后的创作显示出“反苏情绪的加深”（B586）。"
+  ],
+  "outline": [
+    "条目称这篇小说“记录了第一个五年计划期间的农业强制集体化”；密探报告把它描述为“一篇关于组建集体农庄的讽刺作品”（B586）。",
+    "条目未载具体情节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "尼基塔·普奇科夫",
+      "identity": "叙述者",
+      "note": "条目未载人物；通说他是贫农出身的雇农、手艺人，以第一人称讲述，待核。"
+    }
+  ],
+  "themes": [
+    "农业强制集体化与农民的处境（B586）。",
+    "一篇作品改变一个作家的命运：条目以本作的发表为其生涯的“转折点”（B586）。"
+  ],
+  "influence": [
+    {
+      "text": "《Andrei Platonov — Wikipedia (EN)》（B586）：A turning point in his life and career as a writer came with the publication in March 1931 of For Future Use (″Vprok″ in Russian), a novella that chronicled the forced collectivisation of agriculture during the First Five Year Plan.",
+      "source": "B586"
+    },
+    {
+      "text": "《Andrei Platonov — Wikipedia (EN)》（B586）：According to archival evidence (OGPU informer's report, 11 July 1931), Stalin read For Future Use carefully after its publication, adding marginal comments about the author (\"fool, idiot, scoundrel\") and his literary style (\"this isn't Russian but some incomprehensible nonsense\") to his copy of the magazine.",
+      "source": "B586"
+    },
+    {
+      "text": "《Andrei Platonov — Wikipedia (EN)》（B586）：The report described For Future Use as \"a satire on the organizing of collective farms,\" and commented that Platonov's subsequent work revealed the \"deepening anti-Soviet attitudes\" of the writer.",
+      "source": "B586"
+    },
+    {
+      "text": "《Andrei Platonov — Wikipedia (EN)》（B586）：Although Platonov regarded himself as a communist, his principal works were banned until thirty years after his death because of their skeptical attitude toward collectivization of agriculture (1929–1940) and other Stalinist policies, as well as for their experimental, avant-garde form infused with existentialism which was not in line with the dominant socialist realism doctrine.",
+      "source": "B586"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需了解第一个五年计划与农业集体化的背景。"
+    ],
+    "editions": [
+      "俄文本 Впрок（1930 年写成，1931 年 3 月发表，B586）。",
+      "中译名暂拟，中译本情况待核。"
+    ],
+    "order": "读《基坑》前后可参看，了解他触怒斯大林的那篇作品。"
+  },
+  "pending": [
+    "中译名为暂拟，待核。",
+    "条目未载情节，人物据通说补写，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B586"
+  ],
+  "year_source": "B586",
+  "author_source": "B586",
+  "related_works": [
+    "botudanihe",
+    "guilai_puladongnuofu",
+    "jikeng"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "有益于未来：发表之后",
+    "root": {
+      "label": "1931年3月发表"
+    },
+    "children": [
+      {
+        "label": "斯大林的旁注",
+        "sub": "骂作者与他的语言"
+      },
+      {
+        "label": "报告的定性",
+        "sub": "讽刺集体农庄的组建"
+      },
+      {
+        "label": "此后的创作",
+        "sub": "被指反苏情绪加深"
+      },
+      {
+        "label": "两部长篇",
+        "sub": "都未能出版"
+      }
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": "guilai_puladongnuofu",
+  "title": "归来",
+  "original_title": "Возвращение（英译 The Return or Homecoming）",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "短篇小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "puladongnuofu",
+  "author_name": "安德烈·普拉东诺夫",
+  "year_display": "1946年",
+  "year_sort": 1946,
+  "background": [
+    "苏德战争期间（1941—1945），普拉东诺夫任《红星报》战地记者，发表多篇写前线见闻的短篇；1944 年他被诊断出肺结核。",
+    "条目称 1946 年《归来》是他最后一篇得以发表的短篇，遭到《文学报》斥责，说它是对苏维埃文化的“诽谤”；他此后的出版物只有两部民间故事集（B586）。"
+  ],
+  "outline": [
+    "条目未载情节，以下据通说，待核。",
+    "复员军人阿列克谢·伊万诺夫战后回到家中，发现家里早已形成没有他的秩序——妻子独自撑起了家，儿女也提前长大；他感到自己成了多余的人，便不辞而别，途中得知儿子离家出去找他，于是折返。"
+  ],
+  "characters": [
+    {
+      "name": "阿列克谢·伊万诺夫",
+      "identity": "复员回家的军人",
+      "note": "通说：条目未载人物，待核。"
+    },
+    {
+      "name": "彼佳",
+      "identity": "他的儿子",
+      "note": "通说：条目未载人物，待核。"
+    },
+    {
+      "name": "妻子",
+      "identity": "独自撑起家庭的人",
+      "note": "通说：条目未载其名，待核。"
+    }
+  ],
+  "themes": [
+    "战后归来者与家庭秩序的错位（通说）。",
+    "一篇短篇的遭遇：被斥为对苏维埃文化的“诽谤”（B586）。"
+  ],
+  "influence": [
+    {
+      "text": "《Andrei Platonov — Wikipedia (EN)》（B586）：In 1946, his last published short story, \"The Return,\" was slammed in Literaturnaya Gazeta as a \"slander\" against Soviet culture.",
+      "source": "B586"
+    },
+    {
+      "text": "《Andrei Platonov — Wikipedia (EN)》（B586）：In 2007, New York Review Books published a collection of newer translations of some of these stories, including the novella Soul (1934), \"The Return\" (1946) and \"The River Potudan\". This was followed by a new translation of The Foundation Pit in 2009, in 2012 by Happy Moscow, an unfinished novel (not published in Platonov's lifetime), and in 2023 a new translation of Chevengur.",
+      "source": "B586"
+    },
+    {
+      "text": "《Andrei Platonov — Wikipedia (EN)》（B586）：His last publications were two collections of folklore. After his death in 1951, Vasily Grossman spoke at his funeral.",
+      "source": "B586"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "篇幅短，难点在战后苏联的家庭伦理语境。"
+    ],
+    "editions": [
+      "英译 The Return（2007 年纽约书评丛书新译本，B586）。",
+      "中译名暂拟，中译本情况待核。"
+    ],
+    "order": "从短篇入手了解普拉东诺夫的合适样本。"
+  },
+  "pending": [
+    "中译名为暂拟，待核。",
+    "人物与情节据通说补写，条目未载，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B586"
+  ],
+  "year_source": "B586",
+  "author_source": "B586",
+  "related_works": [
+    "botudanihe",
+    "jikeng",
+    "linghun_puladongnuofu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "归来：一条往返线",
+    "steps": [
+      {
+        "title": "前线",
+        "text": "战地记者，写前线见闻"
+      },
+      {
+        "title": "回家",
+        "text": "家中已形成没有他的秩序"
+      },
+      {
+        "title": "出走",
+        "text": "自认多余，不辞而别"
+      },
+      {
+        "title": "折返",
+        "text": "得知儿子出去找他"
+      }
+    ]
+  }
+}

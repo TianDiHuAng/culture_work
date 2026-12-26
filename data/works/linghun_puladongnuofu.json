@@ -1,0 +1,100 @@
+{
+  "id": "linghun_puladongnuofu",
+  "title": "灵魂",
+  "original_title": "Джан（英译 Soul, or Dzhan）",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "puladongnuofu",
+  "author_name": "安德烈·普拉东诺夫",
+  "year_display": "1934年（作品表；导语作1935；1966年发表删节本）",
+  "year_sort": 1934,
+  "background": [
+    "1934 年，经高尔基安排，普拉东诺夫参加赴中亚的“作家团”，为土库曼卷写了短篇《盐沼》；1935 年他再次前往土库曼斯坦，此行成为中篇《灵魂》的基础。",
+    "条目称删节本 1966 年首次发表，完整未删节本到 1999 年才问世（B586）。"
+  ],
+  "outline": [
+    "条目给出的全部情节是：主人公是一位来自中亚的“非俄罗斯族”经济工作者，他离开莫斯科，去帮助他那个失散的、过着游牧生活的族群“让”——一群被抛弃、被驱逐的人，除了灵魂一无所有（B586）。",
+    "条目未载人物姓名与结局，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "“非俄罗斯族”的经济工作者",
+      "identity": "主人公",
+      "note": "条目称他离开莫斯科去帮助族群“让”（B586）；通说名为纳扎尔·查加塔耶夫，待核。"
+    }
+  ],
+  "themes": [
+    "“除了灵魂一无所有”：灵魂是被弃者最后的财产（B586）。",
+    "归乡与拯救：从莫斯科回到被遗忘的族群（B586）。"
+  ],
+  "influence": [
+    {
+      "text": "《Andrei Platonov — Wikipedia (EN)》（B586）：Platonov returned to Turkmenistan in 1935 and this was the basis for his novella Soul (or Dzhan). Dzhan is about a “non-Russian” economist from Central Asia, who leaves Moscow to help his lost, nomadic nation called Dzhan, of rejects and outcasts possessing nothing but their souls. A censored text was first published in 1966; a complete, uncensored text only in 1999.",
+      "source": "B586"
+    },
+    {
+      "text": "《Andrei Platonov — Wikipedia (EN)》（B586）：His famous works include the novels The Foundation Pit (1930), Soul (1935) and Chevengur (1928).",
+      "source": "B586"
+    },
+    {
+      "text": "《Andrei Platonov — Wikipedia (EN)》（B586）：In 2007, New York Review Books published a collection of newer translations of some of these stories, including the novella Soul (1934), \"The Return\" (1946) and \"The River Potudan\". This was followed by a new translation of The Foundation Pit in 2009, in 2012 by Happy Moscow, an unfinished novel (not published in Platonov's lifetime), and in 2023 a new translation of Chevengur.",
+      "source": "B586"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需了解 1930 年代初中亚的集体化与游牧族群的处境。",
+      "“让”这一名称兼有族群与“灵魂”之意（通说）。"
+    ],
+    "editions": [
+      "俄文本 Джан（1934／1935；1966 年删节本，1999 年完整本，B586）。",
+      "英译 Soul（2007 年纽约书评丛书新译，B586）。",
+      "中译名暂拟，中译本情况待核。"
+    ],
+    "order": "可与《基坑》对读：一部写“建造”，一部写“寻找”。"
+  },
+  "pending": [
+    "中译名暂拟（又译《让》等），待核。",
+    "年份条目内部不一：导语作 1935，作品表作 1934（1966）。",
+    "情节以条目所载一句为限，未作补充。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B586"
+  ],
+  "year_source": "B586",
+  "author_source": "B586",
+  "related_works": [
+    "botudanihe",
+    "guilai_puladongnuofu",
+    "jikeng"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "灵魂：从莫斯科到“让”",
+    "steps": [
+      {
+        "title": "莫斯科",
+        "text": "一位“非俄罗斯族”的经济工作者"
+      },
+      {
+        "title": "出发",
+        "text": "离开莫斯科去寻找失散的族群"
+      },
+      {
+        "title": "“让”",
+        "text": "被弃者的游牧族群，只有灵魂"
+      },
+      {
+        "title": "1966／1999",
+        "text": "删节本与完整本相继问世"
+      }
+    ]
+  }
+}

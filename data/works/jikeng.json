@@ -1,0 +1,133 @@
+{
+  "id": "jikeng",
+  "title": "基坑",
+  "original_title": "Котлован（英译 The Foundation Pit）",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "puladongnuofu",
+  "author_name": "安德烈·普拉东诺夫",
+  "year_display": "1930年（写作；1969年出版）",
+  "year_sort": 1930,
+  "background": [
+    "写于 1930 年，第一个五年计划（1928—1932）开始之际。",
+    "与《切文古尔》一样，因“隐含对体制的批评”当时未被接受出版；作品表记其 1969 年出版（B586）。",
+    "条目把《基坑》（1930）列为他的著名作品之一（B586）；2009 年推出新的英译本（B586）。"
+  ],
+  "outline": [
+    "条目点出的是其语言与情节的性质：“农民语言与意识形态、政治术语”的混合造成一种无意义感，而情节的突兀与有时近乎奇幻则强化了这种效果（B586）。",
+    "以下情节据通说，待核：被厂里开除的“思想者”沃谢夫，因为干活时总要停下来想“全体共有的真理在哪里”，一路上捡拾钉子之类无主的小东西；他来到一处工地，加入挖掘基坑的劳动队。",
+    "工人们要为“未来的无产者”挖一座巨大楼房的地基，基坑越挖越大、越挖越深。",
+    "挖土工奇克林从附近的瓷砖作坊带回孤女纳斯佳，作坊里聚着各式各样被遗弃的穷人；一头会抡锤的熊被带来充当打桩的力畜；附近村庄的富农被撵上木筏顺流漂走，贫农则被赶上集体化的道路。",
+    "结尾，纳斯佳在寒夜里冻死在基坑中，工人们把她埋进坑底，随后继续把基坑往更大里挖。"
+  ],
+  "characters": [
+    {
+      "name": "沃谢夫",
+      "identity": "被解雇的“思想者”",
+      "note": "通说：因干活时沉思被开除，一心要弄明白“共有的真理”在哪里。"
+    },
+    {
+      "name": "奇克林",
+      "identity": "挖土工",
+      "note": "通说：把孤女纳斯佳从瓷砖作坊带回工地的人。"
+    },
+    {
+      "name": "纳斯佳",
+      "identity": "孤女",
+      "note": "通说：作坊女工的女儿，被工人们收养；结尾冻死在基坑里。"
+    },
+    {
+      "name": "萨弗罗诺夫",
+      "identity": "工地上的班长",
+      "note": "通说：组织挖基坑劳动队的人。"
+    },
+    {
+      "name": "帕什金",
+      "identity": "管干部的“积极分子”",
+      "note": "通说：负责给工程“提供保障”的小官僚。"
+    }
+  ],
+  "themes": [
+    "语言与无意义：条目称本作把农民语言与意识形态、政治术语混在一起，造成无意义感（B586）。",
+    "为“未来”而建造：巨大的工程与眼前的死亡并置（通说）。",
+    "“真理在哪里”的追问贯穿全书（通说）。"
+  ],
+  "influence": [
+    {
+      "text": "《Andrei Platonov — Wikipedia (EN)》（B586）：His Foundation Pit uses a combination of peasant language with ideological and political terms to create a sense of meaninglessness, aided by the abrupt and sometimes fantastic events of the plot. Joseph Brodsky considers the work deeply suspicious of the meaning of language, especially political language. This exploration of meaninglessness is a hallmark of existentialism and absurdism.",
+      "source": "B586"
+    },
+    {
+      "text": "《Andrei Platonov — Wikipedia (EN)》（B586）：Brodsky commented, \"Woe to the people into whose language Andrei Platonov can be translated.\"",
+      "source": "B586"
+    },
+    {
+      "text": "《Andrei Platonov — Wikipedia (EN)》（B586）：In 2007, New York Review Books published a collection of newer translations of some of these stories, including the novella Soul (1934), \"The Return\" (1946) and \"The River Potudan\". This was followed by a new translation of The Foundation Pit in 2009, in 2012 by Happy Moscow, an unfinished novel (not published in Platonov's lifetime), and in 2023 a new translation of Chevengur.",
+      "source": "B586"
+    },
+    {
+      "text": "《Andrei Platonov — Wikipedia (EN)》（B586）：Between 1926 and 1930, the period from NEP to the first five-year plan (1928–1932), Platonov produced his two major works, the novels Chevengur and The Foundation Pit. With their implicit criticism of the system, neither was then accepted for publication although one section of Chevengur appeared in a magazine. The two novels were only published in the USSR during the late 1980s.",
+      "source": "B586"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "语言是最大的障碍：政治口号、农民口语与哲理性的追问被挤压在一起（B586）。",
+      "需了解第一个五年计划初期的建设热潮与农业集体化背景。"
+    ],
+    "editions": [
+      "俄文本 Котлован（1930 年写成，1969 年出版，B586）。",
+      "英译 The Foundation Pit（2009 年新译，B586）。",
+      "通行中译《基坑》（版本待核）。"
+    ],
+    "order": "普拉东诺夫的入门首选：篇幅不长，语言密度极高。"
+  },
+  "pending": [
+    "中译本版本待核。",
+    "体裁：条目称之为 novel（长篇小说），通称中篇小说，待核。",
+    "人物与情节据通说补写，条目未载，待核；人名音译暂定。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B586"
+  ],
+  "year_source": "B586",
+  "author_source": "B586",
+  "related_works": [
+    "botudanihe",
+    "guilai_puladongnuofu",
+    "linghun_puladongnuofu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "基坑：五组形象",
+    "cards": [
+      {
+        "title": "沃谢夫",
+        "text": "被开除的“思想者”，捡拾无主之物，追问共有的真理"
+      },
+      {
+        "title": "基坑",
+        "text": "为未来无产者挖出的地基，越挖越大"
+      },
+      {
+        "title": "纳斯佳",
+        "text": "从瓷砖作坊带回的孤女"
+      },
+      {
+        "title": "熊与木筏",
+        "text": "会抡锤的打桩者；顺流漂走的富农"
+      },
+      {
+        "title": "坑底的坟墓",
+        "text": "纳斯佳冻死，工人们继续往下挖"
+      }
+    ]
+  }
+}

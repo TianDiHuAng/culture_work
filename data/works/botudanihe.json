@@ -1,0 +1,102 @@
+{
+  "id": "botudanihe",
+  "title": "波图达尼河",
+  "original_title": "Река Потудань（英译 The Potudan River 或 The River Potudan）",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "短篇小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "puladongnuofu",
+  "author_name": "安德烈·普拉东诺夫",
+  "year_display": "1937年",
+  "year_sort": 1937,
+  "background": [
+    "条目称它是普拉东诺夫最著名的短篇；短篇集《凶猛而美丽的世界》收录此篇，1970 年出版，叶夫图申科作序，是普拉东诺夫第一部以英译出版的书（B586）。"
+  ],
+  "outline": [
+    "条目未载情节，以下据通说，待核。",
+    "国内战争结束后，红军战士尼基塔·菲尔索夫复员回到波图达尼河畔的父亲家中，与餐馆女服务员柳芭相爱并结婚，却因性无能无法完成婚姻；他在羞愧中离家外出做工，最后回到妻子身边。"
+  ],
+  "characters": [
+    {
+      "name": "尼基塔·菲尔索夫",
+      "identity": "复员的红军战士",
+      "note": "通说：条目未载人物，待核。"
+    },
+    {
+      "name": "柳芭",
+      "identity": "餐馆女服务员，尼基塔之妻",
+      "note": "通说：条目未载人物，待核。"
+    },
+    {
+      "name": "父亲",
+      "identity": "尼基塔的父亲",
+      "note": "通说：条目未载人物，待核。"
+    }
+  ],
+  "themes": [
+    "战争与革命之后身体与情感的复原（通说）。",
+    "收入短篇集《凶猛而美丽的世界》，条目称其为作者最著名的短篇（B586）。"
+  ],
+  "influence": [
+    {
+      "text": "《Andrei Platonov — Wikipedia (EN)》（B586）：The short story collection The Fierce and Beautiful World, which includes his most famous story, \"The Potudan River\" (1937), was published in 1970 with an introduction by Yevgeny Yevtushenko and became Platonov's first book published in English translation.",
+      "source": "B586"
+    },
+    {
+      "text": "《Andrei Platonov — Wikipedia (EN)》（B586）：In 2007, New York Review Books published a collection of newer translations of some of these stories, including the novella Soul (1934), \"The Return\" (1946) and \"The River Potudan\". This was followed by a new translation of The Foundation Pit in 2009, in 2012 by Happy Moscow, an unfinished novel (not published in Platonov's lifetime), and in 2023 a new translation of Chevengur.",
+      "source": "B586"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "篇幅短；需体会其克制的语言。"
+    ],
+    "editions": [
+      "英译 The River Potudan（2007 年纽约书评丛书新译本，B586）。",
+      "中译名暂拟，中译本情况待核。"
+    ],
+    "order": "普拉东诺夫短篇的代表作。"
+  },
+  "pending": [
+    "中译名为暂拟，待核。",
+    "人物与情节据通说补写，条目未载，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B586"
+  ],
+  "year_source": "B586",
+  "author_source": "B586",
+  "related_works": [
+    "guilai_puladongnuofu",
+    "jikeng",
+    "linghun_puladongnuofu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "波图达尼河：一条回家的河",
+    "steps": [
+      {
+        "title": "复员",
+        "text": "红军战士尼基塔回到父亲家"
+      },
+      {
+        "title": "成婚",
+        "text": "与柳芭相爱并结婚"
+      },
+      {
+        "title": "羞愧出走",
+        "text": "无法完成婚姻，离家做工"
+      },
+      {
+        "title": "回来",
+        "text": "回到妻子身边"
+      }
+    ]
+  }
+}

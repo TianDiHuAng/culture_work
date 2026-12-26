@@ -1,0 +1,125 @@
+{
+  "id": "qiewenguer",
+  "title": "切文古尔",
+  "original_title": "Чевенгур（英译 Chevengur）",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "puladongnuofu",
+  "author_name": "安德烈·普拉东诺夫",
+  "year_display": "1928年（写作；1972年出版）",
+  "year_sort": 1928,
+  "background": [
+    "写于 1926—1930 年，即从新经济政策到第一个五年计划（1928—1932）之间的年代，与《基坑》同为其两部主要长篇。",
+    "条目称这两部作品“隐含对体制的批评”，当时都未被接受出版，只有《切文古尔》的一章刊于杂志；两部小说直到 1980 年代后期才在苏联出版（B586）。",
+    "作品表记本作 1928 年写成、1972 年出版（B586）。"
+  ],
+  "outline": [
+    "条目未载情节，以下据通说，待核。",
+    "主人公萨沙·德瓦诺夫是铁路工人之子，自幼由机械工扎哈尔·帕夫洛维奇抚养，长大后在省水利部门做技术员；养父之死促使他出发去寻找“共产主义是否已经存在”的答案。",
+    "另一条线索是布尔什维克科片金，骑着名叫“无产阶级力量”的马，像寻找圣杯的骑士一样去寻找共产主义。",
+    "两人先后来到切文古尔城：以奇古尔内为首的当地布尔什维克已在一夜之间宣告“共产主义”实现，并把城里的“资产者”清除出去，其中一些人躲进了城外的墓穴。",
+    "萨沙试图给这个“现成的共产主义”补上感情与灵魂，却无从着力；小说以萨沙沉入父亲当年投水的那片湖泊作结。"
+  ],
+  "characters": [
+    {
+      "name": "亚历山大·德瓦诺夫（萨沙）",
+      "identity": "主人公，水利技术员",
+      "note": "通说：铁路工人之子，由机械工扎哈尔·帕夫洛维奇抚养；为寻找“共产主义是否存在”的答案而奔走。"
+    },
+    {
+      "name": "西蒙·奇古尔内",
+      "identity": "切文古尔的布尔什维克",
+      "note": "通说：在城里宣告共产主义已经实现的人。"
+    },
+    {
+      "name": "科片金",
+      "identity": "骑马巡行的布尔什维克",
+      "note": "通说：骑着名为“无产阶级力量”的马去寻找共产主义。"
+    },
+    {
+      "name": "扎哈尔·帕夫洛维奇·德瓦诺夫",
+      "identity": "萨沙的养父，铁路机械工",
+      "note": "通说：他的死是萨沙出发寻找的直接契机。"
+    }
+  ],
+  "themes": [
+    "“现成的共产主义”与人的感情、灵魂之间的裂缝（通说）。",
+    "对农业集体化及斯大林式政策的怀疑态度：条目称其主要作品正因此长期被禁（B586）。",
+    "寻找者与救世冲动：一群笃信者用暴力与赤诚去实现一个尚无人见过的世界（通说）。"
+  ],
+  "influence": [
+    {
+      "text": "《Andrei Platonov — Wikipedia (EN)》（B586）：Between 1926 and 1930, the period from NEP to the first five-year plan (1928–1932), Platonov produced his two major works, the novels Chevengur and The Foundation Pit. With their implicit criticism of the system, neither was then accepted for publication although one section of Chevengur appeared in a magazine. The two novels were only published in the USSR during the late 1980s.",
+      "source": "B586"
+    },
+    {
+      "text": "《Andrei Platonov — Wikipedia (EN)》（B586）：Although Platonov regarded himself as a communist, his principal works were banned until thirty years after his death because of their skeptical attitude toward collectivization of agriculture (1929–1940) and other Stalinist policies, as well as for their experimental, avant-garde form infused with existentialism which was not in line with the dominant socialist realism doctrine.",
+      "source": "B586"
+    },
+    {
+      "text": "《Andrei Platonov — Wikipedia (EN)》（B586）：His famous works include the novels The Foundation Pit (1930), Soul (1935) and Chevengur (1928).",
+      "source": "B586"
+    },
+    {
+      "text": "《Andrei Platonov — Wikipedia (EN)》（B586）：In 2007, New York Review Books published a collection of newer translations of some of these stories, including the novella Soul (1934), \"The Return\" (1946) and \"The River Potudan\". This was followed by a new translation of The Foundation Pit in 2009, in 2012 by Happy Moscow, an unfinished novel (not published in Platonov's lifetime), and in 2023 a new translation of Chevengur.",
+      "source": "B586"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "语言的实验性极强：条目称其语言“在世界文学中无可类比”，而且语言本身就是内容（B586）。",
+      "需了解新经济政策末期至集体化时期关于“共产主义何在”的思想氛围。"
+    ],
+    "editions": [
+      "俄文本 Чевенгур（1928 年写成，1972 年出版；苏联国内出版于 1980 年代后期，B586）。",
+      "英译 Chevengur（2023 年新译，B586）。",
+      "中译名暂拟，中译本情况待核。"
+    ],
+    "order": "作者最重要的两部长篇之一；建议先读《基坑》适应其语言，再进入本书。"
+  },
+  "pending": [
+    "中译名暂拟，待据中译本核定。",
+    "出版情况：作品表作 1928（1972），1972 年出版地条目未载。",
+    "条目内部略有出入：导语称主要作品在其身后三十年解禁，生平段称两部长篇到 1980 年代后期才在苏联出版。",
+    "情节梗概与人物据通说补写，条目未载，待核；人名音译暂定。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B586"
+  ],
+  "year_source": "B586",
+  "author_source": "B586",
+  "related_works": [
+    "botudanihe",
+    "guilai_puladongnuofu",
+    "jikeng"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "切文古尔：一条寻找的路线",
+    "steps": [
+      {
+        "title": "寻找者上路",
+        "text": "德瓦诺夫与科片金各自出发"
+      },
+      {
+        "title": "切文古尔城",
+        "text": "共产主义被宣告一夜建成"
+      },
+      {
+        "title": "补上灵魂",
+        "text": "德瓦诺夫的尝试无从着力"
+      },
+      {
+        "title": "湖水",
+        "text": "寻找以沉没告终"
+      }
+    ]
+  }
+}
