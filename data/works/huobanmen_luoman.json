@@ -1,0 +1,92 @@
+{
+  "id": "huobanmen_luoman",
+  "title": "伙伴们",
+  "original_title": "Les Copains",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪10年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "yule_luoman",
+  "author_name": "于勒·罗曼",
+  "year_display": "1913年",
+  "year_sort": 1913,
+  "background": [
+    "条目称 1913 年的《伙伴们》是一个以拉伯雷式的粗豪笔法讲述的滑稽故事，写把七个朋友连结在一起的纽带——他们一心要用恶作剧震惊社会各界（B593）。"
+  ],
+  "outline": [
+    "条目给出的全部情节是：七个决心以恶作剧惊世骇俗的朋友之间的纽带（B593）。",
+    "条目未载人物姓名与细节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "七个朋友",
+      "identity": "主人公群体",
+      "note": "条目未载姓名，待核。"
+    }
+  ],
+  "themes": [
+    "友谊的纽带与集体的胡闹（B593）。",
+    "拉伯雷式的粗豪与滑稽（B593）。"
+  ],
+  "influence": [
+    {
+      "text": "《Jules Romains — Encyclopaedia Britannica》（B593）：Les Copains (1913), a farcical tale told with Rabelaisian truculence, evokes the bonds that unite seven friends who are determined to shock communities with their practical jokes.",
+      "source": "B593"
+    },
+    {
+      "text": "（B593）：Before World War I, Romains was known primarily as a poet and as a founder (c. 1908–11), with the poet Georges Chennevière (1884–1929), of Unanimism, a movement that combined belief in universal brotherhood with the psychological concept of group consciousness. It emphasized the transcendent power of collective emotion and the life of a human world—such as a village, factory, or school—as a whole, rather than of the individuals composing it. His first notable book of poems, La Vie unanime (1908), was published by the Abbaye de Créteil, a community of artists and writers led by Georges Duhamel and Charles Vildrac with which Romains was closely connected. His first plays, produced by Jacques Copeau at the Théâtre du Vieux-Colombier, were Unanimiste verse dramas.",
+      "source": "B593"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "滑稽故事的节奏与粗豪笔法需适应。"
+    ],
+    "editions": [
+      "法文本 Les Copains（1913，B593）。",
+      "中译名暂拟，中译本情况待核。"
+    ],
+    "order": "作者的早期滑稽故事。"
+  },
+  "pending": [
+    "中译名为暂拟，待核；体裁：条目称之为 farcical tale，篇幅长短条目未载。",
+    "条目未载人物与细节。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B593"
+  ],
+  "year_source": "B593",
+  "author_source": "B593",
+  "related_works": [
+    "kenuoke",
+    "mourenzhisi",
+    "shanyiderenmen"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "伙伴们：七个朋友的恶作剧",
+    "steps": [
+      {
+        "title": "七个朋友",
+        "text": "故事的主体"
+      },
+      {
+        "title": "恶作剧",
+        "text": "决心震惊各界"
+      },
+      {
+        "title": "纽带",
+        "text": "把他们连在一起的东西"
+      },
+      {
+        "title": "笔法",
+        "text": "拉伯雷式的粗豪"
+      }
+    ]
+  }
+}

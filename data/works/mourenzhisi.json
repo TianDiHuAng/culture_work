@@ -1,0 +1,99 @@
+{
+  "id": "mourenzhisi",
+  "title": "某人之死",
+  "original_title": "Mort de quelqu’un",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪10年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "yule_luoman",
+  "author_name": "于勒·罗曼",
+  "year_display": "1911年",
+  "year_sort": 1911,
+  "background": [
+    "条目称这是他第一部重要的“集体小说”，1911 年出版，写一群人对社会上一个无足轻重的人去世的反应（B593）。",
+    "“集体小说”与他的“一体主义”相关：这一运动把普遍兄弟情谊的信念与“群体意识”的心理学概念结合起来，强调集体情感的超越力量，把村庄、工厂或学校这样的人类世界当作整体来写，而不是写组成它的个人（B593）。"
+  ],
+  "outline": [
+    "条目给出的全部情节是：一群人对社会上一个无足轻重的人的死亡的反应（B593）。",
+    "条目未载人物姓名与细节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "无足轻重的人",
+      "identity": "死去的社会成员",
+      "note": "条目未载姓名，待核。"
+    },
+    {
+      "name": "一群人",
+      "identity": "对死亡作出反应者",
+      "note": "条目所载的“群体”，具体人物未载，待核。"
+    }
+  ],
+  "themes": [
+    "群体意识：写群体的反应而非个人的内心（B593）。",
+    "一个“无足轻重”的人之死的分量（B593）。"
+  ],
+  "influence": [
+    {
+      "text": "《Jules Romains — Encyclopaedia Britannica》（B593）：Romains, in his first important collective novel, Mort de quelqu’un (1911), described the reactions of a group of people to the death of an insignificant member of society.",
+      "source": "B593"
+    },
+    {
+      "text": "（B593）：Before World War I, Romains was known primarily as a poet and as a founder (c. 1908–11), with the poet Georges Chennevière (1884–1929), of Unanimism, a movement that combined belief in universal brotherhood with the psychological concept of group consciousness. It emphasized the transcendent power of collective emotion and the life of a human world—such as a village, factory, or school—as a whole, rather than of the individuals composing it. His first notable book of poems, La Vie unanime (1908), was published by the Abbaye de Créteil, a community of artists and writers led by Georges Duhamel and Charles Vildrac with which Romains was closely connected. His first plays, produced by Jacques Copeau at the Théâtre du Vieux-Colombier, were Unanimiste verse dramas.",
+      "source": "B593"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需了解“一体主义”的主张：以群体为主角（B593）。"
+    ],
+    "editions": [
+      "法文本 Mort de quelqu’un（1911，B593）。",
+      "中译名暂拟，中译本情况待核。"
+    ],
+    "order": "了解“集体小说”概念的起点。"
+  },
+  "pending": [
+    "中译名为暂拟，待核。",
+    "体裁：条目称之为 collective novel，篇幅长短条目未载。",
+    "条目未载人物与细节。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B593"
+  ],
+  "year_source": "B593",
+  "author_source": "B593",
+  "related_works": [
+    "huobanmen_luoman",
+    "kenuoke",
+    "shanyiderenmen"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "某人之死：一部集体小说",
+    "steps": [
+      {
+        "title": "一个人",
+        "text": "社会上无足轻重的人"
+      },
+      {
+        "title": "死亡",
+        "text": "故事的起点"
+      },
+      {
+        "title": "一群人",
+        "text": "对他们反应的描写"
+      },
+      {
+        "title": "一体主义",
+        "text": "写群体而不写个人"
+      }
+    ]
+  }
+}

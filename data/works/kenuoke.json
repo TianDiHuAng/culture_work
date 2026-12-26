@@ -1,0 +1,108 @@
+{
+  "id": "kenuoke",
+  "title": "克诺克",
+  "original_title": "Knock; ou, le triomphe de la médecine（英译 Dr. Knock）",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "喜剧",
+  "genre_group": "戏剧",
+  "language": "法语",
+  "author_id": "yule_luoman",
+  "author_name": "于勒·罗曼",
+  "year_display": "1923年",
+  "year_sort": 1923,
+  "background": [
+    "条目称这是罗曼最受欢迎的作品：一部莫里哀传统的讽刺喜剧，讽刺的是医生利用人类的轻信加以摆布的本事；1923 年问世，英译本 1925 年出版（B593）。",
+    "克诺克医生一角由著名的演员兼制作人路易·儒韦在舞台上创造；1932 年拍成电影 Dr. Knock，由儒韦主演（B593）。"
+  ],
+  "outline": [
+    "条目给出的全部情节是：克诺克医生凭着他那张又长又严肃的脸、科学术语的连篇空话、意味深长的停顿和吓人的图表，把一群健壮的村民变成了笃信自己有病的疑病症患者（B593）。",
+    "条目未载其余细节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "克诺克医生",
+      "identity": "主人公，医生",
+      "note": "条目所载：以科学术语的空话、停顿与图表把村民变成疑病症患者（B593）。"
+    },
+    {
+      "name": "村民",
+      "identity": "被说服的人群",
+      "note": "条目所载：一群健壮的村民成了疑病症患者（B593）。"
+    },
+    {
+      "name": "路易·儒韦",
+      "identity": "首演时创造这一角色的演员",
+      "note": "条目所载：著名的演员兼制作人，后主演 1932 年的电影（B593）。"
+    }
+  ],
+  "themes": [
+    "讽刺：医生如何利用人类的轻信（B593）。",
+    "科学与话术：术语、停顿与图表的表演性（B593）。"
+  ],
+  "influence": [
+    {
+      "text": "《Jules Romains — Encyclopaedia Britannica》（B593）：Romains’s most popular work was the comedy Knock; ou, le triomphe de la médecine (1923; Dr. Knock, 1925), a satire in the tradition of Molière on the power of doctors to impose upon human credulity. The character of Dr. Knock, whose long and serious face, scientific double-talk, ominous pauses, and frightening graphs and charts convert a group of robust villagers into confirmed hypochondriacs, was created on the stage by the noted actor-producer Louis Jouvet. It was made into a film, Dr. Knock (1932), starring Jouvet.",
+      "source": "B593"
+    },
+    {
+      "text": "（B593）：Jules Romains (born August 26, 1885, Saint-Julien-Chapteuil, France—died August 14, 1972, Paris) was a French novelist, dramatist, poet, a founder of the literary movement known as Unanimism, and author of two internationally known works—a comedy, Knock, and the novel cycle Les Hommes de bonne volonté (Men of Good Will).",
+      "source": "B593"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "喜剧篇幅短，难点在科学术语式的对白（据条目对人物的描述）。"
+    ],
+    "editions": [
+      "法文本 Knock; ou, le triomphe de la médecine（1923，B593）。",
+      "英译 Dr. Knock（1925，B593）。",
+      "电影 Dr. Knock（1932，儒韦主演，B593）。",
+      "中译名暂拟《克诺克》（副题“或医学的胜利”），中译本情况待核。"
+    ],
+    "order": "作者的入门首选。"
+  },
+  "pending": [
+    "中译名为暂拟，待核。",
+    "条目未载剧情细节与幕次。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B593"
+  ],
+  "year_source": "B593",
+  "author_source": "B593",
+  "related_works": [
+    "huobanmen_luoman",
+    "mourenzhisi",
+    "shanyiderenmen"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "克诺克：一场疑病症的制造",
+    "root": {
+      "label": "克诺克医生"
+    },
+    "children": [
+      {
+        "label": "一张长脸",
+        "sub": "又长又严肃"
+      },
+      {
+        "label": "科学空话",
+        "sub": "术语连篇"
+      },
+      {
+        "label": "意味深长",
+        "sub": "吓人的停顿"
+      },
+      {
+        "label": "图表",
+        "sub": "令人惊恐的曲线"
+      }
+    ]
+  }
+}
