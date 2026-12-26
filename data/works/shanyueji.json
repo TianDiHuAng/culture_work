@@ -1,0 +1,109 @@
+{
+  "id": "shanyueji",
+  "title": "山月记",
+  "original_title": "山月記（Sangetsuki；又称《人虎传》，人虎伝，Jinko-den）",
+  "region": "日本",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "短篇小说",
+  "genre_group": "小说",
+  "language": "日语",
+  "author_id": "zhongdao_dun",
+  "author_name": "中岛敦",
+  "year_display": "1942年",
+  "year_sort": 1942,
+  "background": [
+    "维基条目载：《山月记》（山月記，Sangetsuki）取材于唐代的一段故事，首刊于 1942 年 2 月号《文学界》（Bungakukai），有时又称《人虎传》（人虎伝，Jinko-den）（B636）。",
+    "条目导语称它是中岛敦的主要作品之一，被收入多种日本教科书（B636）。",
+    "作者早年即形成把故事置于中国、朝鲜等异域背景的写法，反复处理自我怀疑、人生意义、孤独、命运与人的存在之本性等问题（B636）。"
+  ],
+  "outline": [
+    "袁傪（条目作 Yuan Can）听说附近一带有食人虎出没（B636）。",
+    "一日他遇到这只虎，虎开口对他说话；袁傪发现虎是自己的友人李徴（B636）。",
+    "李徴聪慧，本可出仕为官，但真正的志向是做诗人；求之不得，只得为官（B636）。",
+    "李徴自述一日因公出行途中发狂，化身为虎，并称这是因为自己心怀“怯懦的自尊”与“自大的羞耻”（B636）。",
+    "李徴哀叹身而为虎再不能成为名诗人，二人就此作别（B636）。"
+  ],
+  "characters": [
+    {
+      "name": "袁傪",
+      "identity": "主人公",
+      "note": "听说食人虎的传闻并与虎相遇的人；条目作 Yuan Can，未载汉字，此处据唐代《人虎传》的通行写法（B636）"
+    },
+    {
+      "name": "李徴",
+      "identity": "化虎的诗人",
+      "note": "条目作 Li Zheng；聪明、可为官而立志作诗人，失败后为官，自称因公出行途中发狂化虎，叹不能再成名诗人（B636）"
+    }
+  ],
+  "themes": [
+    "怯懦的自尊与自大的羞耻（条目作 “cowardly pride” 与 “arrogant shame”）（B636）。",
+    "诗人的抱负与其挫败（B636）。",
+    "人的存在之本性、命运与自我怀疑——条目列为作者反复处理的主题（B636）。"
+  ],
+  "influence": [
+    {
+      "text": "《Atsushi Nakajima — Wikipedia (EN)》（B636）：His major works include \"The Moon Over the Mountain\" and \"Light, Wind and Dreams\" with the former being published in many Japanese textbooks.",
+      "source": "B636"
+    },
+    {
+      "text": "One of Nakajima's most well-known literary works is The Moon Over the Mountain (山月記, Sangetsuki) sometimes also known as Tiger Poet (人虎伝, Jinko-den). The story is derived from a story from the Tang dynasty period. The story was first published in the February 1942 issue of Bungakukai.",
+      "source": "B636"
+    },
+    {
+      "text": "The Moon Over the Mountain tells the story of Yuan Can who recently had heard about a man-eating tiger roaming around his area. One day he encountered the tiger and the tiger started speaking to him. Yuan Can discovered that the tiger was his friend named Li Zheng (李徴), Li Zheng was smart and could qualify as a government official but his true ambition was to be a poet. Unfortunately, he failed and started working as a government official. While traveling for official business one day, Li Zheng claims that he went insane and transformed into a tiger. Li Zheng claims that this was because of the \"cowardly pride\" and \"arrogant shame\" he harbored within him which caused him to transform into the tiger. Li Zheng laments that as a tiger he could no longer become a famous poet, the two then parted ways.",
+      "source": "B636"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "日文原作《山月記》，首刊于 1942 年 2 月号《文学界》（B636）。",
+      "中译情况条目未载，待核。"
+    ],
+    "order": "可与《光与风与梦》对读，见作者由取材中国古典转向传记体小说的轨迹（B636）。"
+  },
+  "pending": [
+    "主人公姓名的汉字写法条目未载（仅作 Yuan Can），此处据唐代《人虎传》通行写法，待核。",
+    "条目未载作品篇幅与结构，本页情节据条目概述写成。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B636"
+  ],
+  "year_source": "B636",
+  "author_source": "B636",
+  "related_works": [
+    "guang_yu_feng_yu_meng"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《山月记》情节",
+    "steps": [
+      {
+        "title": "传闻",
+        "text": "袁傪听说近地有食人虎出没"
+      },
+      {
+        "title": "相遇",
+        "text": "一日遇虎，虎开口说话"
+      },
+      {
+        "title": "相认",
+        "text": "虎即其友人李徴"
+      },
+      {
+        "title": "自述",
+        "text": "自称因自尊与羞耻而发狂化虎"
+      },
+      {
+        "title": "作别",
+        "text": "李徴叹不能再成诗人，二人分别"
+      }
+    ]
+  }
+}

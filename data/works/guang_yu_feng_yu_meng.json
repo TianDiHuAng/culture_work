@@ -1,0 +1,105 @@
+{
+  "id": "guang_yu_feng_yu_meng",
+  "title": "光与风与梦",
+  "original_title": "光と風と夢（Hikari to kaze to yume）",
+  "region": "日本",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "小说",
+  "genre_group": "小说",
+  "language": "日语",
+  "author_id": "zhongdao_dun",
+  "author_name": "中岛敦",
+  "year_display": "1943年（正文称1942年发表）",
+  "year_sort": 1943,
+  "background": [
+    "维基条目载：1942 年中岛敦自帕劳回国后患肺炎，卧病两个月期间发表《光与风与梦》（光と風と夢，Hikari to kaze to yume），一部罗伯特·路易斯·史蒂文森的虚构传记（条目作 fictionalized biography）；条目的作品清单与信息框则把此书系于 1943 年（B636）。",
+    "作者 1941 年的南洋之行或受史蒂文森《瓦伊尼玛书信》（Vailima Letters）——记其在萨摩亚居留之事——的影响（条目称 “may have been influenced”，为推测语气）（B636）。"
+  ],
+  "outline": [
+    "此书以罗伯特·路易斯·史蒂文森为传主，用虚构笔法写成传记（B636）。",
+    "条目正文称 1942 年作者卧病期间发表，作品清单与信息框作 1943 年（B636）。",
+    "发表后颇得好评，入围芥川奖（B636）。",
+    "各章内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "罗伯特·路易斯·史蒂文森",
+      "identity": "传主",
+      "note": "条目仅称此书为其“虚构传记”；其《瓦伊尼玛书信》或影响过中岛敦的南行之选（B636）"
+    },
+    {
+      "name": "中岛敦",
+      "identity": "作者",
+      "note": "1942 年归国后患肺炎，卧病两月间发表此书，随后辞去南洋厅职务专事写作（B636）"
+    }
+  ],
+  "themes": [
+    "以虚构笔法写史蒂文森的生平（B636）。",
+    "条目未载此书主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Atsushi Nakajima — Wikipedia (EN)》（B636）：While bedridden for two months, he published \"Light, Wind and Dreams,\" a fictionalized biography of Robert Louis Stevenson. The story was critically acclaimed, even becoming a finalist for the Akutagawa Prize.",
+      "source": "B636"
+    },
+    {
+      "text": "Atsushi Nakajima (中島 敦, Nakajima Atsushi, 5 May 1909 – 4 December 1942) was a Japanese author known for his unique style and self-introspective themes. His major works include \"The Moon Over the Mountain\" and \"Light, Wind and Dreams\" with the former being published in many Japanese textbooks.",
+      "source": "B636"
+    },
+    {
+      "text": "Light, Wind and Dreams (光と風と夢, Hikari to kaze to yume) (1943)",
+      "source": "B636"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "日文原作《光と風と夢》（条目清单作 1943 年，正文称 1942 年发表，B636）。",
+      "中译情况条目未载，待核。"
+    ],
+    "order": "可与《山月记》对读（B636）。"
+  },
+  "pending": [
+    "年份两处不一：条目正文称 1942 年发表，作品清单与信息框作 1943 年，本页年份从清单，待核。",
+    "条目未载内容，本页多为存目式导读。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B636"
+  ],
+  "year_source": "B636",
+  "author_source": "B636",
+  "related_works": [
+    "shanyueji"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《光与风与梦》",
+    "root": {
+      "label": "传记体小说"
+    },
+    "children": [
+      {
+        "label": "传主",
+        "sub": "史蒂文森"
+      },
+      {
+        "label": "写作",
+        "sub": "1942年卧病两月间"
+      },
+      {
+        "label": "反响",
+        "sub": "好评，入围芥川奖"
+      },
+      {
+        "label": "出版",
+        "sub": "条目清单作1943年"
+      }
+    ]
+  }
+}
