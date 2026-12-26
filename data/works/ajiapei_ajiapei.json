@@ -1,0 +1,100 @@
+{
+  "id": "ajiapei_ajiapei",
+  "title": "阿加佩·阿加佩",
+  "original_title": "Agapē Agape",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "jiadisi",
+  "author_name": "威廉·加迪斯",
+  "year_display": "2002年（身后出版）",
+  "year_sort": 2002,
+  "background": [
+    "Britannica 条目载：加迪斯最后一部虚构作品《阿加佩·阿加佩》（Agapē Agape）是一篇漫无边际的第一人称叙述，写一个垂死的人痴迷于自动钢琴的历史；此书在他身后于 2002 年出版，同年身后出版的还有集子《争夺第二名：随笔与应景文章》（B659）。"
+  ],
+  "outline": [
+    "作者的最后一部虚构作品，2002 年身后出版（B659）。",
+    "漫无边际的第一人称叙述（B659）。",
+    "写一个垂死的人痴迷于自动钢琴的历史（B659）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "垂死的人",
+      "identity": "叙述者",
+      "note": "痴迷于自动钢琴的历史，条目未具名（B659）"
+    }
+  ],
+  "themes": [
+    "垂死与执念（B659）。",
+    "自动钢琴的历史（B659）。"
+  ],
+  "influence": [
+    {
+      "text": "《William Gaddis | Modernist, Postmodernist, Satirist》（B659）：Gaddis’s last work of fiction, Agapē Agape, a rambling first-person narrative of a dying man obsessed with the history of the player piano, was published posthumously in 2002, as was the collection The Rush for Second Place: Essays and Occasional Writings.",
+      "source": "B659"
+    },
+    {
+      "text": "Gaddis’s fiction shows the influence of the writings of James Joyce and in turn influenced the work of Thomas Pynchon; it contains long dialogues and monologues connected by a minimal plotline and structured with scant punctuation. His books belong to a style of literature characterized by the absence of distinctive incidents and by the pervasive use of black humour in dealing with a chaotic mass of associations. They create a radical way of viewing the world by which the reader can reassess his own situation.",
+      "source": "B659"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Agapē Agape（2002，B659）。"
+    ],
+    "order": "可作为其作品的最后一读（B659）。"
+  },
+  "pending": [
+    "条目仅列一段描述，中译名为音译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B659"
+  ],
+  "year_source": "B659",
+  "author_source": "B659",
+  "related_works": [
+    "chengren_jiadisi",
+    "jr_jiadisi",
+    "mujiang_de_geteshi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《阿加佩·阿加佩》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "长篇小说，第一人称叙述"
+      },
+      {
+        "title": "年份",
+        "text": "2002 年，身后出版"
+      },
+      {
+        "title": "主人公",
+        "text": "一个垂死的人"
+      },
+      {
+        "title": "执念",
+        "text": "自动钢琴的历史"
+      },
+      {
+        "title": "地位",
+        "text": "作者最后一部虚构作品"
+      },
+      {
+        "title": "同年",
+        "text": "随笔集《争夺第二名》"
+      }
+    ]
+  }
+}

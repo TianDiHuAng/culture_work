@@ -1,0 +1,93 @@
+{
+  "id": "chengren_jiadisi",
+  "title": "承认",
+  "original_title": "The Recognitions",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "jiadisi",
+  "author_name": "威廉·加迪斯",
+  "year_display": "1955年",
+  "year_sort": 1955,
+  "background": [
+    "Britannica 条目载：加迪斯因 1955 年出版有争议的长篇小说《承认》（The Recognitions）首次以作家身份受到关注；此书语言与意象丰富，始于对浮士德的戏仿，却发展成对精神破产的多层次审视，评价时而称之为辉煌的杰作，时而说过度得令人费解（B659）。",
+    "它成了一部地下经典；但此书遭到严厉批评，加迪斯为之灰心，替多家公司做自由撰稿人，20 年没有发表作品（B659）。"
+  ],
+  "outline": [
+    "作者的第一部长篇小说，1955 年出版，颇有争议（B659）。",
+    "始于对浮士德的戏仿（B659）。",
+    "发展成对精神破产的多层次审视（B659）。",
+    "成为地下经典，作者因严厉批评而沉默 20 年（B659）。"
+  ],
+  "characters": [
+    {
+      "name": "浮士德",
+      "identity": "戏仿对象",
+      "note": "此书始于对浮士德传说的戏仿（B659）"
+    }
+  ],
+  "themes": [
+    "精神破产（B659）。",
+    "条目未载更具体的主题。"
+  ],
+  "influence": [
+    {
+      "text": "《William Gaddis | Modernist, Postmodernist, Satirist》（B659）：He first gained note as an author with the publication of his controversial novel The Recognitions (1955). This book, rich in language and imagery, began as a parody of Faust but developed into a multileveled examination of spiritual bankruptcy that alternately was considered a brilliant masterpiece and incomprehensibly excessive. It became an underground classic, but, discouraged by the harsh critical reception of his book, Gaddis worked as a freelance writer for various corporations and published nothing for 20 years.",
+      "source": "B659"
+    },
+    {
+      "text": "William Gaddis (born Dec. 29, 1922, New York, N.Y., U.S.—died Dec. 16, 1998, East Hampton, N.Y.) was an American novelist of complex, satiric works who is considered one of the best of the post-World War II Modernist writers.",
+      "source": "B659"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Recognitions（1955，B659）。"
+    ],
+    "order": "可先读此书，再读 20 年后的《J.R.》（B659）。"
+  },
+  "pending": [
+    "条目未载具体情节，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B659"
+  ],
+  "year_source": "B659",
+  "author_source": "B659",
+  "related_works": [
+    "ajiapei_ajiapei",
+    "jr_jiadisi",
+    "mujiang_de_geteshi"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《承认》",
+    "steps": [
+      {
+        "title": "由来",
+        "text": "始于对浮士德传说的戏仿"
+      },
+      {
+        "title": "所成",
+        "text": "对精神破产的多层次审视"
+      },
+      {
+        "title": "评价",
+        "text": "杰作与过度之作并见"
+      },
+      {
+        "title": "后果",
+        "text": "作者沉默 20 年"
+      }
+    ]
+  }
+}

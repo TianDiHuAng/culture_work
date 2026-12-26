@@ -1,0 +1,100 @@
+{
+  "id": "zhengduo_di_erming",
+  "title": "争夺第二名：随笔与应景文章",
+  "original_title": "The Rush for Second Place: Essays and Occasional Writings",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "jiadisi",
+  "author_name": "威廉·加迪斯",
+  "year_display": "2002年（身后出版）",
+  "year_sort": 2002,
+  "background": [
+    "Britannica 条目载：加迪斯身后于 2002 年出版的还有集子《争夺第二名：随笔与应景文章》（The Rush for Second Place: Essays and Occasional Writings），条目未作进一步描述（B659）。"
+  ],
+  "outline": [
+    "随笔与应景文章集，2002 年身后出版（B659）。",
+    "与小说《阿加佩·阿加佩》同年问世（B659）。",
+    "具体篇目条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "威廉·加迪斯",
+      "identity": "作者",
+      "note": "小说家，亦写随笔（B659）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅列书名与年份。"
+  ],
+  "influence": [
+    {
+      "text": "《William Gaddis | Modernist, Postmodernist, Satirist》（B659）：Gaddis’s last work of fiction, Agapē Agape, a rambling first-person narrative of a dying man obsessed with the history of the player piano, was published posthumously in 2002, as was the collection The Rush for Second Place: Essays and Occasional Writings.",
+      "source": "B659"
+    },
+    {
+      "text": "Gaddis’s fiction shows the influence of the writings of James Joyce and in turn influenced the work of Thomas Pynchon; it contains long dialogues and monologues connected by a minimal plotline and structured with scant punctuation. His books belong to a style of literature characterized by the absence of distinctive incidents and by the pervasive use of black humour in dealing with a chaotic mass of associations. They create a radical way of viewing the world by which the reader can reassess his own situation.",
+      "source": "B659"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Rush for Second Place: Essays and Occasional Writings（2002，B659）。"
+    ],
+    "order": "可在读过其小说之后读（B659）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B659"
+  ],
+  "year_source": "B659",
+  "author_source": "B659",
+  "related_works": [
+    "ajiapei_ajiapei",
+    "chengren_jiadisi",
+    "jr_jiadisi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《争夺第二名》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "随笔与应景文章集"
+      },
+      {
+        "title": "年份",
+        "text": "2002 年，身后出版"
+      },
+      {
+        "title": "所收",
+        "text": "随笔"
+      },
+      {
+        "title": "所收",
+        "text": "应景文章"
+      },
+      {
+        "title": "同年",
+        "text": "小说《阿加佩·阿加佩》"
+      },
+      {
+        "title": "篇目",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

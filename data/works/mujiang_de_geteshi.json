@@ -1,0 +1,100 @@
+{
+  "id": "mujiang_de_geteshi",
+  "title": "木匠的哥特式",
+  "original_title": "Carpenter’s Gothic",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "jiadisi",
+  "author_name": "威廉·加迪斯",
+  "year_display": "1985年",
+  "year_sort": 1985,
+  "background": [
+    "Britannica 条目载：加迪斯的第三部长篇小说《木匠的哥特式》（Carpenter’s Gothic，1985）在描绘现代美国的道德混乱时更为悲观（B659）。"
+  ],
+  "outline": [
+    "第三部长篇小说，1985 年出版（B659）。",
+    "写现代美国的道德混乱（B659）。",
+    "条目称它更为悲观（B659）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "威廉·加迪斯",
+      "identity": "作者",
+      "note": "小说家（B659）"
+    }
+  ],
+  "themes": [
+    "道德混乱（B659）。",
+    "条目未载更具体的主题。"
+  ],
+  "influence": [
+    {
+      "text": "《William Gaddis | Modernist, Postmodernist, Satirist》（B659）：Gaddis’s third novel, Carpenter’s Gothic (1985), is even more pessimistic in its depiction of moral chaos in modern America.",
+      "source": "B659"
+    },
+    {
+      "text": "After incomplete studies at Harvard University (1941–45), Gaddis worked as a fact-checker for The New Yorker magazine for two years and then traveled widely in Central America and Europe, holding a variety of jobs. He first gained note as an author with the publication of his controversial novel The Recognitions (1955). This book, rich in language and imagery, began as a parody of Faust but developed into a multileveled examination of spiritual bankruptcy that alternately was considered a brilliant masterpiece and incomprehensibly excessive. It became an underground classic, but, discouraged by the harsh critical reception of his book, Gaddis worked as a freelance writer for various corporations and published nothing for 20 years. His second novel, JR (1975), uses long stretches of cacophonous dialogue to depict what its author viewed as the greed, hypocrisy, and banality of the world of American business. Gaddis’s third novel, Carpenter’s Gothic (1985), is even more pessimistic in its depiction of moral chaos in modern America. The law, lawyers, and especially the litigiousness rampant in contemporary American society are examined in A Frolic of His Own (1994). Gaddis’s last work of fiction, Agapē Agape, a rambling first-person narrative of a dying man obsessed with the history of the player piano, was published posthumously in 2002, as was the collection The Rush for Second Place: Essays and Occasional Writings.",
+      "source": "B659"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Carpenter’s Gothic（1985，B659）。"
+    ],
+    "order": "可接在《J.R.》之后读（B659）。"
+  },
+  "pending": [
+    "条目仅列书名与一句描述，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B659"
+  ],
+  "year_source": "B659",
+  "author_source": "B659",
+  "related_works": [
+    "ajiapei_ajiapei",
+    "chengren_jiadisi",
+    "jr_jiadisi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《木匠的哥特式》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "年份",
+        "text": "1985 年"
+      },
+      {
+        "title": "地位",
+        "text": "作者的第三部小说"
+      },
+      {
+        "title": "所写",
+        "text": "现代美国的道德混乱"
+      },
+      {
+        "title": "色调",
+        "text": "更为悲观"
+      },
+      {
+        "title": "其后",
+        "text": "《自得其乐》（1994）"
+      }
+    ]
+  }
+}
