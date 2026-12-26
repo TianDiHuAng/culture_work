@@ -1,0 +1,93 @@
+{
+  "id": "tanna_xiongmei",
+  "title": "坦纳兄妹",
+  "original_title": "Geschwister Tanner（英译 The Tanners）",
+  "region": "瑞士",
+  "era": "现当代",
+  "era_detail": "20世纪头十年",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "walze",
+  "author_name": "罗伯特·瓦尔泽",
+  "year_display": "1906年",
+  "year_sort": 1906,
+  "background": [
+    "条目把《坦纳兄妹》（1906）列在他最著名的小说之中（B596）。",
+    "他的作品反映了贯穿他一生的疏离感与对孤独的渴望；在世时他的作品只有同行小说家赏识（B596）。"
+  ],
+  "outline": [
+    "条目未载情节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "坦纳家的兄妹",
+      "identity": "主人公群体（据题名）",
+      "note": "条目未载具体人物，待核。"
+    }
+  ],
+  "themes": [
+    "疏离与孤独（B596）。",
+    "小人物的生活：他本人做过仆役、职员、店员等卑微职业（B596）。"
+  ],
+  "influence": [
+    {
+      "text": "《Robert Walser — Encyclopaedia Britannica》（B596）：Among his best-known novels are Geschwister Tanner (1906; The Tanners), Der Gehülfe (1908; The Assistant), and Jakob von Gunten (1909; Eng. trans. Jakob von Gunten), a work that defined his vision of day-to-day life in Berlin, where he moved in 1905.",
+      "source": "B596"
+    },
+    {
+      "text": "（B596）：His life was marked by a sense of alienation and a desire for solitude, also reflected in his literary work, which influenced some of the most renowned writers of the 20th century, including Franz Kafka, Robert Musil, and Elias Canetti.",
+      "source": "B596"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "德文本 Geschwister Tanner（1906，B596）。",
+      "英译 The Tanners（B596）。",
+      "中译名暂拟，中译本情况待核。"
+    ],
+    "order": "其早期三部小说中的第一部。"
+  },
+  "pending": [
+    "中译名为暂拟，待核。",
+    "薄页：条目只把它列入最著名的小说。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B596"
+  ],
+  "year_source": "B596",
+  "author_source": "B596",
+  "related_works": [
+    "weixingshougao",
+    "yakebu_gongteng",
+    "zhushou_walze"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "坦纳兄妹：最著名的小说之一",
+    "steps": [
+      {
+        "title": "1906",
+        "text": "出版年份"
+      },
+      {
+        "title": "柏林",
+        "text": "1905 年迁居于此"
+      },
+      {
+        "title": "疏离",
+        "text": "贯穿一生的疏离感"
+      },
+      {
+        "title": "同行",
+        "text": "最初只有同行小说家赏识"
+      }
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "yakebu_gongteng",
+  "title": "雅各布·冯·贡腾",
+  "original_title": "Jakob von Gunten",
+  "region": "瑞士",
+  "era": "现当代",
+  "era_detail": "20世纪头十年",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "walze",
+  "author_name": "罗伯特·瓦尔泽",
+  "year_display": "1909年",
+  "year_sort": 1909,
+  "background": [
+    "条目称《雅各布·冯·贡腾》（1909）确立了他对柏林日常生活的看法——他 1905 年迁居柏林；这部小说也列在 Britannica 的 Notable Works 之中（B596）。"
+  ],
+  "outline": [
+    "条目未载情节，本页不作补充。",
+    "通说：以一所仆人学校的学生雅各布·冯·贡腾的日记体写成，待核。"
+  ],
+  "characters": [
+    {
+      "name": "雅各布·冯·贡腾",
+      "identity": "主人公",
+      "note": "据题名；条目未载人物，通说为仆人学校的学生，待核。"
+    }
+  ],
+  "themes": [
+    "柏林的日常生活（B596）。",
+    "疏离与孤独（B596）。"
+  ],
+  "influence": [
+    {
+      "text": "《Robert Walser — Encyclopaedia Britannica》（B596）：Among his best-known novels are Geschwister Tanner (1906; The Tanners), Der Gehülfe (1908; The Assistant), and Jakob von Gunten (1909; Eng. trans. Jakob von Gunten), a work that defined his vision of day-to-day life in Berlin, where he moved in 1905.",
+      "source": "B596"
+    },
+    {
+      "text": "（B596）：His writings, initially appreciated solely by his fellow novelists, began to interest a wide audience after his death.",
+      "source": "B596"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "德文本 Jakob von Gunten（1909；英译同名，B596）。",
+      "通行中译《雅各布·冯·贡腾》（版本待核）。"
+    ],
+    "order": "其最著名的一部，入门首选。"
+  },
+  "pending": [
+    "条目未载情节；通说部分待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B596"
+  ],
+  "year_source": "B596",
+  "author_source": "B596",
+  "related_works": [
+    "tanna_xiongmei",
+    "weixingshougao",
+    "zhushou_walze"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "雅各布·冯·贡腾：柏林的日常",
+    "root": {
+      "label": "1909 年出版"
+    },
+    "children": [
+      {
+        "label": "柏林",
+        "sub": "1905 年迁居于此"
+      },
+      {
+        "label": "日常",
+        "sub": "对日常生活的看法"
+      },
+      {
+        "label": "著名",
+        "sub": "条目的代表作品之一"
+      },
+      {
+        "label": "身后",
+        "sub": "广大读者在他去世之后"
+      }
+    ]
+  }
+}

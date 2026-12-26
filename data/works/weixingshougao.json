@@ -1,0 +1,91 @@
+{
+  "id": "weixingshougao",
+  "title": "微型手稿",
+  "original_title": "The Microscripts（2010 年英文致敬书；收录瓦尔泽以微缩字迹写成的 25 篇短作的图版、转写与译文）",
+  "region": "瑞士",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "短篇集",
+  "genre_group": "故事集",
+  "language": "德语",
+  "author_id": "walze",
+  "author_name": "罗伯特·瓦尔泽",
+  "year_display": "2010年（英文致敬书；原作写作年份条目未载）",
+  "year_sort": 2010,
+  "background": [
+    "条目称 2010 年出版了一本英文致敬书 The Microscripts，收录瓦尔泽以他练成的微缩字迹写成的 25 篇短作的彩色图版、转写与译文（B596）。"
+  ],
+  "outline": [
+    "条目未载各篇内容，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载人物",
+      "identity": "各篇人物",
+      "note": "条目未载具体人物，待核。"
+    }
+  ],
+  "themes": [
+    "微缩的字迹：以极小的字写成的手稿（B596）。",
+    "身后才被接受（B596）。"
+  ],
+  "influence": [
+    {
+      "text": "《Robert Walser — Encyclopaedia Britannica》（B596）：In 2010 an English-language tribute book, The Microscripts, was published, containing colour illustrations, transcriptions, and translations of 25 short pieces by Walser written in the tiny script he perfected.",
+      "source": "B596"
+    },
+    {
+      "text": "（B596）：His writings, initially appreciated solely by his fellow novelists, began to interest a wide audience after his death.",
+      "source": "B596"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "英文致敬书 The Microscripts（2010，B596）。",
+      "中译本情况待核。"
+    ],
+    "order": "了解其晚期“微型手稿”的入口。"
+  },
+  "pending": [
+    "排序年取英文书的 2010；原作的写作年份条目未载。",
+    "条目未载各篇内容。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B596"
+  ],
+  "year_source": "B596",
+  "author_source": "B596",
+  "related_works": [
+    "tanna_xiongmei",
+    "yakebu_gongteng",
+    "zhushou_walze"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "微型手稿：身后的发现",
+    "steps": [
+      {
+        "title": "微缩字迹",
+        "text": "他练成的极小字"
+      },
+      {
+        "title": "25 篇",
+        "text": "短作"
+      },
+      {
+        "title": "2010",
+        "text": "英文致敬书"
+      },
+      {
+        "title": "身后",
+        "text": "广大读者在他去世之后"
+      }
+    ]
+  }
+}
