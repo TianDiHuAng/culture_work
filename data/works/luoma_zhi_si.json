@@ -1,0 +1,129 @@
+{
+  "id": "luoma_zhi_si",
+  "title": "罗马之死",
+  "original_title": "Der Tod in Rom (Death in Rome)",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "kepeng",
+  "author_name": "沃尔夫冈·克彭",
+  "year_display": "1954年",
+  "year_sort": 1954,
+  "background": [
+    "维基百科英文版载：《罗马之死》（Der Tod in Rom，英译 Death in Rome，1954）是克彭最后一部重要小说（B662）。",
+    "书中的戈特利布·尤德扬是前党卫军将军，在纽伦堡审判中被判死刑，逃到一个阿拉伯国家为之组建军队；他到罗马购买武器并会见家人。条目称此书探讨与大屠杀、德国的罪责、代际冲突和对过去的沉默相关的主题；书题显然令人想到托马斯·曼的《威尼斯之死》（B662）。"
+  ],
+  "outline": [
+    "克彭最后一部重要小说，1954 年出版（B662）。",
+    "写尤德扬与普法夫拉特两个家族的成员在罗马的汇聚（B662）。",
+    "探讨大屠杀、德国的罪责、代际冲突与对过去的沉默（B662）。",
+    "书题令人想到托马斯·曼的《威尼斯之死》（B662）。"
+  ],
+  "characters": [
+    {
+      "name": "戈特利布·尤德扬",
+      "identity": "前党卫军将军",
+      "note": "纽伦堡审判中被判死刑，逃亡后在罗马购买武器（B662）"
+    },
+    {
+      "name": "伊娃",
+      "identity": "尤德扬之妻",
+      "note": "在罗马与丈夫会面（B662）"
+    },
+    {
+      "name": "弗里德里希·普法夫拉特",
+      "identity": "市长",
+      "note": "伊娃姐妹的丈夫，纳粹时期曾任高级行政官员（B662）"
+    },
+    {
+      "name": "阿道夫",
+      "identity": "尤德扬之子",
+      "note": "在罗马即将受祝圣为神父（B662）"
+    },
+    {
+      "name": "齐格弗里特",
+      "identity": "青年作曲家",
+      "note": "普法夫拉特之子，来罗马听其交响曲的首演（B662）"
+    },
+    {
+      "name": "屈伦贝格",
+      "identity": "指挥家",
+      "note": "其妻伊尔泽是犹太人、大屠杀幸存者（B662）"
+    }
+  ],
+  "themes": [
+    "大屠杀与德国的罪责（B662）。",
+    "代际冲突与对过去的沉默（B662）。"
+  ],
+  "influence": [
+    {
+      "text": "《Wolfgang Koeppen — Wikipedia (EN)》（B662）：Der Tod in Rom is an exploration of themes associated with the Holocaust, German guilt, conflict between generations and the silencing of the past. The title clearly recalls Thoman Mann's Death in Venice, already a classic at the time of writing.",
+      "source": "B662"
+    },
+    {
+      "text": "Koeppen's last major novel Der Tod in Rom (Death in Rome) was published in 1954.",
+      "source": "B662"
+    },
+    {
+      "text": "Gottlieb Judejahn, a character in Der Tod in Rom, is a former SS general condemned to death at the Nuremberg trials. He escaped to an Arab country whose military he is trying to build up. He is in Rome to buy weapons and to meet members of his family, including his wife Eva. Eva's sister is married to Friedrich Pfaffrath, who is now mayor of the same town where he was a senior administrator in Nazi Germany. Judejahn's son, Adolf, is also in Rome to be ordained into the priesthood. Pfaffrath's son, Siegfried, is a young composer, in Rome to hear the first performance of his symphony. Conductor Kürenberg is married to Ilse, who is Jewish and who survived the Holocaust as she and her Gentile husband could afford to live outside Germany during the war. Der Tod in Rom is an exploration of themes associated with the Holocaust, German guilt, conflict between generations and the silencing of the past. The title clearly recalls Thoman Mann's Death in Venice, already a classic at the time of writing.",
+      "source": "B662"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Der Tod in Rom（1954，B662）；英译 Death in Rome 两种（1956、1992）。"
+    ],
+    "order": "可接在《温室》之后读，为战后三部小说之终（B662）。"
+  },
+  "pending": [
+    "条目未载完整情节，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B662"
+  ],
+  "year_source": "B662",
+  "author_source": "B662",
+  "related_works": [
+    "caoshang_de_gezi",
+    "litena_didong_biji",
+    "qiang_zai_yaohuang"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《罗马之死》中的人物",
+    "root": {
+      "label": "罗马城中的两个家族"
+    },
+    "children": [
+      {
+        "label": "党卫军将军",
+        "sub": "戈特利布·尤德扬"
+      },
+      {
+        "label": "其妻",
+        "sub": "伊娃"
+      },
+      {
+        "label": "市长",
+        "sub": "弗里德里希·普法夫拉特"
+      },
+      {
+        "label": "青年作曲家",
+        "sub": "齐格弗里特"
+      },
+      {
+        "label": "指挥家",
+        "sub": "屈伦贝格"
+      }
+    ]
+  }
+}

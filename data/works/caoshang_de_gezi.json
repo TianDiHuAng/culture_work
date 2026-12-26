@@ -1,0 +1,100 @@
+{
+  "id": "caoshang_de_gezi",
+  "title": "草上的鸽子",
+  "original_title": "Tauben im Gras (Pigeons on the Grass)",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "kepeng",
+  "author_name": "沃尔夫冈·克彭",
+  "year_display": "1951年",
+  "year_sort": 1951,
+  "background": [
+    "维基百科英文版载：1951 年克彭出版长篇小说《草上的鸽子》（Tauben im Gras，英译 Pigeons on the Grass），使用了意识流手法；文学批评家马塞尔·赖希-拉尼茨基认为它是一部重要的德语文学作品（B662）。"
+  ],
+  "outline": [
+    "长篇小说，1951 年出版（B662）。",
+    "使用意识流手法（B662）。",
+    "被批评家赖希-拉尼茨基视为重要的德语文学作品（B662）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "沃尔夫冈·克彭",
+      "identity": "作者",
+      "note": "战后德国著名小说家（B662）"
+    }
+  ],
+  "themes": [
+    "意识流（B662）。",
+    "条目未载更具体的主题。"
+  ],
+  "influence": [
+    {
+      "text": "《Wolfgang Koeppen — Wikipedia (EN)》（B662）：In 1951, Koeppen published his novel Tauben im Gras (Pigeons on the Grass), which used a stream of consciousness technique. It is considered a significant work of German-language literature by the literary critic Marcel Reich-Ranicki.",
+      "source": "B662"
+    },
+    {
+      "text": "Wolfgang Arthur Reinhold Koeppen (23 June 1906 – 15 March 1996) was a German novelist and one of the best known German authors of the postwar period.",
+      "source": "B662"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Tauben im Gras（1951，B662）；英译两种（1988、2020）。"
+    ],
+    "order": "可先读此书，再依次读《温室》《罗马之死》（B662）。"
+  },
+  "pending": [
+    "条目未载具体情节，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B662"
+  ],
+  "year_source": "B662",
+  "author_source": "B662",
+  "related_works": [
+    "litena_didong_biji",
+    "luoma_zhi_si",
+    "qiang_zai_yaohuang"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《草上的鸽子》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "年份",
+        "text": "1951 年"
+      },
+      {
+        "title": "手法",
+        "text": "意识流"
+      },
+      {
+        "title": "评价",
+        "text": "赖希-拉尼茨基视为重要作品"
+      },
+      {
+        "title": "其后",
+        "text": "《温室》（1953）"
+      },
+      {
+        "title": "英译",
+        "text": "Pigeons on the Grass（1988、2020）"
+      }
+    ]
+  }
+}

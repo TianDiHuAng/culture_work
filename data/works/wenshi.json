@@ -1,0 +1,101 @@
+{
+  "id": "wenshi",
+  "title": "温室",
+  "original_title": "Das Treibhaus (The Hothouse)",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "kepeng",
+  "author_name": "沃尔夫冈·克彭",
+  "year_display": "1953年",
+  "year_sort": 1953,
+  "background": [
+    "维基百科英文版载：克彭的《温室》（Das Treibhaus，1953）于 2001 年译成英文，题 The Hothouse，被《纽约时报》列为瞩目的图书（Notable Book），《洛杉矶时报》把它列为年度最佳图书之一（B662）。"
+  ],
+  "outline": [
+    "长篇小说，1953 年出版（B662）。",
+    "2001 年出英译本 The Hothouse（B662）。",
+    "被《纽约时报》与《洛杉矶时报》推重（B662）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "沃尔夫冈·克彭",
+      "identity": "作者",
+      "note": "战后德国著名小说家（B662）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅记其英译与所获评价。"
+  ],
+  "influence": [
+    {
+      "text": "《Wolfgang Koeppen — Wikipedia (EN)》（B662）：Das Treibhaus (1953) was translated into English as The Hothouse (2001) and was named a Notable Book by the New York Times and one of the Best Books of the Year by the Los Angeles Times.",
+      "source": "B662"
+    },
+    {
+      "text": "In 1951, Koeppen published his novel Tauben im Gras (Pigeons on the Grass), which used a stream of consciousness technique. It is considered a significant work of German-language literature by the literary critic Marcel Reich-Ranicki. Das Treibhaus (1953) was translated into English as The Hothouse (2001) and was named a Notable Book by the New York Times and one of the Best Books of the Year by the Los Angeles Times. Koeppen's last major novel Der Tod in Rom (Death in Rome) was published in 1954.",
+      "source": "B662"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Das Treibhaus（1953，B662）；英译 The Hothouse（2001）。"
+    ],
+    "order": "可接在《草上的鸽子》之后读（B662）。"
+  },
+  "pending": [
+    "条目仅记英译与评价，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B662"
+  ],
+  "year_source": "B662",
+  "author_source": "B662",
+  "related_works": [
+    "caoshang_de_gezi",
+    "litena_didong_biji",
+    "luoma_zhi_si"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《温室》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "年份",
+        "text": "1953 年"
+      },
+      {
+        "title": "英译",
+        "text": "The Hothouse（2001）"
+      },
+      {
+        "title": "评价",
+        "text": "《纽约时报》瞩目的图书"
+      },
+      {
+        "title": "评价",
+        "text": "《洛杉矶时报》年度最佳图书之一"
+      },
+      {
+        "title": "其后续作",
+        "text": "《罗马之死》（1954）"
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "qiang_zai_yaohuang",
+  "title": "墙在摇晃",
+  "original_title": "Die Mauer schwankt (Die Pflicht)",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "kepeng",
+  "author_name": "沃尔夫冈·克彭",
+  "year_display": "1935年",
+  "year_sort": 1935,
+  "background": [
+    "维基百科英文版载：克彭的第二部小说 1935 年出版，在荷兰题 Die Mauer schwankt，在德国题 Die Pflicht（B662）。",
+    "批评家戴维·沃德指出，这部小说与第一部小说都没有直接写纳粹上台，但二者都带有一种大难临头之感，暗示了艺术家在希特勒德国的不可能处境（B662）。"
+  ],
+  "outline": [
+    "作者的第二部小说，1935 年出版（B662）。",
+    "在荷兰与德国以不同的书题出版（B662）。",
+    "没有直接写纳粹上台，而带有大难临头之感（B662）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "沃尔夫冈·克彭",
+      "identity": "作者",
+      "note": "其时在荷兰（B662）"
+    }
+  ],
+  "themes": [
+    "大难临头的危险感（B662）。",
+    "艺术家在希特勒德国的处境（B662）。"
+  ],
+  "influence": [
+    {
+      "text": "《Wolfgang Koeppen — Wikipedia (EN)》（B662）：His second novel, called Die Mauer schwankt in the Netherlands and Die Pflicht in Germany, was published in 1935.",
+      "source": "B662"
+    },
+    {
+      "text": "As noted by critic David Ward, neither novel addresses directly the Nazis' rise to power, but both \"are marked by a sense of imminent danger: a precarious imbalance that cannot be sustained but is never resolved, hinting at the impossible position of the artist in Hitler's Germany\"",
+      "source": "B662"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Die Mauer schwankt / Die Pflicht（1935，B662）。"
+    ],
+    "order": "可接在《一场不幸的爱情》之后读（B662）。"
+  },
+  "pending": [
+    "条目未载具体情节，中译名据荷兰版书名暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B662"
+  ],
+  "year_source": "B662",
+  "author_source": "B662",
+  "related_works": [
+    "caoshang_de_gezi",
+    "litena_didong_biji",
+    "luoma_zhi_si"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《墙在摇晃》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "年份",
+        "text": "1935 年"
+      },
+      {
+        "title": "地位",
+        "text": "作者的第二部小说"
+      },
+      {
+        "title": "书题",
+        "text": "荷兰版题 Die Mauer schwankt"
+      },
+      {
+        "title": "书题",
+        "text": "德国版题 Die Pflicht"
+      },
+      {
+        "title": "其前",
+        "text": "《一场不幸的爱情》（1934）"
+      }
+    ]
+  }
+}

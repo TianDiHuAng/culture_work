@@ -1,0 +1,99 @@
+{
+  "id": "litena_didong_biji",
+  "title": "雅各布·利特纳的地洞笔记",
+  "original_title": "Jakob Littners Aufzeichnungen aus einem Erdloch",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "回忆录（代笔）",
+  "genre_group": "散文",
+  "language": "德语",
+  "author_id": "kepeng",
+  "author_name": "沃尔夫冈·克彭",
+  "year_display": "1948年",
+  "year_sort": 1948,
+  "background": [
+    "维基百科英文版载：1947 年克彭受托为集邮家、大屠杀幸存者雅各布·利特纳（Jakob Littner，1883 年生于布达佩斯，1950 年卒于纽约）撰写回忆录；成书于 1948 年出版，未提克彭之名（B662）。",
+    "此书引起过一些争议，焦点在于克彭是否拿到过书面手稿作为撰写依据；这部小说销路一直不好。1992 年出新版，署明克彭的作者身份；2000 年利特纳的手稿原文以英文出版，2002 年以德文出版（B662）。"
+  ],
+  "outline": [
+    "1947 年受托撰写，1948 年出版（B662）。",
+    "初版未署克彭之名，销路不好（B662）。",
+    "1992 年新版署明克彭的作者身份（B662）。",
+    "内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "雅各布·利特纳",
+      "identity": "回忆录的主人公",
+      "note": "集邮家、大屠杀幸存者，1883 年生于布达佩斯，1950 年卒于纽约（B662）"
+    },
+    {
+      "name": "沃尔夫冈·克彭",
+      "identity": "执笔者",
+      "note": "受托撰写，初版未署名（B662）"
+    }
+  ],
+  "themes": [
+    "大屠杀幸存者的经历（B662）。",
+    "代笔与著作权（B662）。"
+  ],
+  "influence": [
+    {
+      "text": "《Wolfgang Koeppen — Wikipedia (EN)》（B662）：In 1947, Koeppen was asked to write the memoirs of the philatelist and Holocaust survivor Jakob Littner (born 1883 in Budapest, died 1950 in New York City). The resulting book was published in 1948 without mention of Koeppen's name.",
+      "source": "B662"
+    },
+    {
+      "text": "In 1947, Koeppen was asked to write the memoirs of the philatelist and Holocaust survivor Jakob Littner (born 1883 in Budapest, died 1950 in New York City). The resulting book was published in 1948 without mention of Koeppen's name. It caused some controversy based on whether Koeppen was given a written manuscript to guide his work on Littner, and the novel never sold well. In 1992, a new edition was published, acknowledging Koeppen's authorship. In 2000, Littner's original manuscript was published in English and in 2002, in German.",
+      "source": "B662"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Jakob Littners Aufzeichnungen aus einem Erdloch（1948；署名新版 1992，B662）。"
+    ],
+    "order": "可与其战后三部小说并读（B662）。"
+  },
+  "pending": [
+    "条目未载内容梗概，本页为存目式导读。",
+    "体裁据“回忆录”“小说”二说并列，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B662"
+  ],
+  "year_source": "B662",
+  "author_source": "B662",
+  "related_works": [
+    "caoshang_de_gezi",
+    "luoma_zhi_si",
+    "qiang_zai_yaohuang"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《雅各布·利特纳的地洞笔记》",
+    "steps": [
+      {
+        "title": "缘起",
+        "text": "1947 年受托写回忆录"
+      },
+      {
+        "title": "所记",
+        "text": "大屠杀幸存者利特纳"
+      },
+      {
+        "title": "初版",
+        "text": "1948 年，未署克彭之名"
+      },
+      {
+        "title": "新版",
+        "text": "1992 年署明克彭著作权"
+      }
+    ]
+  }
+}
