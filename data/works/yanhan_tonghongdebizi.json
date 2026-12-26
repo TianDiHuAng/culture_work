@@ -1,0 +1,93 @@
+{
+  "id": "yanhan_tonghongdebizi",
+  "title": "严寒，通红的鼻子",
+  "original_title": "Moroz krasny-nos（英译 Red-Nosed Frost）",
+  "region": "俄国",
+  "era": "近代",
+  "era_detail": "19世纪60年代",
+  "genre": "长诗",
+  "genre_group": "诗歌",
+  "language": "俄语",
+  "author_id": "niekelasuofu",
+  "author_name": "尼古拉·涅克拉索夫",
+  "year_display": "1863年",
+  "year_sort": 1863,
+  "background": [
+    "条目对涅克拉索夫的总评是：他的作品因缺乏打磨、倾向于把题材感伤化而显得不匀，但他的主要诗篇具有持久的力量与独创的表现（B598）。",
+    "他的诗以对农民苦难的同情为主题（B598）。"
+  ],
+  "outline": [
+    "条目称《严寒，通红的鼻子》（1863）生动地描绘了一个勇敢而富有同情心的农家妇女（B598）。",
+    "条目未载更多情节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "农家妇女",
+      "identity": "诗中的主人公",
+      "note": "条目所载：勇敢而富有同情心（B598）；姓名条目未载，待核。"
+    }
+  ],
+  "themes": [
+    "对农民苦难的同情（B598）。",
+    "勇敢而富有同情心的农家妇女（B598）。"
+  ],
+  "influence": [
+    {
+      "text": "《Nikolay Nekrasov — Encyclopaedia Britannica》（B598）：Moroz krasny-nos (1863; “Red-Nosed Frost,” in Poems, 1929) gives a vivid picture of a brave and sympathetic peasant woman",
+      "source": "B598"
+    },
+    {
+      "text": "（B598）：Nekrasov’s work is uneven through its lack of craftsmanship and polish and a tendency to sentimentalize his subjects, but his major poems have lasting power and originality of expression.",
+      "source": "B598"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "叙事长诗，需了解农奴制下俄国农村的处境。"
+    ],
+    "editions": [
+      "俄文本 Moroz krasny-nos（1863；英译收入 Poems，1929，B598）。",
+      "通行中译《严寒，通红的鼻子》（版本待核）。"
+    ],
+    "order": "其叙事诗的代表作之一。"
+  },
+  "pending": [
+    "条目未载更多情节与人物姓名。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B598"
+  ],
+  "year_source": "B598",
+  "author_source": "B598",
+  "related_works": [
+    "sheizaieluosinengguohaorizi"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "严寒，通红的鼻子：一个农家妇女",
+    "root": {
+      "label": "1863 年"
+    },
+    "children": [
+      {
+        "label": "人物",
+        "sub": "勇敢而富有同情心"
+      },
+      {
+        "label": "身份",
+        "sub": "农家妇女"
+      },
+      {
+        "label": "体裁",
+        "sub": "叙事诗"
+      },
+      {
+        "label": "评价",
+        "sub": "生动的描绘"
+      }
+    ]
+  }
+}

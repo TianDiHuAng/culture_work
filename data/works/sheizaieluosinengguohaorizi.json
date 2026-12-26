@@ -1,0 +1,89 @@
+{
+  "id": "sheizaieluosinengguohaorizi",
+  "title": "谁在俄罗斯能过好日子",
+  "original_title": "Komu na Rusi zhit khorosho?（英译 Who Can Be Happy and Free in Russia?）",
+  "region": "俄国",
+  "era": "近代",
+  "era_detail": "19世纪70年代",
+  "genre": "长诗",
+  "genre_group": "诗歌",
+  "language": "俄语",
+  "author_id": "niekelasuofu",
+  "author_name": "尼古拉·涅克拉索夫",
+  "year_display": "1879年",
+  "year_sort": 1879,
+  "background": [
+    "条目称这是他的大型叙事长诗，充分显示了他雄健的现实主义讽刺的天赋；英译本 1917 年出版（B598）。"
+  ],
+  "outline": [
+    "条目未载情节，本页不作补充。",
+    "通说：几个农民结伴去寻找“过得幸福的人”，一路遇到各色人等，待核。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载人物",
+      "identity": "诗中人物",
+      "note": "通说主人公是几个结伴寻找幸福者的农民，待核。"
+    }
+  ],
+  "themes": [
+    "现实主义讽刺（B598）。",
+    "谁在俄罗斯能过好日子：题名之问（B598）。"
+  ],
+  "influence": [
+    {
+      "text": "《Nikolay Nekrasov — Encyclopaedia Britannica》（B598）：his large-scale narrative poem, Komu na Rusi zhit khorosho? (1879; Who Can Be Happy and Free in Russia?, 1917), shows to the full his gift for vigorous realistic satire.",
+      "source": "B598"
+    },
+    {
+      "text": "（B598）：Nekrasov’s work is uneven through its lack of craftsmanship and polish and a tendency to sentimentalize his subjects, but his major poems have lasting power and originality of expression.",
+      "source": "B598"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "篇幅长、人物多，需了解农奴制改革前后的俄国社会。"
+    ],
+    "editions": [
+      "俄文本 Komu na Rusi zhit khorosho?（1879；英译 Who Can Be Happy and Free in Russia?，1917，B598）。",
+      "通行中译《谁在俄罗斯能过好日子》（版本待核）。"
+    ],
+    "order": "其代表作。"
+  },
+  "pending": [
+    "条目未载情节；通说部分待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B598"
+  ],
+  "year_source": "B598",
+  "author_source": "B598",
+  "related_works": [
+    "yanhan_tonghongdebizi"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "谁在俄罗斯能过好日子",
+    "steps": [
+      {
+        "title": "1879",
+        "text": "条目所记年份"
+      },
+      {
+        "title": "体裁",
+        "text": "大型叙事长诗"
+      },
+      {
+        "title": "天赋",
+        "text": "雄健的现实主义讽刺"
+      },
+      {
+        "title": "英译",
+        "text": "1917 年出版"
+      }
+    ]
+  }
+}
