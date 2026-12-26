@@ -1,0 +1,107 @@
+{
+  "id": "dangnian_wo_yi_nianlao",
+  "title": "当年我已年老",
+  "original_title": "Quand j’étais vieux（When I Was Old）",
+  "region": "比利时",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "自传",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "ximengnong",
+  "author_name": "乔治·西默农",
+  "year_display": "1970年",
+  "year_sort": 1970,
+  "background": [
+    "条目载：西默农的三部自传性作品之一《当年我已年老》（Quand j’étais vieux，1970；When I Was Old），另两部是《家谱》（1948）与《亲密回忆录》（1981）（B624）。",
+    "条目另载他七十岁停止写小说，但仍继续写非虚构作品；本书出版之年正是他七十岁之年（据生年推算）（B624）。",
+    "中译名为直译暂拟，待核。"
+  ],
+  "outline": [
+    "这是一部自传性作品，1970 年出版（B624）。",
+    "它是作者三部自传性作品中的第二部（B624）。",
+    "内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "乔治·西默农",
+      "identity": "自传主人公",
+      "note": "年届七十，已停止写小说（B624）。"
+    }
+  ],
+  "themes": [
+    "衰老与回望（B624）。",
+    "写作者的自我审视（B624）。"
+  ],
+  "influence": [
+    {
+      "text": "《Georges Simenon — Encyclopaedia Britannica》（B624）：In addition to novels, he wrote three autobiographical works—Pedigrée (1948), Quand j’étais vieux (1970; When I Was Old), and Mémoires intimes (1981; Intimate Memoirs), the last after the suicide of his only daughter—and a critically well-received trilogy of novellas about Africa, selections of which were published in English as African Trio (1979).",
+      "source": "B624"
+    },
+    {
+      "text": "Simenon, who traveled to more than 30 countries, lived in the United States for more than a decade, starting in 1945; he later lived in France and Switzerland. At the age of 70 he stopped writing novels, though he continued to write nonfiction.",
+      "source": "B624"
+    },
+    {
+      "text": "（B624）：Georges Simenon (born Feb. 13, 1903, Liège, Belg.—died Sept. 4, 1989, Lausanne, Switz.) was a Belgian-French novelist whose prolific output surpassed that of any of his contemporaries and who was perhaps the most widely published author of the 20th century.",
+      "source": "B624"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "法语文本 Quand j’étais vieux（1970；英译 When I Was Old，B624）。",
+      "中译名《当年我已年老》为直译暂拟，版本待核。"
+    ],
+    "order": "可与《家谱》《亲密回忆录》对读（B624）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B624"
+  ],
+  "year_source": "B624",
+  "author_source": "B624",
+  "related_works": [
+    "feizhou_sanbuqu",
+    "jiapu_ximengnong",
+    "ladetuoweiaren_piayier"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "当年我已年老",
+    "cards": [
+      {
+        "title": "年份",
+        "text": "1970"
+      },
+      {
+        "title": "体裁",
+        "text": "自传性作品"
+      },
+      {
+        "title": "英译",
+        "text": "When I Was Old"
+      },
+      {
+        "title": "地位",
+        "text": "三部自传之二"
+      },
+      {
+        "title": "同年",
+        "text": "作者七十岁"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

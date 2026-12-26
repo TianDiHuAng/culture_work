@@ -1,0 +1,102 @@
+{
+  "id": "feizhou_sanbuqu",
+  "title": "非洲三部曲",
+  "original_title": "African Trio",
+  "region": "比利时",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "中篇小说集",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "ximengnong",
+  "author_name": "乔治·西默农",
+  "year_display": "1979年",
+  "year_sort": 1979,
+  "background": [
+    "条目载：西默农写了一部关于非洲的中篇小说三部曲，广受好评，其选英译本以《非洲三部曲》（African Trio）之名于 1979 年出版（B624）。",
+    "此处以英译选本的出版年立页；各篇原题、原刊年份与内容条目未载，待核。中译名为通行译名。"
+  ],
+  "outline": [
+    "这是一部关于非洲的中篇小说三部曲（B624）。",
+    "它广受好评，部分篇目的英译文于 1979 年以《非洲三部曲》为名结集出版（B624）。",
+    "各篇内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载",
+      "identity": "待核",
+      "note": "条目未录人物（B624）。"
+    }
+  ],
+  "themes": [
+    "非洲经验（B624）。",
+    "异域与人性（B624）。"
+  ],
+  "influence": [
+    {
+      "text": "《Georges Simenon — Encyclopaedia Britannica》（B624）：In addition to novels, he wrote three autobiographical works—Pedigrée (1948), Quand j’étais vieux (1970; When I Was Old), and Mémoires intimes (1981; Intimate Memoirs), the last after the suicide of his only daughter—and a critically well-received trilogy of novellas about Africa, selections of which were published in English as African Trio (1979).",
+      "source": "B624"
+    },
+    {
+      "text": "Simenon, who traveled to more than 30 countries, lived in the United States for more than a decade, starting in 1945; he later lived in France and Switzerland. At the age of 70 he stopped writing novels, though he continued to write nonfiction.",
+      "source": "B624"
+    },
+    {
+      "text": "（B624）：Georges Simenon (born Feb. 13, 1903, Liège, Belg.—died Sept. 4, 1989, Lausanne, Switz.) was a Belgian-French novelist whose prolific output surpassed that of any of his contemporaries and who was perhaps the most widely published author of the 20th century.",
+      "source": "B624"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "英译选本 African Trio（1979，B624）；法文原篇条目未载。",
+      "中译名《非洲三部曲》为暂拟，版本待核。"
+    ],
+    "order": "可与梅格雷系列对读（B624）。"
+  },
+  "pending": [
+    "条目未载各篇原题、年份与内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B624"
+  ],
+  "year_source": "B624",
+  "author_source": "B624",
+  "related_works": [
+    "dangnian_wo_yi_nianlao",
+    "jiapu_ximengnong",
+    "ladetuoweiaren_piayier"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "非洲三部曲",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "中篇三部曲"
+      },
+      {
+        "title": "题材",
+        "text": "非洲"
+      },
+      {
+        "title": "评价",
+        "text": "广受好评"
+      },
+      {
+        "title": "英译选本",
+        "text": "1979 年出版"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

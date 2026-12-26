@@ -1,0 +1,102 @@
+{
+  "id": "diaosujia_de_nver",
+  "title": "雕塑家的女儿",
+  "original_title": "Bild-huggarens dotter（Sculptor’s Daughter）",
+  "region": "芬兰",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "自传",
+  "genre_group": "散文",
+  "language": "瑞典语",
+  "author_id": "tuofu_yangsong",
+  "author_name": "托芙·扬松",
+  "year_display": "1968年",
+  "year_sort": 1968,
+  "background": [
+    "条目载：扬松还写了一部自传《雕塑家的女儿》（Bild-huggarens dotter，1968；Sculptor’s Daughter），此外有短篇、戏剧与成人小说（B623）。",
+    "扬松是艺术家维克托·扬松与西涅·哈马尔斯特恩·扬松的女儿；作为瑞典语使用者，她的家庭在当时的芬兰属于语言上的少数族群（B623）。",
+    "条目未载此书内容；中译名为直译暂拟，待核。"
+  ],
+  "outline": [
+    "这是一部自传，1968 年出版（B623）。",
+    "书名意为“雕塑家的女儿”；条目只载其父母均为艺术家，未载书中篇章（B623）。",
+    "内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "托芙·扬松",
+      "identity": "自传主人公",
+      "note": "艺术家夫妇之女，以瑞典语写作（B623）。"
+    }
+  ],
+  "themes": [
+    "艺术家庭中的童年（B623）。",
+    "少数语族的成长（B623）。"
+  ],
+  "influence": [
+    {
+      "text": "《Tove Jansson — Encyclopaedia Britannica》（B623）：Jansson also wrote an autobiography, Bild-huggarens dotter (1968; Sculptor’s Daughter), short stories, plays, and adult fiction. Her best-known novel for adults is Sommarboken (1972; The Summer Book), which centers on a young girl and her artistic grandmother as they spend the summer together on an island in the Gulf of Finland. A film version starring Glenn Close was released in 2024.",
+      "source": "B623"
+    },
+    {
+      "text": "Jansson was the daughter of artists Viktor Jansson and Signe Hammarsten Jansson. As Swedish speakers, her family was a linguistic minority in Finland, which at the time was an autonomous grand duchy of the Russian Empire. Jansson’s illustrations began appearing in children’s magazines when she was a teenager. At age 14 she wrote her first book, Sara och Pelle och Neckens bläckfiskar (“Sara and Pelle and Näcken’s Octopuses”), a picture book about two children who journey to an underworld inhabited by a mythological water sprite and his baby octopuses; it was published five years later under the pseudonym Vera Haij. She studied painting in Stockholm, had her first exhibition in 1943, and worked for a time as a children’s book illustrator.",
+      "source": "B623"
+    },
+    {
+      "text": "（B623）：Tove Jansson (born August 9, 1914, Helsinki, Finland—died June 27, 2001, Helsinki) was a Finnish artist and writer-illustrator of children’s books, written in Swedish.",
+      "source": "B623"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "瑞典文本 Bild-huggarens dotter（1968；英译 Sculptor’s Daughter，B623）。",
+      "中译名《雕塑家的女儿》为直译暂拟，版本待核。"
+    ],
+    "order": "可与《夏日书》对读（B623）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B623"
+  ],
+  "year_source": "B623",
+  "author_source": "B623",
+  "related_works": [
+    "muminggu_de_dahongshui",
+    "xiari_shu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "雕塑家的女儿",
+    "steps": [
+      {
+        "title": "1968",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "自传"
+      },
+      {
+        "title": "作者",
+        "text": "画家兼插画家"
+      },
+      {
+        "title": "家庭",
+        "text": "父母均为艺术家"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

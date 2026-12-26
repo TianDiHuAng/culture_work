@@ -1,0 +1,97 @@
+{
+  "id": "jijie_zhi_si",
+  "title": "季节之死",
+  "original_title": "Morte delle stagioni（“Death of the Seasons”）",
+  "region": "意大利",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "意大利语",
+  "author_id": "wengjialeidi",
+  "author_name": "朱塞佩·翁加雷蒂",
+  "year_display": "1967年",
+  "year_sort": 1967,
+  "background": [
+    "条目载：翁加雷蒂晚期的诗集有《老人的笔记》（1960）与《季节之死》（Morte delle stagioni，1967；“Death of the Seasons”）（B625）。",
+    "中译名《季节之死》为通行译名，待核。"
+  ],
+  "outline": [
+    "诗集出版于 1967 年，属诗人的晚期诗集（B625）。",
+    "条目未录具体诗篇，待核。"
+  ],
+  "characters": [
+    {
+      "name": "朱塞佩·翁加雷蒂",
+      "identity": "诗人",
+      "note": "晚期仍出版诗集（B625）。"
+    }
+  ],
+  "themes": [
+    "季节与死亡（B625）。",
+    "晚年的凝视（B625）。"
+  ],
+  "influence": [
+    {
+      "text": "《Giuseppe Ungaretti — Encyclopaedia Britannica》（B625）：In 1942 Ungaretti returned to Italy and taught contemporary Italian literature at the University of Rome until his retirement in 1957. Important volumes published during this time are La terra promessa (1950; “The Promised Land”) and Un grido e paesaggi (1952). Among his later volumes were Il taccuino del vecchio (1960; “An Old Man’s Notebook”) and Morte delle stagioni (1967; “Death of the Seasons”).",
+      "source": "B625"
+    },
+    {
+      "text": "（B625）：Giuseppe Ungaretti (born Feb. 10, 1888, Alexandria—died June 1, 1970, Milan) was an Italian poet, founder of the Hermetic movement (see Hermeticism) that brought about a reorientation in modern Italian poetry.",
+      "source": "B625"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "意大利文本 Morte delle stagioni（1967；英译 “Death of the Seasons”，B625）。",
+      "通行中译《季节之死》（版本待核）。"
+    ],
+    "order": "可与《老人的笔记》对读，同属晚期诗集（B625）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B625"
+  ],
+  "year_source": "B625",
+  "author_source": "B625",
+  "related_works": [
+    "beimaizang_de_gangkou",
+    "fuzhou_de_yuyue",
+    "laoren_de_biji"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "季节之死",
+    "steps": [
+      {
+        "title": "1967",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "诗集"
+      },
+      {
+        "title": "性质",
+        "text": "晚期诗集"
+      },
+      {
+        "title": "英译",
+        "text": "Death of the Seasons"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

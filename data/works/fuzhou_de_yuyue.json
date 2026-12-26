@@ -1,0 +1,107 @@
+{
+  "id": "fuzhou_de_yuyue",
+  "title": "覆舟的愉悦",
+  "original_title": "Allegria di naufragi（“Gay Shipwrecks”）",
+  "region": "意大利",
+  "era": "现当代",
+  "era_detail": "20世纪10年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "意大利语",
+  "author_id": "wengjialeidi",
+  "author_name": "朱塞佩·翁加雷蒂",
+  "year_display": "1919年",
+  "year_sort": 1919,
+  "background": [
+    "条目载：翁加雷蒂的诗虽然反映了未来主义者的实验态度，却朝着一个连贯而原创的方向发展，这见于《覆舟的愉悦》（Allegria di naufragi，1919；“Gay Shipwrecks”），它显示出贾科莫·莱奥帕尔迪的影响，并收入了第一部诗集中若干修订过的诗（B625）。",
+    "中译名《覆舟的愉悦》为通行译名，待核。"
+  ],
+  "outline": [
+    "诗集出版于 1919 年（B625）。",
+    "它显示出莱奥帕尔迪的影响（B625）。",
+    "书中收入第一部诗集《被埋葬的港口》里若干修订过的诗（B625）。",
+    "条目未录具体诗篇，待核。"
+  ],
+  "characters": [
+    {
+      "name": "朱塞佩·翁加雷蒂",
+      "identity": "诗人",
+      "note": "在实验态度中走向连贯而原创的方向（B625）。"
+    }
+  ],
+  "themes": [
+    "实验与原创（B625）。",
+    "灾难中的愉悦（B625）。"
+  ],
+  "influence": [
+    {
+      "text": "《Giuseppe Ungaretti — Encyclopaedia Britannica》（B625）：Though reflecting the experimental attitude of the Futurists, Ungaretti’s poetry developed in a coherent and original direction, as is apparent in Allegria di naufragi (1919; “Gay Shipwrecks”), which shows the influence of Giacomo Leopardi and includes revised poems from Ungaretti’s first volume.",
+      "source": "B625"
+    },
+    {
+      "text": "These poems, published in Il porto sepolto (1916; “The Buried Port”), used neither rhyme, punctuation, nor traditional form; this was Ungaretti’s first attempt to strip ornament from words and to present them in their purest, most evocative form.",
+      "source": "B625"
+    },
+    {
+      "text": "Further change is evident in Sentimento del tempo (1933; “The Feeling of Time”), which, containing poems written between 1919 and 1932, used more obscure language and difficult symbolism.",
+      "source": "B625"
+    },
+    {
+      "text": "（B625）：Giuseppe Ungaretti (born Feb. 10, 1888, Alexandria—died June 1, 1970, Milan) was an Italian poet, founder of the Hermetic movement (see Hermeticism) that brought about a reorientation in modern Italian poetry.",
+      "source": "B625"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未论及译难点；书名中译待核。"
+    ],
+    "editions": [
+      "意大利文本 Allegria di naufragi（1919；英译 “Gay Shipwrecks”，B625）。",
+      "通行中译《覆舟的愉悦》（版本待核）。"
+    ],
+    "order": "与《被埋葬的港口》对读，可见其修订（B625）。"
+  },
+  "pending": [
+    "条目未录具体诗篇。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B625"
+  ],
+  "year_source": "B625",
+  "author_source": "B625",
+  "related_works": [
+    "beimaizang_de_gangkou",
+    "jijie_zhi_si",
+    "laoren_de_biji"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "覆舟的愉悦",
+    "steps": [
+      {
+        "title": "1919",
+        "text": "出版"
+      },
+      {
+        "title": "性质",
+        "text": "第二部诗集"
+      },
+      {
+        "title": "所收",
+        "text": "第一部诗集的修订诗"
+      },
+      {
+        "title": "影响",
+        "text": "莱奥帕尔迪"
+      },
+      {
+        "title": "方向",
+        "text": "连贯而原创"
+      }
+    ]
+  }
+}

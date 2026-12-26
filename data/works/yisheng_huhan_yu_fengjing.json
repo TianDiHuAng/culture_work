@@ -1,0 +1,105 @@
+{
+  "id": "yisheng_huhan_yu_fengjing",
+  "title": "一声呼喊与风景",
+  "original_title": "Un grido e paesaggi",
+  "region": "意大利",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "意大利语",
+  "author_id": "wengjialeidi",
+  "author_name": "朱塞佩·翁加雷蒂",
+  "year_display": "1952年",
+  "year_sort": 1952,
+  "background": [
+    "条目载：这一时期出版的重要诗集有《应许之地》（1950）与《一声呼喊与风景》（Un grido e paesaggi，1952）（B625）。",
+    "条目未载英译书名与内容；中译名为直译暂拟，待核。"
+  ],
+  "outline": [
+    "诗集出版于 1952 年，属诗人在罗马任教时期的重要诗集（B625）。",
+    "内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "朱塞佩·翁加雷蒂",
+      "identity": "诗人，罗马大学教授",
+      "note": "1942 年回国后任教至 1957 年（B625）。"
+    }
+  ],
+  "themes": [
+    "呼喊与风景（B625）。",
+    "战后意大利（B625）。"
+  ],
+  "influence": [
+    {
+      "text": "《Giuseppe Ungaretti — Encyclopaedia Britannica》（B625）：In 1942 Ungaretti returned to Italy and taught contemporary Italian literature at the University of Rome until his retirement in 1957. Important volumes published during this time are La terra promessa (1950; “The Promised Land”) and Un grido e paesaggi (1952). Among his later volumes were Il taccuino del vecchio (1960; “An Old Man’s Notebook”) and Morte delle stagioni (1967; “Death of the Seasons”).",
+      "source": "B625"
+    },
+    {
+      "text": "Further change is evident in Sentimento del tempo (1933; “The Feeling of Time”), which, containing poems written between 1919 and 1932, used more obscure language and difficult symbolism.",
+      "source": "B625"
+    },
+    {
+      "text": "（B625）：Giuseppe Ungaretti (born Feb. 10, 1888, Alexandria—died June 1, 1970, Milan) was an Italian poet, founder of the Hermetic movement (see Hermeticism) that brought about a reorientation in modern Italian poetry.",
+      "source": "B625"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "意大利文本 Un grido e paesaggi（1952，B625）；条目未载英译书名。",
+      "中译名《一声呼喊与风景》为直译暂拟，版本待核。"
+    ],
+    "order": "可与《应许之地》对读，同属此期（B625）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B625"
+  ],
+  "year_source": "B625",
+  "author_source": "B625",
+  "related_works": [
+    "beimaizang_de_gangkou",
+    "fuzhou_de_yuyue",
+    "jijie_zhi_si"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "一声呼喊与风景",
+    "cards": [
+      {
+        "title": "年份",
+        "text": "1952"
+      },
+      {
+        "title": "体裁",
+        "text": "诗集"
+      },
+      {
+        "title": "时期",
+        "text": "罗马任教期间"
+      },
+      {
+        "title": "地位",
+        "text": "此期重要诗集"
+      },
+      {
+        "title": "英译名",
+        "text": "条目未载"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

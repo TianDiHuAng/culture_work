@@ -1,0 +1,115 @@
+{
+  "id": "ladetuoweiaren_piayier",
+  "title": "拉脱维亚人皮埃尔",
+  "original_title": "Pietr-le-Letton（The Strange Case of Peter the Lett）",
+  "region": "比利时",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "长篇小说（侦探）",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "ximengnong",
+  "author_name": "乔治·西默农",
+  "year_display": "1929年",
+  "year_sort": 1929,
+  "background": [
+    "条目载：西默农第一部以真名出版的小说是《拉脱维亚人皮埃尔》（Pietr-le-Letton，1929；The Strange Case of Peter the Lett），他在书中把沉稳、叼烟斗的巴黎警探于勒·梅格雷引入小说（B624）。",
+    "此后他又写了 83 部以梅格雷探长为主角的侦探小说（B624）。",
+    "此前，1923 至 1933 年间他每天打字约 80 页，以 16 个不同笔名写了 200 多部通俗小说（B624）。",
+    "中译名《拉脱维亚人皮埃尔》为通行译名，待核。"
+  ],
+  "outline": [
+    "这是作者第一部以真名出版的小说（B624）。",
+    "书中首次出现巴黎警探于勒·梅格雷（B624）。",
+    "条目未载案情，待核。"
+  ],
+  "characters": [
+    {
+      "name": "于勒·梅格雷",
+      "identity": "巴黎警探",
+      "note": "沉稳、叼烟斗，此后又出现在 83 部小说中（B624）。"
+    }
+  ],
+  "themes": [
+    "心理直觉与破案（B624）。",
+    "巴黎及其底层（B624）。"
+  ],
+  "influence": [
+    {
+      "text": "《Georges Simenon — Encyclopaedia Britannica》（B624）：The first novel to appear under his own name was Pietr-le-Letton (1929; The Strange Case of Peter the Lett), in which he introduced the imperturbable, pipe-smoking Parisian police inspector Jules Maigret to fiction. Simenon went on to write 83 more detective novels featuring Inspector Maigret, as well as 136 psychological novels.",
+      "source": "B624"
+    },
+    {
+      "text": "Despite these other works, Simenon remains inextricably linked with Inspector Maigret, who is one of the best-known characters in detective fiction. Unlike those fictional detectives who rely on their immense deductive powers or on police procedure, Maigret solves murders using mainly his psychological intuition and a patiently sought, compassionate understanding of the perpetrator’s motives and emotional composition.",
+      "source": "B624"
+    },
+    {
+      "text": "Simenon’s central theme is the essential humanity of even the isolated, abnormal individual and the sorrow at the root of the human condition. Employing a style of rigorous simplicity, he evokes a prevailing atmosphere of neurotic tensions with sharp economy.",
+      "source": "B624"
+    },
+    {
+      "text": "Simenon began working on a local newspaper at age 16, and at 19 he went to Paris determined to be a successful writer. Typing some 80 pages each day, he wrote, between 1923 and 1933, more than 200 books of pulp fiction under 16 different pseudonyms, the sales of which soon made him a millionaire.",
+      "source": "B624"
+    },
+    {
+      "text": "（B624）：Georges Simenon (born Feb. 13, 1903, Liège, Belg.—died Sept. 4, 1989, Lausanne, Switz.) was a Belgian-French novelist whose prolific output surpassed that of any of his contemporaries and who was perhaps the most widely published author of the 20th century.",
+      "source": "B624"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未论及译难点；人名中译待核。"
+    ],
+    "editions": [
+      "法语文本 Pietr-le-Letton（1929；英译 The Strange Case of Peter the Lett，B624）。",
+      "通行中译《拉脱维亚人皮埃尔》（版本待核）。"
+    ],
+    "order": "可作为梅格雷系列的入口，与其后各部对读（B624）。"
+  },
+  "pending": [
+    "条目未载案情与情节。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B624"
+  ],
+  "year_source": "B624",
+  "author_source": "B624",
+  "related_works": [
+    "dangnian_wo_yi_nianlao",
+    "feizhou_sanbuqu",
+    "jiapu_ximengnong"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "拉脱维亚人皮埃尔",
+    "root": {
+      "label": "1929 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "首部署真名之作"
+      },
+      {
+        "label": "人物",
+        "sub": "警探于勒·梅格雷"
+      },
+      {
+        "label": "系列",
+        "sub": "其后又 83 部"
+      },
+      {
+        "label": "场景",
+        "sub": "巴黎"
+      },
+      {
+        "label": "人物特点",
+        "sub": "沉稳，叼烟斗"
+      }
+    ]
+  }
+}

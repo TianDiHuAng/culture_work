@@ -1,0 +1,119 @@
+{
+  "id": "muminggu_de_dahongshui",
+  "title": "姆明谷的大洪水",
+  "original_title": "Småtrollen och den stora översvämningen（The Moomins and the Great Flood）",
+  "region": "芬兰",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "童话",
+  "genre_group": "故事集",
+  "language": "瑞典语",
+  "author_id": "tuofu_yangsong",
+  "author_name": "托芙·扬松",
+  "year_display": "1945年",
+  "year_sort": 1945,
+  "background": [
+    "条目载：第二次世界大战（1939—45）期间，扬松与家人、尤其是同情德国的父亲关系紧张，她在赫尔辛基以艺术排遣战争的现实，正是在此时创作出她最持久的作品；在《姆明谷的大洪水》（Småtrollen och den stora översvämningen，1945；The Moomins and the Great Flood）中，她引入了那些似河马的生物——姆明（B623）。",
+    "该书以个性鲜明的人物、复杂的情节和成熟的幽默受到赞誉，此后又出版了另外八部姆明书（B623）。",
+    "姆明们后来还被改编成连环漫画（1953—1960）、多部动画电影与电视剧以及电子游戏（B623）。",
+    "中译名《姆明谷的大洪水》为暂拟，“姆明”另有他译，待核。"
+  ],
+  "outline": [
+    "这是姆明系列的第一部，1945 年出版（B623）。",
+    "书中首次出现似河马的生物姆明，他们生活在一个奇幻而自足的世界里（B623）。",
+    "该书以个性鲜明的人物、复杂的情节和成熟的幽默受到赞誉（B623）。",
+    "姆明系列另有八部续作；条目未载本书情节，待核。"
+  ],
+  "characters": [
+    {
+      "name": "姆明",
+      "identity": "似河马的生物",
+      "note": "扬松笔下奇幻而自足世界的主人公（B623）。"
+    }
+  ],
+  "themes": [
+    "奇幻的自足世界（B623）。",
+    "个性、幽默与复杂的情节（B623）。"
+  ],
+  "influence": [
+    {
+      "text": "《Tove Jansson — Encyclopaedia Britannica》（B623）：In Småtrollen och den stora översvämningen (1945; The Moomins and the Great Flood) Jansson introduced her hippopotamus-like creatures, the Moomins.",
+      "source": "B623"
+    },
+    {
+      "text": "The work was praised for its individualistic characters, complicated plots, and sophisticated humor, and eight other Moomin books followed.",
+      "source": "B623"
+    },
+    {
+      "text": "Jansson also created the comic strip Moomin, which ran in the Evening News in London from 1953 to 1960. The characters were also adapted for several animated films and television series, including Moomin (1990–91) and Moominvalley (2019–22), as well as video games.",
+      "source": "B623"
+    },
+    {
+      "text": "During World War II (1939–45) Jansson’s relationship with her family, particularly her German-sympathizing father, became strained. She turned to her art for distraction from the realities of the war in Helsinki. It was at this time that she created her most enduring work.",
+      "source": "B623"
+    },
+    {
+      "text": "In her books, she created the fantastic self-contained world of Moomins, which became popular especially in northern and central Europe, although Jansson’s work was translated into more than 50 languages around the world.",
+      "source": "B623"
+    },
+    {
+      "text": "（B623）：Tove Jansson (born August 9, 1914, Helsinki, Finland—died June 27, 2001, Helsinki) was a Finnish artist and writer-illustrator of children’s books, written in Swedish.",
+      "source": "B623"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "儿童文学，条目未论及译难点；人名中译待核。"
+    ],
+    "editions": [
+      "瑞典文本 Småtrollen och den stora översvämningen（1945；英译 The Moomins and the Great Flood，B623）。",
+      "中译名《姆明谷的大洪水》为暂拟，版本待核。"
+    ],
+    "order": "可与《夏日书》《雕塑家的女儿》对读，看作者从儿童文学到成人作品的转变（B623）。"
+  },
+  "pending": [
+    "条目未载情节。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B623"
+  ],
+  "year_source": "B623",
+  "author_source": "B623",
+  "related_works": [
+    "diaosujia_de_nver",
+    "xiari_shu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "姆明谷的大洪水",
+    "root": {
+      "label": "1945 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "姆明系列首部"
+      },
+      {
+        "label": "人物",
+        "sub": "似河马的姆明"
+      },
+      {
+        "label": "评价",
+        "sub": "个性鲜明幽默成熟"
+      },
+      {
+        "label": "续作",
+        "sub": "另有八部"
+      },
+      {
+        "label": "改编",
+        "sub": "漫画·动画·游戏"
+      }
+    ]
+  }
+}

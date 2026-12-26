@@ -1,0 +1,105 @@
+{
+  "id": "qinmi_huiyilu",
+  "title": "亲密回忆录",
+  "original_title": "Mémoires intimes（Intimate Memoirs）",
+  "region": "比利时",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "回忆录",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "ximengnong",
+  "author_name": "乔治·西默农",
+  "year_display": "1981年",
+  "year_sort": 1981,
+  "background": [
+    "条目载：西默农三部自传性作品中的最后一部是《亲密回忆录》（Mémoires intimes，1981；Intimate Memoirs），写于他的独女自杀之后（B624）。",
+    "条目未载此书内容；中译名为通行译名，待核。"
+  ],
+  "outline": [
+    "这是一部回忆录，1981 年出版（B624）。",
+    "它是三部自传性作品中的最后一部，写于独女自杀之后（B624）。",
+    "内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "乔治·西默农",
+      "identity": "回忆录作者",
+      "note": "在独女自杀之后写成此书（B624）。"
+    }
+  ],
+  "themes": [
+    "丧女之痛（B624）。",
+    "亲密的回望（B624）。"
+  ],
+  "influence": [
+    {
+      "text": "《Georges Simenon — Encyclopaedia Britannica》（B624）：In addition to novels, he wrote three autobiographical works—Pedigrée (1948), Quand j’étais vieux (1970; When I Was Old), and Mémoires intimes (1981; Intimate Memoirs), the last after the suicide of his only daughter—and a critically well-received trilogy of novellas about Africa, selections of which were published in English as African Trio (1979).",
+      "source": "B624"
+    },
+    {
+      "text": "Simenon’s central theme is the essential humanity of even the isolated, abnormal individual and the sorrow at the root of the human condition. Employing a style of rigorous simplicity, he evokes a prevailing atmosphere of neurotic tensions with sharp economy.",
+      "source": "B624"
+    },
+    {
+      "text": "（B624）：Georges Simenon (born Feb. 13, 1903, Liège, Belg.—died Sept. 4, 1989, Lausanne, Switz.) was a Belgian-French novelist whose prolific output surpassed that of any of his contemporaries and who was perhaps the most widely published author of the 20th century.",
+      "source": "B624"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "法语文本 Mémoires intimes（1981；英译 Intimate Memoirs，B624）。",
+      "通行中译《亲密回忆录》（版本待核）。"
+    ],
+    "order": "可与《家谱》《当年我已年老》对读（B624）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B624"
+  ],
+  "year_source": "B624",
+  "author_source": "B624",
+  "related_works": [
+    "dangnian_wo_yi_nianlao",
+    "feizhou_sanbuqu",
+    "jiapu_ximengnong"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "亲密回忆录",
+    "root": {
+      "label": "1981 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "回忆录"
+      },
+      {
+        "label": "地位",
+        "sub": "三部自传之末"
+      },
+      {
+        "label": "契机",
+        "sub": "独女自杀之后"
+      },
+      {
+        "label": "英译",
+        "sub": "Intimate Memoirs"
+      },
+      {
+        "label": "内容",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

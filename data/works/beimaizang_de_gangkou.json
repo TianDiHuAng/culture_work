@@ -1,0 +1,112 @@
+{
+  "id": "beimaizang_de_gangkou",
+  "title": "被埋葬的港口",
+  "original_title": "Il porto sepolto（“The Buried Port”）",
+  "region": "意大利",
+  "era": "现当代",
+  "era_detail": "20世纪10年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "意大利语",
+  "author_id": "wengjialeidi",
+  "author_name": "朱塞佩·翁加雷蒂",
+  "year_display": "1916年",
+  "year_sort": 1916,
+  "background": [
+    "条目载：第一次世界大战爆发时，翁加雷蒂应征加入意大利军队，在战场上写成他的第一部诗集，每首诗都单独标注日期，仿佛那是他最后一首（B625）。",
+    "这些诗以《被埋葬的港口》（Il porto sepolto，1916；“The Buried Port”）为名出版，既不用韵，也不用标点和传统形式，是他第一次尝试剥除词语的修饰，以最纯粹、最能唤起联想的形式呈现它们（B625）。",
+    "中译名《被埋葬的港口》为通行译名，另有《沉船的港口》等译法，待核。"
+  ],
+  "outline": [
+    "诗集写于第一次世界大战的战场上，每首诗单独标注日期（B625）。",
+    "全书不用韵、标点和传统形式（B625）。",
+    "这是诗人剥除词语修饰、以最纯粹形式呈现词语的第一次尝试（B625）。",
+    "其中一些诗后来以修订形式收入《覆舟的愉悦》（B625）。",
+    "条目未录具体诗篇，待核。"
+  ],
+  "characters": [
+    {
+      "name": "朱塞佩·翁加雷蒂",
+      "identity": "诗人，士兵",
+      "note": "在战场上写下这些诗，仿佛每一首都是最后一首（B625）。"
+    }
+  ],
+  "themes": [
+    "战争中的存在（B625）。",
+    "词语的纯粹（B625）。"
+  ],
+  "influence": [
+    {
+      "text": "《Giuseppe Ungaretti — Encyclopaedia Britannica》（B625）：These poems, published in Il porto sepolto (1916; “The Buried Port”), used neither rhyme, punctuation, nor traditional form; this was Ungaretti’s first attempt to strip ornament from words and to present them in their purest, most evocative form.",
+      "source": "B625"
+    },
+    {
+      "text": "At the outbreak of World War I, Ungaretti enlisted in the Italian Army, and while on the battlefield he wrote his first volume of poetry, each poem dated individually as if it were to be his last.",
+      "source": "B625"
+    },
+    {
+      "text": "Though reflecting the experimental attitude of the Futurists, Ungaretti’s poetry developed in a coherent and original direction, as is apparent in Allegria di naufragi (1919; “Gay Shipwrecks”), which shows the influence of Giacomo Leopardi and includes revised poems from Ungaretti’s first volume.",
+      "source": "B625"
+    },
+    {
+      "text": "（B625）：Giuseppe Ungaretti (born Feb. 10, 1888, Alexandria—died June 1, 1970, Milan) was an Italian poet, founder of the Hermetic movement (see Hermeticism) that brought about a reorientation in modern Italian poetry.",
+      "source": "B625"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "原诗不用标点与韵，中译如何对应，条目未论及；中译待核。"
+    ],
+    "editions": [
+      "意大利文本 Il porto sepolto（1916；英译 “The Buried Port”，B625）。",
+      "通行中译《被埋葬的港口》（版本待核）。"
+    ],
+    "order": "先读本书，再读《覆舟的愉悦》，可见其修订与发展（B625）。"
+  },
+  "pending": [
+    "条目未录具体诗篇。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B625"
+  ],
+  "year_source": "B625",
+  "author_source": "B625",
+  "related_works": [
+    "fuzhou_de_yuyue",
+    "jijie_zhi_si",
+    "laoren_de_biji"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "被埋葬的港口",
+    "root": {
+      "label": "1916 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "第一部诗集"
+      },
+      {
+        "label": "写作",
+        "sub": "一战战场上"
+      },
+      {
+        "label": "每首",
+        "sub": "单独标注日期"
+      },
+      {
+        "label": "形式",
+        "sub": "无韵无标点"
+      },
+      {
+        "label": "主张",
+        "sub": "剥除词语修饰"
+      }
+    ]
+  }
+}

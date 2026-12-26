@@ -1,0 +1,112 @@
+{
+  "id": "xiari_shu",
+  "title": "夏日书",
+  "original_title": "Sommarboken（The Summer Book）",
+  "region": "芬兰",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "瑞典语",
+  "author_id": "tuofu_yangsong",
+  "author_name": "托芙·扬松",
+  "year_display": "1972年",
+  "year_sort": 1972,
+  "background": [
+    "条目载：扬松最著名的成人小说是《夏日书》（Sommarboken，1972；The Summer Book），写一个小女孩和她的艺术家祖母一起在芬兰湾一座岛上度夏（B623）。",
+    "由格伦·克洛斯主演的电影版于 2024 年上映（B623）。",
+    "中译名《夏日书》为通行译名，待核。"
+  ],
+  "outline": [
+    "小说写一个小女孩和她的艺术家祖母一起在芬兰湾的一座岛上度过夏天（B623）。",
+    "它是扬松最著名的成人小说（B623）。",
+    "2024 年上映由格伦·克洛斯主演的电影版（B623）。",
+    "条目未载情节细节，待核。"
+  ],
+  "characters": [
+    {
+      "name": "小女孩",
+      "identity": "主人公之一",
+      "note": "与祖母在芬兰湾的岛上共度夏天（B623）。"
+    },
+    {
+      "name": "祖母",
+      "identity": "主人公之一，艺术家",
+      "note": "与小孙女一起在岛上度夏（B623）。"
+    }
+  ],
+  "themes": [
+    "祖孙之间的夏天（B623）。",
+    "岛上生活与艺术气质（B623）。"
+  ],
+  "influence": [
+    {
+      "text": "《Tove Jansson — Encyclopaedia Britannica》（B623）：Jansson also wrote an autobiography, Bild-huggarens dotter (1968; Sculptor’s Daughter), short stories, plays, and adult fiction. Her best-known novel for adults is Sommarboken (1972; The Summer Book), which centers on a young girl and her artistic grandmother as they spend the summer together on an island in the Gulf of Finland. A film version starring Glenn Close was released in 2024.",
+      "source": "B623"
+    },
+    {
+      "text": "Jansson won the Stockholm Award for best children’s books in 1952, the Selma Lagerlöf Medal in 1953, the International Hans Christian Andersen Medal in 1966, and many other honors.",
+      "source": "B623"
+    },
+    {
+      "text": "（B623）：Tove Jansson (born August 9, 1914, Helsinki, Finland—died June 27, 2001, Helsinki) was a Finnish artist and writer-illustrator of children’s books, written in Swedish.",
+      "source": "B623"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未论及译难点；人名与地名中译待核。"
+    ],
+    "editions": [
+      "瑞典文本 Sommarboken（1972；英译 The Summer Book，B623）。",
+      "通行中译《夏日书》（版本待核）。"
+    ],
+    "order": "可与《雕塑家的女儿》对读，同取材于作者自己的生活世界（B623）。"
+  },
+  "pending": [
+    "条目未载情节细节。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B623"
+  ],
+  "year_source": "B623",
+  "author_source": "B623",
+  "related_works": [
+    "diaosujia_de_nver",
+    "muminggu_de_dahongshui"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "夏日书",
+    "cards": [
+      {
+        "title": "年份",
+        "text": "1972"
+      },
+      {
+        "title": "体裁",
+        "text": "成人长篇小说"
+      },
+      {
+        "title": "人物",
+        "text": "小女孩与祖母"
+      },
+      {
+        "title": "地点",
+        "text": "芬兰湾一座岛"
+      },
+      {
+        "title": "地位",
+        "text": "最著名的成人小说"
+      },
+      {
+        "title": "电影",
+        "text": "2024 年"
+      }
+    ]
+  }
+}
