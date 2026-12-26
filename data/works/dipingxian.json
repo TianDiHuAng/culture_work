@@ -1,0 +1,95 @@
+{
+  "id": "dipingxian",
+  "title": "地平线",
+  "original_title": "Il filo dell'orizzonte",
+  "region": "意大利",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "意大利语",
+  "author_id": "tabuqi",
+  "author_name": "安东尼奥·塔布奇",
+  "year_display": "1986年",
+  "year_sort": 1986,
+  "background": [
+    "条目称他 1985 年出版《无关紧要的小误会》（Piccoli equivoci senza importanza），第二年出版本书；1993 年葡萄牙导演费尔南多·洛佩斯据此拍摄电影（B589）。"
+  ],
+  "outline": [
+    "条目给出的全部情节是：主人公斯皮诺（Spino）要查明一件事——这里是一具尸体的身份——同时也在寻找自己的身份（B589）。",
+    "条目说，这类人物能否成功并不确定，但他们不得不直面他人这面镜子照出的自己；这后来成为塔布奇主人公共同的使命（B589）。"
+  ],
+  "characters": [
+    {
+      "name": "斯皮诺（Spino）",
+      "identity": "主人公",
+      "note": "条目所载：查明一具尸体身份的人，同时在寻找自己的身份（B589）。"
+    }
+  ],
+  "themes": [
+    "辨认尸体与辨认自我（B589）。",
+    "他人这面镜子：自我形象由他人映照而成（B589）。"
+  ],
+  "influence": [
+    {
+      "text": "《Antonio Tabucchi — Wikipedia (EN)》（B589）：This novel features another protagonist (Spino) on a quest to discover something (here, the identity of a corpse) but who is also looking for his own identity—which was to become a common mission for Tabucchi protagonists. Whether these characters succeed in the attempt is uncertain, but they are compelled to face their image as mirrored by others. A film was drawn from this book in 1993, directed by the Portuguese Fernando Lopes.",
+      "source": "B589"
+    },
+    {
+      "text": "《Antonio Tabucchi — Wikipedia (EN)》（B589）：He published Piccoli equivoci senza importanza in 1985 and, the next year, Il filo dell'orizzonte.",
+      "source": "B589"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需适应身份错置的叙述。"
+    ],
+    "editions": [
+      "意大利文本 Il filo dell’orizzonte（1986，B589）。",
+      "电影：Fernando Lopes 执导（1993，B589）。",
+      "中译名暂拟，中译本情况待核。"
+    ],
+    "order": "读《印度夜曲》之后接读，可见其主人公的共同使命。"
+  },
+  "pending": [
+    "中译名暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B589"
+  ],
+  "year_source": "B589",
+  "author_source": "B589",
+  "related_works": [
+    "anhunqu_tabuqi",
+    "monteluotoulu",
+    "peileiladezhengci"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "地平线：主人公的使命",
+    "root": {
+      "label": "斯皮诺"
+    },
+    "children": [
+      {
+        "label": "查明",
+        "sub": "一具尸体的身份"
+      },
+      {
+        "label": "寻找自己",
+        "sub": "另一个目标"
+      },
+      {
+        "label": "成功与否",
+        "sub": "并不确定"
+      },
+      {
+        "label": "镜子",
+        "sub": "他人映照出的自己"
+      }
+    ]
+  }
+}

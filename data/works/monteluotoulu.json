@@ -1,0 +1,101 @@
+{
+  "id": "monteluotoulu",
+  "title": "达马塞诺·蒙特罗遗失的头颅",
+  "original_title": "La testa perduta di Damasceno Monteiro（英译 The Missing Head of Damasceno Monteiro）",
+  "region": "意大利",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "意大利语",
+  "author_id": "tabuqi",
+  "author_name": "安东尼奥·塔布奇",
+  "year_display": "1997年",
+  "year_sort": 1997,
+  "background": [
+    "条目称本书 1997 年写成，取材于一桩真实事件：一名男子的无头尸体在公园里被人发现，后来查明他是在共和国卫队（GNR）的一所警察站里被杀害的（B589）。",
+    "事件发生在波尔图，也让作者有机会写出他对这座城市的爱；为写完本书，塔布奇研究了欧洲委员会（斯特拉斯堡）调查人员收集的文件——该机构监督欧洲的公民权利与拘押条件，包括公民与警察的关系（B589）。",
+    "小说后来显得颇有预见性：警察中士若泽·多斯桑托斯认罪，被判 17 年监禁（B589）。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一具无头尸体的真实案件，以及围绕警察暴力的调查（B589）。",
+    "条目未载小说人物与细节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "达马塞诺·蒙特罗",
+      "identity": "无头尸体的死者（据题名与条目推断）",
+      "note": "条目未明言其身份，待核。"
+    },
+    {
+      "name": "若泽·多斯桑托斯",
+      "identity": "真实案件中的警察中士",
+      "note": "条目所记：后来认罪，被判 17 年监禁（B589）；是否即书中人物条目未载。"
+    }
+  ],
+  "themes": [
+    "警察暴力与公民权利（B589）。",
+    "新闻、档案与小说：以真实案件和调查文件为底本（B589）。",
+    "对波尔图的爱（B589）。"
+  ],
+  "influence": [
+    {
+      "text": "《Antonio Tabucchi — Wikipedia (EN)》（B589）：In 1997 Tabucchi wrote the novel The Missing Head of Damasceno Monteiro (La testa perduta di Damasceno Monteiro) based on the true story of a man whose headless corpse was found in a park. It was discovered that the man had been murdered in a police station of the Republican National Guard (GNR). The news story struck the writer's sensitivity and imagination. The event's setting in Porto also gave the author the opportunity to show his love for the city.",
+      "source": "B589"
+    },
+    {
+      "text": "《Antonio Tabucchi — Wikipedia (EN)》（B589）：The novel proved prophetic when police Sergeant José dos Santos later confessed to the murder, was convicted and sentenced to 17 years' imprisonment.",
+      "source": "B589"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需了解 1990 年代葡萄牙的警察制度与欧洲人权监督机制。"
+    ],
+    "editions": [
+      "意大利文本 La testa perduta di Damasceno Monteiro（1997，B589）。",
+      "英译 The Missing Head of Damasceno Monteiro（B589）。",
+      "中译名暂拟，中译本情况待核。"
+    ],
+    "order": "与《佩雷拉的证词》对读：都写葡萄牙的政治与良心。"
+  },
+  "pending": [
+    "中译名暂拟，待核。",
+    "条目未载小说人物。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B589"
+  ],
+  "year_source": "B589",
+  "author_source": "B589",
+  "related_works": [
+    "anhunqu_tabuqi",
+    "dipingxian",
+    "peileiladezhengci"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "无头尸体：从案件到小说",
+    "steps": [
+      {
+        "title": "公园",
+        "text": "发现无头尸体"
+      },
+      {
+        "title": "警察站",
+        "text": "共和国卫队队部内被杀"
+      },
+      {
+        "title": "档案",
+        "text": "欧洲委员会调查人员的文件"
+      },
+      {
+        "title": "认罪",
+        "text": "警察中士被判 17 年"
+      }
+    ]
+  }
+}

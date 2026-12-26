@@ -1,0 +1,92 @@
+{
+  "id": "anhunqu_tabuqi",
+  "title": "安魂曲（塔布奇）",
+  "original_title": "Requiem: uma alucinação（意大利文本题 Requiem: A Hallucination）",
+  "region": "意大利",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "葡萄牙语",
+  "author_id": "tabuqi",
+  "author_name": "安东尼奥·塔布奇",
+  "year_display": "1991年",
+  "year_sort": 1991,
+  "background": [
+    "条目称 1991 年他用葡萄牙语写成《安魂曲：一场幻觉》，后来才译成意大利文；该书获意大利笔会奖（Premio P.E.N. Club italiano）（B589）。",
+    "书名与阿赫玛托娃的《安魂曲》相同，本页以作者后缀区分。"
+  ],
+  "outline": [
+    "条目未载情节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载人物",
+      "identity": "小说人物",
+      "note": "条目未载具体人物，待核。"
+    }
+  ],
+  "themes": [
+    "用葡萄牙语写作：与葡萄牙和佩索阿的深厚关系（B589）。",
+    "题名“一场幻觉”所示的幻觉性质（条目仅记题名，具体主题待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《Antonio Tabucchi — Wikipedia (EN)》（B589）：In 1991 he wrote in Portuguese Requiem: A Hallucination, a novel later translated into Italian (winner of Premio P.E.N. Club italiano) and he published Sogni di sogni.",
+      "source": "B589"
+    },
+    {
+      "text": "《Antonio Tabucchi — Wikipedia (EN)》（B589）：Deeply in love with Portugal, he was an expert, critic and translator of the works of Fernando Pessoa from whom he drew the conceptions of saudade, of fiction and of the heteronyms.",
+      "source": "B589"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，阅读前宜参看译本导言。"
+    ],
+    "editions": [
+      "葡萄牙语原作 Requiem: uma alucinação／意大利文本 Requiem: A Hallucination（1991，B589）。",
+      "通行中译《安魂曲》（版本待核）。"
+    ],
+    "order": "了解作者与葡萄牙关系的旁证。"
+  },
+  "pending": [
+    "中译本版本待核。",
+    "条目未载情节与人物。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B589"
+  ],
+  "year_source": "B589",
+  "author_source": "B589",
+  "related_works": [
+    "dipingxian",
+    "monteluotoulu",
+    "peileiladezhengci"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "安魂曲：用葡萄牙语写成",
+    "steps": [
+      {
+        "title": "1991",
+        "text": "以葡萄牙语写作"
+      },
+      {
+        "title": "译本",
+        "text": "后来译成意大利文"
+      },
+      {
+        "title": "获奖",
+        "text": "意大利笔会奖"
+      },
+      {
+        "title": "同名",
+        "text": "与阿赫玛托娃《安魂曲》区分"
+      }
+    ]
+  }
+}

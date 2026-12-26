@@ -1,0 +1,93 @@
+{
+  "id": "tianseyuelaiyuewan",
+  "title": "天色越来越晚",
+  "original_title": "Si sta facendo sempre più tardi. Romanzo in forma di lettere（英译 It's Getting Later All the Time）",
+  "region": "意大利",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说（书信体）",
+  "genre_group": "小说",
+  "language": "意大利语",
+  "author_id": "tabuqi",
+  "author_name": "安东尼奥·塔布奇",
+  "year_display": "2001年",
+  "year_sort": 2001,
+  "background": [
+    "条目称 2001 年他出版这部书信体长篇，2006 年出英译本；2002 年获法国文化电台（France Culture）的外国文学奖（B589）。"
+  ],
+  "outline": [
+    "条目称书中是 17 封信，它们庆贺词语的胜利，像“瓶中的信息”一样没有收信人，是写给某个“无名的存局候领处”的信件（B589）。",
+    "条目未载各信内容，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "无名的写信人",
+      "identity": "17 封信的作者",
+      "note": "条目只称 the author，未载姓名，待核。"
+    }
+  ],
+  "themes": [
+    "没有收信人的信：词语本身即是目的地（B589）。",
+    "书简体小说的形式实验（B589）。"
+  ],
+  "influence": [
+    {
+      "text": "《Antonio Tabucchi — Wikipedia (EN)》（B589）：In 2001 Tabucchi published the epistolary novel, Si sta facendo sempre più tardi (English translation, 2006: It's Getting Later All the Time). In it, 17 letters which celebrate the triumph of the word, which like \"messages in the bottle\", have no addressee, they are missives the author addressed to an \"unknown poste restante\". The book received the 2002 Prize France Culture (the French cultural radio) for foreign literature.",
+      "source": "B589"
+    },
+    {
+      "text": "《Antonio Tabucchi — Wikipedia (EN)》（B589）：For Tabucchi, literature was not a profession, \"but something that involves desires, dreams and imagination\".",
+      "source": "B589"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "没有情节主线，需按书信体方式阅读。"
+    ],
+    "editions": [
+      "意大利文本 Si sta facendo sempre più tardi. Romanzo in forma di lettere（2001，B589）。",
+      "英译 It’s Getting Later All the Time（2006，B589）。",
+      "中译名暂拟，中译本情况待核。"
+    ],
+    "order": "作者晚年的形式实验，宜在读完几部长篇之后。"
+  },
+  "pending": [
+    "中译名暂拟，待核。",
+    "条目未载各信内容。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B589"
+  ],
+  "year_source": "B589",
+  "author_source": "B589",
+  "related_works": [
+    "anhunqu_tabuqi",
+    "dipingxian",
+    "monteluotoulu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "天色越来越晚：十七封信",
+    "steps": [
+      {
+        "title": "2001",
+        "text": "书信体长篇出版"
+      },
+      {
+        "title": "17 封信",
+        "text": "没有收信人"
+      },
+      {
+        "title": "瓶中信息",
+        "text": "寄往无名的存局候领处"
+      },
+      {
+        "title": "2002",
+        "text": "获 France Culture 奖"
+      }
+    ]
+  }
+}

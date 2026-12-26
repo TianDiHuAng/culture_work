@@ -1,0 +1,93 @@
+{
+  "id": "yidali_guangchang",
+  "title": "意大利广场",
+  "original_title": "Piazza d'Italia（Bompiani 1975）",
+  "region": "意大利",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "意大利语",
+  "author_id": "tabuqi",
+  "author_name": "安东尼奥·塔布奇",
+  "year_display": "1975年（1973年写成）",
+  "year_sort": 1975,
+  "background": [
+    "1973 年，塔布奇受聘在博洛尼亚教葡萄牙语言文学；同年写成第一部长篇《意大利广场》，1975 年由 Bompiani 出版（B589）。",
+    "条目称他在书中试图从失败者的角度描写历史——这里写的是托斯卡纳的无政府主义者——承继着维尔加、德·罗伯托、兰佩杜西、费诺利奥等或近或远的意大利大作家以及孔索洛等当代作者的传统（B589）。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：从失败者的角度写托斯卡纳的无政府主义者的历史（B589）。",
+    "条目未载人物与情节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "托斯卡纳的无政府主义者",
+      "identity": "书中的“失败者”",
+      "note": "条目未载具体人物，待核。"
+    }
+  ],
+  "themes": [
+    "从失败者的角度书写历史（B589）。",
+    "意大利叙事传统的自觉承继（B589）。"
+  ],
+  "influence": [
+    {
+      "text": "《Antonio Tabucchi — Wikipedia (EN)》（B589）：That year, he wrote his first novel, Piazza d'Italia (Bompiani 1975), in which he tried to describe history from the losers' point of view, in this case, the Tuscan anarchists, in the tradition of great Italian writers of a more or less recent past, such as Giovanni Verga, Federico De Roberto, Giuseppe Tomasi Di Lampedusa, Beppe Fenoglio, and contemporary authors, like Vincenzo Consolo.",
+      "source": "B589"
+    },
+    {
+      "text": "《Antonio Tabucchi — Wikipedia (EN)》（B589）：A visit to Lisbon sparked his love of the city of the fado and of that country as a whole. As a result, he graduated in 1969 with a thesis on \"Surrealism in Portugal\". He specialized at the Scuola Normale Superiore di Pisa in the seventies and in 1973 he was appointed as a teacher of Portuguese Language and Literature in Bologna.",
+      "source": "B589"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需了解意大利统一前后托斯卡纳无政府主义运动的历史（题材据条目）。"
+    ],
+    "editions": [
+      "意大利文本 Piazza d’Italia（Bompiani 1975，B589）。",
+      "中译名暂拟，中译本情况待核。"
+    ],
+    "order": "作者的第一部长篇。"
+  },
+  "pending": [
+    "中译名暂拟，待核。",
+    "条目未载人物与情节。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B589"
+  ],
+  "year_source": "B589",
+  "author_source": "B589",
+  "related_works": [
+    "anhunqu_tabuqi",
+    "dipingxian",
+    "monteluotoulu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "意大利广场：第一部长篇",
+    "steps": [
+      {
+        "title": "1973",
+        "text": "受聘博洛尼亚，写成此书"
+      },
+      {
+        "title": "失败者",
+        "text": "托斯卡纳的无政府主义者"
+      },
+      {
+        "title": "1975",
+        "text": "Bompiani 出版"
+      },
+      {
+        "title": "传统",
+        "text": "维尔加到孔索洛"
+      }
+    ]
+  }
+}

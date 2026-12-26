@@ -1,0 +1,99 @@
+{
+  "id": "yindu_yequ",
+  "title": "印度夜曲",
+  "original_title": "Notturno indiano（英译 Indian Nocturne）",
+  "region": "意大利",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "意大利语",
+  "author_id": "tabuqi",
+  "author_name": "安东尼奥·塔布奇",
+  "year_display": "1984年",
+  "year_sort": 1984,
+  "background": [
+    "条目称这是他的第一部重要长篇，1984 年出版，1989 年由阿兰·科尔诺搬上银幕（B589）。",
+    "1987 年他凭本书获法国美第契奖最佳外国小说奖；导语另记他凭本书获“Médicis étranger”奖，并获坎皮耶洛奖（premio Campiello，条目未明言为何书）（B589）。"
+  ],
+  "outline": [
+    "条目给出的全部情节是：主人公试图追查一位在印度失踪的朋友，实际上是在寻找自己的身份（B589）。",
+    "条目未载人物姓名与细节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "主人公",
+      "identity": "追查失踪朋友的人",
+      "note": "条目未载姓名，待核。"
+    },
+    {
+      "name": "失踪的朋友",
+      "identity": "在印度失踪",
+      "note": "条目未载姓名，待核。"
+    }
+  ],
+  "themes": [
+    "寻找友人即寻找自我：条目称这成为塔布奇主人公共同的使命（B589）。",
+    "印度之行作为身份追问的背景（B589）。"
+  ],
+  "influence": [
+    {
+      "text": "《Antonio Tabucchi — Wikipedia (EN)》（B589）：His first important novel, Indian Nocturne, was published in 1984, and became the basis of a 1989 film directed by Alain Corneau. The protagonist tries to trace a friend who has disappeared in India but is actually searching for his own identity.",
+      "source": "B589"
+    },
+    {
+      "text": "《Antonio Tabucchi — Wikipedia (EN)》（B589）：In 1987, when I volatili del Beato Angelico and Pessoana Minima were published, he received France's Prix Médicis for best foreign novel (Notturno indiano).",
+      "source": "B589"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "篇幅不长，叙述在现实与幻象之间游移（通说）。"
+    ],
+    "editions": [
+      "意大利文本 Notturno indiano（1984，B589）。",
+      "电影：Alain Corneau 执导（1989，B589）。",
+      "通行中译《印度夜曲》（版本待核）。"
+    ],
+    "order": "作者的成名作，合适的入门书。"
+  },
+  "pending": [
+    "中译本版本待核。",
+    "体裁：条目称之为 novel（长篇小说），通称中篇小说，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B589"
+  ],
+  "year_source": "B589",
+  "author_source": "B589",
+  "related_works": [
+    "anhunqu_tabuqi",
+    "dipingxian",
+    "monteluotoulu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "印度夜曲：寻找的双重指向",
+    "steps": [
+      {
+        "title": "失踪的朋友",
+        "text": "在印度失踪，下落不明"
+      },
+      {
+        "title": "寻找",
+        "text": "主人公一路追查"
+      },
+      {
+        "title": "自我",
+        "text": "实际上在寻找自己"
+      },
+      {
+        "title": "1987",
+        "text": "获美第契最佳外国小说奖"
+      }
+    ]
+  }
+}
