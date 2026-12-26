@@ -1,0 +1,90 @@
+{
+  "id": "luoye_puning",
+  "title": "落叶",
+  "original_title": "Listopad（英译 Falling Leaves）",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪初",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "俄语",
+  "author_id": "bunin",
+  "author_name": "伊万·蒲宁",
+  "year_display": "1901年",
+  "year_sort": 1901,
+  "background": [
+    "条目称诗集《落叶》（1901）见证了他与象征派的联系，主要是与瓦列里·布留索夫；但他的作品其实更近于 19 世纪俄国古典文学的传统，托尔斯泰和契诃夫是他学习的典范（B597）。"
+  ],
+  "outline": [
+    "条目未载诗篇内容，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载人物",
+      "identity": "诗中人物",
+      "note": "条目未载具体人物，待核。"
+    }
+  ],
+  "themes": [
+    "与象征派的联系（B597）。",
+    "俄国古典文学的传统（B597）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ivan Bunin — Encyclopaedia Britannica》（B597）：Bunin’s Listopad (1901; “Falling Leaves”), a book of poetry, testifies to his association with the Symbolists, primarily Valery Bryusov. However, Bunin’s work had more in common with the traditions of classical Russian literature of the 19th century, of which his older contemporaries Tolstoy and Anton Chekhov were models.",
+      "source": "B597"
+    },
+    {
+      "text": "（B597）：Ivan Bunin (born October 10 [October 22, New Style], 1870, Voronezh, Russia—died November 8, 1953, Paris, France) was a poet and novelist, the first Russian to receive the Nobel Prize for Literature (1933), and one of the finest of Russian stylists.",
+      "source": "B597"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "俄文本 Listopad（1901；英译 Falling Leaves，B597）。",
+      "通行中译《落叶》（版本待核）。"
+    ],
+    "order": "其诗歌的代表作。"
+  },
+  "pending": [
+    "条目未载内容；本页为据 Britannica 全文重抓补建。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B597"
+  ],
+  "year_source": "B597",
+  "author_source": "B597",
+  "related_works": [
+    "aiqingxue",
+    "antongnuofuka_pingguo",
+    "changdemeng"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "落叶：与象征派的联系",
+    "steps": [
+      {
+        "title": "1901",
+        "text": "出版年份"
+      },
+      {
+        "title": "象征派",
+        "text": "主要与布留索夫"
+      },
+      {
+        "title": "传统",
+        "text": "更近于俄国古典文学"
+      },
+      {
+        "title": "典范",
+        "text": "托尔斯泰与契诃夫"
+      }
+    ]
+  }
+}

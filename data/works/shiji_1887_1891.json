@@ -1,0 +1,90 @@
+{
+  "id": "shiji_1887_1891",
+  "title": "诗集（1887—1891）",
+  "original_title": "Stikhotvoreniya: 1887–1891（英译 Poetry: 1887–1891）",
+  "region": "俄国",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "俄语",
+  "author_id": "bunin",
+  "author_name": "伊万·蒲宁",
+  "year_display": "1891年",
+  "year_sort": 1891,
+  "background": [
+    "蒲宁 1887 年开始发表诗歌和短篇，1889—1892 年在《奥廖尔导报》工作；条目称他的第一本书《诗集：1887—1891》于 1891 年作为该报的增刊出版（B597）。"
+  ],
+  "outline": [
+    "条目未载诗篇内容，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载人物",
+      "identity": "诗中人物",
+      "note": "条目未载具体人物，待核。"
+    }
+  ],
+  "themes": [
+    "蒲宁的第一本书（B597）。",
+    "诗歌：他最初以诗人身份出现（B597）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ivan Bunin — Encyclopaedia Britannica》（B597）：His first book, Stikhotvoreniya: 1887–1891 (“Poetry: 1887–1891”), appeared in 1891 as a supplement to that newspaper.",
+      "source": "B597"
+    },
+    {
+      "text": "（B597）：Ivan Bunin (born October 10 [October 22, New Style], 1870, Voronezh, Russia—died November 8, 1953, Paris, France) was a poet and novelist, the first Russian to receive the Nobel Prize for Literature (1933), and one of the finest of Russian stylists.",
+      "source": "B597"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "俄文本 Stikhotvoreniya: 1887–1891（1891；英译 Poetry: 1887–1891，B597）。",
+      "中译本情况待核。"
+    ],
+    "order": "蒲宁的起点。"
+  },
+  "pending": [
+    "书名为直译暂拟，待核；本页为据 Britannica 全文重抓补建。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B597"
+  ],
+  "year_source": "B597",
+  "author_source": "B597",
+  "related_works": [
+    "aiqingxue",
+    "antongnuofuka_pingguo",
+    "changdemeng"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "诗集（1887—1891）：第一本书",
+    "steps": [
+      {
+        "title": "1887",
+        "text": "开始发表诗与短篇"
+      },
+      {
+        "title": "1889—1892",
+        "text": "在《奥廖尔导报》工作"
+      },
+      {
+        "title": "1891",
+        "text": "作为该报增刊出版"
+      },
+      {
+        "title": "书名",
+        "text": "诗歌：1887—1891"
+      }
+    ]
+  }
+}

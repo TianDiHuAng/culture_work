@@ -1,0 +1,90 @@
+{
+  "id": "mijideaiqing",
+  "title": "米佳的爱情",
+  "original_title": "Mitina lyubov（英译 Mitya’s Love）",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "bunin",
+  "author_name": "伊万·蒲宁",
+  "year_display": "1925年",
+  "year_sort": 1925,
+  "background": [
+    "条目称蒲宁的短篇、中篇《米佳的爱情》（1925）和自传性长篇《阿尔谢尼耶夫的一生》，被评论家和海外的俄国读者视为俄侨文化之独立的见证；这些作品写于他流亡法国之后（B597）。"
+  ],
+  "outline": [
+    "条目未载情节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "米佳",
+      "identity": "主人公（据题名）",
+      "note": "条目未载人物，待核。"
+    }
+  ],
+  "themes": [
+    "俄侨文化的独立（B597）。",
+    "细致的心理分析与娴熟的情节掌控（B597）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ivan Bunin — Encyclopaedia Britannica》（B597）：His stories, the novella Mitina lyubov (1925; Mitya’s Love), and the autobiographical novel Zhizn Arsenyeva (The Life of Arsenev)—which Bunin began writing during the 1920s and of which he published parts in the 1930s and 1950s—were recognized by critics and Russian readers abroad as testimony of the independence of Russian émigré culture.",
+      "source": "B597"
+    },
+    {
+      "text": "（B597）：By the beginning of the 20th century, Bunin had become one of Russia’s most popular writers.",
+      "source": "B597"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "俄文本 Mitina lyubov（1925；英译 Mitya’s Love，B597）。",
+      "通行中译《米佳的爱情》（版本待核）。"
+    ],
+    "order": "其流亡时期最有名的中篇（通说）。"
+  },
+  "pending": [
+    "条目未载情节；本页为据 Britannica 全文重抓补建。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B597"
+  ],
+  "year_source": "B597",
+  "author_source": "B597",
+  "related_works": [
+    "aiqingxue",
+    "antongnuofuka_pingguo",
+    "changdemeng"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "米佳的爱情：流亡文化的独立",
+    "steps": [
+      {
+        "title": "1925",
+        "text": "出版年份"
+      },
+      {
+        "title": "中篇",
+        "text": "条目称之为中篇"
+      },
+      {
+        "title": "流亡",
+        "text": "俄侨文化的见证"
+      },
+      {
+        "title": "精确",
+        "text": "语言的极端精确"
+      }
+    ]
+  }
+}

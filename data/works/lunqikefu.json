@@ -1,0 +1,90 @@
+{
+  "id": "lunqikefu",
+  "title": "论契诃夫",
+  "original_title": "O Chekhove（英译 About Chekhov: The Unfinished Symphony）",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "散文集",
+  "genre_group": "散文",
+  "language": "俄语",
+  "author_id": "bunin",
+  "author_name": "伊万·蒲宁",
+  "year_display": "1955年（身后出版；未完成）",
+  "year_sort": 1955,
+  "background": [
+    "条目称《论契诃夫》是一部未完成的书，1955 年在蒲宁身后出版，英译本题作 About Chekhov: The Unfinished Symphony（B597）。"
+  ],
+  "outline": [
+    "条目未载内容，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "安东·契诃夫",
+      "identity": "写作对象",
+      "note": "条目另处称契诃夫是他学习的典范之一（B597）。"
+    }
+  ],
+  "themes": [
+    "关于契诃夫：对一位前辈的追忆（据题名与条目）。",
+    "未完成（B597）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ivan Bunin — Encyclopaedia Britannica》（B597）：An unfinished book, O Chekhove (1955; “On Chekhov”; Eng. trans. About Chekhov: The Unfinished Symphony), was published posthumously.",
+      "source": "B597"
+    },
+    {
+      "text": "（B597）：Bunin’s Listopad (1901; “Falling Leaves”), a book of poetry, testifies to his association with the Symbolists, primarily Valery Bryusov. However, Bunin’s work had more in common with the traditions of classical Russian literature of the 19th century, of which his older contemporaries Tolstoy and Anton Chekhov were models.",
+      "source": "B597"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "未完成的书。"
+    ],
+    "editions": [
+      "俄文本 O Chekhove（1955，身后出版；英译 About Chekhov: The Unfinished Symphony，B597）。",
+      "通行中译《论契诃夫》（版本待核）。"
+    ],
+    "order": "了解蒲宁与契诃夫关系的材料。"
+  },
+  "pending": [
+    "条目未载内容；本页为据 Britannica 全文重抓补建。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B597"
+  ],
+  "year_source": "B597",
+  "author_source": "B597",
+  "related_works": [
+    "aiqingxue",
+    "antongnuofuka_pingguo",
+    "changdemeng"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "论契诃夫：一部未完成之书",
+    "steps": [
+      {
+        "title": "身后",
+        "text": "1955 年出版"
+      },
+      {
+        "title": "未完成",
+        "text": "一部没有写完的书"
+      },
+      {
+        "title": "契诃夫",
+        "text": "写作对象"
+      },
+      {
+        "title": "英译",
+        "text": "英译题名意为“未完成的交响曲”"
+      }
+    ]
+  }
+}

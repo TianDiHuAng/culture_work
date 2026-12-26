@@ -48,6 +48,46 @@
     {
       "work_id": "youandelinydao",
       "note": "（通说待核）"
+    },
+    {
+      "work_id": "antongnuofuka_pingguo",
+      "note": "短篇（1900，B597）"
+    },
+    {
+      "work_id": "aiqingxue",
+      "note": "短篇（1929，B597）"
+    },
+    {
+      "work_id": "qingsongdehuxi",
+      "note": "短篇（1922，B597）"
+    },
+    {
+      "work_id": "changdemeng",
+      "note": "短篇（1916，B597）"
+    },
+    {
+      "work_id": "suhuoduoer",
+      "note": "中篇（1912，B597）"
+    },
+    {
+      "work_id": "xiangcun_puning",
+      "note": "长篇（1910，B597）"
+    },
+    {
+      "work_id": "mijideaiqing",
+      "note": "中篇（1925，B597）"
+    },
+    {
+      "work_id": "lunqikefu",
+      "note": "未完成之书，1955 年身后出版（B597）"
+    },
+    {
+      "work_id": "shiji_1887_1891",
+      "note": "第一本书（1891，B597）"
+    },
+    {
+      "work_id": "luoye_puning",
+      "note": "诗集（1901，B597）"
     }
   ],
   "style": [
@@ -57,7 +97,8 @@
   ],
   "status": "Britannica 定位蒲宁为1933年诺奖得主（首位俄国获奖者）、俄国最伟大的文体家之一（B284）。",
   "sources": [
-    "B284"
+    "B284",
+    "B597"
   ],
   "dates_source": "B284",
   "pending": [

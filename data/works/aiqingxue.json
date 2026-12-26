@@ -1,0 +1,92 @@
+{
+  "id": "aiqingxue",
+  "title": "爱情学",
+  "original_title": "Grammatika lyubvi（英译 Grammar of Love）",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "短篇小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "bunin",
+  "author_name": "伊万·蒲宁",
+  "year_display": "1929年",
+  "year_sort": 1929,
+  "background": [
+    "条目把《爱情学》（1929）与他另六部小说并提（B597）。",
+    "条目把本书与他另六部小说并提，称它们显示出布宁对语言的极端精确、对自然的细腻描绘、细致的心理分析和对情节的娴熟掌控（B597）。"
+  ],
+  "outline": [
+    "条目未载情节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载人物",
+      "identity": "小说人物",
+      "note": "条目未载具体人物，待核。"
+    }
+  ],
+  "themes": [
+    "语言极端精确，自然描绘细腻（B597）。",
+    "细致的心理分析与娴熟的情节掌控（B597）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ivan Bunin — Encyclopaedia Britannica》（B597）：His sketches and stories Antonovskiye yabloki (1900; “Antonov Apples”), Grammatika lyubvi (1929; “Grammar of Love”), Lyogkoye dykhaniye (1922; “Light Breathing”), Sny Changa (1916; “The Dreams of Chang”), Sukhodol (1912; “Dry Valley”), Derevnya (1910; “The Village”), and Gospodin iz San-Frantsisko (1916; “The Gentleman from San Francisco”) show Bunin’s penchant for extreme precision of language, delicate description of nature, detailed psychological analysis, and masterly control of plot.",
+      "source": "B597"
+    },
+    {
+      "text": "（B597）：By the beginning of the 20th century, Bunin had become one of Russia’s most popular writers.",
+      "source": "B597"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "俄文本 Grammatika lyubvi（1929；英译 Grammar of Love，B597）。",
+      "中译名暂拟，中译本情况待核。"
+    ],
+    "order": "蒲宁的短篇之一。"
+  },
+  "pending": [
+    "中译名为暂拟，待核。",
+    "条目未载情节；本页为据 Britannica 全文重抓补建。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B597"
+  ],
+  "year_source": "B597",
+  "author_source": "B597",
+  "related_works": [
+    "antongnuofuka_pingguo",
+    "changdemeng",
+    "lunqikefu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "爱情学：一部短篇",
+    "steps": [
+      {
+        "title": "1929",
+        "text": "出版年份"
+      },
+      {
+        "title": "精确",
+        "text": "语言的极端精确"
+      },
+      {
+        "title": "心理",
+        "text": "细致的分析"
+      },
+      {
+        "title": "情节",
+        "text": "娴熟的掌控"
+      }
+    ]
+  }
+}
