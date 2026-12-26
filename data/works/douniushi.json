@@ -1,0 +1,96 @@
+{
+  "id": "douniushi",
+  "title": "斗牛士",
+  "original_title": "Les Bestiaires（英译 The Bullfighters）",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "mengtailang",
+  "author_name": "亨利·德·蒙泰朗",
+  "year_display": "1926年",
+  "year_sort": 1926,
+  "background": [
+    "条目称《斗牛士》（1926）是一部写斗牛的小说，记录了他在第一次世界大战前线的两年服役中找到的身体兴奋、英雄主义与战友之情，在和平时期狂热地寻找对应物的过程（B594）。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一个在和平时期寻找战争中之兴奋、英雄主义与战友之情的人（B594）。",
+    "条目未载人物与情节细节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载人物",
+      "identity": "小说人物",
+      "note": "条目未载具体人物，待核。"
+    }
+  ],
+  "themes": [
+    "斗牛：和平时期对战争经验的替代（B594）。",
+    "身体、英雄主义与战友之情（B594）。"
+  ],
+  "influence": [
+    {
+      "text": "《Henry de Montherlant — Encyclopaedia Britannica》（B594）：Les Bestiaires (1926; The Bullfighters), a novel about bullfighting, records his feverish search for the peacetime equivalents of the physical excitement, heroism, and comradeship he had found at the front during his two years of service in World War I.",
+      "source": "B594"
+    },
+    {
+      "text": "（B594）：Henry de Montherlant (born April 20, 1895, Paris, France—died Sept. 21, 1972, Paris) was a French novelist and dramatist whose stylistically concise works reflect his own egocentric and autocratic personality.",
+      "source": "B594"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载细节。"
+    ],
+    "editions": [
+      "法文本 Les Bestiaires（1926，B594）。",
+      "英译 The Bullfighters（B594）。",
+      "通行中译《斗牛士》（版本待核）。"
+    ],
+    "order": "早期小说中最有名的一部（通说）。"
+  },
+  "pending": [
+    "中译本版本待核。",
+    "条目未载人物与细节。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B594"
+  ],
+  "year_source": "B594",
+  "author_source": "B594",
+  "related_works": [
+    "malatesita",
+    "meng_mengtailang",
+    "neizhan_mengtailang"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "斗牛士：从战壕到斗牛场",
+    "root": {
+      "label": "两年服役"
+    },
+    "children": [
+      {
+        "label": "前线",
+        "sub": "兴奋、英雄与战友之情"
+      },
+      {
+        "label": "和平时期",
+        "sub": "寻找它们的对应物"
+      },
+      {
+        "label": "斗牛",
+        "sub": "狂热的追寻"
+      },
+      {
+        "label": "1926",
+        "sub": "出版年份"
+      }
+    ]
+  }
+}

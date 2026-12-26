@@ -1,0 +1,109 @@
+{
+  "id": "shaonvmen",
+  "title": "少女们",
+  "original_title": "Les Jeunes Filles／Pitié pour les femmes／Le Démon du bien／Les Lépreuses（英译两卷本题 The Girls: A Tetralogy of Novels）",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "系列小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "mengtailang",
+  "author_name": "亨利·德·蒙泰朗",
+  "year_display": "1936—1939年（四部曲）",
+  "year_sort": 1936,
+  "background": [
+    "条目称这四部曲是他小说创作的主要作品，成了轰动一时的丑闻之作（succès de scandale）；四部为《少女们》（Les Jeunes Filles）与《怜悯女人》（Pitié pour les femmes，均 1936）、《善的魔鬼》（Le Démon du bien，1937）、《麻风病人》（Les Lépreuses，1939），大部分以书信体写成；英译两卷本题作 The Girls: A Tetralogy of Novels（B594；各部中译名为暂拟）。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一个浪荡的小说家与他那些崇拜他的女性牺牲品之间的关系（B594）。",
+    "它颂扬肉体与艺术创造的乐趣，同时轻蔑地拒斥女性的占有欲与感伤（B594）。",
+    "条目未载各部的情节细节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "浪荡的小说家",
+      "identity": "男主人公",
+      "note": "条目所载：a libertine novelist（B594）。"
+    },
+    {
+      "name": "崇拜他的女人们",
+      "identity": "他的女性“牺牲品”",
+      "note": "条目所载：his adoring women victims（B594）。"
+    }
+  ],
+  "themes": [
+    "肉体与艺术创造的乐趣对女性的占有欲与感伤（B594）。",
+    "讽刺与厌女：条目称之为 sardonic and misogynistic（B594）。",
+    "书信体：四部大部分由书信写成（B594）。"
+  ],
+  "influence": [
+    {
+      "text": "《Henry de Montherlant — Encyclopaedia Britannica》（B594）：Montherlant’s major work of fiction is a cycle of four novels that became a succès de scandale. Written for the most part in letters, the tetralogy consists of Les Jeunes Filles and Pitié pour les femmes (both 1936; “The Girls” and “Pity for Women”), Le Démon du bien (1937; “The Demon of Good”), and Les Lépreuses (1939; “The Lepers”). (An English two-volume translation of the tetralogy was entitled The Girls: A Tetralogy of Novels.) This sardonic and misogynistic work describes the relationship between a libertine novelist and his adoring women victims. It exalts the pleasures of the body and of artistic creation while scornfully rejecting feminine possessiveness and sentiment.",
+      "source": "B594"
+    },
+    {
+      "text": "（B594）：A similar arrogantly virile outlook marks Montherlant’s one other novel of importance, L’Histoire d’Amour de la Rose de Sable (1954; Desert Love); this book is also highly critical of French colonial rule in North Africa.",
+      "source": "B594"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "篇幅大（四部），且以书信体为主。",
+      "对女性的态度带有明显的厌女色彩，需保持批判的阅读距离（据条目评语）。"
+    ],
+    "editions": [
+      "法文本四部（1936—1939，B594）。",
+      "英译两卷本 The Girls: A Tetralogy of Novels（B594）。",
+      "各部中译名为暂拟，中译本情况待核。"
+    ],
+    "order": "作者小说的代表作。"
+  },
+  "pending": [
+    "各部中译名为暂拟，待核；本页合并四部为一页（条目对四部一并描述）。",
+    "排序年取第一部出版的 1936。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B594"
+  ],
+  "year_source": "B594",
+  "author_source": "B594",
+  "related_works": [
+    "douniushi",
+    "malatesita",
+    "meng_mengtailang"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "少女们：四部曲",
+    "cards": [
+      {
+        "title": "少女们",
+        "text": "Les Jeunes Filles，1936"
+      },
+      {
+        "title": "怜悯女人",
+        "text": "Pitié pour les femmes，1936"
+      },
+      {
+        "title": "善的魔鬼",
+        "text": "Le Démon du bien，1937"
+      },
+      {
+        "title": "麻风病人",
+        "text": "Les Lépreuses，1939"
+      },
+      {
+        "title": "书信体",
+        "text": "大部分以书信写成"
+      },
+      {
+        "title": "丑闻之作",
+        "text": "一个浪荡小说家与他的崇拜者"
+      }
+    ]
+  }
+}

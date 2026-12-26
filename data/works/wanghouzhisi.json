@@ -1,0 +1,92 @@
+{
+  "id": "wanghouzhisi",
+  "title": "王后之死",
+  "original_title": "La Reine morte",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "历史剧",
+  "genre_group": "戏剧",
+  "language": "法语",
+  "author_id": "mengtailang",
+  "author_name": "亨利·德·蒙泰朗",
+  "year_display": "1942年后（年份条目未载）",
+  "year_sort": 1942,
+  "background": [
+    "条目称 1942 年之后蒙泰朗转向戏剧，以历史剧《王后之死》开其端（B594）。"
+  ],
+  "outline": [
+    "条目未载剧情，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载人物",
+      "identity": "剧中人物",
+      "note": "条目未载具体人物，待核。"
+    }
+  ],
+  "themes": [
+    "历史题材：转向戏剧的第一部（B594）。",
+    "条目未载主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Henry de Montherlant — Encyclopaedia Britannica》（B594）：After 1942 Montherlant turned to the theatre with the historical drama La Reine morte.",
+      "source": "B594"
+    },
+    {
+      "text": "（B594）：The summits of his dramatic production are Malatesta (1946), set in the Italian Renaissance; Le Maître de Santiago (1947), set in the Spanish Golden Age; Port-Royal (1954), a Jansenist drama set in a French convent at the end of the 17th century; La Ville dont le prince est un enfant (1951), set in a French Catholic college of the mid-1930s; and La Guerre civile (1965), set in Caesar’s Rome. All are dramas of character whose protagonists strive to hold to their high, sometimes perilously inflated, ideals of themselves. They reveal a preoccupation with pride and self-mastery as well as a dual attraction to sensual pleasure and the more austere forms of Christianity.",
+      "source": "B594"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载剧情。"
+    ],
+    "editions": [
+      "法文本 La Reine morte（年份条目未载，B594）。",
+      "中译名暂拟，中译本情况待核。"
+    ],
+    "order": "其剧作的起点。"
+  },
+  "pending": [
+    "中译名为暂拟，待核。",
+    "年份：条目只说“1942 年之后”，排序年 1942 为推定。",
+    "薄页：条目仅一句。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B594"
+  ],
+  "year_source": "B594",
+  "author_source": "B594",
+  "related_works": [
+    "douniushi",
+    "malatesita",
+    "meng_mengtailang"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "王后之死：转向戏剧的开端",
+    "steps": [
+      {
+        "title": "1942 年后",
+        "text": "转向戏剧"
+      },
+      {
+        "title": "历史剧",
+        "text": "条目所称的体裁"
+      },
+      {
+        "title": "开端",
+        "text": "以此剧开其端"
+      },
+      {
+        "title": "年份",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

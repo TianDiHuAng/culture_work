@@ -1,0 +1,95 @@
+{
+  "id": "shendiyage",
+  "title": "圣地亚哥骑士团团长",
+  "original_title": "Le Maître de Santiago",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "法语",
+  "author_id": "mengtailang",
+  "author_name": "亨利·德·蒙泰朗",
+  "year_display": "1947年",
+  "year_sort": 1947,
+  "background": [
+    "条目把《圣地亚哥骑士团团长》（1947）列为其戏剧创作的高峰之一，背景是西班牙黄金时代（B594）。"
+  ],
+  "outline": [
+    "条目未载剧情，本页不作补充。",
+    "条目对其剧作的总评是：都是性格剧，主人公努力坚守自己崇高的、有时膨胀到危险的自我理想；这些剧透露出对骄傲与自我掌控的专注，以及对感官享乐与更严苛的基督教形式的双重吸引（B594）。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载人物",
+      "identity": "剧中人物",
+      "note": "条目未载具体人物，待核。"
+    }
+  ],
+  "themes": [
+    "性格剧：主人公坚守崇高的自我理想（B594）。",
+    "西班牙黄金时代的背景（B594）。"
+  ],
+  "influence": [
+    {
+      "text": "《Henry de Montherlant — Encyclopaedia Britannica》（B594）：The summits of his dramatic production are Malatesta (1946), set in the Italian Renaissance; Le Maître de Santiago (1947), set in the Spanish Golden Age; Port-Royal (1954), a Jansenist drama set in a French convent at the end of the 17th century; La Ville dont le prince est un enfant (1951), set in a French Catholic college of the mid-1930s; and La Guerre civile (1965), set in Caesar’s Rome. All are dramas of character whose protagonists strive to hold to their high, sometimes perilously inflated, ideals of themselves. They reveal a preoccupation with pride and self-mastery as well as a dual attraction to sensual pleasure and the more austere forms of Christianity.",
+      "source": "B594"
+    },
+    {
+      "text": "（B594）：Henry de Montherlant (born April 20, 1895, Paris, France—died Sept. 21, 1972, Paris) was a French novelist and dramatist whose stylistically concise works reflect his own egocentric and autocratic personality.",
+      "source": "B594"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载剧情。"
+    ],
+    "editions": [
+      "法文本 Le Maître de Santiago（1947，B594）。",
+      "中译名暂拟，中译本情况待核。"
+    ],
+    "order": "其剧作的高峰之一。"
+  },
+  "pending": [
+    "中译名为暂拟（Le Maître 直译“大师、首领”），待核。",
+    "条目未载剧情。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B594"
+  ],
+  "year_source": "B594",
+  "author_source": "B594",
+  "related_works": [
+    "douniushi",
+    "malatesita",
+    "meng_mengtailang"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "圣地亚哥骑士团团长：戏剧创作的高峰之一",
+    "root": {
+      "label": "1947 年"
+    },
+    "children": [
+      {
+        "label": "背景",
+        "sub": "西班牙黄金时代"
+      },
+      {
+        "label": "性格剧",
+        "sub": "坚守崇高的自我理想"
+      },
+      {
+        "label": "主题",
+        "sub": "骄傲与自我掌控"
+      },
+      {
+        "label": "双重吸引",
+        "sub": "感官享乐与严苛基督教"
+      }
+    ]
+  }
+}

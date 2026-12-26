@@ -1,0 +1,92 @@
+{
+  "id": "zaojiandehuangang",
+  "title": "早晨的换岗",
+  "original_title": "La Relève du matin",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "散文集",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "mengtailang",
+  "author_name": "亨利·德·蒙泰朗",
+  "year_display": "1920年",
+  "year_sort": 1920,
+  "background": [
+    "条目称他的早期作品取材于个人经历：《早晨的换岗》（1920）追写他天主教中学时代紧张而炽烈的内心生活（B594）。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：对天主教中学时代紧张内心生活的追忆（B594）。",
+    "条目未载篇章与细节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "作者少年时代的影子",
+      "identity": "叙述的中心",
+      "note": "据条目“取材于个人经历”概括，具体人物条目未载，待核。"
+    }
+  ],
+  "themes": [
+    "天主教中学时代的内心生活（B594）。",
+    "个人经历作为早期作品的素材（B594）。"
+  ],
+  "influence": [
+    {
+      "text": "《Henry de Montherlant — Encyclopaedia Britannica》（B594）：La Relève du matin (1920) evokes the intense inner life of his Catholic schooldays",
+      "source": "B594"
+    },
+    {
+      "text": "（B594）：Henry de Montherlant (born April 20, 1895, Paris, France—died Sept. 21, 1972, Paris) was a French novelist and dramatist whose stylistically concise works reflect his own egocentric and autocratic personality.",
+      "source": "B594"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "法文本 La Relève du matin（1920，B594）。",
+      "中译名暂拟，中译本情况待核。"
+    ],
+    "order": "作者的第一部作品，了解其起点。"
+  },
+  "pending": [
+    "中译名为暂拟，待核；体裁条目未载，据通行介绍暂定为散文集，待核。",
+    "条目未载内容。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B594"
+  ],
+  "year_source": "B594",
+  "author_source": "B594",
+  "related_works": [
+    "douniushi",
+    "malatesita",
+    "meng_mengtailang"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "早晨的换岗：取材于个人经历",
+    "steps": [
+      {
+        "title": "天主教中学",
+        "text": "少年时代的学校"
+      },
+      {
+        "title": "内心生活",
+        "text": "紧张而炽烈"
+      },
+      {
+        "title": "1920",
+        "text": "出版年份"
+      },
+      {
+        "title": "个人经历",
+        "text": "早期作品的共同素材"
+      }
+    ]
+  }
+}

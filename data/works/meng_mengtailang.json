@@ -1,0 +1,93 @@
+{
+  "id": "meng_mengtailang",
+  "title": "梦",
+  "original_title": "Le Songe（英译 The Dream）",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "mengtailang",
+  "author_name": "亨利·德·蒙泰朗",
+  "year_display": "1922年",
+  "year_sort": 1922,
+  "background": [
+    "条目称《梦》（1922）是一部半自传性的战争小说，把男性的勇气与自我牺牲同女性的感伤加以对照；他的早期作品都取材于个人经历（B594）。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：男性的勇气与自我牺牲同女性的感伤之间的对照（B594）。",
+    "条目未载人物与情节细节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "作者的分身",
+      "identity": "半自传作品的主人公",
+      "note": "据条目 semiautobiographical 一语概括，具体人物条目未载，待核。"
+    }
+  ],
+  "themes": [
+    "男性的勇气与自我牺牲对女性的感伤（B594）。",
+    "战争经验（B594）。"
+  ],
+  "influence": [
+    {
+      "text": "《Henry de Montherlant — Encyclopaedia Britannica》（B594）：Le Songe (1922; The Dream), a semiautobiographical war novel, contrasts masculine courage and self-sacrifice with feminine sentimentality.",
+      "source": "B594"
+    },
+    {
+      "text": "（B594）：Henry de Montherlant (born April 20, 1895, Paris, France—died Sept. 21, 1972, Paris) was a French novelist and dramatist whose stylistically concise works reflect his own egocentric and autocratic personality.",
+      "source": "B594"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载细节。"
+    ],
+    "editions": [
+      "法文本 Le Songe（1922，B594）。",
+      "英译 The Dream（B594）。",
+      "通行中译《梦》（版本待核）。"
+    ],
+    "order": "早期代表作。"
+  },
+  "pending": [
+    "中译本版本待核。",
+    "条目未载人物与细节。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B594"
+  ],
+  "year_source": "B594",
+  "author_source": "B594",
+  "related_works": [
+    "douniushi",
+    "malatesita",
+    "neizhan_mengtailang"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "梦：两种气质的对照",
+    "steps": [
+      {
+        "title": "男性",
+        "text": "勇气与自我牺牲"
+      },
+      {
+        "title": "女性",
+        "text": "感伤（条目语）"
+      },
+      {
+        "title": "半自传",
+        "text": "以战争为题材的小说"
+      },
+      {
+        "title": "1922",
+        "text": "出版年份"
+      }
+    ]
+  }
+}
