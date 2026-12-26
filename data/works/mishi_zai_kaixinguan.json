@@ -1,0 +1,100 @@
+{
+  "id": "mishi_zai_kaixinguan",
+  "title": "迷失在开心馆",
+  "original_title": "Lost in the Funhouse",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "短篇作品集",
+  "genre_group": "故事集",
+  "language": "英语",
+  "author_id": "yuehan_basi",
+  "author_name": "约翰·巴斯",
+  "year_display": "1968年",
+  "year_sort": 1968,
+  "background": [
+    "Britannica 条目载：巴斯的作品《迷失在开心馆》（Lost in the Funhouse，1968）由短小的实验性作品组成，其中一部分是为演出而作的，中间穿插着取材于他自己童年的短篇（B657）。"
+  ],
+  "outline": [
+    "由短小的实验性作品组成，1968 年出版（B657）。",
+    "一部分为演出而作（B657）。",
+    "穿插取材于作者自己童年的短篇（B657）。",
+    "其后是《奇美拉》（1972）与《书信》（1979）（B657）。"
+  ],
+  "characters": [
+    {
+      "name": "约翰·巴斯",
+      "identity": "作者",
+      "note": "实验小说家（B657）"
+    }
+  ],
+  "themes": [
+    "实验性的形式（B657）。",
+    "童年的回忆（B657）。"
+  ],
+  "influence": [
+    {
+      "text": "《John Barth — Encyclopaedia Britannica》（B657）：His work Lost in the Funhouse (1968) consists of short, experimental pieces, some designed for performance, interspersed with short stories based on his own childhood.",
+      "source": "B657"
+    },
+    {
+      "text": "Giles Goat-Boy (1966) is a bizarre tale of the career of a mythical hero and religious prophet, set in a satirical microcosm of vast, computer-run universities. His work Lost in the Funhouse (1968) consists of short, experimental pieces, some designed for performance, interspersed with short stories based on his own childhood. It was followed by Chimera (1972), a volume of three novellas, and Letters (1979), an experimental novel. The novels Sabbatical (1982) and The Tidewater Tales (1987) are more traditional narratives. Once Upon a Time: A Floating Opera (1994) combined the genres of novel and memoir in the form of a three-act opera. The novel Coming Soon!!! (2001) revisits The Floating Opera and is arguably Barth’s most conspicuously self-conscious work. The Book of Ten Nights and a Night (2004) and The Development (2008) are collections of interconnected short stories. Every Third Thought: A Novel in Five Seasons (2011) features a character from The Development who injures his head and then, with each change of the seasons, experiences moments from his past as if they are taking place in the present. Collected Stories appeared in 2015.",
+      "source": "B657"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Lost in the Funhouse（1968，B657）。"
+    ],
+    "order": "可接在《羊童贾尔斯》之后读（B657）。"
+  },
+  "pending": [
+    "条目未载各篇篇目，中译名从通行译名。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B657"
+  ],
+  "year_source": "B657",
+  "author_source": "B657",
+  "related_works": [
+    "chaoshui_gushi",
+    "congqian_piaofu_de_geju",
+    "gengduo_de_xingqiwu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《迷失在开心馆》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "短小的实验性作品"
+      },
+      {
+        "title": "年份",
+        "text": "1968 年"
+      },
+      {
+        "title": "所含",
+        "text": "一部分为演出而作"
+      },
+      {
+        "title": "所含",
+        "text": "取材于作者童年的短篇"
+      },
+      {
+        "title": "其后",
+        "text": "《奇美拉》（1972）"
+      },
+      {
+        "title": "其后",
+        "text": "《书信》（1979）"
+      }
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "yancao_jingjiren",
+  "title": "烟草经纪人",
+  "original_title": "The Sot-Weed Factor",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "yuehan_basi",
+  "author_name": "约翰·巴斯",
+  "year_display": "1960年",
+  "year_sort": 1960,
+  "background": [
+    "Britannica 条目载：在《烟草经纪人》（The Sot-Weed Factor，1960）中，巴斯抛弃了现实主义和现代背景；这是一部流浪汉体传奇故事，把马里兰州的早期历史加以滑稽化，并戏仿 18 世纪的英国小说（B657）。",
+    "此书与前两部小说 1967 年都出了修订版（B657）。"
+  ],
+  "outline": [
+    "长篇小说，1960 年出版（B657）。",
+    "作者由此抛弃现实主义与现代背景（B657）。",
+    "流浪汉体故事，滑稽化马里兰早期历史并戏仿 18 世纪英国小说（B657）。",
+    "1967 年出修订版（B657）。"
+  ],
+  "characters": [
+    {
+      "name": "主人公",
+      "identity": "人物",
+      "note": "流浪汉体故事的主人公，条目未具名（B657）"
+    }
+  ],
+  "themes": [
+    "历史的滑稽化（B657）。",
+    "对 18 世纪英国小说的戏仿（B657）。"
+  ],
+  "influence": [
+    {
+      "text": "《John Barth — Encyclopaedia Britannica》（B657）：Barth forsook realism and modern settings in The Sot-Weed Factor (1960), a picaresque tale that burlesques the early history of Maryland and parodies the 18th-century English novel. All three novels appeared in revised editions in 1967.",
+      "source": "B657"
+    },
+    {
+      "text": "Barth’s first two novels, The Floating Opera (1956) and The End of the Road (1958), describe characters burdened by a sense of the futility of all action and the effects of these characters upon the less self-conscious, more active people around them. Barth forsook realism and modern settings in The Sot-Weed Factor (1960), a picaresque tale that burlesques the early history of Maryland and parodies the 18th-century English novel. All three novels appeared in revised editions in 1967.",
+      "source": "B657"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Sot-Weed Factor（1960；修订版 1967，B657）。"
+    ],
+    "order": "可接在头两部小说之后读（B657）。"
+  },
+  "pending": [
+    "条目未载具体情节，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B657"
+  ],
+  "year_source": "B657",
+  "author_source": "B657",
+  "related_works": [
+    "chaoshui_gushi",
+    "congqian_piaofu_de_geju",
+    "gengduo_de_xingqiwu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《烟草经纪人》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "流浪汉体传奇故事"
+      },
+      {
+        "title": "所弃",
+        "text": "现实主义与现代背景"
+      },
+      {
+        "title": "所为",
+        "text": "滑稽化马里兰早期历史"
+      },
+      {
+        "title": "所为",
+        "text": "戏仿 18 世纪英国小说"
+      }
+    ]
+  }
+}

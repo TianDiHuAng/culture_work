@@ -1,0 +1,96 @@
+{
+  "id": "xingqiwu_zhi_shu",
+  "title": "星期五之书",
+  "original_title": "The Friday Book",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "yuehan_basi",
+  "author_name": "约翰·巴斯",
+  "year_display": "1984年",
+  "year_sort": 1984,
+  "background": [
+    "Britannica 条目载：巴斯还出版过多卷随笔与非虚构作品，其中有《星期五之书》（The Friday Book，1984）、《更多的星期五》（1995）与《最后的星期五》（2012）（B657）。"
+  ],
+  "outline": [
+    "随笔与非虚构作品集，1984 年出版（B657）。",
+    "其后有《更多的星期五》（1995）与《最后的星期五》（2012）（B657）。",
+    "具体篇目条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "约翰·巴斯",
+      "identity": "作者",
+      "note": "随笔与小说兼写（B657）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅列书名与年份。"
+  ],
+  "influence": [
+    {
+      "text": "《John Barth — Encyclopaedia Britannica》（B657）：Barth also published several volumes of essays and other nonfiction writings. These included The Friday Book (1984), Further Fridays (1995), and Final Fridays (2012).",
+      "source": "B657"
+    },
+    {
+      "text": "Barth also published several volumes of essays and other nonfiction writings. These included The Friday Book (1984), Further Fridays (1995), and Final Fridays (2012).",
+      "source": "B657"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Friday Book（1984，B657）。"
+    ],
+    "order": "可与其小说并读（B657）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B657"
+  ],
+  "year_source": "B657",
+  "author_source": "B657",
+  "related_works": [
+    "chaoshui_gushi",
+    "congqian_piaofu_de_geju",
+    "gengduo_de_xingqiwu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《星期五之书》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "随笔与非虚构作品集"
+      },
+      {
+        "title": "年份",
+        "text": "1984 年"
+      },
+      {
+        "title": "其后",
+        "text": "《更多的星期五》（1995）"
+      },
+      {
+        "title": "再后",
+        "text": "《最后的星期五》（2012）"
+      },
+      {
+        "title": "篇目",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

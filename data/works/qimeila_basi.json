@@ -1,0 +1,96 @@
+{
+  "id": "qimeila_basi",
+  "title": "奇美拉",
+  "original_title": "Chimera",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "中篇小说集",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "yuehan_basi",
+  "author_name": "约翰·巴斯",
+  "year_display": "1972年",
+  "year_sort": 1972,
+  "background": [
+    "Britannica 条目载：《迷失在开心馆》之后是《奇美拉》（Chimera，1972），这是一部收有三部中篇小说的书（B657）。"
+  ],
+  "outline": [
+    "收三部中篇小说，1972 年出版（B657）。",
+    "继 1968 年的《迷失在开心馆》之后（B657）。",
+    "各篇内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "约翰·巴斯",
+      "identity": "作者",
+      "note": "小说家（B657）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅列体裁与年份。"
+  ],
+  "influence": [
+    {
+      "text": "《John Barth — Encyclopaedia Britannica》（B657）：It was followed by Chimera (1972), a volume of three novellas, and Letters (1979), an experimental novel.",
+      "source": "B657"
+    },
+    {
+      "text": "Giles Goat-Boy (1966) is a bizarre tale of the career of a mythical hero and religious prophet, set in a satirical microcosm of vast, computer-run universities. His work Lost in the Funhouse (1968) consists of short, experimental pieces, some designed for performance, interspersed with short stories based on his own childhood. It was followed by Chimera (1972), a volume of three novellas, and Letters (1979), an experimental novel. The novels Sabbatical (1982) and The Tidewater Tales (1987) are more traditional narratives. Once Upon a Time: A Floating Opera (1994) combined the genres of novel and memoir in the form of a three-act opera. The novel Coming Soon!!! (2001) revisits The Floating Opera and is arguably Barth’s most conspicuously self-conscious work. The Book of Ten Nights and a Night (2004) and The Development (2008) are collections of interconnected short stories. Every Third Thought: A Novel in Five Seasons (2011) features a character from The Development who injures his head and then, with each change of the seasons, experiences moments from his past as if they are taking place in the present. Collected Stories appeared in 2015.",
+      "source": "B657"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Chimera（1972，B657）。"
+    ],
+    "order": "可接在《迷失在开心馆》之后读（B657）。"
+  },
+  "pending": [
+    "条目仅列体裁与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B657"
+  ],
+  "year_source": "B657",
+  "author_source": "B657",
+  "related_works": [
+    "chaoshui_gushi",
+    "congqian_piaofu_de_geju",
+    "gengduo_de_xingqiwu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《奇美拉》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "三部中篇小说合集"
+      },
+      {
+        "title": "年份",
+        "text": "1972 年"
+      },
+      {
+        "title": "位置",
+        "text": "继《迷失在开心馆》之后"
+      },
+      {
+        "title": "其后",
+        "text": "实验小说《书信》（1979）"
+      },
+      {
+        "title": "篇目",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "mei_disange_niantou",
+  "title": "每第三个念头：五季小说",
+  "original_title": "Every Third Thought: A Novel in Five Seasons",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "yuehan_basi",
+  "author_name": "约翰·巴斯",
+  "year_display": "2011年",
+  "year_sort": 2011,
+  "background": [
+    "Britannica 条目载：长篇小说《每第三个念头：五季小说》（Every Third Thought: A Novel in Five Seasons，2011）的主人公是《开发区》中的人物，他头部受伤之后，每逢季节变换，便把过去的时刻当作正在发生的事情来体验（B657）。"
+  ],
+  "outline": [
+    "长篇小说，2011 年出版（B657）。",
+    "主人公取自 2008 年的《开发区》（B657）。",
+    "主人公头部受伤后，每逢换季便重温过去的时刻（B657）。",
+    "书题称之为“一部五个季节的小说”（B657）。"
+  ],
+  "characters": [
+    {
+      "name": "主人公",
+      "identity": "人物",
+      "note": "取自《开发区》，头部受伤后每逢换季便重温过去，条目未具名（B657）"
+    }
+  ],
+  "themes": [
+    "记忆与当下（B657）。",
+    "季节的更替（B657）。"
+  ],
+  "influence": [
+    {
+      "text": "《John Barth — Encyclopaedia Britannica》（B657）：Every Third Thought: A Novel in Five Seasons (2011) features a character from The Development who injures his head and then, with each change of the seasons, experiences moments from his past as if they are taking place in the present.",
+      "source": "B657"
+    },
+    {
+      "text": "Giles Goat-Boy (1966) is a bizarre tale of the career of a mythical hero and religious prophet, set in a satirical microcosm of vast, computer-run universities. His work Lost in the Funhouse (1968) consists of short, experimental pieces, some designed for performance, interspersed with short stories based on his own childhood. It was followed by Chimera (1972), a volume of three novellas, and Letters (1979), an experimental novel. The novels Sabbatical (1982) and The Tidewater Tales (1987) are more traditional narratives. Once Upon a Time: A Floating Opera (1994) combined the genres of novel and memoir in the form of a three-act opera. The novel Coming Soon!!! (2001) revisits The Floating Opera and is arguably Barth’s most conspicuously self-conscious work. The Book of Ten Nights and a Night (2004) and The Development (2008) are collections of interconnected short stories. Every Third Thought: A Novel in Five Seasons (2011) features a character from The Development who injures his head and then, with each change of the seasons, experiences moments from his past as if they are taking place in the present. Collected Stories appeared in 2015.",
+      "source": "B657"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Every Third Thought: A Novel in Five Seasons（2011，B657）。"
+    ],
+    "order": "可先读《开发区》（B657）。"
+  },
+  "pending": [
+    "条目仅列一段描述，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B657"
+  ],
+  "year_source": "B657",
+  "author_source": "B657",
+  "related_works": [
+    "chaoshui_gushi",
+    "congqian_piaofu_de_geju",
+    "gengduo_de_xingqiwu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《每第三个念头》",
+    "steps": [
+      {
+        "title": "人物",
+        "text": "取自《开发区》"
+      },
+      {
+        "title": "遭遇",
+        "text": "头部受伤"
+      },
+      {
+        "title": "此后",
+        "text": "每逢换季便重温过去"
+      },
+      {
+        "title": "形式",
+        "text": "一部五个季节的小说"
+      }
+    ]
+  }
+}

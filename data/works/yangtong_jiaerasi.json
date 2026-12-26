@@ -1,0 +1,100 @@
+{
+  "id": "yangtong_jiaerasi",
+  "title": "羊童贾尔斯",
+  "original_title": "Giles Goat-Boy",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "yuehan_basi",
+  "author_name": "约翰·巴斯",
+  "year_display": "1966年",
+  "year_sort": 1966,
+  "background": [
+    "Britannica 条目载：《羊童贾尔斯》（Giles Goat-Boy，1966）是一个离奇的故事，写一位神话式的英雄兼宗教先知的事业，背景是由计算机运转的巨型大学所构成的讽刺性缩影（B657）。"
+  ],
+  "outline": [
+    "长篇小说，1966 年出版（B657）。",
+    "写一位神话式的英雄兼宗教先知的事业（B657）。",
+    "背景是由计算机运转的巨型大学的讽刺性缩影（B657）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "贾尔斯",
+      "identity": "主人公",
+      "note": "神话式的英雄兼宗教先知，即“羊童”（B657）"
+    }
+  ],
+  "themes": [
+    "英雄事业（B657）。",
+    "对大学与技术的讽刺（B657）。"
+  ],
+  "influence": [
+    {
+      "text": "《John Barth — Encyclopaedia Britannica》（B657）：Giles Goat-Boy (1966) is a bizarre tale of the career of a mythical hero and religious prophet, set in a satirical microcosm of vast, computer-run universities.",
+      "source": "B657"
+    },
+    {
+      "text": "Giles Goat-Boy (1966) is a bizarre tale of the career of a mythical hero and religious prophet, set in a satirical microcosm of vast, computer-run universities. His work Lost in the Funhouse (1968) consists of short, experimental pieces, some designed for performance, interspersed with short stories based on his own childhood. It was followed by Chimera (1972), a volume of three novellas, and Letters (1979), an experimental novel. The novels Sabbatical (1982) and The Tidewater Tales (1987) are more traditional narratives. Once Upon a Time: A Floating Opera (1994) combined the genres of novel and memoir in the form of a three-act opera. The novel Coming Soon!!! (2001) revisits The Floating Opera and is arguably Barth’s most conspicuously self-conscious work. The Book of Ten Nights and a Night (2004) and The Development (2008) are collections of interconnected short stories. Every Third Thought: A Novel in Five Seasons (2011) features a character from The Development who injures his head and then, with each change of the seasons, experiences moments from his past as if they are taking place in the present. Collected Stories appeared in 2015.",
+      "source": "B657"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Giles Goat-Boy（1966，B657）。"
+    ],
+    "order": "可接在《烟草经纪人》之后读（B657）。"
+  },
+  "pending": [
+    "条目未载具体情节，中译名从通行译名。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B657"
+  ],
+  "year_source": "B657",
+  "author_source": "B657",
+  "related_works": [
+    "chaoshui_gushi",
+    "congqian_piaofu_de_geju",
+    "gengduo_de_xingqiwu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《羊童贾尔斯》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "年份",
+        "text": "1966 年"
+      },
+      {
+        "title": "主人公",
+        "text": "神话式的英雄与宗教先知"
+      },
+      {
+        "title": "背景",
+        "text": "由计算机运转的巨型大学的讽刺缩影"
+      },
+      {
+        "title": "性质",
+        "text": "一个离奇的故事"
+      },
+      {
+        "title": "其后",
+        "text": "《迷失在开心馆》（1968）"
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "lu_de_jintou_basi",
+  "title": "路的尽头",
+  "original_title": "The End of the Road",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "yuehan_basi",
+  "author_name": "约翰·巴斯",
+  "year_display": "1958年",
+  "year_sort": 1958,
+  "background": [
+    "Britannica 条目载：巴斯的头两部小说《漂浮的歌剧》（1956）与《路的尽头》（The End of the Road，1958）写的是背负着“一切行动皆属徒劳”之感的人物，以及这些人物对身边那些较少自省、更为积极的人所产生的影响（B657）。",
+    "此书 1967 年出了修订版（B657）。"
+  ],
+  "outline": [
+    "作者的第二部小说，1958 年出版（B657）。",
+    "写背负“一切行动皆徒劳”之感的人物及其对身边人的影响（B657）。",
+    "1967 年出修订版（B657）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "主人公",
+      "identity": "人物",
+      "note": "背负一切行动皆徒劳之感，条目未具名（B657）"
+    }
+  ],
+  "themes": [
+    "一切行动的徒劳（B657）。",
+    "自省者与行动者（B657）。"
+  ],
+  "influence": [
+    {
+      "text": "《John Barth — Encyclopaedia Britannica》（B657）：Barth’s first two novels, The Floating Opera (1956) and The End of the Road (1958), describe characters burdened by a sense of the futility of all action and the effects of these characters upon the less self-conscious, more active people around them.",
+      "source": "B657"
+    },
+    {
+      "text": "Barth’s first two novels, The Floating Opera (1956) and The End of the Road (1958), describe characters burdened by a sense of the futility of all action and the effects of these characters upon the less self-conscious, more active people around them. Barth forsook realism and modern settings in The Sot-Weed Factor (1960), a picaresque tale that burlesques the early history of Maryland and parodies the 18th-century English novel. All three novels appeared in revised editions in 1967.",
+      "source": "B657"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The End of the Road（1958；修订版 1967，B657）。"
+    ],
+    "order": "可与《漂浮的歌剧》并读（B657）。"
+  },
+  "pending": [
+    "条目未载具体情节，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B657"
+  ],
+  "year_source": "B657",
+  "author_source": "B657",
+  "related_works": [
+    "chaoshui_gushi",
+    "congqian_piaofu_de_geju",
+    "gengduo_de_xingqiwu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《路的尽头》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "年份",
+        "text": "1958 年"
+      },
+      {
+        "title": "地位",
+        "text": "作者的第二部小说"
+      },
+      {
+        "title": "所写",
+        "text": "背负“一切行动皆徒劳”之感的人物"
+      },
+      {
+        "title": "其前",
+        "text": "《漂浮的歌剧》（1956）"
+      },
+      {
+        "title": "修订",
+        "text": "1967 年出修订版"
+      }
+    ]
+  }
+}

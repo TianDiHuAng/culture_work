@@ -1,0 +1,100 @@
+{
+  "id": "congqian_piaofu_de_geju",
+  "title": "从前：一部漂浮的歌剧",
+  "original_title": "Once Upon a Time: A Floating Opera",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "yuehan_basi",
+  "author_name": "约翰·巴斯",
+  "year_display": "1994年",
+  "year_sort": 1994,
+  "background": [
+    "Britannica 条目载：《从前：一部漂浮的歌剧》（Once Upon a Time: A Floating Opera，1994）以三幕歌剧的形式把小说与回忆录两种体裁结合在一起（B657）。"
+  ],
+  "outline": [
+    "1994 年出版（B657）。",
+    "结合了小说与回忆录两种体裁（B657）。",
+    "形式是一部三幕歌剧（B657）。",
+    "具体内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "约翰·巴斯",
+      "identity": "作者与回忆者",
+      "note": "书中结合了小说与回忆录（B657）"
+    }
+  ],
+  "themes": [
+    "小说与回忆录之间（B657）。",
+    "歌剧的形式（B657）。"
+  ],
+  "influence": [
+    {
+      "text": "《John Barth — Encyclopaedia Britannica》（B657）：Once Upon a Time: A Floating Opera (1994) combined the genres of novel and memoir in the form of a three-act opera.",
+      "source": "B657"
+    },
+    {
+      "text": "Giles Goat-Boy (1966) is a bizarre tale of the career of a mythical hero and religious prophet, set in a satirical microcosm of vast, computer-run universities. His work Lost in the Funhouse (1968) consists of short, experimental pieces, some designed for performance, interspersed with short stories based on his own childhood. It was followed by Chimera (1972), a volume of three novellas, and Letters (1979), an experimental novel. The novels Sabbatical (1982) and The Tidewater Tales (1987) are more traditional narratives. Once Upon a Time: A Floating Opera (1994) combined the genres of novel and memoir in the form of a three-act opera. The novel Coming Soon!!! (2001) revisits The Floating Opera and is arguably Barth’s most conspicuously self-conscious work. The Book of Ten Nights and a Night (2004) and The Development (2008) are collections of interconnected short stories. Every Third Thought: A Novel in Five Seasons (2011) features a character from The Development who injures his head and then, with each change of the seasons, experiences moments from his past as if they are taking place in the present. Collected Stories appeared in 2015.",
+      "source": "B657"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Once Upon a Time: A Floating Opera（1994，B657）。"
+    ],
+    "order": "可与 1956 年的《漂浮的歌剧》对读（B657）。"
+  },
+  "pending": [
+    "条目仅列体裁与形式，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B657"
+  ],
+  "year_source": "B657",
+  "author_source": "B657",
+  "related_works": [
+    "chaoshui_gushi",
+    "gengduo_de_xingqiwu",
+    "jijiang_shangying"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《从前：一部漂浮的歌剧》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "小说与回忆录的结合"
+      },
+      {
+        "title": "年份",
+        "text": "1994 年"
+      },
+      {
+        "title": "形式",
+        "text": "三幕歌剧"
+      },
+      {
+        "title": "重拾",
+        "text": "1956 年的《漂浮的歌剧》"
+      },
+      {
+        "title": "其后",
+        "text": "《即将上映！！！》（2001）"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

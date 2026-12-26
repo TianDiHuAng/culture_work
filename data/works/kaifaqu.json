@@ -1,0 +1,97 @@
+{
+  "id": "kaifaqu",
+  "title": "开发区",
+  "original_title": "The Development",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "英语",
+  "author_id": "yuehan_basi",
+  "author_name": "约翰·巴斯",
+  "year_display": "2008年",
+  "year_sort": 2008,
+  "background": [
+    "Britannica 条目载：《十夜零一夜之书》（2004）与《开发区》（The Development，2008）都是相互关联的短篇故事集（B657）。",
+    "2011 年的长篇小说《每第三个念头：五季小说》的主人公即取自《开发区》（B657）。"
+  ],
+  "outline": [
+    "相互关联的短篇故事集，2008 年出版（B657）。",
+    "与 2004 年的《十夜零一夜之书》同类（B657）。",
+    "其中一位人物后来成为《每第三个念头》的主人公（B657）。",
+    "各篇内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "受伤的人物",
+      "identity": "书中人物",
+      "note": "条目未具名，头部受伤后成为《每第三个念头》的主人公（B657）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "故事之间的关联（B657）。"
+  ],
+  "influence": [
+    {
+      "text": "《John Barth — Encyclopaedia Britannica》（B657）：The Book of Ten Nights and a Night (2004) and The Development (2008) are collections of interconnected short stories.",
+      "source": "B657"
+    },
+    {
+      "text": "Every Third Thought: A Novel in Five Seasons (2011) features a character from The Development who injures his head and then, with each change of the seasons, experiences moments from his past as if they are taking place in the present.",
+      "source": "B657"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Development（2008，B657）。"
+    ],
+    "order": "可与《十夜零一夜之书》并读，再读《每第三个念头》（B657）。"
+  },
+  "pending": [
+    "条目仅列书名与一句描述，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B657"
+  ],
+  "year_source": "B657",
+  "author_source": "B657",
+  "related_works": [
+    "chaoshui_gushi",
+    "congqian_piaofu_de_geju",
+    "gengduo_de_xingqiwu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《开发区》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "相互关联的短篇集"
+      },
+      {
+        "title": "年份",
+        "text": "2008 年"
+      },
+      {
+        "title": "同类",
+        "text": "《十夜零一夜之书》（2004）"
+      },
+      {
+        "title": "延伸",
+        "text": "《每第三个念头》取其中人物"
+      },
+      {
+        "title": "篇目",
+        "text": "条目未载"
+      }
+    ]
+  }
+}
