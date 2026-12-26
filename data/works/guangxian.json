@@ -1,0 +1,106 @@
+{
+  "id": "guangxian",
+  "title": "光弦",
+  "original_title": "Struna światła（英译 “Chord of Light”）",
+  "region": "波兰",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "波兰语",
+  "author_id": "zhibigeniefu_hebote",
+  "author_name": "兹比格涅夫·赫伯特",
+  "year_display": "1956年",
+  "year_sort": 1956,
+  "background": [
+    "条目载：赫伯特的第一部诗集《光弦》（Struna światła，1956；英译 “Chord of Light”）出版；此前 1949 至 1954 年社会主义现实主义在波兰是强制规定，他很少发表诗作（B605）。",
+    "1955 年他开始与文学评论刊物《创作》长期合作；次年这部诗集问世（B605）。",
+    "条目未载集内诗篇，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：他的第一部诗集，1956 年出版（B605）。",
+    "它出现在多年少作之后的转折点上（B605）。",
+    "条目未载集内诗篇，待核。"
+  ],
+  "characters": [
+    {
+      "name": "兹比格涅夫·赫伯特",
+      "identity": "作者",
+      "note": "条目称他是二战后一代最主要的波兰诗人之一（B605）。"
+    }
+  ],
+  "themes": [
+    "反讽的道德主义（B605）。",
+    "条目未载集内主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Zbigniew Herbert — Encyclopaedia Britannica》（B605）：Herbert’s first collection of poems, Struna światła (1956; “Chord of Light”), was followed by Hermes, pies i gwiazda (1957; “Hermes, a Dog and a Star”), Studium przedmiotu (1961; “A Study of the Object”), and such later volumes as Pan Cogito (1974; Mr. Cogito) and Raport z oblężonego miasta (1983; Report from the Besieged City and Other Poems).",
+      "source": "B605"
+    },
+    {
+      "text": "He published little poetry in 1949–54, when Socialist Realism was mandatory in Poland, but in 1955 he began a long association with the literary review Twórczość (“Creation”).",
+      "source": "B605"
+    },
+    {
+      "text": "Herbert’s poetry expresses an ironic moralism in free verse laden with classical and other historical allusions.",
+      "source": "B605"
+    },
+    {
+      "text": "（B605）：Zbigniew Herbert (born October 29, 1924, Lwów, Poland [now Lviv, Ukraine]—died July 28, 1998, Warsaw) was one of the leading Polish poets of the post-World War II generation.",
+      "source": "B605"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "波兰文本 Struna światła（1956；英译 “Chord of Light”，B605）。",
+      "通行中译《光弦》（译名暂拟，版本待核）。"
+    ],
+    "order": "可依次读他 1950 至 60 年代的三部诗集。"
+  },
+  "pending": [
+    "条目未载集内诗篇与篇幅。",
+    "中译名《光弦》为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B605"
+  ],
+  "year_source": "B605",
+  "author_source": "B605",
+  "related_works": [
+    "heermosi_gou_xing",
+    "huayuanli_de_yemanren",
+    "kejituo_xiansheng"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "光弦：第一部诗集",
+    "root": {
+      "label": "1956 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "第一部诗集"
+      },
+      {
+        "label": "年份",
+        "sub": "1956 年"
+      },
+      {
+        "label": "前此",
+        "sub": "多年少作"
+      },
+      {
+        "label": "作者",
+        "sub": "兹比格涅夫·赫伯特"
+      }
+    ]
+  }
+}

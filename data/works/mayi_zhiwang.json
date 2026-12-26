@@ -1,0 +1,105 @@
+{
+  "id": "mayi_zhiwang",
+  "title": "蚂蚁之王：神话随笔",
+  "original_title": "The King of the Ants: Mythological Essays",
+  "region": "波兰",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "波兰语",
+  "author_id": "zhibigeniefu_hebote",
+  "author_name": "兹比格涅夫·赫伯特",
+  "year_display": "1999年",
+  "year_sort": 1999,
+  "background": [
+    "条目载：《蚂蚁之王：神话随笔》（The King of the Ants: Mythological Essays，1999）收了他的部分随笔（B605）。",
+    "这是他 1998 年去世后出版的集子；条目未载篇目，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：1999 年出版的随笔集（B605）。",
+    "它收入作者的部分随笔（B605）。",
+    "条目未载篇目，待核。"
+  ],
+  "characters": [
+    {
+      "name": "兹比格涅夫·赫伯特",
+      "identity": "作者",
+      "note": "条目说他的随笔唤起古代最好的传统（B605）。"
+    }
+  ],
+  "themes": [
+    "希腊罗马神话（B605）。",
+    "条目未载具体论题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Zbigniew Herbert — Encyclopaedia Britannica》（B605）：The King of the Ants: Mythological Essays (1999) comprises some of his essays.",
+      "source": "B605"
+    },
+    {
+      "text": "Herbert’s poetry and his essays evoke the best traditions of antiquity, relating them to modern times in an inspiring way and showing the sources of European civilization reaching back to Greek and Roman mythology as relevant factors of modern philosophy, art, and literature.",
+      "source": "B605"
+    },
+    {
+      "text": "English translations of his poems appear in Elegy for the Departure and Other Poems and in Selected Poems (1968 and 1977).",
+      "source": "B605"
+    },
+    {
+      "text": "（B605）：Zbigniew Herbert (born October 29, 1924, Lwów, Poland [now Lviv, Ukraine]—died July 28, 1998, Warsaw) was one of the leading Polish poets of the post-World War II generation.",
+      "source": "B605"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "英文本 The King of the Ants: Mythological Essays（1999，B605）。",
+      "通行中译《蚂蚁之王：神话随笔》（译名暂拟，版本待核）。"
+    ],
+    "order": "可与《花园里的野蛮人》对读。"
+  },
+  "pending": [
+    "条目未载篇目与原出版情况。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B605"
+  ],
+  "year_source": "B605",
+  "author_source": "B605",
+  "related_works": [
+    "guangxian",
+    "heermosi_gou_xing",
+    "huayuanli_de_yemanren"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "蚂蚁之王：神话随笔",
+    "root": {
+      "label": "1999 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "随笔集"
+      },
+      {
+        "label": "性质",
+        "sub": "身后出版"
+      },
+      {
+        "label": "论题",
+        "sub": "神话"
+      },
+      {
+        "label": "作者",
+        "sub": "兹比格涅夫·赫伯特"
+      }
+    ]
+  }
+}

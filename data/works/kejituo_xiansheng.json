@@ -1,0 +1,102 @@
+{
+  "id": "kejituo_xiansheng",
+  "title": "科吉托先生",
+  "original_title": "Pan Cogito（Mr. Cogito）",
+  "region": "波兰",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "波兰语",
+  "author_id": "zhibigeniefu_hebote",
+  "author_name": "兹比格涅夫·赫伯特",
+  "year_display": "1974年",
+  "year_sort": 1974,
+  "background": [
+    "条目载：赫伯特的晚期诗集有《科吉托先生》（Pan Cogito，1974；Mr. Cogito）等（B605）。",
+    "次年（1975 年）起他主要定居西欧（至 1992 年）（B605）。",
+    "条目未载集内诗篇，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一部 1974 年的晚期诗集（B605）。",
+    "它与《来自被围城市的报告》（1983）并列于同一句（B605）。",
+    "条目未载集内诗篇，待核。"
+  ],
+  "characters": [
+    {
+      "name": "科吉托先生",
+      "identity": "书名所示的人物",
+      "note": "条目未载其身份与诗中情节，待核。"
+    }
+  ],
+  "themes": [
+    "理想道德与 20 世纪极权之间的落差（B605）。",
+    "条目未载集内主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Zbigniew Herbert — Encyclopaedia Britannica》（B605）：Herbert’s first collection of poems, Struna światła (1956; “Chord of Light”), was followed by Hermes, pies i gwiazda (1957; “Hermes, a Dog and a Star”), Studium przedmiotu (1961; “A Study of the Object”), and such later volumes as Pan Cogito (1974; Mr. Cogito) and Raport z oblężonego miasta (1983; Report from the Besieged City and Other Poems).",
+      "source": "B605"
+    },
+    {
+      "text": "From 1975 to 1992, he lived mostly in western Europe, although during that time he returned to Poland for the five years from 1981 to 1986. Then, from 1992 until his death, he made his home in Poland.",
+      "source": "B605"
+    },
+    {
+      "text": "（B605）：Zbigniew Herbert (born October 29, 1924, Lwów, Poland [now Lviv, Ukraine]—died July 28, 1998, Warsaw) was one of the leading Polish poets of the post-World War II generation.",
+      "source": "B605"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "波兰文本 Pan Cogito（1974；Mr. Cogito，B605）。",
+      "通行中译《科吉托先生》（译名暂拟，版本待核）。"
+    ],
+    "order": "可与《来自被围城市的报告》对读。"
+  },
+  "pending": [
+    "条目未载集内诗篇与篇幅。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B605"
+  ],
+  "year_source": "B605",
+  "author_source": "B605",
+  "related_works": [
+    "guangxian",
+    "heermosi_gou_xing",
+    "huayuanli_de_yemanren"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "科吉托先生：晚期诗集",
+    "root": {
+      "label": "1974 年"
+    },
+    "children": [
+      {
+        "label": "位置",
+        "sub": "晚期诗集"
+      },
+      {
+        "label": "年份",
+        "sub": "1974 年"
+      },
+      {
+        "label": "其后",
+        "sub": "定居西欧"
+      },
+      {
+        "label": "作者",
+        "sub": "兹比格涅夫·赫伯特"
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "id": "laizi_beiwei_chengshi",
+  "title": "来自被围城市的报告",
+  "original_title": "Raport z oblężonego miasta（Report from the Besieged City and Other Poems）",
+  "region": "波兰",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "波兰语",
+  "author_id": "zhibigeniefu_hebote",
+  "author_name": "兹比格涅夫·赫伯特",
+  "year_display": "1983年",
+  "year_sort": 1983,
+  "background": [
+    "条目载：赫伯特的晚期诗集有《来自被围城市的报告》（Raport z oblężonego miasta，1983；Report from the Besieged City and Other Poems）（B605）。",
+    "1981 至 1986 年他从西欧回到波兰五年，本集出版于回国期间（B605）。",
+    "条目未载集内诗篇，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一部 1983 年的晚期诗集（B605）。",
+    "它与《科吉托先生》（1974）并列于同一句（B605）。",
+    "条目未载集内诗篇，待核。"
+  ],
+  "characters": [
+    {
+      "name": "兹比格涅夫·赫伯特",
+      "identity": "作者",
+      "note": "条目称他是二战后一代最主要的波兰诗人之一（B605）。"
+    }
+  ],
+  "themes": [
+    "被围困的城市（据书名，B605）。",
+    "条目未载集内主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Zbigniew Herbert — Encyclopaedia Britannica》（B605）：Herbert’s first collection of poems, Struna światła (1956; “Chord of Light”), was followed by Hermes, pies i gwiazda (1957; “Hermes, a Dog and a Star”), Studium przedmiotu (1961; “A Study of the Object”), and such later volumes as Pan Cogito (1974; Mr. Cogito) and Raport z oblężonego miasta (1983; Report from the Besieged City and Other Poems).",
+      "source": "B605"
+    },
+    {
+      "text": "From 1975 to 1992, he lived mostly in western Europe, although during that time he returned to Poland for the five years from 1981 to 1986. Then, from 1992 until his death, he made his home in Poland.",
+      "source": "B605"
+    },
+    {
+      "text": "（B605）：Zbigniew Herbert (born October 29, 1924, Lwów, Poland [now Lviv, Ukraine]—died July 28, 1998, Warsaw) was one of the leading Polish poets of the post-World War II generation.",
+      "source": "B605"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "波兰文本 Raport z oblężonego miasta（1983；Report from the Besieged City and Other Poems，B605）。",
+      "通行中译《来自被围城市的报告》（译名暂拟，版本待核）。"
+    ],
+    "order": "可与《科吉托先生》对读。"
+  },
+  "pending": [
+    "条目未载集内诗篇与篇幅。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B605"
+  ],
+  "year_source": "B605",
+  "author_source": "B605",
+  "related_works": [
+    "guangxian",
+    "heermosi_gou_xing",
+    "huayuanli_de_yemanren"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "来自被围城市的报告：晚期诗集",
+    "root": {
+      "label": "1983 年"
+    },
+    "children": [
+      {
+        "label": "位置",
+        "sub": "晚期诗集"
+      },
+      {
+        "label": "年份",
+        "sub": "1983 年"
+      },
+      {
+        "label": "期间",
+        "sub": "回波兰五年"
+      },
+      {
+        "label": "作者",
+        "sub": "兹比格涅夫·赫伯特"
+      }
+    ]
+  }
+}

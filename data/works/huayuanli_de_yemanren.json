@@ -1,0 +1,102 @@
+{
+  "id": "huayuanli_de_yemanren",
+  "title": "花园里的野蛮人",
+  "original_title": "Barbarzyńca w ogrodzie（Barbarian in the Garden）",
+  "region": "波兰",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "波兰语",
+  "author_id": "zhibigeniefu_hebote",
+  "author_name": "兹比格涅夫·赫伯特",
+  "year_display": "1962年",
+  "year_sort": 1962,
+  "background": [
+    "条目载：1958 至 1961 年游历法国与意大利之后，赫伯特把游历所激发的随笔结集为《花园里的野蛮人》（Barbarzyńca w ogrodzie，1962；Barbarian in the Garden）出版（B605）。",
+    "条目又说他的诗与随笔唤起古代最好的传统，把它们与现代联系起来（B605）。",
+    "条目未载篇目，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一部 1962 年出版的随笔集，出于法国、意大利之游（B605）。",
+    "它与作者的古典趣味一脉相承（B605）。",
+    "条目未载篇目，待核。"
+  ],
+  "characters": [
+    {
+      "name": "兹比格涅夫·赫伯特",
+      "identity": "作者，随笔中的游历者",
+      "note": "条目载他 1958 至 1961 年游历法国与意大利（B605）。"
+    }
+  ],
+  "themes": [
+    "欧洲文明的传统（B605）。",
+    "游历与艺术（B605）。"
+  ],
+  "influence": [
+    {
+      "text": "《Zbigniew Herbert — Encyclopaedia Britannica》（B605）：After travels in France and Italy between 1958 and 1961, Herbert published the essays inspired by these visits as Barbarzyńca w ogrodzie (1962; Barbarian in the Garden).",
+      "source": "B605"
+    },
+    {
+      "text": "Herbert’s poetry and his essays evoke the best traditions of antiquity, relating them to modern times in an inspiring way and showing the sources of European civilization reaching back to Greek and Roman mythology as relevant factors of modern philosophy, art, and literature.",
+      "source": "B605"
+    },
+    {
+      "text": "（B605）：Zbigniew Herbert (born October 29, 1924, Lwów, Poland [now Lviv, Ukraine]—died July 28, 1998, Warsaw) was one of the leading Polish poets of the post-World War II generation.",
+      "source": "B605"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "波兰文本 Barbarzyńca w ogrodzie（1962；Barbarian in the Garden，B605）。",
+      "通行中译《花园里的野蛮人》（译名暂拟，版本待核）。"
+    ],
+    "order": "可与他的诗集对读，看古典典故的来源。"
+  },
+  "pending": [
+    "条目未载篇目与篇幅。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B605"
+  ],
+  "year_source": "B605",
+  "author_source": "B605",
+  "related_works": [
+    "guangxian",
+    "heermosi_gou_xing",
+    "kejituo_xiansheng"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "花园里的野蛮人：游历随笔集",
+    "root": {
+      "label": "1962 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "随笔集"
+      },
+      {
+        "label": "缘起",
+        "sub": "法国意大利之游"
+      },
+      {
+        "label": "趣味",
+        "sub": "古典传统"
+      },
+      {
+        "label": "作者",
+        "sub": "兹比格涅夫·赫伯特"
+      }
+    ]
+  }
+}

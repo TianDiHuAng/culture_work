@@ -1,0 +1,102 @@
+{
+  "id": "wu_de_yanjiu",
+  "title": "物的研究",
+  "original_title": "Studium przedmiotu（英译 “A Study of the Object”）",
+  "region": "波兰",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "波兰语",
+  "author_id": "zhibigeniefu_hebote",
+  "author_name": "兹比格涅夫·赫伯特",
+  "year_display": "1961年",
+  "year_sort": 1961,
+  "background": [
+    "条目载：继《光弦》（1956）、《赫尔墨斯、狗与星》（1957）之后，赫伯特出版了《物的研究》（Studium przedmiotu，1961；英译 “A Study of the Object”）（B605）。",
+    "1958 至 1961 年他游历法国与意大利（B605）。",
+    "条目未载集内诗篇，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：第三部诗集，1961 年出版（B605）。",
+    "它与《光弦》《赫尔墨斯、狗与星》并列于“晚期诗集”之前（B605）。",
+    "条目未载集内诗篇，待核。"
+  ],
+  "characters": [
+    {
+      "name": "兹比格涅夫·赫伯特",
+      "identity": "作者",
+      "note": "条目称他是二战后一代最主要的波兰诗人之一（B605）。"
+    }
+  ],
+  "themes": [
+    "对物的凝视（据书名，B605）。",
+    "条目未载集内主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Zbigniew Herbert — Encyclopaedia Britannica》（B605）：Herbert’s first collection of poems, Struna światła (1956; “Chord of Light”), was followed by Hermes, pies i gwiazda (1957; “Hermes, a Dog and a Star”), Studium przedmiotu (1961; “A Study of the Object”), and such later volumes as Pan Cogito (1974; Mr. Cogito) and Raport z oblężonego miasta (1983; Report from the Besieged City and Other Poems).",
+      "source": "B605"
+    },
+    {
+      "text": "In reflecting on Poland’s traumatic experiences at the hands of the Nazis and Soviets during World War II and afterward, he uses a sarcastic rhetoric to question the gap between ideal morality and the nightmares of 20th-century totalitarianism.",
+      "source": "B605"
+    },
+    {
+      "text": "（B605）：Zbigniew Herbert (born October 29, 1924, Lwów, Poland [now Lviv, Ukraine]—died July 28, 1998, Warsaw) was one of the leading Polish poets of the post-World War II generation.",
+      "source": "B605"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "波兰文本 Studium przedmiotu（1961；英译 “A Study of the Object”，B605）。",
+      "通行中译《物的研究》（译名暂拟，版本待核）。"
+    ],
+    "order": "接在《赫尔墨斯、狗与星》之后阅读。"
+  },
+  "pending": [
+    "条目未载集内诗篇与篇幅。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B605"
+  ],
+  "year_source": "B605",
+  "author_source": "B605",
+  "related_works": [
+    "guangxian",
+    "heermosi_gou_xing",
+    "huayuanli_de_yemanren"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "物的研究：第三部诗集",
+    "root": {
+      "label": "1961 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "第三部诗集"
+      },
+      {
+        "label": "年份",
+        "sub": "1961 年"
+      },
+      {
+        "label": "同期",
+        "sub": "游历法国意大利"
+      },
+      {
+        "label": "作者",
+        "sub": "兹比格涅夫·赫伯特"
+      }
+    ]
+  }
+}
