@@ -1,0 +1,107 @@
+{
+  "id": "yuhangyuan_laiem",
+  "title": "宇航员",
+  "original_title": "Astronauci（“The Astronauts”）",
+  "region": "波兰",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说（科幻）",
+  "genre_group": "小说",
+  "language": "波兰语",
+  "author_id": "laiem",
+  "author_name": "斯坦尼斯瓦夫·莱姆",
+  "year_display": "1951年",
+  "year_sort": 1951,
+  "background": [
+    "条目载：受一家出版社约稿写一部科幻作品，写成的《宇航员》（Astronauci，1951；“The Astronauts”）成了莱姆出版的第一部书，并使他确信自己要成为专职作家（B620）。",
+    "此书后来被改编为一部东德电影；与作者其他早期作品一样，它含有传统社会主义现实主义的成分，莱姆后来批评这些小说在社会层面过于简单化（B620）。",
+    "中译名《宇航员》为通行译名，待核。"
+  ],
+  "outline": [
+    "出版社约请莱姆写一部科幻作品，此书即其结果（B620）。",
+    "它是作者出版的第一部书，促使他成为全职作家（B620）。",
+    "后来被改编为东德电影（B620）。",
+    "条目未载情节，并记有作者后来的自我批评（B620）。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载",
+      "identity": "待核",
+      "note": "条目未录人物（B620）。"
+    }
+  ],
+  "themes": [
+    "早期科幻与社会主义现实主义（B620）。",
+    "作者的自我修正（B620）。"
+  ],
+  "influence": [
+    {
+      "text": "《Stanisław Lem — Encyclopaedia Britannica》（B620）：Two years later Lem was commissioned by a publisher to write a work of science fiction; it became his first published book, Astronauci (1951; “The Astronauts”), and convinced him to become a full-time writer.",
+      "source": "B620"
+    },
+    {
+      "text": "Later adapted for an East German film, Astronauci (like his other early works) contains elements of conventional Socialist Realism; Lem later criticized these novels as socially simplistic.",
+      "source": "B620"
+    },
+    {
+      "text": "（B620）：Stanisław Lem (born September 12, 1921, Lwów, Poland [now Lviv, Ukraine]—died March 27, 2006, Kraków, Poland) was a Polish author of science fiction that veers between humanism and despair about human limitations.",
+      "source": "B620"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "波兰文本 Astronauci（1951；英译 “The Astronauts”，B620）。",
+      "通行中译《宇航员》（版本待核）。"
+    ],
+    "order": "可与《变形医院》对读，同属早期作品（B620）。"
+  },
+  "pending": [
+    "条目未载情节，本页仅为存目式导读。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B620"
+  ],
+  "year_source": "B620",
+  "author_source": "B620",
+  "related_works": [
+    "bianxing_yiyuan",
+    "cong_xingchen_guilai",
+    "feixingyuan_pierkesi_de_gushi"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "宇航员",
+    "root": {
+      "label": "1951 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "第一部出版的书"
+      },
+      {
+        "label": "契机",
+        "sub": "出版社约稿"
+      },
+      {
+        "label": "改编",
+        "sub": "东德电影"
+      },
+      {
+        "label": "成分",
+        "sub": "社会主义现实主义"
+      },
+      {
+        "label": "作者自评",
+        "sub": "社会层面简单化"
+      }
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "xingji_lvxing_riji",
+  "title": "星际旅行日记",
+  "original_title": "Dzienniki gwiazdowe（The Star Diaries）",
+  "region": "波兰",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "波兰语",
+  "author_id": "laiem",
+  "author_name": "斯坦尼斯瓦夫·莱姆",
+  "year_display": "1957年",
+  "year_sort": 1957,
+  "background": [
+    "条目载：《星际旅行日记》（Dzienniki gwiazdowe，1957；The Star Diaries）属于莱姆作品中的第二类，即黑暗的寓言故事或寓言，与《浴缸中发现的备忘录》《赛博利亚德》并列（B620）。",
+    "莱姆在考察他对人性本善的信念与对人类局限的深深悲观之间的张力时，常把普通人物放到异域的环境里，《星际旅行日记》中的宇航员伊昂·蒂奇即是其中之一（B620）。",
+    "伊昂·蒂奇是反复出现的人物，也出现在中篇小说《未来学大会》（1971）里（B620）。",
+    "中译名《星际旅行日记》为通行译名，待核；人名“伊昂·蒂奇”为暂拟。"
+  ],
+  "outline": [
+    "这是一部以宇航员伊昂·蒂奇为主人公的故事集（B620）。",
+    "被推入未知之中的这些人物，得以体现莱姆未来哲学的这一个或那一个方面（B620）。",
+    "条目未载各篇篇名与情节，待核。"
+  ],
+  "characters": [
+    {
+      "name": "伊昂·蒂奇",
+      "identity": "宇航员，反复出现的人物",
+      "note": "出自《星际旅行日记》，也出现在《未来学大会》中（B620）。"
+    }
+  ],
+  "themes": [
+    "黑暗的寓言（B620）。",
+    "人性本善与人类局限之间的张力（B620）。"
+  ],
+  "influence": [
+    {
+      "text": "《Stanisław Lem — Encyclopaedia Britannica》（B620）：The second group contains dark allegorical tales, or fables, such as Dzienniki gwiazdowe (1957; The Star Diaries), Pamiętnik znaleziony w wannie (1961; Memoirs Found in a Bathtub), and Cyberiada (1965; The Cyberiad).",
+      "source": "B620"
+    },
+    {
+      "text": "In examining the tension between his belief in the inherent goodness of humanity and his deep pessimism about human limitations, Lem often placed ordinary characters—the spaceman Ijon Tichy of The Star Diaries, the title character of Tales of Pirx the Pilot, and the astronaut Hal Bregg of Return from the Stars—in exotic locales.",
+      "source": "B620"
+    },
+    {
+      "text": "Thrust into the unknown, his characters were able to personify one aspect or another of Lem’s philosophy of the future.",
+      "source": "B620"
+    },
+    {
+      "text": "Ijon Tichy, a recurring character, also appears in the short novel Kongres futurologiczny (1971; The Futurological Congress), a hilarious satire on government and academic conferences.",
+      "source": "B620"
+    },
+    {
+      "text": "（B620）：Stanisław Lem (born September 12, 1921, Lwów, Poland [now Lviv, Ukraine]—died March 27, 2006, Kraków, Poland) was a Polish author of science fiction that veers between humanism and despair about human limitations.",
+      "source": "B620"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未论及翻译难点；篇名与人名中译待核。"
+    ],
+    "editions": [
+      "波兰文本 Dzienniki gwiazdowe（1957；英译 The Star Diaries，B620）。",
+      "通行中译《星际旅行日记》（版本待核）。"
+    ],
+    "order": "可与《未来学大会》对读，两书共用人物伊昂·蒂奇（B620）。"
+  },
+  "pending": [
+    "条目未载各篇篇名与内容。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B620"
+  ],
+  "year_source": "B620",
+  "author_source": "B620",
+  "related_works": [
+    "bianxing_yiyuan",
+    "cong_xingchen_guilai",
+    "feixingyuan_pierkesi_de_gushi"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "星际旅行日记",
+    "root": {
+      "label": "1957 年"
+    },
+    "children": [
+      {
+        "label": "类别",
+        "sub": "黑暗的寓言"
+      },
+      {
+        "label": "人物",
+        "sub": "宇航员伊昂·蒂奇"
+      },
+      {
+        "label": "场合",
+        "sub": "异域的环境"
+      },
+      {
+        "label": "功能",
+        "sub": "体现未来哲学"
+      }
+    ]
+  }
+}

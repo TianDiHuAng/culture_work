@@ -1,0 +1,111 @@
+{
+  "id": "saiboliyade",
+  "title": "赛博利亚德",
+  "original_title": "Cyberiada（The Cyberiad，副题 Fables for the Cybernetic Age）",
+  "region": "波兰",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "寓言故事集",
+  "genre_group": "故事集",
+  "language": "波兰语",
+  "author_id": "laiem",
+  "author_name": "斯坦尼斯瓦夫·莱姆",
+  "year_display": "1965年",
+  "year_sort": 1965,
+  "background": [
+    "条目载：《赛博利亚德》（Cyberiada，1965；The Cyberiad）是莱姆三大杰作之一，副题为“控制论时代的寓言”（Fables for the Cybernetic Age）（B620）。",
+    "条目把它与《星际旅行日记》《浴缸中发现的备忘录》并列为黑暗的寓言故事或寓言的一类（B620）。",
+    "中译名《赛博利亚德》为音译暂拟，另有他译，待核。"
+  ],
+  "outline": [
+    "从一个层面读，它是一部关于两个智能机器人的喜剧故事集，他们周游银河，解决各种工程问题（B620）。",
+    "更深一层的读法则揭示出对人类境况的大量深刻洞见（B620）。",
+    "条目未载各篇篇名，待核。"
+  ],
+  "characters": [
+    {
+      "name": "两个智能机器人",
+      "identity": "贯穿全书的主人公",
+      "note": "周游银河解决工程问题（B620）。"
+    }
+  ],
+  "themes": [
+    "喜剧性的机器寓言（B620）。",
+    "对人类境况的洞见（B620）。"
+  ],
+  "influence": [
+    {
+      "text": "《Stanisław Lem — Encyclopaedia Britannica》（B620）：Lem’s third great book is The Cyberiad (subtitled Fables for the Cybernetic Age). Read on one level, it is a collection of comic tales about two intelligent robots who travel about the galaxy solving engineering problems; a deeper reading reveals a wealth of profound insights into the human condition.",
+      "source": "B620"
+    },
+    {
+      "text": "Lem’s renown rests primarily on three works.",
+      "source": "B620"
+    },
+    {
+      "text": "The second group contains dark allegorical tales, or fables, such as Dzienniki gwiazdowe (1957; The Star Diaries), Pamiętnik znaleziony w wannie (1961; Memoirs Found in a Bathtub), and Cyberiada (1965; The Cyberiad).",
+      "source": "B620"
+    },
+    {
+      "text": "（B620）：Stanisław Lem (born September 12, 1921, Lwów, Poland [now Lviv, Ukraine]—died March 27, 2006, Kraków, Poland) was a Polish author of science fiction that veers between humanism and despair about human limitations.",
+      "source": "B620"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "寓言体与技术想象并置，条目未论及译难点；中译待核。"
+    ],
+    "editions": [
+      "波兰文本 Cyberiada（1965；英译 The Cyberiad，B620）。",
+      "中译名《赛博利亚德》为暂拟，版本待核。"
+    ],
+    "order": "可与《星际旅行日记》对读（B620）。"
+  },
+  "pending": [
+    "条目未载各篇篇名与内容。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B620"
+  ],
+  "year_source": "B620",
+  "author_source": "B620",
+  "related_works": [
+    "bianxing_yiyuan",
+    "cong_xingchen_guilai",
+    "feixingyuan_pierkesi_de_gushi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "赛博利亚德",
+    "cards": [
+      {
+        "title": "年份",
+        "text": "1965"
+      },
+      {
+        "title": "体裁",
+        "text": "寓言故事集"
+      },
+      {
+        "title": "副题",
+        "text": "控制论时代的寓言"
+      },
+      {
+        "title": "人物",
+        "text": "两个智能机器人"
+      },
+      {
+        "title": "情节",
+        "text": "周游银河解题"
+      },
+      {
+        "title": "读法",
+        "text": "人类境况的洞见"
+      }
+    ]
+  }
+}

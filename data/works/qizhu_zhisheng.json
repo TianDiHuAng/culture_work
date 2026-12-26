@@ -1,0 +1,108 @@
+{
+  "id": "qizhu_zhisheng",
+  "title": "其主之声",
+  "original_title": "Głos pana（His Master’s Voice）",
+  "region": "波兰",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说（科幻）",
+  "genre_group": "小说",
+  "language": "波兰语",
+  "author_id": "laiem",
+  "author_name": "斯坦尼斯瓦夫·莱姆",
+  "year_display": "1968年",
+  "year_sort": 1968,
+  "background": [
+    "条目载：《其主之声》（Głos pana，1968；His Master’s Voice）是莱姆三大杰作之一，又一部传统科幻主题的经典，写科学家们全力以赴去破译、或者说理解一个看似来自群星的信息（B620）。",
+    "条目把它归入作者传统科幻的一类，与《索拉里斯星》《无敌号》等并列（B620）。",
+    "中译名《其主之声》为通行译名，待核。"
+  ],
+  "outline": [
+    "小说的核心事件是一个看似来自群星的信息（B620）。",
+    "科学家们全力投入，试图破译或理解它（B620）。",
+    "在早期的一章里，莱姆插入了对科幻类型本身的批评：主人公是一位五角大楼的科学家，他为了寻找灵感开始读科幻小说，很快便因其单调的情节和缺乏想象力的故事而感到厌倦和幻灭（B620）。",
+    "条目未载破译的结局，待核。"
+  ],
+  "characters": [
+    {
+      "name": "五角大楼的科学家",
+      "identity": "主人公",
+      "note": "为寻找灵感读科幻小说，很快厌倦并幻灭（B620）。"
+    }
+  ],
+  "themes": [
+    "对来自群星的信息的破译（B620）。",
+    "对科幻类型自身的批评（B620）。"
+  ],
+  "influence": [
+    {
+      "text": "《Stanisław Lem — Encyclopaedia Britannica》（B620）：His Master’s Voice is another classic of traditional science fiction themes. It concerns an all-out effort by scientists to decode, or understand, what appears to be a message from the stars.",
+      "source": "B620"
+    },
+    {
+      "text": "In an early chapter, Lem inserts a critique of the science fiction genre: the main character, a Pentagon scientist, begins to read science fiction for inspiration, but he is soon bored and disillusioned by its monotonous plots and unimaginative stories.",
+      "source": "B620"
+    },
+    {
+      "text": "Lem’s renown rests primarily on three works.",
+      "source": "B620"
+    },
+    {
+      "text": "In addition to attacking sci-fi novels in His Master’s Voice, Lem also wrote nonfiction criticism of the genre in volumes such as Fantastyka i futurologia (1970), portions of which were translated with other material in Microworlds (1984).",
+      "source": "B620"
+    },
+    {
+      "text": "The first includes his traditional science fiction, with its vividly imagined fantasies of technological advances, space travel, and alien worlds, such as Eden (1959; Eng. trans. Eden), Powrót z gwiazd (1961; Return from the Stars), Solaris (1961; Eng. trans. Solaris), Niezwyciężony (1964; The Invincible), Głos pana (1968; His Master’s Voice), and Opowieści o pilocie Pirxie (1968; Tales of Pirx the Pilot).",
+      "source": "B620"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未论及翻译难点；书名中译待核。"
+    ],
+    "editions": [
+      "波兰文本 Głos pana（1968；英译 His Master’s Voice，B620）。",
+      "通行中译《其主之声》（版本待核）。"
+    ],
+    "order": "可与《索拉里斯星》对读；书中对科幻的批评可与《科幻与未来学》参看（B620）。"
+  },
+  "pending": [
+    "条目未载情节结局与人物姓名。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B620"
+  ],
+  "year_source": "B620",
+  "author_source": "B620",
+  "related_works": [
+    "bianxing_yiyuan",
+    "cong_xingchen_guilai",
+    "feixingyuan_pierkesi_de_gushi"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "其主之声",
+    "steps": [
+      {
+        "title": "1968",
+        "text": "出版"
+      },
+      {
+        "title": "事件",
+        "text": "来自群星的信息"
+      },
+      {
+        "title": "行动",
+        "text": "科学家全力破译"
+      },
+      {
+        "title": "性质",
+        "text": "传统科幻主题"
+      }
+    ]
+  }
+}

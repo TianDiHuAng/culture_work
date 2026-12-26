@@ -1,0 +1,107 @@
+{
+  "id": "yidian_laiem",
+  "title": "伊甸",
+  "original_title": "Eden（Eng. trans. Eden）",
+  "region": "波兰",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说（科幻）",
+  "genre_group": "小说",
+  "language": "波兰语",
+  "author_id": "laiem",
+  "author_name": "斯坦尼斯瓦夫·莱姆",
+  "year_display": "1959年",
+  "year_sort": 1959,
+  "background": [
+    "条目载：《伊甸》（Eden，1959；英译 Eden）属于莱姆传统科幻的一类，这类作品以对技术进步、太空旅行与异星世界的生动幻想为特色（B620）。",
+    "它出现在 1956 年“波兰十月”之后作者成为国际科幻作家的时期（B620）。",
+    "条目未载此书内容；中译名《伊甸》为通行译名，待核。"
+  ],
+  "outline": [
+    "条目只把它列为传统科幻的一例，未载内容（B620）。",
+    "这一类作品以对技术进步、太空旅行与异星世界的生动想象著称（B620）。",
+    "具体情节、人物与篇幅待核。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载",
+      "identity": "待核",
+      "note": "条目未录人物（B620）。"
+    }
+  ],
+  "themes": [
+    "技术进步与异星世界（B620）。",
+    "传统科幻主题（B620）。"
+  ],
+  "influence": [
+    {
+      "text": "《Stanisław Lem — Encyclopaedia Britannica》（B620）：The first includes his traditional science fiction, with its vividly imagined fantasies of technological advances, space travel, and alien worlds, such as Eden (1959; Eng. trans. Eden), Powrót z gwiazd (1961; Return from the Stars), Solaris (1961; Eng. trans. Solaris), Niezwyciężony (1964; The Invincible), Głos pana (1968; His Master’s Voice), and Opowieści o pilocie Pirxie (1968; Tales of Pirx the Pilot).",
+      "source": "B620"
+    },
+    {
+      "text": "The period of reform known as the “Polish October” of 1956 produced greater freedom of speech in Poland, and Lem blossomed as a serious international science fiction author, writing some 17 books in the next dozen years.",
+      "source": "B620"
+    },
+    {
+      "text": "（B620）：Stanisław Lem (born September 12, 1921, Lwów, Poland [now Lviv, Ukraine]—died March 27, 2006, Kraków, Poland) was a Polish author of science fiction that veers between humanism and despair about human limitations.",
+      "source": "B620"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "波兰文本 Eden（1959；英译 Eden，B620）。",
+      "通行中译《伊甸》（版本待核）。"
+    ],
+    "order": "可与《索拉里斯星》《无敌号》对读（B620）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B620"
+  ],
+  "year_source": "B620",
+  "author_source": "B620",
+  "related_works": [
+    "bianxing_yiyuan",
+    "cong_xingchen_guilai",
+    "feixingyuan_pierkesi_de_gushi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "伊甸",
+    "cards": [
+      {
+        "title": "年份",
+        "text": "1959"
+      },
+      {
+        "title": "类别",
+        "text": "传统科幻"
+      },
+      {
+        "title": "英译",
+        "text": "Eden"
+      },
+      {
+        "title": "同组",
+        "text": "索拉里斯星等"
+      },
+      {
+        "title": "特色",
+        "text": "异星世界"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": "feixingyuan_pierkesi_de_gushi",
+  "title": "飞行员皮尔克斯的故事",
+  "original_title": "Opowieści o pilocie Pirxie（Tales of Pirx the Pilot）",
+  "region": "波兰",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "短篇小说集",
+  "genre_group": "小说",
+  "language": "波兰语",
+  "author_id": "laiem",
+  "author_name": "斯坦尼斯瓦夫·莱姆",
+  "year_display": "1968年",
+  "year_sort": 1968,
+  "background": [
+    "条目载：《飞行员皮尔克斯的故事》（Opowieści o pilocie Pirxie，1968；Tales of Pirx the Pilot）属于莱姆传统科幻的一类，这类作品以对技术进步、太空旅行与异星世界的生动幻想为特色（B620）。",
+    "书名人物皮尔克斯属于作者放在异域环境里、用以体现其未来哲学的普通人物之一（B620）。",
+    "中译名与人名“皮尔克斯”为暂拟，待核。"
+  ],
+  "outline": [
+    "条目只把它列为传统科幻的一例，未载各篇内容（B620）。",
+    "书名人物皮尔克斯被推入未知之中，体现莱姆未来哲学的一个方面（B620）。",
+    "具体篇目与情节待核。"
+  ],
+  "characters": [
+    {
+      "name": "皮尔克斯",
+      "identity": "飞行员，书名人物",
+      "note": "被置于异域环境的普通人物之一（B620）。"
+    }
+  ],
+  "themes": [
+    "传统科幻主题（B620）。",
+    "人性本善与人类局限之间的张力（B620）。"
+  ],
+  "influence": [
+    {
+      "text": "《Stanisław Lem — Encyclopaedia Britannica》（B620）：The first includes his traditional science fiction, with its vividly imagined fantasies of technological advances, space travel, and alien worlds, such as Eden (1959; Eng. trans. Eden), Powrót z gwiazd (1961; Return from the Stars), Solaris (1961; Eng. trans. Solaris), Niezwyciężony (1964; The Invincible), Głos pana (1968; His Master’s Voice), and Opowieści o pilocie Pirxie (1968; Tales of Pirx the Pilot).",
+      "source": "B620"
+    },
+    {
+      "text": "In examining the tension between his belief in the inherent goodness of humanity and his deep pessimism about human limitations, Lem often placed ordinary characters—the spaceman Ijon Tichy of The Star Diaries, the title character of Tales of Pirx the Pilot, and the astronaut Hal Bregg of Return from the Stars—in exotic locales.",
+      "source": "B620"
+    },
+    {
+      "text": "Thrust into the unknown, his characters were able to personify one aspect or another of Lem’s philosophy of the future.",
+      "source": "B620"
+    },
+    {
+      "text": "（B620）：Stanisław Lem (born September 12, 1921, Lwów, Poland [now Lviv, Ukraine]—died March 27, 2006, Kraków, Poland) was a Polish author of science fiction that veers between humanism and despair about human limitations.",
+      "source": "B620"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "波兰文本 Opowieści o pilocie Pirxie（1968；英译 Tales of Pirx the Pilot，B620）。",
+      "中译名《飞行员皮尔克斯的故事》为暂拟，版本待核。"
+    ],
+    "order": "可与《星际旅行日记》对读，同为以固定人物贯穿的故事集（B620）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "书名与人名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B620"
+  ],
+  "year_source": "B620",
+  "author_source": "B620",
+  "related_works": [
+    "bianxing_yiyuan",
+    "cong_xingchen_guilai",
+    "jishu_daquan"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "飞行员皮尔克斯的故事",
+    "steps": [
+      {
+        "title": "1968",
+        "text": "出版"
+      },
+      {
+        "title": "类别",
+        "text": "传统科幻"
+      },
+      {
+        "title": "人物",
+        "text": "飞行员皮尔克斯"
+      },
+      {
+        "title": "场合",
+        "text": "异域的环境"
+      },
+      {
+        "title": "功能",
+        "text": "体现未来哲学"
+      }
+    ]
+  }
+}

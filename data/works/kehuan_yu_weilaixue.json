@@ -1,0 +1,108 @@
+{
+  "id": "kehuan_yu_weilaixue",
+  "title": "科幻与未来学",
+  "original_title": "Fantastyka i futurologia",
+  "region": "波兰",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "文学批评",
+  "genre_group": "散文",
+  "language": "波兰语",
+  "author_id": "laiem",
+  "author_name": "斯坦尼斯瓦夫·莱姆",
+  "year_display": "1970年",
+  "year_sort": 1970,
+  "background": [
+    "条目载：除了在《其主之声》中攻击科幻小说，莱姆还在《科幻与未来学》（Fantastyka i futurologia，1970）等卷中写了关于这一类型的非虚构批评，其中一部分与其他材料一同译入《微观世界》（Microworlds，1984）（B620）。",
+    "他对其他科幻作家作品的尖刻评价，导致 1973 年授予他荣誉会员资格的美国科幻作家协会于 1976 年把他除名（B620）。",
+    "中译名《科幻与未来学》为暂拟，待核。"
+  ],
+  "outline": [
+    "这是关于科幻类型的非虚构批评（B620）。",
+    "部分内容与其他材料一同译入《微观世界》（1984）（B620）。",
+    "书中对同行作家的尖刻评价引发了美国科幻作家协会的除名（B620）。",
+    "条目未载篇章结构，待核。"
+  ],
+  "characters": [
+    {
+      "name": "斯坦尼斯瓦夫·莱姆",
+      "identity": "作者",
+      "note": "以批评家身份评价科幻类型（B620）。"
+    }
+  ],
+  "themes": [
+    "科幻批评（B620）。",
+    "文学声誉的争议（B620）。"
+  ],
+  "influence": [
+    {
+      "text": "《Stanisław Lem — Encyclopaedia Britannica》（B620）：In addition to attacking sci-fi novels in His Master’s Voice, Lem also wrote nonfiction criticism of the genre in volumes such as Fantastyka i futurologia (1970), portions of which were translated with other material in Microworlds (1984).",
+      "source": "B620"
+    },
+    {
+      "text": "His scathing evaluations of other sci-fi writers’ work led the Science Fiction Writers of America, who had granted him an honorary membership in 1973, to oust him in 1976.",
+      "source": "B620"
+    },
+    {
+      "text": "In an early chapter, Lem inserts a critique of the science fiction genre: the main character, a Pentagon scientist, begins to read science fiction for inspiration, but he is soon bored and disillusioned by its monotonous plots and unimaginative stories.",
+      "source": "B620"
+    },
+    {
+      "text": "（B620）：Stanisław Lem (born September 12, 1921, Lwów, Poland [now Lviv, Ukraine]—died March 27, 2006, Kraków, Poland) was a Polish author of science fiction that veers between humanism and despair about human limitations.",
+      "source": "B620"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "术语密集，条目未论及译难点；中译待核。"
+    ],
+    "editions": [
+      "波兰文本 Fantastyka i futurologia（1970，B620）。",
+      "部分英译见 Microworlds（1984，B620）；中译名《科幻与未来学》为暂拟，版本待核。"
+    ],
+    "order": "可与《技术大全》《其主之声》参看（B620）。"
+  },
+  "pending": [
+    "条目未载篇章结构。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B620"
+  ],
+  "year_source": "B620",
+  "author_source": "B620",
+  "related_works": [
+    "bianxing_yiyuan",
+    "cong_xingchen_guilai",
+    "feixingyuan_pierkesi_de_gushi"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "科幻与未来学",
+    "steps": [
+      {
+        "title": "1970",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "非虚构批评"
+      },
+      {
+        "title": "对象",
+        "text": "科幻类型"
+      },
+      {
+        "title": "译本",
+        "text": "1984 年英文选本"
+      },
+      {
+        "title": "余波",
+        "text": "1976 年被除名"
+      }
+    ]
+  }
+}

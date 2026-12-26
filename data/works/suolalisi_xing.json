@@ -1,0 +1,113 @@
+{
+  "id": "suolalisi_xing",
+  "title": "索拉里斯星",
+  "original_title": "Solaris（Eng. trans. Solaris）",
+  "region": "波兰",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说（科幻）",
+  "genre_group": "小说",
+  "language": "波兰语",
+  "author_id": "laiem",
+  "author_name": "斯坦尼斯瓦夫·莱姆",
+  "year_display": "1961年",
+  "year_sort": 1961,
+  "background": [
+    "条目载：莱姆的声誉主要建立在三部作品之上，头一部就是《索拉里斯星》（Solaris，1961；英译 Solaris），一部关于与彻底异质的智能——一个环绕整颗行星、有知觉的海洋——接触的、哲思很深的作品（B620）。",
+    "此书被苏联导演安德烈·塔可夫斯基搬上银幕，1972 年在戛纳电影节获评审团特别奖；美国人史蒂文·索德伯格执导的第二部改编片于 2002 年上映（B620）。",
+    "中译名《索拉里斯星》为通行译名，另有《索拉利斯星》等译法，待核。"
+  ],
+  "outline": [
+    "小说写与一种彻底异质的智能的接触：在索拉里斯星上，那是一个环绕整颗行星、有感知的海洋（B620）。",
+    "条目称之为哲思很深的作品；具体情节、人物与章节条目未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "索拉里斯海洋",
+      "identity": "环绕整颗行星的有感知的海洋",
+      "note": "与人类接触的彻底异质的智能（B620）。"
+    }
+  ],
+  "themes": [
+    "与不可理解的异质智能的接触（B620）。",
+    "人类认知的限度（B620）。"
+  ],
+  "influence": [
+    {
+      "text": "《Stanisław Lem — Encyclopaedia Britannica》（B620）：Solaris is a deeply philosophical work about contact with an utterly alien intelligence—a planet-girdling, sentient ocean.",
+      "source": "B620"
+    },
+    {
+      "text": "The book was adapted for film by Soviet director Andrey Tarkovsky and won a Special Jury Prize at the Cannes Film Festival in 1972; a second adaptation, directed by Steven Soderbergh of the United States, was released in 2002.",
+      "source": "B620"
+    },
+    {
+      "text": "Lem’s renown rests primarily on three works.",
+      "source": "B620"
+    },
+    {
+      "text": "The first includes his traditional science fiction, with its vividly imagined fantasies of technological advances, space travel, and alien worlds, such as Eden (1959; Eng. trans. Eden), Powrót z gwiazd (1961; Return from the Stars), Solaris (1961; Eng. trans. Solaris), Niezwyciężony (1964; The Invincible), Głos pana (1968; His Master’s Voice), and Opowieści o pilocie Pirxie (1968; Tales of Pirx the Pilot).",
+      "source": "B620"
+    },
+    {
+      "text": "（B620）：Stanisław Lem (born September 12, 1921, Lwów, Poland [now Lviv, Ukraine]—died March 27, 2006, Kraków, Poland) was a Polish author of science fiction that veers between humanism and despair about human limitations.",
+      "source": "B620"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未论及翻译难点；书名与行星名中译待核。"
+    ],
+    "editions": [
+      "波兰文本 Solaris（1961；英译 Solaris，B620）。",
+      "通行中译《索拉里斯星》（版本待核）。"
+    ],
+    "order": "可与《其主之声》《无敌号》对读，同属传统科幻一类（B620）。"
+  },
+  "pending": [
+    "条目未载情节、人物与篇幅。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B620"
+  ],
+  "year_source": "B620",
+  "author_source": "B620",
+  "related_works": [
+    "bianxing_yiyuan",
+    "cong_xingchen_guilai",
+    "feixingyuan_pierkesi_de_gushi"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "索拉里斯星",
+    "root": {
+      "label": "1961 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "长篇科幻小说"
+      },
+      {
+        "label": "场景",
+        "sub": "覆盖着海洋的行星"
+      },
+      {
+        "label": "主题",
+        "sub": "与异质智能接触"
+      },
+      {
+        "label": "地位",
+        "sub": "莱姆三大杰作之一"
+      },
+      {
+        "label": "电影",
+        "sub": "1972 / 2002"
+      }
+    ]
+  }
+}

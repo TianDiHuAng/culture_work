@@ -1,0 +1,106 @@
+{
+  "id": "jishu_daquan",
+  "title": "技术大全",
+  "original_title": "Summa technologiae",
+  "region": "波兰",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "论著",
+  "genre_group": "散文",
+  "language": "波兰语",
+  "author_id": "laiem",
+  "author_name": "斯坦尼斯瓦夫·莱姆",
+  "year_display": "1964年",
+  "year_sort": 1964,
+  "background": [
+    "条目载：《技术大全》（Summa technologiae，1964）是一部有时十分出色的、关于社会、控制论与生物学未来进展的综览，是有助于理解莱姆世界观的原始材料（B620）。",
+    "中译名《技术大全》为通行译名，待核。"
+  ],
+  "outline": [
+    "此书综览社会、控制论与生物学方面可能的进展（B620）。",
+    "条目称它是理解莱姆世界观的原始材料（B620）。",
+    "条目未载篇章结构，待核。"
+  ],
+  "characters": [
+    {
+      "name": "斯坦尼斯瓦夫·莱姆",
+      "identity": "作者",
+      "note": "以论著形式探讨技术的未来（B620）。"
+    }
+  ],
+  "themes": [
+    "技术的未来（B620）。",
+    "未来学与世界观（B620）。"
+  ],
+  "influence": [
+    {
+      "text": "《Stanisław Lem — Encyclopaedia Britannica》（B620）：A primary source to aid in understanding Lem’s view of the world is his Summa technologiae (1964), a sometimes-brilliant survey of prospective social, cybernetic, and biological advances.",
+      "source": "B620"
+    },
+    {
+      "text": "In the 1990s Lem forswore science fiction writing and returned to futurological prognostications, most notably those expressed in Okamgnienie (2000).",
+      "source": "B620"
+    },
+    {
+      "text": "（B620）：Stanisław Lem (born September 12, 1921, Lwów, Poland [now Lviv, Ukraine]—died March 27, 2006, Kraków, Poland) was a Polish author of science fiction that veers between humanism and despair about human limitations.",
+      "source": "B620"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "术语密集，条目未论及译难点；中译待核。"
+    ],
+    "editions": [
+      "波兰文本 Summa technologiae（1964，B620）。",
+      "通行中译《技术大全》（版本待核）。"
+    ],
+    "order": "可与《科幻与未来学》对读（B620）。"
+  },
+  "pending": [
+    "条目未载篇章结构。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B620"
+  ],
+  "year_source": "B620",
+  "author_source": "B620",
+  "related_works": [
+    "bianxing_yiyuan",
+    "cong_xingchen_guilai",
+    "feixingyuan_pierkesi_de_gushi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "技术大全",
+    "cards": [
+      {
+        "title": "年份",
+        "text": "1964"
+      },
+      {
+        "title": "体裁",
+        "text": "论著"
+      },
+      {
+        "title": "性质",
+        "text": "未来学综览"
+      },
+      {
+        "title": "对象",
+        "text": "社会·控制论·生物"
+      },
+      {
+        "title": "地位",
+        "text": "理解莱姆的首要材料"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

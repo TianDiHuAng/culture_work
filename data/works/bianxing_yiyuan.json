@@ -1,0 +1,102 @@
+{
+  "id": "bianxing_yiyuan",
+  "title": "变形医院",
+  "original_title": "Szpital Przemienienia（Hospital of the Transfiguration）",
+  "region": "波兰",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "波兰语",
+  "author_id": "laiem",
+  "author_name": "斯坦尼斯瓦夫·莱姆",
+  "year_display": "1955年",
+  "year_sort": 1955,
+  "background": [
+    "条目载：早期作品《变形医院》（Szpital Przemienienia，1955；Hospital of the Transfiguration）于 1948 年写成长篇小说，起初被共产党的审查者压制（B620）。",
+    "中译名《变形医院》为暂拟，另有他译，待核。"
+  ],
+  "outline": [
+    "小说写于 1948 年，是作者的一部早期作品（B620）。",
+    "它起初被审查者压制，到 1955 年才出版（B620）。",
+    "条目未载内容，待核。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载",
+      "identity": "待核",
+      "note": "条目未录人物（B620）。"
+    }
+  ],
+  "themes": [
+    "压制与出版（B620）。",
+    "早期写实作品（B620）。"
+  ],
+  "influence": [
+    {
+      "text": "《Stanisław Lem — Encyclopaedia Britannica》（B620）：An early work—Szpital Przemienienia (1955; Hospital of the Transfiguration)—written in 1948 as a full-length novel, was initially suppressed by Communist Party censors.",
+      "source": "B620"
+    },
+    {
+      "text": "Later adapted for an East German film, Astronauci (like his other early works) contains elements of conventional Socialist Realism; Lem later criticized these novels as socially simplistic.",
+      "source": "B620"
+    },
+    {
+      "text": "（B620）：Stanisław Lem (born September 12, 1921, Lwów, Poland [now Lviv, Ukraine]—died March 27, 2006, Kraków, Poland) was a Polish author of science fiction that veers between humanism and despair about human limitations.",
+      "source": "B620"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "波兰文本 Szpital Przemienienia（1955；英译 Hospital of the Transfiguration，B620）。",
+      "中译名《变形医院》为暂拟，版本待核。"
+    ],
+    "order": "可与《宇航员》对读，同属早期作品（B620）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B620"
+  ],
+  "year_source": "B620",
+  "author_source": "B620",
+  "related_works": [
+    "cong_xingchen_guilai",
+    "feixingyuan_pierkesi_de_gushi",
+    "jishu_daquan"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "变形医院",
+    "steps": [
+      {
+        "title": "1948",
+        "text": "写成长篇小说"
+      },
+      {
+        "title": "起初",
+        "text": "遭党审查者压制"
+      },
+      {
+        "title": "1955",
+        "text": "出版"
+      },
+      {
+        "title": "性质",
+        "text": "早期作品"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

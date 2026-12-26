@@ -1,0 +1,100 @@
+{
+  "id": "yugang_zhong_faxian_de_beiwanglu",
+  "title": "浴缸中发现的备忘录",
+  "original_title": "Pamiętnik znaleziony w wannie（Memoirs Found in a Bathtub）",
+  "region": "波兰",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "寓言小说",
+  "genre_group": "小说",
+  "language": "波兰语",
+  "author_id": "laiem",
+  "author_name": "斯坦尼斯瓦夫·莱姆",
+  "year_display": "1961年",
+  "year_sort": 1961,
+  "background": [
+    "条目载：《浴缸中发现的备忘录》（Pamiętnik znaleziony w wannie，1961；Memoirs Found in a Bathtub）属于莱姆作品中的第二类，即黑暗的寓言故事或寓言，与《星际旅行日记》《赛博利亚德》并列（B620）。",
+    "条目未载此书内容；中译名《浴缸中发现的备忘录》为通行译名，另有《浴缸里发现的笔记》等译法，待核。"
+  ],
+  "outline": [
+    "条目只把它列为黑暗的寓言的一例，未载内容（B620）。",
+    "具体情节、人物与篇幅待核。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载",
+      "identity": "待核",
+      "note": "条目未录人物（B620）。"
+    }
+  ],
+  "themes": [
+    "黑暗的寓言（B620）。",
+    "人类局限的悲观（B620）。"
+  ],
+  "influence": [
+    {
+      "text": "《Stanisław Lem — Encyclopaedia Britannica》（B620）：The second group contains dark allegorical tales, or fables, such as Dzienniki gwiazdowe (1957; The Star Diaries), Pamiętnik znaleziony w wannie (1961; Memoirs Found in a Bathtub), and Cyberiada (1965; The Cyberiad).",
+      "source": "B620"
+    },
+    {
+      "text": "（B620）：Stanisław Lem (born September 12, 1921, Lwów, Poland [now Lviv, Ukraine]—died March 27, 2006, Kraków, Poland) was a Polish author of science fiction that veers between humanism and despair about human limitations.",
+      "source": "B620"
+    },
+    {
+      "text": "The period of reform known as the “Polish October” of 1956 produced greater freedom of speech in Poland, and Lem blossomed as a serious international science fiction author, writing some 17 books in the next dozen years.",
+      "source": "B620"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "波兰文本 Pamiętnik znaleziony w wannie（1961；英译 Memoirs Found in a Bathtub，B620）。",
+      "通行中译《浴缸中发现的备忘录》（版本待核）。"
+    ],
+    "order": "可与《赛博利亚德》《星际旅行日记》对读，同属寓言一类（B620）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B620"
+  ],
+  "year_source": "B620",
+  "author_source": "B620",
+  "related_works": [
+    "bianxing_yiyuan",
+    "cong_xingchen_guilai",
+    "feixingyuan_pierkesi_de_gushi"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "浴缸中发现的备忘录",
+    "root": {
+      "label": "1961 年"
+    },
+    "children": [
+      {
+        "label": "类别",
+        "sub": "黑暗的寓言"
+      },
+      {
+        "label": "年份",
+        "sub": "1961"
+      },
+      {
+        "label": "出版",
+        "sub": "作者生前"
+      },
+      {
+        "label": "内容",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

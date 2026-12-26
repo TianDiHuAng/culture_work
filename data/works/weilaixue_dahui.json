@@ -1,0 +1,113 @@
+{
+  "id": "weilaixue_dahui",
+  "title": "未来学大会",
+  "original_title": "Kongres futurologiczny（The Futurological Congress）",
+  "region": "波兰",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "波兰语",
+  "author_id": "laiem",
+  "author_name": "斯坦尼斯瓦夫·莱姆",
+  "year_display": "1971年",
+  "year_sort": 1971,
+  "background": [
+    "条目载：伊昂·蒂奇这个反复出现的人物也出现在中篇小说《未来学大会》（Kongres futurologiczny，1971；The Futurological Congress）里，这是对政府与学术会议的一部滑稽的讽刺作品（B620）。",
+    "在卡夫卡式的转折中，哥斯达黎加一家旅馆里一场旨在为充满暴力与恐怖时期的人口过剩提出对策的会议，因旅馆供水被致幻剂污染而很快陷入无政府状态（B620）。",
+    "小说被松散地改编为电影 The Congress（2014），罗宾·赖特在片中饰演她自己的一个版本，被变成一个不老的电脑生成化身（B620）。",
+    "中译名《未来学大会》为通行译名，待核。"
+  ],
+  "outline": [
+    "会议的议题是为暴力与恐怖时期的人口过剩提出解决办法（B620）。",
+    "旅馆的供水被一种致幻剂污染，会议随即陷入无政府状态（B620）。",
+    "主人公是反复出现的人物伊昂·蒂奇（B620）。",
+    "条目未载此后的情节，待核。"
+  ],
+  "characters": [
+    {
+      "name": "伊昂·蒂奇",
+      "identity": "主人公",
+      "note": "贯穿莱姆多部作品的宇航员，此处出现在未来学会议上（B620）。"
+    }
+  ],
+  "themes": [
+    "对政府与学术会议的讽刺（B620）。",
+    "幻觉与现实（B620）。"
+  ],
+  "influence": [
+    {
+      "text": "《Stanisław Lem — Encyclopaedia Britannica》（B620）：Ijon Tichy, a recurring character, also appears in the short novel Kongres futurologiczny (1971; The Futurological Congress), a hilarious satire on government and academic conferences.",
+      "source": "B620"
+    },
+    {
+      "text": "In a Kafkaesque turn, at a hotel in Costa Rica, a conference to propose solutions to overpopulation in a time of violence and terrorism soon dissolves into anarchy as the hotel’s water supply is contaminated by a hallucinogen.",
+      "source": "B620"
+    },
+    {
+      "text": "The novel was loosely adapted as The Congress (2014), a film starring Robin Wright as a version of herself who is turned into an ageless computer-generated avatar.",
+      "source": "B620"
+    },
+    {
+      "text": "Thrust into the unknown, his characters were able to personify one aspect or another of Lem’s philosophy of the future.",
+      "source": "B620"
+    },
+    {
+      "text": "（B620）：Stanisław Lem (born September 12, 1921, Lwów, Poland [now Lviv, Ukraine]—died March 27, 2006, Kraków, Poland) was a Polish author of science fiction that veers between humanism and despair about human limitations.",
+      "source": "B620"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未论及翻译难点；中译待核。"
+    ],
+    "editions": [
+      "波兰文本 Kongres futurologiczny（1971；英译 The Futurological Congress，B620）。",
+      "通行中译《未来学大会》（版本待核）。"
+    ],
+    "order": "可与《星际旅行日记》对读（B620）。"
+  },
+  "pending": [
+    "条目未载致幻剂事件之后的情节。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B620"
+  ],
+  "year_source": "B620",
+  "author_source": "B620",
+  "related_works": [
+    "bianxing_yiyuan",
+    "cong_xingchen_guilai",
+    "feixingyuan_pierkesi_de_gushi"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "未来学大会",
+    "steps": [
+      {
+        "title": "1971",
+        "text": "中篇小说"
+      },
+      {
+        "title": "地点",
+        "text": "哥斯达黎加旅馆"
+      },
+      {
+        "title": "起因",
+        "text": "人口过剩会议"
+      },
+      {
+        "title": "转折",
+        "text": "供水被致幻剂污染"
+      },
+      {
+        "title": "结局",
+        "text": "陷入无政府状态"
+      }
+    ]
+  }
+}
