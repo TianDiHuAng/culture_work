@@ -1,0 +1,97 @@
+{
+  "id": "wudewo",
+  "title": "伍德沃",
+  "original_title": "Wodwo",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "tedexiusi",
+  "author_name": "特德·休斯",
+  "year_display": "1967年",
+  "year_sort": 1967,
+  "background": [
+    "条目载：普拉斯 1963 年自杀后，休斯几乎完全停止写诗近三年；此后他大量出版，诗集有《伍德沃》（Wodwo，1967）、《乌鸦》（1970）、《观狼》（1989）与《新诗选（1957—1994）》（1995）（B601）。",
+    "本页所据为这一句；条目未载集内诗篇与篇幅，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：这是他恢复写作后出版的诗集之一，1967 年问世（B601）。",
+    "它出现在“大量出版”时期的开头，紧接近三年的沉默之后（B601）。",
+    "条目未载集内诗篇，待核。"
+  ],
+  "characters": [
+    {
+      "name": "特德·休斯",
+      "identity": "作者",
+      "note": "条目载他在近三年沉默之后大量出版（B601）。"
+    }
+  ],
+  "themes": [
+    "沉默之后的重新出发（B601）。",
+    "条目未载集内主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Ted Hughes — Encyclopaedia Britannica》（B601）：He stopped writing poetry almost completely for nearly three years following Plath’s suicide in 1963, but thereafter he published prolifically, with volumes of poetry such as Wodwo (1967), Crow (1970), Wolfwatching (1989), and New Selected Poems, 1957–1994 (1995).",
+      "source": "B601"
+    },
+    {
+      "text": "（B601）：Ted Hughes (born August 17, 1930, Mytholmroyd, Yorkshire, England—died October 28, 1998, London) was an English poet whose most characteristic verse is without sentimentality, emphasizing the cunning and savagery of animal life in harsh, sometimes disjunctive lines. Hughes served as poet laureate of Britain from 1984 to 1998. For many contemporary readers, his legacy as a poet is complicated by his volatile marriage to American poet Sylvia Plath, who died by suicide in 1963.",
+      "source": "B601"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "英文本 Wodwo（1967，B601）。",
+      "通行中译《伍德沃》（译名暂拟，版本待核）。"
+    ],
+    "order": "可依次读《伍德沃》《乌鸦》《观狼》。"
+  },
+  "pending": [
+    "条目未载集内诗篇与篇幅。",
+    "中译名《伍德沃》为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B601"
+  ],
+  "year_source": "B601",
+  "author_source": "B601",
+  "related_works": [
+    "aiermeite_yicun",
+    "aoweide_degushi",
+    "guanlang"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "伍德沃：沉默之后的诗集",
+    "root": {
+      "label": "1967 年"
+    },
+    "children": [
+      {
+        "label": "位置",
+        "sub": "恢复写作之后"
+      },
+      {
+        "label": "体裁",
+        "sub": "诗集"
+      },
+      {
+        "label": "后续",
+        "sub": "乌鸦（1970）"
+      },
+      {
+        "label": "作者",
+        "sub": "特德·休斯"
+      }
+    ]
+  }
+}

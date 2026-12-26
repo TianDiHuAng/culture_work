@@ -1,0 +1,102 @@
+{
+  "id": "lupeikaer",
+  "title": "卢佩卡尔",
+  "original_title": "Lupercal",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "tedexiusi",
+  "author_name": "特德·休斯",
+  "year_display": "1960年",
+  "year_sort": 1960,
+  "background": [
+    "条目载：第一部诗集之后很快有其他作品问世，其中包括备受赞誉的《卢佩卡尔》（Lupercal，1960）（B601）。",
+    "与汤姆·冈合著的《诗选》（1962）紧随其后；条目说冈的诗常与休斯的诗相提并论，视为英国诗歌新转向的标志（B601）。",
+    "条目未载集内诗篇，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：第二部诗集，1960 年出版，备受赞誉（B601）。",
+    "它属于《雨中鹰》之后“很快问世”的作品（B601）。",
+    "条目未载集内诗篇，待核。"
+  ],
+  "characters": [
+    {
+      "name": "特德·休斯",
+      "identity": "作者",
+      "note": "条目称本集备受赞誉（B601）。"
+    }
+  ],
+  "themes": [
+    "英国诗歌的新转向（B601）。",
+    "条目未载集内主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Ted Hughes — Encyclopaedia Britannica》（B601）：Other works soon followed, including the highly praised Lupercal (1960) and Selected Poems (1962, with Thom Gunn, a poet whose work is frequently associated with Hughes’s as marking a new turn in English verse).",
+      "source": "B601"
+    },
+    {
+      "text": "The youngest of three children, Ted Hughes grew up with a love for the English countryside, animals, and hunting, all of which found their way into his poetry.",
+      "source": "B601"
+    },
+    {
+      "text": "（B601）：Ted Hughes (born August 17, 1930, Mytholmroyd, Yorkshire, England—died October 28, 1998, London) was an English poet whose most characteristic verse is without sentimentality, emphasizing the cunning and savagery of animal life in harsh, sometimes disjunctive lines. Hughes served as poet laureate of Britain from 1984 to 1998. For many contemporary readers, his legacy as a poet is complicated by his volatile marriage to American poet Sylvia Plath, who died by suicide in 1963.",
+      "source": "B601"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "英文本 Lupercal（1960，B601）。",
+      "通行中译《卢佩卡尔》（译名待核）。"
+    ],
+    "order": "第二部诗集，接在《雨中鹰》之后。"
+  },
+  "pending": [
+    "条目未载集内诗篇与篇幅。",
+    "中译名《卢佩卡尔》待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B601"
+  ],
+  "year_source": "B601",
+  "author_source": "B601",
+  "related_works": [
+    "aiermeite_yicun",
+    "aoweide_degushi",
+    "guanlang"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "卢佩卡尔：备受赞誉的第二部诗集",
+    "root": {
+      "label": "1960 年"
+    },
+    "children": [
+      {
+        "label": "评价",
+        "sub": "备受赞誉"
+      },
+      {
+        "label": "位置",
+        "sub": "第一部诗集之后"
+      },
+      {
+        "label": "同期",
+        "sub": "英国诗的新转向"
+      },
+      {
+        "label": "作者",
+        "sub": "特德·休斯"
+      }
+    ]
+  }
+}

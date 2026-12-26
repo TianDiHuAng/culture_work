@@ -1,0 +1,102 @@
+{
+  "id": "wasike_degushi",
+  "title": "瓦斯科的故事",
+  "original_title": "The Story of Vasco（据 Georges Schehadé 的法语原作改写的歌剧脚本）",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "歌剧脚本",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "tedexiusi",
+  "author_name": "特德·休斯",
+  "year_display": "1974年",
+  "year_sort": 1974,
+  "background": [
+    "条目载：休斯把生于埃及的黎巴嫩诗人兼剧作家乔治·舍哈代（Georges Schehadé）的剧作《瓦斯科的故事》从法语原作译出，并改写成歌剧脚本（B601）。",
+    "由此产生的歌剧于 1974 年首演，其中他的文本有相当大的部分被删去；2009 年，一部依据休斯原始脚本的戏剧上演（B601）。",
+    "休斯译本的写作与出版年份条目未载，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：从法语原作翻译并改写而成的歌剧脚本（B601）。",
+    "歌剧 1974 年首演，脚本被删去相当篇幅（B601）。",
+    "2009 年依据原始脚本的戏剧上演（B601）。"
+  ],
+  "characters": [
+    {
+      "name": "瓦斯科",
+      "identity": "剧名所示的人物",
+      "note": "条目未载其身份与情节，待核。"
+    }
+  ],
+  "themes": [
+    "翻译与改编：从话剧到歌剧脚本（B601）。",
+    "文本的删改与复原：1974 年被删，2009 年按原本上演（B601）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ted Hughes — Encyclopaedia Britannica》（B601）：He translated Egyptian-born Lebanese poet and dramatist Georges Schehadé’s play The Story of Vasco from the original French and shaped it into a libretto. The resulting opera, from which significant portions of his text were cut, premiered in 1974. A play based on Hughes’s original libretto was staged in 2009.",
+      "source": "B601"
+    },
+    {
+      "text": "Nevertheless, Hughes continued to be held in high regard in English literature and experimented with various genres and forms.",
+      "source": "B601"
+    },
+    {
+      "text": "（B601）：Ted Hughes (born August 17, 1930, Mytholmroyd, Yorkshire, England—died October 28, 1998, London) was an English poet whose most characteristic verse is without sentimentality, emphasizing the cunning and savagery of animal life in harsh, sometimes disjunctive lines. Hughes served as poet laureate of Britain from 1984 to 1998. For many contemporary readers, his legacy as a poet is complicated by his volatile marriage to American poet Sylvia Plath, who died by suicide in 1963.",
+      "source": "B601"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "英文本：休斯的歌剧脚本（歌剧 1974 年首演，B601）。",
+      "法文原作：Georges Schehadé 的 The Story of Vasco（版本待核）。"
+    ],
+    "order": "可先读舍哈代的法语原作，再对照歌剧脚本。"
+  },
+  "pending": [
+    "脚本写作与出版年份条目未载，本页以歌剧首演年份系年。",
+    "中译名《瓦斯科的故事》为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B601"
+  ],
+  "year_source": "B601",
+  "author_source": "B601",
+  "related_works": [
+    "aiermeite_yicun",
+    "aoweide_degushi",
+    "guanlang"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "瓦斯科的故事：从法语话剧到歌剧脚本",
+    "root": {
+      "label": "1974 年"
+    },
+    "children": [
+      {
+        "label": "原作",
+        "sub": "Georges Schehadé"
+      },
+      {
+        "label": "体裁",
+        "sub": "歌剧脚本"
+      },
+      {
+        "label": "首演",
+        "sub": "歌剧（1974）"
+      },
+      {
+        "label": "重演",
+        "sub": "话剧（2009）"
+      }
+    ]
+  }
+}

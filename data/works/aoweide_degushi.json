@@ -1,0 +1,101 @@
+{
+  "id": "aoweide_degushi",
+  "title": "来自奥维德的故事",
+  "original_title": "Tales from Ovid",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "诗歌",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "tedexiusi",
+  "author_name": "特德·休斯",
+  "year_display": "1997年",
+  "year_sort": 1997,
+  "background": [
+    "条目载：《来自奥维德的故事》（Tales from Ovid，1997）与《生日信札》（1998）为他赢得惠特布雷德年度图书奖（今科斯塔图书奖）（B601）。",
+    "书名所示的来源是古罗马诗人奥维德；条目未载内容细节与体裁，本页不作补充。",
+    "体裁条目未载，本页暂按诗歌类归档（通说），待核。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：1997 年问世，获惠特布雷德年度图书奖（B601）。",
+    "书名表明取材于奥维德（B601）。",
+    "条目未载具体篇目，待核。"
+  ],
+  "characters": [
+    {
+      "name": "奥维德",
+      "identity": "取材的源诗人",
+      "note": "条目未载具体篇目，待核。"
+    }
+  ],
+  "themes": [
+    "对古典的取材（据书名，B601）。",
+    "奖项：惠特布雷德年度图书奖（B601）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ted Hughes — Encyclopaedia Britannica》（B601）：His other honors include the Whitbread Book of the Year award (now the Costa Book Award) for Tales from Ovid (1997) and Birthday Letters (1998).",
+      "source": "B601"
+    },
+    {
+      "text": "In 1977 Hughes was made an Officer of the Order of the British Empire (OBE). In 1984 he was appointed Britain’s poet laureate, a role he held until his death from cancer in 1998.",
+      "source": "B601"
+    },
+    {
+      "text": "（B601）：Ted Hughes (born August 17, 1930, Mytholmroyd, Yorkshire, England—died October 28, 1998, London) was an English poet whose most characteristic verse is without sentimentality, emphasizing the cunning and savagery of animal life in harsh, sometimes disjunctive lines. Hughes served as poet laureate of Britain from 1984 to 1998. For many contemporary readers, his legacy as a poet is complicated by his volatile marriage to American poet Sylvia Plath, who died by suicide in 1963.",
+      "source": "B601"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "英文本 Tales from Ovid（1997，B601）。",
+      "通行中译《来自奥维德的故事》（一译《奥维德的故事》，版本待核）。"
+    ],
+    "order": "可与奥维德的《变形记》对读。"
+  },
+  "pending": [
+    "条目未载体裁与具体篇目；体裁为通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B601"
+  ],
+  "year_source": "B601",
+  "author_source": "B601",
+  "related_works": [
+    "aiermeite_yicun",
+    "guanlang",
+    "lupeikaer"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "来自奥维德的故事：获奖之作",
+    "root": {
+      "label": "1997 年"
+    },
+    "children": [
+      {
+        "label": "奖项",
+        "sub": "年度图书奖"
+      },
+      {
+        "label": "奖名",
+        "sub": "惠特布雷德"
+      },
+      {
+        "label": "次年",
+        "sub": "生日信札"
+      },
+      {
+        "label": "作者",
+        "sub": "特德·休斯"
+      }
+    ]
+  }
+}

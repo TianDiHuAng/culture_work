@@ -1,0 +1,102 @@
+{
+  "id": "aiermeite_yicun",
+  "title": "埃尔梅特遗存",
+  "original_title": "Remains of Elmet",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "tedexiusi",
+  "author_name": "特德·休斯",
+  "year_display": "1979年",
+  "year_sort": 1979,
+  "background": [
+    "条目载：《埃尔梅特遗存》（Remains of Elmet，1979）是他与摄影师、艺术家合作的多种出版物之一，书中他回忆童年世界（B601）。",
+    "条目称休斯在文学中继续享有崇高声誉，并尝试各种体裁与形式；本书属于这一时期（B601）。",
+    "条目未载合作者姓名与内容细节，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：1979 年出版的合作出版物，内容是对童年世界的回忆（B601）。",
+    "合作对象是摄影师与艺术家（B601）。",
+    "条目未载合作者与篇章，待核。"
+  ],
+  "characters": [
+    {
+      "name": "童年时的休斯",
+      "identity": "回忆的对象",
+      "note": "条目载他在书中回忆童年的世界（B601）。"
+    }
+  ],
+  "themes": [
+    "童年世界的回忆（B601）。",
+    "诗与摄影、艺术的合作（B601）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ted Hughes — Encyclopaedia Britannica》（B601）：Remains of Elmet (1979), in which he recalled the world of his childhood, is one of many publications he created in collaboration with photographers and artists.",
+      "source": "B601"
+    },
+    {
+      "text": "Hughes was born in a mill town in West Yorkshire, England, and moved to the coal-mining town of Mexborough when he was seven.",
+      "source": "B601"
+    },
+    {
+      "text": "（B601）：Ted Hughes (born August 17, 1930, Mytholmroyd, Yorkshire, England—died October 28, 1998, London) was an English poet whose most characteristic verse is without sentimentality, emphasizing the cunning and savagery of animal life in harsh, sometimes disjunctive lines. Hughes served as poet laureate of Britain from 1984 to 1998. For many contemporary readers, his legacy as a poet is complicated by his volatile marriage to American poet Sylvia Plath, who died by suicide in 1963.",
+      "source": "B601"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "英文本 Remains of Elmet（1979，B601）。",
+      "通行中译《埃尔梅特遗存》（译名暂拟，版本待核）。"
+    ],
+    "order": "可与他的动物诗对照阅读，看童年经验如何进入创作。"
+  },
+  "pending": [
+    "条目未载体裁、合作者与内容细节；体裁“诗集”为通说，待核。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B601"
+  ],
+  "year_source": "B601",
+  "author_source": "B601",
+  "related_works": [
+    "aoweide_degushi",
+    "guanlang",
+    "lupeikaer"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "埃尔梅特遗存：回忆童年世界",
+    "root": {
+      "label": "1979 年"
+    },
+    "children": [
+      {
+        "label": "内容",
+        "sub": "童年的世界"
+      },
+      {
+        "label": "方式",
+        "sub": "与摄影、艺术合作"
+      },
+      {
+        "label": "年份",
+        "sub": "1979 年"
+      },
+      {
+        "label": "作者",
+        "sub": "特德·休斯"
+      }
+    ]
+  }
+}

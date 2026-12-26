@@ -1,0 +1,102 @@
+{
+  "id": "tieren",
+  "title": "铁巨人",
+  "original_title": "The Iron Man（又以 The Iron Giant 之名出版；电影 1999）",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "儿童小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "tedexiusi",
+  "author_name": "特德·休斯",
+  "year_display": "1968年",
+  "year_sort": 1968,
+  "background": [
+    "条目载：休斯写了许多儿童读物，最著名的是小说《铁巨人》（The Iron Man，1968；又以 The Iron Giant 之名出版；1999 年改编为电影）（B601）。",
+    "同年还有他改编塞内加《俄狄浦斯》的作品（1968）（B601）。",
+    "条目未载情节与人物，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一部儿童小说，1968 年出版，原名 The Iron Man，又以《铁巨人》（The Iron Giant）之名出版（B601）。",
+    "1999 年改编为电影（B601）。",
+    "条目未载情节与人物，待核。"
+  ],
+  "characters": [
+    {
+      "name": "铁巨人",
+      "identity": "书名所示的角色",
+      "note": "条目未载其身份与情节，待核。"
+    }
+  ],
+  "themes": [
+    "为儿童写作（B601）。",
+    "条目未载主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Ted Hughes — Encyclopaedia Britannica》（B601）：He wrote many books for children, notably the novel The Iron Man (1968; also published as The Iron Giant; film 1999) and the posthumously released poetry collection The Mermaid’s Purse (1999).",
+      "source": "B601"
+    },
+    {
+      "text": "Nevertheless, Hughes continued to be held in high regard in English literature and experimented with various genres and forms.",
+      "source": "B601"
+    },
+    {
+      "text": "（B601）：Ted Hughes (born August 17, 1930, Mytholmroyd, Yorkshire, England—died October 28, 1998, London) was an English poet whose most characteristic verse is without sentimentality, emphasizing the cunning and savagery of animal life in harsh, sometimes disjunctive lines. Hughes served as poet laureate of Britain from 1984 to 1998. For many contemporary readers, his legacy as a poet is complicated by his volatile marriage to American poet Sylvia Plath, who died by suicide in 1963.",
+      "source": "B601"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "英文本 The Iron Man（1968；又以 The Iron Giant 之名出版，B601）。",
+      "通行中译《铁巨人》（版本待核）。"
+    ],
+    "order": "他的儿童读物中最著名的一部；可与 1999 年的电影对照。"
+  },
+  "pending": [
+    "条目未载情节、人物与篇幅。",
+    "中译名取 The Iron Giant 的通行译名《铁巨人》，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B601"
+  ],
+  "year_source": "B601",
+  "author_source": "B601",
+  "related_works": [
+    "aiermeite_yicun",
+    "aoweide_degushi",
+    "guanlang"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "铁巨人：儿童小说",
+    "root": {
+      "label": "1968 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "儿童小说"
+      },
+      {
+        "label": "原名",
+        "sub": "The Iron Man"
+      },
+      {
+        "label": "又名",
+        "sub": "The Iron Giant"
+      },
+      {
+        "label": "改编",
+        "sub": "电影（1999）"
+      }
+    ]
+  }
+}

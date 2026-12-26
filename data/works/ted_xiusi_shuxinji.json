@@ -1,0 +1,102 @@
+{
+  "id": "ted_xiusi_shuxinji",
+  "title": "特德·休斯书信集",
+  "original_title": "Letters of Ted Hughes",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "书信",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "tedexiusi",
+  "author_name": "特德·休斯",
+  "year_display": "2007年",
+  "year_sort": 2007,
+  "background": [
+    "条目载：他的书信集由克里斯托弗·里德（Christopher Reid）编订，2007 年以《特德·休斯书信集》（Letters of Ted Hughes）之名出版（B601）。",
+    "这是他 1998 年去世后出版的著作之一，与《美人鱼的钱包》（1999）、《特德·休斯动物诗选》（2014）等同属身后出版物（B601）。",
+    "条目未载收信人与书信范围，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：2007 年出版的书信集，编者为克里斯托弗·里德（B601）。",
+    "它属于作者身后的出版物（B601）。",
+    "条目未载书信范围，待核。"
+  ],
+  "characters": [
+    {
+      "name": "特德·休斯",
+      "identity": "书信作者",
+      "note": "条目载其书信由克里斯托弗·里德编订出版（B601）。"
+    }
+  ],
+  "themes": [
+    "身后编纂的作家书信（B601）。",
+    "条目未载书信内容，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Ted Hughes — Encyclopaedia Britannica》（B601）：A collection of his correspondence, edited by Christopher Reid, was released in 2007 as Letters of Ted Hughes.",
+      "source": "B601"
+    },
+    {
+      "text": "A selection of his poems concerning animal life was published as A Ted Hughes Bestiary (2014).",
+      "source": "B601"
+    },
+    {
+      "text": "（B601）：Ted Hughes (born August 17, 1930, Mytholmroyd, Yorkshire, England—died October 28, 1998, London) was an English poet whose most characteristic verse is without sentimentality, emphasizing the cunning and savagery of animal life in harsh, sometimes disjunctive lines. Hughes served as poet laureate of Britain from 1984 to 1998. For many contemporary readers, his legacy as a poet is complicated by his volatile marriage to American poet Sylvia Plath, who died by suicide in 1963.",
+      "source": "B601"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "英文本 Letters of Ted Hughes（Christopher Reid 编，2007，B601）。",
+      "通行中译本待核。"
+    ],
+    "order": "可与其诗集对读，看创作背景。"
+  },
+  "pending": [
+    "条目未载收信人、书信范围与篇幅。",
+    "中译名《特德·休斯书信集》为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B601"
+  ],
+  "year_source": "B601",
+  "author_source": "B601",
+  "related_works": [
+    "aiermeite_yicun",
+    "aoweide_degushi",
+    "guanlang"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "特德·休斯书信集：身后出版",
+    "root": {
+      "label": "2007 年"
+    },
+    "children": [
+      {
+        "label": "编者",
+        "sub": "克里斯托弗·里德"
+      },
+      {
+        "label": "体裁",
+        "sub": "书信"
+      },
+      {
+        "label": "性质",
+        "sub": "身后出版"
+      },
+      {
+        "label": "作者",
+        "sub": "特德·休斯"
+      }
+    ]
+  }
+}

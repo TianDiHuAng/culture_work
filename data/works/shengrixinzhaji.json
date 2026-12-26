@@ -1,0 +1,107 @@
+{
+  "id": "shengrixinzhaji",
+  "title": "生日信札",
+  "original_title": "Birthday Letters",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "tedexiusi",
+  "author_name": "特德·休斯",
+  "year_display": "1998年",
+  "year_sort": 1998,
+  "background": [
+    "条目载：《生日信札》（Birthday Letters，1998）是他生前出版的最后一部诗集，在其中他打破数十年的沉默，写他与普拉斯的关系（B601）。",
+    "这本诗集为他赢得惠特布雷德年度图书奖（今科斯塔图书奖）和前进诗歌奖（B601）。",
+    "同年他在伦敦去世；条目未载集内诗篇，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：他生前出版的最后一部诗集（1998），写他与普拉斯的关系（B601）。",
+    "它打破了数十年的沉默，出版于他去世的同年（B601）。",
+    "诗集获惠特布雷德年度图书奖与前进诗歌奖（B601）。"
+  ],
+  "characters": [
+    {
+      "name": "西尔维娅·普拉斯",
+      "identity": "诗中所写的对象，休斯的前妻",
+      "note": "条目载两人 1956 年结婚、1962 年分居，普拉斯 1963 年自杀（B601）。"
+    },
+    {
+      "name": "特德·休斯",
+      "identity": "作者",
+      "note": "条目称这是他生前出版的最后一部诗集（B601）。"
+    }
+  ],
+  "themes": [
+    "与普拉斯的关系（B601）。",
+    "数十年沉默之后的言说（B601）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ted Hughes — Encyclopaedia Britannica》（B601）：In his last collection published in his lifetime, Birthday Letters (1998), he addressed his relationship with Plath after decades of silence.",
+      "source": "B601"
+    },
+    {
+      "text": "The latter collection also earned him the Forward Prize for Poetry.",
+      "source": "B601"
+    },
+    {
+      "text": "（B601）：Ted Hughes (born August 17, 1930, Mytholmroyd, Yorkshire, England—died October 28, 1998, London) was an English poet whose most characteristic verse is without sentimentality, emphasizing the cunning and savagery of animal life in harsh, sometimes disjunctive lines. Hughes served as poet laureate of Britain from 1984 to 1998. For many contemporary readers, his legacy as a poet is complicated by his volatile marriage to American poet Sylvia Plath, who died by suicide in 1963.",
+      "source": "B601"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "英文本 Birthday Letters（1998，B601）。",
+      "通行中译《生日信札》（一译《生日信件》，版本待核）。"
+    ],
+    "order": "可与普拉斯的《爱丽尔》对读。"
+  },
+  "pending": [
+    "条目未载集内诗篇与篇幅。",
+    "中译名一作《生日信件》，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B601"
+  ],
+  "year_source": "B601",
+  "author_source": "B601",
+  "related_works": [
+    "aiermeite_yicun",
+    "aoweide_degushi",
+    "guanlang"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "生日信札：生前最后一部诗集",
+    "root": {
+      "label": "1998 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "生前最后一部"
+      },
+      {
+        "label": "题材",
+        "sub": "与普拉斯的关系"
+      },
+      {
+        "label": "奖项",
+        "sub": "年度图书奖"
+      },
+      {
+        "label": "同年",
+        "sub": "作者去世"
+      }
+    ]
+  }
+}

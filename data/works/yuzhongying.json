@@ -1,0 +1,101 @@
+{
+  "id": "yuzhongying",
+  "title": "雨中鹰",
+  "original_title": "The Hawk in the Rain",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "tedexiusi",
+  "author_name": "特德·休斯",
+  "year_display": "1957年",
+  "year_sort": 1957,
+  "background": [
+    "条目载：休斯与普拉斯 1957 年移居美国，同年他的第一部诗集《雨中鹰》（The Hawk in the Rain）出版（B601）。",
+    "评论家罗伯特·肖认为休斯的诗标志着与“二战”后主导模式的急剧决裂；这一评价紧接在早期诗集之后（B601）。",
+    "条目未载集内诗篇，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：这是他的第一部诗集，出版于 1957 年，与移居美国同年（B601）。",
+    "它之后很快有《卢佩卡尔》（1960）等作品问世（B601）。",
+    "条目未载集内诗篇，待核。"
+  ],
+  "characters": [
+    {
+      "name": "特德·休斯",
+      "identity": "作者",
+      "note": "条目称这是他的第一部诗集（B601）。"
+    }
+  ],
+  "themes": [
+    "动物生活：机敏与凶猛（B601）。",
+    "作者诗业的起点（B601）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ted Hughes — Encyclopaedia Britannica》（B601）：The couple moved to the United States in 1957, the year that his first volume of verse, The Hawk in the Rain, was published.",
+      "source": "B601"
+    },
+    {
+      "text": "Poet and critic Robert B. Shaw wrote that “Hughes’s poetry signaled a dramatic departure from the prevailing modes of the period [after World War II]. The stereotypical poem of the time was determined not to risk too much: politely domestic in its subject matter, understated and mildly ironic in style. By contrast, Hughes marshaled a language of nearly Shakespearean resonance to explore themes which were mythic and elemental.”",
+      "source": "B601"
+    },
+    {
+      "text": "（B601）：Ted Hughes (born August 17, 1930, Mytholmroyd, Yorkshire, England—died October 28, 1998, London) was an English poet whose most characteristic verse is without sentimentality, emphasizing the cunning and savagery of animal life in harsh, sometimes disjunctive lines. Hughes served as poet laureate of Britain from 1984 to 1998. For many contemporary readers, his legacy as a poet is complicated by his volatile marriage to American poet Sylvia Plath, who died by suicide in 1963.",
+      "source": "B601"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "英文本 The Hawk in the Rain（1957，B601）。",
+      "通行中译《雨中鹰》（版本待核）。"
+    ],
+    "order": "他的第一部诗集，可与《卢佩卡尔》对读。"
+  },
+  "pending": [
+    "条目未载集内诗篇与篇幅。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B601"
+  ],
+  "year_source": "B601",
+  "author_source": "B601",
+  "related_works": [
+    "aiermeite_yicun",
+    "aoweide_degushi",
+    "guanlang"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "雨中鹰：第一部诗集",
+    "root": {
+      "label": "1957 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "第一部诗集"
+      },
+      {
+        "label": "同年",
+        "sub": "移居美国"
+      },
+      {
+        "label": "作者",
+        "sub": "特德·休斯"
+      },
+      {
+        "label": "后续",
+        "sub": "卢佩卡尔"
+      }
+    ]
+  }
+}

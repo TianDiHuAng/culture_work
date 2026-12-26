@@ -53,6 +53,14 @@
     {
       "text": "B480 载记：《诗歌全集》（1981）获1982年普利策诗歌奖，“使普拉斯成为第一位身后获此殊荣的诗人”。",
       "source": "B480"
+    },
+    {
+      "text": "《Ted Hughes — Encyclopaedia Britannica》（B601）：As the executor of her estate, Hughes also edited and published several volumes of her work in the period 1965–98, including Ariel (1965) and The Collected Poems (1981).",
+      "source": "B601"
+    },
+    {
+      "text": "《Ted Hughes — Encyclopaedia Britannica》（B601）：His changes to Plath’s original manuscript of Ariel, such as reordering the poems and removing others, attracted scrutiny, although some critics believe that his editing strengthened the collection.",
+      "source": "B601"
     }
   ],
   "reading": {
@@ -70,7 +78,8 @@
     "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
   ],
   "sources": [
-    "B480"
+    "B480",
+    "B601"
   ],
   "year_source": "B480",
   "author_source": "B480",
