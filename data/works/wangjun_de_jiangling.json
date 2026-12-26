@@ -1,0 +1,110 @@
+{
+  "id": "wangjun_de_jiangling",
+  "title": "亡军的将领",
+  "original_title": "Gjenerali i ushtrisë së vdekur（The General of the Dead Army）",
+  "region": "阿尔巴尼亚",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "阿尔巴尼亚语",
+  "author_id": "kadailai",
+  "author_name": "伊斯梅尔·卡达莱",
+  "year_display": "1963年",
+  "year_sort": 1963,
+  "background": [
+    "条目载：《亡军的将领》（Gjenerali i ushtrisë së vdekur，1963；The General of the Dead Army，电影 1983）是卡达莱最著名的小说，也是他第一部获得国际读者的作品（B621）。",
+    "它讲一位意大利将军的阴郁使命：寻找第二次世界大战期间死于阿尔巴尼亚的本国士兵遗骸，把它们送回意大利（B621）。",
+    "中译名《亡军的将领》为通行译名，另有他译，待核。"
+  ],
+  "outline": [
+    "一位意大利将军受命前往阿尔巴尼亚（B621）。",
+    "他的任务是把二战期间死于阿尔巴尼亚的意大利士兵遗骸找出来送回意大利（B621）。",
+    "条目称这一使命是阴郁的；具体情节与人物条目未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "意大利将军",
+      "identity": "主人公",
+      "note": "奉命寻回死于阿尔巴尼亚的本国士兵遗骸（B621）。"
+    }
+  ],
+  "themes": [
+    "战争遗留的亡者（B621）。",
+    "使命与记忆（B621）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ismail Kadare — Encyclopaedia Britannica》（B621）：Gjenerali i ushtrisë së vdekur (1963; The General of the Dead Army [film 1983]), his best-known novel, was his first to achieve an international audience. It tells the story of an Italian general on a grim mission to find and return to Italy the remains of his country’s soldiers who died in Albania during World War II.",
+      "source": "B621"
+    },
+    {
+      "text": "Kadare first attracted attention in Albania as a poet, but it was his prose works that brought him worldwide fame.",
+      "source": "B621"
+    },
+    {
+      "text": "The themes of Kadare’s works, which often draw heavily on his own life, include Albanian history, politics, and folklore, blood-feud tradition, and ethnicity. His fiction has elements of romanticism, realism, and surrealism.",
+      "source": "B621"
+    },
+    {
+      "text": "（B621）：Ismail Kadare (born January 28, 1936, Gjirokastër, Albania—died July 1, 2024, Tirana, Albania) was an Albanian novelist and poet whose work explored his country’s history and culture and gained an international readership.",
+      "source": "B621"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未论及翻译难点；书名与将军姓名中译待核。"
+    ],
+    "editions": [
+      "阿尔巴尼亚文本 Gjenerali i ushtrisë së vdekur（1963；英译 The General of the Dead Army，B621）。",
+      "通行中译《亡军的将领》（版本待核）。"
+    ],
+    "order": "可与《石头编年史》《城堡》对读，同以阿尔巴尼亚的历史为题材（B621）。"
+  },
+  "pending": [
+    "条目未载将军姓名与具体情节。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B621"
+  ],
+  "year_source": "B621",
+  "author_source": "B621",
+  "related_works": [
+    "aisikuluosi_shibaizhe",
+    "chengbao_kadailai",
+    "cong_yige_shiyue_dao_lingyige_shiyue"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "亡军的将领",
+    "root": {
+      "label": "1963 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "最著名的小说"
+      },
+      {
+        "label": "主人公",
+        "sub": "一位意大利将军"
+      },
+      {
+        "label": "使命",
+        "sub": "寻回阵亡者遗骸"
+      },
+      {
+        "label": "背景",
+        "sub": "二战时的阿尔巴尼亚"
+      },
+      {
+        "label": "电影",
+        "sub": "1983"
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": "kesuowuo_sanwange",
+  "title": "科索沃三挽歌",
+  "original_title": "Tri këngë zie për Kosovën（Three Elegies for Kosovo, or Elegy for Kosovo）",
+  "region": "阿尔巴尼亚",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "短篇小说集",
+  "genre_group": "小说",
+  "language": "阿尔巴尼亚语",
+  "author_id": "kadailai",
+  "author_name": "伊斯梅尔·卡达莱",
+  "year_display": "1999年",
+  "year_sort": 1999,
+  "background": [
+    "条目载：《科索沃三挽歌》（Tri këngë zie për Kosovën，1999；Three Elegies for Kosovo，或 Elegy for Kosovo）由三个故事组成，写巴尔干各国领袖与奥斯曼帝国之间在 14 世纪的一场战役（B621）。",
+    "中译名《科索沃三挽歌》为暂拟，通行译名待核。"
+  ],
+  "outline": [
+    "全书由三个故事组成（B621）。",
+    "故事写 14 世纪巴尔干领袖与奥斯曼帝国的一场战役（B621）。",
+    "条目未载各篇篇名，待核。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载",
+      "identity": "待核",
+      "note": "条目未录人物（B621）。"
+    }
+  ],
+  "themes": [
+    "科索沃战役（B621）。",
+    "巴尔干的历史创伤（B621）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ismail Kadare — Encyclopaedia Britannica》（B621）：Tri këngë zie për Kosovën (1999; Three Elegies for Kosovo, or Elegy for Kosovo) comprises three stories about a 14th-century battle between Balkan leaders and the Ottoman Empire.",
+      "source": "B621"
+    },
+    {
+      "text": "The themes of Kadare’s works, which often draw heavily on his own life, include Albanian history, politics, and folklore, blood-feud tradition, and ethnicity. His fiction has elements of romanticism, realism, and surrealism.",
+      "source": "B621"
+    },
+    {
+      "text": "（B621）：Ismail Kadare (born January 28, 1936, Gjirokastër, Albania—died July 1, 2024, Tirana, Albania) was an Albanian novelist and poet whose work explored his country’s history and culture and gained an international readership.",
+      "source": "B621"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "阿尔巴尼亚文本 Tri këngë zie për Kosovën（1999；英译 Three Elegies for Kosovo / Elegy for Kosovo，B621）。",
+      "中译名《科索沃三挽歌》为暂拟，版本待核。"
+    ],
+    "order": "可与《城堡》《三拱桥》对读，同写与奥斯曼的历史纠葛（B621）。"
+  },
+  "pending": [
+    "条目未载各篇内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B621"
+  ],
+  "year_source": "B621",
+  "author_source": "B621",
+  "related_works": [
+    "aisikuluosi_shibaizhe",
+    "chengbao_kadailai",
+    "cong_yige_shiyue_dao_lingyige_shiyue"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "科索沃三挽歌",
+    "steps": [
+      {
+        "title": "1999",
+        "text": "出版"
+      },
+      {
+        "title": "构成",
+        "text": "三个故事"
+      },
+      {
+        "title": "题材",
+        "text": "14 世纪的一场战役"
+      },
+      {
+        "title": "双方",
+        "text": "巴尔干领袖与奥斯曼"
+      }
+    ]
+  }
+}

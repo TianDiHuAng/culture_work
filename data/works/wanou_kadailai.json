@@ -1,0 +1,101 @@
+{
+  "id": "wanou_kadailai",
+  "title": "玩偶",
+  "original_title": "Kukulla（The Doll）",
+  "region": "阿尔巴尼亚",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "阿尔巴尼亚语",
+  "author_id": "kadailai",
+  "author_name": "伊斯梅尔·卡达莱",
+  "year_display": "2015年",
+  "year_sort": 2015,
+  "background": [
+    "条目载：自传性的《玩偶》（Kukulla，2015；The Doll）以卡达莱与母亲的关系为依据（B621）。",
+    "条目未载此书内容；因易卜生的《玩偶之家》已入库，本页 id 另加作者后缀以示区别；中译名《玩偶》为通行译名，待核。"
+  ],
+  "outline": [
+    "这是一部自传性长篇小说，出版于 2015 年（B621）。",
+    "它以作者与母亲的关系为依据（B621）。",
+    "条目未载情节，待核。"
+  ],
+  "characters": [
+    {
+      "name": "伊斯梅尔·卡达莱",
+      "identity": "自传性主人公",
+      "note": "本书以作者与母亲的关系为依据（B621）。"
+    }
+  ],
+  "themes": [
+    "母子关系（B621）。",
+    "记忆与自传（B621）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ismail Kadare — Encyclopaedia Britannica》（B621）：The autobiographical Kukulla (2015; The Doll) was based on Kadare’s relationship with his mother.",
+      "source": "B621"
+    },
+    {
+      "text": "Kronikë në gur (1971; Chronicle in Stone) is an autobiographical novel that is as much about Kadare’s childhood in wartime Albania as about the town of Gjirokastër itself.",
+      "source": "B621"
+    },
+    {
+      "text": "The themes of Kadare’s works, which often draw heavily on his own life, include Albanian history, politics, and folklore, blood-feud tradition, and ethnicity. His fiction has elements of romanticism, realism, and surrealism.",
+      "source": "B621"
+    },
+    {
+      "text": "（B621）：Ismail Kadare (born January 28, 1936, Gjirokastër, Albania—died July 1, 2024, Tirana, Albania) was an Albanian novelist and poet whose work explored his country’s history and culture and gained an international readership.",
+      "source": "B621"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "阿尔巴尼亚文本 Kukulla（2015；英译 The Doll，B621）。",
+      "通行中译《玩偶》（版本待核）。"
+    ],
+    "order": "可与《石头编年史》对读，同取材于作者自己的生平（B621）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B621"
+  ],
+  "year_source": "B621",
+  "author_source": "B621",
+  "related_works": [
+    "aisikuluosi_shibaizhe",
+    "chengbao_kadailai",
+    "cong_yige_shiyue_dao_lingyige_shiyue"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "玩偶",
+    "root": {
+      "label": "2015 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "自传性长篇"
+      },
+      {
+        "label": "依据",
+        "sub": "作者与母亲的关系"
+      },
+      {
+        "label": "内容",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

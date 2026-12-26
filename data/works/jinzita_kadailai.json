@@ -1,0 +1,109 @@
+{
+  "id": "jinzita_kadailai",
+  "title": "金字塔（卡达莱）",
+  "original_title": "Piramida（The Pyramid）",
+  "region": "阿尔巴尼亚",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "阿尔巴尼亚语",
+  "author_id": "kadailai",
+  "author_name": "伊斯梅尔·卡达莱",
+  "year_display": "1995年",
+  "year_sort": 1995,
+  "background": [
+    "条目载：《金字塔》（Piramida，1995；The Pyramid）是卡达莱后来的小说作品之一（B621）。",
+    "因里索斯的史诗《金字塔》已入库，本页书名加作者后缀以示区别；中译名《金字塔》为通行译名，待核。"
+  ],
+  "outline": [
+    "这是作者后来的小说作品之一，出版于 1995 年（B621）。",
+    "条目未载情节与人物，待核。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载",
+      "identity": "待核",
+      "note": "条目未录人物（B621）。"
+    }
+  ],
+  "themes": [
+    "权力与纪念物（B621）。",
+    "历史的寓言（B621）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ismail Kadare — Encyclopaedia Britannica》（B621）：His subsequent works of fiction included Nëpunësi i pallatit të ëndrrave (1981; The Palace of Dreams), Dosja H. (1990; The File on H.), and Piramida (1995; The Pyramid).",
+      "source": "B621"
+    },
+    {
+      "text": "The themes of Kadare’s works, which often draw heavily on his own life, include Albanian history, politics, and folklore, blood-feud tradition, and ethnicity. His fiction has elements of romanticism, realism, and surrealism.",
+      "source": "B621"
+    },
+    {
+      "text": "In 1990, feeling threatened by the government and fearing arrest, Kadare defected to France.",
+      "source": "B621"
+    },
+    {
+      "text": "（B621）：Ismail Kadare (born January 28, 1936, Gjirokastër, Albania—died July 1, 2024, Tirana, Albania) was an Albanian novelist and poet whose work explored his country’s history and culture and gained an international readership.",
+      "source": "B621"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "阿尔巴尼亚文本 Piramida（1995；英译 The Pyramid，B621）。",
+      "通行中译《金字塔》（版本待核）。"
+    ],
+    "order": "可与《H档案》对读（B621）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B621"
+  ],
+  "year_source": "B621",
+  "author_source": "B621",
+  "related_works": [
+    "aisikuluosi_shibaizhe",
+    "chengbao_kadailai",
+    "cong_yige_shiyue_dao_lingyige_shiyue"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "金字塔（卡达莱）",
+    "cards": [
+      {
+        "title": "年份",
+        "text": "1995"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "性质",
+        "text": "后来的小说作品"
+      },
+      {
+        "title": "同名",
+        "text": "另有里索斯史诗"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      },
+      {
+        "title": "评价",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

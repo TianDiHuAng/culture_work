@@ -1,0 +1,106 @@
+{
+  "id": "cong_yige_shiyue_dao_lingyige_shiyue",
+  "title": "从一个十二月到另一个十二月",
+  "original_title": "Nga një dhjetor në tjetrin（“From One December to Another”; Eng. trans. Albanian Spring: The Anatomy of Tyranny）",
+  "region": "阿尔巴尼亚",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "政治论著",
+  "genre_group": "散文",
+  "language": "阿尔巴尼亚语",
+  "author_id": "kadailai",
+  "author_name": "伊斯梅尔·卡达莱",
+  "year_display": "1991年",
+  "year_sort": 1991,
+  "background": [
+    "条目载：在非虚构作品《从一个十二月到另一个十二月》（Nga një dhjetor në tjetrin，1991；“From One December to Another”；英译 Albanian Spring: The Anatomy of Tyranny）中，卡达莱表达了他对 1944 至 1990 年间阿尔巴尼亚政治与政府的看法（B621）。",
+    "中译名为直译暂拟；英译书名意为“阿尔巴尼亚之春：暴政的解剖”，待核。"
+  ],
+  "outline": [
+    "这是一部非虚构作品，表达作者对阿尔巴尼亚政治与政府的看法（B621）。",
+    "所论的时段是 1944 至 1990 年（B621）。",
+    "条目未载篇章结构，待核。"
+  ],
+  "characters": [
+    {
+      "name": "伊斯梅尔·卡达莱",
+      "identity": "作者",
+      "note": "对 1944 至 1990 年间的阿尔巴尼亚政治与政府表达看法（B621）。"
+    }
+  ],
+  "themes": [
+    "对独裁的解剖（B621）。",
+    "阿尔巴尼亚政治（B621）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ismail Kadare — Encyclopaedia Britannica》（B621）：Among Kadare’s nonfiction volumes are Eskili, ky humbës i madh (1988; “Aeschylus, This Great Loser”), which examines the affinity between Albanian and Greek cultures from antiquity to modern times, and Nga një dhjetor në tjetrin (1991; “From One December to Another”; Eng. trans. Albanian Spring: The Anatomy of Tyranny), which expresses his views on Albanian politics and government between 1944 and 1990.",
+      "source": "B621"
+    },
+    {
+      "text": "In 1990, feeling threatened by the government and fearing arrest, Kadare defected to France.",
+      "source": "B621"
+    },
+    {
+      "text": "He endured periods of controversy in his native country during the long rule of Enver Hoxha, whose dictatorial government Kadare alternately praised and criticized.",
+      "source": "B621"
+    },
+    {
+      "text": "（B621）：Ismail Kadare (born January 28, 1936, Gjirokastër, Albania—died July 1, 2024, Tirana, Albania) was an Albanian novelist and poet whose work explored his country’s history and culture and gained an international readership.",
+      "source": "B621"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "阿尔巴尼亚文本 Nga një dhjetor në tjetrin（1991，B621）。",
+      "英译 Albanian Spring: The Anatomy of Tyranny（B621）；中译名为直译暂拟，版本待核。"
+    ],
+    "order": "可与《接班人》《大冬天》对读（B621）。"
+  },
+  "pending": [
+    "条目未载篇章结构。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B621"
+  ],
+  "year_source": "B621",
+  "author_source": "B621",
+  "related_works": [
+    "aisikuluosi_shibaizhe",
+    "chengbao_kadailai",
+    "dadongtian"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "从一个十二月到另一个十二月",
+    "steps": [
+      {
+        "title": "1991",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "政治论著"
+      },
+      {
+        "title": "对象",
+        "text": "1944 至 1990 年"
+      },
+      {
+        "title": "地域",
+        "text": "阿尔巴尼亚"
+      },
+      {
+        "title": "英译",
+        "text": "阿尔巴尼亚之春"
+      }
+    ]
+  }
+}

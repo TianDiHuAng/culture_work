@@ -1,0 +1,105 @@
+{
+  "id": "dadongtian",
+  "title": "大冬天",
+  "original_title": "Dimri i madh（“The Great Winter”）",
+  "region": "阿尔巴尼亚",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "阿尔巴尼亚语",
+  "author_id": "kadailai",
+  "author_name": "伊斯梅尔·卡达莱",
+  "year_display": "1977年",
+  "year_sort": 1977,
+  "background": [
+    "条目载：《大冬天》（Dimri i madh，1977；“The Great Winter”）是卡达莱处理阿尔巴尼亚历史的小说之一，描写导致 1961 年阿尔巴尼亚与苏联决裂的那些事件（B621）。",
+    "中译名《大冬天》为暂拟，通行译名待核。"
+  ],
+  "outline": [
+    "小说描写导致 1961 年阿尔巴尼亚与苏联决裂的事件（B621）。",
+    "条目未载人物与情节，待核。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载",
+      "identity": "待核",
+      "note": "条目未录人物（B621）。"
+    }
+  ],
+  "themes": [
+    "阿尔巴尼亚与苏联的决裂（B621）。",
+    "历史与政治（B621）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ismail Kadare — Encyclopaedia Britannica》（B621）：Among Kadare’s other novels dealing with Albanian history are Kështjella (1970; The Castle or The Siege), a recounting of the armed resistance of the Albanian people against the Ottoman Turks in the 15th century, and Dimri i madh (1977; “The Great Winter”), which depicts the events that produced the break between Albania and the Soviet Union in 1961.",
+      "source": "B621"
+    },
+    {
+      "text": "The themes of Kadare’s works, which often draw heavily on his own life, include Albanian history, politics, and folklore, blood-feud tradition, and ethnicity. His fiction has elements of romanticism, realism, and surrealism.",
+      "source": "B621"
+    },
+    {
+      "text": "He endured periods of controversy in his native country during the long rule of Enver Hoxha, whose dictatorial government Kadare alternately praised and criticized.",
+      "source": "B621"
+    },
+    {
+      "text": "（B621）：Ismail Kadare (born January 28, 1936, Gjirokastër, Albania—died July 1, 2024, Tirana, Albania) was an Albanian novelist and poet whose work explored his country’s history and culture and gained an international readership.",
+      "source": "B621"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "阿尔巴尼亚文本 Dimri i madh（1977；英译 “The Great Winter”，B621）。",
+      "中译名《大冬天》为暂拟，版本待核。"
+    ],
+    "order": "可与《接班人》对读，两部都写阿尔巴尼亚的政治（B621）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B621"
+  ],
+  "year_source": "B621",
+  "author_source": "B621",
+  "related_works": [
+    "aisikuluosi_shibaizhe",
+    "chengbao_kadailai",
+    "cong_yige_shiyue_dao_lingyige_shiyue"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "大冬天",
+    "steps": [
+      {
+        "title": "1977",
+        "text": "出版"
+      },
+      {
+        "title": "题材",
+        "text": "阿尔巴尼亚历史"
+      },
+      {
+        "title": "事件",
+        "text": "1961 年阿苏交恶"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

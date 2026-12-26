@@ -1,0 +1,109 @@
+{
+  "id": "dongfang_zhushen_de_huanghun",
+  "title": "东方诸神的黄昏",
+  "original_title": "Muzgu i perëndive të stepës（Twilight of the Eastern Gods）",
+  "region": "阿尔巴尼亚",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "阿尔巴尼亚语",
+  "author_id": "kadailai",
+  "author_name": "伊斯梅尔·卡达莱",
+  "year_display": "1978年",
+  "year_sort": 1978,
+  "background": [
+    "条目载：《东方诸神的黄昏》（Muzgu i perëndive të stepës，1978；Twilight of the Eastern Gods）是一部影射小说（roman à clef），写卡达莱在高尔基文学院度过的时光（B621）。",
+    "条目未载书中影射的人物；中译名《东方诸神的黄昏》为通行译名，待核。"
+  ],
+  "outline": [
+    "这是一部影射小说，取材于作者在莫斯科高尔基文学院的求学经历（B621）。",
+    "条目未载具体人物与情节，待核。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载",
+      "identity": "待核",
+      "note": "条目未录人物（B621）。"
+    }
+  ],
+  "themes": [
+    "文学院里的文学界群像（B621）。",
+    "纪实与虚构（B621）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ismail Kadare — Encyclopaedia Britannica》（B621）：Muzgu i perëndive të stepës (1978; Twilight of the Eastern Gods) is a roman à clef about Kadare’s time at the Gorky Institute.",
+      "source": "B621"
+    },
+    {
+      "text": "He later went to Moscow to study at the Gorky Institute of World Literature.",
+      "source": "B621"
+    },
+    {
+      "text": "The themes of Kadare’s works, which often draw heavily on his own life, include Albanian history, politics, and folklore, blood-feud tradition, and ethnicity. His fiction has elements of romanticism, realism, and surrealism.",
+      "source": "B621"
+    },
+    {
+      "text": "（B621）：Ismail Kadare (born January 28, 1936, Gjirokastër, Albania—died July 1, 2024, Tirana, Albania) was an Albanian novelist and poet whose work explored his country’s history and culture and gained an international readership.",
+      "source": "B621"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "影射小说依赖原型，条目未论及译难点；中译待核。"
+    ],
+    "editions": [
+      "阿尔巴尼亚文本 Muzgu i perëndive të stepës（1978；英译 Twilight of the Eastern Gods，B621）。",
+      "通行中译《东方诸神的黄昏》（版本待核）。"
+    ],
+    "order": "可与《石头编年史》对读，两部都取材于作者自己的经历（B621）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B621"
+  ],
+  "year_source": "B621",
+  "author_source": "B621",
+  "related_works": [
+    "aisikuluosi_shibaizhe",
+    "chengbao_kadailai",
+    "cong_yige_shiyue_dao_lingyige_shiyue"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "东方诸神的黄昏",
+    "cards": [
+      {
+        "title": "年份",
+        "text": "1978"
+      },
+      {
+        "title": "体裁",
+        "text": "影射小说"
+      },
+      {
+        "title": "题材",
+        "text": "高尔基文学院"
+      },
+      {
+        "title": "性质",
+        "text": "roman à clef"
+      },
+      {
+        "title": "人物",
+        "text": "条目未载"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

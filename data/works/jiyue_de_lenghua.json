@@ -1,0 +1,101 @@
+{
+  "id": "jiyue_de_lenghua",
+  "title": "三月的冷花",
+  "original_title": "Lulet e ftohta të marsit（Spring Flowers, Spring Frost）",
+  "region": "阿尔巴尼亚",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "阿尔巴尼亚语",
+  "author_id": "kadailai",
+  "author_name": "伊斯梅尔·卡达莱",
+  "year_display": "2000年",
+  "year_sort": 2000,
+  "background": [
+    "条目载：《三月的冷花》（Lulet e ftohta të marsit，2000；Spring Flowers, Spring Frost）讲后共产主义时期阿尔巴尼亚一位画家的故事（B621）。",
+    "中译名《三月的冷花》为通行译名，直译为“春天的花，春天的霜”，待核。"
+  ],
+  "outline": [
+    "小说的主人公是一位画家（B621）。",
+    "故事发生在后共产主义时期的阿尔巴尼亚（B621）。",
+    "条目未载情节，待核。"
+  ],
+  "characters": [
+    {
+      "name": "画家",
+      "identity": "主人公",
+      "note": "生活在后共产主义时期的阿尔巴尼亚（B621）。"
+    }
+  ],
+  "themes": [
+    "后共产主义时期的艺术家（B621）。",
+    "政治变迁中的个人（B621）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ismail Kadare — Encyclopaedia Britannica》（B621）：Lulet e ftohta të marsit (2000; Spring Flowers, Spring Frost) tells the story of a painter in postcommunist Albania, and Pasardhësi (2003; The Successor) examines the fate of one of Hoxha’s presumed successors.",
+      "source": "B621"
+    },
+    {
+      "text": "The themes of Kadare’s works, which often draw heavily on his own life, include Albanian history, politics, and folklore, blood-feud tradition, and ethnicity. His fiction has elements of romanticism, realism, and surrealism.",
+      "source": "B621"
+    },
+    {
+      "text": "（B621）：Ismail Kadare (born January 28, 1936, Gjirokastër, Albania—died July 1, 2024, Tirana, Albania) was an Albanian novelist and poet whose work explored his country’s history and culture and gained an international readership.",
+      "source": "B621"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "阿尔巴尼亚文本 Lulet e ftohta të marsit（2000；英译 Spring Flowers, Spring Frost，B621）。",
+      "通行中译《三月的冷花》（版本待核）。"
+    ],
+    "order": "可与《接班人》对读（B621）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B621"
+  ],
+  "year_source": "B621",
+  "author_source": "B621",
+  "related_works": [
+    "aisikuluosi_shibaizhe",
+    "chengbao_kadailai",
+    "cong_yige_shiyue_dao_lingyige_shiyue"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "三月的冷花",
+    "root": {
+      "label": "2000 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "长篇小说"
+      },
+      {
+        "label": "主人公",
+        "sub": "一位画家"
+      },
+      {
+        "label": "背景",
+        "sub": "后共产主义时期"
+      },
+      {
+        "label": "地点",
+        "sub": "阿尔巴尼亚"
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "id": "jiebanren",
+  "title": "接班人",
+  "original_title": "Pasardhësi（The Successor）",
+  "region": "阿尔巴尼亚",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "阿尔巴尼亚语",
+  "author_id": "kadailai",
+  "author_name": "伊斯梅尔·卡达莱",
+  "year_display": "2003年",
+  "year_sort": 2003,
+  "background": [
+    "条目载：《接班人》（Pasardhësi，2003；The Successor）考察霍查的一位假定继任者的命运（B621）。",
+    "霍查的独裁政府长期统治阿尔巴尼亚，卡达莱对其时褒时贬（B621）。",
+    "中译名《接班人》为通行译名，另有他译，待核。"
+  ],
+  "outline": [
+    "小说考察霍查一位假定继任者的命运（B621）。",
+    "条目未载人物姓名与情节，待核。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载",
+      "identity": "待核",
+      "note": "条目未录人物（B621）。"
+    }
+  ],
+  "themes": [
+    "权力交接（B621）。",
+    "独裁体制下的命运（B621）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ismail Kadare — Encyclopaedia Britannica》（B621）：Lulet e ftohta të marsit (2000; Spring Flowers, Spring Frost) tells the story of a painter in postcommunist Albania, and Pasardhësi (2003; The Successor) examines the fate of one of Hoxha’s presumed successors.",
+      "source": "B621"
+    },
+    {
+      "text": "He endured periods of controversy in his native country during the long rule of Enver Hoxha, whose dictatorial government Kadare alternately praised and criticized.",
+      "source": "B621"
+    },
+    {
+      "text": "The themes of Kadare’s works, which often draw heavily on his own life, include Albanian history, politics, and folklore, blood-feud tradition, and ethnicity. His fiction has elements of romanticism, realism, and surrealism.",
+      "source": "B621"
+    },
+    {
+      "text": "（B621）：Ismail Kadare (born January 28, 1936, Gjirokastër, Albania—died July 1, 2024, Tirana, Albania) was an Albanian novelist and poet whose work explored his country’s history and culture and gained an international readership.",
+      "source": "B621"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "阿尔巴尼亚文本 Pasardhësi（2003；英译 The Successor，B621）。",
+      "通行中译《接班人》（版本待核）。"
+    ],
+    "order": "可与《大冬天》《梦想宫》对读（B621）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B621"
+  ],
+  "year_source": "B621",
+  "author_source": "B621",
+  "related_works": [
+    "aisikuluosi_shibaizhe",
+    "chengbao_kadailai",
+    "cong_yige_shiyue_dao_lingyige_shiyue"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "接班人",
+    "steps": [
+      {
+        "title": "2003",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "对象",
+        "text": "霍查的继任者"
+      },
+      {
+        "title": "着眼",
+        "text": "此人的命运"
+      }
+    ]
+  }
+}

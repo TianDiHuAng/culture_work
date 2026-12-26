@@ -1,0 +1,102 @@
+{
+  "id": "aisikuluosi_shibaizhe",
+  "title": "埃斯库罗斯，这个伟大的失败者",
+  "original_title": "Eskili, ky humbës i madh（“Aeschylus, This Great Loser”）",
+  "region": "阿尔巴尼亚",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "论著",
+  "genre_group": "散文",
+  "language": "阿尔巴尼亚语",
+  "author_id": "kadailai",
+  "author_name": "伊斯梅尔·卡达莱",
+  "year_display": "1988年",
+  "year_sort": 1988,
+  "background": [
+    "条目载：在非虚构作品《埃斯库罗斯，这个伟大的失败者》（Eskili, ky humbës i madh，1988；“Aeschylus, This Great Loser”）中，卡达莱考察阿尔巴尼亚文化与希腊文化自古至今的亲缘关系（B621）。",
+    "中译名为直译暂拟，待核。"
+  ],
+  "outline": [
+    "这是一部非虚构论著（B621）。",
+    "它考察阿尔巴尼亚与希腊两种文化从古代到现代的亲缘关系（B621）。",
+    "条目未载篇章结构，待核。"
+  ],
+  "characters": [
+    {
+      "name": "伊斯梅尔·卡达莱",
+      "identity": "作者",
+      "note": "以论著考察阿尔巴尼亚与希腊两种文化的亲缘（B621）。"
+    }
+  ],
+  "themes": [
+    "阿尔巴尼亚与希腊文化的亲缘（B621）。",
+    "古典的回声（B621）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ismail Kadare — Encyclopaedia Britannica》（B621）：Among Kadare’s nonfiction volumes are Eskili, ky humbës i madh (1988; “Aeschylus, This Great Loser”), which examines the affinity between Albanian and Greek cultures from antiquity to modern times, and Nga një dhjetor në tjetrin (1991; “From One December to Another”; Eng. trans. Albanian Spring: The Anatomy of Tyranny), which expresses his views on Albanian politics and government between 1944 and 1990.",
+      "source": "B621"
+    },
+    {
+      "text": "The themes of Kadare’s works, which often draw heavily on his own life, include Albanian history, politics, and folklore, blood-feud tradition, and ethnicity. His fiction has elements of romanticism, realism, and surrealism.",
+      "source": "B621"
+    },
+    {
+      "text": "（B621）：Ismail Kadare (born January 28, 1936, Gjirokastër, Albania—died July 1, 2024, Tirana, Albania) was an Albanian novelist and poet whose work explored his country’s history and culture and gained an international readership.",
+      "source": "B621"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "术语密集，条目未论及译难点；中译待核。",
+      "书名为直译暂拟。"
+    ],
+    "editions": [
+      "阿尔巴尼亚文本 Eskili, ky humbës i madh（1988，B621）。",
+      "中译名《埃斯库罗斯，这个伟大的失败者》为直译暂拟，版本待核。"
+    ],
+    "order": "可与《从一个十二月到另一个十二月》对读，同为非虚构作品（B621）。"
+  },
+  "pending": [
+    "条目未载篇章结构。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B621"
+  ],
+  "year_source": "B621",
+  "author_source": "B621",
+  "related_works": [
+    "chengbao_kadailai",
+    "cong_yige_shiyue_dao_lingyige_shiyue",
+    "dadongtian"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "埃斯库罗斯，这个伟大的失败者",
+    "root": {
+      "label": "1988 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "非虚构论著"
+      },
+      {
+        "label": "对象",
+        "sub": "阿尔巴尼亚与希腊文化"
+      },
+      {
+        "label": "时段",
+        "sub": "自古至今"
+      },
+      {
+        "label": "内容",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}
