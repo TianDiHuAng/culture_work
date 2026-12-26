@@ -1,0 +1,101 @@
+{
+  "id": "huisheng_yu_zuji",
+  "title": "回声与足迹",
+  "original_title": "Klanger och spår（“Resonances and Tracks”）",
+  "region": "瑞典",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "瑞典语",
+  "author_id": "transtromer",
+  "author_name": "托马斯·特朗斯特罗默",
+  "year_display": "1966年",
+  "year_sort": 1966,
+  "background": [
+    "条目载：《途中的秘密》（1958）、《半完成的天空》（1962）与《回声与足迹》（Klanger och spår，1966；“Resonances and Tracks”）以更个人化的风格写成，用语更平白，个人视角更明显（B607）。",
+    "1960 年代中期，他开始失宠于新一代诗人和一些批评家，他们指责他缺乏政治介入（B607）。",
+    "条目未载集内诗篇，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：第四部诗集，1966 年出版（B607）。",
+    "它与前两部诗集同属转向个人化风格的时期（B607）。",
+    "条目未载集内诗篇，待核。"
+  ],
+  "characters": [
+    {
+      "name": "抒情之我",
+      "identity": "诗中更明显的个人视角",
+      "note": "条目称这几部集子“个人视角更明显”；具体诗篇未载，待核。"
+    }
+  ],
+  "themes": [
+    "个人化的风格（B607）。",
+    "自然观察与意义的丰富（B607）。"
+  ],
+  "influence": [
+    {
+      "text": "《Tomas Tranströmer — Encyclopaedia Britannica》（B607）：His next volumes, Hemligheter på vägen (1958; “Secrets Along the Way”), Den halvfärdiga himlen (1962; “The Half-Finished Heaven”), and Klanger och spår (1966; “Resonances and Tracks”), are composed in a more-personal style, with plainer diction and personal perspective more in evidence.",
+      "source": "B607"
+    },
+    {
+      "text": "During the mid-1960s, however, Tranströmer began to fall out of favour with a new generation of poets and some critics who accused him of a lack of political commitment.",
+      "source": "B607"
+    },
+    {
+      "text": "（B607）：Tomas Tranströmer (born April 15, 1931, Stockholm, Sweden—died March 26, 2015, Stockholm) was a Swedish lyrical poet noted for his spare but resonant language, particularly his unusual metaphors—more transformative than substitutive—which have been associated with a literary surrealism. His verse was at once revelatory and mysterious. Tranströmer was awarded the Nobel Prize for Literature in 2011.",
+      "source": "B607"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "瑞典文本 Klanger och spår（1966；英译 “Resonances and Tracks”，B607）。",
+      "通行中译《回声与足迹》（版本待核）。"
+    ],
+    "order": "接在《半完成的天空》之后阅读。"
+  },
+  "pending": [
+    "条目未载集内诗篇与篇幅。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B607"
+  ],
+  "year_source": "B607",
+  "author_source": "B607",
+  "related_works": [
+    "banwancheng_detiankong",
+    "hangkongxin",
+    "heianzhong_kan"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "回声与足迹：第四部诗集",
+    "root": {
+      "label": "1966 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "第四部诗集"
+      },
+      {
+        "label": "风格",
+        "sub": "更个人化"
+      },
+      {
+        "label": "同期",
+        "sub": "受到冷落"
+      },
+      {
+        "label": "作者",
+        "sub": "特朗斯特罗默"
+      }
+    ]
+  }
+}

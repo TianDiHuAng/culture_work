@@ -41,6 +41,10 @@
     {
       "text": "Britannica：'critically acclaimed'（B377）。",
       "source": "B377"
+    },
+    {
+      "text": "《Tomas Tranströmer — Encyclopaedia Britannica》（B607）：Tranströmer’s first collection of poetry, 17 dikter (1954; “Seventeen Poems”), showed the influence of Modernism in its spare language and startling imagery, and it met with critical acclaim.",
+      "source": "B607"
     }
   ],
   "reading": {
@@ -60,7 +64,8 @@
     "'acoustically perfect chambers'评论出处核对。"
   ],
   "sources": [
-    "B377"
+    "B377",
+    "B607"
   ],
   "year_source": "B377",
   "author_source": "B377",

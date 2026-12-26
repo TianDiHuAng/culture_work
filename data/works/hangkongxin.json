@@ -1,0 +1,101 @@
+{
+  "id": "hangkongxin",
+  "title": "航空信",
+  "original_title": "Air Mail（Airmail）",
+  "region": "瑞典",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "书信",
+  "genre_group": "散文",
+  "language": "瑞典语",
+  "author_id": "transtromer",
+  "author_name": "托马斯·特朗斯特罗默",
+  "year_display": "2001年",
+  "year_sort": 2001,
+  "background": [
+    "条目载：《航空信》（Air Mail，2001；Airmail）收集了特朗斯特罗默与罗伯特·布莱 1964 至 1990 年间的通信（B607）。",
+    "两人 1960 年代建立通信与友谊，布莱把他的许多诗译成英文（B607）。",
+    "条目未载书信内容，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：2001 年出版的通信集（B607）。",
+    "所收为 1964—1990 年间与布莱的通信（B607）。",
+    "条目未载书信内容，待核。"
+  ],
+  "characters": [
+    {
+      "name": "罗伯特·布莱",
+      "identity": "通信的对方，美国诗人",
+      "note": "条目载他译了特朗斯特罗默的许多诗（B607）。"
+    }
+  ],
+  "themes": [
+    "诗人之间的友谊（B607）。",
+    "翻译与交流（B607）。"
+  ],
+  "influence": [
+    {
+      "text": "《Tomas Tranströmer — Encyclopaedia Britannica》（B607）：Air Mail (2001; Airmail) collected his correspondence with Bly between 1964 and 1990.",
+      "source": "B607"
+    },
+    {
+      "text": "Also in the 1960s he established a correspondence and friendship with the American poet Robert Bly, who translated many of Tranströmer’s poems into English.",
+      "source": "B607"
+    },
+    {
+      "text": "（B607）：Tomas Tranströmer (born April 15, 1931, Stockholm, Sweden—died March 26, 2015, Stockholm) was a Swedish lyrical poet noted for his spare but resonant language, particularly his unusual metaphors—more transformative than substitutive—which have been associated with a literary surrealism. His verse was at once revelatory and mysterious. Tranströmer was awarded the Nobel Prize for Literature in 2011.",
+      "source": "B607"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "Air Mail（2001；Airmail；通行英文本，语言待核，B607）。",
+      "通行中译《航空信》（版本待核）。"
+    ],
+    "order": "可与布莱所译的几部特朗斯特罗默诗选对读。"
+  },
+  "pending": [
+    "条目未载书信内容、篇幅与出版语言；本页语种暂记瑞典语，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B607"
+  ],
+  "year_source": "B607",
+  "author_source": "B607",
+  "related_works": [
+    "banwancheng_detiankong",
+    "heianzhong_kan",
+    "huisheng_yu_zuji"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "航空信：与布莱的通信集",
+    "root": {
+      "label": "2001 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "书信"
+      },
+      {
+        "label": "收信人",
+        "sub": "罗伯特·布莱"
+      },
+      {
+        "label": "起讫",
+        "sub": "1964—1990"
+      },
+      {
+        "label": "作者",
+        "sub": "特朗斯特罗默"
+      }
+    ]
+  }
+}

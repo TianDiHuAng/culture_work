@@ -1,0 +1,101 @@
+{
+  "id": "xiaolu_transtromer",
+  "title": "小路",
+  "original_title": "Stigar（“Paths”）",
+  "region": "瑞典",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "瑞典语",
+  "author_id": "transtromer",
+  "author_name": "托马斯·特朗斯特罗默",
+  "year_display": "1973年",
+  "year_sort": 1973,
+  "background": [
+    "条目载：特朗斯特罗默的下一部诗集《小路》（Stigar，1973；“Paths”）收入他把布莱部分作品译成瑞典文的译文（B607）。",
+    "这显示出他与布莱的双向交流：布莱译他的诗，他译布莱的作品（B607）。",
+    "条目未载集内诗篇，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一部 1973 年的诗集（B607）。",
+    "其中收有特朗斯特罗默所译的布莱作品（B607）。",
+    "条目未载集内诗篇，待核。"
+  ],
+  "characters": [
+    {
+      "name": "罗伯特·布莱",
+      "identity": "集中所收译文的作者",
+      "note": "条目载《小路》收入特朗斯特罗默所译布莱部分作品的瑞典文译文（B607）。"
+    }
+  ],
+  "themes": [
+    "诗人之间的互译（B607）。",
+    "条目未载集内主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Tomas Tranströmer — Encyclopaedia Britannica》（B607）：Tranströmer’s next volume, Stigar (1973; “Paths”), included translations into Swedish of some of Bly’s work.",
+      "source": "B607"
+    },
+    {
+      "text": "Also in the 1960s he established a correspondence and friendship with the American poet Robert Bly, who translated many of Tranströmer’s poems into English.",
+      "source": "B607"
+    },
+    {
+      "text": "（B607）：Tomas Tranströmer (born April 15, 1931, Stockholm, Sweden—died March 26, 2015, Stockholm) was a Swedish lyrical poet noted for his spare but resonant language, particularly his unusual metaphors—more transformative than substitutive—which have been associated with a literary surrealism. His verse was at once revelatory and mysterious. Tranströmer was awarded the Nobel Prize for Literature in 2011.",
+      "source": "B607"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "瑞典文本 Stigar（1973；英译 “Paths”，B607）。",
+      "通行中译《小路》（版本待核）。"
+    ],
+    "order": "可与《黑暗中看》《波罗的海》对读。"
+  },
+  "pending": [
+    "条目未载集内诗篇与所译布莱篇目。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B607"
+  ],
+  "year_source": "B607",
+  "author_source": "B607",
+  "related_works": [
+    "banwancheng_detiankong",
+    "hangkongxin",
+    "heianzhong_kan"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "小路：收入布莱译文",
+    "root": {
+      "label": "1973 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "诗集"
+      },
+      {
+        "label": "所收",
+        "sub": "布莱作品译文"
+      },
+      {
+        "label": "其后",
+        "sub": "波罗的海"
+      },
+      {
+        "label": "作者",
+        "sub": "特朗斯特罗默"
+      }
+    ]
+  }
+}

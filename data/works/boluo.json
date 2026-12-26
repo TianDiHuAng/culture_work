@@ -41,6 +41,10 @@
     {
       "text": "Britannica：2011诺奖（B377 交叉）。",
       "source": "B377"
+    },
+    {
+      "text": "《Tomas Tranströmer — Encyclopaedia Britannica》（B607）：The Baltic coast, which captured Tranströmer’s imagination as a boy, is the setting for Östersjöar (1974; Baltics).",
+      "source": "B607"
     }
   ],
   "reading": {
@@ -60,7 +64,8 @@
     "'外祖父'细节待核。"
   ],
   "sources": [
-    "B377"
+    "B377",
+    "B607"
   ],
   "year_source": "B377",
   "author_source": "B377",

@@ -1,0 +1,101 @@
+{
+  "id": "zhenli_de_zhangai",
+  "title": "真理的障碍",
+  "original_title": "Sanningsbarriären（The Truth Barrier）",
+  "region": "瑞典",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "瑞典语",
+  "author_id": "transtromer",
+  "author_name": "托马斯·特朗斯特罗默",
+  "year_display": "1978年",
+  "year_sort": 1978,
+  "background": [
+    "条目载：特朗斯特罗默的后期作品包括《真理的障碍》（Sanningsbarriären，1978；The Truth Barrier）、《狂野的广场》（1983）与《为生者与死者》（1989）（B607）。",
+    "1974 年的《波罗的海》以他少年时代着迷的波罗的海海岸为背景，是这三部之前最近的一部（B607）。",
+    "条目未载集内诗篇，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：后期诗集之一，1978 年出版（B607）。",
+    "它与《狂野的广场》《为生者与死者》并列于同一句（B607）。",
+    "条目未载集内诗篇，待核。"
+  ],
+  "characters": [
+    {
+      "name": "托马斯·特朗斯特罗默",
+      "identity": "作者",
+      "note": "条目称他的语言直接、意象有力，是 20 世纪后期英语世界译介最多的斯堪的纳维亚诗人（B607）。"
+    }
+  ],
+  "themes": [
+    "真理及其障碍（据书名，B607）。",
+    "条目未载集内主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Tomas Tranströmer — Encyclopaedia Britannica》（B607）：His later works include Sanningsbarriären (1978; The Truth Barrier), Det vilda torget (1983; The Wild Marketplace), and För levande och döda (1989; For the Living and the Dead).",
+      "source": "B607"
+    },
+    {
+      "text": "Tranströmer’s direct language and powerful images made him the most widely translated Scandinavian poet in the English-speaking world in the later 20th century.",
+      "source": "B607"
+    },
+    {
+      "text": "（B607）：Tomas Tranströmer (born April 15, 1931, Stockholm, Sweden—died March 26, 2015, Stockholm) was a Swedish lyrical poet noted for his spare but resonant language, particularly his unusual metaphors—more transformative than substitutive—which have been associated with a literary surrealism. His verse was at once revelatory and mysterious. Tranströmer was awarded the Nobel Prize for Literature in 2011.",
+      "source": "B607"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "瑞典文本 Sanningsbarriären（1978；英译 The Truth Barrier，B607）。",
+      "通行中译《真理的障碍》（版本待核）。"
+    ],
+    "order": "可与《狂野的广场》《为生者与死者》对读。"
+  },
+  "pending": [
+    "条目未载集内诗篇与篇幅。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B607"
+  ],
+  "year_source": "B607",
+  "author_source": "B607",
+  "related_works": [
+    "banwancheng_detiankong",
+    "hangkongxin",
+    "heianzhong_kan"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "真理的障碍：后期诗集",
+    "root": {
+      "label": "1978 年"
+    },
+    "children": [
+      {
+        "label": "位置",
+        "sub": "后期诗集"
+      },
+      {
+        "label": "年份",
+        "sub": "1978 年"
+      },
+      {
+        "label": "其后",
+        "sub": "狂野的广场"
+      },
+      {
+        "label": "作者",
+        "sub": "特朗斯特罗默"
+      }
+    ]
+  }
+}

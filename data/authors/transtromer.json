@@ -8,37 +8,102 @@
   "birth_year": 1931,
   "death_year": 2015,
   "era": "现当代",
-  "summary": "特朗斯特罗默，斯德哥尔摩生，瑞典诗人——2011年诺贝尔文学奖（B377）；1990 Neustadt奖（B377）。'noted for his spare but resonant language, particularly his unusual metaphors—more transformative than substitutive'（简洁而共鸣的语言、'转变性'隐喻——B377）；其隐喻'have been associated with a literary surrealism'（B377）。17 dikter（十七首诗, 1954）——'showed the influence of Modernism in its spare language and startling imagery'（B377）。Östersjöar（波罗的海, 1974）（B377）。'the most widely translated Scandinavian poet in the English-speaking world'（B377）。1990年中风'robbed him almost entirely of the ability to speak'——仍持续出版（B377）。",
+  "summary": "特朗斯特罗默，斯德哥尔摩生，瑞典诗人——2011年诺贝尔文学奖（B377）；1990 Neustadt奖（B377）。'noted for his spare but resonant language, particularly his unusual metaphors—more transformative than substitutive'（简洁而共鸣的语言、'转变性'隐喻——B377）；其隐喻'have been associated with a literary surrealism'（B377）。17 dikter（十七首诗, 1954）——'showed the influence of Modernism in its spare language and startling imagery'（B377）。Östersjöar（波罗的海, 1974）（B377）。'the most widely translated Scandinavian poet in the English-speaking world'（B377）。1990年中风'robbed him almost entirely of the ability to speak'——仍持续出版（B377）。1958—2004 年间另有《途中的秘密》《半完成的天空》《回声与足迹》《黑暗中看》《小路》《真理的障碍》《狂野的广场》《为生者与死者》《巨大的谜》等诗集，回忆录《记忆看见我》，与罗伯特·布莱的通信集《航空信》，2011 年出版合集《诗与文（1954—2004）》（B607）。",
   "timeline": [
     {
       "year": 1931,
-      "text": "4月15日生于斯德哥尔摩（B377）。",
-      "src": "B377"
+      "text": "4月15日生于斯德哥尔摩；由离异的教师母亲及其大家庭抚养（B377、B607）。",
+      "src": "B607"
     },
     {
       "year": 1954,
-      "text": "17 dikter（十七首诗）——现代主义、好评（B377）。",
-      "src": "B377"
+      "text": "出版首部诗集《十七首诗》（17 dikter），显示现代主义的影响，广受好评（B377、B607）。",
+      "src": "B607"
+    },
+    {
+      "year": 1956,
+      "text": "获斯德哥尔摩大学学院（今斯德哥尔摩大学）学位；此后以心理学家和社工为业（B607）。",
+      "src": "B607"
+    },
+    {
+      "year": 1958,
+      "text": "出版《途中的秘密》（B607）。",
+      "src": "B607"
+    },
+    {
+      "year": 1962,
+      "text": "出版《半完成的天空》；1960 年代与美国诗人罗伯特·布莱建立通信与友谊（B607）。",
+      "src": "B607"
+    },
+    {
+      "year": 1966,
+      "text": "出版《回声与足迹》；1960 年代中期开始被新一代诗人和一些批评家指为缺乏政治介入（B607）。",
+      "src": "B607"
+    },
+    {
+      "year": 1970,
+      "text": "出版《黑暗中看》，写于困难时期；它是布莱翻译的第一部特朗斯特罗默单行本（B607）。",
+      "src": "B607"
+    },
+    {
+      "year": 1973,
+      "text": "出版《小路》，收入所译布莱部分作品的瑞典文译文（B607）。",
+      "src": "B607"
     },
     {
       "year": 1974,
-      "text": "Östersjöar（波罗的海）（B377）。",
-      "src": "B377"
+      "text": "出版《波罗的海》（Östersjöar），以少年时代着迷的波罗的海海岸为背景（B377、B607）。",
+      "src": "B607"
+    },
+    {
+      "year": 1978,
+      "text": "出版《真理的障碍》（B607）。",
+      "src": "B607"
+    },
+    {
+      "year": 1983,
+      "text": "出版《狂野的广场》（B607）。",
+      "src": "B607"
+    },
+    {
+      "year": 1989,
+      "text": "出版《为生者与死者》（B607）。",
+      "src": "B607"
     },
     {
       "year": 1990,
-      "text": "中风——几乎完全失去说话能力；仍持续出版（B377）。",
-      "src": "B377"
+      "text": "获诺伊施塔特文学奖；同年中风，几乎完全失去说话能力，此后仍持续出版（B377、B607）。",
+      "src": "B607"
+    },
+    {
+      "year": 1993,
+      "text": "出版回忆录《记忆看见我》（B607）。",
+      "src": "B607"
+    },
+    {
+      "year": 1996,
+      "text": "出版《悲伤的贡多拉》（Sorgegondolen），受李斯特 La lugubre gondola 启发（B377、B607）。",
+      "src": "B607"
+    },
+    {
+      "year": 2001,
+      "text": "出版与布莱 1964—1990 年的通信集《航空信》（B607）。",
+      "src": "B607"
+    },
+    {
+      "year": 2004,
+      "text": "出版《巨大的谜》（B607）。",
+      "src": "B607"
     },
     {
       "year": 2011,
-      "text": "获诺贝尔文学奖（B377）。",
-      "src": "B377"
+      "text": "获诺贝尔文学奖；出版合集《诗与文（1954—2004）》（B377、B607）。",
+      "src": "B607"
     },
     {
       "year": 2015,
-      "text": "3月26日卒于斯德哥尔摩（B377）。",
-      "src": "B377"
+      "text": "3月26日在斯德哥尔摩去世（B377、B607）。",
+      "src": "B607"
     }
   ],
   "major_works": [
@@ -53,6 +118,62 @@
     {
       "work_id": "beiguondula",
       "note": "（B377：Sorgegondolen (1996)——受李斯特启发）"
+    },
+    {
+      "work_id": "tuzhong_demimi",
+      "note": "第二部诗集，转向更个人化的风格（1958，B607）"
+    },
+    {
+      "work_id": "banwancheng_detiankong",
+      "note": "1960 年代的诗集（1962，B607）"
+    },
+    {
+      "work_id": "huisheng_yu_zuji",
+      "note": "1960 年代的诗集（1966，B607）"
+    },
+    {
+      "work_id": "heianzhong_kan",
+      "note": "写于困难时期；布莱翻译的第一部单行本（1970，B607）"
+    },
+    {
+      "work_id": "xiaolu_transtromer",
+      "note": "收入所译布莱作品的瑞典文译文（1973，B607）"
+    },
+    {
+      "work_id": "zhenli_de_zhangai",
+      "note": "后期诗集（1978，B607）"
+    },
+    {
+      "work_id": "kuangye_de_guangchang",
+      "note": "后期诗集（1983，B607）"
+    },
+    {
+      "work_id": "wei_shengzhe_yu_sizhe",
+      "note": "后期诗集（1989，B607）"
+    },
+    {
+      "work_id": "jiyi_kanjian_wo",
+      "note": "中风后出版的回忆录（1993，B607）"
+    },
+    {
+      "work_id": "hangkongxin",
+      "note": "与罗伯特·布莱 1964—1990 年的通信集（2001，B607）"
+    },
+    {
+      "work_id": "juda_de_mi",
+      "note": "新诗汇集（2004，B607）"
+    },
+    {
+      "work_id": "shi_yu_wen_1954_2004",
+      "note": "诗与文合集（2011，B607）"
+    },
+    {
+      "title": "Tomas Tranströmer: Selected Poems 1954–1986（1987，英译选集）",
+      "note": "布莱等译（B607）"
+    },
+    {
+      "title": "The Half-Finished Heaven: The Best Poems of Tomas Tranströmer（2001，英译选集）",
+      "note": "布莱译（B607）"
     }
   ],
   "style": [
@@ -62,12 +183,13 @@
   ],
   "status": "Britannica 定位特朗斯特罗默为2011诺奖得主、英语世界译介最广的斯堪的纳维亚诗人（B377）。",
   "sources": [
-    "B377"
+    "B377",
+    "B607"
   ],
   "dates_source": "B377",
   "pending": [
     "《十七首诗》通行译名待核。",
     "心理学家职业细节（B377已载）待核。",
-    "与Robert Bly的交往细节待核。"
+    "2026-12-26 据 B607 全文补写 12 部作品页并补全年表；birth/death 字段为早期整数格式，未改。"
   ]
 }

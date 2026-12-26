@@ -1,0 +1,101 @@
+{
+  "id": "shi_yu_wen_1954_2004",
+  "title": "诗与文（1954—2004）",
+  "original_title": "Dikter och prosa 1954–2004（“Poetry and Prose 1954–2004”）",
+  "region": "瑞典",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "诗文合集",
+  "genre_group": "散文",
+  "language": "瑞典语",
+  "author_id": "transtromer",
+  "author_name": "托马斯·特朗斯特罗默",
+  "year_display": "2011年",
+  "year_sort": 2011,
+  "background": [
+    "条目载：特朗斯特罗默的作品合集《诗与文（1954—2004）》（Dikter och prosa 1954–2004；“Poetry and Prose 1954–2004”）于 2011 年出版（B607）。",
+    "同年他获诺贝尔文学奖（B607）。",
+    "条目未载内容细节，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：2011 年出版的五十年作品合集（B607）。",
+    "书名括注的 1954 是首部诗集《十七首诗》的年份（B607）。",
+    "条目未载内容细节，待核。"
+  ],
+  "characters": [
+    {
+      "name": "托马斯·特朗斯特罗默",
+      "identity": "作者",
+      "note": "2011 年诺贝尔文学奖得主（B607）。"
+    }
+  ],
+  "themes": [
+    "五十年诗文的汇总（据书名，B607）。",
+    "诗与文的并置（B607）。"
+  ],
+  "influence": [
+    {
+      "text": "《Tomas Tranströmer — Encyclopaedia Britannica》（B607）：A volume of Tranströmer’s collected work, Dikter och prosa 1954–2004 (“Poetry and Prose 1954–2004”), was issued in 2011.",
+      "source": "B607"
+    },
+    {
+      "text": "Tranströmer was awarded the Nobel Prize for Literature in 2011.",
+      "source": "B607"
+    },
+    {
+      "text": "（B607）：Tomas Tranströmer (born April 15, 1931, Stockholm, Sweden—died March 26, 2015, Stockholm) was a Swedish lyrical poet noted for his spare but resonant language, particularly his unusual metaphors—more transformative than substitutive—which have been associated with a literary surrealism. His verse was at once revelatory and mysterious. Tranströmer was awarded the Nobel Prize for Literature in 2011.",
+      "source": "B607"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "瑞典文本 Dikter och prosa 1954–2004（2011，B607）。",
+      "通行中译待核。"
+    ],
+    "order": "可作为通读其五十年作品的合集。"
+  },
+  "pending": [
+    "条目未载合集的编排与篇幅。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B607"
+  ],
+  "year_source": "B607",
+  "author_source": "B607",
+  "related_works": [
+    "banwancheng_detiankong",
+    "hangkongxin",
+    "heianzhong_kan"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "诗与文：五十年合集",
+    "root": {
+      "label": "2011 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "诗文合集"
+      },
+      {
+        "label": "起讫",
+        "sub": "1954—2004"
+      },
+      {
+        "label": "同年",
+        "sub": "诺贝尔奖"
+      },
+      {
+        "label": "作者",
+        "sub": "特朗斯特罗默"
+      }
+    ]
+  }
+}

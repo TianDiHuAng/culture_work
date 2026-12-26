@@ -41,6 +41,10 @@
     {
       "text": "Britannica：2011诺奖（B377 交叉）。",
       "source": "B377"
+    },
+    {
+      "text": "《Tomas Tranströmer — Encyclopaedia Britannica》（B607）：Nevertheless, he published a memoir, Minnena ser mig (1993; “Memories Look at Me”), and two more books of verse: Sorgegondolen (1996; Sorrow Gondola), inspired by Franz Liszt’s La lugubre gondola, and Den stora gåtan (2004; The Great Enigma: New Collected Poems).",
+      "source": "B607"
     }
   ],
   "reading": {
@@ -60,7 +64,8 @@
     "'贡多拉'与李斯特互文待核。"
   ],
   "sources": [
-    "B377"
+    "B377",
+    "B607"
   ],
   "year_source": "B377",
   "author_source": "B377",

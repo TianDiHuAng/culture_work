@@ -1,0 +1,100 @@
+{
+  "id": "kuangye_de_guangchang",
+  "title": "狂野的广场",
+  "original_title": "Det vilda torget（The Wild Marketplace）",
+  "region": "瑞典",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "瑞典语",
+  "author_id": "transtromer",
+  "author_name": "托马斯·特朗斯特罗默",
+  "year_display": "1983年",
+  "year_sort": 1983,
+  "background": [
+    "条目载：特朗斯特罗默的后期作品包括《真理的障碍》（1978）、《狂野的广场》（Det vilda torget，1983；The Wild Marketplace）与《为生者与死者》（1989）（B607）。",
+    "条目未载集内诗篇，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：后期诗集之一，1983 年出版（B607）。",
+    "它与《真理的障碍》《为生者与死者》并列于同一句（B607）。",
+    "条目未载集内诗篇，待核。"
+  ],
+  "characters": [
+    {
+      "name": "托马斯·特朗斯特罗默",
+      "identity": "作者",
+      "note": "条目称他的语言直接、意象有力（B607）。"
+    }
+  ],
+  "themes": [
+    "狂野的广场（据书名，B607）。",
+    "条目未载集内主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Tomas Tranströmer — Encyclopaedia Britannica》（B607）：His later works include Sanningsbarriären (1978; The Truth Barrier), Det vilda torget (1983; The Wild Marketplace), and För levande och döda (1989; For the Living and the Dead).",
+      "source": "B607"
+    },
+    {
+      "text": "In those and later books, Tranströmer’s poetic observations of nature combine richness of meaning with the utmost simplicity of style.",
+      "source": "B607"
+    },
+    {
+      "text": "（B607）：Tomas Tranströmer (born April 15, 1931, Stockholm, Sweden—died March 26, 2015, Stockholm) was a Swedish lyrical poet noted for his spare but resonant language, particularly his unusual metaphors—more transformative than substitutive—which have been associated with a literary surrealism. His verse was at once revelatory and mysterious. Tranströmer was awarded the Nobel Prize for Literature in 2011.",
+      "source": "B607"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "瑞典文本 Det vilda torget（1983；英译 The Wild Marketplace，B607）。",
+      "通行中译《狂野的广场》（版本待核）。"
+    ],
+    "order": "可与《真理的障碍》《为生者与死者》对读。"
+  },
+  "pending": [
+    "条目未载集内诗篇与篇幅。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B607"
+  ],
+  "year_source": "B607",
+  "author_source": "B607",
+  "related_works": [
+    "banwancheng_detiankong",
+    "hangkongxin",
+    "heianzhong_kan"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "狂野的广场：后期诗集",
+    "root": {
+      "label": "1983 年"
+    },
+    "children": [
+      {
+        "label": "位置",
+        "sub": "后期诗集"
+      },
+      {
+        "label": "年份",
+        "sub": "1983 年"
+      },
+      {
+        "label": "其后",
+        "sub": "为生者与死者"
+      },
+      {
+        "label": "作者",
+        "sub": "特朗斯特罗默"
+      }
+    ]
+  }
+}

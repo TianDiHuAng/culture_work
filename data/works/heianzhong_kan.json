@@ -1,0 +1,100 @@
+{
+  "id": "heianzhong_kan",
+  "title": "黑暗中看",
+  "original_title": "Mörkerseende（“Seeing in the Dark”；英译 Night Vision）",
+  "region": "瑞典",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "瑞典语",
+  "author_id": "transtromer",
+  "author_name": "托马斯·特朗斯特罗默",
+  "year_display": "1970年",
+  "year_sort": 1970,
+  "background": [
+    "条目载：《黑暗中看》（Mörkerseende，1970；“Seeing in the Dark”；英译 Night Vision）写于这位瑞典诗人的困难时期；它是布莱翻译的第一部特朗斯特罗默单行本（B607）。",
+    "“困难时期”所指何事，条目未载；本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一部 1970 年的诗集，写于困难时期（B607）。",
+    "它是布莱最早整本翻译的单行本（B607）。",
+    "条目未载集内诗篇，待核。"
+  ],
+  "characters": [
+    {
+      "name": "罗伯特·布莱",
+      "identity": "英译者",
+      "note": "条目载他在 1960 年代与特朗斯特罗默建立通信与友谊，译了其许多诗（B607）。"
+    }
+  ],
+  "themes": [
+    "黑暗中的观看（据书名，B607）。",
+    "困难时期的写作（B607）。"
+  ],
+  "influence": [
+    {
+      "text": "《Tomas Tranströmer — Encyclopaedia Britannica》（B607）：Bly’s first translation of an entire book by Tranströmer was Mörkerseende (1970; “Seeing in the Dark”; Eng. trans. Night Vision), written during a difficult time for the Swedish poet.",
+      "source": "B607"
+    },
+    {
+      "text": "Also in the 1960s he established a correspondence and friendship with the American poet Robert Bly, who translated many of Tranströmer’s poems into English.",
+      "source": "B607"
+    },
+    {
+      "text": "（B607）：Tomas Tranströmer (born April 15, 1931, Stockholm, Sweden—died March 26, 2015, Stockholm) was a Swedish lyrical poet noted for his spare but resonant language, particularly his unusual metaphors—more transformative than substitutive—which have been associated with a literary surrealism. His verse was at once revelatory and mysterious. Tranströmer was awarded the Nobel Prize for Literature in 2011.",
+      "source": "B607"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "瑞典文本 Mörkerseende（1970；英译 Night Vision，B607）。",
+      "通行中译《黑暗中看》（一译《夜视》，版本待核）。"
+    ],
+    "order": "可与布莱的英译对照阅读。"
+  },
+  "pending": [
+    "条目未载集内诗篇与“困难时期”所指。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B607"
+  ],
+  "year_source": "B607",
+  "author_source": "B607",
+  "related_works": [
+    "banwancheng_detiankong",
+    "hangkongxin",
+    "huisheng_yu_zuji"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "黑暗中看：困难时期的诗集",
+    "root": {
+      "label": "1970 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "诗集"
+      },
+      {
+        "label": "时期",
+        "sub": "困难时期"
+      },
+      {
+        "label": "英译",
+        "sub": "布莱译"
+      },
+      {
+        "label": "作者",
+        "sub": "特朗斯特罗默"
+      }
+    ]
+  }
+}

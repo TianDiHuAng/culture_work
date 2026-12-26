@@ -1,0 +1,100 @@
+{
+  "id": "juda_de_mi",
+  "title": "巨大的谜",
+  "original_title": "Den stora gåtan（The Great Enigma: New Collected Poems）",
+  "region": "瑞典",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "诗选集",
+  "genre_group": "诗歌",
+  "language": "瑞典语",
+  "author_id": "transtromer",
+  "author_name": "托马斯·特朗斯特罗默",
+  "year_display": "2004年",
+  "year_sort": 2004,
+  "background": [
+    "条目载：1990 年中风之后，特朗斯特罗默出版了回忆录《记忆看见我》（1993）和两部诗集——《悲伤的贡多拉》（1996）与《巨大的谜》（Den stora gåtan，2004；The Great Enigma: New Collected Poems）（B607）。",
+    "条目未载选目，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：2004 年出版的诗集（英译题为 New Collected Poems）（B607）。",
+    "它是中风后出版的第二部诗集（B607）。",
+    "条目未载选目，待核。"
+  ],
+  "characters": [
+    {
+      "name": "托马斯·特朗斯特罗默",
+      "identity": "作者",
+      "note": "条目载他 1990 年中风后仍持续出版（B607）。"
+    }
+  ],
+  "themes": [
+    "谜（据书名，B607）。",
+    "失语之后的写作（B607）。"
+  ],
+  "influence": [
+    {
+      "text": "《Tomas Tranströmer — Encyclopaedia Britannica》（B607）：Nevertheless, he published a memoir, Minnena ser mig (1993; “Memories Look at Me”), and two more books of verse: Sorgegondolen (1996; Sorrow Gondola), inspired by Franz Liszt’s La lugubre gondola, and Den stora gåtan (2004; The Great Enigma: New Collected Poems).",
+      "source": "B607"
+    },
+    {
+      "text": "Bly’s collections of Tranströmer include Friends, You Drank Some Darkness: Three Swedish Poets, Harry Martinson, Gunnar Ekelöf, and Tomas Tranströmer (1975), Tomas Tranströmer: Selected Poems 1954–1986 (1987; with other translators), and The Half-Finished Heaven: The Best Poems of Tomas Tranströmer (2001).",
+      "source": "B607"
+    },
+    {
+      "text": "（B607）：Tomas Tranströmer (born April 15, 1931, Stockholm, Sweden—died March 26, 2015, Stockholm) was a Swedish lyrical poet noted for his spare but resonant language, particularly his unusual metaphors—more transformative than substitutive—which have been associated with a literary surrealism. His verse was at once revelatory and mysterious. Tranströmer was awarded the Nobel Prize for Literature in 2011.",
+      "source": "B607"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "瑞典文本 Den stora gåtan（2004；英译 The Great Enigma: New Collected Poems，B607）。",
+      "通行中译《巨大的谜》（版本待核）。"
+    ],
+    "order": "可与《悲伤的贡多拉》对读。"
+  },
+  "pending": [
+    "条目未载选目与篇幅。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B607"
+  ],
+  "year_source": "B607",
+  "author_source": "B607",
+  "related_works": [
+    "banwancheng_detiankong",
+    "hangkongxin",
+    "heianzhong_kan"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "巨大的谜：新诗汇集",
+    "root": {
+      "label": "2004 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "诗选集"
+      },
+      {
+        "label": "位置",
+        "sub": "中风之后"
+      },
+      {
+        "label": "前此",
+        "sub": "悲伤的贡多拉"
+      },
+      {
+        "label": "作者",
+        "sub": "特朗斯特罗默"
+      }
+    ]
+  }
+}
