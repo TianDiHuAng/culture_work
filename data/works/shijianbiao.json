@@ -1,0 +1,94 @@
+{
+  "id": "shijianbiao",
+  "title": "时间表",
+  "original_title": "L’Emploi du temps（英译 Passing Time）",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "butuoer",
+  "author_name": "米歇尔·布托尔",
+  "year_display": "1956年",
+  "year_sort": 1956,
+  "background": [
+    "条目称他凭 1956 年的《时间表》（L’Emploi du temps，英译 Passing Time）赢得评论界的赞誉，说它是对他在曼彻斯特那段阴郁时节的复杂追忆（B591）。",
+    "此前他于 1951—1953 年在曼彻斯特大学任讲师（B591）。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：对曼彻斯特一段阴郁时节的复杂追忆（B591）。",
+    "条目未载人物与细节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载人物",
+      "identity": "小说人物",
+      "note": "条目未载具体人物，待核。"
+    }
+  ],
+  "themes": [
+    "记忆与时间：法文题名直译为“时间的用途”（题义据书名）。",
+    "阴郁的异乡时节：曼彻斯特的经历（B591）。"
+  ],
+  "influence": [
+    {
+      "text": "《Michel Butor — Encyclopaedia Britannica》（B591）：After an early experimental novel, Passage de Milan (1954; “Milan Passage”), Butor won critical acclaim with L’Emploi du temps (1956; Passing Time), a complex evocation of his gloomy season in Manchester.",
+      "source": "B591"
+    },
+    {
+      "text": "（B591）：A feature common to all his novels is a rigid structure. Passage de Milan takes place over a single 12-hour period in a tenement building, and La Modification is set in a compartment of the Paris-Rome express. Degrés (1960; Degrees), his fourth novel, imposes on the action the rigid pattern of a college timetable.",
+      "source": "B591"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目称其为“复杂的追忆”，叙述层次多。"
+    ],
+    "editions": [
+      "法文本 L’Emploi du temps（1956，B591）。",
+      "英译 Passing Time（B591）。",
+      "中译名暂拟《时间表》，中译本情况待核。"
+    ],
+    "order": "作者的成名作。"
+  },
+  "pending": [
+    "中译名为暂拟，待核。",
+    "条目未载人物与情节。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B591"
+  ],
+  "year_source": "B591",
+  "author_source": "B591",
+  "related_works": [
+    "bian",
+    "du",
+    "liudong"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "时间表：从曼彻斯特到小说",
+    "steps": [
+      {
+        "title": "1951",
+        "text": "任曼彻斯特大学讲师"
+      },
+      {
+        "title": "阴郁时节",
+        "text": "对这段经历的复杂追忆"
+      },
+      {
+        "title": "1956",
+        "text": "出版，赢得评论界赞誉"
+      },
+      {
+        "title": "题义",
+        "text": "法文题名意为“时间的用途”"
+      }
+    ]
+  }
+}

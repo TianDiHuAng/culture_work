@@ -1,0 +1,97 @@
+{
+  "id": "liudong",
+  "title": "流动",
+  "original_title": "Mobile",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "散文诗集",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "butuoer",
+  "author_name": "米歇尔·布托尔",
+  "year_display": "1962年",
+  "year_sort": 1962,
+  "background": [
+    "条目称在他非虚构作品中突出的有 1962 年的 Mobile——一部散文狂想曲，意在捕捉美国的精神（B591）。",
+    "他把小说看作哲学与诗的混合，小说创作深受乔伊斯的影响（B591）。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一部旨在捕捉美国精神的散文狂想曲（B591）。",
+    "条目未载章节与细节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载人物",
+      "identity": "作品中写到的人物",
+      "note": "条目未载具体人物，待核。"
+    }
+  ],
+  "themes": [
+    "捕捉一个国家的精神：以美国为对象（B591）。",
+    "散文与诗的混合：条目称他把小说看作哲学与诗的混合（B591）。"
+  ],
+  "influence": [
+    {
+      "text": "《Michel Butor — Encyclopaedia Britannica》（B591）：Outstanding among his nonfiction works are Mobile (1962; Eng. trans. Mobile), a prose-rhapsody aiming to capture the spirit of the United States, and Description de San Marco (1963; Description of San Marco).",
+      "source": "B591"
+    },
+    {
+      "text": "（B591）：Butor, who regarded the novel as a blend of philosophy and poetry, owed much in his fiction to the influence of James Joyce.",
+      "source": "B591"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，阅读前宜参看译本导言。"
+    ],
+    "editions": [
+      "法文本 Mobile（1962；英译同名，B591）。",
+      "中译名暂拟，中译本情况待核。"
+    ],
+    "order": "了解其非虚构写作的代表作。"
+  },
+  "pending": [
+    "中译名为暂拟，待核。",
+    "体裁据条目所称 prose-rhapsody 暂定为散文诗集，待核。",
+    "条目未载内容。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B591"
+  ],
+  "year_source": "B591",
+  "author_source": "B591",
+  "related_works": [
+    "bian",
+    "du",
+    "milantongdao"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "流动：一部散文狂想曲",
+    "root": {
+      "label": "Mobile（1962）"
+    },
+    "children": [
+      {
+        "label": "对象",
+        "sub": "美国的精神"
+      },
+      {
+        "label": "体裁",
+        "sub": "非虚构作品"
+      },
+      {
+        "label": "英译",
+        "sub": "同名 Mobile"
+      },
+      {
+        "label": "诗与哲学",
+        "sub": "他眼中的小说"
+      }
+    ]
+  }
+}

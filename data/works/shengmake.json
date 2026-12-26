@@ -1,0 +1,92 @@
+{
+  "id": "shengmake",
+  "title": "圣马可描述",
+  "original_title": "Description de San Marco（英译 Description of San Marco）",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "散文集",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "butuoer",
+  "author_name": "米歇尔·布托尔",
+  "year_display": "1963年",
+  "year_sort": 1963,
+  "background": [
+    "条目把 1963 年的 Description de San Marco 与 Mobile 并列为他突出的非虚构作品（B591）。"
+  ],
+  "outline": [
+    "条目未载内容，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载人物",
+      "identity": "作品中写到的人物",
+      "note": "条目未载具体人物，待核。"
+    }
+  ],
+  "themes": [
+    "与 Mobile 并列：条目所称突出的非虚构作品（B591）。",
+    "描述的艺术：题名所示，具体主题待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Michel Butor — Encyclopaedia Britannica》（B591）：Outstanding among his nonfiction works are Mobile (1962; Eng. trans. Mobile), a prose-rhapsody aiming to capture the spirit of the United States, and Description de San Marco (1963; Description of San Marco).",
+      "source": "B591"
+    },
+    {
+      "text": "（B591）：Butor, who regarded the novel as a blend of philosophy and poetry, owed much in his fiction to the influence of James Joyce.",
+      "source": "B591"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，阅读前宜参看译本导言。"
+    ],
+    "editions": [
+      "法文本 Description de San Marco（1963；英译同名，B591）。",
+      "中译名暂拟，中译本情况待核。"
+    ],
+    "order": "与《流动》对读。"
+  },
+  "pending": [
+    "中译名为暂拟，待核。",
+    "薄页：条目仅一句并提，体裁为暂定。",
+    "条目未载内容。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B591"
+  ],
+  "year_source": "B591",
+  "author_source": "B591",
+  "related_works": [
+    "bian",
+    "du",
+    "liudong"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "圣马可描述：与《流动》并列",
+    "steps": [
+      {
+        "title": "1963",
+        "text": "出版年份"
+      },
+      {
+        "title": "非虚构",
+        "text": "条目所称突出的两部之一"
+      },
+      {
+        "title": "英译",
+        "text": "Description of San Marco"
+      },
+      {
+        "title": "描述",
+        "text": "题名所示，内容待核"
+      }
+    ]
+  }
+}

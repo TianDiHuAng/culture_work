@@ -1,0 +1,98 @@
+{
+  "id": "bian",
+  "title": "变",
+  "original_title": "La Modification（英译 Second Thoughts，或 A Change of Heart）",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "butuoer",
+  "author_name": "米歇尔·布托尔",
+  "year_display": "1957年",
+  "year_sort": 1957,
+  "background": [
+    "条目称凭 1957 年的第三部长篇《变》（La Modification，英译 Second Thoughts 或 A Change of Heart），布托尔使其实验技巧臻于完善，被认为已达到全盛；该书获雷诺多奖（Prix Renaudot）（B591）。",
+    "全书的场景设在巴黎—罗马快车的一节车厢里（B591）。"
+  ],
+  "outline": [
+    "条目给出的全部情节框架是：巴黎—罗马快车的一节车厢（B591）。",
+    "条目未载人物与细节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载人物",
+      "identity": "车厢里的旅客",
+      "note": "条目未载具体人物，待核。"
+    }
+  ],
+  "themes": [
+    "实验技巧的成熟：条目称本书标志他达到全盛（B591）。",
+    "严整的结构：单一空间里的一段旅程（B591）。"
+  ],
+  "influence": [
+    {
+      "text": "《Michel Butor — Encyclopaedia Britannica》（B591）：With his third novel, La Modification (1957; Second Thoughts, or A Change of Heart), Butor perfected his experimental technique and was considered to have arrived at his full powers. The work won the Prix Renaudot.",
+      "source": "B591"
+    },
+    {
+      "text": "（B591）：A feature common to all his novels is a rigid structure. Passage de Milan takes place over a single 12-hour period in a tenement building, and La Modification is set in a compartment of the Paris-Rome express. Degrés (1960; Degrees), his fourth novel, imposes on the action the rigid pattern of a college timetable.",
+      "source": "B591"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "通篇限定在一节车厢之内，需适应其内省式的叙述（通说）。"
+    ],
+    "editions": [
+      "法文本 La Modification（1957，B591）。",
+      "英译 Second Thoughts／A Change of Heart（B591）。",
+      "通行中译《变》（版本待核）。"
+    ],
+    "order": "作者的代表作，入门首选。"
+  },
+  "pending": [
+    "中译本版本待核。",
+    "获雷诺多奖的年份条目未载。",
+    "条目未载人物与情节。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B591"
+  ],
+  "year_source": "B591",
+  "author_source": "B591",
+  "related_works": [
+    "du",
+    "liudong",
+    "milantongdao"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "变：巴黎—罗马快车上",
+    "root": {
+      "label": "一节车厢"
+    },
+    "children": [
+      {
+        "label": "第三部长篇",
+        "sub": "实验技巧臻于完善"
+      },
+      {
+        "label": "雷诺多奖",
+        "sub": "本书所获奖项"
+      },
+      {
+        "label": "全盛",
+        "sub": "被认为达到全盛"
+      },
+      {
+        "label": "结构",
+        "sub": "单一空间的旅程"
+      }
+    ]
+  }
+}

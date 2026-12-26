@@ -1,0 +1,93 @@
+{
+  "id": "milantongdao",
+  "title": "米兰通道",
+  "original_title": "Passage de Milan（英译 Milan Passage）",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "butuoer",
+  "author_name": "米歇尔·布托尔",
+  "year_display": "1954年",
+  "year_sort": 1954,
+  "background": [
+    "条目称这是他早期的实验小说，1954 年出版（B591）。",
+    "所有小说的共同特点是严整的结构：本书的故事在一座公寓楼里展开，时间只有 12 个小时（B591）。"
+  ],
+  "outline": [
+    "条目给出的全部情节框架是：一座公寓楼里的 12 个小时（B591）。",
+    "条目未载人物与细节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载人物",
+      "identity": "公寓楼里的住户",
+      "note": "条目未载具体人物，待核。"
+    }
+  ],
+  "themes": [
+    "严整的结构：单一时段、单一建筑（B591）。",
+    "早期实验小说：技巧尚未臻于成熟（B591）。"
+  ],
+  "influence": [
+    {
+      "text": "《Michel Butor — Encyclopaedia Britannica》（B591）：After an early experimental novel, Passage de Milan (1954; “Milan Passage”), Butor won critical acclaim with L’Emploi du temps (1956; Passing Time), a complex evocation of his gloomy season in Manchester.",
+      "source": "B591"
+    },
+    {
+      "text": "（B591）：A feature common to all his novels is a rigid structure. Passage de Milan takes place over a single 12-hour period in a tenement building, and La Modification is set in a compartment of the Paris-Rome express. Degrés (1960; Degrees), his fourth novel, imposes on the action the rigid pattern of a college timetable.",
+      "source": "B591"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "高度形式化的叙述，需适应其时空的限制。"
+    ],
+    "editions": [
+      "法文本 Passage de Milan（1954，B591）。",
+      "中译名暂拟（Passage 据通说为巴黎的一条通道街名，此处直译），中译本情况待核。"
+    ],
+    "order": "作者的第一部长篇，了解其结构观的起点。"
+  },
+  "pending": [
+    "中译名暂拟，待核。",
+    "条目未载人物与情节。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B591"
+  ],
+  "year_source": "B591",
+  "author_source": "B591",
+  "related_works": [
+    "bian",
+    "du",
+    "liudong"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "米兰通道：十二小时与一幢楼",
+    "steps": [
+      {
+        "title": "一幢楼",
+        "text": "故事在一座公寓楼里展开"
+      },
+      {
+        "title": "十二小时",
+        "text": "全部的时间"
+      },
+      {
+        "title": "1954",
+        "text": "早期实验小说"
+      },
+      {
+        "title": "结构",
+        "text": "他所有小说的共同特点"
+      }
+    ]
+  }
+}

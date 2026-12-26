@@ -1,0 +1,97 @@
+{
+  "id": "du",
+  "title": "度",
+  "original_title": "Degrés（英译 Degrees）",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "butuoer",
+  "author_name": "米歇尔·布托尔",
+  "year_display": "1960年",
+  "year_sort": 1960,
+  "background": [
+    "条目称这是他的第四部长篇，1960 年出版，它把课程表的刻板格式加诸情节（B591）。",
+    "他把小说看作哲学与诗的混合，小说创作深受乔伊斯的影响（B591）。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：情节被纳入课程表式的刻板格式（B591）。",
+    "条目未载人物与细节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载人物",
+      "identity": "小说人物",
+      "note": "条目未载具体人物，待核。"
+    }
+  ],
+  "themes": [
+    "严整的结构：课程表作为小说的形式骨架（B591）。",
+    "知识、教育与秩序：题材据“课程表”一语推断，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Michel Butor — Encyclopaedia Britannica》（B591）：A feature common to all his novels is a rigid structure. Passage de Milan takes place over a single 12-hour period in a tenement building, and La Modification is set in a compartment of the Paris-Rome express. Degrés (1960; Degrees), his fourth novel, imposes on the action the rigid pattern of a college timetable.",
+      "source": "B591"
+    },
+    {
+      "text": "（B591）：Butor, who regarded the novel as a blend of philosophy and poetry, owed much in his fiction to the influence of James Joyce.",
+      "source": "B591"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "结构最刻板的一部，篇幅大、头绪多（通说）。"
+    ],
+    "editions": [
+      "法文本 Degrés（1960，B591）。",
+      "英译 Degrees（B591）。",
+      "通行中译《度》（版本待核）。"
+    ],
+    "order": "宜在《变》之后读。"
+  },
+  "pending": [
+    "中译本版本待核。",
+    "条目未载人物与情节；题材推断待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B591"
+  ],
+  "year_source": "B591",
+  "author_source": "B591",
+  "related_works": [
+    "bian",
+    "liudong",
+    "milantongdao"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "度：课程表作为结构",
+    "root": {
+      "label": "第四部长篇"
+    },
+    "children": [
+      {
+        "label": "1960",
+        "sub": "出版年份"
+      },
+      {
+        "label": "课程表",
+        "sub": "刻板格式加诸情节"
+      },
+      {
+        "label": "乔伊斯",
+        "sub": "小说创作深受其影响"
+      },
+      {
+        "label": "诗与哲学",
+        "sub": "他眼中的小说"
+      }
+    ]
+  }
+}
