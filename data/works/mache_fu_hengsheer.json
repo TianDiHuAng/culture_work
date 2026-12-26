@@ -1,0 +1,91 @@
+{
+  "id": "mache_fu_hengsheer",
+  "title": "马车夫亨舍尔",
+  "original_title": "Fuhrmann Henschel（英译 Drayman Henschel）",
+  "region": "德国",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "haoputeman",
+  "author_name": "格哈特·豪普特曼",
+  "year_display": "1898年",
+  "year_sort": 1898,
+  "background": [
+    "Britannica 条目载：豪普特曼以《马车夫亨舍尔》（Fuhrmann Henschel，1898；英译 Drayman Henschel）重回无产阶级悲剧，这是一部幽闭式的研究，写一个工人因家庭生活的重压而个人败坏（B642）。"
+  ],
+  "outline": [
+    "此剧是对无产阶级悲剧的再度处理（B642）。",
+    "写一个工人因家庭生活的压力而走向个人堕落（B642）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "亨舍尔",
+      "identity": "主人公",
+      "note": "一个工人（马车夫），因家庭重压而个人败坏（据剧名与条目，B642）"
+    }
+  ],
+  "themes": [
+    "家庭生活的压力与个人堕落（B642）。",
+    "穷人的困境（B642）。"
+  ],
+  "influence": [
+    {
+      "text": "《Gerhart Hauptmann — Encyclopaedia Britannica》（B642）：Hauptmann resumed his treatment of proletarian tragedy with Fuhrmann Henschel (1898; Drayman Henschel), a claustrophobic study of a workman’s personal deterioration from the stresses of his domestic life.",
+      "source": "B642"
+    },
+    {
+      "text": "Hauptmann resumed his treatment of proletarian tragedy with Fuhrmann Henschel (1898; Drayman Henschel), a claustrophobic study of a workman’s personal deterioration from the stresses of his domestic life. However, critics felt that the playwright had abandoned naturalistic tenets in Hanneles Himmelfahrt (1894; The Assumption of Hannele), a poetic evocation of the dreams an abused workhouse girl has shortly before she dies. Der Biberpelz (1893; The Beaver Coat) is a successful comedy, written in a Berlin dialect, that centres on a cunning female thief and her successful confrontation with pompous, stupid Prussian officials.",
+      "source": "B642"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Fuhrmann Henschel（1898；英译 Drayman Henschel，B642）。"
+    ],
+    "order": "可与《织工》对读（B642）。"
+  },
+  "pending": [
+    "条目仅载一句，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B642"
+  ],
+  "year_source": "B642",
+  "author_source": "B642",
+  "related_works": [
+    "atelidesi_sibuqu",
+    "dameng",
+    "dier_oulunshipigeler"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《马车夫亨舍尔》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "无产阶级悲剧"
+      },
+      {
+        "title": "人物",
+        "text": "马车夫亨舍尔"
+      },
+      {
+        "title": "所写",
+        "text": "家庭重压下的个人败坏"
+      },
+      {
+        "title": "风格",
+        "text": "幽闭式的剖析"
+      }
+    ]
+  }
+}

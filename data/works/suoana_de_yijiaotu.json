@@ -1,0 +1,91 @@
+{
+  "id": "suoana_de_yijiaotu",
+  "title": "索阿纳的异教徒",
+  "original_title": "Der Ketzer von Soana（英译 The Heretic of Soana）",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪10年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "haoputeman",
+  "author_name": "格哈特·豪普特曼",
+  "year_display": "1918年",
+  "year_sort": 1918,
+  "background": [
+    "Britannica 条目载：《索阿纳的异教徒》（Der Ketzer von Soana，1918；英译 The Heretic of Soana）是豪普特曼最著名的故事，写一个背教的神父投身于异教的厄洛斯崇拜——与前一部小说的主人公恰成对照（B642）。"
+  ],
+  "outline": [
+    "这是作者最著名的一个故事（B642）。",
+    "主人公是一个背教的神父，他把自己交付给异教的厄洛斯崇拜（B642）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "背教的神父",
+      "identity": "主人公",
+      "note": "投身异教的厄洛斯崇拜，条目未载姓名（B642）"
+    }
+  ],
+  "themes": [
+    "情欲与信仰（B642）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Gerhart Hauptmann — Encyclopaedia Britannica》（B642）：A contrasted figure is the apostate priest in his most famous story, Der Ketzer von Soana (1918; The Heretic of Soana), who surrenders himself to a pagan cult of Eros.",
+      "source": "B642"
+    },
+    {
+      "text": "Hauptmann’s stories, novels, and epic poems are as varied as his dramatic works and are often thematically interwoven with them. The novel Der Narr in Christo, Emanuel Quint (1910; The Fool in Christ, Emanuel Quint) depicts, in a modern parallel to the life of Christ, the passion of a Silesian carpenter’s son, possessed by pietistic ecstasy. A contrasted figure is the apostate priest in his most famous story, Der Ketzer von Soana (1918; The Heretic of Soana), who surrenders himself to a pagan cult of Eros.",
+      "source": "B642"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Der Ketzer von Soana（1918；英译 The Heretic of Soana，B642）。"
+    ],
+    "order": "可与《基督的愚人埃马努埃尔·昆特》对读（B642）。"
+  },
+  "pending": [
+    "体裁条目作 story，此处从通行译法作中篇小说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B642"
+  ],
+  "year_source": "B642",
+  "author_source": "B642",
+  "related_works": [
+    "atelidesi_sibuqu",
+    "dameng",
+    "dier_oulunshipigeler"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《索阿纳的异教徒》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "中篇小说"
+      },
+      {
+        "title": "地位",
+        "text": "作者最著名的故事"
+      },
+      {
+        "title": "人物",
+        "text": "背教的神父"
+      },
+      {
+        "title": "所向",
+        "text": "异教的厄洛斯崇拜"
+      }
+    ]
+  }
+}

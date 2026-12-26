@@ -1,0 +1,96 @@
+{
+  "id": "kuanghuanjie",
+  "title": "狂欢节",
+  "original_title": "Fasching（英译 Carnival）",
+  "region": "德国",
+  "era": "近代",
+  "era_detail": "19世纪80年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "haoputeman",
+  "author_name": "格哈特·豪普特曼",
+  "year_display": "1887年",
+  "year_sort": 1887,
+  "background": [
+    "Britannica 条目载：1885 年结婚后豪普特曼定居柏林郊区埃尔克纳，开始写中篇小说，最著名的是《狂欢节》（Fasching，1887；英译 Carnival）（B642）。",
+    "但他参加文学社 Durch、阅读左拉与屠格涅夫等人的作品，使他转而开始写剧本（B642）。"
+  ],
+  "outline": [
+    "这是作者早期中篇小说中最著名的一部（B642）。",
+    "内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "格哈特·豪普特曼",
+      "identity": "作者",
+      "note": "此时定居埃尔克纳，与关注自然主义和社会主义思想的科学家、哲学家和先锋作家交往（B642）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅载其在早期中篇中的地位。"
+  ],
+  "influence": [
+    {
+      "text": "《Gerhart Hauptmann — Encyclopaedia Britannica》（B642）：Hauptmann began writing novellas, most notably Fasching (1887; “Carnival”), but his membership in the literary club Durch (“Through”) and his reading of the works of such writers as Émile Zola and Ivan Turgenev led him to start writing plays.",
+      "source": "B642"
+    },
+    {
+      "text": "Hauptmann was born in a then-fashionable Silesian resort town, where his father owned the main hotel. He studied sculpture from 1880 to 1882 at the Breslau Art Institute and then studied science and philosophy at the university in Jena (1882–83). He worked as a sculptor in Rome (1883–84) and studied further in Berlin (1884–85). It was at this time that he decided to make his career as a poet and dramatist. Having married the well-to-do Marie Thienemann in 1885, Hauptmann settled down in Erkner, a suburb of Berlin, taking lessons in acting and associating with a group of scientists, philosophers, and avant-garde writers who were interested in naturalist and socialist ideas. Hauptmann began writing novellas, most notably Fasching (1887; “Carnival”), but his membership in the literary club Durch (“Through”) and his reading of the works of such writers as Émile Zola and Ivan Turgenev led him to start writing plays.",
+      "source": "B642"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Fasching（1887；英译 Carnival，B642）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与两年后使他成名的《日出之前》对读，见其由小说转向戏剧（B642）。"
+  },
+  "pending": [
+    "条目仅载书名与一句定位，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B642"
+  ],
+  "year_source": "B642",
+  "author_source": "B642",
+  "related_works": [
+    "atelidesi_sibuqu",
+    "dameng",
+    "dier_oulunshipigeler"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《狂欢节》",
+    "root": {
+      "label": "1887年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "中篇小说"
+      },
+      {
+        "label": "地位",
+        "sub": "早期中篇中最著名"
+      },
+      {
+        "label": "转折",
+        "sub": "随后转向戏剧"
+      },
+      {
+        "label": "内容",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

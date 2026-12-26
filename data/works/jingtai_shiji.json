@@ -1,0 +1,98 @@
+{
+  "id": "jingtai_shiji",
+  "title": "静态诗集",
+  "original_title": "Statische Gedichte（英译 “Static Poems”）",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "德语",
+  "author_id": "bein",
+  "author_name": "戈特弗里德·贝恩",
+  "year_display": "1948年",
+  "year_sort": 1948,
+  "background": [
+    "Britannica 条目载：贝恩以《静态诗集》（Statische Gedichte，1948；英译 “Static Poems”）以及旧诗的同时重印，重新获得文学界的关注（B644）。",
+    "此前他因表现主义——尽管政治观点右翼——在写作与行医两方面都受纳粹政权惩罚，1937 年被禁止出版（B644）。"
+  ],
+  "outline": [
+    "此集于 1948 年出版（B644）。",
+    "它与作者旧诗的重印一道，使他重新获得文学关注（B644）。",
+    "各篇内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "戈特弗里德·贝恩",
+      "identity": "作者",
+      "note": "1937 年被禁后至此重新出版（B644）"
+    }
+  ],
+  "themes": [
+    "条目未载主题细节，待核。",
+    "由表现主义悲观转向实用主义哲学（据条目对作者整体的概括，B644）。"
+  ],
+  "influence": [
+    {
+      "text": "《Gottfried Benn — Encyclopaedia Britannica》（B644）：Benn regained literary attention with Statische Gedichte (1948; “Static Poems”) and the simultaneous reappearance of his old poems.",
+      "source": "B644"
+    },
+    {
+      "text": "Because of his expressionism and despite his right-wing political views, the Nazi regime penalized him both as a writer and as a physician; in 1937, publication was forbidden to him. To escape harassment, he rejoined the army.",
+      "source": "B644"
+    },
+    {
+      "text": "Gottfried Benn (born May 2, 1886, Mansfeld, Ger.—died July 7, 1956, Berlin) was a German poet and essayist whose expressionistic pessimism and conjurations of decay in the period immediately after World War I gradually mellowed into a philosophy of pragmatism. He was perhaps the most significant poet in post-World War II Germany.",
+      "source": "B644"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Statische Gedichte（1948；英译 “Static Poems”，B644）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与早期诗集《停尸房》《肉》对读，见其诗风的转变（B644）。"
+  },
+  "pending": [
+    "条目仅载一句，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B644"
+  ],
+  "year_source": "B644",
+  "author_source": "B644",
+  "related_works": [
+    "rou_shiji",
+    "shuangchong_shenghuo",
+    "tingshifang"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《静态诗集》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "诗集"
+      },
+      {
+        "title": "出版",
+        "text": "1948年"
+      },
+      {
+        "title": "效果",
+        "text": "重新获得文学关注"
+      },
+      {
+        "title": "同时",
+        "text": "旧诗重见天日"
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "id": "tingshifang",
+  "title": "停尸房",
+  "original_title": "Morgue",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪10年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "德语",
+  "author_id": "bein",
+  "author_name": "戈特弗里德·贝恩",
+  "year_display": "1912年",
+  "year_sort": 1912,
+  "background": [
+    "Britannica 条目载：贝恩的第一部诗集题为《停尸房》（Morgue，1912）（B644）。",
+    "条目称，堕落与衰败的医学面向是他早期诗中重要的暗指，早期诗还蒙有第一任妻子之死（1914）与一位演员友人自杀的阴影（B644）。",
+    "他是路德宗牧师之子，先在马尔堡大学学神学，后转入当地的学院接受军医训练，成为性病与皮肤病专家；一战期间作为德国军官在被占领的布鲁塞尔担任囚犯与妓女的医务监督（B644）。"
+  ],
+  "outline": [
+    "此书是作者的第一部诗集（B644）。",
+    "它属于作者以堕落与衰败的医学面向为重要暗指的早期诗（B644）。",
+    "各篇内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "戈特弗里德·贝恩",
+      "identity": "作者",
+      "note": "写作此集时已弃神学而从医（B644）"
+    }
+  ],
+  "themes": [
+    "堕落与衰败（B644）。",
+    "死亡的阴影（B644）。"
+  ],
+  "influence": [
+    {
+      "text": "《Gottfried Benn — Encyclopaedia Britannica》（B644）：Degeneracy and medical aspects of decay are important allusions in his early poems, which also were shadowed by the death of his first wife (1914) and the suicide of an actress friend. His first and third collections of verse were fittingly titled Morgue (1912) and Fleisch (1917; “Flesh”).",
+      "source": "B644"
+    },
+    {
+      "text": "The son of a Lutheran clergyman, Benn studied theology at the University of Marburg, then transferred to the academy there for military-medical instruction and became a specialist in venereal and skin diseases. He took medical jobs on cruise ships, got to know the Mediterranean (a frequent setting in his poems), and as a German officer in World War I was made medical supervisor of jail inmates and prostitutes in occupied Brussels.",
+      "source": "B644"
+    },
+    {
+      "text": "Gottfried Benn (born May 2, 1886, Mansfeld, Ger.—died July 7, 1956, Berlin) was a German poet and essayist whose expressionistic pessimism and conjurations of decay in the period immediately after World War I gradually mellowed into a philosophy of pragmatism. He was perhaps the most significant poet in post-World War II Germany.",
+      "source": "B644"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Morgue（1912，B644）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可接第三部诗集《肉》，再接《静态诗集》见其诗风的转变（B644）。"
+  },
+  "pending": [
+    "条目仅载集名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B644"
+  ],
+  "year_source": "B644",
+  "author_source": "B644",
+  "related_works": [
+    "jingtai_shiji",
+    "rou_shiji",
+    "shuangchong_shenghuo"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《停尸房》",
+    "root": {
+      "label": "1912年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "第一部诗集"
+      },
+      {
+        "label": "题旨",
+        "sub": "堕落与衰败的医学面向"
+      },
+      {
+        "label": "阴影",
+        "sub": "丧妻与友人自杀"
+      },
+      {
+        "label": "细节",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

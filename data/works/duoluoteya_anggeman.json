@@ -1,0 +1,95 @@
+{
+  "id": "duoluoteya_anggeman",
+  "title": "多罗特娅·昂格曼",
+  "original_title": "Dorothea Angermann",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "haoputeman",
+  "author_name": "格哈特·豪普特曼",
+  "year_display": "1926年",
+  "year_sort": 1926,
+  "background": [
+    "Britannica 条目载：《多罗特娅·昂格曼》（Dorothea Angermann，1926）是对当代人命运的自然主义研究，与历史题材的《卡尔皇帝的人质》并列于豪普特曼的后期剧作（B642）。"
+  ],
+  "outline": [
+    "此剧是对当代人命运的自然主义研究（B642）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "多罗特娅·昂格曼",
+      "identity": "主人公",
+      "note": "名字据剧名，条目未载详情（B642）"
+    }
+  ],
+  "themes": [
+    "当代人的命运（B642）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Gerhart Hauptmann — Encyclopaedia Britannica》（B642）：The portrayal of the primordial forces of the human personality in a historical setting (Kaiser Karls Geisel, 1908; Charlemagne’s Hostage) stands beside naturalistic studies of the destinies of contemporary people (Dorothea Angermann, 1926).",
+      "source": "B642"
+    },
+    {
+      "text": "Although Hauptmann helped to establish naturalism in Germany, he later abandoned naturalistic principles in his plays. In his later plays, fairy-tale and saga elements mingle with mystical religiosity and mythical symbolism. The portrayal of the primordial forces of the human personality in a historical setting (Kaiser Karls Geisel, 1908; Charlemagne’s Hostage) stands beside naturalistic studies of the destinies of contemporary people (Dorothea Angermann, 1926). The culmination of the final phase in Hauptmann’s dramatic work is the Atrides cycle, Die Atriden-Tetralogie (1941–48), which expresses through tragic Greek myths Hauptmann’s horror of the cruelty of his own time.",
+      "source": "B642"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Dorothea Angermann（1926，B642）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与《卡尔皇帝的人质》对读（B642）。"
+  },
+  "pending": [
+    "条目仅载一句，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B642"
+  ],
+  "year_source": "B642",
+  "author_source": "B642",
+  "related_works": [
+    "atelidesi_sibuqu",
+    "dameng",
+    "dier_oulunshipigeler"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《多罗特娅·昂格曼》",
+    "root": {
+      "label": "1926年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "戏剧"
+      },
+      {
+        "label": "性质",
+        "sub": "自然主义研究"
+      },
+      {
+        "label": "对象",
+        "sub": "当代人的命运"
+      },
+      {
+        "label": "细节",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "qingyu_shenghuo_riji",
+  "title": "情欲生活日记",
+  "original_title": "Die Tagebücher: ein erotisches Leben（英译 Diary of an Erotic Life）",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "日记",
+  "genre_group": "散文",
+  "language": "德语",
+  "author_id": "weidejinde",
+  "author_name": "弗兰克·韦德金德",
+  "year_display": "1986年（身后出版）",
+  "year_sort": 1986,
+  "background": [
+    "Britannica 条目载：韦德金德的日记在他身后以《日记：一种情欲生活》（Die Tagebücher: ein erotisches Leben，1986；英译 Diary of an Erotic Life）为题出版（B643）。",
+    "条目并称，他除戏剧外还写诗、小说、歌曲与文章（B643）。"
+  ],
+  "outline": [
+    "此书是作者的日记（B643）。",
+    "1986 年，即作者去世多年后出版（B643）。",
+    "所记内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "弗兰克·韦德金德",
+      "identity": "作者与叙述者",
+      "note": "日记的作者（B643）"
+    }
+  ],
+  "themes": [
+    "情欲生活（据原题，待核）。",
+    "条目未载主题细节。"
+  ],
+  "influence": [
+    {
+      "text": "《Frank Wedekind — Encyclopaedia Britannica》（B643）：His diary was posthumously published as Die Tagebücher: ein erotisches Leben (1986; Diary of an Erotic Life).",
+      "source": "B643"
+    },
+    {
+      "text": "Wedekind’s other plays include Der Kammersänger (1899; The Court Singer, also translated as The Tenor and The Singer), Der Marquis von Keith (1900; The Marquis of Keith), König Nicolo oder So ist das Leben (1901; Such Is Life), Hidalla (1904), and Franziska (1912; Eng. trans. Franziska). He also wrote poetry, novels, songs, and essays. His diary was posthumously published as Die Tagebücher: ein erotisches Leben (1986; Diary of an Erotic Life).",
+      "source": "B643"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Die Tagebücher: ein erotisches Leben（1986；英译 Diary of an Erotic Life，B643）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可在读过其剧作之后读，见其生平与主题的关联（B643）。"
+  },
+  "pending": [
+    "条目仅载一句，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B643"
+  ],
+  "year_source": "B643",
+  "author_source": "B643",
+  "related_works": [
+    "chunxing",
+    "diling",
+    "fulanqisika"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《情欲生活日记》",
+    "root": {
+      "label": "1986年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "日记"
+      },
+      {
+        "label": "出版",
+        "sub": "身后出版"
+      },
+      {
+        "label": "所记",
+        "sub": "条目未载"
+      },
+      {
+        "label": "原题",
+        "sub": "一种情欲生活"
+      }
+    ]
+  }
+}

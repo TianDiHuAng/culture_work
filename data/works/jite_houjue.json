@@ -1,0 +1,93 @@
+{
+  "id": "jite_houjue",
+  "title": "基特侯爵",
+  "original_title": "Der Marquis von Keith（英译 The Marquis of Keith）",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "19世纪90年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "weidejinde",
+  "author_name": "弗兰克·韦德金德",
+  "year_display": "1900年",
+  "year_sort": 1900,
+  "background": [
+    "Britannica 条目载：《基特侯爵》（Der Marquis von Keith，1900；英译 The Marquis of Keith）列于韦德金德的其他剧作（B643）。"
+  ],
+  "outline": [
+    "此剧 1900 年问世，列于韦德金德的其他剧作（B643）。",
+    "情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "基特侯爵",
+      "identity": "主人公",
+      "note": "名字据剧名，条目未载详情（B643）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅列书名与年份。"
+  ],
+  "influence": [
+    {
+      "text": "《Frank Wedekind — Encyclopaedia Britannica》（B643）：Wedekind’s other plays include Der Kammersänger (1899; The Court Singer, also translated as The Tenor and The Singer), Der Marquis von Keith (1900; The Marquis of Keith), König Nicolo oder So ist das Leben (1901; Such Is Life), Hidalla (1904), and Franziska (1912; Eng. trans. Franziska).",
+      "source": "B643"
+    },
+    {
+      "text": "Wedekind’s other plays include Der Kammersänger (1899; The Court Singer, also translated as The Tenor and The Singer), Der Marquis von Keith (1900; The Marquis of Keith), König Nicolo oder So ist das Leben (1901; Such Is Life), Hidalla (1904), and Franziska (1912; Eng. trans. Franziska). He also wrote poetry, novels, songs, and essays. His diary was posthumously published as Die Tagebücher: ein erotisches Leben (1986; Diary of an Erotic Life).",
+      "source": "B643"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Der Marquis von Keith（1900；英译 The Marquis of Keith，B643）。"
+    ],
+    "order": "可与《宫廷歌手》《尼科洛国王》对读（B643）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B643"
+  ],
+  "year_source": "B643",
+  "author_source": "B643",
+  "related_works": [
+    "chunxing",
+    "diling",
+    "fulanqisika"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《基特侯爵》",
+    "root": {
+      "label": "1900年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "戏剧"
+      },
+      {
+        "label": "所在",
+        "sub": "条目所列其他剧作"
+      },
+      {
+        "label": "英译",
+        "sub": "英译与德文同名"
+      },
+      {
+        "label": "情节",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

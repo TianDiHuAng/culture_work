@@ -1,0 +1,96 @@
+{
+  "id": "hepingjie",
+  "title": "和平节",
+  "original_title": "Das Friedensfest（英译 The Peace Festival）",
+  "region": "德国",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "haoputeman",
+  "author_name": "格哈特·豪普特曼",
+  "year_display": "1890年",
+  "year_sort": 1890,
+  "background": [
+    "Britannica 条目载：《和平节》（Das Friedensfest，1890；英译 The Peace Festival）是对一个神经质家庭内部紧张关系的剖析（B642）。",
+    "此剧属于《日出之前》引起争议之后，作者接连写出的一批以自然主义为主题（遗传、穷人的困境、个人需要与社会限制的冲突）的剧作（B642）。"
+  ],
+  "outline": [
+    "此剧剖析一个神经质家庭内部的紧张关系（B642）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "格哈特·豪普特曼",
+      "identity": "作者",
+      "note": "此剧写于其接连创作自然主义剧作的时期（B642）"
+    }
+  ],
+  "themes": [
+    "家庭内部的紧张关系（B642）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Gerhart Hauptmann — Encyclopaedia Britannica》（B642）：Das Friedensfest (1890; “The Peace Festival”) is an analysis of the troubled relations within a neurotic family, while Einsame Menschen (1891; Lonely Lives) describes the tragic end of an unhappy intellectual torn between his wife and a young woman (patterned after the writer Lou Andreas-Salomé) with whom he can share his thoughts.",
+      "source": "B642"
+    },
+    {
+      "text": "Encouraged by the controversy, Hauptmann wrote in rapid succession a number of outstanding dramas on naturalistic themes (heredity, the plight of the poor, the clash of personal needs with societal restrictions) in which he artistically reproduced social reality and common speech.",
+      "source": "B642"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Das Friedensfest（1890；英译 The Peace Festival，B642）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与《孤独的人》对读（B642）。"
+  },
+  "pending": [
+    "条目仅载一句，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B642"
+  ],
+  "year_source": "B642",
+  "author_source": "B642",
+  "related_works": [
+    "atelidesi_sibuqu",
+    "dameng",
+    "dier_oulunshipigeler"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《和平节》",
+    "root": {
+      "label": "1890年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "戏剧"
+      },
+      {
+        "label": "内容",
+        "sub": "神经质家庭内部的紧张"
+      },
+      {
+        "label": "性质",
+        "sub": "自然主义剧作"
+      },
+      {
+        "label": "细节",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

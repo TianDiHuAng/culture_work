@@ -1,0 +1,95 @@
+{
+  "id": "jidu_de_yuren_kunte",
+  "title": "基督的愚人埃马努埃尔·昆特",
+  "original_title": "Der Narr in Christo, Emanuel Quint（英译 The Fool in Christ, Emanuel Quint）",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "haoputeman",
+  "author_name": "格哈特·豪普特曼",
+  "year_display": "1910年",
+  "year_sort": 1910,
+  "background": [
+    "Britannica 条目载：长篇小说《基督的愚人埃马努埃尔·昆特》（Der Narr in Christo, Emanuel Quint，1910；英译 The Fool in Christ, Emanuel Quint）以基督生平的现代对照，写一个西里西亚木匠之子的受难，他为虔敬主义的狂喜所附（B642）。",
+    "条目称豪普特曼的故事、小说与史诗同其戏剧一样多样，并常在主题上与之交织（B642）。"
+  ],
+  "outline": [
+    "小说以基督生平为现代的对照（B642）。",
+    "主人公是一个西里西亚木匠的儿子，为虔敬主义的狂喜所附（B642）。",
+    "所写是他的受难；具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "埃马努埃尔·昆特",
+      "identity": "主人公",
+      "note": "西里西亚木匠之子，为虔敬的狂喜所附（B642）"
+    }
+  ],
+  "themes": [
+    "宗教狂喜与受难（B642）。",
+    "基督生平的现代对照（B642）。"
+  ],
+  "influence": [
+    {
+      "text": "《Gerhart Hauptmann — Encyclopaedia Britannica》（B642）：The novel Der Narr in Christo, Emanuel Quint (1910; The Fool in Christ, Emanuel Quint) depicts, in a modern parallel to the life of Christ, the passion of a Silesian carpenter’s son, possessed by pietistic ecstasy.",
+      "source": "B642"
+    },
+    {
+      "text": "Hauptmann’s stories, novels, and epic poems are as varied as his dramatic works and are often thematically interwoven with them. The novel Der Narr in Christo, Emanuel Quint (1910; The Fool in Christ, Emanuel Quint) depicts, in a modern parallel to the life of Christ, the passion of a Silesian carpenter’s son, possessed by pietistic ecstasy. A contrasted figure is the apostate priest in his most famous story, Der Ketzer von Soana (1918; The Heretic of Soana), who surrenders himself to a pagan cult of Eros.",
+      "source": "B642"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Der Narr in Christo, Emanuel Quint（1910；英译 The Fool in Christ, Emanuel Quint，B642）。"
+    ],
+    "order": "可与《索阿纳的异教徒》对读，一为虔敬的狂喜，一为异教的情欲（B642）。"
+  },
+  "pending": [
+    "条目仅载一句，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B642"
+  ],
+  "year_source": "B642",
+  "author_source": "B642",
+  "related_works": [
+    "atelidesi_sibuqu",
+    "dameng",
+    "dier_oulunshipigeler"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《基督的愚人》",
+    "root": {
+      "label": "1910年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "长篇小说"
+      },
+      {
+        "label": "人物",
+        "sub": "西里西亚木匠之子"
+      },
+      {
+        "label": "写法",
+        "sub": "基督生平的现代对照"
+      },
+      {
+        "label": "状态",
+        "sub": "为虔敬的狂喜所附"
+      }
+    ]
+  }
+}

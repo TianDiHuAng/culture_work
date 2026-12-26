@@ -1,0 +1,96 @@
+{
+  "id": "hanneilei_de_shengtian",
+  "title": "汉内蕾的升天",
+  "original_title": "Hanneles Himmelfahrt（英译 The Assumption of Hannele）",
+  "region": "德国",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "haoputeman",
+  "author_name": "格哈特·豪普特曼",
+  "year_display": "1894年",
+  "year_sort": 1894,
+  "background": [
+    "Britannica 条目载：评论家认为剧作家在《汉内蕾的升天》（Hanneles Himmelfahrt，1894；英译 The Assumption of Hannele）中放弃了自然主义原则；此剧是对一个受虐的济贫院女孩临死前不久所做的梦的诗意唤起（B642）。"
+  ],
+  "outline": [
+    "此剧写一个受虐的济贫院女孩临死前不久的梦（B642）。",
+    "评论家认为作者在此剧中放弃了自然主义原则（B642）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "汉内蕾",
+      "identity": "主人公",
+      "note": "受虐的济贫院女孩，临死前做梦；名字据剧名，条目未载详情（B642）"
+    }
+  ],
+  "themes": [
+    "受苦者的梦（B642）。",
+    "对人类苦难的同情（B642）。"
+  ],
+  "influence": [
+    {
+      "text": "《Gerhart Hauptmann — Encyclopaedia Britannica》（B642）：However, critics felt that the playwright had abandoned naturalistic tenets in Hanneles Himmelfahrt (1894; The Assumption of Hannele), a poetic evocation of the dreams an abused workhouse girl has shortly before she dies.",
+      "source": "B642"
+    },
+    {
+      "text": "Hauptmann resumed his treatment of proletarian tragedy with Fuhrmann Henschel (1898; Drayman Henschel), a claustrophobic study of a workman’s personal deterioration from the stresses of his domestic life. However, critics felt that the playwright had abandoned naturalistic tenets in Hanneles Himmelfahrt (1894; The Assumption of Hannele), a poetic evocation of the dreams an abused workhouse girl has shortly before she dies. Der Biberpelz (1893; The Beaver Coat) is a successful comedy, written in a Berlin dialect, that centres on a cunning female thief and her successful confrontation with pompous, stupid Prussian officials.",
+      "source": "B642"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Hanneles Himmelfahrt（1894；英译 The Assumption of Hannele，B642）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与《织工》对读，见其由自然主义转向诗意的写法（B642）。"
+  },
+  "pending": [
+    "条目仅载一句，本页多为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B642"
+  ],
+  "year_source": "B642",
+  "author_source": "B642",
+  "related_works": [
+    "atelidesi_sibuqu",
+    "dameng",
+    "dier_oulunshipigeler"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《汉内蕾的升天》",
+    "root": {
+      "label": "1894年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "戏剧"
+      },
+      {
+        "label": "内容",
+        "sub": "受虐女孩临终前的梦境"
+      },
+      {
+        "label": "评价",
+        "sub": "被评家认为放弃自然主义"
+      },
+      {
+        "label": "性质",
+        "sub": "诗意的唤起"
+      }
+    ]
+  }
+}

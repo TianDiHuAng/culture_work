@@ -1,0 +1,93 @@
+{
+  "id": "richu_zhiqian",
+  "title": "日出之前",
+  "original_title": "Vor Sonnenaufgang（英译 Before Dawn）",
+  "region": "德国",
+  "era": "近代",
+  "era_detail": "19世纪80年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "haoputeman",
+  "author_name": "格哈特·豪普特曼",
+  "year_display": "1889年",
+  "year_sort": 1889,
+  "background": [
+    "Britannica 条目载：1889 年 10 月，豪普特曼的社会剧《日出之前》（Vor Sonnenaufgang，英译 Before Dawn）上演，使他一夜成名，尽管它震惊了戏剧观众（B642）。",
+    "这部冷峻写实的悲剧处理当代社会问题，标志着 19 世纪修辞化、高度风格化的德国戏剧的终结（B642）。"
+  ],
+  "outline": [
+    "此剧是一部处理当代社会问题的社会剧（B642）。",
+    "上演后作者一夜成名，观众为之震惊（B642）。",
+    "它终结了 19 世纪修辞化、高度风格化的德国戏剧（B642）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "格哈特·豪普特曼",
+      "identity": "作者",
+      "note": "以此剧一夜成名（B642）"
+    }
+  ],
+  "themes": [
+    "当代社会问题（B642）。",
+    "写实与社会批判（B642）。"
+  ],
+  "influence": [
+    {
+      "text": "《Gerhart Hauptmann — Encyclopaedia Britannica》（B642）：In October 1889 the performance of Hauptmann’s social drama Vor Sonnenaufgang (Before Dawn) made him famous overnight, though it shocked the theatregoing public. This starkly realistic tragedy, dealing with contemporary social problems, signaled the end of the rhetorical and highly stylized German drama of the 19th century.",
+      "source": "B642"
+    },
+    {
+      "text": "Encouraged by the controversy, Hauptmann wrote in rapid succession a number of outstanding dramas on naturalistic themes (heredity, the plight of the poor, the clash of personal needs with societal restrictions) in which he artistically reproduced social reality and common speech.",
+      "source": "B642"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Vor Sonnenaufgang（1889；英译 Before Dawn，B642）。"
+    ],
+    "order": "可接《织工》，见其自然主义剧作的展开（B642）。"
+  },
+  "pending": [
+    "条目未载剧情，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B642"
+  ],
+  "year_source": "B642",
+  "author_source": "B642",
+  "related_works": [
+    "atelidesi_sibuqu",
+    "dameng",
+    "dier_oulunshipigeler"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《日出之前》",
+    "steps": [
+      {
+        "title": "上演",
+        "text": "1889年10月"
+      },
+      {
+        "title": "效果",
+        "text": "一夜成名，观众震惊"
+      },
+      {
+        "title": "性质",
+        "text": "极写实的悲剧"
+      },
+      {
+        "title": "意义",
+        "text": "终结19世纪修辞化戏剧"
+      }
+    ]
+  }
+}

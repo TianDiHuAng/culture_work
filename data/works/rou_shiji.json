@@ -1,0 +1,95 @@
+{
+  "id": "rou_shiji",
+  "title": "肉",
+  "original_title": "Fleisch（英译 “Flesh”）",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪10年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "德语",
+  "author_id": "bein",
+  "author_name": "戈特弗里德·贝恩",
+  "year_display": "1917年",
+  "year_sort": 1917,
+  "background": [
+    "Britannica 条目载：贝恩的第三部诗集题为《肉》（Fleisch，1917；英译 “Flesh”），条目称这一题名与第一部诗集《停尸房》同样“贴切”（B644）。"
+  ],
+  "outline": [
+    "此书是作者的第三部诗集（B644）。",
+    "它同属作者以堕落与衰败的医学面向为重要暗指的早期诗（B644）。",
+    "各篇内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "戈特弗里德·贝恩",
+      "identity": "作者",
+      "note": "此集为其第三部诗集（B644）"
+    }
+  ],
+  "themes": [
+    "堕落与衰败（B644）。",
+    "肉体（据题名，待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《Gottfried Benn — Encyclopaedia Britannica》（B644）：Degeneracy and medical aspects of decay are important allusions in his early poems, which also were shadowed by the death of his first wife (1914) and the suicide of an actress friend. His first and third collections of verse were fittingly titled Morgue (1912) and Fleisch (1917; “Flesh”).",
+      "source": "B644"
+    },
+    {
+      "text": "Degeneracy and medical aspects of decay are important allusions in his early poems, which also were shadowed by the death of his first wife (1914) and the suicide of an actress friend. His first and third collections of verse were fittingly titled Morgue (1912) and Fleisch (1917; “Flesh”).",
+      "source": "B644"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Fleisch（1917；英译 “Flesh”，B644）。"
+    ],
+    "order": "可接《停尸房》，再接《静态诗集》（B644）。"
+  },
+  "pending": [
+    "条目仅载集名与年份，本页为存目式导读。",
+    "条目未载第二部诗集的集名。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B644"
+  ],
+  "year_source": "B644",
+  "author_source": "B644",
+  "related_works": [
+    "jingtai_shiji",
+    "shuangchong_shenghuo",
+    "tingshifang"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《肉》",
+    "root": {
+      "label": "1917年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "第三部诗集"
+      },
+      {
+        "label": "英译",
+        "sub": "题为“Flesh”"
+      },
+      {
+        "label": "题旨",
+        "sub": "堕落与衰败的医学面向"
+      },
+      {
+        "label": "细节",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

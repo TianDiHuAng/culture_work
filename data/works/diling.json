@@ -1,0 +1,98 @@
+{
+  "id": "diling",
+  "title": "地灵",
+  "original_title": "Erdgeist（英译 Earth Spirit）",
+  "region": "德国",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "weidejinde",
+  "author_name": "弗兰克·韦德金德",
+  "year_display": "1895年",
+  "year_sort": 1895,
+  "background": [
+    "Britannica 条目载：在露露剧《地灵》（Erdgeist，1895；英译 Earth Spirit）与《潘多拉的盒子》（Die Büchse der Pandora，1904）中，韦德金德把性的主题延伸到社会的底层，引入了永恒而非道德的致命女性露露（B643）。",
+    "这两部悲剧启发了阿尔班·贝尔格的歌剧《露露》（B643）。"
+  ],
+  "outline": [
+    "此剧是“露露剧”的第一部（B643）。",
+    "它把性的主题延伸到社会的底层（B643）。",
+    "引入了露露这一人物（B643）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "露露",
+      "identity": "主人公",
+      "note": "永恒而非道德的致命女性；在性自由与虚伪的资产阶级道德的悲剧冲突中毁灭（B643）"
+    },
+    {
+      "name": "阿尔班·贝尔格",
+      "identity": "歌剧作者",
+      "note": "据露露剧写成歌剧《露露》（B643）"
+    }
+  ],
+  "themes": [
+    "性的原初力量与社会的庸俗市侩（B643）。",
+    "致命女性与资产阶级道德的冲突（B643）。"
+  ],
+  "influence": [
+    {
+      "text": "《Frank Wedekind — Encyclopaedia Britannica》（B643）：In the Lulu plays, Erdgeist (1895; Earth Spirit) and Die Büchse der Pandora (1904; Pandora’s Box), he extended the theme of sex to the underworld of society and introduced the eternal, amoral femme fatale Lulu, who is destroyed in the tragic conflict of sexual freedom with hypocritical bourgeois morality.",
+      "source": "B643"
+    },
+    {
+      "text": "These two tragedies inspired Alban Berg’s opera Lulu. The character of Lulu is most identified with actress Louise Brooks, who portrayed her in G.W. Pabst’s masterful silent film version of Die Büchse der Pandora (1929).",
+      "source": "B643"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Erdgeist（1895；英译 Earth Spirit，B643）。"
+    ],
+    "order": "须与《潘多拉的盒子》连读（B643）。"
+  },
+  "pending": [
+    "条目把两部露露剧一并描述，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B643"
+  ],
+  "year_source": "B643",
+  "author_source": "B643",
+  "related_works": [
+    "chunxing",
+    "fulanqisika",
+    "gongting_geshou"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《地灵》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "悲剧"
+      },
+      {
+        "title": "系列",
+        "text": "露露剧之一"
+      },
+      {
+        "title": "人物",
+        "text": "致命女性露露"
+      },
+      {
+        "title": "所在",
+        "text": "社会的底层"
+      }
+    ]
+  }
+}

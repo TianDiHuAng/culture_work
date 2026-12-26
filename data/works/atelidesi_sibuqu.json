@@ -1,0 +1,98 @@
+{
+  "id": "atelidesi_sibuqu",
+  "title": "阿特里德斯四部曲",
+  "original_title": "Die Atriden-Tetralogie（1941—1948）",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "戏剧（四部曲）",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "haoputeman",
+  "author_name": "格哈特·豪普特曼",
+  "year_display": "1941—1948年",
+  "year_sort": 1941,
+  "background": [
+    "Britannica 条目载：豪普特曼戏剧创作最后阶段的顶点是阿特里德斯系列《阿特里德斯四部曲》（Die Atriden-Tetralogie，1941—48），它借希腊悲剧神话表达作者对自己时代之残酷的恐惧（B642）。"
+  ],
+  "outline": [
+    "这是一个四部曲（B642）。",
+    "它借希腊悲剧神话表达对自身时代残酷的恐惧（B642）。",
+    "1941 至 1948 年出版（B642）。",
+    "各部内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "阿特里德斯一族",
+      "identity": "题材",
+      "note": "条目称 Atrides cycle，即希腊神话中的阿特里德斯家族；具体人物条目未载（B642）"
+    }
+  ],
+  "themes": [
+    "对时代残酷的恐惧（B642）。",
+    "希腊悲剧神话的现代借用（B642）。"
+  ],
+  "influence": [
+    {
+      "text": "《Gerhart Hauptmann — Encyclopaedia Britannica》（B642）：The culmination of the final phase in Hauptmann’s dramatic work is the Atrides cycle, Die Atriden-Tetralogie (1941–48), which expresses through tragic Greek myths Hauptmann’s horror of the cruelty of his own time.",
+      "source": "B642"
+    },
+    {
+      "text": "Although Hauptmann helped to establish naturalism in Germany, he later abandoned naturalistic principles in his plays. In his later plays, fairy-tale and saga elements mingle with mystical religiosity and mythical symbolism. The portrayal of the primordial forces of the human personality in a historical setting (Kaiser Karls Geisel, 1908; Charlemagne’s Hostage) stands beside naturalistic studies of the destinies of contemporary people (Dorothea Angermann, 1926). The culmination of the final phase in Hauptmann’s dramatic work is the Atrides cycle, Die Atriden-Tetralogie (1941–48), which expresses through tragic Greek myths Hauptmann’s horror of the cruelty of his own time.",
+      "source": "B642"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Die Atriden-Tetralogie（1941—48，B642）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与其早期自然主义剧作对读，见其晚期神话象征的转向（B642）。"
+  },
+  "pending": [
+    "条目仅载一句，本页多为存目式导读；1948 年出齐时作者已去世。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B642"
+  ],
+  "year_source": "B642",
+  "author_source": "B642",
+  "related_works": [
+    "dameng",
+    "dier_oulunshipigeler",
+    "duoluoteya_anggeman"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《阿特里德斯四部曲》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "四部曲"
+      },
+      {
+        "title": "出版",
+        "text": "1941至1948年"
+      },
+      {
+        "title": "地位",
+        "text": "晚期戏剧的顶点"
+      },
+      {
+        "title": "所借",
+        "text": "希腊悲剧神话"
+      },
+      {
+        "title": "所写",
+        "text": "对时代残酷的恐惧"
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "tapi",
+  "title": "獭皮",
+  "original_title": "Der Biberpelz（英译 The Beaver Coat）",
+  "region": "德国",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "喜剧",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "haoputeman",
+  "author_name": "格哈特·豪普特曼",
+  "year_display": "1893年",
+  "year_sort": 1893,
+  "background": [
+    "Britannica 条目载：《獭皮》（Der Biberpelz，1893；英译 The Beaver Coat）是一部成功的喜剧，用柏林方言写成，围绕一个狡猾的女贼以及她与浮夸愚蠢的普鲁士官员的成功对抗（B642）。"
+  ],
+  "outline": [
+    "这是一部用柏林方言写成的喜剧（B642）。",
+    "主人公是一个狡猾的女贼（B642）。",
+    "她成功地对抗了浮夸愚蠢的普鲁士官员（B642）。"
+  ],
+  "characters": [
+    {
+      "name": "狡猾的女贼",
+      "identity": "主人公",
+      "note": "成功地与普鲁士官员对抗，条目未载姓名（B642）"
+    },
+    {
+      "name": "普鲁士官员",
+      "identity": "对手",
+      "note": "浮夸而愚蠢（B642）"
+    }
+  ],
+  "themes": [
+    "小人物对官府的胜利（B642）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Gerhart Hauptmann — Encyclopaedia Britannica》（B642）：Der Biberpelz (1893; The Beaver Coat) is a successful comedy, written in a Berlin dialect, that centres on a cunning female thief and her successful confrontation with pompous, stupid Prussian officials.",
+      "source": "B642"
+    },
+    {
+      "text": "Hauptmann resumed his treatment of proletarian tragedy with Fuhrmann Henschel (1898; Drayman Henschel), a claustrophobic study of a workman’s personal deterioration from the stresses of his domestic life. However, critics felt that the playwright had abandoned naturalistic tenets in Hanneles Himmelfahrt (1894; The Assumption of Hannele), a poetic evocation of the dreams an abused workhouse girl has shortly before she dies. Der Biberpelz (1893; The Beaver Coat) is a successful comedy, written in a Berlin dialect, that centres on a cunning female thief and her successful confrontation with pompous, stupid Prussian officials.",
+      "source": "B642"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Der Biberpelz（1893；英译 The Beaver Coat，B642）。"
+    ],
+    "order": "可与《织工》对读，见其悲剧与喜剧两副笔墨（B642）。"
+  },
+  "pending": [
+    "条目仅载一句，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B642"
+  ],
+  "year_source": "B642",
+  "author_source": "B642",
+  "related_works": [
+    "atelidesi_sibuqu",
+    "dameng",
+    "dier_oulunshipigeler"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《獭皮》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "喜剧"
+      },
+      {
+        "title": "语言",
+        "text": "柏林方言"
+      },
+      {
+        "title": "人物",
+        "text": "狡猾的女贼"
+      },
+      {
+        "title": "对手",
+        "text": "浮夸愚蠢的普鲁士官员"
+      }
+    ]
+  }
+}

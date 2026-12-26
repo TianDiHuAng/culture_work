@@ -1,0 +1,92 @@
+{
+  "id": "shuangchong_shenghuo",
+  "title": "双重生活",
+  "original_title": "Doppelleben（英译 “Double Life”）",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "自传",
+  "genre_group": "散文",
+  "language": "德语",
+  "author_id": "bein",
+  "author_name": "戈特弗里德·贝恩",
+  "year_display": "1950年",
+  "year_sort": 1950,
+  "background": [
+    "Britannica 条目载：贝恩逐渐失去愤世嫉俗之心，这在自传《双重生活》（Doppelleben，1950；英译 “Double Life”）中有丰富的反映（B644）。",
+    "他一面勤奋写作，一面执业行医，直到 68 岁（B644）。"
+  ],
+  "outline": [
+    "此书是作者的自传（B644）。",
+    "书中丰富地反映了作者愤世嫉俗之心的渐失（B644）。",
+    "各章内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "戈特弗里德·贝恩",
+      "identity": "作者与叙述者",
+      "note": "写作此书时仍执业行医（B644）"
+    }
+  ],
+  "themes": [
+    "写作与行医的双重生活（据题名，待核）。",
+    "愤世嫉俗的消退（B644）。"
+  ],
+  "influence": [
+    {
+      "text": "《Gottfried Benn — Encyclopaedia Britannica》（B644）：While busily writing, he remained a practicing physician until he was 68. His gradual loss of cynicism is richly reflected in the autobiography Doppelleben (1950; “Double Life”).",
+      "source": "B644"
+    },
+    {
+      "text": "Benn regained literary attention with Statische Gedichte (1948; “Static Poems”) and the simultaneous reappearance of his old poems. While busily writing, he remained a practicing physician until he was 68. His gradual loss of cynicism is richly reflected in the autobiography Doppelleben (1950; “Double Life”). A broad selection of his poetry and prose in English translation was published under the title Primal Vision (1961).",
+      "source": "B644"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Doppelleben（1950；英译 “Double Life”，B644）。"
+    ],
+    "order": "可在读过其诗集之后读，见作者的自述（B644）。"
+  },
+  "pending": [
+    "条目仅载一句，本页为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B644"
+  ],
+  "year_source": "B644",
+  "author_source": "B644",
+  "related_works": [
+    "jingtai_shiji",
+    "rou_shiji",
+    "tingshifang"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《双重生活》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "自传"
+      },
+      {
+        "title": "出版",
+        "text": "1950年"
+      },
+      {
+        "title": "所映",
+        "text": "愤世嫉俗的渐失"
+      },
+      {
+        "title": "同期",
+        "text": "仍在行医与写作"
+      }
+    ]
+  }
+}

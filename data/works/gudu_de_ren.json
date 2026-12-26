@@ -1,0 +1,97 @@
+{
+  "id": "gudu_de_ren",
+  "title": "孤独的人",
+  "original_title": "Einsame Menschen（英译 Lonely Lives）",
+  "region": "德国",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "haoputeman",
+  "author_name": "格哈特·豪普特曼",
+  "year_display": "1891年",
+  "year_sort": 1891,
+  "background": [
+    "Britannica 条目载：《孤独的人》（Einsame Menschen，1891；英译 Lonely Lives）写一个不幸福的知识分子的悲剧结局，他被撕裂于妻子与一个可以与之交流思想的年轻女子之间，后者以作家露·安德烈亚斯-萨洛美（Lou Andreas-Salomé）为原型（B642）。"
+  ],
+  "outline": [
+    "主人公是一个不幸福的知识分子（B642）。",
+    "他在妻子与一位年轻女子之间被撕裂，唯有与后者才能分享自己的思想（B642）。",
+    "这位年轻女子以作家露·安德烈亚斯-萨洛美为原型（B642）。",
+    "结局是悲剧（B642）。"
+  ],
+  "characters": [
+    {
+      "name": "不幸福的知识分子",
+      "identity": "主人公",
+      "note": "在妻子与年轻女子之间被撕裂，条目未载姓名（B642）"
+    },
+    {
+      "name": "年轻女子",
+      "identity": "所爱者",
+      "note": "主人公可与之分享思想；以作家露·安德烈亚斯-萨洛美为原型，条目未载剧中姓名（B642）"
+    }
+  ],
+  "themes": [
+    "精神孤独与婚姻（B642）。",
+    "个人需要与社会限制的冲突（据条目对这一时期剧作主题的概括，B642）。"
+  ],
+  "influence": [
+    {
+      "text": "《Gerhart Hauptmann — Encyclopaedia Britannica》（B642）：Das Friedensfest (1890; “The Peace Festival”) is an analysis of the troubled relations within a neurotic family, while Einsame Menschen (1891; Lonely Lives) describes the tragic end of an unhappy intellectual torn between his wife and a young woman (patterned after the writer Lou Andreas-Salomé) with whom he can share his thoughts.",
+      "source": "B642"
+    },
+    {
+      "text": "In October 1889 the performance of Hauptmann’s social drama Vor Sonnenaufgang (Before Dawn) made him famous overnight, though it shocked the theatregoing public. This starkly realistic tragedy, dealing with contemporary social problems, signaled the end of the rhetorical and highly stylized German drama of the 19th century. Encouraged by the controversy, Hauptmann wrote in rapid succession a number of outstanding dramas on naturalistic themes (heredity, the plight of the poor, the clash of personal needs with societal restrictions) in which he artistically reproduced social reality and common speech. Most gripping and humane, as well as most objectionable to the political authorities at the time of its publication, is Die Weber (1892; The Weavers), a compassionate dramatization of the Silesian weavers’ revolt of 1844. Das Friedensfest (1890; “The Peace Festival”) is an analysis of the troubled relations within a neurotic family, while Einsame Menschen (1891; Lonely Lives) describes the tragic end of an unhappy intellectual torn between his wife and a young woman (patterned after the writer Lou Andreas-Salomé) with whom he can share his thoughts.",
+      "source": "B642"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Einsame Menschen（1891；英译 Lonely Lives，B642）。"
+    ],
+    "order": "可与《和平节》对读，同为家庭与婚姻题材（B642）。"
+  },
+  "pending": [
+    "条目仅载一句，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B642"
+  ],
+  "year_source": "B642",
+  "author_source": "B642",
+  "related_works": [
+    "atelidesi_sibuqu",
+    "dameng",
+    "dier_oulunshipigeler"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《孤独的人》",
+    "steps": [
+      {
+        "title": "人物",
+        "text": "不幸福的知识分子"
+      },
+      {
+        "title": "处境",
+        "text": "妻子与年轻女子之间"
+      },
+      {
+        "title": "原型",
+        "text": "露·安德烈亚斯-萨洛美"
+      },
+      {
+        "title": "结局",
+        "text": "悲剧结局"
+      }
+    ]
+  }
+}

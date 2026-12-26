@@ -1,0 +1,95 @@
+{
+  "id": "kaer_huangdi_de_renzhi",
+  "title": "卡尔皇帝的人质",
+  "original_title": "Kaiser Karls Geisel（英译 Charlemagne’s Hostage）",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪初",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "haoputeman",
+  "author_name": "格哈特·豪普特曼",
+  "year_display": "1908年",
+  "year_sort": 1908,
+  "background": [
+    "Britannica 条目载：在后期剧作中，豪普特曼放弃了自然主义原则，童话与传说的成分同神秘的宗教感和神话象征交织；《卡尔皇帝的人质》（Kaiser Karls Geisel，1908；英译 Charlemagne’s Hostage）在历史背景中刻画人性中的原初力量（B642）。"
+  ],
+  "outline": [
+    "此剧在历史背景中刻画人类个性中的原初力量（B642）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "格哈特·豪普特曼",
+      "identity": "作者",
+      "note": "此剧属于其放弃自然主义原则之后的后期剧作（B642）"
+    }
+  ],
+  "themes": [
+    "人性中的原初力量（B642）。",
+    "历史题材与神话象征（B642）。"
+  ],
+  "influence": [
+    {
+      "text": "《Gerhart Hauptmann — Encyclopaedia Britannica》（B642）：The portrayal of the primordial forces of the human personality in a historical setting (Kaiser Karls Geisel, 1908; Charlemagne’s Hostage) stands beside naturalistic studies of the destinies of contemporary people (Dorothea Angermann, 1926).",
+      "source": "B642"
+    },
+    {
+      "text": "Although Hauptmann helped to establish naturalism in Germany, he later abandoned naturalistic principles in his plays. In his later plays, fairy-tale and saga elements mingle with mystical religiosity and mythical symbolism.",
+      "source": "B642"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Kaiser Karls Geisel（1908；英译 Charlemagne’s Hostage，B642）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与《多罗特娅·昂格曼》对读，见后期剧作的两条路向（B642）。"
+  },
+  "pending": [
+    "条目仅载一句，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B642"
+  ],
+  "year_source": "B642",
+  "author_source": "B642",
+  "related_works": [
+    "atelidesi_sibuqu",
+    "dameng",
+    "dier_oulunshipigeler"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《卡尔皇帝的人质》",
+    "root": {
+      "label": "1908年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "戏剧"
+      },
+      {
+        "label": "背景",
+        "sub": "历史"
+      },
+      {
+        "label": "所写",
+        "sub": "人性原始力量的刻画"
+      },
+      {
+        "label": "细节",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "chunxing",
+  "title": "春醒",
+  "original_title": "Frühlings Erwachen（英译 The Awakening of Spring，亦作 Spring Awakening）",
+  "region": "德国",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "weidejinde",
+  "author_name": "弗兰克·韦德金德",
+  "year_display": "1891年",
+  "year_sort": 1891,
+  "background": [
+    "Britannica 条目载：1891 年韦德金德的悲剧《春醒》（Frühlings Erwachen，英译 The Awakening of Spring，亦作 Spring Awakening）出版，引起一场风波（B643）。",
+    "1905 年此剧由马克斯·莱因哈特（Max Reinhardt）成功搬演（B643）。",
+    "韦德金德剧作的标志性主题，是性的原初力量与社会的庸俗市侩之间的对抗（B643）。"
+  ],
+  "outline": [
+    "此剧由一系列简短的场景组成，有的诗意温柔，有的刺骨直白（B643）。",
+    "所写是三个青少年的性觉醒（B643）。",
+    "出版时引起风波，1905 年才被成功搬演（B643）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "三个青少年",
+      "identity": "主人公群体",
+      "note": "正处于性觉醒之中的三个少年，条目未载姓名（B643）"
+    },
+    {
+      "name": "马克斯·莱因哈特",
+      "identity": "搬演者",
+      "note": "1905 年成功搬演此剧（B643）"
+    }
+  ],
+  "themes": [
+    "青春期的性觉醒（B643）。",
+    "性的原初力量与社会的庸俗市侩之间的对抗（B643）。"
+  ],
+  "influence": [
+    {
+      "text": "《Frank Wedekind — Encyclopaedia Britannica》（B643）：In 1891 the publication of his tragedy Frühlings Erwachen (The Awakening of Spring, also published as Spring Awakening) created a scandal. Successfully produced by Max Reinhardt in 1905, the play is a series of brief scenes, some poetic and tender, others harsh and frank, dealing with the awakening of sexuality in three adolescents.",
+      "source": "B643"
+    },
+    {
+      "text": "Wedekind’s characteristic theme in his dramas was the antagonism of the elemental force of sex to the philistinism of society.",
+      "source": "B643"
+    },
+    {
+      "text": "A direct forebear of the modern Theatre of the Absurd, Wedekind employed episodic scenes, fragmented dialogue, distortion, and caricature in his dramas, which formed the transition from the realism of his age to the Expressionism of the following generation.",
+      "source": "B643"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Frühlings Erwachen（1891；英译 The Awakening of Spring / Spring Awakening，B643）。"
+    ],
+    "order": "可与《地灵》《潘多拉的盒子》对读，见同一主题在成人世界的延伸（B643）。"
+  },
+  "pending": [
+    "条目未载具体剧情，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B643"
+  ],
+  "year_source": "B643",
+  "author_source": "B643",
+  "related_works": [
+    "diling",
+    "fulanqisika",
+    "gongting_geshou"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《春醒》",
+    "cards": [
+      {
+        "title": "出版",
+        "text": "1891 年出版，引起一场风波"
+      },
+      {
+        "title": "搬演",
+        "text": "1905 年由马克斯·莱因哈特成功搬演"
+      },
+      {
+        "title": "结构",
+        "text": "一系列简短的场景，有的诗意温柔，有的刺骨直白"
+      },
+      {
+        "title": "题材",
+        "text": "三个青少年的性觉醒"
+      },
+      {
+        "title": "体裁",
+        "text": "悲剧"
+      },
+      {
+        "title": "主题",
+        "text": "性的原初力量与社会的庸俗市侩相对抗"
+      }
+    ]
+  }
+}

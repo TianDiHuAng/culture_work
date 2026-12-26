@@ -1,0 +1,106 @@
+{
+  "id": "zhigong",
+  "title": "织工",
+  "original_title": "Die Weber（英译 The Weavers）",
+  "region": "德国",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "haoputeman",
+  "author_name": "格哈特·豪普特曼",
+  "year_display": "1892年",
+  "year_sort": 1892,
+  "background": [
+    "Britannica 条目载：《织工》（Die Weber，1892；英译 The Weavers）是对 1844 年西里西亚织工起义的富于同情的戏剧化，最扣人心弦、最有人道精神，也是出版时最遭政治当局反感的一部（B642）。",
+    "它属于作者在《日出之前》引起争议之后接连写出的一批自然主义剧作（B642）。"
+  ],
+  "outline": [
+    "此剧写 1844 年西里西亚织工的起义（B642）。",
+    "作者以同情之心把它戏剧化（B642）。",
+    "条目称它最扣人心弦、最有人道精神，也最遭政治当局反感（B642）。",
+    "具体人物与情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "西里西亚织工",
+      "identity": "主人公群体",
+      "note": "1844 年起义的织工，条目未载个别人名（B642）"
+    }
+  ],
+  "themes": [
+    "穷人的困境（B642）。",
+    "对人类苦难的同情（B642）。",
+    "社会与历史的原初力量（B642）。"
+  ],
+  "influence": [
+    {
+      "text": "《Gerhart Hauptmann — Encyclopaedia Britannica》（B642）：Most gripping and humane, as well as most objectionable to the political authorities at the time of its publication, is Die Weber (1892; The Weavers), a compassionate dramatization of the Silesian weavers’ revolt of 1844.",
+      "source": "B642"
+    },
+    {
+      "text": "Encouraged by the controversy, Hauptmann wrote in rapid succession a number of outstanding dramas on naturalistic themes (heredity, the plight of the poor, the clash of personal needs with societal restrictions) in which he artistically reproduced social reality and common speech.",
+      "source": "B642"
+    },
+    {
+      "text": "Hauptmann was the most prominent German dramatist of the early 20th century. The unifying element of his vast and varied literary output is his sympathetic concern for human suffering, as expressed through characters who are generally passive victims of social and other elementary forces.",
+      "source": "B642"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Die Weber（1892；英译 The Weavers，B642）。"
+    ],
+    "order": "可与《日出之前》《马车夫亨舍尔》对读，见其社会剧的脉络（B642）。"
+  },
+  "pending": [
+    "条目未载剧情与人物，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B642"
+  ],
+  "year_source": "B642",
+  "author_source": "B642",
+  "related_works": [
+    "atelidesi_sibuqu",
+    "dameng",
+    "dier_oulunshipigeler"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《织工》",
+    "cards": [
+      {
+        "title": "题材",
+        "text": "1844 年西里西亚织工起义"
+      },
+      {
+        "title": "评价",
+        "text": "最动人、最有人道精神，也最遭当时的政治当局反感"
+      },
+      {
+        "title": "体裁",
+        "text": "自然主义戏剧"
+      },
+      {
+        "title": "由来",
+        "text": "《日出之前》引起争议后接连写出的自然主义剧作之一"
+      },
+      {
+        "title": "写法",
+        "text": "以艺术手法再现社会现实与日常口语"
+      },
+      {
+        "title": "地位",
+        "text": "早期自然主义剧作至今仍常上演"
+      }
+    ]
+  }
+}

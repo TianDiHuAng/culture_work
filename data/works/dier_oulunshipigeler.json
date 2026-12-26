@@ -1,0 +1,94 @@
+{
+  "id": "dier_oulunshipigeler",
+  "title": "蒂尔·欧伦施皮格尔",
+  "original_title": "Till Eulenspiegel",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "史诗",
+  "genre_group": "诗歌",
+  "language": "德语",
+  "author_id": "haoputeman",
+  "author_name": "格哈特·豪普特曼",
+  "year_display": "1928年",
+  "year_sort": 1928,
+  "background": [
+    "Britannica 条目载：豪普特曼后期创作更多而质量不匀；雄心勃勃、富有远见的史诗《蒂尔·欧伦施皮格尔》（Till Eulenspiegel，1928）与《大梦》成功地把他学术上的追求与哲学、宗教思考综合在一起，但文学价值不确定（B642）。"
+  ],
+  "outline": [
+    "这是一部史诗（B642）。",
+    "条目称它雄心勃勃、富有远见，把学术追求与哲学、宗教思考综合在一起，但文学价值不确定（B642）。",
+    "内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "蒂尔·欧伦施皮格尔",
+      "identity": "主人公",
+      "note": "名字据诗题，条目未载详情（B642）"
+    }
+  ],
+  "themes": [
+    "条目未载主题细节，待核。",
+    "学术、哲学与宗教思考的综合（B642）。"
+  ],
+  "influence": [
+    {
+      "text": "《Gerhart Hauptmann — Encyclopaedia Britannica》（B642）：For example, the ambitious and visionary epic poems Till Eulenspiegel (1928) and Der grosse Traum (1942; “The Great Dream”) successfully synthesize his scholarly pursuits with his philosophical and religious thinking, but are of uncertain literary value.",
+      "source": "B642"
+    },
+    {
+      "text": "In his early career Hauptmann found sustained effort difficult; later his literary production became more prolific, but it also became more uneven in quality. For example, the ambitious and visionary epic poems Till Eulenspiegel (1928) and Der grosse Traum (1942; “The Great Dream”) successfully synthesize his scholarly pursuits with his philosophical and religious thinking, but are of uncertain literary value. The cosmological speculations of Hauptmann’s later decades distracted him from his spontaneous talent for creating characters that come alive on the stage and in the imagination of the reader. Nevertheless, Hauptmann’s literary reputation in Germany was unequaled until the ascendancy of Nazism, when he was barely tolerated by the regime and at the same time was denounced by émigrés for staying in Germany. Though privately out of tune with the Nazi ideology, he was politically naive and tended to be indecisive. He remained in Germany throughout World War II and died a year after his Silesian environs had been occupied by the Soviet Red Army.",
+      "source": "B642"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Till Eulenspiegel（1928，B642）。"
+    ],
+    "order": "可与《大梦》对读（B642）。"
+  },
+  "pending": [
+    "条目仅载评价，本页为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B642"
+  ],
+  "year_source": "B642",
+  "author_source": "B642",
+  "related_works": [
+    "atelidesi_sibuqu",
+    "dameng",
+    "duoluoteya_anggeman"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《蒂尔·欧伦施皮格尔》",
+    "root": {
+      "label": "1928年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "史诗"
+      },
+      {
+        "label": "评价",
+        "sub": "文学价值不确定"
+      },
+      {
+        "label": "所融",
+        "sub": "学术与哲学宗教思考"
+      },
+      {
+        "label": "细节",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}
