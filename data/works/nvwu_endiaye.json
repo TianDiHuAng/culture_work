@@ -1,0 +1,100 @@
+{
+  "id": "nvwu_endiaye",
+  "title": "女巫（恩迪亚耶）",
+  "original_title": "La Sorcière",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "endiaye",
+  "author_name": "玛丽·恩迪亚耶",
+  "year_display": "1996年",
+  "year_sort": 1996,
+  "background": [
+    "维基百科英文版载：1998 年恩迪亚耶致信报界，称她的长篇小说《女巫》（La Sorcière，出版于两年前，即 1996 年）对知名作家玛丽·达里厄塞克的第二部小说《幽灵的诞生》（Naissance des fantômes）的内容有重大影响（B666）。"
+  ],
+  "outline": [
+    "长篇小说，1996 年出版（B666）。",
+    "作者 1998 年公开主张达里厄塞克的《幽灵的诞生》深受此书影响（B666）。",
+    "具体内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "玛丽·达里厄塞克",
+      "identity": "相关作家",
+      "note": "其第二部小说被恩迪亚耶称为深受《女巫》影响（B666）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅记其出版与这场争论。"
+  ],
+  "influence": [
+    {
+      "text": "《Marie NDiaye — Wikipedia (EN)》（B666）：In 1998, NDiaye wrote a letter to the press in which she argued that her novel La Sorcière, published two years earlier, had strongly informed the content of Naissance des fantômes, the second novel of successful author Marie Darrieussecq.",
+      "source": "B666"
+    },
+    {
+      "text": "She subsequently wrote six more novels, all published by Minuit, and a collection of short stories. She also wrote her Comédie classique, a 200-page novel made up of a single sentence, which was published by Éditions P.O.L in 1988, when she was 21 years old.",
+      "source": "B666"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "法文原作 La Sorcière（Minuit，1996，B666）。"
+    ],
+    "order": "可与《罗茜·卡尔普》并读，同属其 90 年代之作（B666）。"
+  },
+  "pending": [
+    "条目仅记其出版与作者 1998 年的信，本页为存目式导读。",
+    "本书为恩迪亚耶的小说，与米什莱的《女巫》无关，中译名待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B666"
+  ],
+  "year_source": "B666",
+  "author_source": "B666",
+  "related_works": [
+    "baba_de_chifan",
+    "gudian_xiju",
+    "ladivei"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《女巫》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "年份",
+        "text": "1996 年"
+      },
+      {
+        "title": "出版",
+        "text": "午夜出版社"
+      },
+      {
+        "title": "其前",
+        "text": "另一部长篇（1994）"
+      },
+      {
+        "title": "其后续事",
+        "text": "1998 年作者致报界的信"
+      },
+      {
+        "title": "其后续事",
+        "text": "指《幽灵的诞生》深受其影响"
+      }
+    ]
+  }
+}

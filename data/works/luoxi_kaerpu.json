@@ -1,0 +1,101 @@
+{
+  "id": "luoxi_kaerpu",
+  "title": "罗茜·卡尔普",
+  "original_title": "Rosie Carpe",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "endiaye",
+  "author_name": "玛丽·恩迪亚耶",
+  "year_display": "2001年",
+  "year_sort": 2001,
+  "background": [
+    "维基百科英文版载：恩迪亚耶的《罗茜·卡尔普》（Rosie Carpe）由午夜出版社出版，获 2001 年费米娜奖；塔姆辛·布莱克的英译本 2004 年问世（B666）。"
+  ],
+  "outline": [
+    "2001 年出版（B666）。",
+    "获 2001 年费米娜奖（B666）。",
+    "2004 年出英译本（B666）。",
+    "具体内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "罗茜·卡尔普",
+      "identity": "书题中的人物",
+      "note": "条目未载其情形（B666）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅记其获奖与英译。"
+  ],
+  "influence": [
+    {
+      "text": "《Marie NDiaye — Wikipedia (EN)》（B666）：Rosie Carpe – Minuit, Prix Femina 2001 (Translated into English as Rosie Carpe by Tamsin Black – Bison Books, 2004)",
+      "source": "B666"
+    },
+    {
+      "text": "- 2001: Prix Femina for Rosie Carpe / - 2009: Prix Goncourt for Trois femmes puissantes (Three Strong Women) / - 2016: Ladivine longlisted for Man Booker International Prize / - 2017: Ladivine shortlisted for Best Translated Book Award / - 2018: Ladivine shortlisted for the International Dublin Literary Award",
+      "source": "B666"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "法文原作 Rosie Carpe（Minuit，2001，B666）；英译 Rosie Carpe（2004）。"
+    ],
+    "order": "可与其后的《三个强大的女人》并读（B666）。"
+  },
+  "pending": [
+    "条目仅列书名、获奖与英译，本页为存目式导读。",
+    "中译名为音译暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B666"
+  ],
+  "year_source": "B666",
+  "author_source": "B666",
+  "related_works": [
+    "baba_de_chifan",
+    "gudian_xiju",
+    "ladivei"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《罗茜·卡尔普》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "年份",
+        "text": "2001 年"
+      },
+      {
+        "title": "所获",
+        "text": "2001 年费米娜奖"
+      },
+      {
+        "title": "出版",
+        "text": "午夜出版社"
+      },
+      {
+        "title": "英译",
+        "text": "Rosie Carpe（2004）"
+      },
+      {
+        "title": "其后",
+        "text": "短篇集《我所有的朋友》（2004）"
+      }
+    ]
+  }
+}

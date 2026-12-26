@@ -1,0 +1,92 @@
+{
+  "id": "baba_de_chifan",
+  "title": "爸爸得吃饭",
+  "original_title": "Papa doit manger",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "法语",
+  "author_id": "endiaye",
+  "author_name": "玛丽·恩迪亚耶",
+  "year_display": "2003年",
+  "year_sort": 2003,
+  "background": [
+    "维基百科英文版载：恩迪亚耶的剧作《爸爸得吃饭》（Papa doit manger）由午夜出版社于 2003 年出版；导语称它是在世女作家作品中唯一入选法兰西喜剧院保留剧目的一部，正文则称之为第二部被纳入该院保留剧目的女作家剧作（B666）。"
+  ],
+  "outline": [
+    "戏剧，2003 年出版（B666）。",
+    "入选法兰西喜剧院的保留剧目（B666）。",
+    "导语称它是在世女作家中唯一的一部，正文称之为女作家的第二部（B666）。"
+  ],
+  "characters": [
+    {
+      "name": "爸爸",
+      "identity": "书题中的人物",
+      "note": "条目未载其情形（B666）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅记其地位。"
+  ],
+  "influence": [
+    {
+      "text": "《Marie NDiaye — Wikipedia (EN)》（B666）：In addition, NDiaye has written several plays. She co-wrote the screenplay for White Material with director Claire Denis. NDiaye's 2003 drama Papa doit manger is distinguished as the second play by a female writer to be taken into the repertoire of the Comédie française.",
+      "source": "B666"
+    },
+    {
+      "text": "Marie NDiaye (born 4 June 1967) is a French novelist, playwright and screenwriter. She published her first novel, Quant au riche avenir, when she was 17. She won the Prix Goncourt in 2009. Her play Papa doit manger is the sole play by a living female writer to be part of the repertoire of the Comédie française.",
+      "source": "B666"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "法文原作 Papa doit manger（Minuit，2003，B666）。"
+    ],
+    "order": "可与其小说并观（B666）。"
+  },
+  "pending": [
+    "条目仅列书名与地位，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B666"
+  ],
+  "year_source": "B666",
+  "author_source": "B666",
+  "related_works": [
+    "gudian_xiju",
+    "ladivei",
+    "luoxi_kaerpu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《爸爸得吃饭》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "戏剧"
+      },
+      {
+        "title": "年份",
+        "text": "2003 年"
+      },
+      {
+        "title": "地位",
+        "text": "入选法兰西喜剧院保留剧目"
+      },
+      {
+        "title": "评解",
+        "text": "在世女剧作家中仅此一部"
+      }
+    ]
+  }
+}

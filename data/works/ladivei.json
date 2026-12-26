@@ -1,0 +1,101 @@
+{
+  "id": "ladivei",
+  "title": "拉迪薇",
+  "original_title": "Ladivine",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "endiaye",
+  "author_name": "玛丽·恩迪亚耶",
+  "year_display": "2013年",
+  "year_sort": 2013,
+  "background": [
+    "维基百科英文版载：恩迪亚耶的《拉迪薇》（Ladivine）由伽利玛出版社于 2013 年出版，乔丹·斯坦普的英译本 2016 年问世；此书入选 2016 年曼布克国际奖长名单，入选 2017 年最佳翻译图书奖短名单，并入选 2018 年都柏林国际文学奖短名单（B666）。"
+  ],
+  "outline": [
+    "长篇小说，2013 年出版（B666）。",
+    "2016 年出英译本（B666）。",
+    "先后入选三项英语文学奖项的名单（B666）。",
+    "具体内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "拉迪薇",
+      "identity": "书题中的人物",
+      "note": "条目未载其情形（B666）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅记其英译与奖项。"
+  ],
+  "influence": [
+    {
+      "text": "《Marie NDiaye — Wikipedia (EN)》（B666）：- 2001: Prix Femina for Rosie Carpe / - 2009: Prix Goncourt for Trois femmes puissantes (Three Strong Women) / - 2016: Ladivine longlisted for Man Booker International Prize / - 2017: Ladivine shortlisted for Best Translated Book Award / - 2018: Ladivine shortlisted for the International Dublin Literary Award",
+      "source": "B666"
+    },
+    {
+      "text": "- 2001: Prix Femina for Rosie Carpe / - 2009: Prix Goncourt for Trois femmes puissantes (Three Strong Women) / - 2012: Grand prix du théâtre de l'Académie française / - 2015: Nelly Sachs Prize / - 2016: Ladivine longlisted for Man Booker International Prize / - 2017: Ladivine shortlisted for Best Translated Book Award / - 2018: Ladivine shortlisted for the International Dublin Literary Award / - 2023: Austrian State Prize for European Literature",
+      "source": "B666"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "法文原作 Ladivine（Gallimard，2013，B666）；英译 Ladivine（2016）。"
+    ],
+    "order": "可接在《三个强大的女人》之后读（B666）。"
+  },
+  "pending": [
+    "条目仅列书名、英译与奖项，本页为存目式导读。",
+    "中译名为音译暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B666"
+  ],
+  "year_source": "B666",
+  "author_source": "B666",
+  "related_works": [
+    "baba_de_chifan",
+    "gudian_xiju",
+    "luoxi_kaerpu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《拉迪薇》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "年份",
+        "text": "2013 年"
+      },
+      {
+        "title": "英译",
+        "text": "Ladivine（2016）"
+      },
+      {
+        "title": "入围",
+        "text": "2016 年曼布克国际奖长名单"
+      },
+      {
+        "title": "入围",
+        "text": "2017 年最佳翻译图书奖短名单"
+      },
+      {
+        "title": "入围",
+        "text": "2018 年都柏林国际文学奖短名单"
+      }
+    ]
+  }
+}

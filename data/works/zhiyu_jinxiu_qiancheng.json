@@ -1,0 +1,93 @@
+{
+  "id": "zhiyu_jinxiu_qiancheng",
+  "title": "至于锦绣前程",
+  "original_title": "Quant au riche avenir",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "endiaye",
+  "author_name": "玛丽·恩迪亚耶",
+  "year_display": "1985年",
+  "year_sort": 1985,
+  "background": [
+    "维基百科英文版载：恩迪亚耶 12 岁开始写作；读中学最后一年时，她被午夜出版社创办人热罗姆·林东发现，林东于 1985 年出版了她的第一部小说《至于锦绣前程》（Quant au riche avenir），其时她 17 岁（B666）。"
+  ],
+  "outline": [
+    "作者的第一部小说，1985 年出版（B666）。",
+    "由午夜出版社出版（B666）。",
+    "出版时作者 17 岁（B666）。",
+    "具体内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "热罗姆·林东",
+      "identity": "发现者",
+      "note": "午夜出版社创办人，出版了此书（B666）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅记其出版情况。"
+  ],
+  "influence": [
+    {
+      "text": "《Marie NDiaye — Wikipedia (EN)》（B666）：She began writing at the age of 12. As a senior in high school, she was discovered by Jerome Lindon, founder of Éditions de Minuit, who published her first novel, Quant au riche avenir, in 1985.",
+      "source": "B666"
+    },
+    {
+      "text": "Marie NDiaye (born 4 June 1967) is a French novelist, playwright and screenwriter. She published her first novel, Quant au riche avenir, when she was 17. She won the Prix Goncourt in 2009. Her play Papa doit manger is the sole play by a living female writer to be part of the repertoire of the Comédie française.",
+      "source": "B666"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "法文原作 Quant au riche avenir（Les Editions de Minuit，1985，B666）。"
+    ],
+    "order": "可作为其作品的起点（B666）。"
+  },
+  "pending": [
+    "条目仅记其出版情况，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B666"
+  ],
+  "year_source": "B666",
+  "author_source": "B666",
+  "related_works": [
+    "baba_de_chifan",
+    "gudian_xiju",
+    "ladivei"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《至于锦绣前程》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "年份",
+        "text": "1985 年"
+      },
+      {
+        "title": "地位",
+        "text": "作者的第一部小说"
+      },
+      {
+        "title": "出版",
+        "text": "午夜出版社，作者时年 17 岁"
+      }
+    ]
+  }
+}

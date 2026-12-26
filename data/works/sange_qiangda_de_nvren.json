@@ -1,0 +1,105 @@
+{
+  "id": "sange_qiangda_de_nvren",
+  "title": "三个强大的女人",
+  "original_title": "Trois femmes puissantes (Three Strong Women)",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "endiaye",
+  "author_name": "玛丽·恩迪亚耶",
+  "year_display": "2009年",
+  "year_sort": 2009,
+  "background": [
+    "维基百科英文版载：玛丽·恩迪亚耶的长篇小说《三个强大的女人》（Trois femmes puissantes）获 2009 年龚古尔奖；书目记其由伽利玛出版社于 2009 年出版，英译本题 Three Strong Women（2013）（B666）。"
+  ],
+  "outline": [
+    "长篇小说，2009 年出版（B666）。",
+    "获 2009 年龚古尔奖（B666）。",
+    "2013 年出英译本（B666）。",
+    "具体内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "三位女性",
+      "identity": "书题所指的人物",
+      "note": "条目未载其情形（B666）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅记其获奖与英译。"
+  ],
+  "influence": [
+    {
+      "text": "《Marie NDiaye — Wikipedia (EN)》（B666）：Her novel Trois femmes puissantes won the 2009 Prix Goncourt. In his 2013 critical study of the author, Marie NDiaye: Blankness and Recognition, British academic Andrew Asibong describes her as \"the epitome of a certain kind of cultural brilliance\". In his psychoanalytic exploration of the writer's evocation of trauma and disavowal, he says that \"NDiaye's work explores the violence done to the subject's capacity for feeling and knowing\".",
+      "source": "B666"
+    },
+    {
+      "text": "- 2001: Prix Femina for Rosie Carpe / - 2009: Prix Goncourt for Trois femmes puissantes (Three Strong Women) / - 2016: Ladivine longlisted for Man Booker International Prize / - 2017: Ladivine shortlisted for Best Translated Book Award / - 2018: Ladivine shortlisted for the International Dublin Literary Award",
+      "source": "B666"
+    },
+    {
+      "text": "Marie NDiaye (born 4 June 1967) is a French novelist, playwright and screenwriter. She published her first novel, Quant au riche avenir, when she was 17. She won the Prix Goncourt in 2009. Her play Papa doit manger is the sole play by a living female writer to be part of the repertoire of the Comédie française. She co-wrote the screenplay for the 2022 legal drama Saint Omer alongside its director Alice Diop, and Amrita David. In September 2022 the film was selected as France's official selection for Best International Film at the 95th Academy Awards.",
+      "source": "B666"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "法文原作 Trois femmes puissantes（Gallimard，2009，B666）；英译 Three Strong Women（2013）。"
+    ],
+    "order": "可先读此书，再读其后的《拉迪薇》（B666）。"
+  },
+  "pending": [
+    "条目仅列书名与获奖情况，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B666"
+  ],
+  "year_source": "B666",
+  "author_source": "B666",
+  "related_works": [
+    "baba_de_chifan",
+    "gudian_xiju",
+    "ladivei"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《三个强大的女人》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "年份",
+        "text": "2009 年"
+      },
+      {
+        "title": "所获",
+        "text": "2009 年龚古尔奖"
+      },
+      {
+        "title": "英译",
+        "text": "Three Strong Women（2013）"
+      },
+      {
+        "title": "出版",
+        "text": "伽利玛出版社"
+      },
+      {
+        "title": "其后",
+        "text": "《拉迪薇》（2013）"
+      }
+    ]
+  }
+}
