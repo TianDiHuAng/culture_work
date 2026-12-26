@@ -1,0 +1,95 @@
+{
+  "id": "huozhe_yaojizhu",
+  "title": "活着，要记住",
+  "original_title": "Живи и помни（英译 Live and Remember / To Live and Remember）",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "lasipujin",
+  "author_name": "瓦连京·拉斯普京",
+  "year_display": "1974年",
+  "year_sort": 1974,
+  "background": [
+    "获奖（B585）：\"USSR State Prize, 1977. The prize was awarded for his novel To Live and Remember, the protagonist of which was a deserter during the war.\"",
+    "作品列表（B585）：\"Живи и помни, 1974 (Live and Remember; Published in English translation by Northwestern University Press, 1992) ISBN 0-8101-1053-9\""
+  ],
+  "outline": [
+    "1974 年出版（B585 作品列表）。",
+    "小说的主人公是战时的逃兵；1977 年的苏联国家奖即授予这部小说（B585）。",
+    "体裁（中篇）为通说，B585 未载；情节内容 B585 未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "瓦连京·拉斯普京",
+      "identity": "作者",
+      "note": "1977 年获苏联国家奖（B585）。"
+    }
+  ],
+  "themes": [
+    "战争中的个人抉择（B585，据主人公的逃兵身份）。",
+    "情节待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Valentin Rasputin — Wikipedia (EN)》（B585）：The prize was awarded for his novel To Live and Remember, the protagonist of which was a deserter during the war.",
+      "source": "B585"
+    },
+    {
+      "text": "B585：两年后他出版被视为“乡村散文”典范的《告别马焦拉》。",
+      "source": "B585"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "情节待核（B585 仅一句）。"
+    ],
+    "editions": [
+      "通行中译《活着，要记住》（或译《活并记住》，版本待核）。",
+      "英译 Live and Remember（Northwestern University Press，1992，B585 作品列表）。"
+    ],
+    "order": "拉斯普京的代表作之一。"
+  },
+  "pending": [
+    "译名与版本待核。",
+    "体裁为通说。",
+    "情节待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B585"
+  ],
+  "year_source": "B585",
+  "author_source": "B585",
+  "related_works": [
+    "gaobiemajiaola",
+    "geimaliyadeqian",
+    "xiboliya_xiboliya"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "活着，要记住",
+    "cards": [
+      {
+        "title": "1974",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "小说"
+      },
+      {
+        "title": "主人公",
+        "text": "战时的逃兵"
+      },
+      {
+        "title": "1977",
+        "text": "苏联国家奖"
+      }
+    ]
+  }
+}

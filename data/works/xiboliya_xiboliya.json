@@ -1,0 +1,96 @@
+{
+  "id": "xiboliya_xiboliya",
+  "title": "西伯利亚，西伯利亚",
+  "original_title": "Siberia, Siberia（俄文原题 Сибирь, Сибирь）",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "俄语",
+  "author_id": "lasipujin",
+  "author_name": "瓦连京·拉斯普京",
+  "year_display": "1991年（初版）",
+  "year_sort": 1991,
+  "background": [
+    "成书（B585）：\"In Siberia, Siberia (first published in 1991), Rasputin compares what he considers modern moral relativism with the traditional beliefs of the people of Russkoye Ustye, who believed in reincarnation. According to Rasputin, when burying their dead, the Russkoye Ustye settlers would often bore a hole in the coffin, to make it easier for the soul to come back to be reborn; but if the deceased was a bad person, they would drive an aspen stake through the grave, to keep his soul from ever coming back into the world of living again.\"",
+    "\"Rasputin's nonfiction works contain similar themes, often in support of relevant political causes. He directed particularly trenchant criticism at large-scale dam building, like the project that flooded his own hometown, and water management projects, like the diversion of the Siberian rivers to Central Asia. He argued that these projects were destructive not simply in an ecological sense, but in a moral sense as well.\""
+  ],
+  "outline": [
+    "1991 年初版的非虚构作品（B585）。",
+    "书中拉斯普京把他所谓现代的道德相对主义与鲁斯科耶乌斯耶人的传统信仰（他们相信转世）相比较：下葬时人们常在棺木上钻孔，好让灵魂回来重生；若死者是坏人，就在坟上钉一根白杨木桩，让他的灵魂永远回不到活人的世界（B585）。",
+    "他的非虚构作品与小说主题相通，常为相关的政治主张张目，尤其尖锐地批评大型筑坝与调水工程，认为它们不仅在生态上、也在道德上具有破坏性（B585）。",
+    "各章内容 B585 未详载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "瓦连京·拉斯普京",
+      "identity": "作者",
+      "note": "1970 和 1980 年代积极参与环保运动（B585）。"
+    }
+  ],
+  "themes": [
+    "传统信仰与道德相对主义（B585）。",
+    "对大规模改造自然工程的道德批评（B585）。"
+  ],
+  "influence": [
+    {
+      "text": "《Valentin Rasputin — Wikipedia (EN)》（B585）：In Siberia, Siberia (first published in 1991), Rasputin compares what he considers modern moral relativism with the traditional beliefs of the people of Russkoye Ustye, who believed in reincarnation.",
+      "source": "B585"
+    },
+    {
+      "text": "B585：他的家乡村庄在 1960 年代因布拉茨克水库而被淹没迁址。",
+      "source": "B585"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需了解西伯利亚的历史与民俗。"
+    ],
+    "editions": [
+      "中译名《西伯利亚，西伯利亚》为暂定，版本待核。",
+      "英译 Siberia, Siberia（Northwestern University Press，1996，B585 作品列表）。"
+    ],
+    "order": "了解拉斯普京思想的非虚构作品。"
+  },
+  "pending": [
+    "暂定译名与版本待核。",
+    "俄文原题末有省略号，此处未录。",
+    "各章内容待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B585"
+  ],
+  "year_source": "B585",
+  "author_source": "B585",
+  "related_works": [
+    "gaobiemajiaola",
+    "geimaliyadeqian",
+    "huozhe_yaojizhu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "西伯利亚，西伯利亚",
+    "cards": [
+      {
+        "title": "1991",
+        "text": "初版"
+      },
+      {
+        "title": "体裁",
+        "text": "非虚构作品"
+      },
+      {
+        "title": "比较",
+        "text": "现代道德相对主义"
+      },
+      {
+        "title": "对象",
+        "text": "鲁斯科耶乌斯耶人的信仰"
+      }
+    ]
+  }
+}

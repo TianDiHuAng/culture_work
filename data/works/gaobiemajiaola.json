@@ -1,0 +1,98 @@
+{
+  "id": "gaobiemajiaola",
+  "title": "告别马焦拉",
+  "original_title": "Прощание с Матёрой（英译 Farewell to Matyora）",
+  "region": "俄国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "俄语",
+  "author_id": "lasipujin",
+  "author_name": "瓦连京·拉斯普京",
+  "year_display": "1976年（作品列表年份；正文作 1979）",
+  "year_sort": 1976,
+  "background": [
+    "成书（B585）：\"Rasputin is closely associated with a movement in post-war Soviet literature known as Village Prose (деревенская проза). Beginning in the time of the Khrushchev Thaw (оттепель), village prose was praised for its stylistic and thematic departures from socialist realism. Village prose works usually focused on the hardships of the Soviet peasantry, espoused an idealized picture of traditional village life, and implicitly or explicitly criticized official modernization projects. Rasputin's 1979 novel Farewell to Matyora, which depicts a fictional Siberian village which is to be evacuated and cleared so that a hydroelectric dam can be constructed further down the Angara River, was considered the epitome of this genre. The opening paragraph below is a good example of Rasputin's writing style (exceptional even for the village prose writers), and the novel's theme of natural cycles disrupted by modernization:\"",
+    "作品列表（B585）：\"Прощание с Матёрой, 1976 (Farewell to Matyora; Published in English translation by Northwestern University Press, 1991) ISBN 0-8101-1329-5\"",
+    "开篇段（英译 Antonina W. Bouis，B585）：\"Once more spring had come, one more in the never-ending cycle, but for Matyora this spring would be the last, the last for both the island and the village that bore the same name. Once more, rumbling passionately, the ice broke, piling up mounds on the banks, and the liberated Angara River opened up, stretching out into a mighty, sparkling flow. Once more the water gushed boisterously at the island’s upper tip, before cascading down both channels of the riverbed; once more greenery flared on the ground and in the greens, the first rains soaked the earth, the swifts and swallows flew back, and at dusk in the bogs the awakened frogs croaked their love of life. It had all happened many times before. (From Rasputin's novel Farewell to Matyora, translated by Antonina W. Bouis, 1979)\""
+  ],
+  "outline": [
+    "长篇小说，作品列表标 1976 年，正文作 1979 年（B585；年份待核）。",
+    "小说写一个虚构的西伯利亚村庄——安加拉河上的马焦拉——因下游要修建水电站大坝而将被疏散、清空（B585）。",
+    "它被视为“乡村散文”的典范之作（B585）。",
+    "主题是被现代化打断的自然循环；开篇写春天再度来到马焦拉，而这是岛与同名村庄的最后一个春天（B585）。",
+    "人物与情节细节 B585 未详载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "瓦连京·拉斯普京",
+      "identity": "作者",
+      "note": "与战后苏联文学的“乡村散文”流派密切相关（B585）。"
+    }
+  ],
+  "themes": [
+    "被现代化打断的自然循环（B585）。",
+    "传统乡村生活方式的存亡（B585，据流派概述）。"
+  ],
+  "influence": [
+    {
+      "text": "《Valentin Rasputin — Wikipedia (EN)》（B585）：Rasputin's 1979 novel Farewell to Matyora, which depicts a fictional Siberian village which is to be evacuated and cleared so that a hydroelectric dam can be constructed further down the Angara River, was considered the epitome of this genre.",
+      "source": "B585"
+    },
+    {
+      "text": "B585：一些评论者指责拉斯普京美化乡村生活、陷入反现代的论战；《文学问题》杂志就此展开过长期讨论。",
+      "source": "B585"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需了解苏联的水电建设与乡村变迁。"
+    ],
+    "editions": [
+      "通行中译《告别马焦拉》（版本待核）。",
+      "英译 Farewell to Matyora（Antonina W. Bouis 英译 1979；Northwestern University Press 1991，B585）。"
+    ],
+    "order": "拉斯普京的代表作，可作入门。"
+  },
+  "pending": [
+    "版本待核。",
+    "出版年份正文与列表不一（1976 / 1979）。",
+    "人物与情节细节待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B585"
+  ],
+  "year_source": "B585",
+  "author_source": "B585",
+  "related_works": [
+    "geimaliyadeqian",
+    "huozhe_yaojizhu",
+    "xiboliya_xiboliya"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "告别马焦拉",
+    "cards": [
+      {
+        "title": "1976",
+        "text": "作品列表年份"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "村落",
+        "text": "安加拉河上的马焦拉"
+      },
+      {
+        "title": "缘由",
+        "text": "下游修建水电站"
+      }
+    ]
+  }
+}
