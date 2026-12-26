@@ -1,0 +1,107 @@
+{
+  "id": "jia_zhongshangjianci",
+  "title": "岬",
+  "original_title": "Misaki（“The Cape”）",
+  "region": "日本",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "日语",
+  "author_id": "zhongshang_jianci",
+  "author_name": "中上健次",
+  "year_display": "1976年",
+  "year_sort": 1976,
+  "background": [
+    "条目载：中上健次的小说《岬》（Misaki，1976；“The Cape”）获著名的芥川奖，写他家庭内部极其复杂的关系，包括自杀、疯狂与强暴的场景（B612）。",
+    "他的小说常回到他成长的部落民（burakumin）社区；他公开过母亲未婚生子、他几乎不认识父亲、哥哥自杀等家事（B612）。",
+    "条目称本书为 novel；篇幅作中篇系通说，待核；条目未载人物姓名，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一部 1976 年的小说，获芥川奖（B612）。",
+    "内容是家庭内部极其复杂的关系，含自杀、疯狂与强暴的场景（B612）。",
+    "条目未载人物姓名，待核。"
+  ],
+  "characters": [
+    {
+      "name": "中上一家",
+      "identity": "小说所写的家庭",
+      "note": "条目载本书写作者家庭内部极其复杂的关系（B612）；具体人物未载，待核。"
+    }
+  ],
+  "themes": [
+    "家庭内部的关系（B612）。",
+    "部落民的出身与社区（B612）。"
+  ],
+  "influence": [
+    {
+      "text": "《Nakagami Kenji — Encyclopaedia Britannica》（B612）：The novel Misaki (1976; “The Cape”), which won the prestigious Akutagawa Prize, describes the extremely complicated relations within his family, including scenes of suicide, madness, and rape.",
+      "source": "B612"
+    },
+    {
+      "text": "In his fiction Nakagami often returned to the burakumin community where he grew up.",
+      "source": "B612"
+    },
+    {
+      "text": "He did not hesitate to reveal that his mother was unmarried when he was born, that he barely knew his father, and that his elder brother, an alcoholic alienated from his family, committed suicide.",
+      "source": "B612"
+    },
+    {
+      "text": "The brutal strength of his narratives powerfully struck critics who had thought that the Japanese novel might die with Ōe Kenzaburō.",
+      "source": "B612"
+    },
+    {
+      "text": "（B612）：Nakagami Kenji (born Aug. 2, 1946, Shingū, Wakayama prefecture, Japan—died Aug. 12, 1992, Wakayama prefecture) was a prolific Japanese novelist whose writing was deeply influenced by his upbringing in a burakumin family.",
+      "source": "B612"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "日文本 Misaki（1976；英译 “The Cape”，B612）。",
+      "通行中译《岬》（版本待核）。"
+    ],
+    "order": "可作读中上健次的起点。"
+  },
+  "pending": [
+    "条目未载人物姓名与情节细节；体裁“中篇小说”为通说，条目只称 novel。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B612"
+  ],
+  "year_source": "B612",
+  "author_source": "B612",
+  "related_works": [
+    "zange_zhongshang"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "岬：芥川奖之作",
+    "root": {
+      "label": "1976 年"
+    },
+    "children": [
+      {
+        "label": "奖项",
+        "sub": "芥川奖"
+      },
+      {
+        "label": "题材",
+        "sub": "家庭内部的关系"
+      },
+      {
+        "label": "背景",
+        "sub": "部落民社区"
+      },
+      {
+        "label": "作者",
+        "sub": "中上健次"
+      }
+    ]
+  }
+}

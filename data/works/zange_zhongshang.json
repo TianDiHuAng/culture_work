@@ -1,0 +1,99 @@
+{
+  "id": "zange_zhongshang",
+  "title": "赞歌（中上健次）",
+  "original_title": "Sanka（“The Paean”）",
+  "region": "日本",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "小说",
+  "genre_group": "小说",
+  "language": "日语",
+  "author_id": "zhongshang_jianci",
+  "author_name": "中上健次",
+  "year_display": "1990年",
+  "year_sort": 1990,
+  "background": [
+    "条目载：中上健次的晚期作品，如《赞歌》（Sanka，1990；“The Paean”），被形容为超越直白的现实主义走向色情（B612）。",
+    "库内另有圣琼·佩斯的《赞歌》，本书加作者后缀区分；条目未载情节与人物，中译名为暂拟，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一部 1990 年的晚期作品（B612）。",
+    "它被形容为超越直白的现实主义走向色情（B612）。",
+    "条目未载情节与人物，待核。"
+  ],
+  "characters": [
+    {
+      "name": "中上健次",
+      "identity": "作者",
+      "note": "条目称他是多产的日本小说家（B612）。"
+    }
+  ],
+  "themes": [
+    "直白的现实主义及其超越（B612）。",
+    "条目未载主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Nakagami Kenji — Encyclopaedia Britannica》（B612）：Nakagami’s late works, such as Sanka (1990; “The Paean”), have been characterized as going beyond blunt realism to pornography.",
+      "source": "B612"
+    },
+    {
+      "text": "The brutal strength of his narratives powerfully struck critics who had thought that the Japanese novel might die with Ōe Kenzaburō.",
+      "source": "B612"
+    },
+    {
+      "text": "（B612）：Nakagami Kenji (born Aug. 2, 1946, Shingū, Wakayama prefecture, Japan—died Aug. 12, 1992, Wakayama prefecture) was a prolific Japanese novelist whose writing was deeply influenced by his upbringing in a burakumin family.",
+      "source": "B612"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "日文本 Sanka（1990；英译 “The Paean”，B612）。",
+      "通行中译《赞歌》（译名暂拟，版本待核）。"
+    ],
+    "order": "可与《岬》对读。"
+  },
+  "pending": [
+    "条目未载体裁、情节与人物。",
+    "书名与圣琼·佩斯的《赞歌》相同，加作者后缀区分；中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B612"
+  ],
+  "year_source": "B612",
+  "author_source": "B612",
+  "related_works": [
+    "jia_zhongshangjianci"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "赞歌：晚期作品",
+    "root": {
+      "label": "1990 年"
+    },
+    "children": [
+      {
+        "label": "位置",
+        "sub": "晚期作品"
+      },
+      {
+        "label": "评价",
+        "sub": "超越直白现实主义"
+      },
+      {
+        "label": "走向",
+        "sub": "色情"
+      },
+      {
+        "label": "作者",
+        "sub": "中上健次"
+      }
+    ]
+  }
+}
