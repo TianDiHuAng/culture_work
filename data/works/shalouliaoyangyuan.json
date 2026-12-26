@@ -1,0 +1,109 @@
+{
+  "id": "shalouliaoyangyuan",
+  "title": "沙漏做招牌的疗养院",
+  "original_title": "Sanatorium Pod Klepsydrą（英译 Sanatorium Under the Sign of the Hourglass）",
+  "region": "波兰",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "短篇小说集",
+  "genre_group": "小说",
+  "language": "波兰语",
+  "author_id": "shuerzi",
+  "author_name": "布鲁诺·舒尔茨",
+  "year_display": "1937年（信息框；正文作“三年之后”）",
+  "year_sort": 1937,
+  "background": [
+    "条目称《肉桂铺子》三年之后继以《沙漏做招牌的疗养院》（Sanatorium Pod Klepsydrą）；信息框记其年份为 1937（B587）。",
+    "初版由舒尔茨本人插图，但在他作品的后来版本中，这些插图常被略去或印制得很差（B587）。",
+    "Celina Wieniewska 的英译本 1979 年由企鹅出版，John Updike 作序（B587）；哈斯 1973 年的电影《沙漏疗养院》取材于他的十余个短篇，奎氏兄弟 2024 年的同名长片则结合定格动画与真人表演（B587）。"
+  ],
+  "outline": [
+    "条目未载各篇情节。",
+    "据通说：题名篇写少年叙述者去一座以沙漏为招牌的疗养院探望父亲——那里的时间“走在后面”，据说已经去世的父亲在那里只是病得很重；其余各篇多写父亲之死、寄居的少年、衰老与退化，以及小城里封闭的房间与走廊（待核）。"
+  ],
+  "characters": [
+    {
+      "name": "少年叙述者",
+      "identity": "故事的讲述者",
+      "note": "通说：条目未载人物；通行英译本中名为约瑟夫，待核。"
+    },
+    {
+      "name": "父亲",
+      "identity": "住在疗养院里的病人",
+      "note": "通说：题名篇的核心人物，生死悬而未决，待核。"
+    }
+  ],
+  "themes": [
+    "时间的错乱与滞留：沙漏既是题名也是意象（通说）。",
+    "父亲之死与变形的续篇（通说）。",
+    "条目称他的写作避免明确提及当时的世事（B587）。"
+  ],
+  "influence": [
+    {
+      "text": "《Bruno Schulz — Wikipedia (EN)》（B587）：The Cinnamon Shops was followed three years later by Sanatorium Under the Sign of the Hourglass, (Sanatorium Pod Klepsydrą). The original publications were illustrated by Schulz; in later editions of his works, however, these illustrations were often left out or poorly reproduced.",
+      "source": "B587"
+    },
+    {
+      "text": "《Bruno Schulz — Wikipedia (EN)》（B587）：Schulz's work has provided the basis for three films. Wojciech Has' The Hourglass Sanatorium (1973) draws from a dozen of his stories and recreates the dreamlike quality of his writings. A 21-minute stop-motion animated 1986 film, Street of Crocodiles, by the Brothers Quay, was inspired by Schulz's writing, as was their 2024 feature Sanatorium Under the Sign of the Hourglass which combines stop-motion animation and live action.",
+      "source": "B587"
+    },
+    {
+      "text": "《Bruno Schulz — Wikipedia (EN)》（B587）：The Street of Crocodiles and Sanatorium Under the Sign of the Hourglass were featured in Penguin's series \"Writers from the Other Europe\" from the 1970s. Philip Roth was the general editor, and the series included authors such as Danilo Kiš, Tadeusz Borowski, Jiří Weil, and Milan Kundera.",
+      "source": "B587"
+    },
+    {
+      "text": "《Bruno Schulz — Wikipedia (EN)》（B587）：An edition of Schulz's stories was published in 1957, leading to French, German, and later English translations. The first English translations were The Street of Crocodiles, New York: Walker and Company, 1963 (translation by Celina Wieniewska of Sklepy Cynamonowe (Cinnamon Shops)) and Sanatorium Under the Sign of the Hourglass New York: Penguin, 1979, (translation by Celina Wieniewska of Sanatorium Pod Klepsydrą, with an introduction by John Updike) ISBN 0-14-005272-0. The two were later combined into one collection, published as The Complete Fiction of Bruno Schulz. New York: Walker and Company, 1989 ISBN 0-8027-1091-3",
+      "source": "B587"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "与《肉桂铺子》同样以高密度的隐喻性散文写成，时间线索更难把握。"
+    ],
+    "editions": [
+      "波兰文本 Sanatorium Pod Klepsydrą（1937，B587）。",
+      "英译 Sanatorium Under the Sign of the Hourglass（Celina Wieniewska 译，Penguin 1979，John Updike 作序，B587）。",
+      "新英译 Collected Stories（Madeline G. Levine 译，2018，B587）。",
+      "通行中译《沙漏做招牌的疗养院》（版本待核）。"
+    ],
+    "order": "读完《肉桂铺子》后接读。"
+  },
+  "pending": [
+    "中译名与版本待核（通行译名有《沙漏做招牌的疗养院》《沙漏疗养院》等）。",
+    "年份取信息框的 1937，正文只说“三年之后”。",
+    "各篇情节与人物据通说补写，条目未载，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B587"
+  ],
+  "year_source": "B587",
+  "author_source": "B587",
+  "related_works": [
+    "rouguipuzi"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "沙漏做招牌的疗养院：成书前后",
+    "steps": [
+      {
+        "title": "1934",
+        "text": "《肉桂铺子》出版"
+      },
+      {
+        "title": "三年之后",
+        "text": "第二部短篇集问世"
+      },
+      {
+        "title": "自绘插图",
+        "text": "初版有图，后多被略去"
+      },
+      {
+        "title": "1973／2024",
+        "text": "哈斯的电影与奎氏兄弟的新片"
+      }
+    ]
+  }
+}
