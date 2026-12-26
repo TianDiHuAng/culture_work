@@ -1,0 +1,101 @@
+{
+  "id": "wangxiang_yinhang",
+  "title": "妄想银行",
+  "original_title": "Mōsō Ginkō（Delusion Bank）",
+  "region": "日本",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "推理小说",
+  "genre_group": "小说",
+  "language": "日语",
+  "author_id": "xing_xinyi",
+  "author_name": "星新一",
+  "year_display": "1968年",
+  "year_sort": 1968,
+  "background": [
+    "维基条目载：星新一也写推理作品，并于 1968 年凭《妄想银行》（Mōsō Ginkō，英译 Delusion Bank）获日本推理作家协会奖（B631）。",
+    "此处以获奖年立目；作品的原刊年份、体裁细节与内容条目未载，待核。中译名为暂拟。",
+    "作者以“短篇短篇”（short-short）科幻故事著称，写了超过一千篇，常只有三四页长（B631）。"
+  ],
+  "outline": [
+    "这是作者的一部推理作品（B631）。",
+    "它于 1968 年获日本推理作家协会奖（B631）。",
+    "内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "星新一",
+      "identity": "作者",
+      "note": "科幻与推理兼写，1968 年凭此作获奖（B631）。"
+    }
+  ],
+  "themes": [
+    "推理（B631）。",
+    "获奖（B631）。"
+  ],
+  "influence": [
+    {
+      "text": "《Shinichi Hoshi — Wikipedia (EN)》（B631）：He also wrote mysteries and won the Mystery Writers of Japan Award for Mōsō Ginkō (Delusion Bank) in 1968.",
+      "source": "B631"
+    },
+    {
+      "text": "（B631）：Shin'ichi Hoshi (星 新一 Hoshi Shin'ichi, September 6, 1926 – December 30, 1997) was a Japanese novelist and science fiction writer best known for his \"short-short\" science fiction stories, often no more than three or four pages in length, of which he wrote over 1000.",
+      "source": "B631"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "日文原作 Mōsō Ginkō（英译 Delusion Bank，B631）；出版年条目未载。",
+      "中译名《妄想银行》为暂拟，版本待核。"
+    ],
+    "order": "可与作者的短篇科幻对读（B631）。"
+  },
+  "pending": [
+    "条目未载内容与原刊年份，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B631"
+  ],
+  "year_source": "B631",
+  "author_source": "B631",
+  "related_works": [
+    "bokko_chan",
+    "qiaomensheng"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "妄想银行",
+    "root": {
+      "label": "1968 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "推理作品"
+      },
+      {
+        "label": "荣誉",
+        "sub": "日本推理作家协会奖"
+      },
+      {
+        "label": "作者",
+        "sub": "星新一"
+      },
+      {
+        "label": "出版年",
+        "sub": "条目未载"
+      },
+      {
+        "label": "内容",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

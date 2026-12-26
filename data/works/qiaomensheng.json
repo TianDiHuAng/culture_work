@@ -1,0 +1,100 @@
+{
+  "id": "qiaomensheng",
+  "title": "有敲门声",
+  "original_title": "There Was a Knock",
+  "region": "日本",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "短篇小说集",
+  "genre_group": "小说",
+  "language": "日语",
+  "author_id": "xing_xinyi",
+  "author_name": "星新一",
+  "year_display": "1984年",
+  "year_sort": 1984,
+  "background": [
+    "维基条目载：星新一译成英文的书中有《有敲门声》（There Was a Knock），是一部收故事 15 篇的集子（B631）；书目清单记为讲谈社 1984 年版（B631）。",
+    "此处以英译本出版年立目；日文原书的书名与年份条目未载，待核。中译名为直译暂拟。"
+  ],
+  "outline": [
+    "这是一部收故事 15 篇的英译集，1984 年由讲谈社出版（B631）。",
+    "各篇内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "星新一",
+      "identity": "作者",
+      "note": "以“短篇短篇”著称，作品写了超过一千篇（B631）。"
+    }
+  ],
+  "themes": [
+    "极短篇（B631）。",
+    "日常中的奇想（B631）。"
+  ],
+  "influence": [
+    {
+      "text": "《Shinichi Hoshi — Wikipedia (EN)》（B631）：His books translated into English include There Was a Knock, a collection of 15 stories, and The Spiteful Planet and Other Stories.",
+      "source": "B631"
+    },
+    {
+      "text": "There Was a Knock, Kodansha, 1984.",
+      "source": "B631"
+    },
+    {
+      "text": "（B631）：Shin'ichi Hoshi (星 新一 Hoshi Shin'ichi, September 6, 1926 – December 30, 1997) was a Japanese novelist and science fiction writer best known for his \"short-short\" science fiction stories, often no more than three or four pages in length, of which he wrote over 1000.",
+      "source": "B631"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "英译 There Was a Knock，讲谈社 1984（B631）；日文原书条目未载。",
+      "中译名《有敲门声》为直译暂拟，版本待核。"
+    ],
+    "order": "可与《ボッコちゃん》对读（B631）。"
+  },
+  "pending": [
+    "条目未载内容与日文原书信息，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B631"
+  ],
+  "year_source": "B631",
+  "author_source": "B631",
+  "related_works": [
+    "bokko_chan",
+    "wangxiang_yinhang"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "有敲门声",
+    "cards": [
+      {
+        "title": "年份",
+        "text": "1984"
+      },
+      {
+        "title": "性质",
+        "text": "英译故事集"
+      },
+      {
+        "title": "构成",
+        "text": "故事 15 篇"
+      },
+      {
+        "title": "出版",
+        "text": "讲谈社"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "foreign_name": "Shin’ichi Hoshi（星新一，Hoshi Shin’ichi，1926-09-06 — 1997-12-30）",
+  "country": "日本",
+  "birth": "1926-09-06",
+  "death": "1997-12-30",
+  "birth_year": 1926,
+  "death_year": 1997,
+  "era": "现当代",
+  "summary": "日本小说家、科幻作家，以“短篇短篇”（short-short）科幻故事著称——这类故事常只有三四页长，他写了超过一千篇；也写推理作品，1968 年凭《妄想银行》（Mōsō Ginkō）获日本推理作家协会奖（B631）。1926 年生于东京本乡（一说本驹込），父亲星一是星药科大学与星制药公司的创立者，外祖母小金井喜美子是森鸥外的妹妹，他的名字取自父亲“亲切第一”的座右铭；1945 年前与外祖父母同住，就读东京女子高等师范学校附属小学与东京师范学校附属中学，跳级后考入东京高等学校，21 岁即从东京大学农艺化学系毕业（1948），毕业论文写固体青霉素的培养；通过高级文官考试却未被录用，入研究生院随坂口谨一郎研究农艺化学，1950 年修完第一学期；1949 年在同人志上发表第一篇短篇短篇《为了狐狸》；1951 年父亲猝逝，他退学接手濒临困境的星制药，直至公司破产易手，卧病床上读到布拉德伯里的《火星纪事》而立志写科幻，并加入“飞碟研究会”；短篇《ボッコちゃん》1963 年译成英文刊于《奇幻与科幻杂志》，同年新潮社出版同名短篇集；1988 年获日本SF大奖特别奖；1997 年在东京去世，葬青山灵园（B631）。",
+  "timeline": [
+    {
+      "year": 1926,
+      "text": "9月6日生于东京本乡（一说本驹込）；外祖母是森鸥外的妹妹（B631）。",
+      "src": "B631"
+    },
+    {
+      "year": 1945,
+      "text": "此前一直与外祖父母同住于本乡（B631）。",
+      "src": "B631"
+    },
+    {
+      "year": 1948,
+      "text": "东京大学农艺化学系毕业，毕业论文写固体青霉素的培养（B631）。",
+      "src": "B631"
+    },
+    {
+      "year": 1949,
+      "text": "第一篇短篇短篇《为了狐狸》（“For the Fox”）发表于同人志（B631）。",
+      "src": "B631"
+    },
+    {
+      "year": 1950,
+      "text": "修完东京大学研究生院第一学期（B631）。",
+      "src": "B631"
+    },
+    {
+      "year": 1951,
+      "text": "父亲猝逝，退学接手星制药，直至公司破产易手；卧病时读到《火星纪事》而立志写科幻（B631）。",
+      "src": "B631"
+    },
+    {
+      "year": 1963,
+      "text": "短篇《ボッコちゃん》的英译刊于《奇幻与科幻杂志》6 月号；新潮社出版同名短篇集（B631）。",
+      "src": "B631"
+    },
+    {
+      "year": 1967,
+      "text": "手冢治虫在漫画与动画《神奇三》中借用他的名字作人物（B631）。",
+      "src": "B631"
+    },
+    {
+      "year": 1968,
+      "text": "凭《妄想银行》获日本推理作家协会奖（B631）。",
+      "src": "B631"
+    },
+    {
+      "year": 1971,
+      "text": "信息框所列代表作 “Future Isoppu” 与 “Bokkochan” 的年份（B631）。",
+      "src": "B631"
+    },
+    {
+      "year": 1984,
+      "text": "英译故事集《有敲门声》由讲谈社出版（B631）。",
+      "src": "B631"
+    },
+    {
+      "year": 1988,
+      "text": "获日本SF大奖特别奖（B631）。",
+      "src": "B631"
+    },
+    {
+      "year": 1997,
+      "text": "12月30日在东京去世，终年 71 岁，葬青山灵园（B631）。",
+      "src": "B631"
+    }
+  ],
+  "major_works": [
+    {
+      "work_id": "wangxiang_yinhang",
+      "note": "推理作品，1968 年获日本推理作家协会奖（B631）"
+    },
+    {
+      "work_id": "bokko_chan",
+      "note": "短篇短篇，1963 年译成英文刊于《奇幻与科幻杂志》；同年出同名短篇集（B631）"
+    },
+    {
+      "work_id": "qiaomensheng",
+      "note": "英译故事集，收故事 15 篇（1984，B631）"
+    },
+    {
+      "title": "“Future Isoppu”（1971）、“Bokkochan”（1971）",
+      "note": "信息框所列代表作（B631）"
+    },
+    {
+      "title": "《恶意行星及其他故事》（The Spiteful Planet and Other Stories）",
+      "note": "译成英文的书，Japan Times 1978；书名中译为暂拟（B631）"
+    },
+    {
+      "title": "The Capricious Robot（1986）、The Bag of Surprises（1989）、The Whimsical Robot (Kimagure Robotto)",
+      "note": "书目清单所列，后二者条目未载年份（B631）"
+    },
+    {
+      "title": "Aesop Fables for the Future (Mirai Issoppu)、Heaven with a Demon (Akuma no iru Tengoku)、Inconsistent Parts (Chiguhaguna Buhin)、Welcome, Earth! (Yokoso Chikyu-san)、Meddlesome Gods (Osekkaina Kamigami)、The Ending You Wished For (Onozomino Ketsumatsu)、Bonbons and Nightmares (Bonbon to Akumu)、Greetings from Outer Space (Uchu no Aisatsu)、The Other Side of the Swing (Buranko no Mukode)、The Modern Adventures of Baron Munchausen (Hora Danshaku Gendai no Boken)、The Fairy Distributing Company (Yosei Haikyu Gaisha)、My Nation (Mai Kokka)、A Handful of Future (Hitonigiri no Mirai)",
+      "note": "书目清单所列各书，条目未载年份与内容（B631）"
+    }
+  ],
+  "style": [
+    "以“短篇短篇”科幻故事著称，篇幅常只有三四页，写了超过一千篇（B631）。",
+    "在布拉德伯里《火星纪事》的触动下走上科幻写作，厌倦日常的严酷现实而着迷于“飞碟”这样的奇想（B631）。",
+    "也写推理作品，1968 年凭《妄想银行》获日本推理作家协会奖（B631）。"
+  ],
+  "status": "维基百科定位：日本小说家、科幻作家，以“短篇短篇”科幻故事著称；1968 年获日本推理作家协会奖，1988 年获日本SF大奖特别奖（B631）。",
+  "sources": [
+    "B631"
+  ],
+  "dates_source": "B631",
+  "pending": [
+    "来源为维基百科英文版（Britannica 侧未试），细节以权威版本核实为准。",
+    "条目对诸书多只列英文书名，未载内容；《妄想银行》《ボッコちゃん》《有敲门声》仅为存目式导读。",
+    "书名、篇名的中译均为暂拟或暂译，待核；正文个别句子（如 “Completing the first semester of graduate school in 1950.”）原文如此。"
+  ],
+  "id": "xing_xinyi",
+  "name": "星新一"
+}

@@ -1,0 +1,102 @@
+{
+  "id": "bokko_chan",
+  "title": "ボッコちゃん",
+  "original_title": "ボッコちゃん（“Bokko-chan”；“Miss Bokko”）",
+  "region": "日本",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "短篇小说",
+  "genre_group": "小说",
+  "language": "日语",
+  "author_id": "xing_xinyi",
+  "author_name": "星新一",
+  "year_display": "1963年",
+  "year_sort": 1963,
+  "background": [
+    "维基条目载：星新一的短篇之一《ボッコちゃん》（“Bokko-chan”，英译“Miss Bokko”）被译成英文，刊于 1963 年 6 月的《奇幻与科幻杂志》（Magazine of Fantasy and Science Fiction）（B631）。",
+    "书目清单列有短篇集《ボッコちゃん》（Miss Bokko (Bokko-chan)，新潮社，1963）；信息框把 1971 年的 “Bokkochan” 列为代表作（B631）。",
+    "此处以短篇集的出版年立目；篇名中译《博子小姐》为暂译，待核；条目未载故事内容。"
+  ],
+  "outline": [
+    "这是一篇“短篇短篇”，被译成英文刊于 1963 年 6 月的《奇幻与科幻杂志》（B631）。",
+    "1963 年由新潮社出版同名短篇集（B631）。",
+    "内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载",
+      "identity": "待核",
+      "note": "条目未录人物（B631）。"
+    }
+  ],
+  "themes": [
+    "极短篇的奇想（B631）。",
+    "科幻（B631）。"
+  ],
+  "influence": [
+    {
+      "text": "《Shinichi Hoshi — Wikipedia (EN)》（B631）：One of his short stories, \"Bokko-chan\" (\"Miss Bokko\"), was translated into English and published in Magazine of Fantasy and Science Fiction in June 1963.",
+      "source": "B631"
+    },
+    {
+      "text": "Miss Bokko (Bokko-chan), Shinchosha Publishing Co. Ltd., 1963.",
+      "source": "B631"
+    },
+    {
+      "text": "（B631）：Shin'ichi Hoshi (星 新一 Hoshi Shin'ichi, September 6, 1926 – December 30, 1997) was a Japanese novelist and science fiction writer best known for his \"short-short\" science fiction stories, often no more than three or four pages in length, of which he wrote over 1000.",
+      "source": "B631"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "日文短篇集 Miss Bokko (Bokko-chan)，新潮社 1963；英译刊于 Magazine of Fantasy and Science Fiction（1963 年 6 月，B631）。",
+      "篇名中译《博子小姐》为暂译，版本待核。"
+    ],
+    "order": "可与《有敲门声》对读，同见其极短篇的写法（B631）。"
+  },
+  "pending": [
+    "条目未载故事内容，本页仅为存目式导读。",
+    "篇名中译为暂译，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B631"
+  ],
+  "year_source": "B631",
+  "author_source": "B631",
+  "related_works": [
+    "qiaomensheng",
+    "wangxiang_yinhang"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "ボッコちゃん",
+    "steps": [
+      {
+        "title": "英译",
+        "text": "1963 年 6 月"
+      },
+      {
+        "title": "刊物",
+        "text": "奇幻与科幻杂志"
+      },
+      {
+        "title": "所收",
+        "text": "同名短篇集"
+      },
+      {
+        "title": "体裁",
+        "text": "短篇短篇"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}
