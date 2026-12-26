@@ -1,0 +1,95 @@
+{
+  "id": "baichi_anwu",
+  "title": "白痴（坂口安吾）",
+  "original_title": "Hakuchi（英译 The Idiot）",
+  "region": "日本",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "短篇小说",
+  "genre_group": "小说",
+  "language": "日语",
+  "author_id": "bankou_anwu",
+  "author_name": "坂口安吾",
+  "year_display": "1946年",
+  "year_sort": 1946,
+  "background": [
+    "维基条目在英译作品清单中列出短篇《白痴》（Hakuchi，1946），George Saitō 英译，收于 Ivan Morris 编的 Modern Japanese Stories（1962）（B640）。",
+    "为与陀思妥耶夫斯基的长篇《白痴》区别，本书名加作者后缀。"
+  ],
+  "outline": [
+    "此篇 1946 年问世（B640）。",
+    "情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "坂口安吾",
+      "identity": "作者",
+      "note": "日本战后“无赖派”作家（B640）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅列于英译清单。"
+  ],
+  "influence": [
+    {
+      "text": "《Ango Sakaguchi — Wikipedia (EN)》（B640）：\"The Idiot\" (Hakuchi, 1946). Transl. by George Saitō in Modern Japanese Stories, ed. by Ivan Morris. Rutland and Tokyo: Charles E. Tuttle Company, 1962, pp. 383–410.",
+      "source": "B640"
+    },
+    {
+      "text": "Born in Niigata, Sakaguchi was part of a group of young Japanese writers to rise and prominence in the years immediately following Japan's defeat in World War II. Ango Sakaguchi was associated with the Buraiha or \"Decadent School\" (無頼派 buraiha, the school of irresponsibility and decadence), which designated a group of dissolute writers who expressed their perceived aimlessness and identity crisis of post-World War II Japan.",
+      "source": "B640"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "日文原作《白痴》（1946，B640）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与《盛开的樱花林下》《战争与一个女人》对读，同为 1946—1947 年之作（B640）。"
+  },
+  "pending": [
+    "条目仅列于英译清单，本页为存目式导读。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B640"
+  ],
+  "year_source": "B640",
+  "author_source": "B640",
+  "related_works": [
+    "bulianxu_sharen_shijian",
+    "duoluo_lun",
+    "riben_wenhua_siguan"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《白痴》（坂口安吾）",
+    "root": {
+      "label": "1946年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "短篇小说"
+      },
+      {
+        "label": "英译",
+        "sub": "George Saitō 译"
+      },
+      {
+        "label": "所在",
+        "sub": "《现代日本短篇选》"
+      },
+      {
+        "label": "内容",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

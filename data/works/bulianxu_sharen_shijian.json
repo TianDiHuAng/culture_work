@@ -1,0 +1,92 @@
+{
+  "id": "bulianxu_sharen_shijian",
+  "title": "不连续杀人事件",
+  "original_title": "Furenzoku satsujin jiken（英译 The Non-serial Murder Incident；法译 Meurtres sans série）",
+  "region": "日本",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "长篇小说（推理）",
+  "genre_group": "小说",
+  "language": "日语",
+  "author_id": "bankou_anwu",
+  "author_name": "坂口安吾",
+  "year_display": "1947年",
+  "year_sort": 1947,
+  "background": [
+    "维基条目载：1947 年坂口安吾写了一部讽刺的推理小说《不连续杀人事件》（Furenzoku satsujin jiken，英译 The Non-serial Murder Incident），并以此书于 1948 年获日本推理作家协会奖（条目作 Mystery Writers of Japan Award）（B640）。",
+    "条目称此书已有法文译本，题作 Meurtres sans série（B640）。"
+  ],
+  "outline": [
+    "这是一部带讽刺意味的推理小说（B640）。",
+    "1947 年写成，1948 年获奖（B640）。",
+    "情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "坂口安吾",
+      "identity": "作者",
+      "note": "以此书获 1948 年日本推理作家协会奖（B640）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "讽刺与推理的结合（B640）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ango Sakaguchi — Wikipedia (EN)》（B640）：In 1947, Ango Sakaguchi wrote an ironical murder mystery, Furenzoku satsujin jiken (\"The Non-serial Murder Incident\", translated and published in French as Meurtres sans série), for which he received the Mystery Writers of Japan Award in 1948.",
+      "source": "B640"
+    },
+    {
+      "text": "In 1947, Ango Sakaguchi wrote an ironical murder mystery, Furenzoku satsujin jiken (\"The Non-serial Murder Incident\", translated and published in French as Meurtres sans série), for which he received the Mystery Writers of Japan Award in 1948. Ango had a child at 42 with his wife, Michiyo Kaji. Ango later died from a brain aneurysm at age 48 in 1955, in Kiryū, Gunma.",
+      "source": "B640"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "日文原作《不連続殺人事件》（1947；法译 Meurtres sans série，B640）。"
+    ],
+    "order": "可与作者的战后随笔《堕落论》对读，见其“无赖派”的姿态（B640）。"
+  },
+  "pending": [
+    "奖项名称据条目英文 Mystery Writers of Japan Award 直译，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B640"
+  ],
+  "year_source": "B640",
+  "author_source": "B640",
+  "related_works": [
+    "baichi_anwu",
+    "duoluo_lun",
+    "riben_wenhua_siguan"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《不连续杀人事件》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "讽刺的推理小说"
+      },
+      {
+        "title": "出版",
+        "text": "1947年"
+      },
+      {
+        "title": "奖项",
+        "text": "1948年日本推理作家协会奖"
+      },
+      {
+        "title": "外译",
+        "text": "已以法文出版"
+      }
+    ]
+  }
+}

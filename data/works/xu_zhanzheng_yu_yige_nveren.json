@@ -1,0 +1,95 @@
+{
+  "id": "xu_zhanzheng_yu_yige_nveren",
+  "title": "续战争与一个女人",
+  "original_title": "Zoku Sensō to hitori no onna（英译 One Woman and the War）",
+  "region": "日本",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "短篇小说",
+  "genre_group": "小说",
+  "language": "日语",
+  "author_id": "bankou_anwu",
+  "author_name": "坂口安吾",
+  "year_display": "1946年",
+  "year_sort": 1946,
+  "background": [
+    "维基条目在英译作品清单中列出《续战争与一个女人》（Zoku Sensō to hitori no onna，1946），Lane Dunlop 英译，题作 “One Woman and the War”，收于 Autumn Wind and Other Stories（1994）（B640）。"
+  ],
+  "outline": [
+    "此篇 1946 年问世（B640）。",
+    "情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "坂口安吾",
+      "identity": "作者",
+      "note": "此篇为其 1946 年的短篇（B640）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅列于英译清单。"
+  ],
+  "influence": [
+    {
+      "text": "《Ango Sakaguchi — Wikipedia (EN)》（B640）：\"One Woman and the War\" (Zoku Sensō to hitori no onna, 1946). Transl. by Lane Dunlop in Autumn Wind and Other Stories. Rutland and Tokyo: Charles E. Tuttle Company, 1994, pp. 140–160.",
+      "source": "B640"
+    },
+    {
+      "text": "\"The War and a Woman\" (Sensō to hitori no onna, 1946). Transl. by Robert Zetzsche in Sakiko Nomura: Ango. Tokyo: Match and Company, 2017.",
+      "source": "B640"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "日文原作《続戦争と一人の女》（1946，B640）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与《战争与一个女人》连读（B640）。"
+  },
+  "pending": [
+    "条目仅列于英译清单，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B640"
+  ],
+  "year_source": "B640",
+  "author_source": "B640",
+  "related_works": [
+    "baichi_anwu",
+    "bulianxu_sharen_shijian",
+    "duoluo_lun"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《续战争与一个女人》",
+    "root": {
+      "label": "1946年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "短篇小说"
+      },
+      {
+        "label": "英译",
+        "sub": "Lane Dunlop 译"
+      },
+      {
+        "label": "所在",
+        "sub": "《秋风》等选集"
+      },
+      {
+        "label": "内容",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

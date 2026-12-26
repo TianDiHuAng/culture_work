@@ -1,0 +1,95 @@
+{
+  "id": "xu_duoluo_lun",
+  "title": "续堕落论",
+  "original_title": "Zoku darakuron（英译 Discourse on Decadence, Part II）",
+  "region": "日本",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "随笔",
+  "genre_group": "散文",
+  "language": "日语",
+  "author_id": "bankou_anwu",
+  "author_name": "坂口安吾",
+  "year_display": "1946年",
+  "year_sort": 1946,
+  "background": [
+    "维基条目在英译作品清单中列出《续堕落论》（Zoku darakuron，1946），英译题作 “Discourse on Decadence, Part II”，收于 Literary Mischief: Sakaguchi Ango, Culture, and the War（James Dorsey 等编译，2010）（B640）。"
+  ],
+  "outline": [
+    "此书是《堕落论》的续篇，1946 年问世（B640）。",
+    "内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "坂口安吾",
+      "identity": "作者",
+      "note": "《堕落论》的作者（B640）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "续篇关系据英译题名（B640）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ango Sakaguchi — Wikipedia (EN)》（B640）：\"Discourse on Decadence, Part II\" (Zoku darakuron, 1946)",
+      "source": "B640"
+    },
+    {
+      "text": "Literary Mischief: Sakaguchi Ango, Culture, and the War, edited by James Dorsey and Doug Slaymaker, with translations by James Dorsey. Lanham, MA: Lexington Books, 2010. (Critical essays by Doug Slaymaker, James Dorsey, Robert Steen, Karatani Kojin, and Ogino Anna.)",
+      "source": "B640"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "日文原作《続堕落論》（1946，B640）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "宜接在《堕落论》之后读（B640）。"
+  },
+  "pending": [
+    "条目仅列于英译清单，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B640"
+  ],
+  "year_source": "B640",
+  "author_source": "B640",
+  "related_works": [
+    "baichi_anwu",
+    "bulianxu_sharen_shijian",
+    "duoluo_lun"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《续堕落论》",
+    "root": {
+      "label": "1946年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "随笔"
+      },
+      {
+        "label": "关系",
+        "sub": "《堕落论》第二部"
+      },
+      {
+        "label": "英译",
+        "sub": "2010年英译选本"
+      },
+      {
+        "label": "内容",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "duoluo_lun",
+  "title": "堕落论",
+  "original_title": "Darakuron（英译 Discourse on Decadence）",
+  "region": "日本",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "随笔",
+  "genre_group": "散文",
+  "language": "日语",
+  "author_id": "bankou_anwu",
+  "author_name": "坂口安吾",
+  "year_display": "1946年",
+  "year_sort": 1946,
+  "background": [
+    "维基条目载：1946 年坂口安吾写下他最著名的随笔《堕落论》（Darakuron），考察武士道在战争期间的作用（B640）。",
+    "条目称，人们广泛认为他把战后的日本看作颓废的，却比建立在武士道之类幻象之上的战时日本更为真实；条目同时注明，作品本身并未就“堕落”的含义作任何断言（B640）。",
+    "此前他多年挣扎以求文坛承认，1942 年以《日本文化私观》首次获得承认，1946 年又以《堕落论》再度获得承认（B640）。"
+  ],
+  "outline": [
+    "此文考察武士道在战争中的作用（B640）。",
+    "据广泛的说法，作者眼中的战后日本是颓废的，却比建立在幻象之上的战时日本更真实（B640）。",
+    "作品本身并未就“堕落”的含义作任何断言（B640）。",
+    "各段论旨条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "坂口安吾",
+      "identity": "作者",
+      "note": "1946 年发表此文，为此再度获得文坛承认（B640）"
+    }
+  ],
+  "themes": [
+    "武士道在战争中的作用（B640）。",
+    "颓废与真实：战后的“堕落”与战时的幻象之对照（此为条目所述的通行解读，B640）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ango Sakaguchi — Wikipedia (EN)》（B640）：In 1946, he wrote his most famous essay, \"Darakuron\" (\"Discourse on Decadence\"), which examined the role of bushido during the war. It is widely argued that he saw postwar Japan as decadent, yet more truthful than a wartime Japan built on illusions like bushido. (The work itself does not make any claims about the meaning of decadence.)",
+      "source": "B640"
+    },
+    {
+      "text": "He struggled for recognition as a writer for years before finally finding it with \"A Personal View of Japanese Culture\" in 1942, and again with \"On Decadence\" in 1946.",
+      "source": "B640"
+    },
+    {
+      "text": "Born in Niigata, Sakaguchi was part of a group of young Japanese writers to rise and prominence in the years immediately following Japan's defeat in World War II. Ango Sakaguchi was associated with the Buraiha or \"Decadent School\" (無頼派 buraiha, the school of irresponsibility and decadence), which designated a group of dissolute writers who expressed their perceived aimlessness and identity crisis of post-World War II Japan.",
+      "source": "B640"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "日文原作《堕落論》（1946）；英译 Discourse on Decadence 见多种选集（B640）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与《续堕落论》《日本文化私观》对读（B640）。"
+  },
+  "pending": [
+    "条目提醒“堕落”之意出于后人解读，作品本身未作断言（B640）。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B640"
+  ],
+  "year_source": "B640",
+  "author_source": "B640",
+  "related_works": [
+    "baichi_anwu",
+    "bulianxu_sharen_shijian",
+    "riben_wenhua_siguan"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《堕落论》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "随笔"
+      },
+      {
+        "title": "年份",
+        "text": "1946年"
+      },
+      {
+        "title": "所察",
+        "text": "武士道在战争中的作用"
+      },
+      {
+        "title": "战后观",
+        "text": "颓废却更真实"
+      },
+      {
+        "title": "地位",
+        "text": "最著名的随笔"
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "riben_wenhua_siguan",
+  "title": "日本文化私观",
+  "original_title": "Nihon bunka shikan（英译 A Personal View of Japanese Culture）",
+  "region": "日本",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "随笔",
+  "genre_group": "散文",
+  "language": "日语",
+  "author_id": "bankou_anwu",
+  "author_name": "坂口安吾",
+  "year_display": "1942年",
+  "year_sort": 1942,
+  "background": [
+    "维基条目载：坂口安吾多年挣扎以求成为作家而获承认，终于在 1942 年以《日本文化私观》（Nihon bunka shikan）得到承认，1946 年又以《堕落论》再度得到承认（B640）。",
+    "英译（节本，James Dorsey 译）收于《哥伦比亚现代日本文学选集》第一卷（2002）；另有收于 Literary Mischief: Sakaguchi Ango, Culture, and the War（2010）的译本（B640）。"
+  ],
+  "outline": [
+    "此文使作者多年求名之后首次获得文坛承认（B640）。",
+    "内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "坂口安吾",
+      "identity": "作者",
+      "note": "以此文首次获得文坛承认（B640）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "日本文化的个人观照（据题名，待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ango Sakaguchi — Wikipedia (EN)》（B640）：He struggled for recognition as a writer for years before finally finding it with \"A Personal View of Japanese Culture\" in 1942, and again with \"On Decadence\" in 1946.",
+      "source": "B640"
+    },
+    {
+      "text": "Essays: \"A Personal View of Japanese Culture\" (Nihon bunka shikan, 1942)",
+      "source": "B640"
+    },
+    {
+      "text": "\"A Personal View of Japanese Culture\" (Nihon bunka shikan, 1942) (abridged). Transl. by James Dorsey in The Columbia Anthology of Modern Japanese Literature, Volume 1, ed. by Thomas Rimer and Van Gessel. New York: Columbia University Press, 2002, pp. 823–835.",
+      "source": "B640"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "日文原作《日本文化私観》（1942）；英译有节本（B640）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与《堕落论》对读，见其战时与战后文化论的连续（B640）。"
+  },
+  "pending": [
+    "条目仅载其使作者成名，本页多为存目式导读。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B640"
+  ],
+  "year_source": "B640",
+  "author_source": "B640",
+  "related_works": [
+    "baichi_anwu",
+    "bulianxu_sharen_shijian",
+    "duoluo_lun"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《日本文化私观》",
+    "root": {
+      "label": "1942年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "随笔"
+      },
+      {
+        "label": "意义",
+        "sub": "首次获得文坛承认"
+      },
+      {
+        "label": "此前",
+        "sub": "多年求名不得"
+      },
+      {
+        "label": "内容",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "zhenzhu_anwu",
+  "title": "珍珠",
+  "original_title": "Shinju（英译 Pearls）",
+  "region": "日本",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "短篇小说",
+  "genre_group": "小说",
+  "language": "日语",
+  "author_id": "bankou_anwu",
+  "author_name": "坂口安吾",
+  "year_display": "1942年",
+  "year_sort": 1942,
+  "background": [
+    "维基条目在英译作品清单中列出短篇《珍珠》（Shinju，1942），英译 Pearls，James Dorsey 译，收于 Literary Mischief: Sakaguchi Ango, Culture, and the War（2010）（B640）。"
+  ],
+  "outline": [
+    "此篇 1942 年问世（B640）。",
+    "情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "坂口安吾",
+      "identity": "作者",
+      "note": "此篇为其 1942 年的短篇（B640）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅列于英译清单。"
+  ],
+  "influence": [
+    {
+      "text": "《Ango Sakaguchi — Wikipedia (EN)》（B640）：Short story: \"Pearls\" (Shinju, 1942)",
+      "source": "B640"
+    },
+    {
+      "text": "Literary Mischief: Sakaguchi Ango, Culture, and the War, edited by James Dorsey and Doug Slaymaker, with translations by James Dorsey. Lanham, MA: Lexington Books, 2010. (Critical essays by Doug Slaymaker, James Dorsey, Robert Steen, Karatani Kojin, and Ogino Anna.)",
+      "source": "B640"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "日文原作《真珠》（1942，B640）。"
+    ],
+    "order": "可与同年的《日本文化私观》对读（B640）。"
+  },
+  "pending": [
+    "条目仅列于英译清单，本页为存目式导读。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B640"
+  ],
+  "year_source": "B640",
+  "author_source": "B640",
+  "related_works": [
+    "baichi_anwu",
+    "bulianxu_sharen_shijian",
+    "duoluo_lun"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《珍珠》",
+    "root": {
+      "label": "1942年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "短篇小说"
+      },
+      {
+        "label": "英译",
+        "sub": "James Dorsey 译"
+      },
+      {
+        "label": "所在",
+        "sub": "Literary Mischief"
+      },
+      {
+        "label": "内容",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

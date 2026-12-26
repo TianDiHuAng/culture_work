@@ -1,0 +1,95 @@
+{
+  "id": "shengkai_de_yinghua_linxia",
+  "title": "盛开的樱花林下",
+  "original_title": "Sakura no mori no mankai no shita（英译 In the Forest, Under Cherries in Full Bloom）",
+  "region": "日本",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "短篇小说",
+  "genre_group": "小说",
+  "language": "日语",
+  "author_id": "bankou_anwu",
+  "author_name": "坂口安吾",
+  "year_display": "1947年",
+  "year_sort": 1947,
+  "background": [
+    "维基条目在英译作品清单中列出短篇《盛开的樱花林下》（Sakura no mori no mankai no shita，1947），Jay Rubin 英译，收于《牛津日本短篇选》（The Oxford Book of Japanese Short Stories，1997）（B640）。",
+    "条目末尾的改编说明载：动画《青之文学》（Aoi Bungaku）第 5、6 集取材于此篇（B640）。"
+  ],
+  "outline": [
+    "此篇 1947 年问世（B640）。",
+    "动画《青之文学》第 5、6 集以此篇为蓝本（B640）。",
+    "情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "坂口安吾",
+      "identity": "作者",
+      "note": "此篇为其 1947 年的短篇（B640）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅列于英译清单与改编说明。"
+  ],
+  "influence": [
+    {
+      "text": "《Ango Sakaguchi — Wikipedia (EN)》（B640）：\"In the Forest, Under Cherries in Full Bloom\" (Sakura no mori no mankai no shita, 1947). Trans. by Jay Rubin in The Oxford Book of Japanese Short Stories, ed. by Theodore W. Goossen. Oxford and New York: Oxford University Press, 1997, pp. 187–205.",
+      "source": "B640"
+    },
+    {
+      "text": "Aoi Bungaku - episodes 5 and 6 are based on Ango's \"In the Forest, Under Cherries in Full Bloom\".",
+      "source": "B640"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "日文原作《桜の森の満開の下》（1947，B640）。"
+    ],
+    "order": "可与《白痴》《战争与一个女人》对读（B640）。"
+  },
+  "pending": [
+    "条目仅列于英译清单，本页为存目式导读。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B640"
+  ],
+  "year_source": "B640",
+  "author_source": "B640",
+  "related_works": [
+    "baichi_anwu",
+    "bulianxu_sharen_shijian",
+    "duoluo_lun"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《盛开的樱花林下》",
+    "root": {
+      "label": "1947年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "短篇小说"
+      },
+      {
+        "label": "英译",
+        "sub": "Jay Rubin 译"
+      },
+      {
+        "label": "改编",
+        "sub": "动画《青之文学》所本"
+      },
+      {
+        "label": "内容",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}
