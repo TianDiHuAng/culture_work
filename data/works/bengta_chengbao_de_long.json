@@ -1,0 +1,96 @@
+{
+  "id": "bengta_chengbao_de_long",
+  "title": "崩塌城堡的龙",
+  "original_title": "Dragons at Crumbling Castle",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "英语",
+  "author_id": "pulaqiete",
+  "author_name": "特里·普拉切特",
+  "year_display": "2014年",
+  "year_sort": 2014,
+  "background": [
+    "Britannica 条目载：《崩塌城堡的龙》（Dragons at Crumbling Castle，2014）是一部儿童滑稽故事集，写一个小男孩设法打败一群龙（B638）。"
+  ],
+  "outline": [
+    "这是一部滑稽的儿童故事集（B638）。",
+    "所写为一个小男孩打败一群龙的种种尝试（B638）。",
+    "各篇内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "小男孩",
+      "identity": "主人公",
+      "note": "设法打败一群龙，条目未载姓名（B638）"
+    }
+  ],
+  "themes": [
+    "儿童向的滑稽奇幻（B638）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Terry Pratchett — Encyclopaedia Britannica》（B638）：Dragons at Crumbling Castle (2014) was a collection of comic children’s stories about a young boy’s attempts to defeat a group of dragons.",
+      "source": "B638"
+    },
+    {
+      "text": "In addition to those in the Discworld universe, Pratchett published several other novels for children, notably the Bromeliad trilogy (1989–90), about four-inch-high aliens living on Earth, and the Johnny Maxwell trilogy (1992–96), about a young video game aficionado who finds himself in fantastic situations. Dodger (2012) relays the adventures of a young man in Victorian London, where he encounters a Dickensian array of characters—among them Charles Dickens himself. The Long Earth (2012; with Stephen Baxter) and The Long War (2013; also with Baxter) concern the ramifications of the discovery that humans can access numerous parallel Earths. Dragons at Crumbling Castle (2014) was a collection of comic children’s stories about a young boy’s attempts to defeat a group of dragons.",
+      "source": "B638"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Dragons at Crumbling Castle（2014，B638）。",
+      "中译名为直译暂拟，待核。"
+    ],
+    "order": "可与碟形世界中面向年轻读者的几种对读（B638）。"
+  },
+  "pending": [
+    "条目仅载一句，本页多为存目式导读。",
+    "中译名为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B638"
+  ],
+  "year_source": "B638",
+  "author_source": "B638",
+  "related_works": [
+    "daoqi",
+    "diceng",
+    "diexing_shijie"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《崩塌城堡的龙》",
+    "root": {
+      "label": "2014年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "儿童滑稽故事集"
+      },
+      {
+        "label": "主人公",
+        "sub": "一个小男孩"
+      },
+      {
+        "label": "所为",
+        "sub": "设法打败一群龙"
+      },
+      {
+        "label": "各篇",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

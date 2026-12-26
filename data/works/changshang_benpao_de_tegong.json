@@ -1,0 +1,92 @@
+{
+  "id": "changshang_benpao_de_tegong",
+  "title": "场上奔跑的特工",
+  "original_title": "Agent Running in the Field",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "lekalei",
+  "author_name": "约翰·勒卡雷",
+  "year_display": "2019年",
+  "year_sort": 2019,
+  "background": [
+    "Britannica 条目载：2019 年勒卡雷推出《场上奔跑的特工》（Agent Running in the Field），一个以 2018 年为背景的间谍故事，把“脱欧”（英国退出欧盟）等时事写了进去（B637）。"
+  ],
+  "outline": [
+    "这是一个以 2018 年为背景的间谍故事（B637）。",
+    "故事把“脱欧”（英国退出欧盟）等时事写了进去（B637）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "勒卡雷",
+      "identity": "作者",
+      "note": "此书为其 2019 年推出的作品（B637）"
+    }
+  ],
+  "themes": [
+    "英国脱欧等时事情势下的谍报世界（B637）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《John le Carré — Encyclopaedia Britannica》（B637）：In 2019 le Carré released Agent Running in the Field, an espionage tale set in 2018 that incorporates such topical events as “Brexit” (the British withdrawal from the European Union).",
+      "source": "B637"
+    },
+    {
+      "text": "In 2001 le Carré published The Constant Gardener (film 2005), in which a British diplomat investigates his wife’s death and uncovers a corrupt pharmaceutical company. In Absolute Friends (2003) two Cold War-era intelligence agents reconnect in Europe after the September 11 attacks. A Most Wanted Man (2008; film 2014) follows the efforts of a terrorist—the son of a KGB colonel—to conceal himself in Hamburg. Our Kind of Traitor (2010; film 2016) is the story of an English couple who, while on a tennis holiday, unwittingly find themselves embroiled in a complicated plot involving the Russian mob, politicians, and international bankers. In A Delicate Truth (2013) a young civil servant attempts to discern what actually occurred during the officially successful special rendition of a terrorist. A Legacy of Spies (2017) revisits The Spy Who Came In from the Cold and features both old and new characters. In 2019 le Carré released Agent Running in the Field, an espionage tale set in 2018 that incorporates such topical events as “Brexit” (the British withdrawal from the European Union). Silverview, reportedly his last novel, was published posthumously in 2021. It centres on a bookstore owner who gets caught up in the world of espionage when he is befriended by a retired MI6 agent who is under investigation.",
+      "source": "B637"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Agent Running in the Field（2019，B637）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可接《间谍的遗产》阅读（B637）。"
+  },
+  "pending": [
+    "条目仅载一句，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B637"
+  ],
+  "year_source": "B637",
+  "author_source": "B637",
+  "related_works": [
+    "bolin_dieying",
+    "buxiu_de_yuanting",
+    "eluosi_dasha"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《场上奔跑的特工》",
+    "steps": [
+      {
+        "title": "出版",
+        "text": "2019年"
+      },
+      {
+        "title": "背景",
+        "text": "设于2018年"
+      },
+      {
+        "title": "时事",
+        "text": "写入英国脱欧"
+      },
+      {
+        "title": "体裁",
+        "text": "间谍故事"
+      }
+    ]
+  }
+}

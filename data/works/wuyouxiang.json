@@ -1,0 +1,95 @@
+{
+  "id": "wuyouxiang",
+  "title": "乌有乡",
+  "original_title": "Neverwhere",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "gaiman",
+  "author_name": "尼尔·盖曼",
+  "year_display": "1996年",
+  "year_sort": 1996,
+  "background": [
+    "Britannica 条目载：《乌有乡》（Neverwhere，1996）列于盖曼登上畅销榜的小说之中（B639）。"
+  ],
+  "outline": [
+    "此书出版后登上畅销榜（B639）。",
+    "情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "尼尔·盖曼",
+      "identity": "作者",
+      "note": "此书列于其登上畅销榜的小说之中（B639）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅载其畅销。"
+  ],
+  "influence": [
+    {
+      "text": "《Neil Gaiman — Encyclopaedia Britannica》（B639）：Gaiman also topped best-seller lists with his novels Good Omens (with Terry Pratchett, 1990), Neverwhere (1996), Stardust (1999; film 2007), and American Gods and with his children’s book Coraline (film 2009). The latter two works won the Hugo and the Nebula Award in the best novel and best novella categories, respectively.",
+      "source": "B639"
+    },
+    {
+      "text": "Gaiman also topped best-seller lists with his novels Good Omens (with Terry Pratchett, 1990), Neverwhere (1996), Stardust (1999; film 2007), and American Gods and with his children’s book Coraline (film 2009). The latter two works won the Hugo and the Nebula Award in the best novel and best novella categories, respectively. He revisited the Sandman characters in 2003 with Endless Nights, an anthology that had the distinction of being the first graphic novel to earn a place on The New York Times best-seller list for hardcover fiction.",
+      "source": "B639"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Neverwhere（1996，B639）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可接《星尘》（1999）阅读（B639）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B639"
+  ],
+  "year_source": "B639",
+  "author_source": "B639",
+  "related_works": [
+    "anaxi_nanhai",
+    "baoli_anjian",
+    "beiou_shenhua"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《乌有乡》",
+    "root": {
+      "label": "1996年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "长篇小说"
+      },
+      {
+        "label": "成绩",
+        "sub": "登上畅销榜"
+      },
+      {
+        "label": "细节",
+        "sub": "条目未载"
+      },
+      {
+        "label": "同年",
+        "sub": "《睡魔》连载结束"
+      }
+    ]
+  }
+}

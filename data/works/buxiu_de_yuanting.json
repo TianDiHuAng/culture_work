@@ -1,0 +1,97 @@
+{
+  "id": "buxiu_de_yuanting",
+  "title": "不朽的园丁",
+  "original_title": "The Constant Gardener（2005 年电影）",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "lekalei",
+  "author_name": "约翰·勒卡雷",
+  "year_display": "2001年",
+  "year_sort": 2001,
+  "background": [
+    "Britannica 条目载：2001 年勒卡雷出版《不朽的园丁》（The Constant Gardener；2005 年电影）（B637）。"
+  ],
+  "outline": [
+    "一位英国外交官调查妻子的死因（B637）。",
+    "调查中揭露了一家腐败的制药公司（B637）。",
+    "其余情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "英国外交官",
+      "identity": "主人公",
+      "note": "调查妻子之死，揭露一家腐败的制药公司；条目未载姓名（B637）"
+    },
+    {
+      "name": "外交官之妻",
+      "identity": "死者",
+      "note": "其死因是丈夫调查的起点，条目未载姓名（B637）"
+    }
+  ],
+  "themes": [
+    "大制药企业的腐败（B637）。",
+    "丧亲与追查真相（B637）。"
+  ],
+  "influence": [
+    {
+      "text": "《John le Carré — Encyclopaedia Britannica》（B637）：In 2001 le Carré published The Constant Gardener (film 2005), in which a British diplomat investigates his wife’s death and uncovers a corrupt pharmaceutical company.",
+      "source": "B637"
+    },
+    {
+      "text": "In 2001 le Carré published The Constant Gardener (film 2005), in which a British diplomat investigates his wife’s death and uncovers a corrupt pharmaceutical company. In Absolute Friends (2003) two Cold War-era intelligence agents reconnect in Europe after the September 11 attacks. A Most Wanted Man (2008; film 2014) follows the efforts of a terrorist—the son of a KGB colonel—to conceal himself in Hamburg. Our Kind of Traitor (2010; film 2016) is the story of an English couple who, while on a tennis holiday, unwittingly find themselves embroiled in a complicated plot involving the Russian mob, politicians, and international bankers. In A Delicate Truth (2013) a young civil servant attempts to discern what actually occurred during the officially successful special rendition of a terrorist. A Legacy of Spies (2017) revisits The Spy Who Came In from the Cold and features both old and new characters. In 2019 le Carré released Agent Running in the Field, an espionage tale set in 2018 that incorporates such topical events as “Brexit” (the British withdrawal from the European Union). Silverview, reportedly his last novel, was published posthumously in 2021. It centres on a bookstore owner who gets caught up in the world of espionage when he is befriended by a retired MI6 agent who is under investigation.",
+      "source": "B637"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Constant Gardener（2001，B637）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与其后写“9·11”之后世界的《挚友》对读（B637）。"
+  },
+  "pending": [
+    "条目仅载两句，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B637"
+  ],
+  "year_source": "B637",
+  "author_source": "B637",
+  "related_works": [
+    "bolin_dieying",
+    "changshang_benpao_de_tegong",
+    "eluosi_dasha"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《不朽的园丁》",
+    "steps": [
+      {
+        "title": "人物",
+        "text": "一位英国外交官"
+      },
+      {
+        "title": "事件",
+        "text": "调查妻子之死"
+      },
+      {
+        "title": "揭露",
+        "text": "一家腐败的制药公司"
+      },
+      {
+        "title": "改编",
+        "text": "2005年电影"
+      }
+    ]
+  }
+}

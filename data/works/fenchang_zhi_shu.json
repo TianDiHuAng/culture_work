@@ -1,0 +1,92 @@
+{
+  "id": "fenchang_zhi_shu",
+  "title": "坟场之书",
+  "original_title": "The Graveyard Book",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说（儿童）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "gaiman",
+  "author_name": "尼尔·盖曼",
+  "year_display": "2008年",
+  "year_sort": 2008,
+  "background": [
+    "Britannica 条目载：《坟场之书》（The Graveyard Book，2008）是一个既阴森又温馨的故事，写一个由满墓地的幽灵养大的孤儿；2009 年盖曼以此书获纽伯瑞奖，以表彰他对儿童文学的杰出贡献，此书另获雨果奖最佳长篇（B639）。",
+    "据本书改编的电影的制作在 2024 年的指控风波中暂停（B639）。"
+  ],
+  "outline": [
+    "主人公是一个孤儿，由满墓地的幽灵养大（B639）。",
+    "故事既阴森又温馨（B639）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "孤儿",
+      "identity": "主人公",
+      "note": "由一片墓地的幽灵养大，条目未载姓名（B639）"
+    }
+  ],
+  "themes": [
+    "阴森与温馨并存（B639）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Neil Gaiman — Encyclopaedia Britannica》（B639）：In 2009 Gaiman received the Newbery Medal for his distinguished contribution to literature for children for The Graveyard Book (2008), the macabre yet sweet tale of an orphan raised by a cemetery full of ghosts. The book also received a Hugo Award for best novel.",
+      "source": "B639"
+    },
+    {
+      "text": "Neil Gaiman (born November 10, 1960, Portchester, Hampshire, England) is a British writer who earned critical praise and popular success with richly imagined fantasy tales that frequently feature a darkly humorous tone. His notable works include the comic book series Black Orchid (1988) and The Sandman (1989) and the novels American Gods (2001), Coraline (2002), and The Graveyard Book (2008).",
+      "source": "B639"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Graveyard Book（2008，B639）。"
+    ],
+    "order": "可与《卡萝兰》《墙里的狼》对读（B639）。"
+  },
+  "pending": [
+    "条目仅载一句描述，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B639"
+  ],
+  "year_source": "B639",
+  "author_source": "B639",
+  "related_works": [
+    "anaxi_nanhai",
+    "baoli_anjian",
+    "beiou_shenhua"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《坟场之书》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "儿童小说"
+      },
+      {
+        "title": "出版",
+        "text": "2008年"
+      },
+      {
+        "title": "故事",
+        "text": "由满墓地幽灵养大的孤儿"
+      },
+      {
+        "title": "奖项",
+        "text": "纽伯瑞奖与雨果奖最佳长篇"
+      }
+    ]
+  }
+}

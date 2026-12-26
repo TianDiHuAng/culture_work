@@ -1,0 +1,97 @@
+{
+  "id": "baoli_anjian",
+  "title": "暴力案件",
+  "original_title": "Violent Cases",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "图像小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "gaiman",
+  "author_name": "尼尔·盖曼",
+  "year_display": "1987年",
+  "year_sort": 1987,
+  "background": [
+    "Britannica 条目载：约在 1984 年首获作者署名之时，盖曼结识画家戴夫·麦基恩（Dave McKean），二人合作图像小说《暴力案件》（Violent Cases，1987）（B639）。",
+    "此前盖曼在苏塞克斯长大，就读克罗伊登的惠特吉夫特学校，毕业后做自由记者（B639）。"
+  ],
+  "outline": [
+    "此书是盖曼与画家戴夫·麦基恩合作的图像小说（B639）。",
+    "作品使二人成为漫画界的新星，很快受到大西洋两岸出版商的注意（B639）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "戴夫·麦基恩",
+      "identity": "合作者",
+      "note": "画家，与盖曼合作此书，后来长期合作（B639）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "二人合作的起点（B639）。"
+  ],
+  "influence": [
+    {
+      "text": "《Neil Gaiman — Encyclopaedia Britannica》（B639）：It was about that time that he met artist Dave McKean, and the two collaborated on the graphic novel Violent Cases (1987). The work established them as rising stars in the comic world, and soon the two were noticed by publishers on both sides of the Atlantic.",
+      "source": "B639"
+    },
+    {
+      "text": "Gaiman grew up in Sussex and attended Whitgift School in Croydon. Upon graduating, he worked as a freelance journalist before earning his first author credit for a paperback biography of the pop music group Duran Duran in 1984. While the subject matter was certainly not indicative of his later work, its success was, and the first printing sold out in a matter of days.",
+      "source": "B639"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Violent Cases（1987，B639）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可接《黑兰花》，见二人合作由图像小说转入 DC（B639）。"
+  },
+  "pending": [
+    "条目仅载合作背景，本页多为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B639"
+  ],
+  "year_source": "B639",
+  "author_source": "B639",
+  "related_works": [
+    "anaxi_nanhai",
+    "beiou_shenhua",
+    "chedao_jintou_de_haiyang"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《暴力案件》",
+    "root": {
+      "label": "1987年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "图像小说"
+      },
+      {
+        "label": "合作",
+        "sub": "画家戴夫·麦基恩"
+      },
+      {
+        "label": "地位",
+        "sub": "漫画界新星之作"
+      },
+      {
+        "label": "反响",
+        "sub": "大西洋两岸出版商瞩目"
+      }
+    ]
+  }
+}

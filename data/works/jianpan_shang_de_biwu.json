@@ -1,0 +1,97 @@
+{
+  "id": "jianpan_shang_de_biwu",
+  "title": "键盘上的笔误",
+  "original_title": "A Slip of the Keyboard",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "pulaqiete",
+  "author_name": "特里·普拉切特",
+  "year_display": "2014年",
+  "year_sort": 2014,
+  "background": [
+    "Britannica 条目载：《键盘上的笔误》（A Slip of the Keyboard，2014）把普拉切特早年的部分非虚构作品与他对确诊阿尔茨海默病的沉思、对当代社会弊病的抨击合为一集（B638）。",
+    "2007 年他确诊后部皮质萎缩，即早发性阿尔茨海默病的一种变异；尽管疾病影响了读写能力，他仍持续定期出版作品（B638）。"
+  ],
+  "outline": [
+    "此书合收早年的非虚构作品（B638）。",
+    "书中另有他对自身阿尔茨海默病诊断的沉思（B638）。",
+    "并收对当代社会弊病的抨击（B638）。"
+  ],
+  "characters": [
+    {
+      "name": "普拉切特",
+      "identity": "作者",
+      "note": "2007 年确诊后仍持续写作，本书收有其对诊断的沉思（B638）"
+    }
+  ],
+  "themes": [
+    "带病生活的自省（B638）。",
+    "对社会弊病的抨击（B638）。"
+  ],
+  "influence": [
+    {
+      "text": "《Terry Pratchett — Encyclopaedia Britannica》（B638）：A Slip of the Keyboard (2014) amalgamated some of his earlier nonfiction writings with musings on his Alzheimer diagnosis and invectives about contemporary social ills.",
+      "source": "B638"
+    },
+    {
+      "text": "In 2007 Pratchett was diagnosed with posterior cortical atrophy, a variant of early-onset Alzheimer disease. He subsequently became an outspoken advocate for Alzheimer research and awareness, donating $1 million to the cause and appearing in a 2009 BBC documentary about his life with the disease. Although his illness affected his ability to read and write, Pratchett continued to regularly publish books, and in 2010 he became an adjunct professor of English at the University of Dublin. A Slip of the Keyboard (2014) amalgamated some of his earlier nonfiction writings with musings on his Alzheimer diagnosis and invectives about contemporary social ills. He died in 2015, and his final Discworld book, The Shepherd’s Crown, was published later that year. In 2017, as per Pratchett’s wishes, his uncompleted works were destroyed—his computer hard drive, which contained as many as 10 unfinished novels, was smashed by a steamroller and then run through a stone crusher.",
+      "source": "B638"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 A Slip of the Keyboard（2014，B638）。",
+      "中译名为直译暂拟，待核。"
+    ],
+    "order": "可在读过其小说之后读，见作者的公论与自述（B638）。"
+  },
+  "pending": [
+    "条目仅载一句，本页多为存目式导读。",
+    "中译名为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B638"
+  ],
+  "year_source": "B638",
+  "author_source": "B638",
+  "related_works": [
+    "bengta_chengbao_de_long",
+    "daoqi",
+    "diceng"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《键盘上的笔误》",
+    "root": {
+      "label": "2014年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "非虚构文集"
+      },
+      {
+        "label": "所收",
+        "sub": "早年的非虚构作品"
+      },
+      {
+        "label": "所感",
+        "sub": "对确诊的沉思"
+      },
+      {
+        "label": "所斥",
+        "sub": "当代社会弊病"
+      }
+    ]
+  }
+}

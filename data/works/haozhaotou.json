@@ -1,0 +1,97 @@
+{
+  "id": "haozhaotou",
+  "title": "好兆头",
+  "original_title": "Good Omens（与 Terry Pratchett 合著；2019 年电视迷你剧）",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "gaiman",
+  "author_name": "尼尔·盖曼",
+  "year_display": "1990年",
+  "year_sort": 1990,
+  "background": [
+    "Britannica 条目载：盖曼与特里·普拉切特合著的小说《好兆头》（Good Omens，1990）与他的其他几部小说一道登上畅销榜（B639）。",
+    "2019 年，由盖曼改编的《好兆头》迷你剧在 Amazon 首播，演员包括大卫·田纳特、迈克尔·辛、乔恩·哈姆与米兰达·理查森（B639）。"
+  ],
+  "outline": [
+    "此书是盖曼与特里·普拉切特合著的小说（B639）。",
+    "书出版后登上畅销榜（B639）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "特里·普拉切特",
+      "identity": "合著者",
+      "note": "与盖曼合写此书（B639）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "两位奇幻作家的合作（B639）。"
+  ],
+  "influence": [
+    {
+      "text": "《Neil Gaiman — Encyclopaedia Britannica》（B639）：Gaiman also topped best-seller lists with his novels Good Omens (with Terry Pratchett, 1990), Neverwhere (1996), Stardust (1999; film 2007), and American Gods and with his children’s book Coraline (film 2009). The latter two works won the Hugo and the Nebula Award in the best novel and best novella categories, respectively.",
+      "source": "B639"
+    },
+    {
+      "text": "Bryan Fuller and Michael Green brought a lush, critically acclaimed adaptation of American Gods to the Starz cable network in 2017. Gaiman adapted Good Omens as a miniseries that premiered on Amazon in 2019, featuring David Tennant, Michael Sheen, Jon Hamm, and Miranda Richardson. In 2022 Netflix debuted a TV series based on The Sandman.",
+      "source": "B639"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Good Omens（1990，B639）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与普拉切特的碟形世界系列对读（B639）。"
+  },
+  "pending": [
+    "条目仅载书名、合著者与畅销一事，本页多为存目式导读。",
+    "第三季制作于 2024 年停摆，见作者页（B639）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B639"
+  ],
+  "year_source": "B639",
+  "author_source": "B639",
+  "related_works": [
+    "anaxi_nanhai",
+    "baoli_anjian",
+    "beiou_shenhua"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《好兆头》",
+    "root": {
+      "label": "1990年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "长篇小说"
+      },
+      {
+        "label": "合著",
+        "sub": "特里·普拉切特"
+      },
+      {
+        "label": "成绩",
+        "sub": "登上畅销榜"
+      },
+      {
+        "label": "改编",
+        "sub": "2019年迷你剧"
+      }
+    ]
+  }
+}

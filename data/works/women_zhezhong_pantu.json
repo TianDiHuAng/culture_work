@@ -1,0 +1,92 @@
+{
+  "id": "women_zhezhong_pantu",
+  "title": "我们这种叛徒",
+  "original_title": "Our Kind of Traitor（2016 年电影）",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "lekalei",
+  "author_name": "约翰·勒卡雷",
+  "year_display": "2010年",
+  "year_sort": 2010,
+  "background": [
+    "Britannica 条目载：《我们这种叛徒》（Our Kind of Traitor，2010；2016 年电影）写一对英国夫妇在网球度假期间不知不觉卷入一桩涉及俄罗斯黑帮、政客与国际银行家的复杂阴谋（B637）。"
+  ],
+  "outline": [
+    "一对英国夫妇到外地打网球度假（B637）。",
+    "他们不知不觉卷入一桩错综复杂的阴谋（B637）。",
+    "阴谋牵涉俄罗斯黑帮、政客与国际银行家（B637）。"
+  ],
+  "characters": [
+    {
+      "name": "英国夫妇",
+      "identity": "主人公",
+      "note": "在网球假期中不知不觉卷入涉及俄罗斯黑帮、政客与国际银行家的阴谋，条目未载姓名（B637）"
+    }
+  ],
+  "themes": [
+    "局外人被卷入国际阴谋（B637）。",
+    "俄罗斯黑帮、政客与国际金融的勾连（B637）。"
+  ],
+  "influence": [
+    {
+      "text": "《John le Carré — Encyclopaedia Britannica》（B637）：Our Kind of Traitor (2010; film 2016) is the story of an English couple who, while on a tennis holiday, unwittingly find themselves embroiled in a complicated plot involving the Russian mob, politicians, and international bankers.",
+      "source": "B637"
+    },
+    {
+      "text": "In 2001 le Carré published The Constant Gardener (film 2005), in which a British diplomat investigates his wife’s death and uncovers a corrupt pharmaceutical company. In Absolute Friends (2003) two Cold War-era intelligence agents reconnect in Europe after the September 11 attacks. A Most Wanted Man (2008; film 2014) follows the efforts of a terrorist—the son of a KGB colonel—to conceal himself in Hamburg. Our Kind of Traitor (2010; film 2016) is the story of an English couple who, while on a tennis holiday, unwittingly find themselves embroiled in a complicated plot involving the Russian mob, politicians, and international bankers. In A Delicate Truth (2013) a young civil servant attempts to discern what actually occurred during the officially successful special rendition of a terrorist. A Legacy of Spies (2017) revisits The Spy Who Came In from the Cold and features both old and new characters. In 2019 le Carré released Agent Running in the Field, an espionage tale set in 2018 that incorporates such topical events as “Brexit” (the British withdrawal from the European Union). Silverview, reportedly his last novel, was published posthumously in 2021. It centres on a bookstore owner who gets caught up in the world of espionage when he is befriended by a retired MI6 agent who is under investigation.",
+      "source": "B637"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Our Kind of Traitor（2010，B637）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可接《最高通缉犯》阅读（B637）。"
+  },
+  "pending": [
+    "条目仅载一句，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B637"
+  ],
+  "year_source": "B637",
+  "author_source": "B637",
+  "related_works": [
+    "bolin_dieying",
+    "buxiu_de_yuanting",
+    "changshang_benpao_de_tegong"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《我们这种叛徒》",
+    "steps": [
+      {
+        "title": "人物",
+        "text": "一对英国夫妇"
+      },
+      {
+        "title": "起因",
+        "text": "网球假期"
+      },
+      {
+        "title": "卷入",
+        "text": "俄黑帮、政客与银行家"
+      },
+      {
+        "title": "改编",
+        "text": "2016年电影"
+      }
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "id": "shuimo",
+  "title": "睡魔",
+  "original_title": "The Sandman",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "漫画系列",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "gaiman",
+  "author_name": "尼尔·盖曼",
+  "year_display": "1989—1996年",
+  "year_sort": 1989,
+  "background": [
+    "Britannica 条目载：《睡魔》（The Sandman）1989 年创刊，是一种全新种类的漫画，1996 年连载结束（B639）。",
+    "它成为 Vertigo——DC 于 1993 年创办的成人向恐怖与奇幻系列产品线——的旗舰刊物之一（B639）。",
+    "麦基恩在全书连载期间一直担任封面画家，内页画师轮换（B639）。"
+  ],
+  "outline": [
+    "主角是墨菲斯（Morpheus），即众生做梦能力的化身（B639）。",
+    "与许多神谱一样，“无尽者”——墨菲斯的兄弟姐妹——是具有人的弱点与欲望的神般存在（B639）。",
+    "典型的故事满是文学典故与历史指涉，以致网络爱好者网站很快开始为各期作详细注释（B639）。",
+    "连载结束时，此书已获得一份可观的奖项清单，并成为 DC Comics 最畅销的期刊（B639）。",
+    "各卷情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "墨菲斯",
+      "identity": "主角",
+      "note": "众生做梦能力的化身（B639）"
+    },
+    {
+      "name": "“无尽者”",
+      "identity": "一族",
+      "note": "墨菲斯的兄弟姐妹，如神而有人的弱点与欲望（B639）"
+    }
+  ],
+  "themes": [
+    "梦与讲故事的力量（B639）。",
+    "神般存在身上的人性弱点（B639）。",
+    "典故与互文：文学典故和历史指涉密集（B639）。"
+  ],
+  "influence": [
+    {
+      "text": "《Neil Gaiman — Encyclopaedia Britannica》（B639）：The Sandman was a completely new kind of comic, and it became one of the flagship titles for Vertigo, a line of adult-themed horror and fantasy series launched by DC in 1993.",
+      "source": "B639"
+    },
+    {
+      "text": "While McKean stayed on as cover artist for the book’s entire run, a rotating series of interior artists helped flavor each individual story arc. In addition, the stories were unlike any previously seen in mainstream comics.",
+      "source": "B639"
+    },
+    {
+      "text": "The protagonist is Morpheus, the manifestation of the ability of sentient beings to dream. Like many other pantheons, the Endless—Morpheus’s siblings—are godlike beings with human foibles and drives. A typical story was so littered with literary allusions and historical references that Internet fan sites soon began offering detailed annotations of individual issues. By the time the series ended in 1996, The Sandman had captured an enviable list of awards and was DC Comics’ top-selling title.",
+      "source": "B639"
+    },
+    {
+      "text": "Bryan Fuller and Michael Green brought a lush, critically acclaimed adaptation of American Gods to the Starz cable network in 2017. Gaiman adapted Good Omens as a miniseries that premiered on Amazon in 2019, featuring David Tennant, Michael Sheen, Jon Hamm, and Miranda Richardson. In 2022 Netflix debuted a TV series based on The Sandman.",
+      "source": "B639"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节；典故密集，注释可参（据条目所述读者注释站点）。"
+    ],
+    "editions": [
+      "英文原作 The Sandman（DC Comics，1989—96；后归 Vertigo，B639）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可先读 1989—1996 年的原系列，再读《无尽之夜》与《睡魔：序曲》（B639）。"
+  },
+  "pending": [
+    "本页为系列页，条目仅载系列概况，各卷情节未载。",
+    "2022 年 Netflix 推出据本系列改编的剧集（B639）。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B639"
+  ],
+  "year_source": "B639",
+  "author_source": "B639",
+  "related_works": [
+    "anaxi_nanhai",
+    "baoli_anjian",
+    "beiou_shenhua"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《睡魔》",
+    "cards": [
+      {
+        "title": "主角",
+        "text": "墨菲斯，众生做梦这一能力的化身"
+      },
+      {
+        "title": "一族",
+        "text": "“无尽者”——墨菲斯的兄弟姐妹，如神而有人的弱点与欲望"
+      },
+      {
+        "title": "作画",
+        "text": "麦基恩全程画封面，内页画师轮换，各故事段落风味各异"
+      },
+      {
+        "title": "出版",
+        "text": "DC 1993 年创办的成人向恐怖与奇幻产品线 Vertigo 的旗舰之一"
+      },
+      {
+        "title": "典故",
+        "text": "文学典故与历史指涉密集，网络爱好者网站很快为各期作详细注释"
+      },
+      {
+        "title": "成就",
+        "text": "至 1996 年连载结束，获奖众多，为 DC Comics 最畅销期刊"
+      }
+    ]
+  }
+}

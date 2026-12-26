@@ -1,0 +1,97 @@
+{
+  "id": "zhaohuan_sizhe",
+  "title": "召唤死者",
+  "original_title": "Call for the Dead（1966 年拍成电影 The Deadly Affair）",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "lekalei",
+  "author_name": "约翰·勒卡雷",
+  "year_display": "1961年",
+  "year_sort": 1961,
+  "background": [
+    "Britannica 条目载：1961 年勒卡雷的第一部书《召唤死者》（Call for the Dead）出版，1966 年拍成电影 The Deadly Affair（B637）。",
+    "其间（1959—1964）他任职于英国驻西德的外交机构，在任职期间开始写小说（B637）。"
+  ],
+  "outline": [
+    "此书更像侦探小说而非间谍小说（B637）。",
+    "书中引出精明而低调的情报员乔治·史迈利，他成为勒卡雷最著名的人物，在后来的多部作品中登场（B637）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "乔治·史迈利",
+      "identity": "情报员",
+      "note": "精明而低调，作者最著名的人物，见于多部后续作品（B637）"
+    }
+  ],
+  "themes": [
+    "侦探小说与间谍小说的交界（条目称 “More a detective story than a spy story”，B637）。",
+    "低调而不张扬的情报员形象（B637）。"
+  ],
+  "influence": [
+    {
+      "text": "《John le Carré — Encyclopaedia Britannica》（B637）：More a detective story than a spy story, it introduced the shrewd but self-effacing intelligence agent George Smiley, who became le Carré’s best-known character and was featured in several later works.",
+      "source": "B637"
+    },
+    {
+      "text": "Educated abroad and at the University of Oxford, le Carré taught French and Latin at Eton College from 1956 to 1958. In 1959 he became a member of the British foreign service in West Germany and continued with the agency until 1964. During this time he began writing novels, and in 1961 his first book, Call for the Dead (filmed as The Deadly Affair, 1966), was published. More a detective story than a spy story, it introduced the shrewd but self-effacing intelligence agent George Smiley, who became le Carré’s best-known character and was featured in several later works. Le Carré’s breakthrough came with his third novel, The Spy Who Came In from the Cold (1963), which centred on Alec Leamas, an aging British intelligence agent ordered to discredit an East German official. Unlike the usual glamorous spies of fiction, Leamas is a lonely and alienated man, without a respectable career or a place in society. Immensely popular, the book was adapted into a highly successful film (1965), as were many of le Carré’s later works.",
+      "source": "B637"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Call for the Dead（1961，B637）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可先读此书再读史迈利三部曲，见人物的由来（B637）。"
+  },
+  "pending": [
+    "条目仅载一句评语，本页多为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B637"
+  ],
+  "year_source": "B637",
+  "author_source": "B637",
+  "related_works": [
+    "bolin_dieying",
+    "buxiu_de_yuanting",
+    "changshang_benpao_de_tegong"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《召唤死者》",
+    "root": {
+      "label": "1961年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "侦探式间谍小说"
+      },
+      {
+        "label": "人物",
+        "sub": "乔治·史迈利"
+      },
+      {
+        "label": "身份",
+        "sub": "精明而低调的情报员"
+      },
+      {
+        "label": "地位",
+        "sub": "作者的第一部书"
+      }
+    ]
+  }
+}

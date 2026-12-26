@@ -1,0 +1,98 @@
+{
+  "id": "qiangli_de_lang",
+  "title": "墙里的狼",
+  "original_title": "The Wolves in the Walls",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "童话",
+  "genre_group": "故事集",
+  "language": "英语",
+  "author_id": "gaiman",
+  "author_name": "尼尔·盖曼",
+  "year_display": "2005年（据“次年”推算）",
+  "year_sort": 2005,
+  "background": [
+    "Britannica 条目载：在创作《1602》的次年，盖曼与戴夫·麦基恩重聚，合作了视觉效果惊人的影片《镜面具》（MirrorMask），二人又合作了《墙里的狼》（The Wolves in the Walls），一部为儿童写的插画恐怖故事（B639）。",
+    "年份据条目“次年”（承 2004 年）推算。"
+  ],
+  "outline": [
+    "此书是一部为儿童写的插画恐怖故事（B639）。",
+    "由盖曼与画家戴夫·麦基恩合作（B639）。",
+    "情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "戴夫·麦基恩",
+      "identity": "合作者",
+      "note": "条目称二人在影片之外又合作了此书（B639）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "儿童向的恐怖故事（B639）。"
+  ],
+  "influence": [
+    {
+      "text": "《Neil Gaiman — Encyclopaedia Britannica》（B639）：The following year he reunited with McKean for the visually stunning film MirrorMask, and they collaborated on The Wolves in the Walls, an illustrated horror story for children.",
+      "source": "B639"
+    },
+    {
+      "text": "It was about that time that he met artist Dave McKean, and the two collaborated on the graphic novel Violent Cases (1987). The work established them as rising stars in the comic world, and soon the two were noticed by publishers on both sides of the Atlantic. They submitted story and art treatments to DC Comics, and the result was Black Orchid, a miniseries that helped establish the atmosphere for the DC renaissance of the late 1980s. Along with Alan Moore’s work on Watchmen (1986–87) and Swamp Thing (1983–87) and Frank Miller’s gritty interpretation of Batman in The Dark Knight Returns (1986), the success of Black Orchid showed that a market existed for dark mature stories written for an adult audience. That became even clearer with the launch of The Sandman in 1989.",
+      "source": "B639"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Wolves in the Walls（年份据条目推算，B639）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与《卡萝兰》《坟场之书》对读（B639）。"
+  },
+  "pending": [
+    "年份为据条目“次年”推算，待核。",
+    "条目仅载一句，本页多为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B639"
+  ],
+  "year_source": "B639",
+  "author_source": "B639",
+  "related_works": [
+    "anaxi_nanhai",
+    "baoli_anjian",
+    "beiou_shenhua"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《墙里的狼》",
+    "root": {
+      "label": "2005年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "儿童插画恐怖故事"
+      },
+      {
+        "label": "合作",
+        "sub": "戴夫·麦基恩"
+      },
+      {
+        "label": "细节",
+        "sub": "条目未载"
+      },
+      {
+        "label": "同年",
+        "sub": "影片《镜面具》"
+      }
+    ]
+  }
+}

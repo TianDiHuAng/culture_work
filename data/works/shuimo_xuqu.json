@@ -1,0 +1,92 @@
+{
+  "id": "shuimo_xuqu",
+  "title": "睡魔：序曲",
+  "original_title": "The Sandman: Overture",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "漫画系列",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "gaiman",
+  "author_name": "尼尔·盖曼",
+  "year_display": "2013—2015年",
+  "year_sort": 2013,
+  "background": [
+    "Britannica 条目载：盖曼以《睡魔：序曲》（The Sandman: Overture，2013—15）十年来首次重回睡魔神话世界，这是一部绘图华美的限定系列，由 J. H. 威廉斯三世（J.H. Williams III）作画，故事探究发生在第一个睡魔故事之前的事件（B639）。"
+  ],
+  "outline": [
+    "此书是《睡魔》的序曲，写第一个睡魔故事之前的事件（B639）。",
+    "由 J. H. 威廉斯三世作画（B639）。",
+    "2013 至 2015 年出版（B639）。"
+  ],
+  "characters": [
+    {
+      "name": "J. H. 威廉斯三世",
+      "identity": "绘画",
+      "note": "为本系列作画（B639）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "前传：回到系列的起点之前（B639）。"
+  ],
+  "influence": [
+    {
+      "text": "《Neil Gaiman — Encyclopaedia Britannica》（B639）：Gaiman returned to the Sandman mythos for the first time in a decade with The Sandman: Overture (2013–15), a lushly illustrated limited series that features art by J.H. Williams III and a story that explores the events that took place prior to the first Sandman tale.",
+      "source": "B639"
+    },
+    {
+      "text": "Gaiman returned to the Sandman mythos for the first time in a decade with The Sandman: Overture (2013–15), a lushly illustrated limited series that features art by J.H. Williams III and a story that explores the events that took place prior to the first Sandman tale. Trigger Warning: Short Fictions and Disturbances (2015) is a collection of brief tales, many of which reference or sprung from the work of other authors and artists. In 2017 Gaiman offered a novel interpretation of Norse myths in Norse Mythology.",
+      "source": "B639"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Sandman: Overture（2013—15，B639）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "宜在读完《睡魔》原系列之后读（B639）。"
+  },
+  "pending": [
+    "条目仅载一句，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B639"
+  ],
+  "year_source": "B639",
+  "author_source": "B639",
+  "related_works": [
+    "anaxi_nanhai",
+    "baoli_anjian",
+    "beiou_shenhua"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《睡魔：序曲》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "漫画限定系列"
+      },
+      {
+        "title": "出版",
+        "text": "2013至2015年"
+      },
+      {
+        "title": "绘画",
+        "text": "J. H. 威廉斯三世"
+      },
+      {
+        "title": "内容",
+        "text": "写第一个睡魔故事之前的事"
+      }
+    ]
+  }
+}

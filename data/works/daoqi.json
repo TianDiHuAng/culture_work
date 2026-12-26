@@ -1,0 +1,99 @@
+{
+  "id": "daoqi",
+  "title": "道奇",
+  "original_title": "Dodger",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "pulaqiete",
+  "author_name": "特里·普拉切特",
+  "year_display": "2012年",
+  "year_sort": 2012,
+  "background": [
+    "Britannica 条目载：《道奇》（Dodger，2012）写一个年轻人在维多利亚时代伦敦的历险，他在那里遇到一群狄更斯式的人物，其中包括查尔斯·狄更斯本人（B638）。",
+    "此书列于作者的儿童小说之中（B638）。"
+  ],
+  "outline": [
+    "主人公是一个年轻人（B638）。",
+    "故事发生在维多利亚时代的伦敦（B638）。",
+    "他遇到形形色色狄更斯式的人物，其中就有查尔斯·狄更斯本人（B638）。"
+  ],
+  "characters": [
+    {
+      "name": "道奇",
+      "identity": "主人公",
+      "note": "维多利亚时代伦敦的一个年轻人；名字据书名，条目未载其本名与身份（B638）"
+    },
+    {
+      "name": "查尔斯·狄更斯",
+      "identity": "出场人物",
+      "note": "主人公所遇人物之一，以本人身份出现（B638）"
+    }
+  ],
+  "themes": [
+    "维多利亚时代伦敦的市井众生（B638）。",
+    "向狄更斯致敬式的虚构与史实交错（B638）。"
+  ],
+  "influence": [
+    {
+      "text": "《Terry Pratchett — Encyclopaedia Britannica》（B638）：Dodger (2012) relays the adventures of a young man in Victorian London, where he encounters a Dickensian array of characters—among them Charles Dickens himself.",
+      "source": "B638"
+    },
+    {
+      "text": "In addition to those in the Discworld universe, Pratchett published several other novels for children, notably the Bromeliad trilogy (1989–90), about four-inch-high aliens living on Earth, and the Johnny Maxwell trilogy (1992–96), about a young video game aficionado who finds himself in fantastic situations. Dodger (2012) relays the adventures of a young man in Victorian London, where he encounters a Dickensian array of characters—among them Charles Dickens himself. The Long Earth (2012; with Stephen Baxter) and The Long War (2013; also with Baxter) concern the ramifications of the discovery that humans can access numerous parallel Earths. Dragons at Crumbling Castle (2014) was a collection of comic children’s stories about a young boy’s attempts to defeat a group of dragons.",
+      "source": "B638"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Dodger（2012，B638）。",
+      "中译名为直译暂拟，待核。"
+    ],
+    "order": "可与狄更斯的伦敦题材小说对读（B638）。"
+  },
+  "pending": [
+    "条目仅载一句，本页多为存目式导读。",
+    "中译名为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B638"
+  ],
+  "year_source": "B638",
+  "author_source": "B638",
+  "related_works": [
+    "bengta_chengbao_de_long",
+    "diceng",
+    "diexing_shijie"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《道奇》",
+    "steps": [
+      {
+        "title": "人物",
+        "text": "一个年轻人"
+      },
+      {
+        "title": "地点",
+        "text": "维多利亚时代的伦敦"
+      },
+      {
+        "title": "相遇",
+        "text": "一群狄更斯式的人物"
+      },
+      {
+        "title": "其中",
+        "text": "狄更斯本人"
+      }
+    ]
+  }
+}

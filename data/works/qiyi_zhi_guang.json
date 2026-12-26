@@ -1,0 +1,95 @@
+{
+  "id": "qiyi_zhi_guang",
+  "title": "奇异之光",
+  "original_title": "The Light Fantastic",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "pulaqiete",
+  "author_name": "特里·普拉切特",
+  "year_display": "1986年",
+  "year_sort": 1986,
+  "background": [
+    "Britannica 条目载：碟形世界系列以《奇异之光》（The Light Fantastic，1986）延续，很快又有《平等仪式》（1986）与《莫特》（1987）（B638）。"
+  ],
+  "outline": [
+    "本书是碟形世界系列的第二卷（B638）。",
+    "情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "普拉切特",
+      "identity": "作者",
+      "note": "此时仍在报业与公关任职，次年成为全职作家（B638）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "碟形世界系列的展开（B638）。"
+  ],
+  "influence": [
+    {
+      "text": "《Terry Pratchett — Encyclopaedia Britannica》（B638）：The series continued with The Light Fantastic (1986), which was quickly followed by Equal Rites (1986) and Mort (1987). In 1987 Pratchett left his office job to become a full-time writer.",
+      "source": "B638"
+    },
+    {
+      "text": "Pratchett continued to work in newspaper journalism and then in public relations throughout the 1970s and most of the ’80s. He published two more stand-alone novels, The Dark Side of the Sun (1976) and Strata (1981), before the first book in his Discworld series, The Colour of Magic, was published in 1983. The series continued with The Light Fantastic (1986), which was quickly followed by Equal Rites (1986) and Mort (1987). In 1987 Pratchett left his office job to become a full-time writer.",
+      "source": "B638"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Light Fantastic（1986，B638）。",
+      "中译名为直译暂拟，待核。"
+    ],
+    "order": "系列第二卷，上承《魔法的颜色》（B638）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B638"
+  ],
+  "year_source": "B638",
+  "author_source": "B638",
+  "related_works": [
+    "bengta_chengbao_de_long",
+    "daoqi",
+    "diceng"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《奇异之光》",
+    "root": {
+      "label": "1986年"
+    },
+    "children": [
+      {
+        "label": "系列",
+        "sub": "碟形世界第二卷"
+      },
+      {
+        "label": "体裁",
+        "sub": "长篇小说"
+      },
+      {
+        "label": "情节",
+        "sub": "条目未载"
+      },
+      {
+        "label": "同年",
+        "sub": "《平等仪式》随后出版"
+      }
+    ]
+  }
+}

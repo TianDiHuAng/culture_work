@@ -1,0 +1,107 @@
+{
+  "id": "diexing_shijie",
+  "title": "碟形世界",
+  "original_title": "Discworld series",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代起",
+  "genre": "系列小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "pulaqiete",
+  "author_name": "特里·普拉切特",
+  "year_display": "1983年起（至21世纪初）",
+  "year_sort": 1983,
+  "background": [
+    "Britannica 条目载：碟形世界（Discworld）系列的首卷《魔法的颜色》（The Colour of Magic）于 1983 年出版，系列继以《奇异之光》（1986），很快又有《平等仪式》（1986）与《莫特》（1987）（B638）。",
+    "1987 年普拉切特辞去办公室工作成为全职作家（B638）。"
+  ],
+  "outline": [
+    "系列是一组讽刺性奇幻小说，设在一个圆盘形的世界之上——它驮在四头巨象的背上，巨象又立在一只巨大的龟背上（B638）。",
+    "系列在全世界大受欢迎，直到 21 世纪初他几乎每年出版一部或更多（B638）。",
+    "系列衍生出电子游戏、戏剧、电视改编与多种附加读物，包括碟形世界的地图集（B638）。",
+    "主体面向成人读者，也受儿童欢迎；普拉切特另写有几种以碟形世界为背景、专门面向年轻读者的小说（B638）。",
+    "各卷情节条目未载；最后一部碟形世界小说《牧羊人的王冠》于 2015 年他去世后出版（B638）。"
+  ],
+  "characters": [
+    {
+      "name": "普拉切特",
+      "identity": "作者",
+      "note": "1987 年起为全职作家，几乎每年写一部碟形世界小说（B638）"
+    }
+  ],
+  "themes": [
+    "讽刺性的奇幻世界（B638）。",
+    "成人与儿童兼得的读者面（B638）。"
+  ],
+  "influence": [
+    {
+      "text": "《Terry Pratchett — Encyclopaedia Britannica》（B638）：Pratchett’s Discworld series, a collection of satirical fantasy novels set on a disc-shaped world that rests on the backs of four giant elephants atop a humongous turtle, proved wildly popular worldwide, and he published one or more nearly every year into the early 21st century.",
+      "source": "B638"
+    },
+    {
+      "text": "The series also spawned video games, plays, television adaptations, and several supplemental volumes, including books of maps of the Discworld. While the bulk of the series was aimed at an adult audience, it was also popular with children, and Pratchett penned several novels that were set on the Discworld and aimed specifically at a younger audience.",
+      "source": "B638"
+    },
+    {
+      "text": "Pratchett continued to work in newspaper journalism and then in public relations throughout the 1970s and most of the ’80s. He published two more stand-alone novels, The Dark Side of the Sun (1976) and Strata (1981), before the first book in his Discworld series, The Colour of Magic, was published in 1983. The series continued with The Light Fantastic (1986), which was quickly followed by Equal Rites (1986) and Mort (1987). In 1987 Pratchett left his office job to become a full-time writer.",
+      "source": "B638"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载各卷内容，难点无从判断。"
+    ],
+    "editions": [
+      "系列首卷 The Colour of Magic（1983）；各卷中文名多待核（B638）。"
+    ],
+    "order": "条目所列顺序：《魔法的颜色》《奇异之光》《平等仪式》《莫特》（B638）。"
+  },
+  "pending": [
+    "本页为系列页，条目仅载系列概况；各卷中译名多为暂拟。",
+    "中译名为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B638"
+  ],
+  "year_source": "B638",
+  "author_source": "B638",
+  "related_works": [
+    "bengta_chengbao_de_long",
+    "daoqi",
+    "diceng"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《碟形世界》系列",
+    "cards": [
+      {
+        "title": "世界",
+        "text": "一个圆盘形的世界，驮在四头巨象的背上，巨象又立在一只巨龟之上"
+      },
+      {
+        "title": "性质",
+        "text": "讽刺性奇幻小说"
+      },
+      {
+        "title": "产量",
+        "text": "直到 21 世纪初几乎每年出版一部或更多"
+      },
+      {
+        "title": "受众",
+        "text": "主体面向成人，也受儿童欢迎，另有专为年轻读者写的几种"
+      },
+      {
+        "title": "衍生",
+        "text": "电子游戏、戏剧、电视改编与地图集等附加读物"
+      },
+      {
+        "title": "终卷",
+        "text": "《牧羊人的王冠》（2015）"
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "yinse_mengjing",
+  "title": "银色梦境",
+  "original_title": "The Silver Dream",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "长篇小说（青少年）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "gaiman",
+  "author_name": "尼尔·盖曼",
+  "year_display": "2013年",
+  "year_sort": 2013,
+  "background": [
+    "Britannica 条目载：《世界之间》有两部续作——《银色梦境》（The Silver Dream，2013）与《永恒之轮》（Eternity’s Wheel，2015）——由盖曼与里夫斯构思，由里夫斯及其女儿马洛里执笔（B639）。"
+  ],
+  "outline": [
+    "本书是《世界之间》的两部续作之一（B639）。",
+    "由盖曼与迈克尔·里夫斯构思，里夫斯及其女儿马洛里（Mallory）执笔（B639）。",
+    "情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "迈克尔·里夫斯",
+      "identity": "合著者",
+      "note": "构思并执笔，与其女马洛里共同写作（B639）"
+    },
+    {
+      "name": "马洛里",
+      "identity": "执笔者",
+      "note": "里夫斯之女（B639）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅载其续作关系。"
+  ],
+  "influence": [
+    {
+      "text": "《Neil Gaiman — Encyclopaedia Britannica》（B639）：Two sequels, The Silver Dream (2013) and Eternity’s Wheel (2015), were conceptualized by Gaiman and Reaves and written by Reaves and his daughter Mallory.",
+      "source": "B639"
+    },
+    {
+      "text": "The following year he reunited with McKean for the visually stunning film MirrorMask, and they collaborated on The Wolves in the Walls, an illustrated horror story for children. Anansi Boys (2006) revisits some of the characters introduced in American Gods, and it debuted at the top of The New York Times best-seller list. InterWorld (2007; with Michael Reaves) is a young adult novel centering on a teenager who can travel between different versions of Earth and must deal with magical forces seeking to control them. The story had initially been conceived as a television show but was never picked up. Two sequels, The Silver Dream (2013) and Eternity’s Wheel (2015), were conceptualized by Gaiman and Reaves and written by Reaves and his daughter Mallory.",
+      "source": "B639"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Silver Dream（2013，B639）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "上承《世界之间》，下接《永恒之轮》（B639）。"
+  },
+  "pending": [
+    "条目仅列书名、年份与作者分工，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B639"
+  ],
+  "year_source": "B639",
+  "author_source": "B639",
+  "related_works": [
+    "anaxi_nanhai",
+    "baoli_anjian",
+    "beiou_shenhua"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《银色梦境》",
+    "root": {
+      "label": "2013年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "青少年小说"
+      },
+      {
+        "label": "关系",
+        "sub": "《世界之间》续作"
+      },
+      {
+        "label": "构想",
+        "sub": "盖曼与里夫斯"
+      },
+      {
+        "label": "执笔",
+        "sub": "里夫斯与其女马洛里"
+      }
+    ]
+  }
+}

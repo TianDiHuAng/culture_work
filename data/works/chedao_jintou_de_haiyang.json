@@ -1,0 +1,97 @@
+{
+  "id": "chedao_jintou_de_haiyang",
+  "title": "车道尽头的海洋",
+  "original_title": "The Ocean at the End of the Lane",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "gaiman",
+  "author_name": "尼尔·盖曼",
+  "year_display": "2013年",
+  "year_sort": 2013,
+  "background": [
+    "Britannica 条目载：在盖曼这部名义上面向成人的小说《车道尽头的海洋》（The Ocean at the End of the Lane，2013）中，一个男人回顾自己童年时遭受的一系列超自然创伤（B639）。",
+    "条目称它是盖曼最具个人色彩的作品之一，被英国读者票选为 Specsavers 年度之书（B639）。"
+  ],
+  "outline": [
+    "一个男人回顾童年时遭受的一系列超自然创伤（B639）。",
+    "此书被认为是盖曼最具个人色彩的作品之一（B639）。",
+    "它被英国读者票选为 Specsavers 年度之书（B639）。"
+  ],
+  "characters": [
+    {
+      "name": "男人",
+      "identity": "叙述者",
+      "note": "回顾童年时所受的超自然创伤，条目未载姓名（B639）"
+    }
+  ],
+  "themes": [
+    "童年创伤的记忆（B639）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Neil Gaiman — Encyclopaedia Britannica》（B639）：In Gaiman’s ostensibly adult novel The Ocean at the End of the Lane (2013), a man reflects on a series of supernatural traumas sustained during his childhood. One of Gaiman’s most personal works, it was voted Specsavers Book of the Year by readers in the United Kingdom.",
+      "source": "B639"
+    },
+    {
+      "text": "In Gaiman’s ostensibly adult novel The Ocean at the End of the Lane (2013), a man reflects on a series of supernatural traumas sustained during his childhood. One of Gaiman’s most personal works, it was voted Specsavers Book of the Year by readers in the United Kingdom.",
+      "source": "B639"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Ocean at the End of the Lane（2013，B639）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与作者为儿童所写的作品对读，见童年视角的两种写法（B639）。"
+  },
+  "pending": [
+    "条目仅载两句，本页多为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B639"
+  ],
+  "year_source": "B639",
+  "author_source": "B639",
+  "related_works": [
+    "anaxi_nanhai",
+    "baoli_anjian",
+    "beiou_shenhua"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《车道尽头的海洋》",
+    "root": {
+      "label": "2013年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "长篇小说（面向成人）"
+      },
+      {
+        "label": "情节",
+        "sub": "男子回望童年超自然创伤"
+      },
+      {
+        "label": "性质",
+        "sub": "最具个人色彩的作品之一"
+      },
+      {
+        "label": "荣誉",
+        "sub": "英国读者票选年度之书"
+      }
+    ]
+  }
+}

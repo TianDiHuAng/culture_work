@@ -1,0 +1,96 @@
+{
+  "id": "wujin_zhiye",
+  "title": "无尽之夜",
+  "original_title": "Endless Nights",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "图像小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "gaiman",
+  "author_name": "尼尔·盖曼",
+  "year_display": "2003年",
+  "year_sort": 2003,
+  "background": [
+    "Britannica 条目载：2003 年盖曼以选集《无尽之夜》（Endless Nights）重访睡魔的人物，这部作品是第一部在《纽约时报》精装小说畅销榜上赢得一席之地的图像小说（B639）。"
+  ],
+  "outline": [
+    "此书是一部重访睡魔人物的选集（B639）。",
+    "它是第一部登上《纽约时报》精装小说畅销榜的图像小说（B639）。",
+    "各篇内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "睡魔人物",
+      "identity": "人物",
+      "note": "重访《睡魔》中的人物，条目未列具体姓名（B639）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "图像小说进入主流畅销榜（B639）。"
+  ],
+  "influence": [
+    {
+      "text": "《Neil Gaiman — Encyclopaedia Britannica》（B639）：He revisited the Sandman characters in 2003 with Endless Nights, an anthology that had the distinction of being the first graphic novel to earn a place on The New York Times best-seller list for hardcover fiction.",
+      "source": "B639"
+    },
+    {
+      "text": "The Sandman was a completely new kind of comic, and it became one of the flagship titles for Vertigo, a line of adult-themed horror and fantasy series launched by DC in 1993. While McKean stayed on as cover artist for the book’s entire run, a rotating series of interior artists helped flavor each individual story arc. In addition, the stories were unlike any previously seen in mainstream comics. The protagonist is Morpheus, the manifestation of the ability of sentient beings to dream. Like many other pantheons, the Endless—Morpheus’s siblings—are godlike beings with human foibles and drives. A typical story was so littered with literary allusions and historical references that Internet fan sites soon began offering detailed annotations of individual issues. By the time the series ended in 1996, The Sandman had captured an enviable list of awards and was DC Comics’ top-selling title.",
+      "source": "B639"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Endless Nights（2003，B639）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "宜在读完《睡魔》原系列之后读（B639）。"
+  },
+  "pending": [
+    "条目仅载一句，本页多为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B639"
+  ],
+  "year_source": "B639",
+  "author_source": "B639",
+  "related_works": [
+    "anaxi_nanhai",
+    "baoli_anjian",
+    "beiou_shenhua"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《无尽之夜》",
+    "root": {
+      "label": "2003年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "图像小说选集"
+      },
+      {
+        "label": "关系",
+        "sub": "重访睡魔人物"
+      },
+      {
+        "label": "纪录",
+        "sub": "首部登上纽约时报畅销榜"
+      },
+      {
+        "label": "细节",
+        "sub": "各篇条目未载"
+      }
+    ]
+  }
+}

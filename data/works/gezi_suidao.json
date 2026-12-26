@@ -1,0 +1,95 @@
+{
+  "id": "gezi_suidao",
+  "title": "鸽子隧道",
+  "original_title": "The Pigeon Tunnel: Stories from My Life",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "回忆录",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "lekalei",
+  "author_name": "约翰·勒卡雷",
+  "year_display": "2016年",
+  "year_sort": 2016,
+  "background": [
+    "Britannica 条目载：勒卡雷的回忆录《鸽子隧道：我生命中的故事》（The Pigeon Tunnel: Stories from My Life）于 2016 年问世（B637）。"
+  ],
+  "outline": [
+    "此书是勒卡雷的回忆录（B637）。",
+    "副题为“我生命中的故事”；各章内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "勒卡雷",
+      "identity": "作者与叙述者",
+      "note": "回顾自己的一生（据书名副题，B637）"
+    }
+  ],
+  "themes": [
+    "间谍小说家的身世自述（B637）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《John le Carré — Encyclopaedia Britannica》（B637）：Le Carré’s memoir, The Pigeon Tunnel: Stories from My Life, appeared in 2016.",
+      "source": "B637"
+    },
+    {
+      "text": "Le Carré’s memoir, The Pigeon Tunnel: Stories from My Life, appeared in 2016.",
+      "source": "B637"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Pigeon Tunnel: Stories from My Life（2016，B637）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可在读完其小说之后读，见虚构与经历的对应（B637）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B637"
+  ],
+  "year_source": "B637",
+  "author_source": "B637",
+  "related_works": [
+    "bolin_dieying",
+    "buxiu_de_yuanting",
+    "changshang_benpao_de_tegong"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《鸽子隧道》",
+    "root": {
+      "label": "2016年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "回忆录"
+      },
+      {
+        "label": "副题",
+        "sub": "我生命中的故事"
+      },
+      {
+        "label": "内容",
+        "sub": "条目未载"
+      },
+      {
+        "label": "时期",
+        "sub": "作者生前最后几年"
+      }
+    ]
+  }
+}

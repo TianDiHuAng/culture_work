@@ -1,0 +1,101 @@
+{
+  "id": "yinse_zhijing",
+  "title": "银色之景",
+  "original_title": "Silverview",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "21世纪20年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "lekalei",
+  "author_name": "约翰·勒卡雷",
+  "year_display": "2021年（身后出版）",
+  "year_sort": 2021,
+  "background": [
+    "Britannica 条目载：《银色之景》（Silverview）据报是勒卡雷的最后一部小说，2021 年在他身后出版（B637）。"
+  ],
+  "outline": [
+    "主人公是一位书店店主（B637）。",
+    "他与一名正受调查的退役军情六处特工结交，被卷入间谍世界（B637）。",
+    "其余情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "书店店主",
+      "identity": "主人公",
+      "note": "与一名退役特工结交后被卷入间谍世界，条目未载姓名（B637）"
+    },
+    {
+      "name": "退役特工",
+      "identity": "关键人物",
+      "note": "退役的军情六处特工，正受调查，条目未载姓名（B637）"
+    }
+  ],
+  "themes": [
+    "间谍世界对普通人的逼近（B637）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《John le Carré — Encyclopaedia Britannica》（B637）：Silverview, reportedly his last novel, was published posthumously in 2021. It centres on a bookstore owner who gets caught up in the world of espionage when he is befriended by a retired MI6 agent who is under investigation.",
+      "source": "B637"
+    },
+    {
+      "text": "In 2001 le Carré published The Constant Gardener (film 2005), in which a British diplomat investigates his wife’s death and uncovers a corrupt pharmaceutical company. In Absolute Friends (2003) two Cold War-era intelligence agents reconnect in Europe after the September 11 attacks. A Most Wanted Man (2008; film 2014) follows the efforts of a terrorist—the son of a KGB colonel—to conceal himself in Hamburg. Our Kind of Traitor (2010; film 2016) is the story of an English couple who, while on a tennis holiday, unwittingly find themselves embroiled in a complicated plot involving the Russian mob, politicians, and international bankers. In A Delicate Truth (2013) a young civil servant attempts to discern what actually occurred during the officially successful special rendition of a terrorist. A Legacy of Spies (2017) revisits The Spy Who Came In from the Cold and features both old and new characters. In 2019 le Carré released Agent Running in the Field, an espionage tale set in 2018 that incorporates such topical events as “Brexit” (the British withdrawal from the European Union). Silverview, reportedly his last novel, was published posthumously in 2021. It centres on a bookstore owner who gets caught up in the world of espionage when he is befriended by a retired MI6 agent who is under investigation.",
+      "source": "B637"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Silverview（2021，B637）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可作作者小说的末篇来读，前接《场上奔跑的特工》（B637）。"
+  },
+  "pending": [
+    "条目称此书“据报”为最后一部小说，语气为转述（B637）。",
+    "条目仅载两句，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B637"
+  ],
+  "year_source": "B637",
+  "author_source": "B637",
+  "related_works": [
+    "bolin_dieying",
+    "buxiu_de_yuanting",
+    "changshang_benpao_de_tegong"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《银色之景》",
+    "root": {
+      "label": "2021年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "据报为最后一部小说"
+      },
+      {
+        "label": "出版",
+        "sub": "身后出版"
+      },
+      {
+        "label": "人物",
+        "sub": "书店店主与退役特工"
+      },
+      {
+        "label": "起因",
+        "sub": "受调查的旧特工"
+      }
+    ]
+  }
+}

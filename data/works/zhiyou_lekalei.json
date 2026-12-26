@@ -1,0 +1,96 @@
+{
+  "id": "zhiyou_lekalei",
+  "title": "挚友",
+  "original_title": "Absolute Friends",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "lekalei",
+  "author_name": "约翰·勒卡雷",
+  "year_display": "2003年",
+  "year_sort": 2003,
+  "background": [
+    "Britannica 条目载：在《挚友》（Absolute Friends，2003）中，两名冷战时期的情报员在“9·11”袭击之后于欧洲重新取得联系（B637）。"
+  ],
+  "outline": [
+    "两名冷战时期的情报员重新取得联系（B637）。",
+    "重逢发生在欧洲、九一一袭击之后（B637）。",
+    "其余情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "两名情报员",
+      "identity": "主人公",
+      "note": "冷战时期的情报员，“9·11”之后在欧洲重新取得联系，条目未载姓名（B637）"
+    }
+  ],
+  "themes": [
+    "冷战旧人在“9·11”之后的重逢（B637）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《John le Carré — Encyclopaedia Britannica》（B637）：In Absolute Friends (2003) two Cold War-era intelligence agents reconnect in Europe after the September 11 attacks.",
+      "source": "B637"
+    },
+    {
+      "text": "In 2001 le Carré published The Constant Gardener (film 2005), in which a British diplomat investigates his wife’s death and uncovers a corrupt pharmaceutical company. In Absolute Friends (2003) two Cold War-era intelligence agents reconnect in Europe after the September 11 attacks. A Most Wanted Man (2008; film 2014) follows the efforts of a terrorist—the son of a KGB colonel—to conceal himself in Hamburg. Our Kind of Traitor (2010; film 2016) is the story of an English couple who, while on a tennis holiday, unwittingly find themselves embroiled in a complicated plot involving the Russian mob, politicians, and international bankers. In A Delicate Truth (2013) a young civil servant attempts to discern what actually occurred during the officially successful special rendition of a terrorist. A Legacy of Spies (2017) revisits The Spy Who Came In from the Cold and features both old and new characters. In 2019 le Carré released Agent Running in the Field, an espionage tale set in 2018 that incorporates such topical events as “Brexit” (the British withdrawal from the European Union). Silverview, reportedly his last novel, was published posthumously in 2021. It centres on a bookstore owner who gets caught up in the world of espionage when he is befriended by a retired MI6 agent who is under investigation.",
+      "source": "B637"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Absolute Friends（2003，B637）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可接《不朽的园丁》阅读（B637）。"
+  },
+  "pending": [
+    "条目仅载一句，本页多为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B637"
+  ],
+  "year_source": "B637",
+  "author_source": "B637",
+  "related_works": [
+    "bolin_dieying",
+    "buxiu_de_yuanting",
+    "changshang_benpao_de_tegong"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《挚友》",
+    "root": {
+      "label": "2003年"
+    },
+    "children": [
+      {
+        "label": "人物",
+        "sub": "两名冷战时期的情报员"
+      },
+      {
+        "label": "情节",
+        "sub": "“9·11”后在欧洲重聚"
+      },
+      {
+        "label": "体裁",
+        "sub": "长篇小说"
+      },
+      {
+        "label": "细节",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

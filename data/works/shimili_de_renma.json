@@ -1,0 +1,96 @@
+{
+  "id": "shimili_de_renma",
+  "title": "史迈利的人马",
+  "original_title": "Smiley’s People（1982 年电视迷你剧）",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "lekalei",
+  "author_name": "约翰·勒卡雷",
+  "year_display": "1979年",
+  "year_sort": 1979,
+  "background": [
+    "Britannica 条目载：史迈利与卡拉的较量至《史迈利的人马》（Smiley’s People，1979；1982 年电视迷你剧）告终（B637）。"
+  ],
+  "outline": [
+    "本书是史迈利三部曲的终卷（B637）。",
+    "史迈利成功迫使卡拉投奔西方（B637）。"
+  ],
+  "characters": [
+    {
+      "name": "乔治·史迈利",
+      "identity": "主人公",
+      "note": "成功地迫使卡拉投奔西方（B637）"
+    },
+    {
+      "name": "卡拉",
+      "identity": "对手",
+      "note": "苏联间谍大师，最终被迫使投奔西方（B637）"
+    }
+  ],
+  "themes": [
+    "较量的终局（B637）。",
+    "叛逃与投诚（B637）。"
+  ],
+  "influence": [
+    {
+      "text": "《John le Carré — Encyclopaedia Britannica》（B637）：Their struggle was continued in The Honourable Schoolboy (1977) and culminated in Smiley’s People (1979; television miniseries 1982) with a successful attempt by Smiley to force Karla’s defection to the West.",
+      "source": "B637"
+    },
+    {
+      "text": "After a string of moderately received novels, le Carré returned to his original protagonist with Tinker, Tailor, Soldier, Spy (1974; television miniseries 1979; film 2011), the first in a trilogy centred on Smiley and his nemesis, the Soviet master spy Karla. Their struggle was continued in The Honourable Schoolboy (1977) and culminated in Smiley’s People (1979; television miniseries 1982) with a successful attempt by Smiley to force Karla’s defection to the West. In The Little Drummer Girl (1983; film 1984; television miniseries 2018) a young actress is persuaded by the Israeli secret service to infiltrate a Palestinian terrorist group. Le Carré’s later novels include A Perfect Spy (1986; miniseries 1987), the story of a double agent; The Russia House (1989; film 1990); The Secret Pilgrim (1991); The Night Manager (1993; television miniseries 2016); and Our Game (1995), set after the collapse of the Soviet Union.",
+      "source": "B637"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Smiley’s People（1979，B637）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "三部曲终卷，前接《荣誉学生》（B637）。"
+  },
+  "pending": [
+    "条目仅载一句，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B637"
+  ],
+  "year_source": "B637",
+  "author_source": "B637",
+  "related_works": [
+    "bolin_dieying",
+    "buxiu_de_yuanting",
+    "changshang_benpao_de_tegong"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《史迈利的人马》",
+    "steps": [
+      {
+        "title": "系列",
+        "text": "三部曲终卷"
+      },
+      {
+        "title": "对手",
+        "text": "史迈利对卡拉"
+      },
+      {
+        "title": "结局",
+        "text": "迫使卡拉投奔西方"
+      },
+      {
+        "title": "改编",
+        "text": "1982年电视迷你剧"
+      }
+    ]
+  }
+}

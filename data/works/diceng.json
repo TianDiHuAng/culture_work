@@ -1,0 +1,96 @@
+{
+  "id": "diceng",
+  "title": "地层",
+  "original_title": "Strata",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "pulaqiete",
+  "author_name": "特里·普拉切特",
+  "year_display": "1981年",
+  "year_sort": 1981,
+  "background": [
+    "Britannica 条目载：《地层》（Strata，1981）是普拉切特在碟形世界系列首卷《魔法的颜色》（1983）之前出版的第二部独立小说（B638）。"
+  ],
+  "outline": [
+    "本书是碟形世界系列开始之前的一部独立小说（B638）。",
+    "两年后系列首卷出版（B638）。",
+    "情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "普拉切特",
+      "identity": "作者",
+      "note": "此书为其早期独立小说（B638）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "独立于碟形世界的早期创作（B638）。"
+  ],
+  "influence": [
+    {
+      "text": "《Terry Pratchett — Encyclopaedia Britannica》（B638）：He published two more stand-alone novels, The Dark Side of the Sun (1976) and Strata (1981), before the first book in his Discworld series, The Colour of Magic, was published in 1983.",
+      "source": "B638"
+    },
+    {
+      "text": "Pratchett continued to work in newspaper journalism and then in public relations throughout the 1970s and most of the ’80s. He published two more stand-alone novels, The Dark Side of the Sun (1976) and Strata (1981), before the first book in his Discworld series, The Colour of Magic, was published in 1983. The series continued with The Light Fantastic (1986), which was quickly followed by Equal Rites (1986) and Mort (1987). In 1987 Pratchett left his office job to become a full-time writer.",
+      "source": "B638"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Strata（1981，B638）。",
+      "中译名为直译暂拟，待核。"
+    ],
+    "order": "可与《太阳的暗面》对读，再接《魔法的颜色》（B638）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B638"
+  ],
+  "year_source": "B638",
+  "author_source": "B638",
+  "related_works": [
+    "bengta_chengbao_de_long",
+    "daoqi",
+    "diexing_shijie"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《地层》",
+    "root": {
+      "label": "1981年"
+    },
+    "children": [
+      {
+        "label": "所属",
+        "sub": "碟形世界之前的独立小说"
+      },
+      {
+        "label": "体裁",
+        "sub": "长篇小说"
+      },
+      {
+        "label": "情节",
+        "sub": "条目未载"
+      },
+      {
+        "label": "后续",
+        "sub": "两年后系列首卷出版"
+      }
+    ]
+  }
+}

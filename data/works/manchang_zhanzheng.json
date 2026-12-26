@@ -1,0 +1,93 @@
+{
+  "id": "manchang_zhanzheng",
+  "title": "漫长战争",
+  "original_title": "The Long War（与 Stephen Baxter 合著）",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "长篇小说（科幻）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "pulaqiete",
+  "author_name": "特里·普拉切特",
+  "year_display": "2013年",
+  "year_sort": 2013,
+  "background": [
+    "Britannica 条目载：《漫长战争》（The Long War，2013；亦与 Stephen Baxter 合著）承接《漫长地球》，同写人类能够进入众多平行地球这一发现所带来的种种后果（B638）。"
+  ],
+  "outline": [
+    "本书是《漫长地球》的续作（B638）。",
+    "两书同写平行地球之发现所带来的后果（B638）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "斯蒂芬·巴克斯特",
+      "identity": "合著者",
+      "note": "与普拉切特合写《漫长地球》与《漫长战争》（B638）"
+    }
+  ],
+  "themes": [
+    "平行世界的开辟及其后果（B638）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Terry Pratchett — Encyclopaedia Britannica》（B638）：The Long Earth (2012; with Stephen Baxter) and The Long War (2013; also with Baxter) concern the ramifications of the discovery that humans can access numerous parallel Earths.",
+      "source": "B638"
+    },
+    {
+      "text": "In addition to those in the Discworld universe, Pratchett published several other novels for children, notably the Bromeliad trilogy (1989–90), about four-inch-high aliens living on Earth, and the Johnny Maxwell trilogy (1992–96), about a young video game aficionado who finds himself in fantastic situations. Dodger (2012) relays the adventures of a young man in Victorian London, where he encounters a Dickensian array of characters—among them Charles Dickens himself. The Long Earth (2012; with Stephen Baxter) and The Long War (2013; also with Baxter) concern the ramifications of the discovery that humans can access numerous parallel Earths. Dragons at Crumbling Castle (2014) was a collection of comic children’s stories about a young boy’s attempts to defeat a group of dragons.",
+      "source": "B638"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Long War（2013，B638）。",
+      "中译名为直译暂拟，待核。"
+    ],
+    "order": "上承《漫长地球》（B638）。"
+  },
+  "pending": [
+    "条目仅载一句，本页多为存目式导读。",
+    "中译名为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B638"
+  ],
+  "year_source": "B638",
+  "author_source": "B638",
+  "related_works": [
+    "bengta_chengbao_de_long",
+    "daoqi",
+    "diceng"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《漫长战争》",
+    "steps": [
+      {
+        "title": "前作",
+        "text": "《漫长地球》（2012）"
+      },
+      {
+        "title": "合著",
+        "text": "斯蒂芬·巴克斯特"
+      },
+      {
+        "title": "前提",
+        "text": "多个平行地球"
+      },
+      {
+        "title": "所写",
+        "text": "这一发现的种种后果"
+      }
+    ]
+  }
+}

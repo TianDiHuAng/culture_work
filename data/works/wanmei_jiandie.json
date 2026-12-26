@@ -1,0 +1,94 @@
+{
+  "id": "wanmei_jiandie",
+  "title": "完美间谍",
+  "original_title": "A Perfect Spy（1987 年迷你剧）",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "lekalei",
+  "author_name": "约翰·勒卡雷",
+  "year_display": "1986年",
+  "year_sort": 1986,
+  "background": [
+    "Britannica 条目载：《完美间谍》（A Perfect Spy，1986；1987 年迷你剧）列于勒卡雷的后期小说，是“一个双面间谍的故事”（B637）。"
+  ],
+  "outline": [
+    "此书写一个双面间谍的故事（B637）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "双面间谍",
+      "identity": "主人公",
+      "note": "条目仅称此书为其故事，未载姓名（B637）"
+    }
+  ],
+  "themes": [
+    "双面间谍的身份与忠诚（B637）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《John le Carré — Encyclopaedia Britannica》（B637）：Le Carré’s later novels include A Perfect Spy (1986; miniseries 1987), the story of a double agent; The Russia House (1989; film 1990); The Secret Pilgrim (1991); The Night Manager (1993; television miniseries 2016); and Our Game (1995), set after the collapse of the Soviet Union.",
+      "source": "B637"
+    },
+    {
+      "text": "After a string of moderately received novels, le Carré returned to his original protagonist with Tinker, Tailor, Soldier, Spy (1974; television miniseries 1979; film 2011), the first in a trilogy centred on Smiley and his nemesis, the Soviet master spy Karla. Their struggle was continued in The Honourable Schoolboy (1977) and culminated in Smiley’s People (1979; television miniseries 1982) with a successful attempt by Smiley to force Karla’s defection to the West. In The Little Drummer Girl (1983; film 1984; television miniseries 2018) a young actress is persuaded by the Israeli secret service to infiltrate a Palestinian terrorist group. Le Carré’s later novels include A Perfect Spy (1986; miniseries 1987), the story of a double agent; The Russia House (1989; film 1990); The Secret Pilgrim (1991); The Night Manager (1993; television miniseries 2016); and Our Game (1995), set after the collapse of the Soviet Union.",
+      "source": "B637"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 A Perfect Spy（1986，B637）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与《柏林谍影》对读，同为孤独的间谍形象（B637）。"
+  },
+  "pending": [
+    "条目仅载一句，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B637"
+  ],
+  "year_source": "B637",
+  "author_source": "B637",
+  "related_works": [
+    "bolin_dieying",
+    "buxiu_de_yuanting",
+    "changshang_benpao_de_tegong"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《完美间谍》",
+    "root": {
+      "label": "1986年"
+    },
+    "children": [
+      {
+        "label": "题材",
+        "sub": "双面间谍的故事"
+      },
+      {
+        "label": "改编",
+        "sub": "1987年迷你剧"
+      },
+      {
+        "label": "所属",
+        "sub": "后期小说之一"
+      },
+      {
+        "label": "情节",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

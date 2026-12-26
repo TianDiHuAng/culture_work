@@ -1,0 +1,99 @@
+{
+  "id": "shijie_zhijian",
+  "title": "世界之间",
+  "original_title": "InterWorld（与 Michael Reaves 合著）",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说（青少年）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "gaiman",
+  "author_name": "尼尔·盖曼",
+  "year_display": "2007年",
+  "year_sort": 2007,
+  "background": [
+    "Britannica 条目载：《世界之间》（InterWorld，2007；与 Michael Reaves 合著）是一部青少年小说，中心是一个能在不同版本的地球之间穿梭的少年，他必须应付企图控制这些世界的魔力（B639）。",
+    "这个故事最初是作为电视剧构想出来的，但从未被采用（B639）。"
+  ],
+  "outline": [
+    "主人公是一个少年，能在不同版本的地球之间旅行（B639）。",
+    "他必须应付企图控制这些地球的魔力（B639）。",
+    "其余情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "少年",
+      "identity": "主人公",
+      "note": "能在不同版本的地球之间穿梭，条目未载姓名（B639）"
+    },
+    {
+      "name": "迈克尔·里夫斯",
+      "identity": "合著者",
+      "note": "与盖曼合写此书（B639）"
+    }
+  ],
+  "themes": [
+    "平行世界之间的穿梭（B639）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Neil Gaiman — Encyclopaedia Britannica》（B639）：InterWorld (2007; with Michael Reaves) is a young adult novel centering on a teenager who can travel between different versions of Earth and must deal with magical forces seeking to control them. The story had initially been conceived as a television show but was never picked up.",
+      "source": "B639"
+    },
+    {
+      "text": "Two sequels, The Silver Dream (2013) and Eternity’s Wheel (2015), were conceptualized by Gaiman and Reaves and written by Reaves and his daughter Mallory.",
+      "source": "B639"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 InterWorld（2007，B639）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "三部曲之首，接《银色梦境》《永恒之轮》（B639）。"
+  },
+  "pending": [
+    "条目仅载一句，本页多为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B639"
+  ],
+  "year_source": "B639",
+  "author_source": "B639",
+  "related_works": [
+    "anaxi_nanhai",
+    "baoli_anjian",
+    "beiou_shenhua"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《世界之间》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "青少年小说"
+      },
+      {
+        "title": "合著",
+        "text": "迈克尔·里夫斯"
+      },
+      {
+        "title": "主角",
+        "text": "能穿梭多个地球的少年"
+      },
+      {
+        "title": "由来",
+        "text": "原为电视剧构想"
+      }
+    ]
+  }
+}

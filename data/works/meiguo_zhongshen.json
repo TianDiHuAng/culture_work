@@ -1,0 +1,102 @@
+{
+  "id": "meiguo_zhongshen",
+  "title": "美国众神",
+  "original_title": "American Gods",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "gaiman",
+  "author_name": "尼尔·盖曼",
+  "year_display": "2001年",
+  "year_sort": 2001,
+  "background": [
+    "Britannica 条目载：《美国众神》（American Gods，2001）是盖曼的代表作之一，出版后登上畅销榜，获雨果奖最佳长篇（B639）。",
+    "《阿纳西男孩》（2006）重访此书引入的部分人物（B639）。",
+    "2017 年，布莱恩·富勒与迈克尔·格林把一部华美而广受好评的改编剧集带上 Starz 有线电视网（B639）。"
+  ],
+  "outline": [
+    "此书出版后登上畅销榜，获雨果奖最佳长篇（B639）。",
+    "《阿纳西男孩》后来重访此书引入的部分人物（B639）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "尼尔·盖曼",
+      "identity": "作者",
+      "note": "此书为其代表作之一（B639）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅载其畅销、获奖与改编。"
+  ],
+  "influence": [
+    {
+      "text": "《Neil Gaiman — Encyclopaedia Britannica》（B639）：Gaiman also topped best-seller lists with his novels Good Omens (with Terry Pratchett, 1990), Neverwhere (1996), Stardust (1999; film 2007), and American Gods and with his children’s book Coraline (film 2009). The latter two works won the Hugo and the Nebula Award in the best novel and best novella categories, respectively.",
+      "source": "B639"
+    },
+    {
+      "text": "Neil Gaiman (born November 10, 1960, Portchester, Hampshire, England) is a British writer who earned critical praise and popular success with richly imagined fantasy tales that frequently feature a darkly humorous tone. His notable works include the comic book series Black Orchid (1988) and The Sandman (1989) and the novels American Gods (2001), Coraline (2002), and The Graveyard Book (2008).",
+      "source": "B639"
+    },
+    {
+      "text": "Bryan Fuller and Michael Green brought a lush, critically acclaimed adaptation of American Gods to the Starz cable network in 2017. Gaiman adapted Good Omens as a miniseries that premiered on Amazon in 2019, featuring David Tennant, Michael Sheen, Jon Hamm, and Miranda Richardson. In 2022 Netflix debuted a TV series based on The Sandman.",
+      "source": "B639"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 American Gods（2001，B639）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可接《阿纳西男孩》阅读（B639）。"
+  },
+  "pending": [
+    "条目仅载畅销、获奖与改编，未载情节，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B639"
+  ],
+  "year_source": "B639",
+  "author_source": "B639",
+  "related_works": [
+    "anaxi_nanhai",
+    "baoli_anjian",
+    "beiou_shenhua"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《美国众神》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "出版",
+        "text": "2001年"
+      },
+      {
+        "title": "奖项",
+        "text": "雨果奖最佳长篇"
+      },
+      {
+        "title": "续响",
+        "text": "《阿纳西男孩》重访其人物"
+      },
+      {
+        "title": "改编",
+        "text": "2017年Starz剧集"
+      }
+    ]
+  }
+}

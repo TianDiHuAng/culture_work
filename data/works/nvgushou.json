@@ -1,0 +1,92 @@
+{
+  "id": "nvgushou",
+  "title": "女鼓手",
+  "original_title": "The Little Drummer Girl（1984 年电影；2018 年电视迷你剧）",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "lekalei",
+  "author_name": "约翰·勒卡雷",
+  "year_display": "1983年",
+  "year_sort": 1983,
+  "background": [
+    "Britannica 条目载：《女鼓手》（The Little Drummer Girl，1983；1984 年电影；2018 年电视迷你剧）写一名年轻女演员被以色列秘密情报机构说服，去渗透一个巴勒斯坦恐怖组织（B637）。"
+  ],
+  "outline": [
+    "一位年轻女演员被以色列秘密情报机构说服（B637）。",
+    "她的任务是渗透一个巴勒斯坦恐怖组织（B637）。",
+    "其余情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "年轻女演员",
+      "identity": "主人公",
+      "note": "被以色列秘密情报机构说服去渗透巴勒斯坦恐怖组织，条目未载姓名（B637）"
+    }
+  ],
+  "themes": [
+    "渗透与身份的表演：由演员充当内线（B637）。",
+    "以巴冲突背景下的谍战（B637）。"
+  ],
+  "influence": [
+    {
+      "text": "《John le Carré — Encyclopaedia Britannica》（B637）：In The Little Drummer Girl (1983; film 1984; television miniseries 2018) a young actress is persuaded by the Israeli secret service to infiltrate a Palestinian terrorist group.",
+      "source": "B637"
+    },
+    {
+      "text": "After a string of moderately received novels, le Carré returned to his original protagonist with Tinker, Tailor, Soldier, Spy (1974; television miniseries 1979; film 2011), the first in a trilogy centred on Smiley and his nemesis, the Soviet master spy Karla. Their struggle was continued in The Honourable Schoolboy (1977) and culminated in Smiley’s People (1979; television miniseries 1982) with a successful attempt by Smiley to force Karla’s defection to the West. In The Little Drummer Girl (1983; film 1984; television miniseries 2018) a young actress is persuaded by the Israeli secret service to infiltrate a Palestinian terrorist group. Le Carré’s later novels include A Perfect Spy (1986; miniseries 1987), the story of a double agent; The Russia House (1989; film 1990); The Secret Pilgrim (1991); The Night Manager (1993; television miniseries 2016); and Our Game (1995), set after the collapse of the Soviet Union.",
+      "source": "B637"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Little Drummer Girl（1983，B637）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与史迈利三部曲对读，见作者由冷战题材转向中东题材（B637）。"
+  },
+  "pending": [
+    "条目仅载一句，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B637"
+  ],
+  "year_source": "B637",
+  "author_source": "B637",
+  "related_works": [
+    "bolin_dieying",
+    "buxiu_de_yuanting",
+    "changshang_benpao_de_tegong"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《女鼓手》",
+    "steps": [
+      {
+        "title": "人物",
+        "text": "一位年轻女演员"
+      },
+      {
+        "title": "说服方",
+        "text": "以色列秘密情报机构"
+      },
+      {
+        "title": "任务",
+        "text": "渗透巴勒斯坦恐怖组织"
+      },
+      {
+        "title": "改编",
+        "text": "1984年电影、2018年剧集"
+      }
+    ]
+  }
+}

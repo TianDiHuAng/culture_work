@@ -1,0 +1,94 @@
+{
+  "id": "beiou_shenhua",
+  "title": "北欧神话",
+  "original_title": "Norse Mythology",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "神话重述",
+  "genre_group": "故事集",
+  "language": "英语",
+  "author_id": "gaiman",
+  "author_name": "尼尔·盖曼",
+  "year_display": "2017年",
+  "year_sort": 2017,
+  "background": [
+    "Britannica 条目载：2017 年盖曼在《北欧神话》（Norse Mythology）中对北欧神话作了一种新颖的演绎（B639）。"
+  ],
+  "outline": [
+    "此书是对北欧神话的演绎（B639）。",
+    "条目称其演绎是“新颖的”（a novel interpretation）；具体内容未载。"
+  ],
+  "characters": [
+    {
+      "name": "尼尔·盖曼",
+      "identity": "作者",
+      "note": "此书为其 2017 年之作（B639）"
+    }
+  ],
+  "themes": [
+    "古老神话的现代重述（B639）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Neil Gaiman — Encyclopaedia Britannica》（B639）：Trigger Warning: Short Fictions and Disturbances (2015) is a collection of brief tales, many of which reference or sprung from the work of other authors and artists. In 2017 Gaiman offered a novel interpretation of Norse myths in Norse Mythology.",
+      "source": "B639"
+    },
+    {
+      "text": "Gaiman returned to the Sandman mythos for the first time in a decade with The Sandman: Overture (2013–15), a lushly illustrated limited series that features art by J.H. Williams III and a story that explores the events that took place prior to the first Sandman tale. Trigger Warning: Short Fictions and Disturbances (2015) is a collection of brief tales, many of which reference or sprung from the work of other authors and artists. In 2017 Gaiman offered a novel interpretation of Norse myths in Norse Mythology.",
+      "source": "B639"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Norse Mythology（2017，B639）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与《触发警告》对读，同见作者对既有材料的重写（B639）。"
+  },
+  "pending": [
+    "条目仅载一句，本页为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B639"
+  ],
+  "year_source": "B639",
+  "author_source": "B639",
+  "related_works": [
+    "anaxi_nanhai",
+    "baoli_anjian",
+    "chedao_jintou_de_haiyang"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《北欧神话》",
+    "root": {
+      "label": "2017年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "神话重述"
+      },
+      {
+        "label": "所写",
+        "sub": "北欧神话"
+      },
+      {
+        "label": "手法",
+        "sub": "新颖的演绎"
+      },
+      {
+        "label": "细节",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

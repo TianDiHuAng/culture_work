@@ -1,0 +1,96 @@
+{
+  "id": "fengli_sanbuqu",
+  "title": "凤梨三部曲",
+  "original_title": "The Bromeliad trilogy",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说（三部曲）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "pulaqiete",
+  "author_name": "特里·普拉切特",
+  "year_display": "1989—1990年",
+  "year_sort": 1989,
+  "background": [
+    "Britannica 条目载：除碟形世界的作品外，普拉切特还写有多部儿童小说，著名的有凤梨三部曲（the Bromeliad trilogy，1989—90），写四英寸高的外星人生活在地球上（B638）。"
+  ],
+  "outline": [
+    "三部曲写生活在地球上的外星人，身高只有四英寸（B638）。",
+    "各卷情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "四英寸高的外星人",
+      "identity": "主人公",
+      "note": "生活在地球上，条目未载姓名（B638）"
+    }
+  ],
+  "themes": [
+    "微小的外来者在人类世界中的生活（B638）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Terry Pratchett — Encyclopaedia Britannica》（B638）：In addition to those in the Discworld universe, Pratchett published several other novels for children, notably the Bromeliad trilogy (1989–90), about four-inch-high aliens living on Earth, and the Johnny Maxwell trilogy (1992–96), about a young video game aficionado who finds himself in fantastic situations.",
+      "source": "B638"
+    },
+    {
+      "text": "In addition to those in the Discworld universe, Pratchett published several other novels for children, notably the Bromeliad trilogy (1989–90), about four-inch-high aliens living on Earth, and the Johnny Maxwell trilogy (1992–96), about a young video game aficionado who finds himself in fantastic situations. Dodger (2012) relays the adventures of a young man in Victorian London, where he encounters a Dickensian array of characters—among them Charles Dickens himself. The Long Earth (2012; with Stephen Baxter) and The Long War (2013; also with Baxter) concern the ramifications of the discovery that humans can access numerous parallel Earths. Dragons at Crumbling Castle (2014) was a collection of comic children’s stories about a young boy’s attempts to defeat a group of dragons.",
+      "source": "B638"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 the Bromeliad trilogy（1989—90，B638）。",
+      "中译名为直译暂拟，待核。"
+    ],
+    "order": "可与约翰尼·麦克斯韦尔三部曲对读（B638）。"
+  },
+  "pending": [
+    "条目仅载一句描述，本页多为存目式导读。",
+    "三部曲各卷的名称条目未载。",
+    "中译名为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B638"
+  ],
+  "year_source": "B638",
+  "author_source": "B638",
+  "related_works": [
+    "bengta_chengbao_de_long",
+    "daoqi",
+    "diceng"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《凤梨三部曲》",
+    "root": {
+      "label": "1989年起"
+    },
+    "children": [
+      {
+        "label": "读者",
+        "sub": "儿童小说"
+      },
+      {
+        "label": "人物",
+        "sub": "四英寸高的外星人"
+      },
+      {
+        "label": "地点",
+        "sub": "生活在地球上"
+      },
+      {
+        "label": "之外",
+        "sub": "不属于碟形世界"
+      }
+    ]
+  }
+}

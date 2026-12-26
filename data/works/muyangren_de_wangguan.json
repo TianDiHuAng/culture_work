@@ -1,0 +1,97 @@
+{
+  "id": "muyangren_de_wangguan",
+  "title": "牧羊人的王冠",
+  "original_title": "The Shepherd’s Crown",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "pulaqiete",
+  "author_name": "特里·普拉切特",
+  "year_display": "2015年",
+  "year_sort": 2015,
+  "background": [
+    "Britannica 条目载：普拉切特 2015 年去世，他最后一部碟形世界小说《牧羊人的王冠》（The Shepherd’s Crown）同年稍后出版（B638）。",
+    "2017 年，按照他的意愿，未完成的作品被销毁——存有多达 10 部未完成小说的电脑硬盘先被蒸汽压路机碾碎，再送入碎石机（B638）。"
+  ],
+  "outline": [
+    "本书是碟形世界的最后一卷（B638）。",
+    "在作者去世的 2015 年稍后出版（B638）。",
+    "情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "普拉切特",
+      "identity": "作者",
+      "note": "本书为其最后一部碟形世界小说（B638）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "一个系列的终卷（B638）。"
+  ],
+  "influence": [
+    {
+      "text": "《Terry Pratchett — Encyclopaedia Britannica》（B638）：He died in 2015, and his final Discworld book, The Shepherd’s Crown, was published later that year.",
+      "source": "B638"
+    },
+    {
+      "text": "In 2007 Pratchett was diagnosed with posterior cortical atrophy, a variant of early-onset Alzheimer disease. He subsequently became an outspoken advocate for Alzheimer research and awareness, donating $1 million to the cause and appearing in a 2009 BBC documentary about his life with the disease. Although his illness affected his ability to read and write, Pratchett continued to regularly publish books, and in 2010 he became an adjunct professor of English at the University of Dublin. A Slip of the Keyboard (2014) amalgamated some of his earlier nonfiction writings with musings on his Alzheimer diagnosis and invectives about contemporary social ills. He died in 2015, and his final Discworld book, The Shepherd’s Crown, was published later that year. In 2017, as per Pratchett’s wishes, his uncompleted works were destroyed—his computer hard drive, which contained as many as 10 unfinished novels, was smashed by a steamroller and then run through a stone crusher.",
+      "source": "B638"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Shepherd’s Crown（2015，B638）。",
+      "中译名为直译暂拟，待核。"
+    ],
+    "order": "碟形世界终卷，宜在读过系列各卷之后读（B638）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B638"
+  ],
+  "year_source": "B638",
+  "author_source": "B638",
+  "related_works": [
+    "bengta_chengbao_de_long",
+    "daoqi",
+    "diceng"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《牧羊人的王冠》",
+    "root": {
+      "label": "2015年"
+    },
+    "children": [
+      {
+        "label": "系列",
+        "sub": "碟形世界终卷"
+      },
+      {
+        "label": "出版",
+        "sub": "作者去世当年稍后"
+      },
+      {
+        "label": "体裁",
+        "sub": "长篇小说"
+      },
+      {
+        "label": "情节",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

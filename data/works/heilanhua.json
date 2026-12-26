@@ -1,0 +1,98 @@
+{
+  "id": "heilanhua",
+  "title": "黑兰花",
+  "original_title": "Black Orchid",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "漫画系列",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "gaiman",
+  "author_name": "尼尔·盖曼",
+  "year_display": "1988年",
+  "year_sort": 1988,
+  "background": [
+    "Britannica 条目载：盖曼与戴夫·麦基恩向 DC Comics 提交故事与画稿方案，结果是迷你系列《黑兰花》（Black Orchid，1988），它助成了 1980 年代末 DC 的气象（B639）。",
+    "条目把它与阿兰·摩尔的《守望者》（1986—87）、《沼泽怪物》（1983—87）以及弗兰克·米勒在《黑暗骑士归来》（1986）中对蝙蝠侠的冷硬演绎并列，称其成功表明写给成人读者的黑暗成熟故事是有市场的（B639）。"
+  ],
+  "outline": [
+    "此书是盖曼与麦基恩向 DC Comics 提交方案后产生的迷你系列（B639）。",
+    "它的成功与阿兰·摩尔、弗兰克·米勒的作品一道，表明成人向的黑暗成熟故事有市场（B639）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "戴夫·麦基恩",
+      "identity": "合作者",
+      "note": "与盖曼共同提交方案（B639）"
+    }
+  ],
+  "themes": [
+    "成人向漫画的市场（B639）。",
+    "条目未载作品主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Neil Gaiman — Encyclopaedia Britannica》（B639）：They submitted story and art treatments to DC Comics, and the result was Black Orchid, a miniseries that helped establish the atmosphere for the DC renaissance of the late 1980s.",
+      "source": "B639"
+    },
+    {
+      "text": "Along with Alan Moore’s work on Watchmen (1986–87) and Swamp Thing (1983–87) and Frank Miller’s gritty interpretation of Batman in The Dark Knight Returns (1986), the success of Black Orchid showed that a market existed for dark mature stories written for an adult audience. That became even clearer with the launch of The Sandman in 1989.",
+      "source": "B639"
+    },
+    {
+      "text": "Neil Gaiman (born November 10, 1960, Portchester, Hampshire, England) is a British writer who earned critical praise and popular success with richly imagined fantasy tales that frequently feature a darkly humorous tone. His notable works include the comic book series Black Orchid (1988) and The Sandman (1989) and the novels American Gods (2001), Coraline (2002), and The Graveyard Book (2008).",
+      "source": "B639"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Black Orchid（DC Comics 迷你系列，1988，B639）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可接《睡魔》（1989 年创刊），见同一路线的展开（B639）。"
+  },
+  "pending": [
+    "条目仅载出版背景与意义，本页多为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B639"
+  ],
+  "year_source": "B639",
+  "author_source": "B639",
+  "related_works": [
+    "anaxi_nanhai",
+    "baoli_anjian",
+    "beiou_shenhua"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《黑兰花》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "DC漫画迷你系列"
+      },
+      {
+        "title": "合作",
+        "text": "与戴夫·麦基恩"
+      },
+      {
+        "title": "背景",
+        "text": "1980年代末DC新生"
+      },
+      {
+        "title": "意义",
+        "text": "成人向黑暗故事有市场"
+      }
+    ]
+  }
+}

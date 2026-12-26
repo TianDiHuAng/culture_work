@@ -1,0 +1,96 @@
+{
+  "id": "one_six_zero_two",
+  "title": "1602",
+  "original_title": "1602",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "漫画系列",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "gaiman",
+  "author_name": "尼尔·盖曼",
+  "year_display": "2004年",
+  "year_sort": 2004,
+  "background": [
+    "Britannica 条目载：2004 年盖曼为漫威漫画（Marvel Comics）创作《1602》，故事重新诠释漫威的经典超级英雄，是他自 1990 年代初参与《奇迹人》（Marvelman，美国名 Miracleman）以来首次进入超级英雄题材（B639）。",
+    "《1602》是当年最畅销的漫画之一，其收益被用来资助盖曼最终成功的努力——使 Marvelman 摆脱自 1998 年起缠住它的版权问题（B639）。"
+  ],
+  "outline": [
+    "故事重新诠释漫威的经典超级英雄（B639）。",
+    "此书是盖曼重返超级英雄题材之作（B639）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "尼尔·盖曼",
+      "identity": "作者",
+      "note": "为漫威漫画创作此书（B639）"
+    }
+  ],
+  "themes": [
+    "超级英雄的另类演绎（B639）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Neil Gaiman — Encyclopaedia Britannica》（B639）：In 2004 Gaiman penned 1602 for Marvel Comics. The story reinterprets classic Marvel superheroes and marked Gaiman’s first foray into the superhero genre since his run on the critically acclaimed but legally troubled Marvelman (known in the United States as Miracleman) in the early 1990s.",
+      "source": "B639"
+    },
+    {
+      "text": "Fittingly, the proceeds from 1602, one of that year’s best-selling comics, were used to finance Gaiman’s ultimately successful effort to free Marvelman from the copyright issues that had entangled it since 1998.",
+      "source": "B639"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 1602（Marvel Comics，2004，B639）。"
+    ],
+    "order": "可与《睡魔》对读，见作者在主流漫画两大出版社之间的写作（B639）。"
+  },
+  "pending": [
+    "《奇迹人》为 Marvelman 的直译暂拟名，待核。",
+    "条目仅载题材与背景，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B639"
+  ],
+  "year_source": "B639",
+  "author_source": "B639",
+  "related_works": [
+    "anaxi_nanhai",
+    "baoli_anjian",
+    "beiou_shenhua"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《1602》",
+    "root": {
+      "label": "2004年"
+    },
+    "children": [
+      {
+        "label": "出版",
+        "sub": "漫威漫画"
+      },
+      {
+        "label": "所为",
+        "sub": "重释漫威经典超级英雄"
+      },
+      {
+        "label": "成绩",
+        "sub": "当年最畅销漫画之一"
+      },
+      {
+        "label": "收益",
+        "sub": "用于替旧作解脱版权纠纷"
+      }
+    ]
+  }
+}

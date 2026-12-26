@@ -1,0 +1,95 @@
+{
+  "id": "women_de_youxi",
+  "title": "我们的游戏",
+  "original_title": "Our Game",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "lekalei",
+  "author_name": "约翰·勒卡雷",
+  "year_display": "1995年",
+  "year_sort": 1995,
+  "background": [
+    "Britannica 条目载：《我们的游戏》（Our Game，1995）列于勒卡雷的后期小说，以苏联解体之后为背景（B637）。"
+  ],
+  "outline": [
+    "本书以苏联解体之后为背景（B637）。",
+    "情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "勒卡雷",
+      "identity": "作者",
+      "note": "本书为其后期小说之一（B637）"
+    }
+  ],
+  "themes": [
+    "冷战终结之后的间谍（B637）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《John le Carré — Encyclopaedia Britannica》（B637）：Le Carré’s later novels include A Perfect Spy (1986; miniseries 1987), the story of a double agent; The Russia House (1989; film 1990); The Secret Pilgrim (1991); The Night Manager (1993; television miniseries 2016); and Our Game (1995), set after the collapse of the Soviet Union.",
+      "source": "B637"
+    },
+    {
+      "text": "After a string of moderately received novels, le Carré returned to his original protagonist with Tinker, Tailor, Soldier, Spy (1974; television miniseries 1979; film 2011), the first in a trilogy centred on Smiley and his nemesis, the Soviet master spy Karla. Their struggle was continued in The Honourable Schoolboy (1977) and culminated in Smiley’s People (1979; television miniseries 1982) with a successful attempt by Smiley to force Karla’s defection to the West. In The Little Drummer Girl (1983; film 1984; television miniseries 2018) a young actress is persuaded by the Israeli secret service to infiltrate a Palestinian terrorist group. Le Carré’s later novels include A Perfect Spy (1986; miniseries 1987), the story of a double agent; The Russia House (1989; film 1990); The Secret Pilgrim (1991); The Night Manager (1993; television miniseries 2016); and Our Game (1995), set after the collapse of the Soviet Union.",
+      "source": "B637"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Our Game（1995，B637）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与冷战时期的史迈利三部曲对读，见时代背景的转换（B637）。"
+  },
+  "pending": [
+    "条目仅载书名、年份与背景，本页多为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B637"
+  ],
+  "year_source": "B637",
+  "author_source": "B637",
+  "related_works": [
+    "bolin_dieying",
+    "buxiu_de_yuanting",
+    "changshang_benpao_de_tegong"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《我们的游戏》",
+    "root": {
+      "label": "1995年"
+    },
+    "children": [
+      {
+        "label": "背景",
+        "sub": "苏联解体之后"
+      },
+      {
+        "label": "所属",
+        "sub": "后期小说之一"
+      },
+      {
+        "label": "体裁",
+        "sub": "长篇小说"
+      },
+      {
+        "label": "情节",
+        "sub": "条目仅载背景"
+      }
+    ]
+  }
+}

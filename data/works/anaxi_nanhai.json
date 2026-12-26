@@ -1,0 +1,96 @@
+{
+  "id": "anaxi_nanhai",
+  "title": "阿纳西男孩",
+  "original_title": "Anansi Boys",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "gaiman",
+  "author_name": "尼尔·盖曼",
+  "year_display": "2006年",
+  "year_sort": 2006,
+  "background": [
+    "Britannica 条目载：《阿纳西男孩》（Anansi Boys，2006）重访《美国众神》引入的部分人物，一出版便居于《纽约时报》畅销榜榜首（B639）。",
+    "2025 年 1 月，Dark Horse Comics 宣布停止出版据本书改编的漫画系列（B639）。"
+  ],
+  "outline": [
+    "此书重访《美国众神》引入的部分人物（B639）。",
+    "出版后即居《纽约时报》畅销榜榜首（B639）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "尼尔·盖曼",
+      "identity": "作者",
+      "note": "此书为其 2006 年的小说（B639）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "对前作人物世界的再访（B639）。"
+  ],
+  "influence": [
+    {
+      "text": "《Neil Gaiman — Encyclopaedia Britannica》（B639）：Anansi Boys (2006) revisits some of the characters introduced in American Gods, and it debuted at the top of The New York Times best-seller list.",
+      "source": "B639"
+    },
+    {
+      "text": "In January 2025 an article in New York magazine provided more details on the assault allegations. Gaiman released another statement denying that he had engaged in nonconsensual sexual interactions. That same month Dark Horse Comics announced that it was halting further publication of a comic book series based on Anansi Boys; the publisher W.W. Norton also announced that it would no longer work with Gaiman or publish his works.",
+      "source": "B639"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Anansi Boys（2006，B639）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "宜在《美国众神》之后读（B639）。"
+  },
+  "pending": [
+    "条目仅载一句，本页为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B639"
+  ],
+  "year_source": "B639",
+  "author_source": "B639",
+  "related_works": [
+    "baoli_anjian",
+    "beiou_shenhua",
+    "chedao_jintou_de_haiyang"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《阿纳西男孩》",
+    "root": {
+      "label": "2006年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "长篇小说"
+      },
+      {
+        "label": "关系",
+        "sub": "重访《美国众神》人物"
+      },
+      {
+        "label": "成绩",
+        "sub": "一出版即居畅销榜榜首"
+      },
+      {
+        "label": "细节",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

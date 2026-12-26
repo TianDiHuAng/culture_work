@@ -1,0 +1,106 @@
+{
+  "id": "bolin_dieying",
+  "title": "柏林谍影",
+  "original_title": "The Spy Who Came In from the Cold",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "lekalei",
+  "author_name": "约翰·勒卡雷",
+  "year_display": "1963年",
+  "year_sort": 1963,
+  "background": [
+    "Britannica 条目载：勒卡雷的第三部小说《柏林谍影》（The Spy Who Came In from the Cold）于 1963 年出版，为他带来突破（B637）。",
+    "此书极受欢迎，1965 年改编为极成功的电影；勒卡雷后来的许多作品也同样被改编（B637）。"
+  ],
+  "outline": [
+    "主角是上了年纪的英国情报员亚历克·利马斯，奉命去败坏一名东德官员的名声（B637）。",
+    "与小说中常见的光鲜间谍不同，利马斯孤独而被疏离，既没有可敬的职业，也没有社会地位（B637）。",
+    "结局条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "亚历克·利马斯",
+      "identity": "主角",
+      "note": "上了年纪的英国情报员，受命去败坏一名东德官员的名声；孤独、被疏离，无可敬的职业与安身之处（B637）"
+    },
+    {
+      "name": "东德官员",
+      "identity": "目标",
+      "note": "利马斯奉命要败坏其名声的人物，条目未载姓名（B637）"
+    }
+  ],
+  "themes": [
+    "孤独与疏离：间谍既无可敬的职业，也无处安身（B637）。",
+    "间谍形象的反写：不同于小说中惯常的光鲜间谍（B637）。"
+  ],
+  "influence": [
+    {
+      "text": "《John le Carré — Encyclopaedia Britannica》（B637）：Le Carré’s breakthrough came with his third novel, The Spy Who Came In from the Cold (1963), which centred on Alec Leamas, an aging British intelligence agent ordered to discredit an East German official.",
+      "source": "B637"
+    },
+    {
+      "text": "Unlike the usual glamorous spies of fiction, Leamas is a lonely and alienated man, without a respectable career or a place in society. Immensely popular, the book was adapted into a highly successful film (1965), as were many of le Carré’s later works.",
+      "source": "B637"
+    },
+    {
+      "text": "Educated abroad and at the University of Oxford, le Carré taught French and Latin at Eton College from 1956 to 1958. In 1959 he became a member of the British foreign service in West Germany and continued with the agency until 1964. During this time he began writing novels, and in 1961 his first book, Call for the Dead (filmed as The Deadly Affair, 1966), was published. More a detective story than a spy story, it introduced the shrewd but self-effacing intelligence agent George Smiley, who became le Carré’s best-known character and was featured in several later works. Le Carré’s breakthrough came with his third novel, The Spy Who Came In from the Cold (1963), which centred on Alec Leamas, an aging British intelligence agent ordered to discredit an East German official. Unlike the usual glamorous spies of fiction, Leamas is a lonely and alienated man, without a respectable career or a place in society. Immensely popular, the book was adapted into a highly successful film (1965), as were many of le Carré’s later works.",
+      "source": "B637"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Spy Who Came In from the Cold（1963，B637）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与《间谍的遗产》对读，后者重访此书（B637）。"
+  },
+  "pending": [
+    "中译名《柏林谍影》为通行译名，另有他译，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B637"
+  ],
+  "year_source": "B637",
+  "author_source": "B637",
+  "related_works": [
+    "buxiu_de_yuanting",
+    "changshang_benpao_de_tegong",
+    "eluosi_dasha"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《柏林谍影》",
+    "steps": [
+      {
+        "title": "主角",
+        "text": "老练特工亚历克·利马斯"
+      },
+      {
+        "title": "任务",
+        "text": "受命败坏东德官员名声"
+      },
+      {
+        "title": "气质",
+        "text": "孤独而与社会疏离"
+      },
+      {
+        "title": "反响",
+        "text": "极受欢迎"
+      },
+      {
+        "title": "改编",
+        "text": "1965年电影大获成功"
+      }
+    ]
+  }
+}
