@@ -1,0 +1,95 @@
+{
+  "id": "mimi_gongheguo",
+  "title": "秘密共和国",
+  "original_title": "The Secret Commonwealth",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "长篇小说（奇幻）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "puerman",
+  "author_name": "菲利普·普尔曼",
+  "year_display": "2019年",
+  "year_sort": 2019,
+  "background": [
+    "Britannica 条目载：《尘之书》系列的第二本书《秘密共和国》（The Secret Commonwealth）于 2019 年问世（B646）。"
+  ],
+  "outline": [
+    "此书是《尘之书》系列的第二部，2019 年出版（B646）。",
+    "情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "莱拉",
+      "identity": "主人公",
+      "note": "系列延续她的故事（B646）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅列书名与年份。"
+  ],
+  "influence": [
+    {
+      "text": "《Philip Pullman — Encyclopaedia Britannica》（B646）：The second book in the series, The Secret Commonwealth, appeared in 2019, and the third volume, The Rose Field, was published in 2025.",
+      "source": "B646"
+    },
+    {
+      "text": "In 2017 Pullman released La Belle Sauvage, the first of three planned installments in his The Book of Dust series. It continues the story of Lyra, chronicling her life both before and after His Dark Materials. However, rather than describing it as a prequel or sequel, Pullman claimed that The Book of Dust trilogy is an “equel.”",
+      "source": "B646"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Secret Commonwealth（2019，B646）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "上承《美丽的野蛮人》，下接《玫瑰原野》（B646）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B646"
+  ],
+  "year_source": "B646",
+  "author_source": "B646",
+  "related_works": [
+    "baise_meisaidesi",
+    "daocaoren_he_puren",
+    "duanqiao"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《秘密共和国》",
+    "root": {
+      "label": "2019年"
+    },
+    "children": [
+      {
+        "label": "系列",
+        "sub": "尘之书三部曲"
+      },
+      {
+        "label": "次序",
+        "sub": "第二部"
+      },
+      {
+        "label": "体裁",
+        "sub": "长篇小说（奇幻）"
+      },
+      {
+        "label": "情节",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

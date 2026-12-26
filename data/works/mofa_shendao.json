@@ -1,0 +1,95 @@
+{
+  "id": "mofa_shendao",
+  "title": "魔法神刀",
+  "original_title": "The Subtle Knife",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "长篇小说（奇幻）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "puerman",
+  "author_name": "菲利普·普尔曼",
+  "year_display": "1997年",
+  "year_sort": 1997,
+  "background": [
+    "Britannica 条目载：三部曲第一卷之后是《魔法神刀》（The Subtle Knife，1997）与《琥珀望远镜》（2000）（B646）。"
+  ],
+  "outline": [
+    "此书是《黑暗物质三部曲》的第二卷，1997 年出版（B646）。",
+    "情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "莱拉",
+      "identity": "主人公",
+      "note": "三部曲的中心人物（B646）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅载其次序与年份。"
+  ],
+  "influence": [
+    {
+      "text": "《Philip Pullman — Encyclopaedia Britannica》（B646）：It was followed by The Subtle Knife (1997) and The Amber Spyglass (2000). The latter volume won the Whitbread Book Award in 2001. Each book was subsequently adapted into a BBC radio play, and the entire trilogy was adapted into two stage plays and performed at London’s National Theatre. A TV series based on the books debuted in 2019. In addition, Pullman wrote a series of companion works centering on various characters featured in the series.",
+      "source": "B646"
+    },
+    {
+      "text": "Pullman then began work on His Dark Materials, which centers on Lyra Belacqua (or Lyra Silvertongue), a young girl who lives in a parallel world ruled by the sinister Church (or Magisterium).",
+      "source": "B646"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Subtle Knife（1997，B646）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "三部曲第二卷，上承《黄金罗盘》（B646）。"
+  },
+  "pending": [
+    "条目仅载次序与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B646"
+  ],
+  "year_source": "B646",
+  "author_source": "B646",
+  "related_works": [
+    "baise_meisaidesi",
+    "daocaoren_he_puren",
+    "duanqiao"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《魔法神刀》",
+    "root": {
+      "label": "1997年"
+    },
+    "children": [
+      {
+        "label": "系列",
+        "sub": "黑暗物质三部曲"
+      },
+      {
+        "label": "次序",
+        "sub": "第二卷"
+      },
+      {
+        "label": "体裁",
+        "sub": "长篇小说（奇幻）"
+      },
+      {
+        "label": "情节",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

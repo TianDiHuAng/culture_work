@@ -1,0 +1,93 @@
+{
+  "id": "jiben_wuhai",
+  "title": "基本无害",
+  "original_title": "Mostly Harmless",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "长篇小说（科幻）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "daogelasi_yadangsi",
+  "author_name": "道格拉斯·亚当斯",
+  "year_display": "1992年",
+  "year_sort": 1992,
+  "background": [
+    "Britannica 条目载：《搭车客指南》系列的五部小说以《基本无害》（Mostly Harmless，1992）为最后一种（B647）。"
+  ],
+  "outline": [
+    "此书是五部小说中的第五部，1992 年出版（B647）。",
+    "情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "倒霉的主人公",
+      "identity": "贯穿的人物类型",
+      "note": "作者笔下笨拙地应付自己无法控制的社会力量的人物（据条目对作者作品的概括，B647）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅列书名与年份。"
+  ],
+  "influence": [
+    {
+      "text": "《Douglas Adams — Encyclopaedia Britannica》（B647）：The books in the series are The Hitchhiker’s Guide to the Galaxy (1979), The Restaurant at the End of the Universe (1980), Life, the Universe and Everything (1982), So Long, and Thanks for All the Fish (1985), and Mostly Harmless (1992). The Hitchhiker’s Guide was adapted for television, theatre, and film and was used as the basis of an interactive computer program.",
+      "source": "B647"
+    },
+    {
+      "text": "The Hitchhiker’s Guide series is an epic parody that lampoons modern society with biting humour and pessimism. The work achieved great popularity, first as a 12-part series on radio in 1978–80 and then in a 5-book series that sold more than 14 million copies internationally.",
+      "source": "B647"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Mostly Harmless（1992，B647）。"
+    ],
+    "order": "系列第五部，上承《再见，谢谢所有的鱼》（B647）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B647"
+  ],
+  "year_source": "B647",
+  "author_source": "B647",
+  "related_works": [
+    "deke_jianli_zhengti_zhentan_shiwusuo",
+    "lifu_de_yiyi",
+    "linghun_manchang_er_heian_de_chashijian"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《基本无害》",
+    "root": {
+      "label": "1992年"
+    },
+    "children": [
+      {
+        "label": "系列",
+        "sub": "搭车客指南第五部"
+      },
+      {
+        "label": "体裁",
+        "sub": "长篇小说（科幻）"
+      },
+      {
+        "label": "销量",
+        "sub": "系列逾1400万册"
+      },
+      {
+        "label": "情节",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

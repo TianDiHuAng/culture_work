@@ -1,0 +1,94 @@
+{
+  "id": "shenqi_kuidiqi_qiu",
+  "title": "神奇的魁地奇球",
+  "original_title": "Quidditch Through the Ages",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "系列小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "luolin",
+  "author_name": "J.K.罗琳",
+  "year_display": "2001年",
+  "year_sort": 2001,
+  "background": [
+    "Britannica 条目载：《神奇的魁地奇球》（Quidditch Through the Ages，2001）与《神奇动物在哪里》《诗翁彼豆故事集》同为《哈利·波特》系列的配套读物，源自系列虚构世界中哈利·波特与他的朋友们读的书，销售收入捐给慈善事业（B645）。"
+  ],
+  "outline": [
+    "此书是《哈利·波特》系列的配套读物，2001 年出版（B645）。",
+    "它源自系列虚构世界中人物所读的书（B645）。",
+    "销售收入捐给慈善事业；内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "哈利·波特及其朋友",
+      "identity": "虚构世界中的读者",
+      "note": "配套读物被设定为他们所读的书（B645）"
+    }
+  ],
+  "themes": [
+    "虚构世界中的书（B645）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《J.K. Rowling — Encyclopaedia Britannica》（B645）：Rowling wrote the companion volumes Fantastic Beasts &amp; Where to Find Them (2001), which was adapted into a film series (2016–22) that featured screenplays by Rowling; Quidditch Through the Ages (2001); and The Tales of Beedle the Bard (2008)—all of which originated as books read by Harry Potter and his friends within the fictional world of the series. Proceeds from their sales were donated to charity.",
+      "source": "B645"
+    },
+    {
+      "text": "Rowling wrote the companion volumes Fantastic Beasts &amp; Where to Find Them (2001), which was adapted into a film series (2016–22) that featured screenplays by Rowling; Quidditch Through the Ages (2001); and The Tales of Beedle the Bard (2008)—all of which originated as books read by Harry Potter and his friends within the fictional world of the series. Proceeds from their sales were donated to charity.",
+      "source": "B645"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Quidditch Through the Ages（2001，B645）。"
+    ],
+    "order": "可在读过《哈利·波特》系列之后读（B645）。"
+  },
+  "pending": [
+    "条目仅列书名、年份与来历，本页为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B645"
+  ],
+  "year_source": "B645",
+  "author_source": "B645",
+  "related_works": [
+    "halibote_azkaban",
+    "halibote_beizuzhou_de_haizi",
+    "halibote_fenghuangshe"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《神奇的魁地奇球》",
+    "root": {
+      "label": "2001年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "系列配套读物"
+      },
+      {
+        "label": "来历",
+        "sub": "书中人物所读之书"
+      },
+      {
+        "label": "去向",
+        "sub": "销售收入捐作慈善"
+      },
+      {
+        "label": "内容",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

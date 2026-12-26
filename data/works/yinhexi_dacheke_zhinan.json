@@ -1,0 +1,91 @@
+{
+  "id": "yinhexi_dacheke_zhinan",
+  "title": "银河系搭车客指南",
+  "original_title": "The Hitchhiker’s Guide to the Galaxy",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "长篇小说（科幻）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "daogelasi_yadangsi",
+  "author_name": "道格拉斯·亚当斯",
+  "year_display": "1979年",
+  "year_sort": 1979,
+  "background": [
+    "Britannica 条目载：《搭车客指南》系列的五部小说中，第一部是《银河系搭车客指南》（The Hitchhiker’s Guide to the Galaxy，1979）；系列此前已以 12 集广播剧（1978—80）的形式广受欢迎（B647）。"
+  ],
+  "outline": [
+    "此书是五部小说中的第一部，1979 年出版（B647）。",
+    "系列以广播剧为先声（B647）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "倒霉的主人公",
+      "identity": "贯穿的人物类型",
+      "note": "作者笔下笨拙地应付自己无法控制的社会力量的人物（据条目对作者作品的概括，B647）"
+    }
+  ],
+  "themes": [
+    "条目未载主题细节，待核。",
+    "以尖刻的幽默与悲观讽刺现代社会（B647）。"
+  ],
+  "influence": [
+    {
+      "text": "《Douglas Adams — Encyclopaedia Britannica》（B647）：The books in the series are The Hitchhiker’s Guide to the Galaxy (1979), The Restaurant at the End of the Universe (1980), Life, the Universe and Everything (1982), So Long, and Thanks for All the Fish (1985), and Mostly Harmless (1992). The Hitchhiker’s Guide was adapted for television, theatre, and film and was used as the basis of an interactive computer program.",
+      "source": "B647"
+    },
+    {
+      "text": "The Hitchhiker’s Guide series is an epic parody that lampoons modern society with biting humour and pessimism. The work achieved great popularity, first as a 12-part series on radio in 1978–80 and then in a 5-book series that sold more than 14 million copies internationally.",
+      "source": "B647"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Hitchhiker’s Guide to the Galaxy（1979，B647）。"
+    ],
+    "order": "系列起点，接读《宇宙尽头的餐馆》（B647）。"
+  },
+  "pending": [
+    "条目未载具体情节，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B647"
+  ],
+  "year_source": "B647",
+  "author_source": "B647",
+  "related_works": [
+    "deke_jianli_zhengti_zhentan_shiwusuo",
+    "jiben_wuhai",
+    "lifu_de_yiyi"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《银河系搭车客指南》",
+    "steps": [
+      {
+        "title": "地位",
+        "text": "五部小说的第一部"
+      },
+      {
+        "title": "出版",
+        "text": "1979年"
+      },
+      {
+        "title": "前身",
+        "text": "1978至1980年广播剧"
+      },
+      {
+        "title": "所属",
+        "text": "史诗式戏仿科幻系列"
+      }
+    ]
+  }
+}

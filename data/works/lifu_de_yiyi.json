@@ -1,0 +1,95 @@
+{
+  "id": "lifu_de_yiyi",
+  "title": "利夫的意义",
+  "original_title": "The Meaning of Liff（与 John Lloyd 合著）",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "幽默读物",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "daogelasi_yadangsi",
+  "author_name": "道格拉斯·亚当斯",
+  "year_display": "1983年",
+  "year_sort": 1983,
+  "background": [
+    "Britannica 条目载：亚当斯的其他作品包括《利夫的意义》（The Meaning of Liff，与 John Lloyd 合著，1983）（B647）。"
+  ],
+  "outline": [
+    "此书与约翰·劳埃德合著，1983 年出版（B647）。",
+    "内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "约翰·劳埃德",
+      "identity": "合著者",
+      "note": "与亚当斯合写此书（B647）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅列书名、年份与合著者。"
+  ],
+  "influence": [
+    {
+      "text": "《Douglas Adams — Encyclopaedia Britannica》（B647）：Other works include The Meaning of Liff (with John Lloyd; 1983), The Utterly Utterly Merry Comic Relief Christmas Book (coeditor, with Peter Fincham; 1986), and Last Chance to See… (with Mark Carwardine; 1990), a radio series also published in 1990 as a nonfiction book.",
+      "source": "B647"
+    },
+    {
+      "text": "Adams satirized the detective-story genre with Dirk Gently’s Holistic Detective Agency (1987) and The Long Dark Tea-Time of the Soul (1988). Other works include The Meaning of Liff (with John Lloyd; 1983), The Utterly Utterly Merry Comic Relief Christmas Book (coeditor, with Peter Fincham; 1986), and Last Chance to See… (with Mark Carwardine; 1990), a radio series also published in 1990 as a nonfiction book.",
+      "source": "B647"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Meaning of Liff（1983，B647）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与《搭车客指南》系列对读（B647）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B647"
+  ],
+  "year_source": "B647",
+  "author_source": "B647",
+  "related_works": [
+    "deke_jianli_zhengti_zhentan_shiwusuo",
+    "jiben_wuhai",
+    "linghun_manchang_er_heian_de_chashijian"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《利夫的意义》",
+    "root": {
+      "label": "1983年"
+    },
+    "children": [
+      {
+        "label": "合著",
+        "sub": "约翰·劳埃德"
+      },
+      {
+        "label": "体裁",
+        "sub": "条目未载"
+      },
+      {
+        "label": "所在",
+        "sub": "条目所列其他作品"
+      },
+      {
+        "label": "内容",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

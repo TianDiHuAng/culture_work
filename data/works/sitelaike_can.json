@@ -1,0 +1,98 @@
+{
+  "id": "sitelaike_can",
+  "title": "蚕",
+  "original_title": "The Silkworm",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "长篇小说（推理）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "luolin",
+  "author_name": "J.K.罗琳",
+  "year_display": "2014年",
+  "year_sort": 2014,
+  "background": [
+    "Britannica 条目载：斯特莱克系列的第二本书《蚕》（The Silkworm）于 2014 年出版（B645）。"
+  ],
+  "outline": [
+    "此书是系列的第二本，2014 年出版（B645）。",
+    "情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "科莫兰·斯特莱克",
+      "identity": "主人公",
+      "note": "系列的私人侦探（B645）"
+    },
+    {
+      "name": "罗宾·埃拉科特",
+      "identity": "搭档",
+      "note": "斯特莱克的生意伙伴（B645）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅列书名与年份。"
+  ],
+  "influence": [
+    {
+      "text": "《J.K. Rowling — Encyclopaedia Britannica》（B645）：In 2013 it was revealed that she had penned the crime novel The Cuckoo’s Calling, using the pseudonym Robert Galbraith. The Silkworm, the second book in the series, was released in 2014.",
+      "source": "B645"
+    },
+    {
+      "text": "The series centers on the private detective Cormoran Strike, a war veteran who lost part of his leg while in Afghanistan, and his secretary-turned-business partner, Robin Ellacott. The duo solve complex mysteries while developing a close relationship. A TV series based on the books premiered in the United Kingdom in 2017 and in the United States the following year.",
+      "source": "B645"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Silkworm（2014，B645）。"
+    ],
+    "order": "上承《布谷鸟的呼唤》，按系列顺序接读（B645）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B645"
+  ],
+  "year_source": "B645",
+  "author_source": "B645",
+  "related_works": [
+    "halibote_azkaban",
+    "halibote_beizuzhou_de_haizi",
+    "halibote_fenghuangshe"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《蚕》",
+    "root": {
+      "label": "2014年"
+    },
+    "children": [
+      {
+        "label": "系列",
+        "sub": "斯特莱克系列第二种"
+      },
+      {
+        "label": "笔名",
+        "sub": "Robert Galbraith"
+      },
+      {
+        "label": "体裁",
+        "sub": "犯罪小说"
+      },
+      {
+        "label": "情节",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

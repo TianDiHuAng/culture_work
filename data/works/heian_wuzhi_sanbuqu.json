@@ -1,0 +1,107 @@
+{
+  "id": "heian_wuzhi_sanbuqu",
+  "title": "黑暗物质三部曲",
+  "original_title": "His Dark Materials（1995—2000）",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "系列小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "puerman",
+  "author_name": "菲利普·普尔曼",
+  "year_display": "1995—2000年",
+  "year_sort": 1995,
+  "background": [
+    "Britannica 条目载：普尔曼以极受欢迎的奇幻系列《黑暗物质》（His Dark Materials，1995—2000）与《尘之书》（2017—25）最为知名（B646）。",
+    "三部曲以少女莱拉·贝拉夸（或称莱拉·银舌）为中心，她生活在一个由阴险的教会（或称教权机构，Magisterium）统治的平行世界（B646）。",
+    "读者与评论家都把普尔曼视为《魔戒》作者 J.R.R. 托尔金与《纳尼亚传奇》作者 C.S. 刘易斯的当之无愧的继承者；但刘易斯正面地描写宗教，而直言不讳的无神论者普尔曼写的是组织化宗教的弊端，转而拥抱一种人道主义的道德（B646）。"
+  ],
+  "outline": [
+    "三部曲共三卷，1995 至 2000 年出版（B646）。",
+    "它以生活在一个由阴险的教会统治的平行世界中的少女莱拉为中心（B646）。",
+    "三部曲改编为两部舞台剧，在伦敦国家剧院上演；每本书都改编为 BBC 广播剧；电视剧 2019 年首播（B646）。",
+    "普尔曼另写有一组以系列中各人物为中心的配套作品（B646）。"
+  ],
+  "characters": [
+    {
+      "name": "莱拉",
+      "identity": "主人公",
+      "note": "莱拉·贝拉夸（或称莱拉·银舌），生活在由阴险的教会统治的平行世界（B646）"
+    }
+  ],
+  "themes": [
+    "组织化宗教的弊端与人道主义的道德（B646）。",
+    "平行世界（B646）。"
+  ],
+  "influence": [
+    {
+      "text": "《Philip Pullman — Encyclopaedia Britannica》（B646）：Pullman then began work on His Dark Materials, which centers on Lyra Belacqua (or Lyra Silvertongue), a young girl who lives in a parallel world ruled by the sinister Church (or Magisterium).",
+      "source": "B646"
+    },
+    {
+      "text": "It was followed by The Subtle Knife (1997) and The Amber Spyglass (2000). The latter volume won the Whitbread Book Award in 2001. Each book was subsequently adapted into a BBC radio play, and the entire trilogy was adapted into two stage plays and performed at London’s National Theatre. A TV series based on the books debuted in 2019. In addition, Pullman wrote a series of companion works centering on various characters featured in the series.",
+      "source": "B646"
+    },
+    {
+      "text": "Readers and critics alike have considered Pullman a worthy successor to J.R.R. Tolkien, author of The Lord of the Rings, and C.S. Lewis, who wrote The Chronicles of Narnia. However, while Lewis portrayed religion in a positive light, Pullman, who is a vocal atheist, writes of the abuses of organized religion and instead embraces a humanistic morality. The His Dark Materials series has attracted criticism from those who believe it to be an attack on the Roman Catholic Church.",
+      "source": "B646"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载各卷内容与文字细节。"
+    ],
+    "editions": [
+      "英文原作 His Dark Materials（1995—2000，B646）。"
+    ],
+    "order": "按《黄金罗盘》《魔法神刀》《琥珀望远镜》的顺序读（B646）。"
+  },
+  "pending": [
+    "本页为系列页；条目称系列被一些人视为对罗马天主教会的攻击（B646）。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B646"
+  ],
+  "year_source": "B646",
+  "author_source": "B646",
+  "related_works": [
+    "baise_meisaidesi",
+    "daocaoren_he_puren",
+    "duanqiao"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《黑暗物质三部曲》",
+    "cards": [
+      {
+        "title": "地位",
+        "text": "极受欢迎的奇幻系列，使作者最为知名"
+      },
+      {
+        "title": "主角",
+        "text": "少女莱拉·贝拉夸（或称莱拉·银舌）"
+      },
+      {
+        "title": "世界",
+        "text": "一个由阴险的教会（或称教权机构）统治的平行世界"
+      },
+      {
+        "title": "三卷",
+        "text": "《黄金罗盘》（1995）、《魔法神刀》（1997）、《琥珀望远镜》（2000）"
+      },
+      {
+        "title": "改编",
+        "text": "各卷改编为 BBC 广播剧；三部曲改编为两部舞台剧，在伦敦国家剧院上演；电视剧 2019 年首播"
+      },
+      {
+        "title": "评价",
+        "text": "被视为托尔金与 C.S. 刘易斯的当之无愧的继承者"
+      }
+    ]
+  }
+}

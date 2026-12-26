@@ -1,0 +1,96 @@
+{
+  "id": "yikaboge",
+  "title": "伊卡博格",
+  "original_title": "The Ickabog",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "21世纪20年代",
+  "genre": "长篇小说（童话）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "luolin",
+  "author_name": "J.K.罗琳",
+  "year_display": "2020年",
+  "year_sort": 2020,
+  "background": [
+    "Britannica 条目载：2020 年 5 月，在新冠疫情期间，罗琳开始在网上免费连载一本新的儿童书《伊卡博格》（The Ickabog），11 月出版；她称这个与哈利·波特无关的童话是对“真相与权力的滥用”的探讨（B645）。"
+  ],
+  "outline": [
+    "这是一部与哈利·波特无关的童话（B645）。",
+    "2020 年 5 月起在网上免费连载，同年 11 月出版（B645）。",
+    "作者称之为对“真相与权力的滥用”的探讨（B645）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "J.K.罗琳",
+      "identity": "作者",
+      "note": "疫情期间在网上免费连载此书（B645）"
+    }
+  ],
+  "themes": [
+    "真相与权力的滥用（B645）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《J.K. Rowling — Encyclopaedia Britannica》（B645）：In May 2020, during the COVID-19 pandemic, Rowling began serializing a new children’s book, The Ickabog, for free online; it was published in November. She described the fairy tale, which is unrelated to Harry Potter, as an exploration of “truth and the abuse of power.”",
+      "source": "B645"
+    },
+    {
+      "text": "In May 2020, during the COVID-19 pandemic, Rowling began serializing a new children’s book, The Ickabog, for free online; it was published in November. She described the fairy tale, which is unrelated to Harry Potter, as an exploration of “truth and the abuse of power.” She later published The Christmas Pig (2021), about a boy who loses his favorite toy and then embarks on a fantastical quest to find it.",
+      "source": "B645"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Ickabog（2020，B645）。"
+    ],
+    "order": "可与《圣诞小猪》对读，同为其哈利·波特之外的儿童书（B645）。"
+  },
+  "pending": [
+    "条目仅载两句，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B645"
+  ],
+  "year_source": "B645",
+  "author_source": "B645",
+  "related_works": [
+    "halibote_azkaban",
+    "halibote_beizuzhou_de_haizi",
+    "halibote_fenghuangshe"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《伊卡博格》",
+    "steps": [
+      {
+        "title": "连载",
+        "text": "2020年5月起免费在线"
+      },
+      {
+        "title": "出版",
+        "text": "同年11月"
+      },
+      {
+        "title": "体裁",
+        "text": "童话"
+      },
+      {
+        "title": "关系",
+        "text": "与哈利·波特无关"
+      },
+      {
+        "title": "所探",
+        "text": "“真相与权力的滥用”"
+      }
+    ]
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "ruhe_banku",
+  "title": "如何扮酷",
+  "original_title": "How to Be Cool",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "puerman",
+  "author_name": "菲利普·普尔曼",
+  "year_display": "1987年",
+  "year_sort": 1987,
+  "background": [
+    "Britannica 条目载：普尔曼的其他作品包括《如何扮酷》（How to Be Cool，1987）（B646）。"
+  ],
+  "outline": [
+    "此书 1987 年出版，列于普尔曼的其他作品（B646）。",
+    "情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "菲利普·普尔曼",
+      "identity": "作者",
+      "note": "此书列于其“其他作品”（B646）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅列书名与年份。"
+  ],
+  "influence": [
+    {
+      "text": "《Philip Pullman — Encyclopaedia Britannica》（B646）：Among Pullman’s other works are How to Be Cool (1987), The Broken Bridge (1990), The White Mercedes (1992; reissued and adapted as the film The Butterfly Tattoo [2009]), The Firework-Maker’s Daughter (1995), The Scarecrow and the Servant (2004), and The Good Man Jesus and the Scoundrel Christ (2010).",
+      "source": "B646"
+    },
+    {
+      "text": "Among Pullman’s other works are How to Be Cool (1987), The Broken Bridge (1990), The White Mercedes (1992; reissued and adapted as the film The Butterfly Tattoo [2009]), The Firework-Maker’s Daughter (1995), The Scarecrow and the Servant (2004), and The Good Man Jesus and the Scoundrel Christ (2010). Fairy Tales from the Brothers Grimm: A New English Version (2012) collected Pullman’s retellings of the titular German children’s parables. In 2017 he published the graphic novel The Adventures of John Blake: Mystery of the Ghost Ship, which features illustrations by Fred Fordham. Pullman’s works have been translated into many languages, and he was internationally one of the best-known writers for children at the turn of the 21st century.",
+      "source": "B646"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 How to Be Cool（1987，B646）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与《断桥》对读（B646）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B646"
+  ],
+  "year_source": "B646",
+  "author_source": "B646",
+  "related_works": [
+    "baise_meisaidesi",
+    "daocaoren_he_puren",
+    "duanqiao"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《如何扮酷》",
+    "root": {
+      "label": "1987年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "长篇小说"
+      },
+      {
+        "label": "所在",
+        "sub": "条目所列其他作品"
+      },
+      {
+        "label": "读者",
+        "sub": "条目未载"
+      },
+      {
+        "label": "情节",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

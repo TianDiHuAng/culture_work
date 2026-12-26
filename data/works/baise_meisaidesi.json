@@ -1,0 +1,93 @@
+{
+  "id": "baise_meisaidesi",
+  "title": "白色梅赛德斯",
+  "original_title": "The White Mercedes（2009 年改出并改编为电影 The Butterfly Tattoo）",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "puerman",
+  "author_name": "菲利普·普尔曼",
+  "year_display": "1992年",
+  "year_sort": 1992,
+  "background": [
+    "Britannica 条目载：普尔曼的其他作品包括《白色梅赛德斯》（The White Mercedes，1992；后重新出版并改编为电影 The Butterfly Tattoo〔2009〕）（B646）。"
+  ],
+  "outline": [
+    "此书 1992 年出版，列于普尔曼的其他作品（B646）。",
+    "2009 年重新出版，并改编为电影 The Butterfly Tattoo（B646）。",
+    "情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "菲利普·普尔曼",
+      "identity": "作者",
+      "note": "此书列于其“其他作品”（B646）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅列书名、年份与改编。"
+  ],
+  "influence": [
+    {
+      "text": "《Philip Pullman — Encyclopaedia Britannica》（B646）：Among Pullman’s other works are How to Be Cool (1987), The Broken Bridge (1990), The White Mercedes (1992; reissued and adapted as the film The Butterfly Tattoo [2009]), The Firework-Maker’s Daughter (1995), The Scarecrow and the Servant (2004), and The Good Man Jesus and the Scoundrel Christ (2010).",
+      "source": "B646"
+    },
+    {
+      "text": "Among Pullman’s other works are How to Be Cool (1987), The Broken Bridge (1990), The White Mercedes (1992; reissued and adapted as the film The Butterfly Tattoo [2009]), The Firework-Maker’s Daughter (1995), The Scarecrow and the Servant (2004), and The Good Man Jesus and the Scoundrel Christ (2010). Fairy Tales from the Brothers Grimm: A New English Version (2012) collected Pullman’s retellings of the titular German children’s parables. In 2017 he published the graphic novel The Adventures of John Blake: Mystery of the Ghost Ship, which features illustrations by Fred Fordham. Pullman’s works have been translated into many languages, and he was internationally one of the best-known writers for children at the turn of the 21st century.",
+      "source": "B646"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The White Mercedes（1992；2009 年重新出版并改编为电影，B646）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与《断桥》《如何扮酷》对读（B646）。"
+  },
+  "pending": [
+    "条目仅载一句，本页多为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B646"
+  ],
+  "year_source": "B646",
+  "author_source": "B646",
+  "related_works": [
+    "daocaoren_he_puren",
+    "duanqiao",
+    "gelin_tonghua_xinyi"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《白色梅赛德斯》",
+    "steps": [
+      {
+        "title": "出版",
+        "text": "1992年"
+      },
+      {
+        "title": "改编",
+        "text": "2009年电影《蝴蝶文身》"
+      },
+      {
+        "title": "所在",
+        "text": "条目所列其他作品"
+      },
+      {
+        "title": "情节",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

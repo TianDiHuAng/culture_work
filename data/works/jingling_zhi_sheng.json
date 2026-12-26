@@ -1,0 +1,95 @@
+{
+  "id": "jingling_zhi_sheng",
+  "title": "精灵之声：论故事与讲故事",
+  "original_title": "Dæmon Voices: On Stories and Storytelling",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "puerman",
+  "author_name": "菲利普·普尔曼",
+  "year_display": "2018年",
+  "year_sort": 2018,
+  "background": [
+    "Britannica 条目载：2018 年普尔曼出版《精灵之声：论故事与讲故事》（Dæmon Voices: On Stories and Storytelling），书中讨论了他的写作方法以及影响他的因素（B646）。"
+  ],
+  "outline": [
+    "这是一部随笔集（B646）。",
+    "书中讨论作者的写作方法与影响他的因素（B646）。",
+    "各篇内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "菲利普·普尔曼",
+      "identity": "作者",
+      "note": "在书中讨论自己的写作方法与所受影响（B646）"
+    }
+  ],
+  "themes": [
+    "写作的方法（B646）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Philip Pullman — Encyclopaedia Britannica》（B646）：In 2018 Pullman published Dæmon Voices: On Stories and Storytelling, in which he discusses his approach to writing as well as his influences.",
+      "source": "B646"
+    },
+    {
+      "text": "In 2018 Pullman published Dæmon Voices: On Stories and Storytelling, in which he discusses his approach to writing as well as his influences.",
+      "source": "B646"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Dæmon Voices: On Stories and Storytelling（2018，B646）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可在读过其小说之后读，见作者的创作谈（B646）。"
+  },
+  "pending": [
+    "条目仅载一句，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B646"
+  ],
+  "year_source": "B646",
+  "author_source": "B646",
+  "related_works": [
+    "baise_meisaidesi",
+    "daocaoren_he_puren",
+    "duanqiao"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《精灵之声》",
+    "root": {
+      "label": "2018年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "随笔集"
+      },
+      {
+        "label": "所论",
+        "sub": "写作方法与影响"
+      },
+      {
+        "label": "细节",
+        "sub": "各篇条目未载"
+      },
+      {
+        "label": "副题",
+        "sub": "论故事与讲故事"
+      }
+    ]
+  }
+}

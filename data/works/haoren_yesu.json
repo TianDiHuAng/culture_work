@@ -1,0 +1,93 @@
+{
+  "id": "haoren_yesu",
+  "title": "好人耶稣与恶棍基督",
+  "original_title": "The Good Man Jesus and the Scoundrel Christ",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "puerman",
+  "author_name": "菲利普·普尔曼",
+  "year_display": "2010年",
+  "year_sort": 2010,
+  "background": [
+    "Britannica 条目载：普尔曼的其他作品包括《好人耶稣与恶棍基督》（The Good Man Jesus and the Scoundrel Christ，2010）（B646）。"
+  ],
+  "outline": [
+    "此书 2010 年出版，列于普尔曼的其他作品（B646）。",
+    "情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "耶稣与基督",
+      "identity": "主人公",
+      "note": "名字据书名，条目未载详情（B646）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅列书名与年份。"
+  ],
+  "influence": [
+    {
+      "text": "《Philip Pullman — Encyclopaedia Britannica》（B646）：Among Pullman’s other works are How to Be Cool (1987), The Broken Bridge (1990), The White Mercedes (1992; reissued and adapted as the film The Butterfly Tattoo [2009]), The Firework-Maker’s Daughter (1995), The Scarecrow and the Servant (2004), and The Good Man Jesus and the Scoundrel Christ (2010).",
+      "source": "B646"
+    },
+    {
+      "text": "Readers and critics alike have considered Pullman a worthy successor to J.R.R. Tolkien, author of The Lord of the Rings, and C.S. Lewis, who wrote The Chronicles of Narnia. However, while Lewis portrayed religion in a positive light, Pullman, who is a vocal atheist, writes of the abuses of organized religion and instead embraces a humanistic morality. The His Dark Materials series has attracted criticism from those who believe it to be an attack on the Roman Catholic Church.",
+      "source": "B646"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Good Man Jesus and the Scoundrel Christ（2010，B646）。"
+    ],
+    "order": "可与《黑暗物质三部曲》对读，见作者对宗教题材的处理（B646）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B646"
+  ],
+  "year_source": "B646",
+  "author_source": "B646",
+  "related_works": [
+    "baise_meisaidesi",
+    "daocaoren_he_puren",
+    "duanqiao"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《好人耶稣与恶棍基督》",
+    "root": {
+      "label": "2010年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "长篇小说"
+      },
+      {
+        "label": "所在",
+        "sub": "条目所列其他作品"
+      },
+      {
+        "label": "人物",
+        "sub": "耶稣与基督"
+      },
+      {
+        "label": "情节",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

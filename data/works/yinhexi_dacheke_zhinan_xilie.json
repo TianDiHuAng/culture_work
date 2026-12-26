@@ -1,0 +1,106 @@
+{
+  "id": "yinhexi_dacheke_zhinan_xilie",
+  "title": "银河系搭车客指南（系列）",
+  "original_title": "The Hitchhiker’s Guide series（广播剧 1978—1980；五部小说 1979—1992）",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "系列小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "daogelasi_yadangsi",
+  "author_name": "道格拉斯·亚当斯",
+  "year_display": "1979—1992年",
+  "year_sort": 1979,
+  "background": [
+    "Britannica 条目载：《搭车客指南》系列是一部史诗式的戏仿，以尖刻的幽默与悲观讽刺现代社会；它先以 1978—80 年的 12 集广播剧广受欢迎，后成为五部小说的系列，国际销量超过 1400 万册（B647）。",
+    "亚当斯以这一统称 The Hitchhiker’s Guide to the Galaxy 的戏仿科幻系列最为知名（B647）。"
+  ],
+  "outline": [
+    "系列是一部史诗式的戏仿（B647）。",
+    "先有 1978—80 年的 12 集广播剧（B647）。",
+    "后为五部小说的系列，1979 至 1992 年出版（B647）。",
+    "国际销量超过 1400 万册（B647）。",
+    "各卷内容见各卷页面或条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "倒霉的主人公",
+      "identity": "贯穿的人物类型",
+      "note": "作者笔下笨拙地应付自己无法控制的社会力量的人物（据条目对作者作品的概括，B647）"
+    }
+  ],
+  "themes": [
+    "以尖刻的幽默与悲观讽刺现代社会（B647）。",
+    "个人在难以控制的社会力量面前的笨拙（B647）。"
+  ],
+  "influence": [
+    {
+      "text": "《Douglas Adams — Encyclopaedia Britannica》（B647）：The Hitchhiker’s Guide series is an epic parody that lampoons modern society with biting humour and pessimism. The work achieved great popularity, first as a 12-part series on radio in 1978–80 and then in a 5-book series that sold more than 14 million copies internationally.",
+      "source": "B647"
+    },
+    {
+      "text": "The books in the series are The Hitchhiker’s Guide to the Galaxy (1979), The Restaurant at the End of the Universe (1980), Life, the Universe and Everything (1982), So Long, and Thanks for All the Fish (1985), and Mostly Harmless (1992). The Hitchhiker’s Guide was adapted for television, theatre, and film and was used as the basis of an interactive computer program.",
+      "source": "B647"
+    },
+    {
+      "text": "Douglas Adams (born March 11, 1952, Cambridge, Eng.—died May 11, 2001, Santa Barbara, Calif., U.S.) was a British comic writer whose works satirize contemporary life through a luckless protagonist who deals ineptly with societal forces beyond his control. Adams is best known for the mock science-fiction series known collectively as The Hitchhiker’s Guide to the Galaxy.",
+      "source": "B647"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载各卷内容与文字细节。"
+    ],
+    "editions": [
+      "英文原作 The Hitchhiker’s Guide series（广播剧 1978—80；小说 1979—92，B647）。"
+    ],
+    "order": "按五部小说的出版顺序读（B647）。"
+  },
+  "pending": [
+    "本页为系列页；广播剧与小说的关系条目仅载先后。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B647"
+  ],
+  "year_source": "B647",
+  "author_source": "B647",
+  "related_works": [
+    "deke_jianli_zhengti_zhentan_shiwusuo",
+    "jiben_wuhai",
+    "lifu_de_yiyi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《银河系搭车客指南》系列",
+    "cards": [
+      {
+        "title": "性质",
+        "text": "一部史诗式的戏仿，以尖刻的幽默与悲观讽刺现代社会"
+      },
+      {
+        "title": "体裁",
+        "text": "戏仿科幻小说系列，统称 The Hitchhiker’s Guide to the Galaxy"
+      },
+      {
+        "title": "广播",
+        "text": "先以 12 集广播剧（1978—80）广受欢迎"
+      },
+      {
+        "title": "小说",
+        "text": "后为五部小说的系列，国际销量超过 1400 万册"
+      },
+      {
+        "title": "五部",
+        "text": "《银河系搭车客指南》（1979）、《宇宙尽头的餐馆》（1980）、《生命、宇宙以及一切》（1982）、《再见，谢谢所有的鱼》（1985）、《基本无害》（1992）"
+      },
+      {
+        "title": "改编",
+        "text": "改编为电视、戏剧与电影，并被用作一个交互式计算机程序的基础"
+      }
+    ]
+  }
+}

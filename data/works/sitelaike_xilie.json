@@ -1,0 +1,111 @@
+{
+  "id": "sitelaike_xilie",
+  "title": "科莫兰·斯特莱克系列",
+  "original_title": "Cormoran Strike series（2013— ）",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "系列小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "luolin",
+  "author_name": "J.K.罗琳",
+  "year_display": "2013年起",
+  "year_sort": 2013,
+  "background": [
+    "Britannica 条目载：2013 年曝光罗琳曾以笔名 Robert Galbraith 写作犯罪小说《布谷鸟的呼唤》；系列的第二本《蚕》2014 年出版，后续各卷包括 Career of Evil（2015）、Lethal White（2018）、Troubled Blood（2020）、The Ink Black Heart（2022）、The Running Grave（2023）与 The Hallmarked Man（2025）（B645）。",
+    "Quick Facts 列 “Cormoran Strike series (2013– )”（B645）。"
+  ],
+  "outline": [
+    "系列以私人侦探科莫兰·斯特莱克与其搭档罗宾·埃拉科特为中心（B645）。",
+    "两人破解复杂的谜案，同时发展出亲密的关系（B645）。",
+    "据书改编的电视剧 2017 年在英国首播，次年在美国首播（B645）。",
+    "各卷情节见各卷页面或条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "科莫兰·斯特莱克",
+      "identity": "主人公",
+      "note": "私人侦探，退伍军人，在阿富汗失去部分腿（B645）"
+    },
+    {
+      "name": "罗宾·埃拉科特",
+      "identity": "搭档",
+      "note": "由秘书成为生意伙伴（B645）"
+    }
+  ],
+  "themes": [
+    "侦探与搭档的关系（B645）。",
+    "条目未载各卷主题细节。"
+  ],
+  "influence": [
+    {
+      "text": "《J.K. Rowling — Encyclopaedia Britannica》（B645）：The series centers on the private detective Cormoran Strike, a war veteran who lost part of his leg while in Afghanistan, and his secretary-turned-business partner, Robin Ellacott. The duo solve complex mysteries while developing a close relationship. A TV series based on the books premiered in the United Kingdom in 2017 and in the United States the following year.",
+      "source": "B645"
+    },
+    {
+      "text": "Later installments include Career of Evil (2015), Lethal White (2018), Troubled Blood (2020), The Ink Black Heart (2022), The Running Grave (2023), and The Hallmarked Man (2025).",
+      "source": "B645"
+    },
+    {
+      "text": "J.K. Rowling (born July 31, 1965, Yate, near Bristol, England) is a British author and the creator of the popular and critically acclaimed Harry Potter series, which includes seven children’s books (published between 1997 and 2007) about a young sorcerer in training. She has also written novels for adults, including mysteries under the pen name Robert Galbraith. Rowling later became a controversial figure because of her views on transgender rights.",
+      "source": "B645"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载各卷内容与文字细节。"
+    ],
+    "editions": [
+      "英文原作 Cormoran Strike series（2013 年起，B645）。"
+    ],
+    "order": "从《布谷鸟的呼唤》起按出版顺序读（B645）。"
+  },
+  "pending": [
+    "本页为系列页。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B645"
+  ],
+  "year_source": "B645",
+  "author_source": "B645",
+  "related_works": [
+    "halibote_azkaban",
+    "halibote_beizuzhou_de_haizi",
+    "halibote_fenghuangshe"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "科莫兰·斯特莱克系列",
+    "cards": [
+      {
+        "title": "笔名",
+        "text": "以 Robert Galbraith 之名出版；2013 年此事曝光"
+      },
+      {
+        "title": "主角",
+        "text": "私人侦探科莫兰·斯特莱克，退伍军人，在阿富汗失去部分腿"
+      },
+      {
+        "title": "搭档",
+        "text": "由秘书转为生意伙伴的罗宾·埃拉科特"
+      },
+      {
+        "title": "所写",
+        "text": "两人破解复杂的谜案，同时发展出亲密的关系"
+      },
+      {
+        "title": "各卷",
+        "text": "《布谷鸟的呼唤》（2013 曝光）、《蚕》（2014）及 2015—2025 年间续作六种"
+      },
+      {
+        "title": "改编",
+        "text": "电视剧 2017 年在英国首播，次年在美国"
+      }
+    ]
+  }
+}

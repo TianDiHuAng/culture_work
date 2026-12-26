@@ -1,0 +1,92 @@
+{
+  "id": "oufa_kongque",
+  "title": "偶发空缺",
+  "original_title": "The Casual Vacancy（2015 年电视迷你剧）",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "luolin",
+  "author_name": "J.K.罗琳",
+  "year_display": "2012年",
+  "year_sort": 2012,
+  "background": [
+    "Britannica 条目载：罗琳以《偶发空缺》（The Casual Vacancy，2012；2015 年电视迷你剧）首次进入成人小说，这是一部以英格兰小镇为背景的当代社会讽刺作品（B645）。"
+  ],
+  "outline": [
+    "此书是作者的第一部成人小说（B645）。",
+    "它是一部以英格兰小镇为背景的当代社会讽刺作品（B645）。",
+    "2015 年改编为电视迷你剧（B645）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "J.K.罗琳",
+      "identity": "作者",
+      "note": "以此书首次进入成人小说（B645）"
+    }
+  ],
+  "themes": [
+    "当代英国小镇的社会讽刺（B645）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《J.K. Rowling — Encyclopaedia Britannica》（B645）：Rowling made her first foray into adult fiction with The Casual Vacancy (2012; TV miniseries 2015), a contemporary social satire set in a small English town.",
+      "source": "B645"
+    },
+    {
+      "text": "J.K. Rowling (born July 31, 1965, Yate, near Bristol, England) is a British author and the creator of the popular and critically acclaimed Harry Potter series, which includes seven children’s books (published between 1997 and 2007) about a young sorcerer in training. She has also written novels for adults, including mysteries under the pen name Robert Galbraith. Rowling later became a controversial figure because of her views on transgender rights.",
+      "source": "B645"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Casual Vacancy（2012；2015 年电视迷你剧，B645）。"
+    ],
+    "order": "可与以笔名出版的斯特莱克系列对读（B645）。"
+  },
+  "pending": [
+    "条目仅载一句，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B645"
+  ],
+  "year_source": "B645",
+  "author_source": "B645",
+  "related_works": [
+    "halibote_azkaban",
+    "halibote_beizuzhou_de_haizi",
+    "halibote_fenghuangshe"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《偶发空缺》",
+    "steps": [
+      {
+        "title": "地位",
+        "text": "作者首部成人小说"
+      },
+      {
+        "title": "体裁",
+        "text": "当代社会讽刺"
+      },
+      {
+        "title": "背景",
+        "text": "英格兰小镇"
+      },
+      {
+        "title": "改编",
+        "text": "2015年电视迷你剧"
+      }
+    ]
+  }
+}

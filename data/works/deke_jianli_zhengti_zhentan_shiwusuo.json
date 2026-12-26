@@ -1,0 +1,93 @@
+{
+  "id": "deke_jianli_zhengti_zhentan_shiwusuo",
+  "title": "德克·简利整体侦探事务所",
+  "original_title": "Dirk Gently’s Holistic Detective Agency",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说（侦探）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "daogelasi_yadangsi",
+  "author_name": "道格拉斯·亚当斯",
+  "year_display": "1987年",
+  "year_sort": 1987,
+  "background": [
+    "Britannica 条目载：亚当斯以《德克·简利整体侦探事务所》（Dirk Gently’s Holistic Detective Agency，1987）与《灵魂漫长而黑暗的茶时间》（The Long Dark Tea-Time of the Soul，1988）戏仿侦探小说这一文类（B647）。"
+  ],
+  "outline": [
+    "此书是对侦探小说文类的戏仿（B647）。",
+    "1987 年出版，1988 年有续作（B647）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "德克·简利",
+      "identity": "主人公",
+      "note": "名字据书名，条目未载详情（B647）"
+    }
+  ],
+  "themes": [
+    "条目未载主题细节，待核。",
+    "对侦探小说的戏仿（B647）。"
+  ],
+  "influence": [
+    {
+      "text": "《Douglas Adams — Encyclopaedia Britannica》（B647）：Adams satirized the detective-story genre with Dirk Gently’s Holistic Detective Agency (1987) and The Long Dark Tea-Time of the Soul (1988).",
+      "source": "B647"
+    },
+    {
+      "text": "Douglas Adams (born March 11, 1952, Cambridge, Eng.—died May 11, 2001, Santa Barbara, Calif., U.S.) was a British comic writer whose works satirize contemporary life through a luckless protagonist who deals ineptly with societal forces beyond his control. Adams is best known for the mock science-fiction series known collectively as The Hitchhiker’s Guide to the Galaxy.",
+      "source": "B647"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Dirk Gently’s Holistic Detective Agency（1987，B647）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与《灵魂漫长而黑暗的茶时间》连读，再与《搭车客指南》系列对读（B647）。"
+  },
+  "pending": [
+    "条目仅载一句，本页多为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B647"
+  ],
+  "year_source": "B647",
+  "author_source": "B647",
+  "related_works": [
+    "jiben_wuhai",
+    "lifu_de_yiyi",
+    "linghun_manchang_er_heian_de_chashijian"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《德克·简利整体侦探事务所》",
+    "steps": [
+      {
+        "title": "所为",
+        "text": "戏仿侦探小说文类"
+      },
+      {
+        "title": "出版",
+        "text": "1987年"
+      },
+      {
+        "title": "续作",
+        "text": "《灵魂漫长而黑暗的茶时间》"
+      },
+      {
+        "title": "情节",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "id": "halibote_xilie",
+  "title": "哈利·波特",
+  "original_title": "Harry Potter series（1997—2007）",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "系列小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "luolin",
+  "author_name": "J.K.罗琳",
+  "year_display": "1997—2007年",
+  "year_sort": 1997,
+  "background": [
+    "Britannica 条目载：《哈利·波特》系列广受欢迎且备受好评，共七部儿童书，1997 至 2007 年间出版，写一个正在受训的少年巫师（B645）。",
+    "系列的第一部是《哈利·波特与魔法石》（1997）；条目的媒体列表另列《阿兹卡班囚徒》（1999）、《凤凰社》（2003）与《混血王子》（2005），图片说明提到系列的最后一部《死亡圣器》（2007）（B645）。"
+  ],
+  "outline": [
+    "系列共七部，写少年巫师哈利·波特的历险（B645）。",
+    "系列在儿童中激起极大热情，被认为带动了新的阅读兴趣（B645）。",
+    "电影版于 2001—11 年上映，成为世界上票房最高的影片之列（B645）。",
+    "条目称据本书改编的电视剧定于 2026 年 12 月在 HBO 首播（B645）。",
+    "各卷情节见各卷页面或条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "哈利·波特",
+      "identity": "主人公",
+      "note": "孤独的孤儿，发现自己其实是巫师，进入霍格沃茨魔法学校（B645）"
+    }
+  ],
+  "themes": [
+    "魔法世界的成长历险（B645）。",
+    "条目未载各卷主题细节。"
+  ],
+  "influence": [
+    {
+      "text": "《J.K. Rowling — Encyclopaedia Britannica》（B645）：J.K. Rowling (born July 31, 1965, Yate, near Bristol, England) is a British author and the creator of the popular and critically acclaimed Harry Potter series, which includes seven children’s books (published between 1997 and 2007) about a young sorcerer in training.",
+      "source": "B645"
+    },
+    {
+      "text": "The Harry Potter series sparked great enthusiasm among children and was credited with generating a new interest in reading. Film versions of the books were released in 2001–11 and became some of the top-grossing movies in the world. A TV series based on the books was scheduled to debut on HBO in December 2026.",
+      "source": "B645"
+    },
+    {
+      "text": "The book was an immediate success, appealing to both children, who were its intended audience, and adults. Featuring vivid descriptions and an imaginative storyline, it follows the adventures of the unlikely hero Harry Potter, a lonely orphan who discovers that he is actually a wizard and enrolls in the Hogwarts School of Witchcraft and Wizardry. The book received numerous awards, including the British Book Award. Succeeding volumes also were best sellers, available in more than 200 countries and some 85 languages.",
+      "source": "B645"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载各卷内容与文字细节。"
+    ],
+    "editions": [
+      "英文原作 Harry Potter series（1997—2007，B645）。"
+    ],
+    "order": "从《哈利·波特与魔法石》起按出版顺序读（B645）。"
+  },
+  "pending": [
+    "本页为系列页；条目正文未提及系列中的另外两卷，相关页面无从建立。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B645"
+  ],
+  "year_source": "B645",
+  "author_source": "B645",
+  "related_works": [
+    "halibote_azkaban",
+    "halibote_beizuzhou_de_haizi",
+    "halibote_fenghuangshe"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《哈利·波特》系列",
+    "cards": [
+      {
+        "title": "规模",
+        "text": "七部儿童书，1997 至 2007 年间出版"
+      },
+      {
+        "title": "主角",
+        "text": "一个正在受训的少年巫师"
+      },
+      {
+        "title": "读者",
+        "text": "既受目标读者儿童欢迎，也受成人欢迎"
+      },
+      {
+        "title": "发行",
+        "text": "行销 200 多个国家、约 85 种语言"
+      },
+      {
+        "title": "改编",
+        "text": "电影版 2001—11 年上映；电视剧定于 2026 年 12 月在 HBO 首播"
+      },
+      {
+        "title": "影响",
+        "text": "在儿童中激起极大热情，被认为带动了新的阅读兴趣"
+      }
+    ]
+  }
+}

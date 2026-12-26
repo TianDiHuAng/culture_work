@@ -1,0 +1,93 @@
+{
+  "id": "zuihou_yijian",
+  "title": "最后一见",
+  "original_title": "Last Chance to See…（与 Mark Carwardine 合著）",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "纪实作品",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "daogelasi_yadangsi",
+  "author_name": "道格拉斯·亚当斯",
+  "year_display": "1990年",
+  "year_sort": 1990,
+  "background": [
+    "Britannica 条目载：《最后一见》（Last Chance to See…，与 Mark Carwardine 合著，1990）原为一个广播系列节目，同年作为非虚构图书出版（B647）。"
+  ],
+  "outline": [
+    "此书与马克·卡沃丁合著（B647）。",
+    "它原是一个广播系列节目，1990 年以非虚构图书的形式出版（B647）。",
+    "内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "马克·卡沃丁",
+      "identity": "合著者",
+      "note": "与亚当斯合作此广播节目与图书（B647）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅载体裁与由来。"
+  ],
+  "influence": [
+    {
+      "text": "《Douglas Adams — Encyclopaedia Britannica》（B647）：Other works include The Meaning of Liff (with John Lloyd; 1983), The Utterly Utterly Merry Comic Relief Christmas Book (coeditor, with Peter Fincham; 1986), and Last Chance to See… (with Mark Carwardine; 1990), a radio series also published in 1990 as a nonfiction book.",
+      "source": "B647"
+    },
+    {
+      "text": "Adams satirized the detective-story genre with Dirk Gently’s Holistic Detective Agency (1987) and The Long Dark Tea-Time of the Soul (1988). Other works include The Meaning of Liff (with John Lloyd; 1983), The Utterly Utterly Merry Comic Relief Christmas Book (coeditor, with Peter Fincham; 1986), and Last Chance to See… (with Mark Carwardine; 1990), a radio series also published in 1990 as a nonfiction book.",
+      "source": "B647"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Last Chance to See…（1990，B647）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与《搭车客指南》系列对读，见其非虚构的一面（B647）。"
+  },
+  "pending": [
+    "条目仅载一句，本页多为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B647"
+  ],
+  "year_source": "B647",
+  "author_source": "B647",
+  "related_works": [
+    "deke_jianli_zhengti_zhentan_shiwusuo",
+    "jiben_wuhai",
+    "lifu_de_yiyi"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《最后一见》",
+    "steps": [
+      {
+        "title": "合著",
+        "text": "马克·卡沃丁"
+      },
+      {
+        "title": "前身",
+        "text": "广播系列节目"
+      },
+      {
+        "title": "出版",
+        "text": "1990年，非虚构图书"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

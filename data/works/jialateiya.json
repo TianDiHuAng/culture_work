@@ -1,0 +1,93 @@
+{
+  "id": "jialateiya",
+  "title": "伽拉忒亚",
+  "original_title": "Galatea",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "puerman",
+  "author_name": "菲利普·普尔曼",
+  "year_display": "1976年",
+  "year_sort": 1976,
+  "background": [
+    "Britannica 条目载：普尔曼最早的书《鬼魅风暴》（1972）与《伽拉忒亚》（Galatea，1976）面向成人读者（B646）。"
+  ],
+  "outline": [
+    "这是作者最早的书之一，面向成人读者（B646）。",
+    "情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "菲利普·普尔曼",
+      "identity": "作者",
+      "note": "此书为其最早的书之一（B646）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅载其面向成人。"
+  ],
+  "influence": [
+    {
+      "text": "《Philip Pullman — Encyclopaedia Britannica》（B646）：Meanwhile, Pullman began writing novels. His first books—The Haunted Storm (1972) and Galatea (1976)—were oriented toward an adult audience.",
+      "source": "B646"
+    },
+    {
+      "text": "Pullman was the son of a Royal Air Force officer. His family moved many times during his childhood and settled for some years in Rhodesia (now Zimbabwe). On the long journeys dictated by his father’s various postings, he regaled his younger brother with his fantasy tales. After his father died in a plane crash, young Philip was sent back to England to live with his grandparents. Following his mother’s remarriage, Pullman joined her and his stepfather in Australia; they all subsequently moved to Harlech, Wales. After studying English at the University of Oxford, Pullman remained resident in Oxford, working as a teacher.",
+      "source": "B646"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Galatea（1976，B646）。"
+    ],
+    "order": "可与《鬼魅风暴》对读（B646）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B646"
+  ],
+  "year_source": "B646",
+  "author_source": "B646",
+  "related_works": [
+    "baise_meisaidesi",
+    "daocaoren_he_puren",
+    "duanqiao"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《伽拉忒亚》",
+    "root": {
+      "label": "1976年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "作者最早的书之一"
+      },
+      {
+        "label": "读者",
+        "sub": "面向成人"
+      },
+      {
+        "label": "体裁",
+        "sub": "长篇小说"
+      },
+      {
+        "label": "情节",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

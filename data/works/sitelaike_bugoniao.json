@@ -1,0 +1,97 @@
+{
+  "id": "sitelaike_bugoniao",
+  "title": "布谷鸟的呼唤",
+  "original_title": "The Cuckoo’s Calling",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "长篇小说（推理）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "luolin",
+  "author_name": "J.K.罗琳",
+  "year_display": "2013年",
+  "year_sort": 2013,
+  "background": [
+    "Britannica 条目载：2013 年曝光罗琳曾以笔名 Robert Galbraith 写作犯罪小说《布谷鸟的呼唤》（The Cuckoo’s Calling）（B645）。",
+    "系列以私人侦探科莫兰·斯特莱克——在阿富汗失去部分腿的退伍军人——与其由秘书转为生意伙伴的罗宾·埃拉科特为中心，两人破解复杂的谜案，同时发展出亲密的关系（B645）。"
+  ],
+  "outline": [
+    "此书是斯特莱克系列的第一种（B645）。",
+    "以笔名 Robert Galbraith 出版，2013 年作者身份曝光（B645）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "科莫兰·斯特莱克",
+      "identity": "主人公",
+      "note": "私人侦探，退伍军人（B645）"
+    },
+    {
+      "name": "罗宾·埃拉科特",
+      "identity": "搭档",
+      "note": "由秘书成为生意伙伴（B645）"
+    }
+  ],
+  "themes": [
+    "侦探与搭档的关系（B645）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《J.K. Rowling — Encyclopaedia Britannica》（B645）：In 2013 it was revealed that she had penned the crime novel The Cuckoo’s Calling, using the pseudonym Robert Galbraith. The Silkworm, the second book in the series, was released in 2014.",
+      "source": "B645"
+    },
+    {
+      "text": "The series centers on the private detective Cormoran Strike, a war veteran who lost part of his leg while in Afghanistan, and his secretary-turned-business partner, Robin Ellacott. The duo solve complex mysteries while developing a close relationship. A TV series based on the books premiered in the United Kingdom in 2017 and in the United States the following year.",
+      "source": "B645"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Cuckoo’s Calling（2013，B645）。"
+    ],
+    "order": "系列起点，接读《蚕》（B645）。"
+  },
+  "pending": [
+    "条目未载具体情节，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B645"
+  ],
+  "year_source": "B645",
+  "author_source": "B645",
+  "related_works": [
+    "halibote_azkaban",
+    "halibote_beizuzhou_de_haizi",
+    "halibote_fenghuangshe"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《布谷鸟的呼唤》",
+    "steps": [
+      {
+        "title": "笔名",
+        "text": "Robert Galbraith"
+      },
+      {
+        "title": "曝光",
+        "text": "2013年"
+      },
+      {
+        "title": "体裁",
+        "text": "犯罪小说"
+      },
+      {
+        "title": "系列",
+        "text": "斯特莱克系列第一种"
+      }
+    ]
+  }
+}

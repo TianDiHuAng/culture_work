@@ -1,0 +1,93 @@
+{
+  "id": "gelin_tonghua_xinyi",
+  "title": "来自格林兄弟的童话：新英译本",
+  "original_title": "Fairy Tales from the Brothers Grimm: A New English Version",
+  "region": "英国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "童话集",
+  "genre_group": "故事集",
+  "language": "英语",
+  "author_id": "puerman",
+  "author_name": "菲利普·普尔曼",
+  "year_display": "2012年",
+  "year_sort": 2012,
+  "background": [
+    "Britannica 条目载：《来自格林兄弟的童话：新英译本》（Fairy Tales from the Brothers Grimm: A New English Version，2012）汇集了普尔曼对那些德国儿童寓言的重述（B646）。"
+  ],
+  "outline": [
+    "此书汇集作者对格林童话的重述（B646）。",
+    "各篇内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "菲利普·普尔曼",
+      "identity": "重述者",
+      "note": "重述格林兄弟的童话（B646）"
+    }
+  ],
+  "themes": [
+    "童话的重述（B646）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Philip Pullman — Encyclopaedia Britannica》（B646）：Fairy Tales from the Brothers Grimm: A New English Version (2012) collected Pullman’s retellings of the titular German children’s parables.",
+      "source": "B646"
+    },
+    {
+      "text": "Among Pullman’s other works are How to Be Cool (1987), The Broken Bridge (1990), The White Mercedes (1992; reissued and adapted as the film The Butterfly Tattoo [2009]), The Firework-Maker’s Daughter (1995), The Scarecrow and the Servant (2004), and The Good Man Jesus and the Scoundrel Christ (2010). Fairy Tales from the Brothers Grimm: A New English Version (2012) collected Pullman’s retellings of the titular German children’s parables. In 2017 he published the graphic novel The Adventures of John Blake: Mystery of the Ghost Ship, which features illustrations by Fred Fordham. Pullman’s works have been translated into many languages, and he was internationally one of the best-known writers for children at the turn of the 21st century.",
+      "source": "B646"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Fairy Tales from the Brothers Grimm: A New English Version（2012，B646）。"
+    ],
+    "order": "可与格林兄弟的原作对读（B646）。"
+  },
+  "pending": [
+    "条目仅载一句，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B646"
+  ],
+  "year_source": "B646",
+  "author_source": "B646",
+  "related_works": [
+    "baise_meisaidesi",
+    "daocaoren_he_puren",
+    "duanqiao"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "来自格林兄弟的童话",
+    "root": {
+      "label": "2012年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "童话重述集"
+      },
+      {
+        "label": "所收",
+        "sub": "格林童话的重述"
+      },
+      {
+        "label": "性质",
+        "sub": "新英译本"
+      },
+      {
+        "label": "各篇",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}
