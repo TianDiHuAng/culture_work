@@ -1,0 +1,101 @@
+{
+  "id": "bushi_meiyouxiao",
+  "title": "不是没有笑",
+  "original_title": "Not Without Laughter",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "lansidun_xiusi",
+  "author_name": "兰斯顿·休斯",
+  "year_display": "1930年",
+  "year_sort": 1930,
+  "background": [
+    "条目载：休斯毕业几个月后，《不是没有笑》（Not Without Laughter，1930）——他的第一部散文体作品——获得了善意的接受（B602）。",
+    "此后整个 1930 年代，他把诗更有力地转向种族正义与政治激进（B602）。",
+    "条目未载情节与人物，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：他的第一部散文体作品，1930 年出版，反响善意（B602）。",
+    "它出版于他从林肯大学毕业几个月后（B602）。",
+    "条目未载情节与人物，待核。"
+  ],
+  "characters": [
+    {
+      "name": "兰斯顿·休斯",
+      "identity": "作者",
+      "note": "条目称这是他的第一部散文体作品（B602）。"
+    }
+  ],
+  "themes": [
+    "非裔美国人的经验（B602）。",
+    "条目未载主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Langston Hughes — Encyclopaedia Britannica》（B602）：A few months after Hughes’s graduation, Not Without Laughter (1930), his first prose volume, had a cordial reception.",
+      "source": "B602"
+    },
+    {
+      "text": "（B602）：Langston Hughes (born February 1, 1901?, Joplin, Missouri, U.S.—died May 22, 1967, Manhattan, New York) was an American writer who was an important figure in the Harlem Renaissance and made the African American experience the subject of his writings, which ranged from poetry and plays to novels and newspaper columns.",
+      "source": "B602"
+    },
+    {
+      "text": "In the 1930s he turned his poetry more forcefully toward racial justice and political radicalism.",
+      "source": "B602"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "英文本 Not Without Laughter（1930，B602）。",
+      "通行中译《不是没有笑》（版本待核）。"
+    ],
+    "order": "他的第一部散文体作品，可与短篇集《白人的行径》对读。"
+  },
+  "pending": [
+    "条目未载情节与人物；体裁“长篇小说”为通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B602"
+  ],
+  "year_source": "B602",
+  "author_source": "B602",
+  "related_works": [
+    "bairen_xingjing",
+    "dahai_lansidun",
+    "halaimu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "不是没有笑：第一部散文体作品",
+    "root": {
+      "label": "1930 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "第一部散文体"
+      },
+      {
+        "label": "年份",
+        "sub": "1930 年"
+      },
+      {
+        "label": "反响",
+        "sub": "善意的接受"
+      },
+      {
+        "label": "作者",
+        "sub": "兰斯顿·休斯"
+      }
+    ]
+  }
+}

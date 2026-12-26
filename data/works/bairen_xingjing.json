@@ -1,0 +1,102 @@
+{
+  "id": "bairen_xingjing",
+  "title": "白人的行径",
+  "original_title": "The Ways of White Folks",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "英语",
+  "author_id": "lansidun_xiusi",
+  "author_name": "兰斯顿·休斯",
+  "year_display": "1934年",
+  "year_sort": 1934,
+  "background": [
+    "条目载：休斯出版了短篇小说集《白人的行径》（The Ways of White Folks，1934），并深深投入戏剧（B602）。",
+    "这一时期他 1931 年游历美国南方、谴责斯科茨伯勒案，随后广泛游历苏联、海地、日本等地，1937 年任报纸记者报道西班牙内战（B602）。",
+    "条目未载集内篇目，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一部 1934 年出版的短篇小说集（B602）。",
+    "他的剧本《混血儿》改编自他的一篇短篇（条目未言是否出自本集）（B602）。",
+    "条目未载集内篇目，待核。"
+  ],
+  "characters": [
+    {
+      "name": "白人",
+      "identity": "书名所示的人物群体",
+      "note": "条目未载具体篇目与人物，待核。"
+    }
+  ],
+  "themes": [
+    "种族关系（据书名，B602）。",
+    "条目未载集内主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Langston Hughes — Encyclopaedia Britannica》（B602）：He published a collection of short stories, The Ways of White Folks (1934), and became deeply involved in theater.",
+      "source": "B602"
+    },
+    {
+      "text": "He traveled in the American South in 1931 and decried the Scottsboro case, in which nine young Black men were brought to trial in Scottsboro, Alabama, after being falsely accused of raping two white women.",
+      "source": "B602"
+    },
+    {
+      "text": "（B602）：Langston Hughes (born February 1, 1901?, Joplin, Missouri, U.S.—died May 22, 1967, Manhattan, New York) was an American writer who was an important figure in the Harlem Renaissance and made the African American experience the subject of his writings, which ranged from poetry and plays to novels and newspaper columns.",
+      "source": "B602"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "英文本 The Ways of White Folks（1934，B602）。",
+      "通行中译《白人的行径》（译名暂拟，版本待核）。"
+    ],
+    "order": "可与他 1930 年代的诗对读。"
+  },
+  "pending": [
+    "条目未载集内篇目与篇幅。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B602"
+  ],
+  "year_source": "B602",
+  "author_source": "B602",
+  "related_works": [
+    "bushi_meiyouxiao",
+    "dahai_lansidun",
+    "halaimu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "白人的行径：短篇小说集",
+    "root": {
+      "label": "1934 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "短篇小说集"
+      },
+      {
+        "label": "年份",
+        "sub": "1934 年"
+      },
+      {
+        "label": "同期",
+        "sub": "投入戏剧"
+      },
+      {
+        "label": "作者",
+        "sub": "兰斯顿·休斯"
+      }
+    ]
+  }
+}

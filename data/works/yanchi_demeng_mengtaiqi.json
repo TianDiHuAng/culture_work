@@ -1,0 +1,102 @@
+{
+  "id": "yanchi_demeng_mengtaiqi",
+  "title": "延迟的梦的蒙太奇",
+  "original_title": "Montage of a Dream Deferred",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "组诗",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "lansidun_xiusi",
+  "author_name": "兰斯顿·休斯",
+  "year_display": "1951年",
+  "year_sort": 1951,
+  "background": [
+    "条目载：休斯的组诗《延迟的梦的蒙太奇》（Montage of a Dream Deferred，1951）引入了后来成为他最著名的诗《哈莱姆》；全书以“被推迟的梦”为主题，捕捉哈莱姆及其居民一天的生活（B602）。",
+    "在语言与风格上，休斯取法于非裔美国人音乐；他在序言里把这组长诗比作波普（be-bop），说它“以冲突的变化、突然的细微转折、尖锐而无礼的插入、断裂的节奏”为特征（B602）。",
+    "条目未载组诗各章，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一部 1951 年的组诗，中心主题是“被推迟的梦”（B602）。",
+    "它写哈莱姆一天的生活，语言与风格取自非裔美国人音乐（B602）。",
+    "其中有一首《哈莱姆》，后来成为他最著名的诗（B602）。"
+  ],
+  "characters": [
+    {
+      "name": "哈莱姆居民",
+      "identity": "组诗所写的人物群体",
+      "note": "条目载本书捕捉哈莱姆及其居民一天的生活（B602）；具体人物未载，待核。"
+    }
+  ],
+  "themes": [
+    "被推迟的梦（B602）。",
+    "哈莱姆的日常生活与爵士、波普的节奏（B602）。"
+  ],
+  "influence": [
+    {
+      "text": "《Langston Hughes — Encyclopaedia Britannica》（B602）：Hughes’s poem cycle Montage of a Dream Deferred (1951) introduced what became his most famous poem, “Harlem.” Centering on the theme of “a dream deferred,” the book captures a day in the life of Harlem and its residents. In its language and style Hughes drew influence from African American music.",
+      "source": "B602"
+    },
+    {
+      "text": "In terms of current Afro-American popular music and the sources from which it has progressed—jazz, ragtime, swing, boogie-woogie, and be-bop—this poem on contemporary Harlem, like be-bop, is marked by conflicting changes, sudden nuances, sharp and impudent interjections, broken rhythms, and passages sometimes in the manner of the jam session, sometimes the popular song, punctuated by the riffs, runs, and disc-tortions of the music of a community in transition.",
+      "source": "B602"
+    },
+    {
+      "text": "（B602）：Langston Hughes (born February 1, 1901?, Joplin, Missouri, U.S.—died May 22, 1967, Manhattan, New York) was an American writer who was an important figure in the Harlem Renaissance and made the African American experience the subject of his writings, which ranged from poetry and plays to novels and newspaper columns.",
+      "source": "B602"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "英文本 Montage of a Dream Deferred（1951，B602）。",
+      "通行中译《延迟的梦的蒙太奇》（译名待核）。"
+    ],
+    "order": "先读其中的《哈莱姆》，再通读全篇。"
+  },
+  "pending": [
+    "条目未载组诗各章与篇幅。",
+    "序言引文中的 “disc-tortions” 为原文拼法，照录。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B602"
+  ],
+  "year_source": "B602",
+  "author_source": "B602",
+  "related_works": [
+    "bairen_xingjing",
+    "bushi_meiyouxiao",
+    "dahai_lansidun"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "延迟的梦的蒙太奇：组诗",
+    "root": {
+      "label": "1951 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "组诗"
+      },
+      {
+        "label": "主题",
+        "sub": "被推迟的梦"
+      },
+      {
+        "label": "场景",
+        "sub": "哈莱姆的一天"
+      },
+      {
+        "label": "名篇",
+        "sub": "哈莱姆"
+      }
+    ]
+  }
+}

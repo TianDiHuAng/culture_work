@@ -1,0 +1,102 @@
+{
+  "id": "youtairen_haoyishang",
+  "title": "犹太人的好衣裳",
+  "original_title": "Fine Clothes to the Jew",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "lansidun_xiusi",
+  "author_name": "兰斯顿·休斯",
+  "year_display": "1927年",
+  "year_sort": 1927,
+  "background": [
+    "条目载：到 1929 年获得学位时，休斯已参与创办有影响的杂志《火》（Fire!!，1926），并出版了第二部诗集《犹太人的好衣裳》（Fine Clothes to the Jew，1927）（B602）。",
+    "这部诗集因书名和坦率而受到一些人批评，休斯本人则认为它代表他写作上又向前迈了一步（B602）。",
+    "中译名为暂拟，待核。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：第二部诗集，1927 年出版（B602）。",
+    "它因书名与坦率受到批评，作者自认为是写作上的进步（B602）。",
+    "条目未载集内诗篇，待核。"
+  ],
+  "characters": [
+    {
+      "name": "兰斯顿·休斯",
+      "identity": "作者",
+      "note": "条目载他自认为本集是写作上又向前迈了一步（B602）。"
+    }
+  ],
+  "themes": [
+    "书名引起的争议（B602）。",
+    "写作上的坦率与进步（B602）。"
+  ],
+  "influence": [
+    {
+      "text": "《Langston Hughes — Encyclopaedia Britannica》（B602）：By the time Hughes received a degree in 1929, he had helped launch the influential magazine Fire!!, in 1926, and he had also published a second collection of poetry, Fine Clothes to the Jew (1927), which was criticized by some for its title and for its frankness, though Hughes himself felt that it represented another step forward in his writing.",
+      "source": "B602"
+    },
+    {
+      "text": "A few months after Hughes’s graduation, Not Without Laughter (1930), his first prose volume, had a cordial reception.",
+      "source": "B602"
+    },
+    {
+      "text": "（B602）：Langston Hughes (born February 1, 1901?, Joplin, Missouri, U.S.—died May 22, 1967, Manhattan, New York) was an American writer who was an important figure in the Harlem Renaissance and made the African American experience the subject of his writings, which ranged from poetry and plays to novels and newspaper columns.",
+      "source": "B602"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "英文本 Fine Clothes to the Jew（1927，B602）。",
+      "通行中译《犹太人的好衣裳》（译名暂拟，版本待核）。"
+    ],
+    "order": "接在《疲惫的布鲁斯》之后阅读。"
+  },
+  "pending": [
+    "条目未载集内诗篇与篇幅。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B602"
+  ],
+  "year_source": "B602",
+  "author_source": "B602",
+  "related_works": [
+    "bairen_xingjing",
+    "bushi_meiyouxiao",
+    "dahai_lansidun"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "犹太人的好衣裳：第二部诗集",
+    "root": {
+      "label": "1927 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "第二部诗集"
+      },
+      {
+        "label": "争议",
+        "sub": "书名与坦率"
+      },
+      {
+        "label": "作者自评",
+        "sub": "向前迈一步"
+      },
+      {
+        "label": "作者",
+        "sub": "兰斯顿·休斯"
+      }
+    ]
+  }
+}

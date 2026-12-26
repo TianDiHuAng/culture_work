@@ -1,0 +1,98 @@
+{
+  "id": "heibao_yu_pibian",
+  "title": "黑豹与皮鞭",
+  "original_title": "The Panther and the Lash",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "lansidun_xiusi",
+  "author_name": "兰斯顿·休斯",
+  "year_display": "1967年",
+  "year_sort": 1967,
+  "background": [
+    "条目载：休斯直到去世仍在写诗；《黑豹与皮鞭》（The Panther and the Lash）于 1967 年身后出版，反映并参与了黑权运动，特别是前一年成立的黑豹党（B602）。",
+    "休斯 1967 年 5 月 22 日在纽约曼哈顿去世（B602）。",
+    "条目未载集内诗篇，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：1967 年身后出版的诗集（B602）。",
+    "它回应黑权运动与黑豹党（B602）。",
+    "条目未载集内诗篇，待核。"
+  ],
+  "characters": [
+    {
+      "name": "兰斯顿·休斯",
+      "identity": "作者",
+      "note": "条目载他直到去世仍在写诗（B602）。"
+    }
+  ],
+  "themes": [
+    "黑权运动（B602）。",
+    "条目未载集内主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Langston Hughes — Encyclopaedia Britannica》（B602）：He also continued to write poetry until his death; The Panther and the Lash, published posthumously in 1967, reflected and engaged with the Black Power movement and, specifically, the Black Panther Party, which was founded the previous year.",
+      "source": "B602"
+    },
+    {
+      "text": "（B602）：Langston Hughes (born February 1, 1901?, Joplin, Missouri, U.S.—died May 22, 1967, Manhattan, New York) was an American writer who was an important figure in the Harlem Renaissance and made the African American experience the subject of his writings, which ranged from poetry and plays to novels and newspaper columns.",
+      "source": "B602"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "英文本 The Panther and the Lash（1967，B602）。",
+      "通行中译《黑豹与皮鞭》（译名待核）。"
+    ],
+    "order": "可与《延迟的梦的蒙太奇》对读。"
+  },
+  "pending": [
+    "条目未载集内诗篇与篇幅。",
+    "中译名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B602"
+  ],
+  "year_source": "B602",
+  "author_source": "B602",
+  "related_works": [
+    "bairen_xingjing",
+    "bushi_meiyouxiao",
+    "dahai_lansidun"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "黑豹与皮鞭：身后的诗集",
+    "root": {
+      "label": "1967 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "诗集"
+      },
+      {
+        "label": "性质",
+        "sub": "身后出版"
+      },
+      {
+        "label": "回应",
+        "sub": "黑权运动"
+      },
+      {
+        "label": "作者",
+        "sub": "兰斯顿·休斯"
+      }
+    ]
+  }
+}

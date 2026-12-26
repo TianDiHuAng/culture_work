@@ -1,0 +1,97 @@
+{
+  "id": "dahai_lansidun",
+  "title": "大海",
+  "original_title": "The Big Sea",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "自传",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "lansidun_xiusi",
+  "author_name": "兰斯顿·休斯",
+  "year_display": "1940年",
+  "year_sort": 1940,
+  "background": [
+    "条目载：1940 年休斯出版《大海》（The Big Sea），是他写到 28 岁的自传（B602）。",
+    "第二卷《我漂泊，我彷徨》（I Wonder As I Wander）于 1956 年出版（B602）。",
+    "条目未载内容细节，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：1940 年出版的自传第一卷，写到 28 岁（B602）。",
+    "16 年后出版第二卷（B602）。",
+    "条目未载内容细节，待核。"
+  ],
+  "characters": [
+    {
+      "name": "兰斯顿·休斯",
+      "identity": "自传的叙述者",
+      "note": "条目载本卷写到 28 岁（B602）。"
+    }
+  ],
+  "themes": [
+    "非裔美国人的经验（B602）。",
+    "自传：到 28 岁为止（B602）。"
+  ],
+  "influence": [
+    {
+      "text": "《Langston Hughes — Encyclopaedia Britannica》（B602）：In 1940 Hughes published The Big Sea, his autobiography up to age 28. A second volume, I Wonder As I Wander, was published in 1956.",
+      "source": "B602"
+    },
+    {
+      "text": "（B602）：Langston Hughes (born February 1, 1901?, Joplin, Missouri, U.S.—died May 22, 1967, Manhattan, New York) was an American writer who was an important figure in the Harlem Renaissance and made the African American experience the subject of his writings, which ranged from poetry and plays to novels and newspaper columns.",
+      "source": "B602"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "英文本 The Big Sea（1940，B602）。",
+      "通行中译《大海》（版本待核）。"
+    ],
+    "order": "先读本书，再读续卷《我漂泊，我彷徨》。"
+  },
+  "pending": [
+    "条目未载内容细节。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B602"
+  ],
+  "year_source": "B602",
+  "author_source": "B602",
+  "related_works": [
+    "bairen_xingjing",
+    "bushi_meiyouxiao",
+    "halaimu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "大海：写到 28 岁的自传",
+    "root": {
+      "label": "1940 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "自传"
+      },
+      {
+        "label": "范围",
+        "sub": "写到 28 岁"
+      },
+      {
+        "label": "续卷",
+        "sub": "我漂泊，我彷徨"
+      },
+      {
+        "label": "作者",
+        "sub": "兰斯顿·休斯"
+      }
+    ]
+  }
+}

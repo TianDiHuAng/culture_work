@@ -1,0 +1,101 @@
+{
+  "id": "halaimu",
+  "title": "哈莱姆",
+  "original_title": "“Harlem”",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "短诗",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "lansidun_xiusi",
+  "author_name": "兰斯顿·休斯",
+  "year_display": "1951年",
+  "year_sort": 1951,
+  "background": [
+    "条目载：《哈莱姆》（“Harlem”）出自 1951 年的组诗《延迟的梦的蒙太奇》，是休斯最著名的诗（B602）。",
+    "全诗 11 行，暗指大迁徙（它使哈莱姆这类地方人口激增）、1935 与 1943 年哈莱姆的种族骚乱，以及兴起中的民权运动（B602）。",
+    "条目未录诗句，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一首 11 行的诗，组诗《延迟的梦的蒙太奇》中的一篇（B602）。",
+    "它以简洁的方式体现休斯的诗艺，并点中非裔美国人历史的核心主题（B602）。",
+    "条目未录诗句，待核。"
+  ],
+  "characters": [
+    {
+      "name": "哈莱姆",
+      "identity": "诗题所示的纽约街区",
+      "note": "条目载 1935 与 1943 年这里爆发过种族骚乱（B602）。"
+    }
+  ],
+  "themes": [
+    "被推迟的梦（B602）。",
+    "大迁徙、种族骚乱与民权运动（B602）。"
+  ],
+  "influence": [
+    {
+      "text": "《Langston Hughes — Encyclopaedia Britannica》（B602）：“Harlem” offers a concise example of Hughes’s poetic craft and his pinpointing of themes central to African American history. In 11 lines the poem alludes to the Great Migration, which had caused places such as Harlem to experience population booms; race riots such as those that had erupted in Harlem in 1935 and 1943; and the emerging civil rights movement.",
+      "source": "B602"
+    },
+    {
+      "text": "Hughes’s poem cycle Montage of a Dream Deferred (1951) introduced what became his most famous poem, “Harlem.”",
+      "source": "B602"
+    },
+    {
+      "text": "（B602）：Langston Hughes (born February 1, 1901?, Joplin, Missouri, U.S.—died May 22, 1967, Manhattan, New York) was an American writer who was an important figure in the Harlem Renaissance and made the African American experience the subject of his writings, which ranged from poetry and plays to novels and newspaper columns.",
+      "source": "B602"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未录诗句，待核。"
+    ],
+    "editions": [
+      "英文原诗 “Harlem”，见 Montage of a Dream Deferred（1951，B602）。",
+      "通行中译《哈莱姆》（版本待核）。"
+    ],
+    "order": "先读本诗，再回到整部组诗。"
+  },
+  "pending": [
+    "条目未录诗句；另有一条指向该诗专门词条的交叉引用行未录。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B602"
+  ],
+  "year_source": "B602",
+  "author_source": "B602",
+  "related_works": [
+    "bairen_xingjing",
+    "bushi_meiyouxiao",
+    "dahai_lansidun"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "哈莱姆：最著名的一首诗",
+    "root": {
+      "label": "1951 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "短诗（11行）"
+      },
+      {
+        "label": "出处",
+        "sub": "延迟的梦的蒙太奇"
+      },
+      {
+        "label": "所指",
+        "sub": "大迁徙与骚乱"
+      },
+      {
+        "label": "作者",
+        "sub": "兰斯顿·休斯"
+      }
+    ]
+  }
+}

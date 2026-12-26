@@ -1,0 +1,97 @@
+{
+  "id": "wo_piaobo",
+  "title": "我漂泊，我彷徨",
+  "original_title": "I Wonder As I Wander",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "自传",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "lansidun_xiusi",
+  "author_name": "兰斯顿·休斯",
+  "year_display": "1956年",
+  "year_sort": 1956,
+  "background": [
+    "条目载：《我漂泊，我彷徨》（I Wonder As I Wander）是休斯自传的第二卷，1956 年出版；第一卷《大海》（1940）写到他 28 岁（B602）。",
+    "中译名为暂拟，待核；条目未载内容细节，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：自传第二卷，1956 年出版（B602）。",
+    "它接续 1940 年的《大海》（B602）。",
+    "条目未载内容细节，待核。"
+  ],
+  "characters": [
+    {
+      "name": "兰斯顿·休斯",
+      "identity": "自传的叙述者",
+      "note": "条目未载本卷所及的年份范围，待核。"
+    }
+  ],
+  "themes": [
+    "非裔美国人的经验（B602）。",
+    "自传的续卷（B602）。"
+  ],
+  "influence": [
+    {
+      "text": "《Langston Hughes — Encyclopaedia Britannica》（B602）：In 1940 Hughes published The Big Sea, his autobiography up to age 28. A second volume, I Wonder As I Wander, was published in 1956.",
+      "source": "B602"
+    },
+    {
+      "text": "（B602）：Langston Hughes (born February 1, 1901?, Joplin, Missouri, U.S.—died May 22, 1967, Manhattan, New York) was an American writer who was an important figure in the Harlem Renaissance and made the African American experience the subject of his writings, which ranged from poetry and plays to novels and newspaper columns.",
+      "source": "B602"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "英文本 I Wonder As I Wander（1956，B602）。",
+      "通行中译《我漂泊，我彷徨》（译名暂拟，版本待核）。"
+    ],
+    "order": "接在《大海》之后。"
+  },
+  "pending": [
+    "条目未载内容细节。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B602"
+  ],
+  "year_source": "B602",
+  "author_source": "B602",
+  "related_works": [
+    "bairen_xingjing",
+    "bushi_meiyouxiao",
+    "dahai_lansidun"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "我漂泊，我彷徨：自传第二卷",
+    "root": {
+      "label": "1956 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "自传"
+      },
+      {
+        "label": "位置",
+        "sub": "第二卷"
+      },
+      {
+        "label": "前卷",
+        "sub": "大海（1940）"
+      },
+      {
+        "label": "作者",
+        "sub": "兰斯顿·休斯"
+      }
+    ]
+  }
+}

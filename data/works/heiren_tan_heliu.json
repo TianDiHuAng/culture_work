@@ -1,0 +1,100 @@
+{
+  "id": "heiren_tan_heliu",
+  "title": "黑人谈河流",
+  "original_title": "“The Negro Speaks of Rivers”",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "短诗",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "lansidun_xiusi",
+  "author_name": "兰斯顿·休斯",
+  "year_display": "1921年",
+  "year_sort": 1921,
+  "background": [
+    "条目载：休斯在克利夫兰高中毕业后的夏天写成诗《黑人谈河流》（“The Negro Speaks of Rivers”），发表于 1921 年 6 月号的《危机》（The Crisis）——全国有色人种协进会的机关杂志——给他带来相当大的注意（B602）。",
+    "这是条目所载他第一篇具名的作品；条目未录诗文，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一首 1921 年发表的诗，给他带来相当大的注意（B602）。",
+    "发表园地是《危机》杂志 1921 年 6 月号，写作时间是高中毕业后的夏天（B602）。",
+    "诗题以“河流”为意象；条目未录诗句，待核。"
+  ],
+  "characters": [
+    {
+      "name": "克利夫兰的少年休斯",
+      "identity": "作者，刚从高中毕业",
+      "note": "条目载他在毕业后的夏天写成此诗（B602）。"
+    }
+  ],
+  "themes": [
+    "黑人与河流（据诗题，B602）。",
+    "青年作者的初次发声（B602）。"
+  ],
+  "influence": [
+    {
+      "text": "《Langston Hughes — Encyclopaedia Britannica》（B602）：He wrote the poem “The Negro Speaks of Rivers” the summer after his graduation from high school in Cleveland; it was published in the June 1921 issue of The Crisis, the magazine of the National Association for the Advancement of Colored People, and brought him considerable attention.",
+      "source": "B602"
+    },
+    {
+      "text": "（B602）：Langston Hughes (born February 1, 1901?, Joplin, Missouri, U.S.—died May 22, 1967, Manhattan, New York) was an American writer who was an important figure in the Harlem Renaissance and made the African American experience the subject of his writings, which ranged from poetry and plays to novels and newspaper columns.",
+      "source": "B602"
+    },
+    {
+      "text": "His parents, Carrie Hughes (née Langston) and James Nathaniel Hughes, separated soon after his birth, and he was raised by his mother and grandmother. After his grandmother’s death, he and his mother moved to half a dozen cities before reaching Cleveland, Ohio, where they settled.",
+      "source": "B602"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未录诗文，待核。"
+    ],
+    "editions": [
+      "英文原诗 “The Negro Speaks of Rivers”（The Crisis，1921 年 6 月号，B602）。",
+      "通行中译《黑人谈河流》（版本待核）。"
+    ],
+    "order": "可作他诗歌的起点，再读《疲惫的布鲁斯》。"
+  },
+  "pending": [
+    "条目未录诗文与篇幅。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B602"
+  ],
+  "year_source": "B602",
+  "author_source": "B602",
+  "related_works": [
+    "bairen_xingjing",
+    "bushi_meiyouxiao",
+    "dahai_lansidun"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "黑人谈河流：成名之作",
+    "root": {
+      "label": "1921 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "短诗"
+      },
+      {
+        "label": "发表",
+        "sub": "《危机》6月号"
+      },
+      {
+        "label": "时节",
+        "sub": "高中毕业后的夏天"
+      },
+      {
+        "label": "反响",
+        "sub": "相当大的注意"
+      }
+    ]
+  }
+}

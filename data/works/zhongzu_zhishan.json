@@ -1,0 +1,102 @@
+{
+  "id": "zhongzu_zhishan",
+  "title": "黑人艺术家与种族之山",
+  "original_title": "“The Negro Artist and the Racial Mountain”",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "论文",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "lansidun_xiusi",
+  "author_name": "兰斯顿·休斯",
+  "year_display": "1926年",
+  "year_sort": 1926,
+  "background": [
+    "条目载：1926 年休斯在《民族》（The Nation）杂志发表《黑人艺术家与种族之山》（“The Negro Artist and the Racial Mountain”），这是一篇宣言，呼吁一种自信的、独特的黑人文学（B602）。",
+    "条目接着引出了宣言中的一段话（见“影响”栏）；发表之年他获得威特·宾纳大学本科生诗歌奖，并入学宾夕法尼亚州林肯大学（B602）。",
+    "中译名为暂拟，待核。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一篇 1926 年发表于《民族》杂志的宣言（B602）。",
+    "主旨是呼吁一种自信的、独特的黑人文学（B602）。",
+    "宣言说年轻的黑人艺术家要无所畏惧、无所羞愧地表现各自深色皮肤的自我（B602）。"
+  ],
+  "characters": [
+    {
+      "name": "年轻的黑人艺术家",
+      "identity": "宣言所呼吁的对象",
+      "note": "条目引文：他们要表现各自的自我，“我们自己知道我们美丽”（B602）。"
+    }
+  ],
+  "themes": [
+    "自信的、独特的黑人文学（B602）。",
+    "黑人艺术家与“种族之山”（B602）。"
+  ],
+  "influence": [
+    {
+      "text": "《Langston Hughes — Encyclopaedia Britannica》（B602）：That same year he received the Witter Bynner Undergraduate Poetry Award, and he published “The Negro Artist and the Racial Mountain” in The Nation, a manifesto in which he called for a confident, uniquely Black literature:",
+      "source": "B602"
+    },
+    {
+      "text": "We younger Negro artists who create now intend to express our individual dark-skinned selves without fear or shame. If white people are pleased we are glad. If they are not, it doesn’t matter. We know we are beautiful. And ugly too. The tom-tom cries and the tom-tom laughs. If colored people are pleased we are glad. If they are not, their displeasure doesn’t matter either.",
+      "source": "B602"
+    },
+    {
+      "text": "（B602）：Langston Hughes (born February 1, 1901?, Joplin, Missouri, U.S.—died May 22, 1967, Manhattan, New York) was an American writer who was an important figure in the Harlem Renaissance and made the African American experience the subject of his writings, which ranged from poetry and plays to novels and newspaper columns.",
+      "source": "B602"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载全文，待核。"
+    ],
+    "editions": [
+      "英文原文 “The Negro Artist and the Racial Mountain”（The Nation，1926，B602）。",
+      "通行中译待核。"
+    ],
+    "order": "可先读本宣言，再读同年的《疲惫的布鲁斯》。"
+  },
+  "pending": [
+    "条目只引了宣言中的一段，全文待核。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B602"
+  ],
+  "year_source": "B602",
+  "author_source": "B602",
+  "related_works": [
+    "bairen_xingjing",
+    "bushi_meiyouxiao",
+    "dahai_lansidun"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "黑人艺术家与种族之山：一篇宣言",
+    "root": {
+      "label": "1926 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "宣言"
+      },
+      {
+        "label": "发表",
+        "sub": "《民族》杂志"
+      },
+      {
+        "label": "主旨",
+        "sub": "独特的黑人文学"
+      },
+      {
+        "label": "作者",
+        "sub": "兰斯顿·休斯"
+      }
+    ]
+  }
+}
