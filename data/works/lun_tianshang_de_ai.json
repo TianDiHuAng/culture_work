@@ -1,0 +1,97 @@
+{
+  "id": "lun_tianshang_de_ai",
+  "title": "论天上的爱与地上的爱",
+  "original_title": "Az égi és a földi szerelemről（“On Divine and Earthly Love”）",
+  "region": "匈牙利",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "随笔",
+  "genre_group": "散文",
+  "language": "匈牙利语",
+  "author_id": "nadas_peter",
+  "author_name": "纳达斯·彼得",
+  "year_display": "1991年",
+  "year_sort": 1991,
+  "background": [
+    "条目载：纳达斯接着出版了《论天上的爱与地上的爱》（Az égi és a földi szerelemről，1991；“On Divine and Earthly Love”），一篇有一本书篇幅的随笔，谈从古代神话一直到当下的各种语境中的爱（B608）。",
+    "中译名为暂拟，待核；条目未载内容细节，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一篇有一本书篇幅的论爱随笔，1991 年出版（B608）。",
+    "所涉语境从古代神话到当下（B608）。",
+    "条目未载内容细节，待核。"
+  ],
+  "characters": [
+    {
+      "name": "纳达斯·彼得",
+      "identity": "作者",
+      "note": "条目称他是随笔作家（B608）。"
+    }
+  ],
+  "themes": [
+    "爱：天上的与地上的（据书名，B608）。",
+    "古代神话与当下（B608）。"
+  ],
+  "influence": [
+    {
+      "text": "《Péter Nádas — Encyclopaedia Britannica》（B608）：He followed up with Az égi és a földi szerelemről (1991; “On Divine and Earthly Love”), a book-length essay about love in contexts ranging from ancient mythology to the present day, and Párbeszéd: négy nap ezerkilencszáznyolcvankilencben (1992; “Dialogue: Four Days in Nineteen Eighty-nine”), a transcript of a conversation with a Swedish journalist friend about the differences between eastern and western Europe that had come about because of the Iron Curtain.",
+      "source": "B608"
+    },
+    {
+      "text": "（B608）：Péter Nádas (born October 14, 1942, Budapest, Hungary) is a Hungarian author, essayist, and playwright known for his detailed surrealist tales and prose-poems that often blended points of view or points in time.",
+      "source": "B608"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "匈牙利文本 Az égi és a földi szerelemről（1991；英译 “On Divine and Earthly Love”，B608）。",
+      "通行中译《论天上的爱与地上的爱》（译名暂拟，版本待核）。"
+    ],
+    "order": "可与《年鉴》中的随笔对读。"
+  },
+  "pending": [
+    "条目未载内容细节与篇幅。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B608"
+  ],
+  "year_source": "B608",
+  "author_source": "B608",
+  "related_works": [
+    "duihua_1989_si_tian",
+    "jiyi_zhi_shu",
+    "nianjian_1987_1988"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "论天上的爱与地上的爱",
+    "root": {
+      "label": "1991 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "长篇随笔"
+      },
+      {
+        "label": "论题",
+        "sub": "爱"
+      },
+      {
+        "label": "范围",
+        "sub": "古代神话到当下"
+      },
+      {
+        "label": "作者",
+        "sub": "纳达斯·彼得"
+      }
+    ]
+  }
+}

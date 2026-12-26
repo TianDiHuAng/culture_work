@@ -1,0 +1,97 @@
+{
+  "id": "zhao_yaoshi_youxi",
+  "title": "找钥匙游戏",
+  "original_title": "Kulcskereső játék（“The key-finding game”）",
+  "region": "匈牙利",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "匈牙利语",
+  "author_id": "nadas_peter",
+  "author_name": "纳达斯·彼得",
+  "year_display": "1969年（据条目“两年后”）",
+  "year_sort": 1969,
+  "background": [
+    "条目载：《圣经》（1967）出版两年后，纳达斯出版了短篇集《找钥匙游戏》（Kulcskereső játék；“The key-finding game”），同样植根于他的童年（B608）。",
+    "出版年份据条目“两年后”推算为 1969 年，待核；条目未载集内篇目，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一部短篇集，同样植根于童年（B608）。",
+    "它紧接《圣经》（1967）之后（B608）。",
+    "条目未载集内篇目，待核。"
+  ],
+  "characters": [
+    {
+      "name": "纳达斯·彼得",
+      "identity": "作者",
+      "note": "条目载本集同样植根于他的童年（B608）。"
+    }
+  ],
+  "themes": [
+    "童年经历（B608）。",
+    "细致的超现实主义故事（B608）。"
+  ],
+  "influence": [
+    {
+      "text": "《Péter Nádas — Encyclopaedia Britannica》（B608）：Two years later he published a collection of short stories, Kulcskereső játék (“The key-finding game”), also rooted in his childhood.",
+      "source": "B608"
+    },
+    {
+      "text": "（B608）：Péter Nádas (born October 14, 1942, Budapest, Hungary) is a Hungarian author, essayist, and playwright known for his detailed surrealist tales and prose-poems that often blended points of view or points in time.",
+      "source": "B608"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "匈牙利文本 Kulcskereső játék（1969；英译 “The key-finding game”，B608）。",
+      "通行中译《找钥匙游戏》（译名暂拟，版本待核）。"
+    ],
+    "order": "可与《圣经》对读。"
+  },
+  "pending": [
+    "条目未载集内篇目与篇幅；年份据“两年后”推算。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B608"
+  ],
+  "year_source": "B608",
+  "author_source": "B608",
+  "related_works": [
+    "duihua_1989_si_tian",
+    "jiyi_zhi_shu",
+    "lun_tianshang_de_ai"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "找钥匙游戏：短篇集",
+    "root": {
+      "label": "1969 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "短篇小说集"
+      },
+      {
+        "label": "素材",
+        "sub": "童年"
+      },
+      {
+        "label": "前此",
+        "sub": "圣经（1967）"
+      },
+      {
+        "label": "作者",
+        "sub": "纳达斯·彼得"
+      }
+    ]
+  }
+}

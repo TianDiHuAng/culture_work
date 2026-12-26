@@ -1,0 +1,97 @@
+{
+  "id": "duihua_1989_si_tian",
+  "title": "对话：1989 年的四天",
+  "original_title": "Párbeszéd: négy nap ezerkilencszáznyolcvankilencben（“Dialogue: Four Days in Nineteen Eighty-nine”）",
+  "region": "匈牙利",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "谈话录",
+  "genre_group": "散文",
+  "language": "匈牙利语",
+  "author_id": "nadas_peter",
+  "author_name": "纳达斯·彼得",
+  "year_display": "1992年",
+  "year_sort": 1992,
+  "background": [
+    "条目载：纳达斯又出版《对话：1989 年的四天》（Párbeszéd，1992；“Dialogue: Four Days in Nineteen Eighty-nine”），这是他与一位瑞典记者友人谈话的实录，谈铁幕造成的东西欧之间的差异（B608）。",
+    "中译名为暂拟，待核；条目未载谈话细节，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一部 1992 年出版的谈话实录（B608）。",
+    "话题是铁幕造成的东西欧差异（B608）。",
+    "条目未载谈话细节，待核。"
+  ],
+  "characters": [
+    {
+      "name": "瑞典记者友人",
+      "identity": "谈话的另一方",
+      "note": "条目未载其姓名，待核。"
+    }
+  ],
+  "themes": [
+    "东西欧的差异（B608）。",
+    "铁幕及其后果（B608）。"
+  ],
+  "influence": [
+    {
+      "text": "《Péter Nádas — Encyclopaedia Britannica》（B608）：He followed up with Az égi és a földi szerelemről (1991; “On Divine and Earthly Love”), a book-length essay about love in contexts ranging from ancient mythology to the present day, and Párbeszéd: négy nap ezerkilencszáznyolcvankilencben (1992; “Dialogue: Four Days in Nineteen Eighty-nine”), a transcript of a conversation with a Swedish journalist friend about the differences between eastern and western Europe that had come about because of the Iron Curtain.",
+      "source": "B608"
+    },
+    {
+      "text": "（B608）：Péter Nádas (born October 14, 1942, Budapest, Hungary) is a Hungarian author, essayist, and playwright known for his detailed surrealist tales and prose-poems that often blended points of view or points in time.",
+      "source": "B608"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "匈牙利文本 Párbeszéd: négy nap ezerkilencszáznyolcvankilencben（1992；英译 “Dialogue: Four Days in Nineteen Eighty-nine”，B608）。",
+      "通行中译《对话：1989 年的四天》（译名暂拟，版本待核）。"
+    ],
+    "order": "可与《论天上的爱与地上的爱》对读。"
+  },
+  "pending": [
+    "条目未载谈话细节；体裁“谈话录”为暂拟，待核。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B608"
+  ],
+  "year_source": "B608",
+  "author_source": "B608",
+  "related_works": [
+    "jiyi_zhi_shu",
+    "lun_tianshang_de_ai",
+    "nianjian_1987_1988"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "对话：1989 年的四天",
+    "root": {
+      "label": "1992 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "谈话录"
+      },
+      {
+        "label": "对话者",
+        "sub": "瑞典记者友人"
+      },
+      {
+        "label": "论题",
+        "sub": "东西欧的差异"
+      },
+      {
+        "label": "作者",
+        "sub": "纳达斯·彼得"
+      }
+    ]
+  }
+}

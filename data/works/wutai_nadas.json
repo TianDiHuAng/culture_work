@@ -1,0 +1,97 @@
+{
+  "id": "wutai_nadas",
+  "title": "舞台",
+  "original_title": "Színtér（“Stage”）",
+  "region": "匈牙利",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "独幕剧",
+  "genre_group": "戏剧",
+  "language": "匈牙利语",
+  "author_id": "nadas_peter",
+  "author_name": "纳达斯·彼得",
+  "year_display": "1982年",
+  "year_sort": 1982,
+  "background": [
+    "条目载：纳达斯 1970 年代末开始写剧本，1980 至 1981 年在匈牙利西北部一家剧院任戏剧顾问；评论界对他的剧作意见分歧，这些剧作被视为极简主义（B608）。",
+    "三部独幕剧结集为《舞台》（Színtér，1982；“Stage”）出版（B608）。",
+    "条目未载剧名与情节，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：三部独幕剧的结集，1982 年出版（B608）。",
+    "这些剧作被视为极简主义，评论界意见分歧（B608）。",
+    "条目未载剧名与情节，待核。"
+  ],
+  "characters": [
+    {
+      "name": "纳达斯·彼得",
+      "identity": "剧作者",
+      "note": "条目载他从 1970 年代末开始写剧本（B608）。"
+    }
+  ],
+  "themes": [
+    "极简主义的戏剧（B608）。",
+    "条目未载剧本主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Péter Nádas — Encyclopaedia Britannica》（B608）：Nádas began writing plays in the late 1970s, and from 1980 to 1981 he served as a dramaturge at a theatre in northwestern Hungary. Critics were divided about his plays, which were considered minimalist. Three of his one-act plays were collected in Színtér (1982; “Stage”).",
+      "source": "B608"
+    },
+    {
+      "text": "（B608）：Péter Nádas (born October 14, 1942, Budapest, Hungary) is a Hungarian author, essayist, and playwright known for his detailed surrealist tales and prose-poems that often blended points of view or points in time.",
+      "source": "B608"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "匈牙利文本 Színtér（1982；英译 “Stage”，B608）。",
+      "通行中译《舞台》（译名待核，版本待核）。"
+    ],
+    "order": "可在读其小说之余对照其剧作。"
+  },
+  "pending": [
+    "条目未载三部剧的剧名、情节与首演情况。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B608"
+  ],
+  "year_source": "B608",
+  "author_source": "B608",
+  "related_works": [
+    "duihua_1989_si_tian",
+    "jiyi_zhi_shu",
+    "lun_tianshang_de_ai"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "舞台：三部独幕剧",
+    "root": {
+      "label": "1982 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "独幕剧"
+      },
+      {
+        "label": "篇数",
+        "sub": "三部"
+      },
+      {
+        "label": "评价",
+        "sub": "极简主义"
+      },
+      {
+        "label": "作者",
+        "sub": "纳达斯·彼得"
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "yibu_jiazu_xiaoshuo_de_zhongjie",
+  "title": "一部家族小说的终结",
+  "original_title": "Egy családregény vége（The End of a Family Story）",
+  "region": "匈牙利",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "匈牙利语",
+  "author_id": "nadas_peter",
+  "author_name": "纳达斯·彼得",
+  "year_display": "1977年（1972 年完成）",
+  "year_sort": 1977,
+  "background": [
+    "条目载：1972 年纳达斯完成第一部长篇《一部家族小说的终结》（Egy családregény vége；The End of a Family Story），以一个在共产主义社会中长大的小男孩的视角叙述；因审查问题，这本书五年后才出版（B608）。",
+    "出版年份据条目“五年后”推算为 1977 年，待核；条目未载情节细节，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：他的第一部长篇，1972 年完成，五年后出版（B608）。",
+    "叙述视角是一个在共产主义社会中长大的小男孩（B608）。",
+    "条目未载情节细节，待核。"
+  ],
+  "characters": [
+    {
+      "name": "小男孩",
+      "identity": "叙事视角的人物",
+      "note": "条目载他在共产主义社会中长大（B608）；姓名未载，待核。"
+    }
+  ],
+  "themes": [
+    "共产主义社会中的成长（B608）。",
+    "家族故事的终结（据书名，B608）。"
+  ],
+  "influence": [
+    {
+      "text": "《Péter Nádas — Encyclopaedia Britannica》（B608）：In 1972 he completed his first novel, Egy családregény vége (The End of a Family Story)—told from the point of view of a young boy growing up in a communist society—though, because of censorship issues, the book was not published until five years later.",
+      "source": "B608"
+    },
+    {
+      "text": "Nádas grew up in communist Budapest. His mother died when he was a child, and his father committed suicide outside the family home in 1958; thereafter he was raised by his grandparents.",
+      "source": "B608"
+    },
+    {
+      "text": "（B608）：Péter Nádas (born October 14, 1942, Budapest, Hungary) is a Hungarian author, essayist, and playwright known for his detailed surrealist tales and prose-poems that often blended points of view or points in time.",
+      "source": "B608"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "匈牙利文本 Egy családregény vége（1972 年完成；英译 The End of a Family Story，B608）。",
+      "通行中译《一部家族小说的终结》（版本待核）。"
+    ],
+    "order": "先读本书，再读《记忆之书》。"
+  },
+  "pending": [
+    "条目未载情节、人物与篇幅；出版年份据“五年后”推算。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B608"
+  ],
+  "year_source": "B608",
+  "author_source": "B608",
+  "related_works": [
+    "duihua_1989_si_tian",
+    "jiyi_zhi_shu",
+    "lun_tianshang_de_ai"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "一部家族小说的终结：第一部长篇",
+    "root": {
+      "label": "1972 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "第一部长篇"
+      },
+      {
+        "label": "视角",
+        "sub": "共产主义社会中的男孩"
+      },
+      {
+        "label": "命运",
+        "sub": "审查延后五年出版"
+      },
+      {
+        "label": "作者",
+        "sub": "纳达斯·彼得"
+      }
+    ]
+  }
+}

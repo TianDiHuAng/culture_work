@@ -1,0 +1,102 @@
+{
+  "id": "nianjian_1987_1988",
+  "title": "年鉴：1987，1988",
+  "original_title": "Évkönyv: ezerkilencszáznyolcvanhét, ezerkilencszáznyolcvannyolc（“Yearbook: Nineteen Eighty-seven, Nineteen Eighty-eight”）",
+  "region": "匈牙利",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "匈牙利语",
+  "author_id": "nadas_peter",
+  "author_name": "纳达斯·彼得",
+  "year_display": "1989年",
+  "year_sort": 1989,
+  "background": [
+    "条目载：1980 年代末纳达斯出版了几部随笔集，其中包括《年鉴：1987，1988》（Évkönyv，1989；“Yearbook: Nineteen Eighty-seven, Nineteen Eighty-eight”）——10 篇随笔，分别对应 1987 年 2 月至 1988 年 3 月的各个月份（B608）。",
+    "这些随笔的论题从爱到死亡到政治，范围很广，并配有纳达斯自己拍的照片（B608）。",
+    "条目未载各篇篇名，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一部 1989 年出版的随笔集，10 篇按月份编排（B608）。",
+    "论题从爱到死亡到政治（B608）。",
+    "书中的照片出自作者本人（B608）。"
+  ],
+  "characters": [
+    {
+      "name": "纳达斯·彼得",
+      "identity": "作者，也是书中的摄影者",
+      "note": "条目载他曾任杂志摄影师，书中照片为其自己所拍（B608）。"
+    }
+  ],
+  "themes": [
+    "爱、死亡与政治（B608）。",
+    "文字与照片的并置（B608）。"
+  ],
+  "influence": [
+    {
+      "text": "《Péter Nádas — Encyclopaedia Britannica》（B608）：In the late 1980s Nádas published several collections of essays, including Évkönyv: ezerkilencszáznyolcvanhét, ezerkilencszáznyolcvannyolc (1989; “Yearbook: Nineteen Eighty-seven, Nineteen Eighty-eight”), a collection of 10 essays assigned to months from February 1987 to March 1988.",
+      "source": "B608"
+    },
+    {
+      "text": "The essay topics ranged widely from love to death to politics and were illustrated with Nádas’s own photographs.",
+      "source": "B608"
+    },
+    {
+      "text": "（B608）：Péter Nádas (born October 14, 1942, Budapest, Hungary) is a Hungarian author, essayist, and playwright known for his detailed surrealist tales and prose-poems that often blended points of view or points in time.",
+      "source": "B608"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "匈牙利文本 Évkönyv: ezerkilencszáznyolcvanhét, ezerkilencszáznyolcvannyolc（1989；英译 “Yearbook: Nineteen Eighty-seven, Nineteen Eighty-eight”，B608）。",
+      "通行中译《年鉴：1987，1988》（译名暂拟，版本待核）。"
+    ],
+    "order": "可与《论天上的爱与地上的爱》《对话》对读。"
+  },
+  "pending": [
+    "条目未载各篇篇名与篇幅。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B608"
+  ],
+  "year_source": "B608",
+  "author_source": "B608",
+  "related_works": [
+    "duihua_1989_si_tian",
+    "jiyi_zhi_shu",
+    "lun_tianshang_de_ai"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "年鉴：1987，1988",
+    "root": {
+      "label": "1989 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "随笔集"
+      },
+      {
+        "label": "篇数",
+        "sub": "10 篇"
+      },
+      {
+        "label": "所配",
+        "sub": "作者自己的照片"
+      },
+      {
+        "label": "作者",
+        "sub": "纳达斯·彼得"
+      }
+    ]
+  }
+}

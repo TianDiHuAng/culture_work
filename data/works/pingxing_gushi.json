@@ -1,0 +1,101 @@
+{
+  "id": "pingxing_gushi",
+  "title": "平行故事",
+  "original_title": "Párhuzamos történetek（Parallel Stories）",
+  "region": "匈牙利",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说（三卷）",
+  "genre_group": "小说",
+  "language": "匈牙利语",
+  "author_id": "nadas_peter",
+  "author_name": "纳达斯·彼得",
+  "year_display": "2005年",
+  "year_sort": 2005,
+  "background": [
+    "条目载：在数十年专注于较短的作品之后，纳达斯推出三卷本长篇《平行故事》（Párhuzamos történetek，2005；Parallel Stories），匈牙利文原版与英译本都超过一千页，内容繁多（B608）。",
+    "散落的叙事看似随机地聚焦二战时代以来的事件与经验，其间杂以超现实主义的幻象与直露的性描写（B608）。",
+    "条目未载人物与情节线索，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一部三卷本长篇，2005 年出版（B608）。",
+    "叙事散落，聚焦二战以来的事件与经验（B608）。",
+    "篇幅逾千页，间杂超现实幻象与直露的性描写（B608）。"
+  ],
+  "characters": [
+    {
+      "name": "纳达斯·彼得",
+      "identity": "作者",
+      "note": "条目称他是匈牙利作家、随笔作家与剧作家（B608）。"
+    }
+  ],
+  "themes": [
+    "二战以来的事件与经验（B608）。",
+    "超现实幻象与直露的性（B608）。"
+  ],
+  "influence": [
+    {
+      "text": "《Péter Nádas — Encyclopaedia Britannica》（B608）：After decades of concentrating on shorter works, he released a three-volume novel, Párhuzamos történetek (2005; Parallel Stories), formidable in its length—over 1,000 pages both in the original Hungarian and the English translation—and its variety of content. The scattered narrative, focusing seemingly randomly on events and experiences since the World War II era, intersperses surrealistic visions and graphic sexuality.",
+      "source": "B608"
+    },
+    {
+      "text": "The scattered narrative, focusing seemingly randomly on events and experiences since the World War II era, intersperses surrealistic visions and graphic sexuality.",
+      "source": "B608"
+    },
+    {
+      "text": "（B608）：Péter Nádas (born October 14, 1942, Budapest, Hungary) is a Hungarian author, essayist, and playwright known for his detailed surrealist tales and prose-poems that often blended points of view or points in time.",
+      "source": "B608"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "匈牙利文本 Párhuzamos történetek（2005；英译 Parallel Stories，逾 1,000 页，B608）。",
+      "通行中译《平行故事》（版本待核）。"
+    ],
+    "order": "体量巨大，宜在读完《记忆之书》之后。"
+  },
+  "pending": [
+    "条目未载人物与情节线索。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B608"
+  ],
+  "year_source": "B608",
+  "author_source": "B608",
+  "related_works": [
+    "duihua_1989_si_tian",
+    "jiyi_zhi_shu",
+    "lun_tianshang_de_ai"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "平行故事：三卷本长篇",
+    "root": {
+      "label": "2005 年"
+    },
+    "children": [
+      {
+        "label": "规模",
+        "sub": "三卷本"
+      },
+      {
+        "label": "篇幅",
+        "sub": "逾一千页"
+      },
+      {
+        "label": "写法",
+        "sub": "散落的叙事"
+      },
+      {
+        "label": "作者",
+        "sub": "纳达斯·彼得"
+      }
+    ]
+  }
+}

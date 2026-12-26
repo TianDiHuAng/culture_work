@@ -1,0 +1,101 @@
+{
+  "id": "shengjing_nadas",
+  "title": "圣经",
+  "original_title": "A Biblia（“The Bible”）",
+  "region": "匈牙利",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "匈牙利语",
+  "author_id": "nadas_peter",
+  "author_name": "纳达斯·彼得",
+  "year_display": "1967年",
+  "year_sort": 1967,
+  "background": [
+    "条目载：1965 年纳达斯在文学杂志发表第一篇短篇；1967 年出版第一部中篇《圣经》（A Biblia；“The Bible”），取材于他的童年经历（B608）。",
+    "他幼年丧母，1958 年父亲在家门外自杀，此后由祖父母抚养（B608）。",
+    "条目未载情节与人物，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：他的第一部中篇，1967 年出版，取材于童年经历（B608）。",
+    "它是第一篇短篇（1965）之后的第一本书（B608）。",
+    "条目未载情节与人物，待核。"
+  ],
+  "characters": [
+    {
+      "name": "纳达斯·彼得",
+      "identity": "作者，中篇所据童年经验的主人",
+      "note": "条目载本书取材于他的童年经历（B608）。"
+    }
+  ],
+  "themes": [
+    "童年经历（B608）。",
+    "混合视角与时间点的叙事（B608）。"
+  ],
+  "influence": [
+    {
+      "text": "《Péter Nádas — Encyclopaedia Britannica》（B608）：In 1965 Nádas had his first short story published in a literary magazine, and his first novella, A Biblia (“The Bible”), based on his childhood experiences, was published in 1967.",
+      "source": "B608"
+    },
+    {
+      "text": "Nádas grew up in communist Budapest. His mother died when he was a child, and his father committed suicide outside the family home in 1958; thereafter he was raised by his grandparents.",
+      "source": "B608"
+    },
+    {
+      "text": "（B608）：Péter Nádas (born October 14, 1942, Budapest, Hungary) is a Hungarian author, essayist, and playwright known for his detailed surrealist tales and prose-poems that often blended points of view or points in time.",
+      "source": "B608"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "匈牙利文本 A Biblia（1967；英译 “The Bible”，B608）。",
+      "通行中译《圣经》（译名待核，版本待核）。"
+    ],
+    "order": "可作他叙事的起点，再读《找钥匙游戏》。"
+  },
+  "pending": [
+    "条目未载情节、人物与篇幅；书名与《圣经》同名，系原书名直译。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B608"
+  ],
+  "year_source": "B608",
+  "author_source": "B608",
+  "related_works": [
+    "duihua_1989_si_tian",
+    "jiyi_zhi_shu",
+    "lun_tianshang_de_ai"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "圣经：第一部中篇",
+    "root": {
+      "label": "1967 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "第一部中篇"
+      },
+      {
+        "label": "素材",
+        "sub": "童年经历"
+      },
+      {
+        "label": "前此",
+        "sub": "1965 年发表短篇"
+      },
+      {
+        "label": "作者",
+        "sub": "纳达斯·彼得"
+      }
+    ]
+  }
+}

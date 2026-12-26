@@ -1,0 +1,100 @@
+{
+  "id": "sairen_zhi_ge",
+  "title": "塞壬之歌",
+  "original_title": "Szirénének（“Siren Song”）",
+  "region": "匈牙利",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "匈牙利语",
+  "author_id": "nadas_peter",
+  "author_name": "纳达斯·彼得",
+  "year_display": "2010年",
+  "year_sort": 2010,
+  "background": [
+    "条目载：2010 年纳达斯以《塞壬之歌》（Szirénének；“Siren Song”）重返戏剧工作；它是一个项目的一部分——不同背景的欧洲作家各分得荷马《奥德赛》的一段改编上台（B608）。",
+    "条目未载他所改编的段落与脚本细节，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一部 2010 年的舞台改编作品（B608）。",
+    "素材是荷马《奥德赛》的一段（B608）。",
+    "条目未载脚本细节，待核。"
+  ],
+  "characters": [
+    {
+      "name": "塞壬",
+      "identity": "剧名所示的《奥德赛》中人物",
+      "note": "条目未载其所对应的段落，待核。"
+    }
+  ],
+  "themes": [
+    "《奥德赛》的当代改编（B608）。",
+    "欧洲作家的合作项目（B608）。"
+  ],
+  "influence": [
+    {
+      "text": "《Péter Nádas — Encyclopaedia Britannica》（B608）：In 2010 Nádas returned to theatrical work with Szirénének (“Siren Song”), part of a project for which European authors of various backgrounds were assigned parts of Homer’s Odyssey to adapt for the stage.",
+      "source": "B608"
+    },
+    {
+      "text": "Nádas began writing plays in the late 1970s, and from 1980 to 1981 he served as a dramaturge at a theatre in northwestern Hungary. Critics were divided about his plays, which were considered minimalist. Three of his one-act plays were collected in Színtér (1982; “Stage”).",
+      "source": "B608"
+    },
+    {
+      "text": "（B608）：Péter Nádas (born October 14, 1942, Budapest, Hungary) is a Hungarian author, essayist, and playwright known for his detailed surrealist tales and prose-poems that often blended points of view or points in time.",
+      "source": "B608"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "匈牙利文本 Szirénének（2010；英译 “Siren Song”，B608）。",
+      "通行中译《塞壬之歌》（译名待核，版本待核）。"
+    ],
+    "order": "可与《舞台》所收的三部独幕剧对读。"
+  },
+  "pending": [
+    "条目未载所改编的段落、脚本与首演情况。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B608"
+  ],
+  "year_source": "B608",
+  "author_source": "B608",
+  "related_works": [
+    "duihua_1989_si_tian",
+    "jiyi_zhi_shu",
+    "lun_tianshang_de_ai"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "塞壬之歌：重返戏剧",
+    "root": {
+      "label": "2010 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "戏剧"
+      },
+      {
+        "label": "来源",
+        "sub": "荷马《奥德赛》"
+      },
+      {
+        "label": "性质",
+        "sub": "改编上台"
+      },
+      {
+        "label": "作者",
+        "sub": "纳达斯·彼得"
+      }
+    ]
+  }
+}

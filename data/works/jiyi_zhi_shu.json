@@ -1,0 +1,102 @@
+{
+  "id": "jiyi_zhi_shu",
+  "title": "记忆之书",
+  "original_title": "Emlékiratok könyve（A Book of Memories）",
+  "region": "匈牙利",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "匈牙利语",
+  "author_id": "nadas_peter",
+  "author_name": "纳达斯·彼得",
+  "year_display": "1986年（1973 年动笔）",
+  "year_sort": 1986,
+  "background": [
+    "条目载：第一部长篇完成后不久，纳达斯获戏剧奖学金前往东柏林；1973 年在那里开始写或可谓他最著名的小说《记忆之书》（Emlékiratok könyve；A Book of Memories）——一部普鲁斯特式的巨构，交织的叙事围绕 1970 年代生活在东柏林的一位匈牙利流亡者（B608）。",
+    "这本书写了十余年，直到 1986 年才获匈牙利审查机关批准出版（B608）。",
+    "条目未载情节细节，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：1973 年动笔、1986 年获准出版的长篇（B608）。",
+    "叙事交织，中心是 1970 年代东柏林的一位匈牙利流亡者（B608）。",
+    "条目称它或可谓他最著名的小说（B608）。"
+  ],
+  "characters": [
+    {
+      "name": "一位匈牙利流亡者",
+      "identity": "叙事中心的人物",
+      "note": "条目载他 1970 年代生活在东柏林（B608）；姓名未载，待核。"
+    }
+  ],
+  "themes": [
+    "记忆与叙事的交织（B608）。",
+    "流亡与东柏林（B608）。"
+  ],
+  "influence": [
+    {
+      "text": "《Péter Nádas — Encyclopaedia Britannica》（B608）：Soon after the novel’s completion, Nádas traveled to East Berlin on a theatre scholarship. While there, in 1973 he began writing what is arguably his most famous novel, Emlékiratok könyve (A Book of Memories), a massive Proustian work of intertwining narratives centring on an expatriate Hungarian living in East Berlin in the 1970s. The book, which took him over a decade to write, was not approved by Hungarian censors for publication until 1986.",
+      "source": "B608"
+    },
+    {
+      "text": "Nádas received several awards for his work, including the Order of Merit of the Hungarian Republic in 2007. He became a member of the Széchenyi Academy of Letters and Arts in 1993 and of the Berlin Akademie der Künste in 2006.",
+      "source": "B608"
+    },
+    {
+      "text": "（B608）：Péter Nádas (born October 14, 1942, Budapest, Hungary) is a Hungarian author, essayist, and playwright known for his detailed surrealist tales and prose-poems that often blended points of view or points in time.",
+      "source": "B608"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "匈牙利文本 Emlékiratok könyve（1986；英译 A Book of Memories，B608）。",
+      "通行中译《记忆之书》（一译《回忆录》，版本待核）。"
+    ],
+    "order": "他的代表作，宜在《一部家族小说的终结》之后读。"
+  },
+  "pending": [
+    "条目未载情节、人物与篇幅。",
+    "中译名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B608"
+  ],
+  "year_source": "B608",
+  "author_source": "B608",
+  "related_works": [
+    "duihua_1989_si_tian",
+    "lun_tianshang_de_ai",
+    "nianjian_1987_1988"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "记忆之书：普鲁斯特式的巨构",
+    "root": {
+      "label": "1973 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "最著名的小说"
+      },
+      {
+        "label": "写法",
+        "sub": "交织的叙事"
+      },
+      {
+        "label": "主角",
+        "sub": "东柏林的匈牙利人"
+      },
+      {
+        "label": "耗时",
+        "sub": "十余年"
+      }
+    ]
+  }
+}
