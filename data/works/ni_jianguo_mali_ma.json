@@ -1,0 +1,98 @@
+{
+  "id": "ni_jianguo_mali_ma",
+  "title": "你见过玛丽吗？",
+  "original_title": "Have You Seen Marie?",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "插图故事",
+  "genre_group": "故事集",
+  "language": "英语",
+  "author_id": "xisineiluosi",
+  "author_name": "桑德拉·希斯内罗丝",
+  "year_display": "2012年",
+  "year_sort": 2012,
+  "background": [
+    "Britannica 条目载：《你见过玛丽吗？》（Have You Seen Marie?，2012）写一位中年妇女帮朋友寻找一只走失的猫，同时沉思母亲的去世（B651）。",
+    "这个故事与希斯内罗丝本人生活中的类似经历相呼应，由艺术家埃斯特·埃尔南德斯（Ester Hernandez）配图（B651）。"
+  ],
+  "outline": [
+    "一位中年妇女帮朋友寻找走失的猫（B651）。",
+    "寻找之中沉思自己母亲的去世（B651）。",
+    "情节与作者本人的类似经历相呼应（B651）。",
+    "由埃斯特·埃尔南德斯配图（B651）。"
+  ],
+  "characters": [
+    {
+      "name": "中年妇女",
+      "identity": "主人公",
+      "note": "帮朋友找猫，并沉思母亲之死（B651）"
+    },
+    {
+      "name": "玛丽",
+      "identity": "走失的猫",
+      "note": "书题所问的“玛丽”，即朋友走失的猫（B651）"
+    }
+  ],
+  "themes": [
+    "失去与哀悼（B651）。",
+    "友谊（B651）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sandra Cisneros — Encyclopaedia Britannica》（B651）：Have You Seen Marie? (2012) concerns the efforts of a middle-aged woman to help her friend find a lost cat while meditating on her mother’s death. The tale, which mirrors similar experiences in Cisneros’s own life, was illustrated with images by the artist Ester Hernandez.",
+      "source": "B651"
+    },
+    {
+      "text": "Sandra Cisneros (born December 20, 1954, Chicago, Illinois, U.S.) is an American novelist, short-story writer, memoirist, and poet best known for her groundbreaking evocation of Mexican American life in Chicago, in particular in her 1983 novella The House on Mango Street.",
+      "source": "B651"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Have You Seen Marie?（2012，B651），埃斯特·埃尔南德斯配图。"
+    ],
+    "order": "可与回忆录《我自己的房子》对读（B651）。"
+  },
+  "pending": [
+    "条目未载具体篇幅，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B651"
+  ],
+  "year_source": "B651",
+  "author_source": "B651",
+  "related_works": [
+    "fangdang_de_nvren",
+    "huaixiaozi",
+    "hujiao_de_nvren_xi"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《你见过玛丽吗？》",
+    "steps": [
+      {
+        "title": "所为",
+        "text": "帮朋友寻找走失的猫"
+      },
+      {
+        "title": "所思",
+        "text": "沉思母亲的去世"
+      },
+      {
+        "title": "呼应",
+        "text": "作者的类似经历"
+      },
+      {
+        "title": "配图",
+        "text": "埃斯特·埃尔南德斯"
+      }
+    ]
+  }
+}

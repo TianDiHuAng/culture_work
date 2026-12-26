@@ -1,0 +1,98 @@
+{
+  "id": "qianru_chenchuan",
+  "title": "潜入沉船：1971—1972年诗",
+  "original_title": "Diving into the Wreck: Poems 1971–1972",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "adeli_an_liqi",
+  "author_name": "阿德里安·里奇",
+  "year_display": "1973年",
+  "year_sort": 1973,
+  "background": [
+    "Britannica 条目载：《潜入沉船：1971—1972年诗》（Diving into the Wreck: Poems 1971–1972，1973）获美国国家图书奖（B653）。",
+    "条目称它与《一种共同语言的梦》表达了对社会的女性观念的愤怒，并进一步表达了里奇的女同性恋身份；条目并引诗题作《潜入沉船》的诗，以“我来探索这艘沉船”“话语是目的”“话语是地图”等行写探索与勘察（B653）。"
+  ],
+  "outline": [
+    "1973 年出版，获美国国家图书奖（B653）。",
+    "表达对社会的女性观念的愤怒（B653）。",
+    "进一步表达作者的女同性恋身份（B653）。",
+    "具体诗篇条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "“我”",
+      "identity": "抒情主人公",
+      "note": "诗行以第一人称自述“我来探索这艘沉船”（B653）"
+    }
+  ],
+  "themes": [
+    "对女性社会观念的愤怒（B653）。",
+    "女同性恋身份（B653）。",
+    "探索沉船（B653）。"
+  ],
+  "influence": [
+    {
+      "text": "《Adrienne Rich — Encyclopaedia Britannica》（B653）：Such collections as Diving into the Wreck: Poems 1971–1972 (1973; National Book Award) and The Dream of a Common Language: Poems 1974–1977 (1978) express anger at the societal conception of womanhood and further articulate Rich’s lesbian identity.",
+      "source": "B653"
+    },
+    {
+      "text": "I came to explore the wreck. / The words are purposes. / The words are maps. / I came to see the damage that was done / and the treasures that prevail. / —from “Diving into the Wreck”",
+      "source": "B653"
+    },
+    {
+      "text": "Adrienne Rich (born May 16, 1929, Baltimore, Maryland, U.S.—died March 27, 2012, Santa Cruz, California) was an American poet, scholar, teacher, and critic whose many volumes of poetry trace a stylistic transformation from formal, well-crafted but imitative poetry to a more personal and powerful style. A poet of major influence in the latter 20th century, she explored in her work topics such as identity, sexuality, and politics.",
+      "source": "B653"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Diving into the Wreck: Poems 1971–1972（1973，B653）。"
+    ],
+    "order": "可先读此书，再读《一种共同语言的梦》（B653）。"
+  },
+  "pending": [
+    "条目未载具体诗篇，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B653"
+  ],
+  "year_source": "B653",
+  "author_source": "B653",
+  "related_works": [
+    "chuandan_liqi",
+    "erxi_suxie",
+    "feixu_zhong_de_xuexiao"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《潜入沉船》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "1971 至 1972 年诗"
+      },
+      {
+        "title": "奖项",
+        "text": "美国国家图书奖"
+      },
+      {
+        "title": "所写",
+        "text": "对女性社会观念的愤怒"
+      },
+      {
+        "title": "所写",
+        "text": "进一步表达其女同性恋身份"
+      }
+    ]
+  }
+}

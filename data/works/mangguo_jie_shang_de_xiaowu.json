@@ -1,0 +1,95 @@
+{
+  "id": "mangguo_jie_shang_de_xiaowu",
+  "title": "芒果街上的小屋",
+  "original_title": "The House on Mango Street",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "xisineiluosi",
+  "author_name": "桑德拉·希斯内罗丝",
+  "year_display": "1983年",
+  "year_sort": 1983,
+  "background": [
+    "Britannica 条目载：希斯内罗丝以对芝加哥墨西哥裔美国人生活的开创性描绘著称，尤其是 1983 年的中篇小说《芒果街上的小屋》（B651）。",
+    "条目又称：她以第一部小说作品《芒果街上的小屋》获得国际关注，此书以一种叛逆的青春声音写成，映照她自己在敌意环境中努力成为创作作家的少女记忆（B651）。"
+  ],
+  "outline": [
+    "全书以一种叛逆的青春声音写成（B651）。",
+    "内容映照作者在敌意环境中努力成为作家的少女记忆（B651）。",
+    "写芝加哥的墨西哥裔美国人生活（B651）。",
+    "具体篇章与情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "青春的声音",
+      "identity": "叙述声音",
+      "note": "条目称全书以此种声音写成，未具名（B651）"
+    }
+  ],
+  "themes": [
+    "芝加哥的墨西哥裔美国人生活（B651）。",
+    "少女时代在敌意环境中坚持创作的渴望（B651）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sandra Cisneros — Encyclopaedia Britannica》（B651）：She gained international attention with her first book of fiction, The House on Mango Street (1983), written in a defiant youthful voice that reflects her own memories of a girlhood spent trying to be a creative writer in an antagonistic environment.",
+      "source": "B651"
+    },
+    {
+      "text": "Sandra Cisneros (born December 20, 1954, Chicago, Illinois, U.S.) is an American novelist, short-story writer, memoirist, and poet best known for her groundbreaking evocation of Mexican American life in Chicago, in particular in her 1983 novella The House on Mango Street.",
+      "source": "B651"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The House on Mango Street（1983，B651）。",
+      "作者的许多作品都有双语版出版（B651）。"
+    ],
+    "order": "可先读此书，再读取材于其中一段的童书《头发 = 毛发》（B651）。"
+  },
+  "pending": [
+    "条目未载具体篇章与情节，梗概待补。",
+    "中译名从通行译名。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B651"
+  ],
+  "year_source": "B651",
+  "author_source": "B651",
+  "related_works": [
+    "fangdang_de_nvren",
+    "huaixiaozi",
+    "hujiao_de_nvren_xi"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《芒果街上的小屋》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "中篇小说"
+      },
+      {
+        "title": "声音",
+        "text": "叛逆的青春声音"
+      },
+      {
+        "title": "所写",
+        "text": "芝加哥墨西哥裔生活"
+      },
+      {
+        "title": "影响",
+        "text": "使她获得国际关注"
+      }
+    ]
+  }
+}

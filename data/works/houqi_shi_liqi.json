@@ -1,0 +1,100 @@
+{
+  "id": "houqi_shi_liqi",
+  "title": "后期诗：选集与新作，1971—2012",
+  "original_title": "Later Poems: Selected and New, 1971–2012",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "诗选",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "adeli_an_liqi",
+  "author_name": "阿德里安·里奇",
+  "year_display": "2012年（身后出版）",
+  "year_sort": 2012,
+  "background": [
+    "Britannica 条目载：《后期诗：选集与新作，1971—2012》（Later Poems: Selected and New, 1971–2012，2012）是对里奇全部诗作的身后抽样，收有 10 首此前未发表的诗（B653）。"
+  ],
+  "outline": [
+    "2012 年出版，在作者去世之后（B653）。",
+    "选 1971 至 2012 年的诗，并收新作（B653）。",
+    "含 10 首此前未发表的诗（B653）。",
+    "具体篇目条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "阿德里安·里奇",
+      "identity": "作者",
+      "note": "此书出版时已去世（B653）"
+    }
+  ],
+  "themes": [
+    "后期诗作的抽样（B653）。",
+    "已作与未刊之作并收（B653）。"
+  ],
+  "influence": [
+    {
+      "text": "《Adrienne Rich — Encyclopaedia Britannica》（B653）：Later Poems: Selected and New, 1971–2012 (2012) is a posthumous sampling of her oeuvre that includes 10 previously unpublished poems.",
+      "source": "B653"
+    },
+    {
+      "text": "In later collections such as Midnight Salvage: Poems 1995–1998 (1999), Fox: Poems 1998–2000 (2001), and The School Among the Ruins: Poems 2000–2004 (2004), Rich turned her gaze to social problems as diverse as cell phone usage and the Iraq War, using forms more elliptical and fragmented than those present in her earlier work. The poems in Telephone Ringing in the Labyrinth (2007) and in Tonight No Poetry Will Serve (2011) continue to experiment with form and include more reflective passages on Rich’s sharp observations on the cultural climate of the day. Later Poems: Selected and New, 1971–2012 (2012) is a posthumous sampling of her oeuvre that includes 10 previously unpublished poems. Collected Poems: 1950–2012 (2016) contains her entire oeuvre.",
+      "source": "B653"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Later Poems: Selected and New, 1971–2012（2012，B653）。"
+    ],
+    "order": "可在读过各单行本之后读（B653）。"
+  },
+  "pending": [
+    "条目未载具体篇目，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B653"
+  ],
+  "year_source": "B653",
+  "author_source": "B653",
+  "related_works": [
+    "chuandan_liqi",
+    "erxi_suxie",
+    "feixu_zhong_de_xuexiao"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《后期诗》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "诗选"
+      },
+      {
+        "title": "年份",
+        "text": "2012 年，身后出版"
+      },
+      {
+        "title": "范围",
+        "text": "1971 至 2012 年的诗"
+      },
+      {
+        "title": "所收",
+        "text": "10 首此前未发表的诗"
+      },
+      {
+        "title": "性质",
+        "text": "对其全部诗作的抽样"
+      },
+      {
+        "title": "再后",
+        "text": "《诗集（里奇）》（2016）"
+      }
+    ]
+  }
+}

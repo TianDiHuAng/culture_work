@@ -1,0 +1,100 @@
+{
+  "id": "qingshi_sekesidun",
+  "title": "情诗",
+  "original_title": "Love Poems",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "saikesidun",
+  "author_name": "安妮·塞克斯顿",
+  "year_display": "1969年",
+  "year_sort": 1969,
+  "background": [
+    "Britannica 条目载：塞克斯顿在获普利策奖的《生或死》之后出版过多部诗集，《情诗》（Love Poems，1969）是其中之一（B652）。"
+  ],
+  "outline": [
+    "1969 年出版的诗集（B652）。",
+    "列于《生或死》（1966）之后、《变形》（1971）之前（B652）。",
+    "具体诗篇条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "安妮·塞克斯顿",
+      "identity": "作者",
+      "note": "诗人（B652）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅列书名与年份。"
+  ],
+  "influence": [
+    {
+      "text": "《Anne Sexton — Encyclopaedia Britannica》（B652）：Live or Die, a further record of mental illness, won the 1967 Pulitzer Prize for poetry and was followed by, among others, Love Poems (1969), Transformations (1971), The Book of Folly (1972), and The Death Notebooks (1974).",
+      "source": "B652"
+    },
+    {
+      "text": "Anne Sexton (born November 9, 1928, Newton, Massachusetts, U.S.—died October 4, 1974, Weston, Massachusetts) was an American poet whose work is noted for its confessional intensity. Her poems addressed many taboo topics and explored familial and intimate relationships through the use of myths and archetypes. She won a Pulitzer Prize for her collection Live or Die (1966).",
+      "source": "B652"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Love Poems（1969，B652）。"
+    ],
+    "order": "可接在《生或死》之后读（B652）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "同名作品较多，本书为塞克斯顿诗集，检索时请注意。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B652"
+  ],
+  "year_source": "B652",
+  "author_source": "B652",
+  "related_works": [
+    "bianxing_sekesidun",
+    "cibei_jie_45_hao",
+    "qiaoyi_yu_shengri_liwu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《情诗》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "诗集"
+      },
+      {
+        "title": "年份",
+        "text": "1969 年"
+      },
+      {
+        "title": "位置",
+        "text": "《生或死》之后"
+      },
+      {
+        "title": "同期",
+        "text": "《变形》（1971）"
+      },
+      {
+        "title": "再后",
+        "text": "《愚昧之书》《死亡笔记》"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

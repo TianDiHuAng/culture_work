@@ -1,0 +1,100 @@
+{
+  "id": "weijieji_shi_yu_sange_gushi",
+  "title": "未结集诗与三个故事",
+  "original_title": "Uncollected Poems with Three Stories",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "saikesidun",
+  "author_name": "安妮·塞克斯顿",
+  "year_display": "1978年（身后出版）",
+  "year_sort": 1978,
+  "background": [
+    "Britannica 条目载：《未结集诗与三个故事》（Uncollected Poems with Three Stories，1978）在塞克斯顿去世后出版（B652）。"
+  ],
+  "outline": [
+    "1978 年出版，在作者去世之后（B652）。",
+    "与《向上帝的可怖划行》（1975）、《慈悲街45号》（1976）同属身后出版物（B652）。",
+    "具体诗篇与故事条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "安妮·塞克斯顿",
+      "identity": "作者",
+      "note": "诗人，此书出版时已去世（B652）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅列书名与年份。"
+  ],
+  "influence": [
+    {
+      "text": "《Anne Sexton — Encyclopaedia Britannica》（B652）：The Awful Rowing Toward God (1975), 45 Mercy Street (1976, edited by her daughter, Linda Gray Sexton), and Uncollected Poems with Three Stories (1978) were published posthumously.",
+      "source": "B652"
+    },
+    {
+      "text": "Sexton died by suicide in 1974. She is regarded as one of the major voices of confessional poetry, and her work influenced many feminist writers. The Awful Rowing Toward God (1975), 45 Mercy Street (1976, edited by her daughter, Linda Gray Sexton), and Uncollected Poems with Three Stories (1978) were published posthumously. Anne Sexton: A Self-Portrait in Letters, edited by Lois Ames and Linda Gray Sexton, was published in 1977 and No Evil Star: Selected Essays, Interviews, and Prose in 1985. Searching for Mercy Street (1994) is her daughter Linda Gray Sexton’s reflection on their relationship.",
+      "source": "B652"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Uncollected Poems with Three Stories（1978，B652）。"
+    ],
+    "order": "可在读过其主要诗集之后读（B652）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B652"
+  ],
+  "year_source": "B652",
+  "author_source": "B652",
+  "related_works": [
+    "bianxing_sekesidun",
+    "cibei_jie_45_hao",
+    "qiaoyi_yu_shengri_liwu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《未结集诗与三个故事》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "诗集，附三个故事"
+      },
+      {
+        "title": "年份",
+        "text": "1978 年，身后出版"
+      },
+      {
+        "title": "位置",
+        "text": "作者身后出版物之一"
+      },
+      {
+        "title": "同属",
+        "text": "《向上帝的可怖划行》（1975）"
+      },
+      {
+        "title": "同属",
+        "text": "《慈悲街45号》（1976）"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

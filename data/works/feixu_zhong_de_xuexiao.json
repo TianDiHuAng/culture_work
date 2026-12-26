@@ -1,0 +1,100 @@
+{
+  "id": "feixu_zhong_de_xuexiao",
+  "title": "废墟中的学校：2000—2004年诗",
+  "original_title": "The School Among the Ruins: Poems 2000–2004",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "adeli_an_liqi",
+  "author_name": "阿德里安·里奇",
+  "year_display": "2004年",
+  "year_sort": 2004,
+  "background": [
+    "Britannica 条目载：在《废墟中的学校：2000—2004年诗》（The School Among the Ruins: Poems 2000–2004，2004）等后期诗集中，里奇把目光投向手机使用、伊拉克战争等形形色色的社会问题，所用形式比早期作品更省略、更破碎（B653）。"
+  ],
+  "outline": [
+    "2004 年出版的诗集，所收为 2000 至 2004 年的诗（B653）。",
+    "把目光投向手机使用、伊拉克战争等社会问题（B653）。",
+    "所用形式比早期作品更省略、更破碎（B653）。",
+    "具体诗篇条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "阿德里安·里奇",
+      "identity": "作者",
+      "note": "后期转向社会问题（B653）"
+    }
+  ],
+  "themes": [
+    "社会问题（B653）。",
+    "省略而破碎的形式（B653）。"
+  ],
+  "influence": [
+    {
+      "text": "《Adrienne Rich — Encyclopaedia Britannica》（B653）：In later collections such as Midnight Salvage: Poems 1995–1998 (1999), Fox: Poems 1998–2000 (2001), and The School Among the Ruins: Poems 2000–2004 (2004), Rich turned her gaze to social problems as diverse as cell phone usage and the Iraq War, using forms more elliptical and fragmented than those present in her earlier work.",
+      "source": "B653"
+    },
+    {
+      "text": "In later collections such as Midnight Salvage: Poems 1995–1998 (1999), Fox: Poems 1998–2000 (2001), and The School Among the Ruins: Poems 2000–2004 (2004), Rich turned her gaze to social problems as diverse as cell phone usage and the Iraq War, using forms more elliptical and fragmented than those present in her earlier work. The poems in Telephone Ringing in the Labyrinth (2007) and in Tonight No Poetry Will Serve (2011) continue to experiment with form and include more reflective passages on Rich’s sharp observations on the cultural climate of the day. Later Poems: Selected and New, 1971–2012 (2012) is a posthumous sampling of her oeuvre that includes 10 previously unpublished poems. Collected Poems: 1950–2012 (2016) contains her entire oeuvre.",
+      "source": "B653"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The School Among the Ruins: Poems 2000–2004（2004，B653）。"
+    ],
+    "order": "可接在《狐》之后读（B653）。"
+  },
+  "pending": [
+    "条目未载具体诗篇，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B653"
+  ],
+  "year_source": "B653",
+  "author_source": "B653",
+  "related_works": [
+    "chuandan_liqi",
+    "erxi_suxie",
+    "gongheguo_de_heian_tianye"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《废墟中的学校》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "诗集，收 2000 至 2004 年诗"
+      },
+      {
+        "title": "年份",
+        "text": "2004 年"
+      },
+      {
+        "title": "所写",
+        "text": "手机使用、伊拉克战争等社会问题"
+      },
+      {
+        "title": "形式",
+        "text": "比早期作品更省略、更破碎"
+      },
+      {
+        "title": "并提",
+        "text": "《午夜打捞》《狐》"
+      },
+      {
+        "title": "诗篇",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

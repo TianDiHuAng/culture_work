@@ -1,0 +1,101 @@
+{
+  "id": "erxi_suxie",
+  "title": "儿媳速写：1954—1962年诗",
+  "original_title": "Snapshots of a Daughter-in-Law: Poems 1954–1962",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "adeli_an_liqi",
+  "author_name": "阿德里安·里奇",
+  "year_display": "1963年",
+  "year_sort": 1963,
+  "background": [
+    "Britannica 条目载：《儿媳速写：1954—1962年诗》（Snapshots of a Daughter-in-Law: Poems 1954–1962，1963）在《钻石切割工及其他诗》之后出版，距她早先的诗集已久（B653）。",
+    "这第三部诗集显示出风格的变化：从克制而正式，转向更松散、更个人化的形式（B653）。"
+  ],
+  "outline": [
+    "第三部诗集，1963 年出版，所收为 1954 至 1962 年的诗（B653）。",
+    "出版时间距早先的诗集已久（B653）。",
+    "显示出由克制、正式转向更松散、更个人化形式的变化（B653）。",
+    "具体诗篇条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "阿德里安·里奇",
+      "identity": "作者",
+      "note": "诗风在此开始转变（B653）"
+    }
+  ],
+  "themes": [
+    "风格的转变（B653）。",
+    "走向更个人化的形式（B653）。"
+  ],
+  "influence": [
+    {
+      "text": "《Adrienne Rich — Encyclopaedia Britannica》（B653）：This third collection exhibited a change in style, a movement away from the restrained and formal to a looser, more personal form.",
+      "source": "B653"
+    },
+    {
+      "text": "Rich was the daughter of Helen Gravely Jones Rich, a former concert pianist, and Arnold Rice Rich, a renowned professor of pathology at John Hopkins University. She attended Radcliffe College (B.A., 1951), and before her graduation her poetry was chosen by W.H. Auden for publication in the Yale Younger Poets series. The resulting volume, A Change of World (1951), reflected her mastery of the formal elements of poetry and her considerable restraint. The Diamond Cutters and Other Poems (1955) was followed by Snapshots of a Daughter-in-Law: Poems 1954–1962 (1963), published long after her earlier volumes. This third collection exhibited a change in style, a movement away from the restrained and formal to a looser, more personal form. In the mid-1950s Rich began to date her poems to give them a historical context. Her fourth volume, Necessities of Life: Poems 1962–1965 (1966), was written almost entirely in free verse.",
+      "source": "B653"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Snapshots of a Daughter-in-Law: Poems 1954–1962（1963，B653）。"
+    ],
+    "order": "可与《世界的改变》对照，见风格的转变（B653）。"
+  },
+  "pending": [
+    "条目未载具体诗篇，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B653"
+  ],
+  "year_source": "B653",
+  "author_source": "B653",
+  "related_works": [
+    "chuandan_liqi",
+    "feixu_zhong_de_xuexiao",
+    "gongheguo_de_heian_tianye"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《儿媳速写》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "诗集，收 1954 至 1962 年诗"
+      },
+      {
+        "title": "年份",
+        "text": "1963 年"
+      },
+      {
+        "title": "地位",
+        "text": "第三部诗集"
+      },
+      {
+        "title": "变化",
+        "text": "由克制、正式转向更松散、更个人化"
+      },
+      {
+        "title": "出版",
+        "text": "距早先的诗集已久"
+      },
+      {
+        "title": "诗篇",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

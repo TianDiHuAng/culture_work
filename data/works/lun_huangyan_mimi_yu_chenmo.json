@@ -1,0 +1,99 @@
+{
+  "id": "lun_huangyan_mimi_yu_chenmo",
+  "title": "论谎言、秘密与沉默",
+  "original_title": "On Lies, Secrets, and Silence",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "adeli_an_liqi",
+  "author_name": "阿德里安·里奇",
+  "year_display": "1979年",
+  "year_sort": 1979,
+  "background": [
+    "Britannica 条目载：《论谎言、秘密与沉默》（On Lies, Secrets, and Silence，1979）通过对里奇自身种种化身的沉思来追溯历史（B653）。"
+  ],
+  "outline": [
+    "批评著作，1979 年出版（B653）。",
+    "通过对作者自身种种化身的沉思来追溯历史（B653）。",
+    "具体篇目条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "阿德里安·里奇",
+      "identity": "作者",
+      "note": "从自身的种种化身出发（B653）"
+    }
+  ],
+  "themes": [
+    "历史与个人化身（B653）。",
+    "谎言、秘密与沉默（B653）。"
+  ],
+  "influence": [
+    {
+      "text": "《Adrienne Rich — Encyclopaedia Britannica》（B653）：Of Woman Born: Motherhood as Experience and Institution (1976) combines scholarly research with personal reflections on being a mother, while On Lies, Secrets, and Silence (1979) traces history through musings on Rich’s own various incarnations.",
+      "source": "B653"
+    },
+    {
+      "text": "Rich also wrote several books of criticism. Of Woman Born: Motherhood as Experience and Institution (1976) combines scholarly research with personal reflections on being a mother, while On Lies, Secrets, and Silence (1979) traces history through musings on Rich’s own various incarnations. In Blood, Bread, and Poetry (1986), What Is Found There: Notebooks on Poetry and Politics (1993), Arts of the Possible: Essays and Conversations (2001), and A Human Eye: Essays on Art in Society, 1997–2008 (2009), Rich addressed many of the problems plaguing humanity, as well as the role of her art form in addressing them.",
+      "source": "B653"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 On Lies, Secrets, and Silence（1979，B653）。"
+    ],
+    "order": "可接在《女人所生》之后读（B653）。"
+  },
+  "pending": [
+    "条目仅列书名与一句描述，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B653"
+  ],
+  "year_source": "B653",
+  "author_source": "B653",
+  "related_works": [
+    "chuandan_liqi",
+    "erxi_suxie",
+    "feixu_zhong_de_xuexiao"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《论谎言、秘密与沉默》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "批评著作"
+      },
+      {
+        "title": "年份",
+        "text": "1979 年"
+      },
+      {
+        "title": "所为",
+        "text": "通过对自身种种化身的沉思来追溯历史"
+      },
+      {
+        "title": "其前",
+        "text": "《女人所生》（1976）"
+      },
+      {
+        "title": "其后",
+        "text": "《血、面包与诗》（1986）"
+      },
+      {
+        "title": "篇目",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

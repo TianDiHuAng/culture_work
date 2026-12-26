@@ -1,0 +1,100 @@
+{
+  "id": "zai_nali_zhaodao_shenme",
+  "title": "在那里找到什么：诗歌与政治笔记",
+  "original_title": "What Is Found There: Notebooks on Poetry and Politics",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "笔记随笔集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "adeli_an_liqi",
+  "author_name": "阿德里安·里奇",
+  "year_display": "1993年",
+  "year_sort": 1993,
+  "background": [
+    "Britannica 条目载：在《在那里找到什么：诗歌与政治笔记》（What Is Found There: Notebooks on Poetry and Politics，1993）等批评著作中，里奇论及困扰人类的种种问题，以及她的艺术形式在应对这些问题时所起的作用（B653）。"
+  ],
+  "outline": [
+    "关于诗歌与政治的笔记，1993 年出版（B653）。",
+    "论及困扰人类的种种问题（B653）。",
+    "也论及她的艺术形式在应对这些问题中的作用（B653）。",
+    "具体篇目条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "阿德里安·里奇",
+      "identity": "作者",
+      "note": "诗人而兼批评家（B653）"
+    }
+  ],
+  "themes": [
+    "诗歌与政治（B653）。",
+    "艺术的社会作用（B653）。"
+  ],
+  "influence": [
+    {
+      "text": "《Adrienne Rich — Encyclopaedia Britannica》（B653）：In Blood, Bread, and Poetry (1986), What Is Found There: Notebooks on Poetry and Politics (1993), Arts of the Possible: Essays and Conversations (2001), and A Human Eye: Essays on Art in Society, 1997–2008 (2009), Rich addressed many of the problems plaguing humanity, as well as the role of her art form in addressing them.",
+      "source": "B653"
+    },
+    {
+      "text": "Rich also wrote several books of criticism. Of Woman Born: Motherhood as Experience and Institution (1976) combines scholarly research with personal reflections on being a mother, while On Lies, Secrets, and Silence (1979) traces history through musings on Rich’s own various incarnations. In Blood, Bread, and Poetry (1986), What Is Found There: Notebooks on Poetry and Politics (1993), Arts of the Possible: Essays and Conversations (2001), and A Human Eye: Essays on Art in Society, 1997–2008 (2009), Rich addressed many of the problems plaguing humanity, as well as the role of her art form in addressing them.",
+      "source": "B653"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 What Is Found There: Notebooks on Poetry and Politics（1993，B653）。"
+    ],
+    "order": "可与其 90 年代的两部诗集并读（B653）。"
+  },
+  "pending": [
+    "条目仅列书名与共同描述，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B653"
+  ],
+  "year_source": "B653",
+  "author_source": "B653",
+  "related_works": [
+    "chuandan_liqi",
+    "erxi_suxie",
+    "feixu_zhong_de_xuexiao"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《在那里找到什么》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "笔记，论诗歌与政治"
+      },
+      {
+        "title": "年份",
+        "text": "1993 年"
+      },
+      {
+        "title": "所写",
+        "text": "困扰人类的种种问题"
+      },
+      {
+        "title": "所写",
+        "text": "她的艺术形式在应对中的作用"
+      },
+      {
+        "title": "同年前后",
+        "text": "《艰难世界地图集》《共和国的黑暗田野》"
+      },
+      {
+        "title": "篇目",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

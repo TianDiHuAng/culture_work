@@ -1,0 +1,100 @@
+{
+  "id": "chuandan_liqi",
+  "title": "传单：1965—1968年诗",
+  "original_title": "Leaflets: Poems 1965–1968",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "adeli_an_liqi",
+  "author_name": "阿德里安·里奇",
+  "year_display": "1969年",
+  "year_sort": 1969,
+  "background": [
+    "Britannica 条目载：《传单：1965—1968年诗》（Leaflets: Poems 1965–1968，1969）收有多首从其他语言翻译来的诗，以及一组呼应中东加扎尔体裁的诗（B653）。"
+  ],
+  "outline": [
+    "1969 年出版的诗集，所收为 1965 至 1968 年的诗（B653）。",
+    "收有多首从其他语言翻译的诗（B653）。",
+    "另有一组呼应中东加扎尔体裁的诗（B653）。",
+    "具体诗篇条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "阿德里安·里奇",
+      "identity": "作者",
+      "note": "集中收有从其他语言翻译的诗（B653）"
+    }
+  ],
+  "themes": [
+    "翻译（B653）。",
+    "加扎尔体裁的回响（B653）。"
+  ],
+  "influence": [
+    {
+      "text": "《Adrienne Rich — Encyclopaedia Britannica》（B653）：Leaflets: Poems 1965–1968 (1969) includes a number of translations of poetry from other languages as well as a series of poems echoing the Middle Eastern ghazal genre.",
+      "source": "B653"
+    },
+    {
+      "text": "Leaflets: Poems 1965–1968 (1969) includes a number of translations of poetry from other languages as well as a series of poems echoing the Middle Eastern ghazal genre. Such collections as Diving into the Wreck: Poems 1971–1972 (1973; National Book Award) and The Dream of a Common Language: Poems 1974–1977 (1978) express anger at the societal conception of womanhood and further articulate Rich’s lesbian identity. Her later volumes A Wild Patience Has Taken Me This Far: Poems 1978–1981 (1981), An Atlas of the Difficult World: Poems 1988–1991 (1991), and Dark Fields of the Republic: Poems 1991–1995 (1995) pay tribute to early feminists and admonish the reader to recall the lessons of history, often through the use of different voices.",
+      "source": "B653"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Leaflets: Poems 1965–1968（1969，B653）。"
+    ],
+    "order": "可接在《生活的必需》之后读（B653）。"
+  },
+  "pending": [
+    "条目未载所译诗人与具体诗篇，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B653"
+  ],
+  "year_source": "B653",
+  "author_source": "B653",
+  "related_works": [
+    "erxi_suxie",
+    "feixu_zhong_de_xuexiao",
+    "gongheguo_de_heian_tianye"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《传单》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "诗集，收 1965 至 1968 年诗"
+      },
+      {
+        "title": "年份",
+        "text": "1969 年"
+      },
+      {
+        "title": "所收",
+        "text": "多首从其他语言翻译的诗"
+      },
+      {
+        "title": "所收",
+        "text": "一组呼应中东加扎尔体裁的诗"
+      },
+      {
+        "title": "其前",
+        "text": "《生活的必需》（1966）"
+      },
+      {
+        "title": "诗篇",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

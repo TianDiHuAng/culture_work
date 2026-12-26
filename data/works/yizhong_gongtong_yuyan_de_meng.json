@@ -1,0 +1,100 @@
+{
+  "id": "yizhong_gongtong_yuyan_de_meng",
+  "title": "一种共同语言的梦：1974—1977年诗",
+  "original_title": "The Dream of a Common Language: Poems 1974–1977",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "adeli_an_liqi",
+  "author_name": "阿德里安·里奇",
+  "year_display": "1978年",
+  "year_sort": 1978,
+  "background": [
+    "Britannica 条目载：条目把《一种共同语言的梦：1974—1977年诗》（The Dream of a Common Language: Poems 1974–1977，1978）与获美国国家图书奖的《潜入沉船》并提，称二者表达了对社会的女性观念的愤怒，并进一步表达了里奇的女同性恋身份（B653）。"
+  ],
+  "outline": [
+    "1978 年出版的诗集，所收为 1974 至 1977 年的诗（B653）。",
+    "表达对社会的女性观念的愤怒（B653）。",
+    "进一步表达作者的女同性恋身份（B653）。",
+    "具体诗篇条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "阿德里安·里奇",
+      "identity": "作者",
+      "note": "在此书中进一步表达其女同性恋身份（B653）"
+    }
+  ],
+  "themes": [
+    "对女性社会观念的愤怒（B653）。",
+    "女同性恋身份（B653）。"
+  ],
+  "influence": [
+    {
+      "text": "《Adrienne Rich — Encyclopaedia Britannica》（B653）：Such collections as Diving into the Wreck: Poems 1971–1972 (1973; National Book Award) and The Dream of a Common Language: Poems 1974–1977 (1978) express anger at the societal conception of womanhood and further articulate Rich’s lesbian identity.",
+      "source": "B653"
+    },
+    {
+      "text": "Leaflets: Poems 1965–1968 (1969) includes a number of translations of poetry from other languages as well as a series of poems echoing the Middle Eastern ghazal genre. Such collections as Diving into the Wreck: Poems 1971–1972 (1973; National Book Award) and The Dream of a Common Language: Poems 1974–1977 (1978) express anger at the societal conception of womanhood and further articulate Rich’s lesbian identity. Her later volumes A Wild Patience Has Taken Me This Far: Poems 1978–1981 (1981), An Atlas of the Difficult World: Poems 1988–1991 (1991), and Dark Fields of the Republic: Poems 1991–1995 (1995) pay tribute to early feminists and admonish the reader to recall the lessons of history, often through the use of different voices.",
+      "source": "B653"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Dream of a Common Language: Poems 1974–1977（1978，B653）。"
+    ],
+    "order": "可接在《潜入沉船》之后读（B653）。"
+  },
+  "pending": [
+    "条目未载具体诗篇，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B653"
+  ],
+  "year_source": "B653",
+  "author_source": "B653",
+  "related_works": [
+    "chuandan_liqi",
+    "erxi_suxie",
+    "feixu_zhong_de_xuexiao"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《一种共同语言的梦》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "诗集，收 1974 至 1977 年诗"
+      },
+      {
+        "title": "年份",
+        "text": "1978 年"
+      },
+      {
+        "title": "所写",
+        "text": "对女性社会观念的愤怒"
+      },
+      {
+        "title": "所写",
+        "text": "进一步表达其女同性恋身份"
+      },
+      {
+        "title": "并提",
+        "text": "《潜入沉船》（1973）"
+      },
+      {
+        "title": "诗篇",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

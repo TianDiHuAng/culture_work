@@ -1,0 +1,104 @@
+{
+  "id": "shijie_de_gaibian",
+  "title": "世界的改变",
+  "original_title": "A Change of World",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "adeli_an_liqi",
+  "author_name": "阿德里安·里奇",
+  "year_display": "1951年",
+  "year_sort": 1951,
+  "background": [
+    "Britannica 条目载：里奇就读于拉德克利夫学院（1951 年获学士学位），毕业前她的诗被 W.H. 奥登选入耶鲁青年诗人丛书；由此产生的诗集《世界的改变》（A Change of World，1951）显示出她对诗歌形式要素的掌握与相当的克制（B653）。"
+  ],
+  "outline": [
+    "1951 年出版的第一部诗集（B653）。",
+    "诗在作者毕业前由 W.H. 奥登选入耶鲁青年诗人丛书（B653）。",
+    "显示出对诗歌形式要素的掌握与相当的克制（B653）。",
+    "具体诗篇条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "阿德里安·里奇",
+      "identity": "作者",
+      "note": "诗在毕业前被奥登选入耶鲁青年诗人丛书（B653）"
+    }
+  ],
+  "themes": [
+    "形式与克制（B653）。",
+    "条目未载具体主题。"
+  ],
+  "influence": [
+    {
+      "text": "《Adrienne Rich — Encyclopaedia Britannica》（B653）：The resulting volume, A Change of World (1951), reflected her mastery of the formal elements of poetry and her considerable restraint.",
+      "source": "B653"
+    },
+    {
+      "text": "Rich was the daughter of Helen Gravely Jones Rich, a former concert pianist, and Arnold Rice Rich, a renowned professor of pathology at John Hopkins University. She attended Radcliffe College (B.A., 1951), and before her graduation her poetry was chosen by W.H. Auden for publication in the Yale Younger Poets series. The resulting volume, A Change of World (1951), reflected her mastery of the formal elements of poetry and her considerable restraint. The Diamond Cutters and Other Poems (1955) was followed by Snapshots of a Daughter-in-Law: Poems 1954–1962 (1963), published long after her earlier volumes. This third collection exhibited a change in style, a movement away from the restrained and formal to a looser, more personal form. In the mid-1950s Rich began to date her poems to give them a historical context. Her fourth volume, Necessities of Life: Poems 1962–1965 (1966), was written almost entirely in free verse.",
+      "source": "B653"
+    },
+    {
+      "text": "Adrienne Rich (born May 16, 1929, Baltimore, Maryland, U.S.—died March 27, 2012, Santa Cruz, California) was an American poet, scholar, teacher, and critic whose many volumes of poetry trace a stylistic transformation from formal, well-crafted but imitative poetry to a more personal and powerful style. A poet of major influence in the latter 20th century, she explored in her work topics such as identity, sexuality, and politics.",
+      "source": "B653"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 A Change of World（1951，B653）。"
+    ],
+    "order": "可作为起点，再对照风格转变后的《儿媳速写》（B653）。"
+  },
+  "pending": [
+    "条目未载具体诗篇，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B653"
+  ],
+  "year_source": "B653",
+  "author_source": "B653",
+  "related_works": [
+    "chuandan_liqi",
+    "erxi_suxie",
+    "feixu_zhong_de_xuexiao"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《世界的改变》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "诗集"
+      },
+      {
+        "title": "年份",
+        "text": "1951 年"
+      },
+      {
+        "title": "地位",
+        "text": "她的第一部诗集"
+      },
+      {
+        "title": "遴选",
+        "text": "W.H. 奥登选入耶鲁青年诗人丛书"
+      },
+      {
+        "title": "风格",
+        "text": "掌握形式要素，相当克制"
+      },
+      {
+        "title": "诗篇",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

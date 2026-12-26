@@ -1,0 +1,101 @@
+{
+  "id": "siwang_biji_sekesidun",
+  "title": "死亡笔记",
+  "original_title": "The Death Notebooks",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "saikesidun",
+  "author_name": "安妮·塞克斯顿",
+  "year_display": "1974年",
+  "year_sort": 1974,
+  "background": [
+    "Britannica 条目载：塞克斯顿在获普利策奖的《生或死》之后出版过多部诗集，《死亡笔记》（The Death Notebooks，1974）是其中之一；条目的 Quick Facts 也把它列入代表作品（B652）。"
+  ],
+  "outline": [
+    "1974 年出版的诗集（B652）。",
+    "列于《愚昧之书》（1972）之后（B652）。",
+    "出版同年作者去世（B652）。",
+    "具体诗篇条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "安妮·塞克斯顿",
+      "identity": "作者",
+      "note": "诗人，1974 年去世（B652）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅列书名与年份。"
+  ],
+  "influence": [
+    {
+      "text": "《Anne Sexton — Encyclopaedia Britannica》（B652）：Live or Die, a further record of mental illness, won the 1967 Pulitzer Prize for poetry and was followed by, among others, Love Poems (1969), Transformations (1971), The Book of Folly (1972), and The Death Notebooks (1974).",
+      "source": "B652"
+    },
+    {
+      "text": "Sexton died by suicide in 1974. She is regarded as one of the major voices of confessional poetry, and her work influenced many feminist writers. The Awful Rowing Toward God (1975), 45 Mercy Street (1976, edited by her daughter, Linda Gray Sexton), and Uncollected Poems with Three Stories (1978) were published posthumously. Anne Sexton: A Self-Portrait in Letters, edited by Lois Ames and Linda Gray Sexton, was published in 1977 and No Evil Star: Selected Essays, Interviews, and Prose in 1985. Searching for Mercy Street (1994) is her daughter Linda Gray Sexton’s reflection on their relationship.",
+      "source": "B652"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Death Notebooks（1974，B652）。"
+    ],
+    "order": "可接在《愚昧之书》之后读，再读身后出版的《向上帝的可怖划行》（B652）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "本书为塞克斯顿的诗集，与同名日本漫画及小说无关。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B652"
+  ],
+  "year_source": "B652",
+  "author_source": "B652",
+  "related_works": [
+    "bianxing_sekesidun",
+    "cibei_jie_45_hao",
+    "qiaoyi_yu_shengri_liwu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《死亡笔记》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "诗集"
+      },
+      {
+        "title": "年份",
+        "text": "1974 年"
+      },
+      {
+        "title": "位置",
+        "text": "列于《愚昧之书》之后"
+      },
+      {
+        "title": "信息框",
+        "text": "列为代表作品之一"
+      },
+      {
+        "title": "同年",
+        "text": "作者去世"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

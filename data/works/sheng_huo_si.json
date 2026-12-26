@@ -1,0 +1,93 @@
+{
+  "id": "sheng_huo_si",
+  "title": "生或死",
+  "original_title": "Live or Die",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "saikesidun",
+  "author_name": "安妮·塞克斯顿",
+  "year_display": "1966年",
+  "year_sort": 1966,
+  "background": [
+    "Britannica 条目载：《生或死》（Live or Die，1966）是对精神疾病的进一步记录，获 1967 年普利策诗歌奖（B652）。",
+    "条目首段称她凭诗集《生或死》（1966）获普利策奖（B652）。"
+  ],
+  "outline": [
+    "1966 年出版的诗集（B652）。",
+    "进一步记录精神疾病（B652）。",
+    "1967 年获普利策诗歌奖（B652）。",
+    "其后有《情诗》（1969）、《变形》（1971）等（B652）。"
+  ],
+  "characters": [
+    {
+      "name": "安妮·塞克斯顿",
+      "identity": "抒情主人公",
+      "note": "诗中记录她的精神疾病（B652）"
+    }
+  ],
+  "themes": [
+    "精神疾病（B652）。",
+    "书题所示的生与死（B652）。"
+  ],
+  "influence": [
+    {
+      "text": "《Anne Sexton — Encyclopaedia Britannica》（B652）：Live or Die, a further record of mental illness, won the 1967 Pulitzer Prize for poetry and was followed by, among others, Love Poems (1969), Transformations (1971), The Book of Folly (1972), and The Death Notebooks (1974).",
+      "source": "B652"
+    },
+    {
+      "text": "Anne Sexton (born November 9, 1928, Newton, Massachusetts, U.S.—died October 4, 1974, Weston, Massachusetts) was an American poet whose work is noted for its confessional intensity. Her poems addressed many taboo topics and explored familial and intimate relationships through the use of myths and archetypes. She won a Pulitzer Prize for her collection Live or Die (1966).",
+      "source": "B652"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Live or Die（1966，B652）。"
+    ],
+    "order": "可先读《去疯人院半途而返》，再读此书（B652）。"
+  },
+  "pending": [
+    "条目未载具体诗篇，梗概待补。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B652"
+  ],
+  "year_source": "B652",
+  "author_source": "B652",
+  "related_works": [
+    "bianxing_sekesidun",
+    "cibei_jie_45_hao",
+    "qiaoyi_yu_shengri_liwu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《生或死》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "诗集"
+      },
+      {
+        "title": "所记",
+        "text": "精神疾病的进一步记录"
+      },
+      {
+        "title": "奖项",
+        "text": "1967 年普利策诗歌奖"
+      },
+      {
+        "title": "其后",
+        "text": "《情诗》《变形》等"
+      }
+    ]
+  }
+}

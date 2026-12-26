@@ -1,0 +1,100 @@
+{
+  "id": "shiji_adeli_an_liqi",
+  "title": "诗集（里奇）",
+  "original_title": "Collected Poems: 1950–2012",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "adeli_an_liqi",
+  "author_name": "阿德里安·里奇",
+  "year_display": "2016年（身后出版）",
+  "year_sort": 2016,
+  "background": [
+    "Britannica 条目载：《诗集：1950—2012》（Collected Poems: 1950–2012，2016）收有里奇的全部诗作（B653）。"
+  ],
+  "outline": [
+    "2016 年出版，在作者去世之后（B653）。",
+    "收 1950 至 2012 年的诗（B653）。",
+    "条目称其收有她的全部诗作（B653）。",
+    "具体编次条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "阿德里安·里奇",
+      "identity": "作者",
+      "note": "诗人，全集出版时已去世（B653）"
+    }
+  ],
+  "themes": [
+    "全部诗作的汇集（B653）。",
+    "六十年间的诗风演变（B653）。"
+  ],
+  "influence": [
+    {
+      "text": "《Adrienne Rich — Encyclopaedia Britannica》（B653）：Collected Poems: 1950–2012 (2016) contains her entire oeuvre.",
+      "source": "B653"
+    },
+    {
+      "text": "Adrienne Rich (born May 16, 1929, Baltimore, Maryland, U.S.—died March 27, 2012, Santa Cruz, California) was an American poet, scholar, teacher, and critic whose many volumes of poetry trace a stylistic transformation from formal, well-crafted but imitative poetry to a more personal and powerful style. A poet of major influence in the latter 20th century, she explored in her work topics such as identity, sexuality, and politics.",
+      "source": "B653"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Collected Poems: 1950–2012（2016，B653）。"
+    ],
+    "order": "可作通读之用，对照其风格转变（B653）。"
+  },
+  "pending": [
+    "条目未载具体编次，本页题为《诗集（里奇）》以区别于其他同名诗集。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B653"
+  ],
+  "year_source": "B653",
+  "author_source": "B653",
+  "related_works": [
+    "chuandan_liqi",
+    "erxi_suxie",
+    "feixu_zhong_de_xuexiao"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《诗集（里奇）》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "诗集全集"
+      },
+      {
+        "title": "年份",
+        "text": "2016 年，身后出版"
+      },
+      {
+        "title": "范围",
+        "text": "1950 至 2012 年的诗"
+      },
+      {
+        "title": "所收",
+        "text": "她的全部诗作"
+      },
+      {
+        "title": "再前",
+        "text": "《后期诗》（2012）"
+      },
+      {
+        "title": "编者",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

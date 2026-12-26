@@ -1,0 +1,101 @@
+{
+  "id": "kalamailuo",
+  "title": "卡拉梅洛；或，纯属虚构",
+  "original_title": "Caramelo; o, puro cuento",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "xisineiluosi",
+  "author_name": "桑德拉·希斯内罗丝",
+  "year_display": "2002年",
+  "year_sort": 2002,
+  "background": [
+    "Britannica 条目载：希斯内罗丝以《卡拉梅洛；或，纯属虚构》（Caramelo; o, puro cuento，2002）重回长篇写作，这是一部半自传性作品，呼应了她自己在大家庭中辗转漂泊的童年（B651）。"
+  ],
+  "outline": [
+    "作者由此书重回长篇写作（B651）。",
+    "半自传性作品（B651）。",
+    "呼应作者在大家庭中漂泊的童年（B651）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "作者一家",
+      "identity": "人物原型",
+      "note": "条目称作品呼应作者本人在大家庭中的童年（B651）"
+    }
+  ],
+  "themes": [
+    "大家庭中的童年（B651）。",
+    "半自传与虚构（B651）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sandra Cisneros — Encyclopaedia Britannica》（B651）：She returned to long fiction with Caramelo; o, puro cuento (2002), a semiautobiographical work that echoes her own peripatetic childhood in a large family.",
+      "source": "B651"
+    },
+    {
+      "text": "Sandra Cisneros (born December 20, 1954, Chicago, Illinois, U.S.) is an American novelist, short-story writer, memoirist, and poet best known for her groundbreaking evocation of Mexican American life in Chicago, in particular in her 1983 novella The House on Mango Street.",
+      "source": "B651"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Caramelo; o, puro cuento（2002，B651）。"
+    ],
+    "order": "可接在《呼喊的女人溪及其他故事》之后读（B651）。"
+  },
+  "pending": [
+    "条目未载具体情节，梗概待补。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B651"
+  ],
+  "year_source": "B651",
+  "author_source": "B651",
+  "related_works": [
+    "fangdang_de_nvren",
+    "huaixiaozi",
+    "hujiao_de_nvren_xi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《卡拉梅洛；或，纯属虚构》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "年份",
+        "text": "2002 年"
+      },
+      {
+        "title": "性质",
+        "text": "半自传性作品"
+      },
+      {
+        "title": "呼应",
+        "text": "作者在大家庭中的童年"
+      },
+      {
+        "title": "位置",
+        "text": "短篇集之后的重返长篇"
+      },
+      {
+        "title": "情节",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "gongheguo_de_heian_tianye",
+  "title": "共和国的黑暗田野：1991—1995年诗",
+  "original_title": "Dark Fields of the Republic: Poems 1991–1995",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "adeli_an_liqi",
+  "author_name": "阿德里安·里奇",
+  "year_display": "1995年",
+  "year_sort": 1995,
+  "background": [
+    "Britannica 条目载：《共和国的黑暗田野：1991—1995年诗》（Dark Fields of the Republic: Poems 1991–1995，1995）与《一种狂野的耐心把我带到这么远》《艰难世界地图集》一道，向早期女性主义者致敬，并告诫读者记取历史的教训，常借不同的声音来写（B653）。"
+  ],
+  "outline": [
+    "1995 年出版的诗集，所收为 1991 至 1995 年的诗（B653）。",
+    "向早期女性主义者致敬（B653）。",
+    "告诫读者记取历史的教训，常用不同的声音来写（B653）。",
+    "具体诗篇条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "早期女性主义者们",
+      "identity": "致意对象",
+      "note": "诗集向她们致敬（B653）"
+    }
+  ],
+  "themes": [
+    "向早期女性主义者致敬（B653）。",
+    "记取历史的教训（B653）。"
+  ],
+  "influence": [
+    {
+      "text": "《Adrienne Rich — Encyclopaedia Britannica》（B653）：Her later volumes A Wild Patience Has Taken Me This Far: Poems 1978–1981 (1981), An Atlas of the Difficult World: Poems 1988–1991 (1991), and Dark Fields of the Republic: Poems 1991–1995 (1995) pay tribute to early feminists and admonish the reader to recall the lessons of history, often through the use of different voices.",
+      "source": "B653"
+    },
+    {
+      "text": "Leaflets: Poems 1965–1968 (1969) includes a number of translations of poetry from other languages as well as a series of poems echoing the Middle Eastern ghazal genre. Such collections as Diving into the Wreck: Poems 1971–1972 (1973; National Book Award) and The Dream of a Common Language: Poems 1974–1977 (1978) express anger at the societal conception of womanhood and further articulate Rich’s lesbian identity. Her later volumes A Wild Patience Has Taken Me This Far: Poems 1978–1981 (1981), An Atlas of the Difficult World: Poems 1988–1991 (1991), and Dark Fields of the Republic: Poems 1991–1995 (1995) pay tribute to early feminists and admonish the reader to recall the lessons of history, often through the use of different voices.",
+      "source": "B653"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Dark Fields of the Republic: Poems 1991–1995（1995，B653）。"
+    ],
+    "order": "可接在《艰难世界地图集》之后读（B653）。"
+  },
+  "pending": [
+    "条目未载具体诗篇，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B653"
+  ],
+  "year_source": "B653",
+  "author_source": "B653",
+  "related_works": [
+    "chuandan_liqi",
+    "erxi_suxie",
+    "feixu_zhong_de_xuexiao"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《共和国的黑暗田野》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "诗集，收 1991 至 1995 年诗"
+      },
+      {
+        "title": "年份",
+        "text": "1995 年"
+      },
+      {
+        "title": "所写",
+        "text": "向早期女性主义者致敬"
+      },
+      {
+        "title": "所写",
+        "text": "告诫读者记取历史的教训"
+      },
+      {
+        "title": "手法",
+        "text": "常用不同的声音"
+      },
+      {
+        "title": "并提",
+        "text": "《一种狂野的耐心》《艰难世界地图集》"
+      }
+    ]
+  }
+}

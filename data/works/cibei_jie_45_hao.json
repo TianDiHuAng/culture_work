@@ -1,0 +1,106 @@
+{
+  "id": "cibei_jie_45_hao",
+  "title": "慈悲街45号",
+  "original_title": "45 Mercy Street",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "saikesidun",
+  "author_name": "安妮·塞克斯顿",
+  "year_display": "1976年（身后出版）",
+  "year_sort": 1976,
+  "background": [
+    "Britannica 条目载：《慈悲街45号》（45 Mercy Street，1976）在塞克斯顿去世后出版，由她的女儿琳达·格雷·塞克斯顿（Linda Gray Sexton）编辑（B652）。",
+    "条目另载：琳达·格雷·塞克斯顿 1994 年出版《寻找慈悲街》（Searching for Mercy Street），是对母女关系的回顾（B652）。"
+  ],
+  "outline": [
+    "1976 年出版的诗集，在作者去世之后（B652）。",
+    "由作者的女儿琳达·格雷·塞克斯顿编辑（B652）。",
+    "具体诗篇条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "安妮·塞克斯顿",
+      "identity": "作者",
+      "note": "诗人，此书出版时已去世（B652）"
+    },
+    {
+      "name": "琳达·格雷·塞克斯顿",
+      "identity": "编者",
+      "note": "作者的女儿（B652）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅列书名与年份。"
+  ],
+  "influence": [
+    {
+      "text": "《Anne Sexton — Encyclopaedia Britannica》（B652）：The Awful Rowing Toward God (1975), 45 Mercy Street (1976, edited by her daughter, Linda Gray Sexton), and Uncollected Poems with Three Stories (1978) were published posthumously.",
+      "source": "B652"
+    },
+    {
+      "text": "Sexton died by suicide in 1974. She is regarded as one of the major voices of confessional poetry, and her work influenced many feminist writers. The Awful Rowing Toward God (1975), 45 Mercy Street (1976, edited by her daughter, Linda Gray Sexton), and Uncollected Poems with Three Stories (1978) were published posthumously. Anne Sexton: A Self-Portrait in Letters, edited by Lois Ames and Linda Gray Sexton, was published in 1977 and No Evil Star: Selected Essays, Interviews, and Prose in 1985. Searching for Mercy Street (1994) is her daughter Linda Gray Sexton’s reflection on their relationship.",
+      "source": "B652"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 45 Mercy Street（1976，B652），琳达·格雷·塞克斯顿编。"
+    ],
+    "order": "可与其女琳达·格雷·塞克斯顿的《寻找慈悲街》并读（B652）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B652"
+  ],
+  "year_source": "B652",
+  "author_source": "B652",
+  "related_works": [
+    "bianxing_sekesidun",
+    "qiaoyi_yu_shengri_liwu",
+    "qingshi_sekesidun"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《慈悲街45号》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "诗集"
+      },
+      {
+        "title": "年份",
+        "text": "1976 年，身后出版"
+      },
+      {
+        "title": "编者",
+        "text": "女儿琳达·格雷·塞克斯顿"
+      },
+      {
+        "title": "信息框",
+        "text": "列为代表作品之一"
+      },
+      {
+        "title": "延伸",
+        "text": "女儿 1994 年著《寻找慈悲街》"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

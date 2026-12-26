@@ -1,0 +1,101 @@
+{
+  "id": "toufa_maofa",
+  "title": "头发 = 毛发",
+  "original_title": "Hairs = Pelitos",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "图画故事书",
+  "genre_group": "故事集",
+  "language": "西班牙语、英语",
+  "author_id": "xisineiluosi",
+  "author_name": "桑德拉·希斯内罗丝",
+  "year_display": "1994年",
+  "year_sort": 1994,
+  "background": [
+    "Britannica 条目载：童书《头发 = 毛发》（Hairs = Pelitos，1994）借一个家庭内不同的发质来探讨人类多样性的问题（B651）。",
+    "此书取材于《芒果街上的小屋》中讲到的一段，以西班牙语和英语两种语言讲述；作者的许多作品都以双语版出版（B651）。"
+  ],
+  "outline": [
+    "以一家人不同的发质为线索（B651）。",
+    "借此探讨人类的多样性（B651）。",
+    "取材于《芒果街上的小屋》中的一段（B651）。",
+    "以西班牙语和英语双语讲述（B651）。"
+  ],
+  "characters": [
+    {
+      "name": "一家人",
+      "identity": "人物",
+      "note": "家庭成员的发质各不相同（B651）"
+    }
+  ],
+  "themes": [
+    "人类的多样性（B651）。",
+    "一个家庭内部的差异（B651）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sandra Cisneros — Encyclopaedia Britannica》（B651）：The children’s book Hairs = Pelitos (1994) uses the differing hair textures within a single family to explore issues of human diversity. The volume is based on an episode related in The House on Mango Street and is told in both Spanish and English.",
+      "source": "B651"
+    },
+    {
+      "text": "Cisneros’s first book was Bad Boys (1980), a volume of poetry. She gained international attention with her first book of fiction, The House on Mango Street (1983), written in a defiant youthful voice that reflects her own memories of a girlhood spent trying to be a creative writer in an antagonistic environment. More poetry—including The Rodrigo Poems (1985), My Wicked, Wicked Ways (1987), and Loose Woman (1994)—followed. The children’s book Hairs = Pelitos (1994) uses the differing hair textures within a single family to explore issues of human diversity. The volume is based on an episode related in The House on Mango Street and is told in both Spanish and English. Many of her works have been published as bilingual editions.",
+      "source": "B651"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "原文以西班牙语和英语双语讲述（1994，B651）。"
+    ],
+    "order": "可与取材所自的《芒果街上的小屋》对读（B651）。"
+  },
+  "pending": [
+    "中译名除通行译名外为直译暂拟，待核。",
+    "条目未载具体篇幅与结构。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B651"
+  ],
+  "year_source": "B651",
+  "author_source": "B651",
+  "related_works": [
+    "fangdang_de_nvren",
+    "huaixiaozi",
+    "hujiao_de_nvren_xi"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《头发 = 毛发》",
+    "root": {
+      "label": "西英双语童书"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "儿童图书"
+      },
+      {
+        "label": "线索",
+        "sub": "一家人不同的发质"
+      },
+      {
+        "label": "主题",
+        "sub": "人类的多样性"
+      },
+      {
+        "label": "取材",
+        "sub": "《芒果街》中一段"
+      },
+      {
+        "label": "语言",
+        "sub": "西班牙语与英语"
+      }
+    ]
+  }
+}

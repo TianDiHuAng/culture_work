@@ -1,0 +1,101 @@
+{
+  "id": "hujiao_de_nvren_xi",
+  "title": "呼喊的女人溪及其他故事",
+  "original_title": "Woman Hollering Creek and Other Stories",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "英语",
+  "author_id": "xisineiluosi",
+  "author_name": "桑德拉·希斯内罗丝",
+  "year_display": "1991年",
+  "year_sort": 1991,
+  "background": [
+    "Britannica 条目载：短篇集《呼喊的女人溪及其他故事》（Woman Hollering Creek and Other Stories，1991）写的是陷于困境的少女与妇女，但她们仍觉得自己握有支配自身命运的力量（B651）。"
+  ],
+  "outline": [
+    "一部短篇集，1991 年出版（B651）。",
+    "写陷于困境的少女与妇女（B651）。",
+    "她们仍觉得自己有力量支配自己的命运（B651）。",
+    "各篇情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "少女与妇女们",
+      "identity": "人物群像",
+      "note": "身处困境却自觉握有命运的力量（B651）"
+    }
+  ],
+  "themes": [
+    "女性的困境与力量（B651）。",
+    "支配自身命运的自觉（B651）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sandra Cisneros — Encyclopaedia Britannica》（B651）：Her collection of short stories, Woman Hollering Creek and Other Stories (1991), contains tales of beleaguered girls and women who nonetheless feel that they have power over their destinies.",
+      "source": "B651"
+    },
+    {
+      "text": "Sandra Cisneros (born December 20, 1954, Chicago, Illinois, U.S.) is an American novelist, short-story writer, memoirist, and poet best known for her groundbreaking evocation of Mexican American life in Chicago, in particular in her 1983 novella The House on Mango Street.",
+      "source": "B651"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Woman Hollering Creek and Other Stories（1991，B651）。"
+    ],
+    "order": "可接在《芒果街上的小屋》之后读（B651）。"
+  },
+  "pending": [
+    "条目未载各篇内容，梗概待补。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B651"
+  ],
+  "year_source": "B651",
+  "author_source": "B651",
+  "related_works": [
+    "fangdang_de_nvren",
+    "huaixiaozi",
+    "kalamailuo"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《呼喊的女人溪及其他故事》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "短篇故事集"
+      },
+      {
+        "title": "年份",
+        "text": "1991 年"
+      },
+      {
+        "title": "人物",
+        "text": "陷于困境的少女与妇女"
+      },
+      {
+        "title": "底色",
+        "text": "仍觉得自己握有命运的力量"
+      },
+      {
+        "title": "形式",
+        "text": "短篇故事集"
+      },
+      {
+        "title": "各篇",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

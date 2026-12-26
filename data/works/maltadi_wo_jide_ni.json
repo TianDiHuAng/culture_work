@@ -1,0 +1,98 @@
+{
+  "id": "maltadi_wo_jide_ni",
+  "title": "玛尔蒂塔，我记得你",
+  "original_title": "Martita, I Remember You",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪20年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "xisineiluosi",
+  "author_name": "桑德拉·希斯内罗丝",
+  "year_display": "2021年",
+  "year_sort": 2021,
+  "background": [
+    "Britannica 条目载：《玛尔蒂塔，我记得你》（Martita, I Remember You，2021）的灵感来自希斯内罗丝自己还是一名立志写作的作者时的旅行（B651）。",
+    "作品跟随二十多岁的科里娜：她离开在芝加哥的墨西哥裔家人，去巴黎追求文学梦想，并在那里结识其他侨居者（B651）。"
+  ],
+  "outline": [
+    "科里娜离开在芝加哥的墨西哥裔家人（B651）。",
+    "她去巴黎追求文学梦想（B651）。",
+    "她在那里结识其他侨居者（B651）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "科里娜",
+      "identity": "主人公",
+      "note": "二十多岁，离开在芝加哥的墨西哥裔家人，赴巴黎追求文学梦想（B651）"
+    },
+    {
+      "name": "玛尔蒂塔",
+      "identity": "书题中的人物",
+      "note": "条目未载其身份（B651）"
+    }
+  ],
+  "themes": [
+    "文学梦想（B651）。",
+    "离开家人、侨居他乡（B651）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sandra Cisneros — Encyclopaedia Britannica》（B651）：Inspired by Cisneros’s travels when she was an aspiring author, Martita, I Remember You (2021) follows twentysomething Corina, who leaves her Mexican family in Chicago to pursue her literary dreams in Paris, where she befriends other expatriates.",
+      "source": "B651"
+    },
+    {
+      "text": "Sandra Cisneros (born December 20, 1954, Chicago, Illinois, U.S.) is an American novelist, short-story writer, memoirist, and poet best known for her groundbreaking evocation of Mexican American life in Chicago, in particular in her 1983 novella The House on Mango Street.",
+      "source": "B651"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Martita, I Remember You（2021，B651）。"
+    ],
+    "order": "可与其回忆录《我自己的房子》对读，见其中所映的旅行经历（B651）。"
+  },
+  "pending": [
+    "条目未载具体情节，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B651"
+  ],
+  "year_source": "B651",
+  "author_source": "B651",
+  "related_works": [
+    "fangdang_de_nvren",
+    "huaixiaozi",
+    "hujiao_de_nvren_xi"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《玛尔蒂塔，我记得你》",
+    "steps": [
+      {
+        "title": "出发",
+        "text": "离开芝加哥的家人"
+      },
+      {
+        "title": "追梦",
+        "text": "赴巴黎追求文学梦"
+      },
+      {
+        "title": "结识",
+        "text": "其他侨居者"
+      },
+      {
+        "title": "来源",
+        "text": "作者青年时的旅行"
+      }
+    ]
+  }
+}

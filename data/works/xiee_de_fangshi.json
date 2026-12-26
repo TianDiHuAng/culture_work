@@ -1,0 +1,100 @@
+{
+  "id": "xiee_de_fangshi",
+  "title": "我邪恶的、邪恶的方式",
+  "original_title": "My Wicked, Wicked Ways",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "xisineiluosi",
+  "author_name": "桑德拉·希斯内罗丝",
+  "year_display": "1987年",
+  "year_sort": 1987,
+  "background": [
+    "Britannica 条目载：《我邪恶的、邪恶的方式》（My Wicked, Wicked Ways，1987）是希斯内罗丝在《芒果街上的小屋》之后出版的诗集之一（B651）。"
+  ],
+  "outline": [
+    "1987 年出版的诗集（B651）。",
+    "与《罗德里戈诗篇》（1985）、《放荡的女人》（1994）同在《芒果街上的小屋》之后问世（B651）。",
+    "具体诗篇条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "桑德拉·希斯内罗丝",
+      "identity": "作者",
+      "note": "诗人（B651）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅列书名与年份。"
+  ],
+  "influence": [
+    {
+      "text": "《Sandra Cisneros — Encyclopaedia Britannica》（B651）：More poetry—including The Rodrigo Poems (1985), My Wicked, Wicked Ways (1987), and Loose Woman (1994)—followed.",
+      "source": "B651"
+    },
+    {
+      "text": "Sandra Cisneros (born December 20, 1954, Chicago, Illinois, U.S.) is an American novelist, short-story writer, memoirist, and poet best known for her groundbreaking evocation of Mexican American life in Chicago, in particular in her 1983 novella The House on Mango Street.",
+      "source": "B651"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 My Wicked, Wicked Ways（1987，B651）。"
+    ],
+    "order": "可与同期诗集《罗德里戈诗篇》《放荡的女人》并读（B651）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B651"
+  ],
+  "year_source": "B651",
+  "author_source": "B651",
+  "related_works": [
+    "fangdang_de_nvren",
+    "huaixiaozi",
+    "hujiao_de_nvren_xi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《我邪恶的、邪恶的方式》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "诗集"
+      },
+      {
+        "title": "年份",
+        "text": "1987 年"
+      },
+      {
+        "title": "位置",
+        "text": "《芒果街上的小屋》之后"
+      },
+      {
+        "title": "同期诗集",
+        "text": "《罗德里戈诗篇》（1985）"
+      },
+      {
+        "title": "再后",
+        "text": "《放荡的女人》（1994）"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "zuanshi_qiege_gong",
+  "title": "钻石切割工及其他诗",
+  "original_title": "The Diamond Cutters and Other Poems",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "adeli_an_liqi",
+  "author_name": "阿德里安·里奇",
+  "year_display": "1955年",
+  "year_sort": 1955,
+  "background": [
+    "Britannica 条目载：《钻石切割工及其他诗》（The Diamond Cutters and Other Poems，1955）继《世界的改变》之后出版（B653）。",
+    "条目又称：里奇在 50 年代中期开始给自己的诗标注日期，以给出历史语境（B653）。"
+  ],
+  "outline": [
+    "1955 年出版的诗集，继《世界的改变》（1951）之后（B653）。",
+    "下一部《儿媳速写》迟至 1963 年才出版（B653）。",
+    "具体诗篇条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "阿德里安·里奇",
+      "identity": "作者",
+      "note": "此书为其第二部诗集（B653）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅列书名与年份。"
+  ],
+  "influence": [
+    {
+      "text": "《Adrienne Rich — Encyclopaedia Britannica》（B653）：The Diamond Cutters and Other Poems (1955) was followed by Snapshots of a Daughter-in-Law: Poems 1954–1962 (1963), published long after her earlier volumes.",
+      "source": "B653"
+    },
+    {
+      "text": "Rich was the daughter of Helen Gravely Jones Rich, a former concert pianist, and Arnold Rice Rich, a renowned professor of pathology at John Hopkins University. She attended Radcliffe College (B.A., 1951), and before her graduation her poetry was chosen by W.H. Auden for publication in the Yale Younger Poets series. The resulting volume, A Change of World (1951), reflected her mastery of the formal elements of poetry and her considerable restraint. The Diamond Cutters and Other Poems (1955) was followed by Snapshots of a Daughter-in-Law: Poems 1954–1962 (1963), published long after her earlier volumes. This third collection exhibited a change in style, a movement away from the restrained and formal to a looser, more personal form. In the mid-1950s Rich began to date her poems to give them a historical context. Her fourth volume, Necessities of Life: Poems 1962–1965 (1966), was written almost entirely in free verse.",
+      "source": "B653"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Diamond Cutters and Other Poems（1955，B653）。"
+    ],
+    "order": "可接在《世界的改变》之后读（B653）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B653"
+  ],
+  "year_source": "B653",
+  "author_source": "B653",
+  "related_works": [
+    "chuandan_liqi",
+    "erxi_suxie",
+    "feixu_zhong_de_xuexiao"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《钻石切割工及其他诗》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "诗集"
+      },
+      {
+        "title": "年份",
+        "text": "1955 年"
+      },
+      {
+        "title": "位置",
+        "text": "《世界的改变》之后"
+      },
+      {
+        "title": "其后",
+        "text": "《儿媳速写》（1963）"
+      },
+      {
+        "title": "同时期",
+        "text": "作者从 50 年代中期起给诗标注日期"
+      },
+      {
+        "title": "诗篇",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

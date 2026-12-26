@@ -1,0 +1,101 @@
+{
+  "id": "wuxiu_de_nvren",
+  "title": "无羞的女人：诗集",
+  "original_title": "Woman Without Shame: Poems",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪20年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "xisineiluosi",
+  "author_name": "桑德拉·希斯内罗丝",
+  "year_display": "2022年",
+  "year_sort": 2022,
+  "background": [
+    "Britannica 条目载：2022 年希斯内罗丝出版《无羞的女人：诗集》（Woman Without Shame: Poems），这是她近三十年来的第一部诗集（B651）。",
+    "被问到这些年是否一直在写诗，她答称自己并非每天都写，“只是不得不写的时候才写”，并说如果没有诗，她就得靠药物过日子，诗是她的药（B651）。"
+  ],
+  "outline": [
+    "2022 年出版（B651）。",
+    "近三十年来的第一部诗集（B651）。",
+    "作者自陈并非每天写诗，需要时才写（B651）。",
+    "具体诗篇条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "桑德拉·希斯内罗丝",
+      "identity": "作者",
+      "note": "诗人，自言诗是她的药（B651）"
+    }
+  ],
+  "themes": [
+    "诗歌作为作者的“药”（B651）。",
+    "书题所谓“无羞的女人”（B651）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sandra Cisneros — Encyclopaedia Britannica》（B651）：In 2022 Cisneros published Woman Without Shame: Poems, her first collection of poetry in nearly three decades.",
+      "source": "B651"
+    },
+    {
+      "text": "In 2022 Cisneros published Woman Without Shame: Poems, her first collection of poetry in nearly three decades. When asked whether she had been writing poems during that period, she told The New Yorker that “I wasn’t writing them every day. I just wrote them when I had to. If I didn’t have poetry, I would have to be on Xanax or Prozac. It’s my medicine.”",
+      "source": "B651"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Woman Without Shame: Poems（2022，B651）。"
+    ],
+    "order": "可与其早期诗集《坏小子》对读，以见近三十年间的变化（B651）。"
+  },
+  "pending": [
+    "条目未载具体诗篇，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B651"
+  ],
+  "year_source": "B651",
+  "author_source": "B651",
+  "related_works": [
+    "fangdang_de_nvren",
+    "huaixiaozi",
+    "hujiao_de_nvren_xi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《无羞的女人：诗集》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "诗集"
+      },
+      {
+        "title": "年份",
+        "text": "2022 年"
+      },
+      {
+        "title": "位置",
+        "text": "近三十年来的第一部诗集"
+      },
+      {
+        "title": "作者自述",
+        "text": "需要时才写诗"
+      },
+      {
+        "title": "同年",
+        "text": "获鲁思·莉莉诗歌奖"
+      },
+      {
+        "title": "诗篇",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

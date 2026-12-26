@@ -1,0 +1,100 @@
+{
+  "id": "wo_ziji_de_fangzi",
+  "title": "我自己的房子：我人生的故事",
+  "original_title": "A House of My Own: Stories from My Life",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "回忆录",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "xisineiluosi",
+  "author_name": "桑德拉·希斯内罗丝",
+  "year_display": "2015年",
+  "year_sort": 2015,
+  "background": [
+    "Britannica 条目载：《我自己的房子：我人生的故事》（A House of My Own: Stories from My Life，2015）是一部涉及面很广的回忆录（B651）。"
+  ],
+  "outline": [
+    "回忆录，2015 年出版（B651）。",
+    "副题表明其内容取自作者的人生（B651）。",
+    "条目称之为涉及面很广的作品（B651）。"
+  ],
+  "characters": [
+    {
+      "name": "桑德拉·希斯内罗丝",
+      "identity": "作者与叙述者",
+      "note": "回忆录述其人生（B651）"
+    }
+  ],
+  "themes": [
+    "作者的人生经历（B651）。",
+    "回忆与自述（B651）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sandra Cisneros — Encyclopaedia Britannica》（B651）：A House of My Own: Stories from My Life (2015) is a wide-ranging memoir.",
+      "source": "B651"
+    },
+    {
+      "text": "Sandra Cisneros (born December 20, 1954, Chicago, Illinois, U.S.) is an American novelist, short-story writer, memoirist, and poet best known for her groundbreaking evocation of Mexican American life in Chicago, in particular in her 1983 novella The House on Mango Street.",
+      "source": "B651"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 A House of My Own: Stories from My Life（2015，B651）。"
+    ],
+    "order": "可与其小说对读，以见其人生经历（B651）。"
+  },
+  "pending": [
+    "条目未载具体篇目，梗概待补。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B651"
+  ],
+  "year_source": "B651",
+  "author_source": "B651",
+  "related_works": [
+    "fangdang_de_nvren",
+    "huaixiaozi",
+    "hujiao_de_nvren_xi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《我自己的房子：我人生的故事》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "回忆录"
+      },
+      {
+        "title": "年份",
+        "text": "2015 年"
+      },
+      {
+        "title": "副题",
+        "text": "取自作者人生的故事"
+      },
+      {
+        "title": "范围",
+        "text": "条目称涉及面很广"
+      },
+      {
+        "title": "同年",
+        "text": "作者获国家艺术勋章"
+      },
+      {
+        "title": "篇目",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

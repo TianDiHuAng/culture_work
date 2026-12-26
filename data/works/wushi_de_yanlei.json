@@ -1,0 +1,105 @@
+{
+  "id": "wushi_de_yanlei",
+  "title": "巫师的眼泪",
+  "original_title": "The Wizard’s Tears",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "图画故事书",
+  "genre_group": "故事集",
+  "language": "英语",
+  "author_id": "saikesidun",
+  "author_name": "安妮·塞克斯顿",
+  "year_display": "1975年（身后出版）",
+  "year_sort": 1975,
+  "background": [
+    "Britannica 条目载：塞克斯顿与诗人玛克辛·库明合写的儿童书中有《巫师的眼泪》（The Wizard’s Tears，1975），出版于她 1974 年去世之后（B652）。"
+  ],
+  "outline": [
+    "与玛克辛·库明合写的儿童书，1975 年出版（B652）。",
+    "同属两人合写的还有《事物的蛋》（1963）与《乔伊与生日礼物》（1971）（B652）。",
+    "内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "安妮·塞克斯顿",
+      "identity": "作者之一",
+      "note": "与玛克辛·库明合写（B652）"
+    },
+    {
+      "name": "玛克辛·库明",
+      "identity": "合著者",
+      "note": "诗人（B652）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅列书名与年份。"
+  ],
+  "influence": [
+    {
+      "text": "《Anne Sexton — Encyclopaedia Britannica》（B652）：She also wrote a number of children’s books with poet Maxine Kumin, including Eggs of Things (1963), Joey and the Birthday Present (1971), and The Wizard’s Tears (1975).",
+      "source": "B652"
+    },
+    {
+      "text": "Sexton taught at Boston University in 1970–71 and at Colgate University in 1971–72. She also wrote a number of children’s books with poet Maxine Kumin, including Eggs of Things (1963), Joey and the Birthday Present (1971), and The Wizard’s Tears (1975).",
+      "source": "B652"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Wizard’s Tears（1975，B652），与玛克辛·库明合写。"
+    ],
+    "order": "可与其诗集对读，见其创作的另一面（B652）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B652"
+  ],
+  "year_source": "B652",
+  "author_source": "B652",
+  "related_works": [
+    "bianxing_sekesidun",
+    "cibei_jie_45_hao",
+    "qiaoyi_yu_shengri_liwu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《巫师的眼泪》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "儿童图书"
+      },
+      {
+        "title": "年份",
+        "text": "1975 年，作者去世后出版"
+      },
+      {
+        "title": "合著者",
+        "text": "诗人玛克辛·库明"
+      },
+      {
+        "title": "同出",
+        "text": "《事物的蛋》（1963）"
+      },
+      {
+        "title": "同出",
+        "text": "《乔伊与生日礼物》（1971）"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

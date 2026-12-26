@@ -1,0 +1,100 @@
+{
+  "id": "xiang_shangdi_de_kongbu_huaxing",
+  "title": "向上帝的可怖划行",
+  "original_title": "The Awful Rowing Toward God",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "saikesidun",
+  "author_name": "安妮·塞克斯顿",
+  "year_display": "1975年（身后出版）",
+  "year_sort": 1975,
+  "background": [
+    "Britannica 条目载：《向上帝的可怖划行》（The Awful Rowing Toward God，1975）在塞克斯顿 1974 年去世后出版，是她的身后之作；条目的 Quick Facts 把它列入代表作品（B652）。"
+  ],
+  "outline": [
+    "1975 年出版的诗集，在作者去世之后（B652）。",
+    "与《慈悲街45号》（1976）、《未结集诗与三个故事》（1978）同属身后出版物（B652）。",
+    "具体诗篇条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "安妮·塞克斯顿",
+      "identity": "作者",
+      "note": "诗人，此书出版时已去世（B652）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅列书名与年份。"
+  ],
+  "influence": [
+    {
+      "text": "《Anne Sexton — Encyclopaedia Britannica》（B652）：The Awful Rowing Toward God (1975), 45 Mercy Street (1976, edited by her daughter, Linda Gray Sexton), and Uncollected Poems with Three Stories (1978) were published posthumously.",
+      "source": "B652"
+    },
+    {
+      "text": "Anne Sexton (born November 9, 1928, Newton, Massachusetts, U.S.—died October 4, 1974, Weston, Massachusetts) was an American poet whose work is noted for its confessional intensity. Her poems addressed many taboo topics and explored familial and intimate relationships through the use of myths and archetypes. She won a Pulitzer Prize for her collection Live or Die (1966).",
+      "source": "B652"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Awful Rowing Toward God（1975，B652）。"
+    ],
+    "order": "可接在《死亡笔记》之后读（B652）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B652"
+  ],
+  "year_source": "B652",
+  "author_source": "B652",
+  "related_works": [
+    "bianxing_sekesidun",
+    "cibei_jie_45_hao",
+    "qiaoyi_yu_shengri_liwu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《向上帝的可怖划行》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "诗集"
+      },
+      {
+        "title": "年份",
+        "text": "1975 年，身后出版"
+      },
+      {
+        "title": "信息框",
+        "text": "列为代表作品之一"
+      },
+      {
+        "title": "同年",
+        "text": "童书《巫师的眼泪》"
+      },
+      {
+        "title": "再后",
+        "text": "《慈悲街45号》（1976）"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}
