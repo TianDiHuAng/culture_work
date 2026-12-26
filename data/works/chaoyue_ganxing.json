@@ -1,0 +1,101 @@
+{
+  "id": "chaoyue_ganxing",
+  "title": "超越感性",
+  "original_title": "Pian-gamseong（“Transcendental Sensibility”）",
+  "region": "韩国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "韩语",
+  "author_id": "gaoyin",
+  "author_name": "高银",
+  "year_display": "1960年",
+  "year_sort": 1960,
+  "background": [
+    "条目载：高银继续写作，1960 年出版第一部诗集《超越感性》（Pian-gamseong；“Transcendental Sensibility”）（B615）。",
+    "此前他 1952 年出家为禅僧，1962 年才还俗；他 1945 年开始写诗（B615）。",
+    "中译名据英译暂拟，待核；条目未载集内诗篇，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：他的第一部诗集，1960 年出版（B615）。",
+    "它出版于他出家为僧的时期（B615）。",
+    "条目未载集内诗篇，待核。"
+  ],
+  "characters": [
+    {
+      "name": "高银",
+      "identity": "作者，时为僧人",
+      "note": "条目载他 1952 年出家，1962 年才还俗（B615）。"
+    }
+  ],
+  "themes": [
+    "超越的感性（据书名，B615）。",
+    "条目未载集内主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Ko Un — Encyclopaedia Britannica》（B615）：He continued to write and published his first book of poetry, Pian-gamseong (“Transcendental Sensibility”), in 1960.",
+      "source": "B615"
+    },
+    {
+      "text": "In 1952 he sought solace by becoming a Son (Zen) Buddhist monk.",
+      "source": "B615"
+    },
+    {
+      "text": "（B615）：Ko Un (born August 1, 1933, Kunsan, North Cholla province, Japanese-occupied Korea [now in South Korea]) is a prolific Korean poet who gained an international readership with verse informed by both his political activism in Korea and a broader concern for humanity.",
+      "source": "B615"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "韩文本 Pian-gamseong（1960；英译 “Transcendental Sensibility”，B615）。",
+      "通行中译待核。"
+    ],
+    "order": "可作他诗歌的起点，再读《万人谱》。"
+  },
+  "pending": [
+    "条目未载集内诗篇与篇幅。",
+    "中译名《超越感性》为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B615"
+  ],
+  "year_source": "B615",
+  "author_source": "B615",
+  "related_works": [
+    "nan_yu_bei",
+    "wanrenpu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "超越感性：第一部诗集",
+    "root": {
+      "label": "1960 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "第一部诗集"
+      },
+      {
+        "label": "年份",
+        "sub": "1960 年"
+      },
+      {
+        "label": "作者",
+        "sub": "高银"
+      },
+      {
+        "label": "身份",
+        "sub": "时为禅僧"
+      }
+    ]
+  }
+}

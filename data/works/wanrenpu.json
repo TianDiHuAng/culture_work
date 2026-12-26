@@ -1,0 +1,105 @@
+{
+  "id": "wanrenpu",
+  "title": "万人谱",
+  "original_title": "Man’inbo（“Ten Thousand Lives”；英译选本 Ten Thousand Lives）",
+  "region": "韩国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "组诗",
+  "genre_group": "诗歌",
+  "language": "韩语",
+  "author_id": "gaoyin",
+  "author_name": "高银",
+  "year_display": "1986年（前三卷）",
+  "year_sort": 1986,
+  "background": [
+    "条目载：高银在狱中常被置于完全的黑暗里，他说自己那时开始回想一生中所认识的人——从乡下的少年时代到在首都做政治活动家的日子，以及民族历史中的人物——并决意为认识的每个人写一首诗；这就是《万人谱》（Man’inbo；“Ten Thousand Lives”）项目，前三卷于 1986 年以韩语出版（B615）。",
+    "英译本 Ten Thousand Lives（2005）选自该项目的前 10 卷；条目称它是“庞大的”项目，他的诗从多卷的史诗到渗透禅意、看似简单的意象都有（B615）。",
+    "中译名《万人谱》通行，待核；条目未录诗句，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一个多卷的组诗项目，为认识的每个人写一首诗，前三卷 1986 年出版（B615）。",
+    "它源于 1980 年入狱后独处黑暗中的决意（B615）。",
+    "英译选本出自前 10 卷（B615）。"
+  ],
+  "characters": [
+    {
+      "name": "高银所认识的人们",
+      "identity": "组诗所写的人物",
+      "note": "条目载他要为认识的每个人写一首诗（B615）；具体人物未载，待核。"
+    }
+  ],
+  "themes": [
+    "为每一个认识的人立传（B615）。",
+    "记忆与民族历史（B615）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ko Un — Encyclopaedia Britannica》（B615）：Often kept in total darkness in his cell, Ko later related that he began to envision personalities he had known in his life, from the time when he was a boy in the countryside to his days as a political activist in the capital, as well as figures from national history. He decided then to write a poem about every person he had known. The first three volumes of his Man’inbo (“Ten Thousand Lives”) project were published in 1986 in Korean.",
+      "source": "B615"
+    },
+    {
+      "text": "His later books in English translation included Beyond Self: 108 Korean Zen Poems (1997); Ten Thousand Lives (2005), excerpts from the first 10 volumes of the Ten Thousand Lives project; The Tree Way Tavern (2006); and First Person Sorrowful (2012).",
+      "source": "B615"
+    },
+    {
+      "text": "Ko’s poems run the gamut from multivolume epics and the mammoth Ten Thousand Lives project to Zen-infused, seemingly simple images.",
+      "source": "B615"
+    },
+    {
+      "text": "（B615）：Ko Un (born August 1, 1933, Kunsan, North Cholla province, Japanese-occupied Korea [now in South Korea]) is a prolific Korean poet who gained an international readership with verse informed by both his political activism in Korea and a broader concern for humanity.",
+      "source": "B615"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "韩文本 Man’inbo（前三卷 1986；英译选本 Ten Thousand Lives，2005，B615）。",
+      "通行中译《万人谱》（版本待核）。"
+    ],
+    "order": "可先读英译选本，再回到韩文全帙。"
+  },
+  "pending": [
+    "条目未载卷数、所写人物与诗句。",
+    "中译名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B615"
+  ],
+  "year_source": "B615",
+  "author_source": "B615",
+  "related_works": [
+    "chaoyue_ganxing",
+    "nan_yu_bei"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "万人谱：为每个认识的人写诗",
+    "root": {
+      "label": "1986 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "多卷组诗"
+      },
+      {
+        "label": "起源",
+        "sub": "狱中的决意"
+      },
+      {
+        "label": "前三卷",
+        "sub": "1986 年"
+      },
+      {
+        "label": "英译",
+        "sub": "前 10 卷选（2005）"
+      }
+    ]
+  }
+}

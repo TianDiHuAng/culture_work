@@ -1,0 +1,105 @@
+{
+  "id": "nan_yu_bei",
+  "title": "南与北",
+  "original_title": "Nam kwa puk（“South and North”）",
+  "region": "韩国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "韩语",
+  "author_id": "gaoyin",
+  "author_name": "高银",
+  "year_display": "2000年",
+  "year_sort": 2000,
+  "background": [
+    "条目载：高银主张朝鲜半岛统一，1998 年率第一个韩国代表团访问朝鲜，并把见闻记入诗集《南与北》（Nam kwa puk，2000；“South and North”）（B615）。",
+    "同年他还在加州大学伯克利分校任访问教授（至 1999 年，另在哈佛燕京学社）（B615）。",
+    "中译名为暂拟，待核；条目未载集内诗篇，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一部 2000 年的诗集，记录 1998 年访朝的见闻（B615）。",
+    "作者主张朝鲜半岛统一（B615）。",
+    "条目未载集内诗篇，待核。"
+  ],
+  "characters": [
+    {
+      "name": "高银",
+      "identity": "作者，代表团率领者",
+      "note": "条目载他 1998 年率首个韩国代表团访朝（B615）。"
+    }
+  ],
+  "themes": [
+    "朝鲜半岛的南北（B615）。",
+    "统一的主张（B615）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ko Un — Encyclopaedia Britannica》（B615）：A proponent of Korean reunification, Ko in 1998 led the first South Korean delegation to North Korea and recorded his observations in a book of poems, Nam kwa puk (2000; “South and North”).",
+      "source": "B615"
+    },
+    {
+      "text": "In 1998 and 1999 Ko was a visiting professor at the University of California, Berkeley, and at Harvard University’s Harvard-Yenching Institute.",
+      "source": "B615"
+    },
+    {
+      "text": "His poetry is demotic and often brash, written to be read aloud, and its subjects are usually everyday people and commonplace occurrences.",
+      "source": "B615"
+    },
+    {
+      "text": "（B615）：Ko Un (born August 1, 1933, Kunsan, North Cholla province, Japanese-occupied Korea [now in South Korea]) is a prolific Korean poet who gained an international readership with verse informed by both his political activism in Korea and a broader concern for humanity.",
+      "source": "B615"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "韩文本 Nam kwa puk（2000；英译 “South and North”，B615）。",
+      "通行中译《南与北》（译名暂拟，版本待核）。"
+    ],
+    "order": "可与《万人谱》对读。"
+  },
+  "pending": [
+    "条目未载集内诗篇与篇幅。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B615"
+  ],
+  "year_source": "B615",
+  "author_source": "B615",
+  "related_works": [
+    "chaoyue_ganxing",
+    "wanrenpu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "南与北：访朝诗集",
+    "root": {
+      "label": "2000 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "诗集"
+      },
+      {
+        "label": "缘起",
+        "sub": "1998 年访朝"
+      },
+      {
+        "label": "身份",
+        "sub": "代表团率领者"
+      },
+      {
+        "label": "作者",
+        "sub": "高银"
+      }
+    ]
+  }
+}
