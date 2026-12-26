@@ -1,0 +1,98 @@
+{
+  "id": "huoxing_bianianshi",
+  "title": "火星编年史",
+  "original_title": "The Martian Chronicles",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "系列短篇集",
+  "genre_group": "故事集",
+  "language": "英语",
+  "author_id": "lei_buladeboli",
+  "author_name": "雷·布拉德伯里",
+  "year_display": "1950年",
+  "year_sort": 1950,
+  "background": [
+    "Britannica 条目载：《火星编年史》（The Martian Chronicles，1950）是一组系列短篇，写地球人对火星的殖民，由此导致一个田园式的火星文明灭绝（B656）。",
+    "条目续述：然而面对即将来临的核战争，许多移民返回地球；地球毁灭之后，少数幸存的人类重返火星，成为新的火星人（B656）。"
+  ],
+  "outline": [
+    "一组系列短篇，1950 年出版（B656）。",
+    "写地球人殖民火星，田园式的火星文明因之灭绝（B656）。",
+    "核战将临，许多移民返回地球（B656）。",
+    "地球毁灭后，少数幸存者重返火星，成为新的火星人（B656）。"
+  ],
+  "characters": [
+    {
+      "name": "火星人",
+      "identity": "人物",
+      "note": "田园式的火星文明因地球人的殖民而灭绝（B656）"
+    },
+    {
+      "name": "移民与幸存者",
+      "identity": "人物",
+      "note": "核战将临时返回地球，地球毁灭后少数人重返火星（B656）"
+    }
+  ],
+  "themes": [
+    "殖民与其代价（B656）。",
+    "核战争的威胁（B656）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ray Bradbury — Encyclopaedia Britannica》（B656）：The Martian Chronicles (1950), a series of short stories, depicts Earth’s colonization of Mars, which leads to the extinction of an idyllic Martian civilization. However, in the face of an oncoming nuclear war, many of the settlers return to Earth, and after Earth’s destruction, a few surviving humans return to Mars to become the new Martians.",
+      "source": "B656"
+    },
+    {
+      "text": "In the mid-1940s Bradbury’s stories started to appear in major magazines such as The American Mercury, Harper’s, and McCall’s, and he was unusual in publishing both in pulp magazines such as Planet Stories and Thrilling Wonder Stories and “slicks” (so-called because of their high-quality paper) such as The New Yorker and Collier’s without leaving behind the genres he loved. The Martian Chronicles (1950), a series of short stories, depicts Earth’s colonization of Mars, which leads to the extinction of an idyllic Martian civilization. However, in the face of an oncoming nuclear war, many of the settlers return to Earth, and after Earth’s destruction, a few surviving humans return to Mars to become the new Martians. The short-story collection The Illustrated Man (1951) included one of his most famous stories, “The Veldt,” in which a mother and father are concerned about the effect their house’s simulation of lions on the African veldt is having on their children.",
+      "source": "B656"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Martian Chronicles（1950，B656）。"
+    ],
+    "order": "可先读此书，再读《华氏451》（B656）。"
+  },
+  "pending": [
+    "条目未载各篇篇目，中译名从通行译名。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B656"
+  ],
+  "year_source": "B656",
+  "author_source": "B656",
+  "related_works": [
+    "chatu_nanren",
+    "fengzi_de_mudi",
+    "guoge_chongcizhe"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《火星编年史》",
+    "steps": [
+      {
+        "title": "所写",
+        "text": "地球人殖民火星"
+      },
+      {
+        "title": "后果",
+        "text": "田园式火星文明灭绝"
+      },
+      {
+        "title": "转折",
+        "text": "核战将临，移民返回地球"
+      },
+      {
+        "title": "结尾",
+        "text": "幸存者重返火星成为新火星人"
+      }
+    ]
+  }
+}

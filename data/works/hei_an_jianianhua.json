@@ -1,0 +1,105 @@
+{
+  "id": "hei_an_jianianhua",
+  "title": "黑暗嘉年华",
+  "original_title": "Dark Carnival",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "英语",
+  "author_id": "lei_buladeboli",
+  "author_name": "雷·布拉德伯里",
+  "year_display": "1947年",
+  "year_sort": 1947,
+  "background": [
+    "Britannica 条目载：布拉德伯里最早的一批故事带有奇幻与恐怖的成分，多发表在《诡丽幻谭》（Weird Tales）上，其中大部分收入他的第一本短篇集《黑暗嘉年华》（Dark Carnival，1947）（B656）。",
+    "条目评其风格：大量使用隐喻和明喻，在主宰低俗杂志写作的较为实用性的作品之中显得突出（B656）。"
+  ],
+  "outline": [
+    "作者的第一本短篇集，1947 年出版（B656）。",
+    "收入最早一批带奇幻与恐怖色彩的故事（B656）。",
+    "各篇多曾刊于《诡丽幻谭》（B656）。",
+    "具体篇目条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "雷·布拉德伯里",
+      "identity": "作者",
+      "note": "此书为其第一本书（B656）"
+    }
+  ],
+  "themes": [
+    "奇幻与恐怖（B656）。",
+    "富于隐喻和明喻的风格（B656）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ray Bradbury — Encyclopaedia Britannica》（B656）：Most of these stories were collected in his first book of short stories, Dark Carnival (1947). Bradbury’s style, with its rich use of metaphors and similes, stood out from the more utilitarian work that dominated pulp magazine writing.",
+      "source": "B656"
+    },
+    {
+      "text": "Bradbury’s family moved to Los Angeles in 1934. In 1937 Bradbury joined the Los Angeles Science Fiction League, where he received encouragement from young writers such as Henry Kuttner, Edmond Hamilton, Robert Heinlein, and Leigh Brackett, who met weekly with him. Bradbury published his first short story, “Hollerbochen’s Dilemma” (1938), in the league’s “fanzine,” Imagination! He published his own fanzine, Futuria Fantasia, in 1939. That same year Bradbury traveled to the first World Science Fiction convention, in New York City, where he met many of the genre’s editors. He made his first sale to a professional science fiction magazine in 1941, when his short story “Pendulum” (written with Henry Hasse) was published in Super Science Stories. Many of Bradbury’s earliest stories, with their elements of fantasy and horror, were published in Weird Tales. Most of these stories were collected in his first book of short stories, Dark Carnival (1947). Bradbury’s style, with its rich use of metaphors and similes, stood out from the more utilitarian work that dominated pulp magazine writing.",
+      "source": "B656"
+    },
+    {
+      "text": "Ray Bradbury (born August 22, 1920, Waukegan, Illinois, U.S.—died June 5, 2012, Los Angeles, California) was an American author best known for his highly imaginative short stories and novels that blend a poetic style, nostalgia for childhood, social criticism, and an awareness of the hazards of runaway technology.",
+      "source": "B656"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Dark Carnival（1947，B656）。"
+    ],
+    "order": "可先读《火星编年史》与《华氏451》，再回看这部最早的集子（B656）。"
+  },
+  "pending": [
+    "条目未载具体篇目，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B656"
+  ],
+  "year_source": "B656",
+  "author_source": "B656",
+  "related_works": [
+    "chatu_nanren",
+    "fengzi_de_mudi",
+    "guoge_chongcizhe"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《黑暗嘉年华》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "短篇故事集"
+      },
+      {
+        "title": "年份",
+        "text": "1947 年"
+      },
+      {
+        "title": "地位",
+        "text": "作者的第一本短篇集"
+      },
+      {
+        "title": "所收",
+        "text": "最早一批带奇幻与恐怖色彩的故事"
+      },
+      {
+        "title": "来源",
+        "text": "多曾刊于《诡丽幻谭》"
+      },
+      {
+        "title": "篇目",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

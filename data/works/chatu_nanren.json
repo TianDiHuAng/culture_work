@@ -1,0 +1,105 @@
+{
+  "id": "chatu_nanren",
+  "title": "插图男人",
+  "original_title": "The Illustrated Man",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "英语",
+  "author_id": "lei_buladeboli",
+  "author_name": "雷·布拉德伯里",
+  "year_display": "1951年",
+  "year_sort": 1951,
+  "background": [
+    "Britannica 条目载：短篇集《插图男人》（The Illustrated Man，1951）收入他最著名的短篇之一“草原”（“The Veldt”）：一对母亲和父亲担心家中模拟出的非洲草原狮群对孩子所产生的影响（B656）。"
+  ],
+  "outline": [
+    "短篇集，1951 年出版（B656）。",
+    "收入名篇“草原”（B656）。",
+    "“草原”写父母担心家中模拟的非洲狮群对孩子的影响（B656）。",
+    "其余篇目条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "母亲与父亲",
+      "identity": "“草原”中的人物",
+      "note": "担心房间的模拟狮群对孩子的影响（B656）"
+    },
+    {
+      "name": "孩子们",
+      "identity": "“草原”中的人物",
+      "note": "受房间模拟的非洲狮群影响（B656）"
+    }
+  ],
+  "themes": [
+    "技术与家庭（B656）。",
+    "失控的技术（B656）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ray Bradbury — Encyclopaedia Britannica》（B656）：The short-story collection The Illustrated Man (1951) included one of his most famous stories, “The Veldt,” in which a mother and father are concerned about the effect their house’s simulation of lions on the African veldt is having on their children.",
+      "source": "B656"
+    },
+    {
+      "text": "In the mid-1940s Bradbury’s stories started to appear in major magazines such as The American Mercury, Harper’s, and McCall’s, and he was unusual in publishing both in pulp magazines such as Planet Stories and Thrilling Wonder Stories and “slicks” (so-called because of their high-quality paper) such as The New Yorker and Collier’s without leaving behind the genres he loved. The Martian Chronicles (1950), a series of short stories, depicts Earth’s colonization of Mars, which leads to the extinction of an idyllic Martian civilization. However, in the face of an oncoming nuclear war, many of the settlers return to Earth, and after Earth’s destruction, a few surviving humans return to Mars to become the new Martians. The short-story collection The Illustrated Man (1951) included one of his most famous stories, “The Veldt,” in which a mother and father are concerned about the effect their house’s simulation of lions on the African veldt is having on their children.",
+      "source": "B656"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Illustrated Man（1951，B656）。"
+    ],
+    "order": "可接在《火星编年史》之后读（B656）。"
+  },
+  "pending": [
+    "条目未载其余篇目，中译名从通行译名；篇名“草原”为暂拟。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B656"
+  ],
+  "year_source": "B656",
+  "author_source": "B656",
+  "related_works": [
+    "fengzi_de_mudi",
+    "guoge_chongcizhe",
+    "hei_an_jianianhua"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《插图男人》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "短篇故事集"
+      },
+      {
+        "title": "年份",
+        "text": "1951 年"
+      },
+      {
+        "title": "名篇",
+        "text": "“草原”"
+      },
+      {
+        "title": "所写",
+        "text": "父母担心家中模拟的非洲狮群"
+      },
+      {
+        "title": "其前",
+        "text": "《火星编年史》（1950）"
+      },
+      {
+        "title": "篇目",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

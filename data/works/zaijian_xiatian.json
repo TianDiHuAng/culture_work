@@ -1,0 +1,99 @@
+{
+  "id": "zaijian_xiatian",
+  "title": "再见，夏天",
+  "original_title": "Farewell Summer",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "lei_buladeboli",
+  "author_name": "雷·布拉德伯里",
+  "year_display": "2006年",
+  "year_sort": 2006,
+  "background": [
+    "Britannica 条目载：布拉德伯里的最后一部小说《再见，夏天》（Farewell Summer，2006）是《蒲公英酒》的续篇（B656）。"
+  ],
+  "outline": [
+    "作者的最后一部小说，2006 年出版（B656）。",
+    "1957 年《蒲公英酒》的续篇（B656）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "雷·布拉德伯里",
+      "identity": "作者",
+      "note": "此为其最后一部小说（B656）"
+    }
+  ],
+  "themes": [
+    "与《蒲公英酒》的承接（B656）。",
+    "条目未载更具体的主题。"
+  ],
+  "influence": [
+    {
+      "text": "《Ray Bradbury — Encyclopaedia Britannica》（B656）：His final novel, Farewell Summer (2006), was a sequel to Dandelion Wine.",
+      "source": "B656"
+    },
+    {
+      "text": "In the 1970s Bradbury no longer wrote short fiction at his previous pace, turning his energy to poetry and drama. Earlier in his career he had sold several mystery short stories, and he returned to the genre with Death Is a Lonely Business (1985), an homage to the detective stories of writers such as Raymond Chandler and Dashiell Hammett mixed with an autobiographical setting of 1949 Venice, California, where Bradbury lived at the time. Two sequels, A Graveyard for Lunatics (1990) and Let’s All Kill Constance (2002), mined his experiences in 1950s and ’60s Hollywood. His final novel, Farewell Summer (2006), was a sequel to Dandelion Wine. He adapted 59 of his short stories for the television series The Ray Bradbury Theatre (1985–92).",
+      "source": "B656"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Farewell Summer（2006，B656）。"
+    ],
+    "order": "可与《蒲公英酒》对读（B656）。"
+  },
+  "pending": [
+    "条目仅列书名与一句描述，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B656"
+  ],
+  "year_source": "B656",
+  "author_source": "B656",
+  "related_works": [
+    "chatu_nanren",
+    "fengzi_de_mudi",
+    "guoge_chongcizhe"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《再见，夏天》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "年份",
+        "text": "2006 年"
+      },
+      {
+        "title": "地位",
+        "text": "作者的最后一部小说"
+      },
+      {
+        "title": "前作",
+        "text": "《蒲公英酒》（1957）"
+      },
+      {
+        "title": "相距",
+        "text": "与《蒲公英酒》相隔近半个世纪"
+      },
+      {
+        "title": "情节",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

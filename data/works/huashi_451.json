@@ -1,0 +1,97 @@
+{
+  "id": "huashi_451",
+  "title": "华氏451",
+  "original_title": "Fahrenheit 451",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "lei_buladeboli",
+  "author_name": "雷·布拉德伯里",
+  "year_display": "1953年",
+  "year_sort": 1953,
+  "background": [
+    "Britannica 条目载：布拉德伯里的下一部小说《华氏451》（Fahrenheit 451，1953）被视为他最伟大的作品；在一个禁书的未来社会里，“消防员”盖伊·蒙塔格的职务是烧书，他拿了一本书，被阅读所诱（B656）。",
+    "条目又称：此书因其反审查的主题、以及为抵御电子媒体的侵蚀而捍卫文学而备受赞誉；1966 年出了一部广受好评的电影改编（B656）。作者本人常说自己是科幻作家，但他说自己唯一的科幻书就是《华氏451》（B656）。"
+  ],
+  "outline": [
+    "在一个禁书的未来社会（B656）。",
+    "消防员盖伊·蒙塔格的职务是烧书（B656）。",
+    "他拿了一本书，被阅读所诱（B656）。",
+    "被视为作者最伟大的作品，1966 年改编为电影（B656）。"
+  ],
+  "characters": [
+    {
+      "name": "盖伊·蒙塔格",
+      "identity": "主人公",
+      "note": "“消防员”，职务是烧书，偷藏一本书后被阅读所诱（B656）"
+    }
+  ],
+  "themes": [
+    "反审查（B656）。",
+    "捍卫文学、抵御电子媒体的侵蚀（B656）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ray Bradbury — Encyclopaedia Britannica》（B656）：Bradbury’s next novel, Fahrenheit 451 (1953), is regarded as his greatest work. In a future society where books are forbidden, Guy Montag, a “fireman” whose job is the burning of books, takes a book and is seduced by reading. Fahrenheit 451 has been acclaimed for its anti-censorship themes and its defense of literature against the encroachment of electronic media.",
+      "source": "B656"
+    },
+    {
+      "text": "Bradbury was often considered a science fiction author, but he said that his only science fiction book was Fahrenheit 451. Strictly speaking, much of his work was fantasy, horror, or mysteries. He said, “I use a scientific idea as a platform to leap into the air and never come back.” He received many honours for his work including an Emmy for his animated adaptation of The Halloween Tree (1994) and the National Medal of Arts (2004). In 2007 the Pulitzer Prize Board awarded Bradbury a Special Citation for his distinguished career.",
+      "source": "B656"
+    },
+    {
+      "text": "Ray Bradbury (born August 22, 1920, Waukegan, Illinois, U.S.—died June 5, 2012, Los Angeles, California) was an American author best known for his highly imaginative short stories and novels that blend a poetic style, nostalgia for childhood, social criticism, and an awareness of the hazards of runaway technology.",
+      "source": "B656"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Fahrenheit 451（1953，B656）；1966 年电影改编。"
+    ],
+    "order": "作者自认唯一的科幻书，可先读此书（B656）。"
+  },
+  "pending": [
+    "条目未载具体情节，中译名从通行译名。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B656"
+  ],
+  "year_source": "B656",
+  "author_source": "B656",
+  "related_works": [
+    "chatu_nanren",
+    "fengzi_de_mudi",
+    "guoge_chongcizhe"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《华氏451》",
+    "steps": [
+      {
+        "title": "背景",
+        "text": "禁书的未来社会"
+      },
+      {
+        "title": "主人公",
+        "text": "消防员盖伊·蒙塔格"
+      },
+      {
+        "title": "转折",
+        "text": "偷书而被阅读所诱"
+      },
+      {
+        "title": "地位",
+        "text": "被视为作者最伟大的作品"
+      }
+    ]
+  }
+}

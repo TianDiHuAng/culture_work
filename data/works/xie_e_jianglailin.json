@@ -1,0 +1,100 @@
+{
+  "id": "xie_e_jianglailin",
+  "title": "邪恶将来临",
+  "original_title": "Something Wicked This Way Comes",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "lei_buladeboli",
+  "author_name": "雷·布拉德伯里",
+  "year_display": "1962年",
+  "year_sort": 1962,
+  "background": [
+    "Britannica 条目载：《邪恶将来临》（Something Wicked This Way Comes，1962）再次以作者童年的中西部为背景，写一个嘉年华来到镇上，主持者是神秘而邪恶的达克先生（B656）。"
+  ],
+  "outline": [
+    "长篇小说，1962 年出版（B656）。",
+    "以作者童年的中西部为背景（B656）。",
+    "一个嘉年华来到镇上，由神秘而邪恶的达克先生主持（B656）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "达克先生",
+      "identity": "反派",
+      "note": "神秘而邪恶，主持来到镇上的嘉年华（B656）"
+    }
+  ],
+  "themes": [
+    "邪恶的降临（B656）。",
+    "童年故乡的再访（B656）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ray Bradbury — Encyclopaedia Britannica》（B656）：The Midwest of his childhood was once again the setting of Something Wicked This Way Comes (1962), in which a carnival comes to town run by the mysterious and evil Mr. Dark.",
+      "source": "B656"
+    },
+    {
+      "text": "One of Bradbury’s most personal works, Dandelion Wine (1957), is an autobiographical novel about a magical but too brief summer of a 12-year-old boy in Green Town, Illinois (a fictionalized version of his childhood home of Waukegan). His next collection, A Medicine for Melancholy (1959), contained “All Summer in a Day,” a poignant story of childhood cruelty on Venus, where the Sun comes out only every seven years. The Midwest of his childhood was once again the setting of Something Wicked This Way Comes (1962), in which a carnival comes to town run by the mysterious and evil Mr. Dark. The next year, he published his first collection of short plays, The Anthem Sprinters and Other Antics.",
+      "source": "B656"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Something Wicked This Way Comes（1962，B656）。"
+    ],
+    "order": "可与《蒲公英酒》对读，同以童年的中西部为背景（B656）。"
+  },
+  "pending": [
+    "条目未载具体情节，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B656"
+  ],
+  "year_source": "B656",
+  "author_source": "B656",
+  "related_works": [
+    "chatu_nanren",
+    "fengzi_de_mudi",
+    "guoge_chongcizhe"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《邪恶将来临》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "年份",
+        "text": "1962 年"
+      },
+      {
+        "title": "背景",
+        "text": "作者童年的中西部"
+      },
+      {
+        "title": "反派",
+        "text": "神秘而邪恶的达克先生"
+      },
+      {
+        "title": "情节",
+        "text": "嘉年华来到镇上"
+      },
+      {
+        "title": "其后",
+        "text": "短剧集《国歌冲刺者》"
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "lvying_baijing",
+  "title": "绿影，白鲸",
+  "original_title": "Green Shadows, White Whale",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "lei_buladeboli",
+  "author_name": "雷·布拉德伯里",
+  "year_display": "1992年",
+  "year_sort": 1992,
+  "background": [
+    "Britannica 条目载：1954 年布拉德伯里在爱尔兰与导演约翰·休斯顿共事六个月，为电影《白鲸》（Moby Dick，1956）编写剧本；这段经历后来被他写进小说《绿影，白鲸》（Green Shadows, White Whale，1992）（B656）。"
+  ],
+  "outline": [
+    "长篇小说，1992 年出版（B656）。",
+    "把 1954 年在爱尔兰写《白鲸》剧本的经历加以小说化（B656）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "约翰·休斯顿",
+      "identity": "原型中的人物",
+      "note": "导演，1954 年与作者在爱尔兰合作《白鲸》剧本（B656）"
+    }
+  ],
+  "themes": [
+    "编剧经历（B656）。",
+    "爱尔兰（B656）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ray Bradbury — Encyclopaedia Britannica》（B656）：In 1954 Bradbury spent six months in Ireland with director John Huston working on the screenplay for the film Moby Dick (1956), an experience Bradbury later fictionalized in his novel Green Shadows, White Whale (1992).",
+      "source": "B656"
+    },
+    {
+      "text": "The collection The Golden Apples of the Sun (1953) contained “The Fog Horn” (loosely adapted for film as The Beast from 20,000 Fathoms [1953]), about two lighthouse keepers’ terrifying encounter with a sea monster; the title story, about a rocket’s dangerous journey to scoop up a piece of the Sun; and “A Sound of Thunder,” about a safari back to the Mesozoic to hunt a Tyrannosaurus. In 1954 Bradbury spent six months in Ireland with director John Huston working on the screenplay for the film Moby Dick (1956), an experience Bradbury later fictionalized in his novel Green Shadows, White Whale (1992). After the release of Moby Dick, Bradbury was in demand as a screenwriter in Hollywood and wrote scripts for Playhouse 90, Alfred Hitchcock Presents, and The Twilight Zone.",
+      "source": "B656"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Green Shadows, White Whale（1992，B656）。"
+    ],
+    "order": "可与其侦探小说三部并读，同属后期作品（B656）。"
+  },
+  "pending": [
+    "条目仅列书名与一句描述，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B656"
+  ],
+  "year_source": "B656",
+  "author_source": "B656",
+  "related_works": [
+    "chatu_nanren",
+    "fengzi_de_mudi",
+    "guoge_chongcizhe"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《绿影，白鲸》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "年份",
+        "text": "1992 年"
+      },
+      {
+        "title": "所据",
+        "text": "1954 年在爱尔兰写《白鲸》剧本"
+      },
+      {
+        "title": "合作者",
+        "text": "导演约翰·休斯顿"
+      },
+      {
+        "title": "电影",
+        "text": "《白鲸》（1956）"
+      },
+      {
+        "title": "性质",
+        "text": "把这段经历加以小说化"
+      }
+    ]
+  }
+}

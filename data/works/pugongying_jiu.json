@@ -1,0 +1,100 @@
+{
+  "id": "pugongying_jiu",
+  "title": "蒲公英酒",
+  "original_title": "Dandelion Wine",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "lei_buladeboli",
+  "author_name": "雷·布拉德伯里",
+  "year_display": "1957年",
+  "year_sort": 1957,
+  "background": [
+    "Britannica 条目载：布拉德伯里最具个人色彩的作品之一《蒲公英酒》（Dandelion Wine，1957）是一部自传体小说，写伊利诺伊州绿镇一个十二岁男孩魔幻而过于短暂的夏天；绿镇是他童年家乡沃基根的虚构化版本（B656）。"
+  ],
+  "outline": [
+    "自传体长篇小说，1957 年出版（B656）。",
+    "写一个十二岁男孩魔幻而过于短暂的夏天（B656）。",
+    "背景绿镇是作者童年家乡沃基根的虚构化（B656）。",
+    "作者最后一部小说《再见，夏天》（2006）是其续篇（B656）。"
+  ],
+  "characters": [
+    {
+      "name": "十二岁的男孩",
+      "identity": "主人公",
+      "note": "在绿镇度过一个魔幻而短暂的夏天，条目未具名（B656）"
+    }
+  ],
+  "themes": [
+    "童年与故乡（B656）。",
+    "夏日的短暂（B656）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ray Bradbury — Encyclopaedia Britannica》（B656）：One of Bradbury’s most personal works, Dandelion Wine (1957), is an autobiographical novel about a magical but too brief summer of a 12-year-old boy in Green Town, Illinois (a fictionalized version of his childhood home of Waukegan).",
+      "source": "B656"
+    },
+    {
+      "text": "Ray Bradbury (born August 22, 1920, Waukegan, Illinois, U.S.—died June 5, 2012, Los Angeles, California) was an American author best known for his highly imaginative short stories and novels that blend a poetic style, nostalgia for childhood, social criticism, and an awareness of the hazards of runaway technology.",
+      "source": "B656"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Dandelion Wine（1957，B656）。"
+    ],
+    "order": "可与其续篇《再见，夏天》对读（B656）。"
+  },
+  "pending": [
+    "条目未载具体情节，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B656"
+  ],
+  "year_source": "B656",
+  "author_source": "B656",
+  "related_works": [
+    "chatu_nanren",
+    "fengzi_de_mudi",
+    "guoge_chongcizhe"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《蒲公英酒》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "自传体长篇小说"
+      },
+      {
+        "title": "年份",
+        "text": "1957 年"
+      },
+      {
+        "title": "主人公",
+        "text": "一个十二岁的男孩"
+      },
+      {
+        "title": "背景",
+        "text": "伊利诺伊州绿镇"
+      },
+      {
+        "title": "原型",
+        "text": "作者的家乡沃基根"
+      },
+      {
+        "title": "续篇",
+        "text": "《再见，夏天》（2006）"
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "guoge_chongcizhe",
+  "title": "国歌冲刺者及其他滑稽戏",
+  "original_title": "The Anthem Sprinters and Other Antics",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "短剧集",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "lei_buladeboli",
+  "author_name": "雷·布拉德伯里",
+  "year_display": "1963年",
+  "year_sort": 1963,
+  "background": [
+    "Britannica 条目载：第二年，即 1963 年，布拉德伯里出版了第一部短剧集《国歌冲刺者及其他滑稽戏》（The Anthem Sprinters and Other Antics）（B656）。"
+  ],
+  "outline": [
+    "作者的第一部短剧集，1963 年出版（B656）。",
+    "前一年刚出版长篇《邪恶将来临》（B656）。",
+    "各剧内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "雷·布拉德伯里",
+      "identity": "作者",
+      "note": "剧作家（B656）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅列书名与年份。"
+  ],
+  "influence": [
+    {
+      "text": "《Ray Bradbury — Encyclopaedia Britannica》（B656）：The next year, he published his first collection of short plays, The Anthem Sprinters and Other Antics.",
+      "source": "B656"
+    },
+    {
+      "text": "One of Bradbury’s most personal works, Dandelion Wine (1957), is an autobiographical novel about a magical but too brief summer of a 12-year-old boy in Green Town, Illinois (a fictionalized version of his childhood home of Waukegan). His next collection, A Medicine for Melancholy (1959), contained “All Summer in a Day,” a poignant story of childhood cruelty on Venus, where the Sun comes out only every seven years. The Midwest of his childhood was once again the setting of Something Wicked This Way Comes (1962), in which a carnival comes to town run by the mysterious and evil Mr. Dark. The next year, he published his first collection of short plays, The Anthem Sprinters and Other Antics.",
+      "source": "B656"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Anthem Sprinters and Other Antics（1963，B656）。"
+    ],
+    "order": "可与其小说并观，见其戏剧一面（B656）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B656"
+  ],
+  "year_source": "B656",
+  "author_source": "B656",
+  "related_works": [
+    "chatu_nanren",
+    "fengzi_de_mudi",
+    "hei_an_jianianhua"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《国歌冲刺者及其他滑稽戏》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "短剧集"
+      },
+      {
+        "title": "年份",
+        "text": "1963 年"
+      },
+      {
+        "title": "地位",
+        "text": "作者的第一部短剧集"
+      },
+      {
+        "title": "其前",
+        "text": "长篇《邪恶将来临》（1962）"
+      },
+      {
+        "title": "篇目",
+        "text": "条目未载"
+      },
+      {
+        "title": "其后",
+        "text": "70 年代转向诗歌与戏剧"
+      }
+    ]
+  }
+}

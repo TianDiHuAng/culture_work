@@ -1,0 +1,100 @@
+{
+  "id": "siwang_shi_gudu_de_maimai",
+  "title": "死亡是桩孤独的买卖",
+  "original_title": "Death Is a Lonely Business",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "侦探小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "lei_buladeboli",
+  "author_name": "雷·布拉德伯里",
+  "year_display": "1985年",
+  "year_sort": 1985,
+  "background": [
+    "Britannica 条目载：布拉德伯里早年曾卖出几篇侦探短篇，1985 年以《死亡是桩孤独的买卖》（Death Is a Lonely Business）重回这一类型；此书是对雷蒙德·钱德勒、达希尔·哈米特等作家侦探小说的致敬，又混入自传性的背景——1949 年的加利福尼亚州威尼斯，他当时住在那里（B656）。"
+  ],
+  "outline": [
+    "侦探小说，1985 年出版（B656）。",
+    "向钱德勒、哈米特式的侦探小说致敬（B656）。",
+    "背景是 1949 年的加州威尼斯，作者当时的住处（B656）。",
+    "其后有两部续作（B656）。"
+  ],
+  "characters": [
+    {
+      "name": "雷·布拉德伯里",
+      "identity": "作者",
+      "note": "早年曾卖出几篇侦探短篇，此书重回这一类型（B656）"
+    }
+  ],
+  "themes": [
+    "侦探小说的类型（B656）。",
+    "1949 年的加州威尼斯（B656）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ray Bradbury — Encyclopaedia Britannica》（B656）：Earlier in his career he had sold several mystery short stories, and he returned to the genre with Death Is a Lonely Business (1985), an homage to the detective stories of writers such as Raymond Chandler and Dashiell Hammett mixed with an autobiographical setting of 1949 Venice, California, where Bradbury lived at the time.",
+      "source": "B656"
+    },
+    {
+      "text": "In the 1970s Bradbury no longer wrote short fiction at his previous pace, turning his energy to poetry and drama. Earlier in his career he had sold several mystery short stories, and he returned to the genre with Death Is a Lonely Business (1985), an homage to the detective stories of writers such as Raymond Chandler and Dashiell Hammett mixed with an autobiographical setting of 1949 Venice, California, where Bradbury lived at the time. Two sequels, A Graveyard for Lunatics (1990) and Let’s All Kill Constance (2002), mined his experiences in 1950s and ’60s Hollywood. His final novel, Farewell Summer (2006), was a sequel to Dandelion Wine. He adapted 59 of his short stories for the television series The Ray Bradbury Theatre (1985–92).",
+      "source": "B656"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Death Is a Lonely Business（1985，B656）。"
+    ],
+    "order": "可依次读此书及两部续作（B656）。"
+  },
+  "pending": [
+    "条目未载具体情节，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B656"
+  ],
+  "year_source": "B656",
+  "author_source": "B656",
+  "related_works": [
+    "chatu_nanren",
+    "fengzi_de_mudi",
+    "guoge_chongcizhe"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《死亡是桩孤独的买卖》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "侦探小说"
+      },
+      {
+        "title": "年份",
+        "text": "1985 年"
+      },
+      {
+        "title": "所致敬",
+        "text": "钱德勒、哈米特式的侦探小说"
+      },
+      {
+        "title": "背景",
+        "text": "1949 年的加州威尼斯"
+      },
+      {
+        "title": "背景依据",
+        "text": "作者当时住在那里"
+      },
+      {
+        "title": "续作",
+        "text": "《疯子的墓地》《让我们一起杀了康斯坦丝》"
+      }
+    ]
+  }
+}

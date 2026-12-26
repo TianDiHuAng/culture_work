@@ -1,0 +1,100 @@
+{
+  "id": "taiyang_de_jinpingguo",
+  "title": "太阳的金苹果",
+  "original_title": "The Golden Apples of the Sun",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "英语",
+  "author_id": "lei_buladeboli",
+  "author_name": "雷·布拉德伯里",
+  "year_display": "1953年",
+  "year_sort": 1953,
+  "background": [
+    "Britannica 条目载：短篇集《太阳的金苹果》（The Golden Apples of the Sun，1953）收有“雾号”（“The Fog Horn”，1953 年被松散地改编为电影《深海水怪》），写两名灯塔看守人与一只海怪可怕地相遇；标题篇写一次火箭去太阳上取一块样本的危险旅程；另有“雷霆之声”（“A Sound of Thunder”），写一次回到中生代猎捕霸王龙的狩猎旅行（B656）。"
+  ],
+  "outline": [
+    "短篇集，1953 年出版（B656）。",
+    "“雾号”写两名灯塔看守人与海怪可怕地相遇，后被松散改编为电影（B656）。",
+    "标题篇写火箭去太阳取样的危险旅程（B656）。",
+    "“雷霆之声”写回到中生代猎捕霸王龙（B656）。"
+  ],
+  "characters": [
+    {
+      "name": "两名灯塔看守人",
+      "identity": "“雾号”中的人物",
+      "note": "与海怪可怕地相遇（B656）"
+    }
+  ],
+  "themes": [
+    "人与未知之物（B656）。",
+    "技术与冒险（B656）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ray Bradbury — Encyclopaedia Britannica》（B656）：The collection The Golden Apples of the Sun (1953) contained “The Fog Horn” (loosely adapted for film as The Beast from 20,000 Fathoms [1953]), about two lighthouse keepers’ terrifying encounter with a sea monster; the title story, about a rocket’s dangerous journey to scoop up a piece of the Sun; and “A Sound of Thunder,” about a safari back to the Mesozoic to hunt a Tyrannosaurus.",
+      "source": "B656"
+    },
+    {
+      "text": "The collection The Golden Apples of the Sun (1953) contained “The Fog Horn” (loosely adapted for film as The Beast from 20,000 Fathoms [1953]), about two lighthouse keepers’ terrifying encounter with a sea monster; the title story, about a rocket’s dangerous journey to scoop up a piece of the Sun; and “A Sound of Thunder,” about a safari back to the Mesozoic to hunt a Tyrannosaurus. In 1954 Bradbury spent six months in Ireland with director John Huston working on the screenplay for the film Moby Dick (1956), an experience Bradbury later fictionalized in his novel Green Shadows, White Whale (1992). After the release of Moby Dick, Bradbury was in demand as a screenwriter in Hollywood and wrote scripts for Playhouse 90, Alfred Hitchcock Presents, and The Twilight Zone.",
+      "source": "B656"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Golden Apples of the Sun（1953，B656）。"
+    ],
+    "order": "可与《插图男人》并读，同为 50 年代的短篇集（B656）。"
+  },
+  "pending": [
+    "条目仅载其中三篇，各篇中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B656"
+  ],
+  "year_source": "B656",
+  "author_source": "B656",
+  "related_works": [
+    "chatu_nanren",
+    "fengzi_de_mudi",
+    "guoge_chongcizhe"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《太阳的金苹果》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "短篇故事集"
+      },
+      {
+        "title": "年份",
+        "text": "1953 年"
+      },
+      {
+        "title": "所收",
+        "text": "“雾号”：灯塔看守人遇海怪"
+      },
+      {
+        "title": "所收",
+        "text": "标题篇：火箭去太阳取样"
+      },
+      {
+        "title": "所收",
+        "text": "“雷霆之声”：回中生代猎霸王龙"
+      },
+      {
+        "title": "改编",
+        "text": "“雾号”松散改编为 1953 年电影"
+      }
+    ]
+  }
+}
