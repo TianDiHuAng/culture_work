@@ -1,0 +1,100 @@
+{
+  "id": "huo_yu_xue_ronggeer",
+  "title": "火与血",
+  "original_title": "Feuer und Blut (Fire and Blood)",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "德语",
+  "author_id": "ronggeer",
+  "author_name": "恩斯特·荣格尔",
+  "year_display": "1925年",
+  "year_sort": 1925,
+  "background": [
+    "Britannica 条目载：荣格尔在《小树林》（1925）与《火与血》（Feuer und Blut，1925；英译 “Fire and Blood”）中，进一步发表了对自身战争经历的回忆与思考（B660）。"
+  ],
+  "outline": [
+    "1925 年出版（B660）。",
+    "进一步回忆与思考作者的战争经历（B660）。",
+    "与同年出版的《小树林》相类（B660）。"
+  ],
+  "characters": [
+    {
+      "name": "恩斯特·荣格尔",
+      "identity": "作者",
+      "note": "一战的退伍军官（B660）"
+    }
+  ],
+  "themes": [
+    "战争经历（B660）。",
+    "条目未载更具体的主题。"
+  ],
+  "influence": [
+    {
+      "text": "《Ernst Jünger — Encyclopaedia Britannica》（B660）：He published further recollections and reflections on his war experiences in Das Wäldchen (1925; “The Grove”) and Feuer und Blut (1925; “Fire and Blood”).",
+      "source": "B660"
+    },
+    {
+      "text": "After being discharged from the army in 1923, Jünger studied zoology and botany at the Universities of Leipzig and Naples. He published further recollections and reflections on his war experiences in Das Wäldchen (1925; “The Grove”) and Feuer und Blut (1925; “Fire and Blood”). Despite his militarism, his preference for authoritarian government, and his radical nationalist ideals, Jünger resisted Adolf Hitler’s offers of friendship in the late 1920s and declined to join the Nazi movement even after it came to power in Germany in 1933. Indeed, during Hitler’s chancellorship, he wrote a daring allegory on the barbarian devastation of a peaceful land in the novel Auf den Marmorklippen (1939; On the Marble Cliffs), which, surprisingly, passed the censors and was published in Germany. Jünger served as an army staff officer in Paris during World War II, but by 1943 he had turned decisively against Nazi totalitarianism and its goal of world conquest, a change manifested in Der Friede (written 1943, pub. 1948; “The Peace”). Jünger was dismissed from the army in 1944 after he was indirectly implicated with fellow officers who had plotted to kill Hitler. A few months later, his son died in combat in Italy after having been sentenced to a penal battalion for political reasons.",
+      "source": "B660"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Feuer und Blut（1925，B660）。"
+    ],
+    "order": "可与《钢铁风暴》《小树林》并读（B660）。"
+  },
+  "pending": [
+    "条目仅列书名与一句共同描述，本页为存目式导读。",
+    "体裁据内容推定，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B660"
+  ],
+  "year_source": "B660",
+  "author_source": "B660",
+  "related_works": [
+    "alading_de_wenti",
+    "boli_mifeng",
+    "gangtie_fengbao"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《火与血》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "战争回忆与思考"
+      },
+      {
+        "title": "年份",
+        "text": "1925 年"
+      },
+      {
+        "title": "所写",
+        "text": "作者的战争经历"
+      },
+      {
+        "title": "同年",
+        "text": "《小树林》"
+      },
+      {
+        "title": "其后",
+        "text": "《在大理石悬崖上》（1939）"
+      },
+      {
+        "title": "篇目",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

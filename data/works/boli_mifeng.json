@@ -1,0 +1,100 @@
+{
+  "id": "boli_mifeng",
+  "title": "玻璃蜜蜂",
+  "original_title": "Gläserne Bienen (The Glass Bees)",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "ronggeer",
+  "author_name": "恩斯特·荣格尔",
+  "year_display": "1957年",
+  "year_sort": 1957,
+  "background": [
+    "Britannica 条目载：荣格尔的战后小说有《赫利奥波利斯》（Heliopolis，1949）与《玻璃蜜蜂》（Gläserne Bienen，1957；英译 The Glass Bees）；后者是一个令人不安的故事，写一个失业的退伍军人生活在一个过度机械化的世界里，人工蜜蜂与木偶是这个世界的象征（B660）。"
+  ],
+  "outline": [
+    "长篇小说，1957 年出版（B660）。",
+    "写一个失业的退伍军人（B660）。",
+    "背景是一个以人工蜜蜂与木偶为象征的过度机械化的世界（B660）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "退伍军人",
+      "identity": "主人公",
+      "note": "失业，生活在一个过度机械化的世界里，条目未具名（B660）"
+    }
+  ],
+  "themes": [
+    "过度机械化的世界（B660）。",
+    "技术与人（B660）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ernst Jünger — Encyclopaedia Britannica》（B660）：Jünger’s postwar novels include Heliopolis (1949) and Gläserne Bienen (1957; The Glass Bees), a disturbing story of a jobless former soldier in an overmechanized world symbolized by artificial bees and marionettes.",
+      "source": "B660"
+    },
+    {
+      "text": "Jünger’s postwar novels include Heliopolis (1949) and Gläserne Bienen (1957; The Glass Bees), a disturbing story of a jobless former soldier in an overmechanized world symbolized by artificial bees and marionettes. After 1950 Jünger lived in self-imposed isolation in West Germany while continuing to publish brooding, introspective novels and essays on various topics. In such later books as Aladins Problem (1983), he tended to condemn the militaristic attitudes that had led to Germany’s disastrous participation in the World Wars. Jünger’s Sämtliche Werke (“Complete Works”) were published in 18 volumes from 1978 to 1983.",
+      "source": "B660"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Gläserne Bienen（1957，B660）；英译 The Glass Bees。"
+    ],
+    "order": "可与其后的《阿拉丁的问题》并读（B660）。"
+  },
+  "pending": [
+    "条目未载具体情节，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B660"
+  ],
+  "year_source": "B660",
+  "author_source": "B660",
+  "related_works": [
+    "alading_de_wenti",
+    "gangtie_fengbao",
+    "heping_ronggeer"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《玻璃蜜蜂》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "年份",
+        "text": "1957 年"
+      },
+      {
+        "title": "主人公",
+        "text": "失业的退伍军人"
+      },
+      {
+        "title": "背景",
+        "text": "过度机械化的世界"
+      },
+      {
+        "title": "象征",
+        "text": "人工蜜蜂与木偶"
+      },
+      {
+        "title": "并提",
+        "text": "《赫利奥波利斯》（1949）"
+      }
+    ]
+  }
+}

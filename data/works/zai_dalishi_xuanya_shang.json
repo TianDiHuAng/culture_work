@@ -1,0 +1,93 @@
+{
+  "id": "zai_dalishi_xuanya_shang",
+  "title": "在大理石悬崖上",
+  "original_title": "Auf den Marmorklippen (On the Marble Cliffs)",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "ronggeer",
+  "author_name": "恩斯特·荣格尔",
+  "year_display": "1939年",
+  "year_sort": 1939,
+  "background": [
+    "Britannica 条目载：在希特勒任总理期间，荣格尔写成长篇小说《在大理石悬崖上》（Auf den Marmorklippen，1939；英译 On the Marble Cliffs），一个大胆的寓言，写野蛮人对一块和平土地的蹂躏；此书出人意料地通过了书报检查，在德国出版（B660）。",
+    "条目并称：尽管荣格尔持军国主义、偏好威权政府、怀有激进的民族主义理想，他在 1920 年代末拒绝了希特勒的友好表示，1933 年纳粹上台后也拒绝加入纳粹运动（B660）。"
+  ],
+  "outline": [
+    "长篇小说，1939 年出版（B660）。",
+    "一个大胆的寓言，写野蛮人对和平土地的蹂躏（B660）。",
+    "写于希特勒任总理期间，出人意料地通过了书报检查（B660）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "野蛮人",
+      "identity": "寓言中的势力",
+      "note": "蹂躏一块和平的土地（B660）"
+    }
+  ],
+  "themes": [
+    "和平土地遭蹂躏（B660）。",
+    "对时代的寓言（B660）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ernst Jünger — Encyclopaedia Britannica》（B660）：Indeed, during Hitler’s chancellorship, he wrote a daring allegory on the barbarian devastation of a peaceful land in the novel Auf den Marmorklippen (1939; On the Marble Cliffs), which, surprisingly, passed the censors and was published in Germany.",
+      "source": "B660"
+    },
+    {
+      "text": "After being discharged from the army in 1923, Jünger studied zoology and botany at the Universities of Leipzig and Naples. He published further recollections and reflections on his war experiences in Das Wäldchen (1925; “The Grove”) and Feuer und Blut (1925; “Fire and Blood”). Despite his militarism, his preference for authoritarian government, and his radical nationalist ideals, Jünger resisted Adolf Hitler’s offers of friendship in the late 1920s and declined to join the Nazi movement even after it came to power in Germany in 1933. Indeed, during Hitler’s chancellorship, he wrote a daring allegory on the barbarian devastation of a peaceful land in the novel Auf den Marmorklippen (1939; On the Marble Cliffs), which, surprisingly, passed the censors and was published in Germany. Jünger served as an army staff officer in Paris during World War II, but by 1943 he had turned decisively against Nazi totalitarianism and its goal of world conquest, a change manifested in Der Friede (written 1943, pub. 1948; “The Peace”). Jünger was dismissed from the army in 1944 after he was indirectly implicated with fellow officers who had plotted to kill Hitler. A few months later, his son died in combat in Italy after having been sentenced to a penal battalion for political reasons.",
+      "source": "B660"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Auf den Marmorklippen（1939，B660）；英译 On the Marble Cliffs。"
+    ],
+    "order": "可与其战后出版的《和平》对读（B660）。"
+  },
+  "pending": [
+    "条目未载具体情节，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B660"
+  ],
+  "year_source": "B660",
+  "author_source": "B660",
+  "related_works": [
+    "alading_de_wenti",
+    "boli_mifeng",
+    "gangtie_fengbao"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《在大理石悬崖上》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "长篇小说，寓言"
+      },
+      {
+        "title": "所写",
+        "text": "野蛮人对和平土地的蹂躏"
+      },
+      {
+        "title": "时候",
+        "text": "希特勒任总理期间"
+      },
+      {
+        "title": "遭遇",
+        "text": "出人意料地通过书报检查"
+      }
+    ]
+  }
+}

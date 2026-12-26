@@ -1,0 +1,100 @@
+{
+  "id": "pang_shuoman",
+  "title": "胖朔曼",
+  "original_title": "Stopfkuchen (Tubby Schaumann)",
+  "region": "德国",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "labei",
+  "author_name": "威廉·拉贝",
+  "year_display": "1891年",
+  "year_sort": 1891,
+  "background": [
+    "Britannica 条目载：拉贝后期专写短篇与较短的长篇，其中著名的一部是《胖朔曼》（Stopfkuchen，1891；德文原题意为“Stuffing Cake”，英译题 Tubby Schaumann）（B661）。",
+    "条目称这些后期作品今被视为他最具独创性之作，显示出对旧秩序与工业化、城市化带来的令人困惑的变化之间相互妥协的成熟接受，不如早期作品悲观（B661）。"
+  ],
+  "outline": [
+    "1891 年出版（B661）。",
+    "属于作者后期较短的长篇（B661）。",
+    "条目以其为后期作品中的突出者（B661）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "朔曼",
+      "identity": "书题中的人物",
+      "note": "即英译所称的“胖朔曼”，条目未载其情形（B661）"
+    }
+  ],
+  "themes": [
+    "旧秩序与新变化之间的妥协（B661）。",
+    "条目未载更具体的主题。"
+  ],
+  "influence": [
+    {
+      "text": "《Wilhelm Raabe | Realist fiction, 19th century, German literature》（B661）：Notable among them is Stopfkuchen (1891; “Stuffing Cake”; Eng. trans. Tubby Schaumann).",
+      "source": "B661"
+    },
+    {
+      "text": "He specialized in short stories and involved shorter novels, which are now considered his most original, revealing a mature acceptance of compromise between the old order and the bewildering changes brought about by industrialization and urbanization. They are less pessimistic than his earlier books.",
+      "source": "B661"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Stopfkuchen（1891，B661）；英译 Tubby Schaumann。"
+    ],
+    "order": "可与其斯图加特时期的三部长篇对照，见其后期基调之变（B661）。"
+  },
+  "pending": [
+    "条目仅列书名与地位，中译名据英译名暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B661"
+  ],
+  "year_source": "B661",
+  "author_source": "B661",
+  "related_works": [
+    "maque_xiang_bianianshi",
+    "situjiate_sanbuqu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《胖朔曼》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "较短的长篇小说"
+      },
+      {
+        "title": "年份",
+        "text": "1891 年"
+      },
+      {
+        "title": "书题",
+        "text": "德文原题意为“填馅蛋糕”"
+      },
+      {
+        "title": "英译",
+        "text": "题 Tubby Schaumann"
+      },
+      {
+        "title": "地位",
+        "text": "后期作品中著名的一种"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

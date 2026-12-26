@@ -1,0 +1,99 @@
+{
+  "id": "heping_ronggeer",
+  "title": "和平",
+  "original_title": "Der Friede (The Peace)",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "论著",
+  "genre_group": "散文",
+  "language": "德语",
+  "author_id": "ronggeer",
+  "author_name": "恩斯特·荣格尔",
+  "year_display": "1948年（1943年写成）",
+  "year_sort": 1948,
+  "background": [
+    "Britannica 条目载：荣格尔在二战期间在巴黎任陆军参谋军官，但到 1943 年已决然转而反对纳粹极权及其征服世界的图谋，这一转变体现于《和平》（Der Friede，1943 年写成，1948 年出版；英译 “The Peace”）（B660）。"
+  ],
+  "outline": [
+    "1943 年写成，1948 年出版（B660）。",
+    "体现作者转而反对纳粹极权及其征服世界的图谋（B660）。",
+    "具体内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "恩斯特·荣格尔",
+      "identity": "作者",
+      "note": "二战时在巴黎任陆军参谋军官（B660）"
+    }
+  ],
+  "themes": [
+    "反对纳粹极权（B660）。",
+    "和平（B660）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ernst Jünger — Encyclopaedia Britannica》（B660）：Jünger served as an army staff officer in Paris during World War II, but by 1943 he had turned decisively against Nazi totalitarianism and its goal of world conquest, a change manifested in Der Friede (written 1943, pub. 1948; “The Peace”).",
+      "source": "B660"
+    },
+    {
+      "text": "After being discharged from the army in 1923, Jünger studied zoology and botany at the Universities of Leipzig and Naples. He published further recollections and reflections on his war experiences in Das Wäldchen (1925; “The Grove”) and Feuer und Blut (1925; “Fire and Blood”). Despite his militarism, his preference for authoritarian government, and his radical nationalist ideals, Jünger resisted Adolf Hitler’s offers of friendship in the late 1920s and declined to join the Nazi movement even after it came to power in Germany in 1933. Indeed, during Hitler’s chancellorship, he wrote a daring allegory on the barbarian devastation of a peaceful land in the novel Auf den Marmorklippen (1939; On the Marble Cliffs), which, surprisingly, passed the censors and was published in Germany. Jünger served as an army staff officer in Paris during World War II, but by 1943 he had turned decisively against Nazi totalitarianism and its goal of world conquest, a change manifested in Der Friede (written 1943, pub. 1948; “The Peace”). Jünger was dismissed from the army in 1944 after he was indirectly implicated with fellow officers who had plotted to kill Hitler. A few months later, his son died in combat in Italy after having been sentenced to a penal battalion for political reasons.",
+      "source": "B660"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Der Friede（1943 年写成，1948 年出版，B660）。"
+    ],
+    "order": "可与《在大理石悬崖上》对读（B660）。"
+  },
+  "pending": [
+    "条目仅列书名与背景，体裁与中译名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B660"
+  ],
+  "year_source": "B660",
+  "author_source": "B660",
+  "related_works": [
+    "alading_de_wenti",
+    "boli_mifeng",
+    "gangtie_fengbao"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《和平》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "条目未载体裁，姑作论著"
+      },
+      {
+        "title": "写成",
+        "text": "1943 年"
+      },
+      {
+        "title": "出版",
+        "text": "1948 年"
+      },
+      {
+        "title": "所见",
+        "text": "作者转而反对纳粹极权"
+      },
+      {
+        "title": "背景",
+        "text": "二战时在巴黎任陆军参谋军官"
+      },
+      {
+        "title": "篇目",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

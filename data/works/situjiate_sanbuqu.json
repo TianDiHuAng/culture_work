@@ -1,0 +1,96 @@
+{
+  "id": "situjiate_sanbuqu",
+  "title": "斯图加特三部曲",
+  "original_title": "Der Hungerpastor / Abu Telfan, oder Die Heimkehr vom Mondgebirge / Der Schüdderump",
+  "region": "德国",
+  "era": "近代",
+  "era_detail": "19世纪60年代",
+  "genre": "系列小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "labei",
+  "author_name": "威廉·拉贝",
+  "year_display": "1864—1870年",
+  "year_sort": 1864,
+  "background": [
+    "Britannica 条目载：1862 年拉贝结婚并定居斯图加特，住到 1870 年；在斯图加特岁月里他写出了当时最成功的几部长篇小说——《饥饿牧师》（Der Hungerpastor，三卷，1864；英译 The Hunger-Pastor）、《阿布·特尔凡，或从月山归来》（Abu Telfan, oder Die Heimkehr vom Mondgebirge，三卷，1868；英译 Abu Telfan, Return from the Mountains of the Moon）与《破旧马车》（Der Schüdderump，三卷，1870；英译 “The Rickety Cart”）（B661）。",
+    "条目称：这三部长篇常被视为一部三部曲，是拉贝总体上悲观的人生观的核心所在——它看待的是个人在一个自己几乎无法掌控的世界里所面临的困难（B661）。"
+  ],
+  "outline": [
+    "三卷本长篇《饥饿牧师》（1864）（B661）。",
+    "三卷本长篇《阿布·特尔凡，或从月山归来》（1868）（B661）。",
+    "三卷本长篇《破旧马车》（1870）（B661）。",
+    "三书常被视为一部三部曲，为其悲观人生观的核心（B661）。"
+  ],
+  "characters": [
+    {
+      "name": "个人",
+      "identity": "人物",
+      "note": "在一个自己几乎无法掌控的世界里面临重重困难（B661）"
+    }
+  ],
+  "themes": [
+    "个人的困境（B661）。",
+    "悲观主义的人生观（B661）。"
+  ],
+  "influence": [
+    {
+      "text": "《Wilhelm Raabe | Realist fiction, 19th century, German literature》（B661）：During the Stuttgart years he wrote his then most successful novels, Der Hungerpastor, 3 vol. (1864; The Hunger-Pastor), Abu Telfan, oder Die Heimkehr vom Mondgebirge, 3 vol. (1868; Abu Telfan, Return from the Mountains of the Moon), and Der Schüdderump, 3 vol. (1870; “The Rickety Cart”). These three novels are often viewed as a trilogy that is central to Raabe’s generally pessimistic outlook, which views the difficulties of the individual in a world over which he has little control.",
+      "source": "B661"
+    },
+    {
+      "text": "Wilhelm Raabe (born September 8, 1831, Eschershausen, near Hildesheim, Braunschweig—died November 15, 1910, Braunschweig, Germany) was a German writer best known for realistic novels of middle-class life.",
+      "source": "B661"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作三部，各三卷（1864、1868、1870，B661）。"
+    ],
+    "order": "可依次读《饥饿牧师》《阿布·特尔凡》《破旧马车》，再读其后期作品（B661）。"
+  },
+  "pending": [
+    "本页为三部长的合页，条目未载各部情节，多为存目式导读。",
+    "“斯图加特三部曲”为暂拟之名，条目只说三书常被视为三部曲。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B661"
+  ],
+  "year_source": "B661",
+  "author_source": "B661",
+  "related_works": [
+    "maque_xiang_bianianshi",
+    "pang_shuoman"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "斯图加特时期的三部长篇",
+    "root": {
+      "label": "常被视为三部曲"
+    },
+    "children": [
+      {
+        "label": "其一",
+        "sub": "《饥饿牧师》1864"
+      },
+      {
+        "label": "其二",
+        "sub": "《阿布·特尔凡》1868"
+      },
+      {
+        "label": "其三",
+        "sub": "《破旧马车》1870"
+      },
+      {
+        "label": "背景",
+        "sub": "斯图加特岁月"
+      }
+    ]
+  }
+}

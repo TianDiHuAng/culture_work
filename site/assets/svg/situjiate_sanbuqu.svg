@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 220" width="100%" role="img" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif">
+<rect x="0" y="0" width="680" height="220" fill="#fdf9f1" rx="10"/>
+<rect x="193.4" y="16" width="140.0" height="36" rx="8" fill="#8c3b3b"/>
+<text x="263.4" y="40.0" font-size="16" fill="#fff" text-anchor="middle">常被视为三部曲</text>
+<line x1="263.4" y1="52" x2="76.2" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="112.4" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="76.2" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">其一</text>
+<text x="76.2" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">《饥饿牧师》1864</text>
+<line x1="263.4" y1="52" x2="85.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="130.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="85.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">其二</text>
+<text x="85.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">《阿布·特尔凡》1868</text>
+<line x1="263.4" y1="52" x2="76.2" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="112.4" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="76.2" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">其三</text>
+<text x="76.2" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">《破旧马车》1870</text>
+<line x1="263.4" y1="52" x2="68.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="96.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="68.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">背景</text>
+<text x="68.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">斯图加特岁月</text>
+<text x="340.0" y="210" font-size="12" fill="#8a8378" text-anchor="middle">斯图加特时期的三部长篇</text>
+</svg>

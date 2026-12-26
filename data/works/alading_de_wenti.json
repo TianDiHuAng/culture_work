@@ -1,0 +1,99 @@
+{
+  "id": "alading_de_wenti",
+  "title": "阿拉丁的问题",
+  "original_title": "Aladins Problem",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "德语",
+  "author_id": "ronggeer",
+  "author_name": "恩斯特·荣格尔",
+  "year_display": "1983年",
+  "year_sort": 1983,
+  "background": [
+    "Britannica 条目载：在《阿拉丁的问题》（Aladins Problem，1983）这类后期著作中，荣格尔倾向于谴责那种导致德国灾难性地参加两次世界大战的军国主义态度（B660）。"
+  ],
+  "outline": [
+    "1983 年出版（B660）。",
+    "作者在其中谴责导致德国参加两次世界大战的军国主义态度（B660）。",
+    "具体内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "恩斯特·荣格尔",
+      "identity": "作者",
+      "note": "早年为热烈的军国主义者（B660）"
+    }
+  ],
+  "themes": [
+    "对军国主义的谴责（B660）。",
+    "德国与两次世界大战（B660）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ernst Jünger — Encyclopaedia Britannica》（B660）：In such later books as Aladins Problem (1983), he tended to condemn the militaristic attitudes that had led to Germany’s disastrous participation in the World Wars.",
+      "source": "B660"
+    },
+    {
+      "text": "Jünger’s postwar novels include Heliopolis (1949) and Gläserne Bienen (1957; The Glass Bees), a disturbing story of a jobless former soldier in an overmechanized world symbolized by artificial bees and marionettes. After 1950 Jünger lived in self-imposed isolation in West Germany while continuing to publish brooding, introspective novels and essays on various topics. In such later books as Aladins Problem (1983), he tended to condemn the militaristic attitudes that had led to Germany’s disastrous participation in the World Wars. Jünger’s Sämtliche Werke (“Complete Works”) were published in 18 volumes from 1978 to 1983.",
+      "source": "B660"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Aladins Problem（1983，B660）。"
+    ],
+    "order": "可与其早期的《钢铁风暴》对照，见其态度之变（B660）。"
+  },
+  "pending": [
+    "条目仅列书名与一句描述，体裁与中译名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B660"
+  ],
+  "year_source": "B660",
+  "author_source": "B660",
+  "related_works": [
+    "boli_mifeng",
+    "gangtie_fengbao",
+    "heping_ronggeer"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《阿拉丁的问题》",
+    "cards": [
+      {
+        "title": "年份",
+        "text": "1983 年"
+      },
+      {
+        "title": "所为",
+        "text": "谴责导致德国参战的军国主义态度"
+      },
+      {
+        "title": "所指",
+        "text": "德国在两次世界大战中的惨痛介入"
+      },
+      {
+        "title": "并称",
+        "text": "条目所谓“后期著作”"
+      },
+      {
+        "title": "体裁",
+        "text": "条目未载，姑作随笔集"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

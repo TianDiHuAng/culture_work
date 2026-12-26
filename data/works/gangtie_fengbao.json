@@ -1,0 +1,102 @@
+{
+  "id": "gangtie_fengbao",
+  "title": "钢铁风暴",
+  "original_title": "In Stahlgewittern (The Storm of Steel)",
+  "region": "德国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "日记体小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "ronggeer",
+  "author_name": "恩斯特·荣格尔",
+  "year_display": "1920年",
+  "year_sort": 1920,
+  "background": [
+    "Britannica 条目载：战后荣格尔出版了《钢铁风暴》（In Stahlgewittern，1920；英译 The Storm of Steel），这是一部日记形式的小说，生动追忆他在战壕中的生活以及作为连长参加战斗的经历（B660）。",
+    "条目续称：荣格尔以不动声色、就事论事的语调，描写他和战友们在西线残酷战斗中表现出的英勇与苦难；此书在德国和其他国家都深受评论界与公众的欢迎（B660）。"
+  ],
+  "outline": [
+    "日记形式的小说，1920 年出版（B660）。",
+    "追忆作者在战壕中的生活与作为连长的战斗经历（B660）。",
+    "以不动声色的语调写西线战斗中的英勇与苦难（B660）。",
+    "在德国和其他国家都获成功（B660）。"
+  ],
+  "characters": [
+    {
+      "name": "恩斯特·荣格尔",
+      "identity": "叙述者",
+      "note": "一战时的军官、连长（B660）"
+    },
+    {
+      "name": "战友们",
+      "identity": "人物",
+      "note": "在西线残酷战斗中表现出英勇与苦难（B660）"
+    }
+  ],
+  "themes": [
+    "英勇与苦难（B660）。",
+    "西线战争的经历（B660）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ernst Jünger — Encyclopaedia Britannica》（B660）：In a dispassionate, matter-of-fact voice, Jünger describes the heroism and suffering displayed by himself and his fellow soldiers in the brutal fighting on the Western Front. The Storm of Steel was a success with critics and public alike in Germany and other countries.",
+      "source": "B660"
+    },
+    {
+      "text": "After the war he published In Stahlgewittern (1920; The Storm of Steel), a novel in the form of a diary; it contains vivid recollections of his life in the trenches and his experiences in combat as a company commander.",
+      "source": "B660"
+    },
+    {
+      "text": "Jünger joined the French Foreign Legion in 1913, but his father had him brought back to Germany. In 1914 he volunteered for the German Army at the outbreak of World War I and served as an officer on the Western Front throughout the conflict. As a soldier Jünger was conspicuous for his bravery: he was wounded at least seven times, and in 1918 he was awarded the Pour le Mérite medal, Germany’s highest military decoration. After the war he published In Stahlgewittern (1920; The Storm of Steel), a novel in the form of a diary; it contains vivid recollections of his life in the trenches and his experiences in combat as a company commander. In a dispassionate, matter-of-fact voice, Jünger describes the heroism and suffering displayed by himself and his fellow soldiers in the brutal fighting on the Western Front. The Storm of Steel was a success with critics and public alike in Germany and other countries. Two years later he published Der Kampf als inneres Erlebnis (“Combat as an Internal Experience”).",
+      "source": "B660"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 In Stahlgewittern（1920，B660）；英译 The Storm of Steel。"
+    ],
+    "order": "可先读此书，再读其后的《小树林》《火与血》（B660）。"
+  },
+  "pending": [
+    "条目未载具体篇章，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B660"
+  ],
+  "year_source": "B660",
+  "author_source": "B660",
+  "related_works": [
+    "alading_de_wenti",
+    "boli_mifeng",
+    "heping_ronggeer"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《钢铁风暴》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "日记体小说"
+      },
+      {
+        "title": "所记",
+        "text": "战壕生活与连长任上的战斗"
+      },
+      {
+        "title": "语调",
+        "text": "不动声色，就事论事"
+      },
+      {
+        "title": "反响",
+        "text": "德国内外评论与公众皆获成功"
+      }
+    ]
+  }
+}

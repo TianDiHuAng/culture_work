@@ -1,0 +1,90 @@
+{
+  "id": "maque_xiang_bianianshi",
+  "title": "麻雀巷编年史",
+  "original_title": "Die Chronik der Sperlingsgasse (The Chronicle of Sperling Street)",
+  "region": "德国",
+  "era": "近代",
+  "era_detail": "19世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "labei",
+  "author_name": "威廉·拉贝",
+  "year_display": "1857年",
+  "year_sort": 1857,
+  "background": [
+    "Britannica 条目载：拉贝虽然在柏林大学听课，但他在柏林期间的重要成果是广受欢迎的第一部长篇小说《麻雀巷编年史》（Die Chronik der Sperlingsgasse，1857；英译 “The Chronicle of Sperling Street”），出版时署笔名雅各布·科尔维努斯（Jakob Corvinus）；此书写在一条小街上展开的生活片段（B661）。"
+  ],
+  "outline": [
+    "作者的第一部长篇小说，1857 年出版，署笔名（B661）。",
+    "写在一条小街上展开的生活片段（B661）。",
+    "条目称它广受欢迎（B661）。"
+  ],
+  "characters": [
+    {
+      "name": "小街上的居民",
+      "identity": "人物",
+      "note": "在一条小街上过着自己的生活，条目未具名（B661）"
+    }
+  ],
+  "themes": [
+    "小街上的生活（B661）。",
+    "条目未载更具体的主题。"
+  ],
+  "influence": [
+    {
+      "text": "《Wilhelm Raabe | Realist fiction, 19th century, German literature》（B661）：Although he attended lectures at Berlin University, the important product of his time in Berlin was his popular first novel, published under his pseudonym, Die Chronik der Sperlingsgasse (1857; “The Chronicle of Sperling Street”), which depicts episodes in the lives lived out on one small street.",
+      "source": "B661"
+    },
+    {
+      "text": "Wilhelm Raabe (born September 8, 1831, Eschershausen, near Hildesheim, Braunschweig—died November 15, 1910, Braunschweig, Germany) was a German writer best known for realistic novels of middle-class life.",
+      "source": "B661"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Die Chronik der Sperlingsgasse（1857，B661）。"
+    ],
+    "order": "可先读此书，再读其斯图加特时期的三部长篇（B661）。"
+  },
+  "pending": [
+    "条目未载具体情节，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B661"
+  ],
+  "year_source": "B661",
+  "author_source": "B661",
+  "related_works": [
+    "pang_shuoman",
+    "situjiate_sanbuqu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《麻雀巷编年史》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "年份",
+        "text": "1857 年"
+      },
+      {
+        "title": "笔名",
+        "text": "雅各布·科尔维努斯"
+      },
+      {
+        "title": "所写",
+        "text": "一条小街上的生活片段"
+      }
+    ]
+  }
+}
