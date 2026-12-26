@@ -1,0 +1,101 @@
+{
+  "id": "laofuren_fudan",
+  "title": "老妇人孵蛋",
+  "original_title": "Stara kobieta wysiaduje（The Old Woman Broods；收入 The Witnesses, and Other Plays）",
+  "region": "波兰",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "波兰语",
+  "author_id": "lureiweiqi",
+  "author_name": "塔德乌什·鲁热维奇",
+  "year_display": "1968年",
+  "year_sort": 1968,
+  "background": [
+    "条目载：在后来的剧作《老妇人孵蛋》（Stara kobieta wysiaduje，1968；The Old Woman Broods，收入 The Witnesses, and Other Plays）中，同名主角坐在一堆不断增高的垃圾上说出她的独白（B606）。",
+    "中译名据英译 The Old Woman Broods 暂拟，待核；条目未载其余情节，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一部 1968 年的剧作（B606）。",
+    "同名主角的独白从她坐在不断增高的垃圾堆上的位置说出（B606）。",
+    "条目未载其余情节，待核。"
+  ],
+  "characters": [
+    {
+      "name": "老妇人",
+      "identity": "同名主角",
+      "note": "条目载她坐在不断增高的垃圾堆上说独白（B606）。"
+    }
+  ],
+  "themes": [
+    "荒诞感（B606）。",
+    "渐高的垃圾堆（B606）。"
+  ],
+  "influence": [
+    {
+      "text": "《Tadeusz Różewicz — Encyclopaedia Britannica》（B606）：In a later play, Stara kobieta wysiaduje (1968; The Old Woman Broods, in The Witnesses, and Other Plays), the title character speaks her monologues from her seat on a growing pile of garbage.",
+      "source": "B606"
+    },
+    {
+      "text": "Ultimately, it expresses, in a simple, often metaphoric form, a concern with the moral issues inherent in the preoccupations and attitudes of modern society. In its simplicity the poetry is unlike Różewicz’s dramas, which are filled with a sense of the absurd.",
+      "source": "B606"
+    },
+    {
+      "text": "（B606）：Tadeusz Różewicz (born October 9, 1921, Radomsko, Poland—died April 24, 2014, Wrocław) was a Polish poet and playwright, one of the leading writers of the post-World War II period.",
+      "source": "B606"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "波兰文本 Stara kobieta wysiaduje（1968；英译 The Old Woman Broods，见 The Witnesses, and Other Plays，B606）。",
+      "通行中译《老妇人孵蛋》（译名暂拟，版本待核）。"
+    ],
+    "order": "可与《卡片索引》《目击者》对读。"
+  },
+  "pending": [
+    "条目未载剧情与首演情况。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B606"
+  ],
+  "year_source": "B606",
+  "author_source": "B606",
+  "related_works": [
+    "buan",
+    "chukou",
+    "disanzhang_lian"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "老妇人孵蛋：坐在垃圾堆上的独白",
+    "root": {
+      "label": "1968 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "戏剧"
+      },
+      {
+        "label": "主角",
+        "sub": "老妇人"
+      },
+      {
+        "label": "场景",
+        "sub": "渐高的垃圾堆"
+      },
+      {
+        "label": "作者",
+        "sub": "塔德乌什·鲁热维奇"
+      }
+    ]
+  }
+}

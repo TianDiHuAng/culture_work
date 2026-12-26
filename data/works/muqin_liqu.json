@@ -1,0 +1,101 @@
+{
+  "id": "muqin_liqu",
+  "title": "母亲离去",
+  "original_title": "Matka odchodzi",
+  "region": "波兰",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "纪实作品",
+  "genre_group": "散文",
+  "language": "波兰语",
+  "author_id": "lureiweiqi",
+  "author_name": "塔德乌什·鲁热维奇",
+  "year_display": "1999年",
+  "year_sort": 1999,
+  "background": [
+    "条目载：除剧作与诗之外，鲁热维奇还著有小说、短篇与非虚构作品，其中以《母亲离去》（Matka odchodzi，1999）最为著称，该书 2000 年获波兰尼刻奖（B606）。",
+    "中译名为暂拟，待核；条目未载内容细节，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一部 1999 年的非虚构作品（B606）。",
+    "它于 2000 年获波兰尼刻奖（B606）。",
+    "条目未载内容细节，待核。"
+  ],
+  "characters": [
+    {
+      "name": "塔德乌什·鲁热维奇",
+      "identity": "作者",
+      "note": "条目载他除剧作与诗之外还著有小说、短篇与非虚构作品（B606）。"
+    }
+  ],
+  "themes": [
+    "母亲（据书名，待核）。",
+    "条目未载主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Tadeusz Różewicz — Encyclopaedia Britannica》（B606）：In addition to his plays and poetry, Różewicz was the author of novels, short stories, and works of nonfiction, notably Matka odchodzi (1999), which won Poland’s Nike Prize in 2000.",
+      "source": "B606"
+    },
+    {
+      "text": "He was the recipient of the 2007 European Prize for Literature.",
+      "source": "B606"
+    },
+    {
+      "text": "（B606）：Tadeusz Różewicz (born October 9, 1921, Radomsko, Poland—died April 24, 2014, Wrocław) was a Polish poet and playwright, one of the leading writers of the post-World War II period.",
+      "source": "B606"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "波兰文本 Matka odchodzi（1999，B606）。",
+      "通行中译《母亲离去》（译名暂拟，版本待核）。"
+    ],
+    "order": "可与他 2004 年的诗集《出口》对读。"
+  },
+  "pending": [
+    "条目未载内容细节；体裁“非虚构”据条目所载，细分体裁待核。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B606"
+  ],
+  "year_source": "B606",
+  "author_source": "B606",
+  "related_works": [
+    "buan",
+    "chukou",
+    "disanzhang_lian"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "母亲离去：尼刻奖之作",
+    "root": {
+      "label": "1999 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "非虚构"
+      },
+      {
+        "label": "奖项",
+        "sub": "尼刻奖（2000）"
+      },
+      {
+        "label": "年份",
+        "sub": "1999 年"
+      },
+      {
+        "label": "作者",
+        "sub": "塔德乌什·鲁热维奇"
+      }
+    ]
+  }
+}

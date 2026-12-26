@@ -1,0 +1,97 @@
+{
+  "id": "mujizhe",
+  "title": "目击者；或，我们的小稳定",
+  "original_title": "Świadkowie; albo, nasza mała stabilizacja（“The Witnesses; or, Our Little Stabilization”；英译收入 The Witnesses, and Other Plays）",
+  "region": "波兰",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "波兰语",
+  "author_id": "lureiweiqi",
+  "author_name": "塔德乌什·鲁热维奇",
+  "year_display": "1962年",
+  "year_sort": 1962,
+  "background": [
+    "条目载：鲁热维奇 1960 年代的剧作有《目击者；或，我们的小稳定》（Świadkowie; albo, nasza mała stabilizacja，1962；“The Witnesses; or, Our Little Stabilization”），英译收入《目击者及其他剧作》（The Witnesses, and Other Plays）（B606）。",
+    "条目未载剧情与人物，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：1962 年的剧作（B606）。",
+    "它与《卡片索引》（1960）同列为他开始写剧时的作品（B606）。",
+    "条目未载剧情与人物，待核。"
+  ],
+  "characters": [
+    {
+      "name": "塔德乌什·鲁热维奇",
+      "identity": "作者",
+      "note": "条目称他是诗人兼剧作家（B606）。"
+    }
+  ],
+  "themes": [
+    "荒诞感（B606）。",
+    "条目未载剧本主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Tadeusz Różewicz — Encyclopaedia Britannica》（B606）：In the 1960s Róẓewicz began writing plays, among them Kartoteka (1960; The Card Index) and Świadkowie; albo, nasza mała stabilizacja (1962; “The Witnesses; or, Our Little Stabilization”; Eng. trans. The Witnesses, and Other Plays).",
+      "source": "B606"
+    },
+    {
+      "text": "（B606）：Tadeusz Różewicz (born October 9, 1921, Radomsko, Poland—died April 24, 2014, Wrocław) was a Polish poet and playwright, one of the leading writers of the post-World War II period.",
+      "source": "B606"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "波兰文本 Świadkowie; albo, nasza mała stabilizacja（1962）；英译见 The Witnesses, and Other Plays（B606）。",
+      "通行中译《目击者；或，我们的小稳定》（译名暂拟，版本待核）。"
+    ],
+    "order": "可与《卡片索引》《老妇人孵蛋》对读。"
+  },
+  "pending": [
+    "条目未载剧情、人物与首演情况。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B606"
+  ],
+  "year_source": "B606",
+  "author_source": "B606",
+  "related_works": [
+    "buan",
+    "chukou",
+    "disanzhang_lian"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "目击者；或，我们的小稳定",
+    "root": {
+      "label": "1962 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "戏剧"
+      },
+      {
+        "label": "位置",
+        "sub": "1960 年代的剧作"
+      },
+      {
+        "label": "英译",
+        "sub": "The Witnesses"
+      },
+      {
+        "label": "作者",
+        "sub": "塔德乌什·鲁热维奇"
+      }
+    ]
+  }
+}

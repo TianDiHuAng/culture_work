@@ -1,0 +1,101 @@
+{
+  "id": "buan",
+  "title": "不安",
+  "original_title": "Niepokój（Faces of Anxiety）",
+  "region": "波兰",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "波兰语",
+  "author_id": "lureiweiqi",
+  "author_name": "塔德乌什·鲁热维奇",
+  "year_display": "1947年",
+  "year_sort": 1947,
+  "background": [
+    "条目载：鲁热维奇二战期间在地下波兰家乡军服役，他以这段经历为素材写成早期两部诗集《不安》（Niepokój，1947；Faces of Anxiety）与《红手套》（1948）（B606）。",
+    "这些作品以不用格律、诗节、押韵等传统诗法而著称（B606）。",
+    "条目未载集内诗篇，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：早期诗集之一，1947 年出版，取材于战时经历（B606）。",
+    "它与《红手套》一样不用传统诗法（B606）。",
+    "条目未载集内诗篇，待核。"
+  ],
+  "characters": [
+    {
+      "name": "塔德乌什·鲁热维奇",
+      "identity": "作者，家乡军老兵",
+      "note": "条目载他以二战期间在地下波兰家乡军的经历为素材（B606）。"
+    }
+  ],
+  "themes": [
+    "战争经历（B606）。",
+    "摒弃传统诗法（B606）。"
+  ],
+  "influence": [
+    {
+      "text": "《Tadeusz Różewicz — Encyclopaedia Britannica》（B606）：Having seen service during World War II in the underground Polish Home Army, Różewicz used his experiences as inspiration for two of his early volumes of poems, Niepokój (1947; Faces of Anxiety) and Czerwona rękawiczka (1948; “The Red Glove”). Those works were notable for their lack of traditional poetic devices such as metre, stanza, and rhyme.",
+      "source": "B606"
+    },
+    {
+      "text": "Dealing with solitude, estrangement, and the existential situation of a poet, Różewicz’s poetry, in particular, gradually evolves toward values whose implications go beyond the contemporary to the universal.",
+      "source": "B606"
+    },
+    {
+      "text": "（B606）：Tadeusz Różewicz (born October 9, 1921, Radomsko, Poland—died April 24, 2014, Wrocław) was a Polish poet and playwright, one of the leading writers of the post-World War II period.",
+      "source": "B606"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "波兰文本 Niepokój（1947；英译 Faces of Anxiety，B606）。",
+      "通行中译《不安》（译名待核，版本待核）。"
+    ],
+    "order": "可与《红手套》对读，看其起点。"
+  },
+  "pending": [
+    "条目未载集内诗篇与篇幅。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B606"
+  ],
+  "year_source": "B606",
+  "author_source": "B606",
+  "related_works": [
+    "chukou",
+    "disanzhang_lian",
+    "hongshoutao"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "不安：早期诗集",
+    "root": {
+      "label": "1947 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "早期诗集"
+      },
+      {
+        "label": "素材",
+        "sub": "战时经历"
+      },
+      {
+        "label": "手法",
+        "sub": "不用传统诗法"
+      },
+      {
+        "label": "作者",
+        "sub": "塔德乌什·鲁热维奇"
+      }
+    ]
+  }
+}

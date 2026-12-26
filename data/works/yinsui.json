@@ -1,0 +1,101 @@
+{
+  "id": "yinsui",
+  "title": "银穗",
+  "original_title": "Srebrny kłos（“Silver Ear of Corn”）",
+  "region": "波兰",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "波兰语",
+  "author_id": "lureiweiqi",
+  "author_name": "塔德乌什·鲁热维奇",
+  "year_display": "1955年",
+  "year_sort": 1955,
+  "background": [
+    "条目载：鲁热维奇后来的诗集有《银穗》（Srebrny kłos，1955；“Silver Ear of Corn”）、《第三张脸》（1968）、《在诗的表面和内部》（1983）与《出口》（2004）（B606）。",
+    "本页所据为这一句；条目未载集内诗篇，中译名为暂拟，待核。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：后来的诗集之一，1955 年出版（B606）。",
+    "它与另三部诗集并列于同一句（B606）。",
+    "条目未载集内诗篇，待核。"
+  ],
+  "characters": [
+    {
+      "name": "塔德乌什·鲁热维奇",
+      "identity": "作者",
+      "note": "条目称他是二战后时期最主要的作家之一（B606）。"
+    }
+  ],
+  "themes": [
+    "简洁而常带隐喻的形式（B606）。",
+    "条目未载集内主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Tadeusz Różewicz — Encyclopaedia Britannica》（B606）：Later volumes include Srebrny kłos (1955; “Silver Ear of Corn”), Twarz trzecia (1968; “The Third Face”), Na powierzchni poematu i w środku (1983; “On the Surface and Inside a Poem”), and Wyjście (2004; “Exit”).",
+      "source": "B606"
+    },
+    {
+      "text": "The Survivor, and Other Poems appeared in 1976; it was translated and introduced by Magnus J. Krynski and Robert A. Maguire.",
+      "source": "B606"
+    },
+    {
+      "text": "（B606）：Tadeusz Różewicz (born October 9, 1921, Radomsko, Poland—died April 24, 2014, Wrocław) was a Polish poet and playwright, one of the leading writers of the post-World War II period.",
+      "source": "B606"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "波兰文本 Srebrny kłos（1955；英译 “Silver Ear of Corn”，B606）。",
+      "通行中译《银穗》（译名暂拟，版本待核）。"
+    ],
+    "order": "可依次读他 1950 至 2000 年代的诗集。"
+  },
+  "pending": [
+    "条目未载集内诗篇与篇幅。",
+    "中译名《银穗》为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B606"
+  ],
+  "year_source": "B606",
+  "author_source": "B606",
+  "related_works": [
+    "buan",
+    "chukou",
+    "disanzhang_lian"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "银穗：后来的诗集",
+    "root": {
+      "label": "1955 年"
+    },
+    "children": [
+      {
+        "label": "位置",
+        "sub": "后来的诗集"
+      },
+      {
+        "label": "年份",
+        "sub": "1955 年"
+      },
+      {
+        "label": "其后",
+        "sub": "第三张脸"
+      },
+      {
+        "label": "作者",
+        "sub": "塔德乌什·鲁热维奇"
+      }
+    ]
+  }
+}

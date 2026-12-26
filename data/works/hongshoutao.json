@@ -1,0 +1,101 @@
+{
+  "id": "hongshoutao",
+  "title": "红手套",
+  "original_title": "Czerwona rękawiczka（“The Red Glove”）",
+  "region": "波兰",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "波兰语",
+  "author_id": "lureiweiqi",
+  "author_name": "塔德乌什·鲁热维奇",
+  "year_display": "1948年",
+  "year_sort": 1948,
+  "background": [
+    "条目载：鲁热维奇以二战期间在地下波兰家乡军的经历为素材，写成早期诗集《不安》（1947）与《红手套》（Czerwona rękawiczka，1948；“The Red Glove”）（B606）。",
+    "这些作品以不用格律、诗节、押韵等传统诗法而著称（B606）。",
+    "条目未载集内诗篇，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：早期诗集之二，1948 年出版（B606）。",
+    "它与《不安》一样取材于战时经历、不用传统诗法（B606）。",
+    "条目未载集内诗篇，待核。"
+  ],
+  "characters": [
+    {
+      "name": "塔德乌什·鲁热维奇",
+      "identity": "作者，家乡军老兵",
+      "note": "条目载他以二战期间在地下波兰家乡军的经历为素材（B606）。"
+    }
+  ],
+  "themes": [
+    "战争经历（B606）。",
+    "摒弃传统诗法（B606）。"
+  ],
+  "influence": [
+    {
+      "text": "《Tadeusz Różewicz — Encyclopaedia Britannica》（B606）：Having seen service during World War II in the underground Polish Home Army, Różewicz used his experiences as inspiration for two of his early volumes of poems, Niepokój (1947; Faces of Anxiety) and Czerwona rękawiczka (1948; “The Red Glove”). Those works were notable for their lack of traditional poetic devices such as metre, stanza, and rhyme.",
+      "source": "B606"
+    },
+    {
+      "text": "Ultimately, it expresses, in a simple, often metaphoric form, a concern with the moral issues inherent in the preoccupations and attitudes of modern society. In its simplicity the poetry is unlike Różewicz’s dramas, which are filled with a sense of the absurd.",
+      "source": "B606"
+    },
+    {
+      "text": "（B606）：Tadeusz Różewicz (born October 9, 1921, Radomsko, Poland—died April 24, 2014, Wrocław) was a Polish poet and playwright, one of the leading writers of the post-World War II period.",
+      "source": "B606"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "波兰文本 Czerwona rękawiczka（1948；英译 “The Red Glove”，B606）。",
+      "通行中译《红手套》（译名待核，版本待核）。"
+    ],
+    "order": "接在《不安》之后阅读。"
+  },
+  "pending": [
+    "条目未载集内诗篇与篇幅。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B606"
+  ],
+  "year_source": "B606",
+  "author_source": "B606",
+  "related_works": [
+    "buan",
+    "chukou",
+    "disanzhang_lian"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "红手套：早期诗集",
+    "root": {
+      "label": "1948 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "早期诗集"
+      },
+      {
+        "label": "素材",
+        "sub": "战时经历"
+      },
+      {
+        "label": "手法",
+        "sub": "不用传统诗法"
+      },
+      {
+        "label": "作者",
+        "sub": "塔德乌什·鲁热维奇"
+      }
+    ]
+  }
+}

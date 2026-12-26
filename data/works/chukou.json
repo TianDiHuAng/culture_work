@@ -1,0 +1,101 @@
+{
+  "id": "chukou",
+  "title": "出口",
+  "original_title": "Wyjście（“Exit”）",
+  "region": "波兰",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "波兰语",
+  "author_id": "lureiweiqi",
+  "author_name": "塔德乌什·鲁热维奇",
+  "year_display": "2004年",
+  "year_sort": 2004,
+  "background": [
+    "条目载：鲁热维奇后来的诗集有《银穗》（1955）、《第三张脸》（1968）、《在诗的表面和内部》（1983）与《出口》（Wyjście，2004；“Exit”）（B606）。",
+    "三年后他获 2007 年欧洲文学奖（B606）。",
+    "条目未载集内诗篇，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：后来的诗集之一，2004 年出版（B606）。",
+    "它是条目所列最后一部诗集（B606）。",
+    "条目未载集内诗篇，待核。"
+  ],
+  "characters": [
+    {
+      "name": "塔德乌什·鲁热维奇",
+      "identity": "作者",
+      "note": "条目称他是二战后时期最主要的作家之一（B606）。"
+    }
+  ],
+  "themes": [
+    "简洁而常带隐喻的形式（B606）。",
+    "条目未载集内主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Tadeusz Różewicz — Encyclopaedia Britannica》（B606）：Later volumes include Srebrny kłos (1955; “Silver Ear of Corn”), Twarz trzecia (1968; “The Third Face”), Na powierzchni poematu i w środku (1983; “On the Surface and Inside a Poem”), and Wyjście (2004; “Exit”).",
+      "source": "B606"
+    },
+    {
+      "text": "He was the recipient of the 2007 European Prize for Literature.",
+      "source": "B606"
+    },
+    {
+      "text": "（B606）：Tadeusz Różewicz (born October 9, 1921, Radomsko, Poland—died April 24, 2014, Wrocław) was a Polish poet and playwright, one of the leading writers of the post-World War II period.",
+      "source": "B606"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "波兰文本 Wyjście（2004；英译 “Exit”，B606）。",
+      "通行中译《出口》（译名待核，版本待核）。"
+    ],
+    "order": "可作为他晚期诗风的样本。"
+  },
+  "pending": [
+    "条目未载集内诗篇与篇幅。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B606"
+  ],
+  "year_source": "B606",
+  "author_source": "B606",
+  "related_works": [
+    "buan",
+    "disanzhang_lian",
+    "hongshoutao"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "出口：晚年的诗集",
+    "root": {
+      "label": "2004 年"
+    },
+    "children": [
+      {
+        "label": "位置",
+        "sub": "后来的诗集"
+      },
+      {
+        "label": "年份",
+        "sub": "2004 年"
+      },
+      {
+        "label": "其后",
+        "sub": "欧洲文学奖"
+      },
+      {
+        "label": "作者",
+        "sub": "塔德乌什·鲁热维奇"
+      }
+    ]
+  }
+}
