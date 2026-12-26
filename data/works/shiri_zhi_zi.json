@@ -1,0 +1,101 @@
+{
+  "id": "shiri_zhi_zi",
+  "title": "时日之子",
+  "original_title": "Los hijos de los días（Children of the Days: A Calendar of Human History）",
+  "region": "乌拉圭",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "故事集",
+  "genre_group": "故事集",
+  "language": "西班牙语",
+  "author_id": "jialeiyaluo",
+  "author_name": "爱德华多·加莱亚诺",
+  "year_display": "2011年",
+  "year_sort": 2011,
+  "background": [
+    "维基条目的书目表载有《时日之子》（Los hijos de los días，2011；英译 Children of the Days: A Calendar of Human History）（B622）。",
+    "英译副题意为“人类历史的日历”；内容条目未载，待核。中译名为暂拟。"
+  ],
+  "outline": [
+    "条目只在书目表中列出此书及其英译书名（B622）。",
+    "内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载",
+      "identity": "待核",
+      "note": "条目未录人物（B622）。"
+    }
+  ],
+  "themes": [
+    "以日历编排的人类历史（B622）。",
+    "短章与史事（B622）。"
+  ],
+  "influence": [
+    {
+      "text": "《Eduardo Galeano — Wikipedia (EN)》（B622）：2011 | Los hijos de los días | Children of the Days: A Calendar of Human History",
+      "source": "B622"
+    },
+    {
+      "text": "On 10 February 2007, Galeano underwent a successful operation to treat lung cancer. During an interview with journalist Amy Goodman following Barack Obama's election as President of the United States in November 2008, Galeano said: \"The White House will be Barack Obama's house in the time coming, but this White House was built by black slaves. And I'd like, I hope, that he never, never forgets this.\" At the 17 April 2009 opening session of the 5th Summit of the Americas held in Port of Spain, Trinidad and Tobago, Venezuelan President Hugo Chávez gave a Spanish-language copy of Galeano's Open Veins of Latin America to U.S. President Barack Obama, who was making his first diplomatic visit to the region.",
+      "source": "B622"
+    },
+    {
+      "text": "（B622）：Eduardo Hughes Galeano (Spanish pronunciation: [eˈðwaɾðo ɣaleˈano]; 3 September 1940 – 13 April 2015) was a Uruguayan journalist, writer and novelist considered, among other things, \"a literary giant of the Latin American left\" and \"global soccer's pre-eminent man of letters\".",
+      "source": "B622"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "西语文本 Los hijos de los días（2011；英译 Children of the Days: A Calendar of Human History，B622）。",
+      "中译名《时日之子》为暂拟，版本待核。"
+    ],
+    "order": "可与《镜子》《时间之口》对读（B622）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B622"
+  ],
+  "year_source": "B622",
+  "author_source": "B622",
+  "related_works": [
+    "ai_yu_zhanzheng_de_ri_ri_ye_ye",
+    "diandao_shijie",
+    "gushi_lieren"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "时日之子",
+    "cards": [
+      {
+        "title": "年份",
+        "text": "2011"
+      },
+      {
+        "title": "体裁",
+        "text": "故事集"
+      },
+      {
+        "title": "英译",
+        "text": "Children of the Days"
+      },
+      {
+        "title": "英译副题",
+        "text": "人类历史的日历"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "ai_yu_zhanzheng_de_ri_ri_ye_ye",
+  "title": "爱与战争的日日夜夜",
+  "original_title": "Días y noches de amor y de guerra（Days and Nights of Love and War）",
+  "region": "乌拉圭",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "散文集",
+  "genre_group": "散文",
+  "language": "西班牙语",
+  "author_id": "jialeiyaluo",
+  "author_name": "爱德华多·加莱亚诺",
+  "year_display": "1978年",
+  "year_sort": 1978,
+  "background": [
+    "维基条目的书目表载有《爱与战争的日日夜夜》（Días y noches de amor y de guerra，1978；英译 Days and Nights of Love and War）（B622）。",
+    "此书出版于作者流亡阿根廷与西班牙期间（据条目生平推算）；体裁与内容条目未载，待核。中译名为通行译名。"
+  ],
+  "outline": [
+    "条目只在书目表中列出此书的年份与英译书名（B622）。",
+    "内容与体裁待核。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载",
+      "identity": "待核",
+      "note": "条目未录人物（B622）。"
+    }
+  ],
+  "themes": [
+    "爱与战争（B622）。",
+    "流亡年代（B622）。"
+  ],
+  "influence": [
+    {
+      "text": "《Eduardo Galeano — Wikipedia (EN)》（B622）：1978 | Días y noches de amor y de guerra | Days and Nights of Love and War",
+      "source": "B622"
+    },
+    {
+      "text": "In 1973, a military coup took power in Uruguay; Galeano was imprisoned and later was forced to flee, going into exile in Argentina where he founded the magazine Crisis. His 1971 book Open Veins of Latin America was banned by the right-wing military government, not only in Uruguay, but also in Chile and Argentina. In 1976 he married for the third time to Helena Villagra; however, in the same year, the Videla regime took power in Argentina in a bloody military coup and his name was added to the list of those condemned by the death squads. He fled again, this time to Spain, where he wrote his famous trilogy, Memoria del fuego (Memory of Fire), described as \"the most powerful literary indictment of colonialism in the Americas.\"",
+      "source": "B622"
+    },
+    {
+      "text": "（B622）：Eduardo Hughes Galeano (Spanish pronunciation: [eˈðwaɾðo ɣaleˈano]; 3 September 1940 – 13 April 2015) was a Uruguayan journalist, writer and novelist considered, among other things, \"a literary giant of the Latin American left\" and \"global soccer's pre-eminent man of letters\".",
+      "source": "B622"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "西语文本 Días y noches de amor y de guerra（1978；英译 Days and Nights of Love and War，B622）。",
+      "通行中译《爱与战争的日日夜夜》（版本待核）。"
+    ],
+    "order": "可与《火的记忆》对读，同属流亡时期作品（B622）。"
+  },
+  "pending": [
+    "条目未载内容与体裁，本页仅为存目式导读。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B622"
+  ],
+  "year_source": "B622",
+  "author_source": "B622",
+  "related_works": [
+    "diandao_shijie",
+    "gushi_lieren",
+    "huo_de_jiyi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "爱与战争的日日夜夜",
+    "cards": [
+      {
+        "title": "年份",
+        "text": "1978"
+      },
+      {
+        "title": "体裁",
+        "text": "条目未载"
+      },
+      {
+        "title": "英译",
+        "text": "Days and Nights of Love and War"
+      },
+      {
+        "title": "背景",
+        "text": "流亡时期"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

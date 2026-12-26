@@ -1,0 +1,103 @@
+{
+  "id": "zuqiu_zai_yangguangxia_yu_yinying_zhong",
+  "title": "足球在阳光下与阴影中",
+  "original_title": "El fútbol a sol y sombra（Football in Sun and Shadow）",
+  "region": "乌拉圭",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "西班牙语",
+  "author_id": "jialeiyaluo",
+  "author_name": "爱德华多·加莱亚诺",
+  "year_display": "1995年",
+  "year_sort": 1995,
+  "background": [
+    "维基条目载：加莱亚诺是热心的足球迷，写得最著名的是《足球在阳光下与阴影中》（El fútbol a sol y sombra；英译 Football in Sun and Shadow）（B622）。",
+    "加莱亚诺去世后，足球作者安迪·托马斯在回顾中把此书称为“关于足球的最伟大的书之一”：它既是这项运动的历史，也是作者个人足球经验与政治论战的出口（B622）。",
+    "导语称他为“全球足球最杰出的文人”；中译名为通行译名，待核。"
+  ],
+  "outline": [
+    "此书是足球这项运动的一部历史（B622）。",
+    "它同时也是作者个人足球经验与政治论战的出口（B622）。",
+    "条目未载篇章结构，待核。"
+  ],
+  "characters": [
+    {
+      "name": "爱德华多·加莱亚诺",
+      "identity": "作者，热心的足球迷",
+      "note": "以足球史与个人经验写成此书（B622）。"
+    }
+  ],
+  "themes": [
+    "足球与政治（B622）。",
+    "阳光与阴影下的运动之美（B622）。"
+  ],
+  "influence": [
+    {
+      "text": "《Eduardo Galeano — Wikipedia (EN)》（B622）：Galeano was also an avid fan of football, writing most notably about it in Football in Sun and Shadow (El fútbol a sol y sombra). In a retrospective for SB Nation after Galeano's death, football writer Andi Thomas described the work—a history of the sport, as well as an outlet for the author's own experiences with the sport and his political polemics—as \"one of the greatest books about football ever written\".",
+      "source": "B622"
+    },
+    {
+      "text": "（B622）：Eduardo Hughes Galeano (Spanish pronunciation: [eˈðwaɾðo ɣaleˈano]; 3 September 1940 – 13 April 2015) was a Uruguayan journalist, writer and novelist considered, among other things, \"a literary giant of the Latin American left\" and \"global soccer's pre-eminent man of letters\".",
+      "source": "B622"
+    },
+    {
+      "text": "Galeano died on 13 April 2015 in Montevideo from lung cancer at the age of 74, survived by third wife Helena Villagra and three children.",
+      "source": "B622"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "术语与球场俚语密集，条目未论及译难点；中译待核。"
+    ],
+    "editions": [
+      "西语文本 El fútbol a sol y sombra（1995；英译 Football (soccer) in Sun and Shadow，B622）。",
+      "通行中译《足球在阳光下与阴影中》（版本待核）。"
+    ],
+    "order": "可与《拥抱之书》对读（B622）。"
+  },
+  "pending": [
+    "条目未载篇章结构。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B622"
+  ],
+  "year_source": "B622",
+  "author_source": "B622",
+  "related_works": [
+    "ai_yu_zhanzheng_de_ri_ri_ye_ye",
+    "diandao_shijie",
+    "gushi_lieren"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "足球在阳光下与阴影中",
+    "steps": [
+      {
+        "title": "1995",
+        "text": "出版"
+      },
+      {
+        "title": "性质",
+        "text": "足球史与随笔"
+      },
+      {
+        "title": "素材",
+        "text": "作者的足球经验"
+      },
+      {
+        "title": "色彩",
+        "text": "政治论战"
+      },
+      {
+        "title": "评价",
+        "text": "最好的足球书之一"
+      }
+    ]
+  }
+}

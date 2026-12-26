@@ -1,0 +1,101 @@
+{
+  "id": "diandao_shijie",
+  "title": "颠倒世界",
+  "original_title": "Patas arriba: Escuela del mundo al revés（Upside Down: A Primer for the Looking-Glass World）",
+  "region": "乌拉圭",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "论著",
+  "genre_group": "散文",
+  "language": "西班牙语",
+  "author_id": "jialeiyaluo",
+  "author_name": "爱德华多·加莱亚诺",
+  "year_display": "1998年",
+  "year_sort": 1998,
+  "background": [
+    "维基条目的书目表载有《颠倒世界》（Patas arriba: Escuela del mundo al revés，1998；英译 Upside Down: A Primer for the Looking-Glass World，2000）；2008 年另有一种题作 Patas arriba/ la escuela del mundo al revés 的版本（B622）。",
+    "书名与副题“颠倒世界学校”的中译为暂拟，待核；条目未载内容与体裁。"
+  ],
+  "outline": [
+    "条目只在书目表中列出此书（B622）。",
+    "内容与体裁待核。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载",
+      "identity": "待核",
+      "note": "条目未录人物（B622）。"
+    }
+  ],
+  "themes": [
+    "颠倒着看世界（B622）。",
+    "对通行观念的翻检（B622）。"
+  ],
+  "influence": [
+    {
+      "text": "《Eduardo Galeano — Wikipedia (EN)》（B622）：1998 | Patas arriba: Escuela del mundo al revés | Upside Down: A Primer for the Looking-Glass World 2000",
+      "source": "B622"
+    },
+    {
+      "text": "In April 2014 Galeano gave an interview at the II Bienal Brasil do Livro e da Leitura in which he regretted some aspects of the writing style in Las Venas Abiertas de América Latina, saying \"Time has passed, I've begun to try other things, to bring myself closer to human reality in general and to political economy specifically. 'The Open Veins' tried to be a political economy book, but I simply didn't have the necessary education. I do not regret writing it, but it is a stage that I have since passed.\" This interview was picked up by many critics of Galeano's work in which they used the statement to reinforce their own criticisms. However, in an interview with Jorge Majfud he said, \"The book, written ages ago, is still alive and kicking. I am simply honest enough to admit that at this point in my life the old writing style seems rather stodgy, and that it's hard for me to recognize myself in it since I now prefer to be increasingly brief and untrammeled. [The] voices that have been raised against me and against The Open Veins of Latin America are seriously ill with bad faith.\"",
+      "source": "B622"
+    },
+    {
+      "text": "（B622）：Eduardo Hughes Galeano (Spanish pronunciation: [eˈðwaɾðo ɣaleˈano]; 3 September 1940 – 13 April 2015) was a Uruguayan journalist, writer and novelist considered, among other things, \"a literary giant of the Latin American left\" and \"global soccer's pre-eminent man of letters\".",
+      "source": "B622"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "西语文本 Patas arriba: Escuela del mundo al revés（1998；英译 Upside Down: A Primer for the Looking-Glass World，2000，B622）。",
+      "中译名《颠倒世界》为暂拟，版本待核。"
+    ],
+    "order": "可与《拉丁美洲被切开的血管》对读（B622）。"
+  },
+  "pending": [
+    "条目未载内容与体裁，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B622"
+  ],
+  "year_source": "B622",
+  "author_source": "B622",
+  "related_works": [
+    "ai_yu_zhanzheng_de_ri_ri_ye_ye",
+    "gushi_lieren",
+    "huo_de_jiyi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "颠倒世界",
+    "cards": [
+      {
+        "title": "年份",
+        "text": "1998"
+      },
+      {
+        "title": "英译",
+        "text": "2000 年出版"
+      },
+      {
+        "title": "副题",
+        "text": "颠倒世界学校"
+      },
+      {
+        "title": "体裁",
+        "text": "条目未载"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}
