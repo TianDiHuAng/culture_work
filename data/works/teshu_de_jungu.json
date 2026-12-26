@@ -1,0 +1,102 @@
+{
+  "id": "teshu_de_jungu",
+  "title": "特殊的眷顾",
+  "original_title": "A Special Providence",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "lichade_yeci",
+  "author_name": "理查德·耶茨",
+  "year_display": "1969年",
+  "year_sort": 1969,
+  "background": [
+    "条目载：耶茨的第二部长篇《特殊的眷顾》（A Special Providence）1969 年出版，取材于他的战时经历；销量不佳，也没有得到《革命之路》那样的评论赞誉（B611）。",
+    "耶茨 1944 年高中毕业后加入美国陆军，赴欧洲服役（B611）。",
+    "中译名为暂拟，待核；条目未载情节细节，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：第二部长篇，1969 年出版，取材于战时经历（B611）。",
+    "它销路不佳，未获《革命之路》那样的赞誉（B611）。",
+    "条目未载情节细节，待核。"
+  ],
+  "characters": [
+    {
+      "name": "理查德·耶茨",
+      "identity": "作者",
+      "note": "条目载本书取材于他的战时经历（B611）。"
+    }
+  ],
+  "themes": [
+    "战时经历（B611）。",
+    "条目未载主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Richard Yates — Encyclopaedia Britannica》（B611）：Yates’s second novel, A Special Providence, was published in 1969. Based on his wartime experiences, it sold poorly and failed to gain the critical plaudits that Revolutionary Road had enjoyed.",
+      "source": "B611"
+    },
+    {
+      "text": "After finishing high school, Yates joined the U.S. Army in 1944 and served in Europe. He spent the early postwar period in both Europe and New York.",
+      "source": "B611"
+    },
+    {
+      "text": "（B611）：Richard Yates (born February 3, 1926, Yonkers, New York, U.S.—died November 7, 1992, Birmingham, Alabama) was an American writer of novels and short stories. Yates was a realist whose works were mostly set in New York or New England and explored the aspirations and disappointments of middle-class people during the post-1945 “Age of Anxiety.” He has often been considered a “writer’s writer” who garnered acclaim from his literary colleagues but lacked commercial success during his lifetime. In the 21st century interest in his work has undergone a major revival.",
+      "source": "B611"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "英文本 A Special Providence（1969，B611）。",
+      "通行中译《特殊的眷顾》（一译《天命》，译名待核，版本待核）。"
+    ],
+    "order": "可在《革命之路》之后阅读。"
+  },
+  "pending": [
+    "条目未载情节与人物。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B611"
+  ],
+  "year_source": "B611",
+  "author_source": "B611",
+  "related_works": [
+    "fuhuojie_youxing",
+    "geming_zhilu",
+    "lianai_zhong_de_pianzi"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "特殊的眷顾：第二部长篇",
+    "root": {
+      "label": "1969 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "第二部长篇"
+      },
+      {
+        "label": "素材",
+        "sub": "战时经历"
+      },
+      {
+        "label": "遭遇",
+        "sub": "销路不佳"
+      },
+      {
+        "label": "作者",
+        "sub": "理查德·耶茨"
+      }
+    ]
+  }
+}

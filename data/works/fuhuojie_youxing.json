@@ -1,0 +1,101 @@
+{
+  "id": "fuhuojie_youxing",
+  "title": "复活节游行",
+  "original_title": "The Easter Parade",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "lichade_yeci",
+  "author_name": "理查德·耶茨",
+  "year_display": "1976年",
+  "year_sort": 1976,
+  "background": [
+    "条目载：1970 年代耶茨又出版了两部长篇，其中第二部《复活节游行》（The Easter Parade，1976）与《革命之路》一同被广泛认为是他最好的作品之一（B611）。",
+    "小说追踪两姐妹 40 多年间的生涯与烦恼（B611）。",
+    "乔伊斯·卡罗尔·欧茨说耶茨创造了一个“悲哀、灰暗、死一般的世界”（B611）；条目未载细节，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：1976 年的长篇，被广泛认为是他最好的作品之一（B611）。",
+    "它追踪两姐妹 40 多年间的生活与烦恼（B611）。",
+    "条目未载细节，待核。"
+  ],
+  "characters": [
+    {
+      "name": "两姐妹",
+      "identity": "小说追踪的人物",
+      "note": "条目载小说追踪她们 40 多年间的生活与烦恼（B611）；姓名未载，待核。"
+    }
+  ],
+  "themes": [
+    "姐妹的人生变迁（B611）。",
+    "中产阶级的抱负与失望（B611）。"
+  ],
+  "influence": [
+    {
+      "text": "《Richard Yates — Encyclopaedia Britannica》（B611）：He published two further novels in the 1970s. The second of these, The Easter Parade (1976), is widely considered one of his finest, along with Revolutionary Road. It tracks the lives and troubles of two sisters over a period of more than 40 years.",
+      "source": "B611"
+    },
+    {
+      "text": "Many writers and critics have noted the bleakness at the heart of his work: Joyce Carol Oates commented that Yates created “a sad, gray, deathly world.”",
+      "source": "B611"
+    },
+    {
+      "text": "（B611）：Richard Yates (born February 3, 1926, Yonkers, New York, U.S.—died November 7, 1992, Birmingham, Alabama) was an American writer of novels and short stories. Yates was a realist whose works were mostly set in New York or New England and explored the aspirations and disappointments of middle-class people during the post-1945 “Age of Anxiety.” He has often been considered a “writer’s writer” who garnered acclaim from his literary colleagues but lacked commercial success during his lifetime. In the 21st century interest in his work has undergone a major revival.",
+      "source": "B611"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "英文本 The Easter Parade（1976，B611）。",
+      "通行中译《复活节游行》（版本待核）。"
+    ],
+    "order": "与《革命之路》并称其最佳，可对读。"
+  },
+  "pending": [
+    "条目未载人物姓名与情节细节。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B611"
+  ],
+  "year_source": "B611",
+  "author_source": "B611",
+  "related_works": [
+    "geming_zhilu",
+    "lianai_zhong_de_pianzi",
+    "shiyizhong_gudu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "复活节游行：两姐妹四十年",
+    "root": {
+      "label": "1976 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "最好的作品之一"
+      },
+      {
+        "label": "人物",
+        "sub": "两姐妹"
+      },
+      {
+        "label": "跨度",
+        "sub": "四十多年"
+      },
+      {
+        "label": "作者",
+        "sub": "理查德·耶茨"
+      }
+    ]
+  }
+}

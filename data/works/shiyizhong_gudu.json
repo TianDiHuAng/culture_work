@@ -1,0 +1,101 @@
+{
+  "id": "shiyizhong_gudu",
+  "title": "十一种孤独",
+  "original_title": "Eleven Kinds of Loneliness",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "英语",
+  "author_id": "lichade_yeci",
+  "author_name": "理查德·耶茨",
+  "year_display": "1962年",
+  "year_sort": 1962,
+  "background": [
+    "条目载：第二年（1962 年），耶茨继《革命之路》的成功之后出版短篇集《十一种孤独》（Eleven Kinds of Loneliness），同样赢得评论界赞誉（B611）。",
+    "耶茨自述其作品的主题是“大多数人都在劫难逃地孤独，其悲剧就在于此”（B611）。",
+    "条目未载篇目，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：1962 年出版的短篇集，继《革命之路》之后（B611）。",
+    "它同样赢得评论界赞誉（B611）。",
+    "条目未载篇目，待核。"
+  ],
+  "characters": [
+    {
+      "name": "理查德·耶茨",
+      "identity": "作者",
+      "note": "条目称他常被视为“作家的作家”（B611）。"
+    }
+  ],
+  "themes": [
+    "孤独的诸种形态（据书名，B611）。",
+    "中产阶级的失望（B611）。"
+  ],
+  "influence": [
+    {
+      "text": "《Richard Yates — Encyclopaedia Britannica》（B611）：The next year, Yates followed up this success with the short-story collection Eleven Kinds of Loneliness, which likewise won critical acclaim.",
+      "source": "B611"
+    },
+    {
+      "text": "Summing up his own work, Yates said in an interview: “If my work has a theme, I suspect it is a simple one: that most human beings are inescapably alone, and therein lies their tragedy.”",
+      "source": "B611"
+    },
+    {
+      "text": "（B611）：Richard Yates (born February 3, 1926, Yonkers, New York, U.S.—died November 7, 1992, Birmingham, Alabama) was an American writer of novels and short stories. Yates was a realist whose works were mostly set in New York or New England and explored the aspirations and disappointments of middle-class people during the post-1945 “Age of Anxiety.” He has often been considered a “writer’s writer” who garnered acclaim from his literary colleagues but lacked commercial success during his lifetime. In the 21st century interest in his work has undergone a major revival.",
+      "source": "B611"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "英文本 Eleven Kinds of Loneliness（1962，B611）。",
+      "通行中译《十一种孤独》（版本待核）。"
+    ],
+    "order": "可与《恋爱中的骗子》对读。"
+  },
+  "pending": [
+    "条目未载篇目与篇幅。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B611"
+  ],
+  "year_source": "B611",
+  "author_source": "B611",
+  "related_works": [
+    "fuhuojie_youxing",
+    "geming_zhilu",
+    "lianai_zhong_de_pianzi"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "十一种孤独：短篇集",
+    "root": {
+      "label": "1962 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "短篇小说集"
+      },
+      {
+        "label": "地位",
+        "sub": "第一部短篇集"
+      },
+      {
+        "label": "评价",
+        "sub": "评论界赞誉"
+      },
+      {
+        "label": "作者",
+        "sub": "理查德·耶茨"
+      }
+    ]
+  }
+}

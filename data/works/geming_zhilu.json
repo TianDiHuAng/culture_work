@@ -1,0 +1,105 @@
+{
+  "id": "geming_zhilu",
+  "title": "革命之路",
+  "original_title": "Revolutionary Road",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "lichade_yeci",
+  "author_name": "理查德·耶茨",
+  "year_display": "1961年",
+  "year_sort": 1961,
+  "background": [
+    "条目载：耶茨的第一部也是最著名的长篇《革命之路》（Revolutionary Road）1961 年出版；它是对住在纽约市郊康涅狄格州一对年轻夫妇的悲惨而具心理穿透力的描绘——他们发现自己无法实现梦想，难以适应自身生存的局限（B611）。",
+    "该书广受好评，是国家图书奖最终入围作品之一；2008 年改编为广受赞誉的电影，由萨姆·门德斯执导，莱昂纳多·迪卡普里奥与凯特·温斯莱特主演（B611）。",
+    "耶茨是现实主义作家，作品多以纽约或新英格兰为背景，写 1945 年后“焦虑年代”中产阶级的抱负与失望（B611）。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：第一部长篇，写一对住在康涅狄格州郊区的年轻夫妇（B611）。",
+    "他们无法实现梦想，难以适应生存的局限（B611）。",
+    "广受好评，入围国家图书奖最终名单；2008 年改编电影（B611）。"
+  ],
+  "characters": [
+    {
+      "name": "年轻夫妇",
+      "identity": "纽约市郊康涅狄格州的一对夫妇",
+      "note": "条目载他们无法实现梦想，难以适应生存的局限（B611）；姓名未载，待核。"
+    }
+  ],
+  "themes": [
+    "中产阶级的抱负与失望（B611）。",
+    "不可逃避的孤独（B611）。"
+  ],
+  "influence": [
+    {
+      "text": "《Richard Yates — Encyclopaedia Britannica》（B611）：Yates’s first and most famous novel, Revolutionary Road, was published in 1961. It is a tragic and psychologically penetrating depiction of a young couple living in a Connecticut suburb of New York City; they find themselves unable to fulfill their dreams and struggle to adjust to the limitations of their existence. The book received high critical praise and was one of the finalists for the National Book Award.",
+      "source": "B611"
+    },
+    {
+      "text": "Revolutionary Road received a highly praised film adaptation in 2008, directed by Sam Mendes and starring Leonardo DiCaprio and Kate Winslet.",
+      "source": "B611"
+    },
+    {
+      "text": "Summing up his own work, Yates said in an interview: “If my work has a theme, I suspect it is a simple one: that most human beings are inescapably alone, and therein lies their tragedy.”",
+      "source": "B611"
+    },
+    {
+      "text": "（B611）：Richard Yates (born February 3, 1926, Yonkers, New York, U.S.—died November 7, 1992, Birmingham, Alabama) was an American writer of novels and short stories. Yates was a realist whose works were mostly set in New York or New England and explored the aspirations and disappointments of middle-class people during the post-1945 “Age of Anxiety.” He has often been considered a “writer’s writer” who garnered acclaim from his literary colleagues but lacked commercial success during his lifetime. In the 21st century interest in his work has undergone a major revival.",
+      "source": "B611"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "英文本 Revolutionary Road（1961，B611）。",
+      "通行中译《革命之路》（版本待核）。"
+    ],
+    "order": "耶茨的起点，可与《复活节游行》对读。"
+  },
+  "pending": [
+    "条目未载人物姓名与情节细节。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B611"
+  ],
+  "year_source": "B611",
+  "author_source": "B611",
+  "related_works": [
+    "fuhuojie_youxing",
+    "lianai_zhong_de_pianzi",
+    "shiyizhong_gudu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "革命之路：最著名的小说",
+    "root": {
+      "label": "1961 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "第一部长篇"
+      },
+      {
+        "label": "人物",
+        "sub": "郊区的年轻夫妇"
+      },
+      {
+        "label": "荣誉",
+        "sub": "国家图书奖入围"
+      },
+      {
+        "label": "改编",
+        "sub": "电影（2008）"
+      }
+    ]
+  }
+}
