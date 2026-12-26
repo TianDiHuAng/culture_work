@@ -1,0 +1,99 @@
+{
+  "id": "da_fandian",
+  "title": "大饭店（约瑟夫·康奈尔）",
+  "original_title": "The Grand Hotels (of Joseph Cornell)",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "短篇作品集",
+  "genre_group": "故事集",
+  "language": "英语",
+  "author_id": "luobote_kufu",
+  "author_name": "罗伯特·库弗",
+  "year_display": "2002年",
+  "year_sort": 2002,
+  "background": [
+    "Britannica 条目载：2002 年库弗出版《大饭店（约瑟夫·康奈尔）》（The Grand Hotels (of Joseph Cornell)），这是一部由十篇诗意小品组成的集子，取材于约瑟夫·康奈尔（Joseph Cornell）的拼贴装置作品（B658）。"
+  ],
+  "outline": [
+    "由十篇诗意小品组成，2002 年出版（B658）。",
+    "取材于约瑟夫·康奈尔的拼贴装置作品（B658）。",
+    "各篇内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "约瑟夫·康奈尔",
+      "identity": "取材对象",
+      "note": "其拼贴装置作品为小品的来源（B658）"
+    }
+  ],
+  "themes": [
+    "视觉艺术与文学（B658）。",
+    "条目未载更具体的主题。"
+  ],
+  "influence": [
+    {
+      "text": "《Robert Coover — Encyclopaedia Britannica》（B658）：In 2002 he published The Grand Hotels (of Joseph Cornell), a collection of 10 poetic vignettes derived from Joseph Cornell’s assemblages. Coover explored children’s literature through Stepmother (2004), an illustrated modern fairy tale for adults, and A Child Again (2005), a collection of grotesque retellings of childhood tales.",
+      "source": "B658"
+    },
+    {
+      "text": "Coover’s short-story collection Pricksongs &amp; Descants (1969) established him as a major figure in postwar American writing, and several of his stories were adapted for theatrical performance, including “The Babysitter” (film 1995), which is his most-anthologized work, and “Spanking the Maid.” In 2002 he published The Grand Hotels (of Joseph Cornell), a collection of 10 poetic vignettes derived from Joseph Cornell’s assemblages. Coover explored children’s literature through Stepmother (2004), an illustrated modern fairy tale for adults, and A Child Again (2005), a collection of grotesque retellings of childhood tales.",
+      "source": "B658"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Grand Hotels (of Joseph Cornell)（2002，B658）。"
+    ],
+    "order": "可与其短篇集《短歌与变调》并读（B658）。"
+  },
+  "pending": [
+    "条目未载各篇内容，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B658"
+  ],
+  "year_source": "B658",
+  "author_source": "B658",
+  "related_works": [
+    "baomu",
+    "bulunisitepai_de_fennu_zhi_ri",
+    "bulunisitepai_de_qiyuan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《大饭店》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "十篇诗意小品"
+      },
+      {
+        "title": "年份",
+        "text": "2002 年"
+      },
+      {
+        "title": "所本",
+        "text": "约瑟夫·康奈尔的拼贴装置作品"
+      },
+      {
+        "title": "同年",
+        "text": "《幸运皮埃尔的历险》"
+      },
+      {
+        "title": "其后",
+        "text": "《继母》（2004）"
+      },
+      {
+        "title": "篇目",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "id": "huanqiu_bangqiu_xiehui",
+  "title": "环球棒球协会公司",
+  "original_title": "The Universal Baseball Association, Inc.",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "luobote_kufu",
+  "author_name": "罗伯特·库弗",
+  "year_display": "1968年",
+  "year_sort": 1968,
+  "background": [
+    "Britannica 条目载：《环球棒球协会公司》（The Universal Baseball Association, Inc.，1968）的主人公创造了一个想象中的棒球联盟，其中的虚构球员掌控起自己的生活（B658）。"
+  ],
+  "outline": [
+    "长篇小说，1968 年出版（B658）。",
+    "主人公创造一个想象中的棒球联盟（B658）。",
+    "联盟中的虚构球员掌控自己的生活（B658）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "主人公",
+      "identity": "人物",
+      "note": "创造想象中的棒球联盟，条目未具名（B658）"
+    },
+    {
+      "name": "虚构的球员们",
+      "identity": "人物",
+      "note": "在想象中的联盟里掌控自己的生活（B658）"
+    }
+  ],
+  "themes": [
+    "虚构与自主（B658）。",
+    "条目未载更具体的主题。"
+  ],
+  "influence": [
+    {
+      "text": "《Robert Coover — Encyclopaedia Britannica》（B658）：The protagonist of The Universal Baseball Association, Inc. (1968) creates an imaginary baseball league in which fictitious players take charge of their own lives.",
+      "source": "B658"
+    },
+    {
+      "text": "Robert Coover (born February 4, 1932, Charles City, Iowa, U.S.—died October 5, 2024, Warwick, England) was an American writer of avant-garde fiction, plays, poetry, and essays whose experimental forms and techniques mix reality and illusion, frequently creating otherworldly and surreal situations and effects.",
+      "source": "B658"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Universal Baseball Association, Inc.（1968，B658）。"
+    ],
+    "order": "可接在《布鲁尼斯特派的起源》之后读（B658）。"
+  },
+  "pending": [
+    "条目未载具体情节，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B658"
+  ],
+  "year_source": "B658",
+  "author_source": "B658",
+  "related_works": [
+    "baomu",
+    "bulunisitepai_de_fennu_zhi_ri",
+    "bulunisitepai_de_qiyuan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《环球棒球协会公司》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "年份",
+        "text": "1968 年"
+      },
+      {
+        "title": "所为",
+        "text": "主人公创造一个想象中的棒球联盟"
+      },
+      {
+        "title": "人物",
+        "text": "虚构的球员掌控自己的生活"
+      },
+      {
+        "title": "其前",
+        "text": "《布鲁尼斯特派的起源》（1966）"
+      },
+      {
+        "title": "情节",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

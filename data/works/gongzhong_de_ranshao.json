@@ -1,0 +1,97 @@
+{
+  "id": "gongzhong_de_ranshao",
+  "title": "公众的燃烧",
+  "original_title": "The Public Burning",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "luobote_kufu",
+  "author_name": "罗伯特·库弗",
+  "year_display": "1976年",
+  "year_sort": 1976,
+  "background": [
+    "Britannica 条目载：《公众的燃烧》（The Public Burning，1976）以理查德·尼克松的声音写成，讽刺 1950 年代初的全国情绪；库弗称它是对朱利叶斯·罗森堡与埃塞尔·罗森堡夫妇审判和处决的“factional account”（虚实参半的记述）（B658）。"
+  ],
+  "outline": [
+    "长篇小说，1976 年出版（B658）。",
+    "以理查德·尼克松的声音写成（B658）。",
+    "讽刺 1950 年代初的全国情绪（B658）。",
+    "写罗森堡夫妇的审判与处决，作者称之“虚实参半的记述”（B658）。"
+  ],
+  "characters": [
+    {
+      "name": "理查德·尼克松",
+      "identity": "叙述声音",
+      "note": "全书以其声音写成（B658）"
+    },
+    {
+      "name": "朱利叶斯与埃塞尔·罗森堡",
+      "identity": "本事中的人物",
+      "note": "被审判并处决的夫妇（B658）"
+    }
+  ],
+  "themes": [
+    "历史与虚构（B658）。",
+    "政治讽刺（B658）。"
+  ],
+  "influence": [
+    {
+      "text": "《Robert Coover — Encyclopaedia Britannica》（B658）：Written in the voice of Richard Nixon and satirizing the national mood of the early 1950s, The Public Burning (1976) is what Coover called a “factional account” of the trial and execution of Julius and Ethel Rosenberg.",
+      "source": "B658"
+    },
+    {
+      "text": "His first, and most conventional, novel, The Origin of the Brunists (1966), tells of the rise and eventual disintegration of a religious cult. The protagonist of The Universal Baseball Association, Inc. (1968) creates an imaginary baseball league in which fictitious players take charge of their own lives. Written in the voice of Richard Nixon and satirizing the national mood of the early 1950s, The Public Burning (1976) is what Coover called a “factional account” of the trial and execution of Julius and Ethel Rosenberg.",
+      "source": "B658"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Public Burning（1976，B658）。"
+    ],
+    "order": "可与其短篇集《短歌与变调》并读（B658）。"
+  },
+  "pending": [
+    "条目未载具体情节，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B658"
+  ],
+  "year_source": "B658",
+  "author_source": "B658",
+  "related_works": [
+    "baomu",
+    "bulunisitepai_de_fennu_zhi_ri",
+    "bulunisitepai_de_qiyuan"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《公众的燃烧》",
+    "steps": [
+      {
+        "title": "声音",
+        "text": "以理查德·尼克松的声音写成"
+      },
+      {
+        "title": "所讽",
+        "text": "1950 年代初的全国情绪"
+      },
+      {
+        "title": "所写",
+        "text": "罗森堡夫妇的审判与处决"
+      },
+      {
+        "title": "性质",
+        "text": "作者称之为“虚实参半的记述”"
+      }
+    ]
+  }
+}

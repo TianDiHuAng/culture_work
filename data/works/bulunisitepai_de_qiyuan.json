@@ -1,0 +1,100 @@
+{
+  "id": "bulunisitepai_de_qiyuan",
+  "title": "布鲁尼斯特派的起源",
+  "original_title": "The Origin of the Brunists",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "luobote_kufu",
+  "author_name": "罗伯特·库弗",
+  "year_display": "1966年",
+  "year_sort": 1966,
+  "background": [
+    "Britannica 条目载：库弗第一部也是最常规的长篇小说《布鲁尼斯特派的起源》（The Origin of the Brunists，1966）写一个宗教教派的兴起与最终的瓦解（B658）。"
+  ],
+  "outline": [
+    "作者的第一部长篇小说，1966 年出版，条目称它最为常规（B658）。",
+    "写一个宗教教派的兴起与最终瓦解（B658）。",
+    "2014 年出续作《布鲁尼斯特派的愤怒之日》（B658）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "布鲁尼斯特派",
+      "identity": "人物",
+      "note": "一个宗教教派，由兴起走向瓦解（B658）"
+    }
+  ],
+  "themes": [
+    "宗教教派的兴衰（B658）。",
+    "条目未载更具体的主题。"
+  ],
+  "influence": [
+    {
+      "text": "《Robert Coover — Encyclopaedia Britannica》（B658）：His first, and most conventional, novel, The Origin of the Brunists (1966), tells of the rise and eventual disintegration of a religious cult.",
+      "source": "B658"
+    },
+    {
+      "text": "Robert Coover (born February 4, 1932, Charles City, Iowa, U.S.—died October 5, 2024, Warwick, England) was an American writer of avant-garde fiction, plays, poetry, and essays whose experimental forms and techniques mix reality and illusion, frequently creating otherworldly and surreal situations and effects.",
+      "source": "B658"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Origin of the Brunists（1966，B658）。"
+    ],
+    "order": "可先读此书，再读 2014 年的续作（B658）。"
+  },
+  "pending": [
+    "条目未载具体情节，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B658"
+  ],
+  "year_source": "B658",
+  "author_source": "B658",
+  "related_works": [
+    "baomu",
+    "bulunisitepai_de_fennu_zhi_ri",
+    "chongzuo_haizi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《布鲁尼斯特派的起源》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "年份",
+        "text": "1966 年"
+      },
+      {
+        "title": "地位",
+        "text": "作者第一部也是最常规的小说"
+      },
+      {
+        "title": "所写",
+        "text": "一个宗教教派的兴起与瓦解"
+      },
+      {
+        "title": "续作",
+        "text": "《布鲁尼斯特派的愤怒之日》（2014）"
+      },
+      {
+        "title": "情节",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

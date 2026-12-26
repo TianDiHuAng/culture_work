@@ -1,0 +1,99 @@
+{
+  "id": "heise_xiaoshuo",
+  "title": "黑色小说",
+  "original_title": "Noir",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "luobote_kufu",
+  "author_name": "罗伯特·库弗",
+  "year_display": "2010年",
+  "year_sort": 2010,
+  "background": [
+    "Britannica 条目载：《黑色小说》（Noir，2010）是库弗对硬汉派侦探小说的元小说式处理（B658）。"
+  ],
+  "outline": [
+    "长篇小说，2010 年出版（B658）。",
+    "对硬汉派侦探小说的元小说式处理（B658）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "罗伯特·库弗",
+      "identity": "作者",
+      "note": "先锋派作家（B658）"
+    }
+  ],
+  "themes": [
+    "侦探小说的类型（B658）。",
+    "元小说（B658）。"
+  ],
+  "influence": [
+    {
+      "text": "《Robert Coover — Encyclopaedia Britannica》（B658）：Among his other works are Whatever Happened to Gloomy Gus of the Chicago Bears? (1987), which casts Nixon as a simpleminded and lascivious football player during the 1930s in a work that skewers the superficial 20th-century notions of the American Dream; Pinocchio in Venice (1991); John’s Wife (1996); Ghost Town (1998); The Adventures of Lucky Pierre: Director’s Cut (2002), the tale of an idolized pornographic-film actor who lives in a society of limitless sexual extravagance; and Noir (2010), Coover’s metafictional take on the hard-boiled detective story.",
+      "source": "B658"
+    },
+    {
+      "text": "Among his other works are Whatever Happened to Gloomy Gus of the Chicago Bears? (1987), which casts Nixon as a simpleminded and lascivious football player during the 1930s in a work that skewers the superficial 20th-century notions of the American Dream; Pinocchio in Venice (1991); John’s Wife (1996); Ghost Town (1998); The Adventures of Lucky Pierre: Director’s Cut (2002), the tale of an idolized pornographic-film actor who lives in a society of limitless sexual extravagance; and Noir (2010), Coover’s metafictional take on the hard-boiled detective story. His later novels include The Brunist Day of Wrath (2014), a sequel to The Origin of the Brunists, and Huck Out West (2017), which centers on Mark Twain’s classic fictional characters Huckleberry Finn and Tom Sawyer. In 2021 Coover published Street Cop, a short novel with a dystopian theme, featuring illustrations by Art Spiegelman.",
+      "source": "B658"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Noir（2010，B658）。"
+    ],
+    "order": "可与其短篇集《短歌与变调》并读（B658）。"
+  },
+  "pending": [
+    "条目仅列书名与一句描述，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B658"
+  ],
+  "year_source": "B658",
+  "author_source": "B658",
+  "related_works": [
+    "baomu",
+    "bulunisitepai_de_fennu_zhi_ri",
+    "bulunisitepai_de_qiyuan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《黑色小说》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "年份",
+        "text": "2010 年"
+      },
+      {
+        "title": "所为",
+        "text": "对硬汉派侦探小说的元小说式处理"
+      },
+      {
+        "title": "其前",
+        "text": "《鬼镇》（1998）"
+      },
+      {
+        "title": "其后",
+        "text": "《布鲁尼斯特派的愤怒之日》（2014）"
+      },
+      {
+        "title": "情节",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

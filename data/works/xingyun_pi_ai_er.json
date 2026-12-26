@@ -1,0 +1,100 @@
+{
+  "id": "xingyun_pi_ai_er",
+  "title": "幸运皮埃尔的历险：导演剪辑版",
+  "original_title": "The Adventures of Lucky Pierre: Director’s Cut",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "luobote_kufu",
+  "author_name": "罗伯特·库弗",
+  "year_display": "2002年",
+  "year_sort": 2002,
+  "background": [
+    "Britannica 条目载：《幸运皮埃尔的历险：导演剪辑版》（The Adventures of Lucky Pierre: Director’s Cut，2002）写一个受人崇拜的色情电影演员的故事，他生活在一个性放纵毫无节制的社会里（B658）。"
+  ],
+  "outline": [
+    "长篇小说，2002 年出版（B658）。",
+    "主人公是受人崇拜的色情电影演员（B658）。",
+    "背景是一个性放纵毫无节制的社会（B658）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "幸运皮埃尔",
+      "identity": "主人公",
+      "note": "受人崇拜的色情电影演员（B658）"
+    }
+  ],
+  "themes": [
+    "性与景观（B658）。",
+    "条目未载更具体的主题。"
+  ],
+  "influence": [
+    {
+      "text": "《Robert Coover — Encyclopaedia Britannica》（B658）：Among his other works are Whatever Happened to Gloomy Gus of the Chicago Bears? (1987), which casts Nixon as a simpleminded and lascivious football player during the 1930s in a work that skewers the superficial 20th-century notions of the American Dream; Pinocchio in Venice (1991); John’s Wife (1996); Ghost Town (1998); The Adventures of Lucky Pierre: Director’s Cut (2002), the tale of an idolized pornographic-film actor who lives in a society of limitless sexual extravagance; and Noir (2010), Coover’s metafictional take on the hard-boiled detective story.",
+      "source": "B658"
+    },
+    {
+      "text": "Among his other works are Whatever Happened to Gloomy Gus of the Chicago Bears? (1987), which casts Nixon as a simpleminded and lascivious football player during the 1930s in a work that skewers the superficial 20th-century notions of the American Dream; Pinocchio in Venice (1991); John’s Wife (1996); Ghost Town (1998); The Adventures of Lucky Pierre: Director’s Cut (2002), the tale of an idolized pornographic-film actor who lives in a society of limitless sexual extravagance; and Noir (2010), Coover’s metafictional take on the hard-boiled detective story. His later novels include The Brunist Day of Wrath (2014), a sequel to The Origin of the Brunists, and Huck Out West (2017), which centers on Mark Twain’s classic fictional characters Huckleberry Finn and Tom Sawyer. In 2021 Coover published Street Cop, a short novel with a dystopian theme, featuring illustrations by Art Spiegelman.",
+      "source": "B658"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Adventures of Lucky Pierre: Director’s Cut（2002，B658）。"
+    ],
+    "order": "可与其后的《黑色小说》并读（B658）。"
+  },
+  "pending": [
+    "条目未载具体情节，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B658"
+  ],
+  "year_source": "B658",
+  "author_source": "B658",
+  "related_works": [
+    "baomu",
+    "bulunisitepai_de_fennu_zhi_ri",
+    "bulunisitepai_de_qiyuan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《幸运皮埃尔的历险》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "年份",
+        "text": "2002 年"
+      },
+      {
+        "title": "主人公",
+        "text": "受人崇拜的色情电影演员"
+      },
+      {
+        "title": "背景",
+        "text": "性放纵毫无节制的社会"
+      },
+      {
+        "title": "同年",
+        "text": "《大饭店》"
+      },
+      {
+        "title": "情节",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

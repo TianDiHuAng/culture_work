@@ -1,0 +1,101 @@
+{
+  "id": "baomu",
+  "title": "保姆",
+  "original_title": "The Babysitter",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "短篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "luobote_kufu",
+  "author_name": "罗伯特·库弗",
+  "year_display": "1969年",
+  "year_sort": 1969,
+  "background": [
+    "Britannica 条目载：库弗的短篇《保姆》（“The Babysitter”）是他被选入文集最多的作品，曾改编为戏剧演出，并于 1995 年改编为电影（B658）。"
+  ],
+  "outline": [
+    "短篇小说，条目在谈短篇集《短歌与变调》（1969）时提及（B658）。",
+    "被改编为戏剧演出（B658）。",
+    "作者被选入文集最多的作品（B658）。",
+    "1995 年改编为电影（B658）。"
+  ],
+  "characters": [
+    {
+      "name": "保姆",
+      "identity": "主人公",
+      "note": "书题中的人物，条目未载其情形（B658）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅记其地位与改编。"
+  ],
+  "influence": [
+    {
+      "text": "《Robert Coover — Encyclopaedia Britannica》（B658）：several of his stories were adapted for theatrical performance, including “The Babysitter” (film 1995), which is his most-anthologized work, and “Spanking the Maid.”",
+      "source": "B658"
+    },
+    {
+      "text": "Coover’s short-story collection Pricksongs &amp; Descants (1969) established him as a major figure in postwar American writing, and several of his stories were adapted for theatrical performance, including “The Babysitter” (film 1995), which is his most-anthologized work, and “Spanking the Maid.” In 2002 he published The Grand Hotels (of Joseph Cornell), a collection of 10 poetic vignettes derived from Joseph Cornell’s assemblages. Coover explored children’s literature through Stepmother (2004), an illustrated modern fairy tale for adults, and A Child Again (2005), a collection of grotesque retellings of childhood tales.",
+      "source": "B658"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 “The Babysitter”，收于 Pricksongs & Descants（1969，B658）。"
+    ],
+    "order": "可作为进入库弗短篇的起点（B658）。"
+  },
+  "pending": [
+    "条目未载内容梗概，本页为存目式导读。",
+    "所得年份为所在集子的出版年。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B658"
+  ],
+  "year_source": "B658",
+  "author_source": "B658",
+  "related_works": [
+    "bulunisitepai_de_fennu_zhi_ri",
+    "bulunisitepai_de_qiyuan",
+    "chongzuo_haizi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《保姆》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "短篇小说"
+      },
+      {
+        "title": "所在",
+        "text": "条目于《短歌与变调》处提及"
+      },
+      {
+        "title": "地位",
+        "text": "作者被选入文集最多的作品"
+      },
+      {
+        "title": "改编",
+        "text": "搬上戏剧舞台"
+      },
+      {
+        "title": "改编",
+        "text": "1995 年电影"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

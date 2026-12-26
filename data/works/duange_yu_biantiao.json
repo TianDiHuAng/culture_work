@@ -1,0 +1,104 @@
+{
+  "id": "duange_yu_biantiao",
+  "title": "短歌与变调",
+  "original_title": "Pricksongs & Descants",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "英语",
+  "author_id": "luobote_kufu",
+  "author_name": "罗伯特·库弗",
+  "year_display": "1969年",
+  "year_sort": 1969,
+  "background": [
+    "Britannica 条目载：库弗的短篇集《短歌与变调》（Pricksongs & Descants，1969）使他成为战后美国写作中的重要人物；他的多篇故事被改编为戏剧演出，其中有被选入文集最多的作品“保姆”（“The Babysitter”；1995 年改编电影）和“打女仆”（“Spanking the Maid”）（B658）。"
+  ],
+  "outline": [
+    "短篇集，1969 年出版（B658）。",
+    "使作者成为战后美国写作中的重要人物（B658）。",
+    "多篇小说被改编为戏剧演出（B658）。",
+    "“保姆”是他被选入文集最多的作品（B658）。"
+  ],
+  "characters": [
+    {
+      "name": "罗伯特·库弗",
+      "identity": "作者",
+      "note": "战后美国写作中的重要人物（B658）"
+    }
+  ],
+  "themes": [
+    "实验性的形式（B658）。",
+    "条目未载更具体的主题。"
+  ],
+  "influence": [
+    {
+      "text": "《Robert Coover — Encyclopaedia Britannica》（B658）：Coover’s short-story collection Pricksongs & Descants (1969) established him as a major figure in postwar American writing.",
+      "source": "B658"
+    },
+    {
+      "text": "several of his stories were adapted for theatrical performance, including “The Babysitter” (film 1995), which is his most-anthologized work, and “Spanking the Maid.”",
+      "source": "B658"
+    },
+    {
+      "text": "Coover’s short-story collection Pricksongs &amp; Descants (1969) established him as a major figure in postwar American writing, and several of his stories were adapted for theatrical performance, including “The Babysitter” (film 1995), which is his most-anthologized work, and “Spanking the Maid.” In 2002 he published The Grand Hotels (of Joseph Cornell), a collection of 10 poetic vignettes derived from Joseph Cornell’s assemblages. Coover explored children’s literature through Stepmother (2004), an illustrated modern fairy tale for adults, and A Child Again (2005), a collection of grotesque retellings of childhood tales.",
+      "source": "B658"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Pricksongs & Descants（1969，B658）。"
+    ],
+    "order": "可先读其中的“保姆”（B658）。"
+  },
+  "pending": [
+    "条目未载各篇篇目，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B658"
+  ],
+  "year_source": "B658",
+  "author_source": "B658",
+  "related_works": [
+    "baomu",
+    "bulunisitepai_de_fennu_zhi_ri",
+    "bulunisitepai_de_qiyuan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《短歌与变调》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "短篇故事集"
+      },
+      {
+        "title": "年份",
+        "text": "1969 年"
+      },
+      {
+        "title": "地位",
+        "text": "使作者成为战后美国写作的重要人物"
+      },
+      {
+        "title": "名篇",
+        "text": "“保姆”：被选入文集最多"
+      },
+      {
+        "title": "改编",
+        "text": "多篇被搬上戏剧舞台"
+      },
+      {
+        "title": "篇目",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

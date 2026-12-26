@@ -1,0 +1,99 @@
+{
+  "id": "chongzuo_haizi",
+  "title": "重做孩子",
+  "original_title": "A Child Again",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "英语",
+  "author_id": "luobote_kufu",
+  "author_name": "罗伯特·库弗",
+  "year_display": "2005年",
+  "year_sort": 2005,
+  "background": [
+    "Britannica 条目载：库弗借《继母》（2004）与《重做孩子》（A Child Again，2005）探索儿童文学；后者是一部集子，收有对童年故事的怪诞风格的改写（B658）。"
+  ],
+  "outline": [
+    "短篇集，2005 年出版（B658）。",
+    "收有对童年故事怪诞风格的改写（B658）。",
+    "各篇内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "罗伯特·库弗",
+      "identity": "作者",
+      "note": "先锋派作家（B658）"
+    }
+  ],
+  "themes": [
+    "童年故事的改写（B658）。",
+    "怪诞（B658）。"
+  ],
+  "influence": [
+    {
+      "text": "《Robert Coover — Encyclopaedia Britannica》（B658）：In 2002 he published The Grand Hotels (of Joseph Cornell), a collection of 10 poetic vignettes derived from Joseph Cornell’s assemblages. Coover explored children’s literature through Stepmother (2004), an illustrated modern fairy tale for adults, and A Child Again (2005), a collection of grotesque retellings of childhood tales.",
+      "source": "B658"
+    },
+    {
+      "text": "Coover’s short-story collection Pricksongs &amp; Descants (1969) established him as a major figure in postwar American writing, and several of his stories were adapted for theatrical performance, including “The Babysitter” (film 1995), which is his most-anthologized work, and “Spanking the Maid.” In 2002 he published The Grand Hotels (of Joseph Cornell), a collection of 10 poetic vignettes derived from Joseph Cornell’s assemblages. Coover explored children’s literature through Stepmother (2004), an illustrated modern fairy tale for adults, and A Child Again (2005), a collection of grotesque retellings of childhood tales.",
+      "source": "B658"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 A Child Again（2005，B658）。"
+    ],
+    "order": "可与《继母》并读（B658）。"
+  },
+  "pending": [
+    "条目未载各篇内容，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B658"
+  ],
+  "year_source": "B658",
+  "author_source": "B658",
+  "related_works": [
+    "baomu",
+    "bulunisitepai_de_fennu_zhi_ri",
+    "bulunisitepai_de_qiyuan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《重做孩子》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "短篇故事集"
+      },
+      {
+        "title": "年份",
+        "text": "2005 年"
+      },
+      {
+        "title": "所写",
+        "text": "对童年故事怪诞风格的改写"
+      },
+      {
+        "title": "所为",
+        "text": "借儿童文学进行探索"
+      },
+      {
+        "title": "其前",
+        "text": "《继母》（2004）"
+      },
+      {
+        "title": "篇目",
+        "text": "条目未载"
+      }
+    ]
+  }
+}
