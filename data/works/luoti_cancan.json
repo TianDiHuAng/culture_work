@@ -1,0 +1,106 @@
+{
+  "id": "luoti_cancan",
+  "title": "裸体午餐",
+  "original_title": "The Naked Lunch",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "ballesi",
+  "author_name": "威廉·巴勒斯",
+  "year_display": "1959年",
+  "year_sort": 1959,
+  "background": [
+    "Britannica 条目载：《裸体午餐》（The Naked Lunch，1959 年在巴黎出版；美国版题 Naked Lunch，1962 年；1991 年改编为电影）在巴勒斯接受戒毒治疗之后完成（B655）。",
+    "条目又称：据巴勒斯说，各种形式的瘾都不利于写作，他 15 年的吸毒经历对自己作品的唯一益处，是让他认识到那个怪诞的、嘉年华式的世界——吸毒者在其中沦为被猎取的受害者；这个世界的怪诞在《裸体午餐》里得到生动的讽刺，此书也大量写到同性恋与警察的迫害（B655）。"
+  ],
+  "outline": [
+    "1959 年在巴黎出版，1962 年出美国版（B655）。",
+    "在作者接受戒毒治疗之后完成（B655）。",
+    "生动地讽刺吸毒者所处的怪诞世界（B655）。",
+    "大量写到同性恋与警察的迫害（B655）。",
+    "1991 年改编为电影（B655）。"
+  ],
+  "characters": [
+    {
+      "name": "吸毒者",
+      "identity": "人物",
+      "note": "在书中所写的世界里沦为被猎取的受害者（B655）"
+    }
+  ],
+  "themes": [
+    "吸毒世界的怪诞（B655）。",
+    "同性恋与警察的迫害（B655）。"
+  ],
+  "influence": [
+    {
+      "text": "《William S. Burroughs — Encyclopaedia Britannica》（B655）：The grotesqueness of this world is vividly satirized in Naked Lunch, which also is much preoccupied with homosexuality and police persecution.",
+      "source": "B655"
+    },
+    {
+      "text": "The Naked Lunch (Paris, 1959; U.S. title, Naked Lunch, 1962; film 1991) was completed after his treatment for drug addiction.",
+      "source": "B655"
+    },
+    {
+      "text": "William S. Burroughs (born February 5, 1914, St. Louis, Missouri, U.S.—died August 2, 1997, Lawrence, Kansas) was an American writer of experimental novels that evoke, in deliberately erratic prose, a nightmarish, sometimes wildly humorous world. His sexual explicitness (he was an avowed and outspoken homosexual) and the frankness with which he dealt with his experiences as a drug addict won him a following among writers of the Beat movement.",
+      "source": "B655"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Naked Lunch（巴黎，1959；美国版 Naked Lunch，1962；B655）。"
+    ],
+    "order": "可先读《瘾君子》，再读此书（B655）。"
+  },
+  "pending": [
+    "条目未载具体情节，中译名从通行译名。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B655"
+  ],
+  "year_source": "B655",
+  "author_source": "B655",
+  "related_works": [
+    "hema_chi_zhong_zhushu",
+    "hongye_zhi_cheng",
+    "kuer"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《裸体午餐》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "初版",
+        "text": "1959 年巴黎"
+      },
+      {
+        "title": "美国版",
+        "text": "1962 年，题 Naked Lunch"
+      },
+      {
+        "title": "完成",
+        "text": "在作者戒毒治疗之后"
+      },
+      {
+        "title": "改编",
+        "text": "1991 年电影"
+      },
+      {
+        "title": "所写",
+        "text": "同性恋与警察的迫害"
+      }
+    ]
+  }
+}

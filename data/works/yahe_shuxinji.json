@@ -1,0 +1,104 @@
+{
+  "id": "yahe_shuxinji",
+  "title": "雅赫书信集",
+  "original_title": "The Yage Letters",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "书信集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "ballesi",
+  "author_name": "威廉·巴勒斯",
+  "year_display": "1963年（1953年写成）",
+  "year_sort": 1963,
+  "background": [
+    "Britannica 条目载：巴勒斯逃离墨西哥后游历南美亚马逊地区，继续拿药物做实验；《雅赫书信集》（The Yage Letters）是他与艾伦·金斯堡的通信，1953 年写成，1963 年才出版，记述了他这段时期的生活（B655）。"
+  ],
+  "outline": [
+    "与金斯堡的通信，1953 年写成、1963 年出版（B655）。",
+    "记述作者游历南美亚马逊地区、拿药物做实验的时期（B655）。",
+    "具体书信条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "威廉·巴勒斯",
+      "identity": "写信人",
+      "note": "其时在南美游历（B655）"
+    },
+    {
+      "name": "艾伦·金斯堡",
+      "identity": "收信人",
+      "note": "后来成为垮掉派的主要人物（B655）"
+    }
+  ],
+  "themes": [
+    "南美之行（B655）。",
+    "药物实验（B655）。"
+  ],
+  "influence": [
+    {
+      "text": "《William S. Burroughs — Encyclopaedia Britannica》（B655）：Fleeing Mexico, he wandered through the Amazon region of South America, continuing his experiments with drugs, a period of his life detailed in The Yage Letters, his correspondence with Ginsberg written in 1953 but not published until 1963, and the novel Queer (1985; film 2024).",
+      "source": "B655"
+    },
+    {
+      "text": "In 1949 he moved with his second wife to Mexico, where in 1951 he accidentally shot and killed her in a drunken prank. Fleeing Mexico, he wandered through the Amazon region of South America, continuing his experiments with drugs, a period of his life detailed in The Yage Letters, his correspondence with Ginsberg written in 1953 but not published until 1963, and the novel Queer (1985; film 2024). Between travels he lived in London, Paris, Tangier, and New York City but in 1981 settled in Lawrence, Kansas.",
+      "source": "B655"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Yage Letters（1953 年写成，1963 年出版，B655）。"
+    ],
+    "order": "可与写同一时期的长篇小说《酷儿》对读（B655）。"
+  },
+  "pending": [
+    "条目未载具体书信，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B655"
+  ],
+  "year_source": "B655",
+  "author_source": "B655",
+  "related_works": [
+    "hema_chi_zhong_zhushu",
+    "hongye_zhi_cheng",
+    "kuer"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《雅赫书信集》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "书信集"
+      },
+      {
+        "title": "写成",
+        "text": "1953 年"
+      },
+      {
+        "title": "出版",
+        "text": "1963 年"
+      },
+      {
+        "title": "性质",
+        "text": "与金斯堡的通信"
+      },
+      {
+        "title": "所记",
+        "text": "南美亚马逊地区的经历"
+      },
+      {
+        "title": "同记",
+        "text": "小说《酷儿》（1985）"
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "hongye_zhi_cheng",
+  "title": "红夜之城",
+  "original_title": "Cities of the Red Night",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "ballesi",
+  "author_name": "威廉·巴勒斯",
+  "year_display": "1981年",
+  "year_sort": 1981,
+  "background": [
+    "Britannica 条目载：在《裸体午餐》之后的小说中——其中有《红夜之城》（Cities of the Red Night，1981）——巴勒斯进一步实验了小说的结构（B655）。"
+  ],
+  "outline": [
+    "长篇小说，1981 年出版（B655）。",
+    "列于《裸体午餐》之后的小说之中（B655）。",
+    "作者在其中进一步实验小说的结构（B655）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "威廉·巴勒斯",
+      "identity": "作者",
+      "note": "实验小说家，同年定居堪萨斯州劳伦斯（B655）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "小说结构的实验（B655）。"
+  ],
+  "influence": [
+    {
+      "text": "《William S. Burroughs — Encyclopaedia Britannica》（B655）：In the novels that followed—among them The Soft Machine (1961), The Wild Boys (1971), Exterminator! (1973), Cities of the Red Night (1981), Place of Dead Roads (1983), The Western Lands (1987), and My Education: A Book of Dreams (1995)—Burroughs further experimented with the structure of the novel.",
+      "source": "B655"
+    },
+    {
+      "text": "William S. Burroughs (born February 5, 1914, St. Louis, Missouri, U.S.—died August 2, 1997, Lawrence, Kansas) was an American writer of experimental novels that evoke, in deliberately erratic prose, a nightmarish, sometimes wildly humorous world. His sexual explicitness (he was an avowed and outspoken homosexual) and the frankness with which he dealt with his experiences as a drug addict won him a following among writers of the Beat movement.",
+      "source": "B655"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Cities of the Red Night（1981，B655）。"
+    ],
+    "order": "可接在《消灭者！》之后读（B655）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B655"
+  ],
+  "year_source": "B655",
+  "author_source": "B655",
+  "related_works": [
+    "hema_chi_zhong_zhushu",
+    "kuer",
+    "luoti_cancan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《红夜之城》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "年份",
+        "text": "1981 年"
+      },
+      {
+        "title": "位置",
+        "text": "《裸体午餐》之后的小说"
+      },
+      {
+        "title": "所为",
+        "text": "进一步实验小说的结构"
+      },
+      {
+        "title": "同年",
+        "text": "作者定居堪萨斯州劳伦斯"
+      },
+      {
+        "title": "情节",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

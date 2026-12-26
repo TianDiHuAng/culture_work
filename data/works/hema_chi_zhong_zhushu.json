@@ -1,0 +1,98 @@
+{
+  "id": "hema_chi_zhong_zhushu",
+  "title": "而河马已在池中煮熟",
+  "original_title": "And the Hippos Were Boiled in Their Tanks",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "ballesi",
+  "author_name": "威廉·巴勒斯",
+  "year_display": "2008年（1945年写成）",
+  "year_sort": 2008,
+  "background": [
+    "Britannica 条目载：1945 年巴勒斯与杰克·凯鲁亚克合作，把当年卢西恩·卡尔杀人一事加以小说化重述，写成《而河马已在池中煮熟》（And the Hippos Were Boiled in Their Tanks）；此书当时被出版商拒绝，直到 2008 年才出版（B655）。",
+    "条目所述本事：卡尔是巴勒斯社交圈中的人，他杀死一名男子，称对方对他有性企图；投案前卡尔向巴勒斯与凯鲁亚克坦白，二人作为重要证人被捕，后保释，均未受指控；卡尔被判过失杀人，后获赦免（B655）。"
+  ],
+  "outline": [
+    "1945 年由巴勒斯与凯鲁亚克合写（B655）。",
+    "对 1944 年卢西恩·卡尔杀人一案的虚构化重述（B655）。",
+    "当时被出版商拒绝（B655）。",
+    "2008 年才出版（B655）。"
+  ],
+  "characters": [
+    {
+      "name": "卢西恩·卡尔",
+      "identity": "本事中的人物",
+      "note": "杀死一名男子，被判过失杀人，后获赦免（B655）"
+    },
+    {
+      "name": "杰克·凯鲁亚克",
+      "identity": "合著者",
+      "note": "后来成为垮掉派的主要人物（B655）"
+    }
+  ],
+  "themes": [
+    "一桩杀人案的重述（B655）。",
+    "合写与虚构（B655）。"
+  ],
+  "influence": [
+    {
+      "text": "《William S. Burroughs — Encyclopaedia Britannica》（B655）：In 1945 Burroughs and Kerouac collaborated on a fictionalized retelling of those events entitled And the Hippos Were Boiled in Their Tanks. Rejected by publishers at the time, it was not published until 2008.",
+      "source": "B655"
+    },
+    {
+      "text": "Burroughs was the grandson of the inventor of the Burroughs adding machine and grew up in St. Louis in comfortable circumstances, graduating from Harvard University in 1936 and continuing study there in archaeology and ethnology. Having tired of the academic world, he then held a variety of jobs. In 1943 Burroughs moved to New York City, where he became friends with Jack Kerouac and Allen Ginsberg, two writers who would become principal figures in the Beat movement. Burroughs first took morphine about 1944, and he soon became addicted to heroin. That year Lucien Carr, a member of Burroughs’s social circle, killed a man whom Carr claimed had made sexual advances toward him. Before turning himself in to the police, Carr confessed to Burroughs and Kerouac, who were both arrested as material witnesses. They were later released on bail, and neither man was charged with a crime; Carr was convicted of manslaughter but was later pardoned. In 1945 Burroughs and Kerouac collaborated on a fictionalized retelling of those events entitled And the Hippos Were Boiled in Their Tanks. Rejected by publishers at the time, it was not published until 2008.",
+      "source": "B655"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 And the Hippos Were Boiled in Their Tanks（1945 年写成，2008 年出版，B655）。"
+    ],
+    "order": "可与巴勒斯出版最早的作品《瘾君子》并读（B655）。"
+  },
+  "pending": [
+    "条目未载具体情节，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B655"
+  ],
+  "year_source": "B655",
+  "author_source": "B655",
+  "related_works": [
+    "hongye_zhi_cheng",
+    "kuer",
+    "luoti_cancan"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《而河马已在池中煮熟》",
+    "steps": [
+      {
+        "title": "合作",
+        "text": "巴勒斯与凯鲁亚克"
+      },
+      {
+        "title": "所据",
+        "text": "1944 年卡尔杀人一案"
+      },
+      {
+        "title": "遭遇",
+        "text": "当时被出版商拒绝"
+      },
+      {
+        "title": "出版",
+        "text": "2008 年才问世"
+      }
+    ]
+  }
+}

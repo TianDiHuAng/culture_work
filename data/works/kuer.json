@@ -1,0 +1,100 @@
+{
+  "id": "kuer",
+  "title": "酷儿",
+  "original_title": "Queer",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "ballesi",
+  "author_name": "威廉·巴勒斯",
+  "year_display": "1985年",
+  "year_sort": 1985,
+  "background": [
+    "Britannica 条目载：巴勒斯逃离墨西哥后游历南美亚马逊地区、继续拿药物做实验的这段生活，见于《雅赫书信集》，也见于长篇小说《酷儿》（Queer，1985）；此书于 2024 年改编为电影（B655）。"
+  ],
+  "outline": [
+    "长篇小说，1985 年出版（B655）。",
+    "所记为作者游历南美亚马逊地区的时期（B655）。",
+    "2024 年改编为电影（B655）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "威廉·巴勒斯",
+      "identity": "作者",
+      "note": "小说取材于本人在南美的经历（B655）"
+    }
+  ],
+  "themes": [
+    "南美之行（B655）。",
+    "条目未载更具体的主题。"
+  ],
+  "influence": [
+    {
+      "text": "《William S. Burroughs — Encyclopaedia Britannica》（B655）：Fleeing Mexico, he wandered through the Amazon region of South America, continuing his experiments with drugs, a period of his life detailed in The Yage Letters, his correspondence with Ginsberg written in 1953 but not published until 1963, and the novel Queer (1985; film 2024).",
+      "source": "B655"
+    },
+    {
+      "text": "In 1949 he moved with his second wife to Mexico, where in 1951 he accidentally shot and killed her in a drunken prank. Fleeing Mexico, he wandered through the Amazon region of South America, continuing his experiments with drugs, a period of his life detailed in The Yage Letters, his correspondence with Ginsberg written in 1953 but not published until 1963, and the novel Queer (1985; film 2024). Between travels he lived in London, Paris, Tangier, and New York City but in 1981 settled in Lawrence, Kansas.",
+      "source": "B655"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Queer（1985，B655）。"
+    ],
+    "order": "可与《雅赫书信集》对读（B655）。"
+  },
+  "pending": [
+    "条目仅列书名、年份与改编，中译名从通行译名。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B655"
+  ],
+  "year_source": "B655",
+  "author_source": "B655",
+  "related_works": [
+    "hema_chi_zhong_zhushu",
+    "hongye_zhi_cheng",
+    "luoti_cancan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《酷儿》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "年份",
+        "text": "1985 年"
+      },
+      {
+        "title": "所记",
+        "text": "作者在南美亚马逊地区的时期"
+      },
+      {
+        "title": "同记",
+        "text": "《雅赫书信集》（1963）"
+      },
+      {
+        "title": "改编",
+        "text": "2024 年电影"
+      },
+      {
+        "title": "情节",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "yinzijun",
+  "title": "瘾君子",
+  "original_title": "Junkie: Confessions of an Unredeemed Drug Addict",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "ballesi",
+  "author_name": "威廉·巴勒斯",
+  "year_display": "1953年",
+  "year_sort": 1953,
+  "background": [
+    "Britannica 条目载：巴勒斯第一本出版的书是《瘾君子：一个不可救药的吸毒者的自白》（Junkie: Confessions of an Unredeemed Drug Addict，1953，1977 年以 Junky 之名再版），写吸毒者的生活，出版时用笔名威廉·李（William Lee）（B655）。"
+  ],
+  "outline": [
+    "作者第一本出版的书，1953 年问世（B655）。",
+    "用笔名威廉·李出版（B655）。",
+    "写吸毒者的生活（B655）。",
+    "1977 年以 Junky 之名再版（B655）。"
+  ],
+  "characters": [
+    {
+      "name": "威廉·李",
+      "identity": "笔名",
+      "note": "此书出版时所用的笔名（B655）"
+    }
+  ],
+  "themes": [
+    "吸毒者的生活（B655）。",
+    "条目未载更具体的主题。"
+  ],
+  "influence": [
+    {
+      "text": "《William S. Burroughs — Encyclopaedia Britannica》（B655）：He used the pen name William Lee in his first published book, Junkie: Confessions of an Unredeemed Drug Addict (1953, reissued as Junky in 1977), an account of the addict’s life.",
+      "source": "B655"
+    },
+    {
+      "text": "William S. Burroughs (born February 5, 1914, St. Louis, Missouri, U.S.—died August 2, 1997, Lawrence, Kansas) was an American writer of experimental novels that evoke, in deliberately erratic prose, a nightmarish, sometimes wildly humorous world. His sexual explicitness (he was an avowed and outspoken homosexual) and the frankness with which he dealt with his experiences as a drug addict won him a following among writers of the Beat movement.",
+      "source": "B655"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Junkie: Confessions of an Unredeemed Drug Addict（1953，B655）；1977 年以 Junky 之名再版。"
+    ],
+    "order": "可先读此书，再读《裸体午餐》（B655）。"
+  },
+  "pending": [
+    "条目仅列书名与一句描述，中译名从通行译名。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B655"
+  ],
+  "year_source": "B655",
+  "author_source": "B655",
+  "related_works": [
+    "hema_chi_zhong_zhushu",
+    "hongye_zhi_cheng",
+    "kuer"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《瘾君子》",
+    "steps": [
+      {
+        "title": "地位",
+        "text": "作者第一本出版的书"
+      },
+      {
+        "title": "笔名",
+        "text": "威廉·李"
+      },
+      {
+        "title": "所写",
+        "text": "吸毒者的生活"
+      },
+      {
+        "title": "再版",
+        "text": "1977 年以 Junky 之名"
+      }
+    ]
+  }
+}
