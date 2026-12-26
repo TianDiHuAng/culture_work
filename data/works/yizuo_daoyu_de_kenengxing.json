@@ -1,0 +1,94 @@
+{
+  "id": "yizuo_daoyu_de_kenengxing",
+  "title": "一座岛屿的可能性",
+  "original_title": "La Possibilité d’une île（英译 The Possibility of an Island；2008 年电影，作者执导）",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "weilebeike",
+  "author_name": "米歇尔·韦勒贝克",
+  "year_display": "2005年",
+  "year_sort": 2005,
+  "background": [
+    "Britannica 条目载：《一座岛屿的可能性》（La Possibilité d’une île，2005；英译 The Possibility of an Island；2008 年拍成电影，由作者本人执导）是一个阴郁的未来故事，写以克隆繁殖后代的含义与可能（B641）。"
+  ],
+  "outline": [
+    "故事设于未来，调子阴郁（B641）。",
+    "所写是以克隆繁殖的含义与可能（B641）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "米歇尔·韦勒贝克",
+      "identity": "作者",
+      "note": "此书列于其后期作品；电影版由他本人执导（B641）"
+    }
+  ],
+  "themes": [
+    "克隆繁殖的含义与可能（B641）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Michel Houellebecq — Encyclopaedia Britannica》（B641）：His later works include Lanzarote (2000; Lanzarote), an attack on European vacation practices; Plateforme (2001; Platform), a consideration of sex tourism in which he drew a spiteful and savage portrait of his mother; and La Possibilité d’une île (2005; The Possibility of an Island, film 2008, directed by the author), a bleak futuristic tale about the implications and possibilities of reproduction by cloning.",
+      "source": "B641"
+    },
+    {
+      "text": "As his award reveals, Houellebecq’s dark perspective brought him many fans, but the author has remained a figure of controversy for expressing publicly in interviews as well as in his works what some readers considered racist, sexist, and deeply cynical views. His later works include Lanzarote (2000; Lanzarote), an attack on European vacation practices; Plateforme (2001; Platform), a consideration of sex tourism in which he drew a spiteful and savage portrait of his mother; and La Possibilité d’une île (2005; The Possibility of an Island, film 2008, directed by the author), a bleak futuristic tale about the implications and possibilities of reproduction by cloning. In 2008 Ennemis publics (Public Enemies) documented an exchange of opinions—via e-mail—between Houellebecq and French public intellectual Bernard-Henri Lévy on a variety of subjects, including what they considered undeserved criticism.",
+      "source": "B641"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "法文原作 La Possibilité d’une île（2005；英译 The Possibility of an Island；2008 年电影，B641）。"
+    ],
+    "order": "可与《基本粒子》对读，同涉克隆题材（B641）。"
+  },
+  "pending": [
+    "条目仅载一句，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B641"
+  ],
+  "year_source": "B641",
+  "author_source": "B641",
+  "related_works": [
+    "ditu_yu_jiangyu",
+    "douzheng_de_yiyi",
+    "douzheng_lingyu_de_kuozhan"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《一座岛屿的可能性》",
+    "root": {
+      "label": "2005年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "长篇小说"
+      },
+      {
+        "label": "性质",
+        "sub": "阴郁的未来故事"
+      },
+      {
+        "label": "所写",
+        "sub": "克隆繁殖的后果与可能"
+      },
+      {
+        "label": "改编",
+        "sub": "2008年电影，作者执导"
+      }
+    ]
+  }
+}

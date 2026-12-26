@@ -1,0 +1,119 @@
+{
+  "id": "jiben_lizi",
+  "title": "基本粒子",
+  "original_title": "Les Particules élémentaires（英国版名 Atomised，美国版名 The Elementary Particles；2006 年拍成电影）",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "weilebeike",
+  "author_name": "米歇尔·韦勒贝克",
+  "year_display": "1998年",
+  "year_sort": 1998,
+  "background": [
+    "Britannica 条目载：《基本粒子》（Les Particules élémentaires，1998；2006 年拍成电影）在英国以 Atomised、在美国以 The Elementary Particles 之名出版，使韦勒贝克首次获得真正的国际关注（B641）。",
+    "此书把反动的政治观点与色情段落糅在一起，加上厌女的情节和对 1960 年代“自由性爱”一代的痛斥，成为诸多争议的源头（B641）。"
+  ],
+  "outline": [
+    "书中写两个幼年被父母抛弃的同母异父兄弟（B641）。",
+    "布鲁诺受无法餍足的性欲驱使；米歇尔是科学家，把注意力集中在人类生命的克隆上，以此回避任何依恋（B641）。",
+    "具体情节与结局条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "布鲁诺",
+      "identity": "兄弟之一",
+      "note": "受无法餍足的性欲驱使；与米歇尔是同母异父的兄弟，幼年被父母抛弃（B641）"
+    },
+    {
+      "name": "米歇尔",
+      "identity": "兄弟之一",
+      "note": "科学家，以专注于人类生命的克隆回避任何依恋（B641）"
+    },
+    {
+      "name": "角谷美智子",
+      "identity": "评论者",
+      "note": "《纽约时报》评论家，称此书是“a deeply repugnant read”（B641）"
+    }
+  ],
+  "themes": [
+    "性欲与依恋的回避（B641）。",
+    "对 1960 年代“自由性爱”一代的痛斥（B641）。",
+    "克隆与人类生命的未来（B641）。"
+  ],
+  "influence": [
+    {
+      "text": "《Michel Houellebecq — Encyclopaedia Britannica》（B641）：Houellebecq gained his first real international attention only four years later with the publication of Les Particules élémentaires (1998; filmed 2006), published as Atomised in the United Kingdom and as The Elementary Particles in the United States.",
+      "source": "B641"
+    },
+    {
+      "text": "In it he presented two half brothers who were abandoned by their parents in childhood. Bruno is driven by an insatiable sexual appetite, while Michel, a scientist, avoids the issue of any attachment whatsoever by focusing his attention on the cloning of human life.",
+      "source": "B641"
+    },
+    {
+      "text": "The book’s combination of reactionary political views and pornographic passages, as well as its misogynistic plot and scathing indictment of the 1960s “free love” generation that produced these unhealthy human specimens, made it the source of much controversy. New York Times critic Michiko Kakutani considered it “a deeply repugnant read,” but it won the 2002 IMPAC Dublin Literary Award.",
+      "source": "B641"
+    },
+    {
+      "text": "Michel Houellebecq (born February 26, 1956 or 1958, Réunion, France) is a French writer, satirist, and provocateur whose work exposes his sometimes darkly humorous, often offensive, and thoroughly misanthropic view of humanity and the world. He is one of the best-known, if not always best-loved, French novelists of the early 21st century.",
+      "source": "B641"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节；书含色情段落，阅读需有心理准备（据条目）。"
+    ],
+    "editions": [
+      "法文原作 Les Particules élémentaires（1998；英国版 Atomised、美国版 The Elementary Particles；2006 年电影，B641）。"
+    ],
+    "order": "可先读《斗争领域的扩展》，再读此书（B641）。"
+  },
+  "pending": [
+    "“同母异父”系据条目 half brothers 的直译，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B641"
+  ],
+  "year_source": "B641",
+  "author_source": "B641",
+  "related_works": [
+    "ditu_yu_jiangyu",
+    "douzheng_de_yiyi",
+    "douzheng_lingyu_de_kuozhan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《基本粒子》",
+    "cards": [
+      {
+        "title": "兄弟",
+        "text": "同母异父的兄弟二人（条目作 half brothers），幼年被父母抛弃"
+      },
+      {
+        "title": "布鲁诺",
+        "text": "受无法餍足的性欲驱使"
+      },
+      {
+        "title": "米歇尔",
+        "text": "科学家，专注于人类生命的克隆，以此回避一切依恋"
+      },
+      {
+        "title": "争议",
+        "text": "反动的政治观点、色情段落与厌女情节，并痛斥 1960 年代的“自由性爱”一代"
+      },
+      {
+        "title": "评价",
+        "text": "《纽约时报》评论家角谷美智子称它是“a deeply repugnant read”"
+      },
+      {
+        "title": "奖项",
+        "text": "2002 年 IMPAC 都柏林文学奖"
+      }
+    ]
+  }
+}

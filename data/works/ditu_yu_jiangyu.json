@@ -1,0 +1,92 @@
+{
+  "id": "ditu_yu_jiangyu",
+  "title": "地图与疆域",
+  "original_title": "La Carte et le territoire（英译 The Map and the Territory）",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "weilebeike",
+  "author_name": "米歇尔·韦勒贝克",
+  "year_display": "2010年",
+  "year_sort": 2010,
+  "background": [
+    "Britannica 条目载：韦勒贝克的第五部小说《地图与疆域》（La Carte et le territoire，2010；英译 The Map and the Territory）中有一个名叫韦勒贝克的人物，此书获 2010 年龚古尔奖（B641）。"
+  ],
+  "outline": [
+    "此书是作者的第五部小说（B641）。",
+    "书中有一个以作者之名为名的人物（B641）。",
+    "获 2010 年龚古尔奖（B641）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "韦勒贝克",
+      "identity": "书中人物",
+      "note": "与作者同名的人物（B641）"
+    }
+  ],
+  "themes": [
+    "条目未载主题细节，待核。",
+    "作者与以自己为名的人物（B641）。"
+  ],
+  "influence": [
+    {
+      "text": "《Michel Houellebecq — Encyclopaedia Britannica》（B641）：Houellebecq’s fifth novel, La Carte et le territoire (2010; The Map and the Territory), which features a character by the name of Houellebecq, won the 2010 Prix Goncourt.",
+      "source": "B641"
+    },
+    {
+      "text": "Houellebecq’s fifth novel, La Carte et le territoire (2010; The Map and the Territory), which features a character by the name of Houellebecq, won the 2010 Prix Goncourt. Soumission (2015; Submission) is a dystopian work of speculative fiction in which France has become an Islamic state. The novel was published on the day of the attacks on the Paris offices of satirical magazine Charlie Hebdo, which had that week published an issue featuring a caricature of Houellebecq on the cover. His next novel, Sérotonine (2019: Serotonin), centers on a depressed agricultural engineer who moves to the countryside amid mounting social unrest. The work, which is highly critical of the European Union, was seen as prescient, for it was published shortly after mass demonstrations that were driven by inequality in France. The political thriller Anéantir (2022; Annihilation) centers on the 2027 French presidential election, featuring a racist and misogynistic government bureaucrat with a crumbling marriage as its protagonist.",
+      "source": "B641"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "法文原作 La Carte et le territoire（2010；英译 The Map and the Territory，B641）。"
+    ],
+    "order": "可接《服从》阅读（B641）。"
+  },
+  "pending": [
+    "条目仅载一句，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B641"
+  ],
+  "year_source": "B641",
+  "author_source": "B641",
+  "related_works": [
+    "douzheng_de_yiyi",
+    "douzheng_lingyu_de_kuozhan",
+    "fucong"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《地图与疆域》",
+    "steps": [
+      {
+        "title": "地位",
+        "text": "作者第五部小说"
+      },
+      {
+        "title": "人物",
+        "text": "名为韦勒贝克的人物"
+      },
+      {
+        "title": "奖项",
+        "text": "2010年龚古尔奖"
+      },
+      {
+        "title": "细节",
+        "text": "情节条目未载"
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "yanmie",
+  "title": "湮灭",
+  "original_title": "Anéantir（英译 Annihilation）",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "21世纪20年代",
+  "genre": "长篇小说（政治惊悚）",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "weilebeike",
+  "author_name": "米歇尔·韦勒贝克",
+  "year_display": "2022年",
+  "year_sort": 2022,
+  "background": [
+    "Britannica 条目载：政治惊悚小说《湮灭》（Anéantir，2022；英译 Annihilation）以 2027 年的法国总统选举为中心，主角是一名种族主义且厌女的政府官僚，婚姻正濒临破裂（B641）。"
+  ],
+  "outline": [
+    "故事围绕 2027 年的法国总统选举（B641）。",
+    "主角是一名种族主义、厌女的政府官僚，婚姻正走向破裂（B641）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "政府官僚",
+      "identity": "主人公",
+      "note": "种族主义者与厌女者，婚姻濒临破裂，条目未载姓名（B641）"
+    }
+  ],
+  "themes": [
+    "政治与选举（B641）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Michel Houellebecq — Encyclopaedia Britannica》（B641）：The political thriller Anéantir (2022; Annihilation) centers on the 2027 French presidential election, featuring a racist and misogynistic government bureaucrat with a crumbling marriage as its protagonist.",
+      "source": "B641"
+    },
+    {
+      "text": "Houellebecq’s fifth novel, La Carte et le territoire (2010; The Map and the Territory), which features a character by the name of Houellebecq, won the 2010 Prix Goncourt. Soumission (2015; Submission) is a dystopian work of speculative fiction in which France has become an Islamic state. The novel was published on the day of the attacks on the Paris offices of satirical magazine Charlie Hebdo, which had that week published an issue featuring a caricature of Houellebecq on the cover. His next novel, Sérotonine (2019: Serotonin), centers on a depressed agricultural engineer who moves to the countryside amid mounting social unrest. The work, which is highly critical of the European Union, was seen as prescient, for it was published shortly after mass demonstrations that were driven by inequality in France. The political thriller Anéantir (2022; Annihilation) centers on the 2027 French presidential election, featuring a racist and misogynistic government bureaucrat with a crumbling marriage as its protagonist.",
+      "source": "B641"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "法文原作 Anéantir（2022；英译 Annihilation，B641）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可接《血清素》阅读（B641）。"
+  },
+  "pending": [
+    "条目仅载一句，本页多为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B641"
+  ],
+  "year_source": "B641",
+  "author_source": "B641",
+  "related_works": [
+    "ditu_yu_jiangyu",
+    "douzheng_de_yiyi",
+    "douzheng_lingyu_de_kuozhan"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《湮灭》",
+    "root": {
+      "label": "2022年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "政治惊悚小说"
+      },
+      {
+        "label": "背景",
+        "sub": "2027年法国总统选举"
+      },
+      {
+        "label": "主角",
+        "sub": "婚姻濒临破裂的官僚"
+      },
+      {
+        "label": "细节",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

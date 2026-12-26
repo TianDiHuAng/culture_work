@@ -1,0 +1,105 @@
+{
+  "id": "luofukelafute_fandui_shijie",
+  "title": "H.P. 洛夫克拉夫特：反对世界，反对生活",
+  "original_title": "H.P. Lovecraft: contre le monde, contre la vie（英译 H.P. Lovecraft: Against the World, Against Life）",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "传记评论",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "weilebeike",
+  "author_name": "米歇尔·韦勒贝克",
+  "year_display": "1991年",
+  "year_sort": 1991,
+  "background": [
+    "Britannica 条目载：韦勒贝克向《新巴黎评论》（Nouvelle Revue de Paris）投诗获采用；那里的编辑米歇尔·布尔托（Michel Bulteau）鼓励他为自己在 Éditions le Rocher 出版社发起的一套丛书写作，由此写成《H.P. 洛夫克拉夫特：反对世界，反对生活》（H.P. Lovecraft: contre le monde, contre la vie，1991；英译 H.P. Lovecraft: Against the World, Against Life）（B641）。",
+    "此前他 1980 年取得农学学位，随即对这一领域失去兴趣（B641）。"
+  ],
+  "outline": [
+    "此书是那位美国恐怖小说大师的一部传记，也是对其作品的赏析（B641）。",
+    "各章内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "H.P. 洛夫克拉夫特",
+      "identity": "传主",
+      "note": "美国的恐怖小说大师（条目作 American master of the macabre，B641）"
+    },
+    {
+      "name": "米歇尔·布尔托",
+      "identity": "约稿编辑",
+      "note": "《新巴黎评论》的编辑，鼓励韦勒贝克写此书（B641）"
+    }
+  ],
+  "themes": [
+    "恐怖小说大师的生平与作品（B641）。",
+    "一位作家对另一位作家的激赏（B641）。"
+  ],
+  "influence": [
+    {
+      "text": "《Michel Houellebecq — Encyclopaedia Britannica》（B641）：As a result of this connection, Houellebecq wrote H.P. Lovecraft: contre le monde, contre la vie (1991; H.P. Lovecraft: Against the World, Against Life), a biography and an appreciation of that American master of the macabre.",
+      "source": "B641"
+    },
+    {
+      "text": "The same year, Houellebecq published a collection of short prose meditations, Rester vivant: méthode (To Stay Alive: A Method), and his first book of poetry, La Poursuite du bonheur (The Pursuit of Happiness).",
+      "source": "B641"
+    },
+    {
+      "text": "Houellebecq submitted some poems for publication in Nouvelle Revue de Paris, and they were accepted. His editor there, Michel Bulteau, encouraged him to write for a series Bulteau had initiated at Éditions le Rocher publishing house. As a result of this connection, Houellebecq wrote H.P. Lovecraft: contre le monde, contre la vie (1991; H.P. Lovecraft: Against the World, Against Life), a biography and an appreciation of that American master of the macabre. The same year, Houellebecq published a collection of short prose meditations, Rester vivant: méthode (To Stay Alive: A Method), and his first book of poetry, La Poursuite du bonheur (The Pursuit of Happiness). In order to support himself in his nascent writing career, he worked as a computer programmer, a job that inspired his first novel; titled Extension du domaine de la lutte (1994; literally, “Extension of the Domain of Struggle” but translated in English as Whatever; film 1999), it features an unnamed computer technician. This book brought him a wider audience. He then published another volume of poetry, the bleak Le Sens du combat (1996; The Art of Struggle).",
+      "source": "B641"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "法文原作 H.P. Lovecraft: contre le monde, contre la vie（1991；英译 H.P. Lovecraft: Against the World, Against Life，B641）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与其诗集和第一部小说对读，见其早期趣味（B641）。"
+  },
+  "pending": [
+    "条目仅载一句，本页多为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B641"
+  ],
+  "year_source": "B641",
+  "author_source": "B641",
+  "related_works": [
+    "ditu_yu_jiangyu",
+    "douzheng_de_yiyi",
+    "douzheng_lingyu_de_kuozhan"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《H.P. 洛夫克拉夫特》",
+    "root": {
+      "label": "1991年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "传记与赏析"
+      },
+      {
+        "label": "传主",
+        "sub": "美国恐怖小说大师"
+      },
+      {
+        "label": "由来",
+        "sub": "编辑布尔托约稿"
+      },
+      {
+        "label": "同年",
+        "sub": "另出方法集与诗集"
+      }
+    ]
+  }
+}

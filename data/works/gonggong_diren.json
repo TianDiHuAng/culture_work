@@ -1,0 +1,96 @@
+{
+  "id": "gonggong_diren",
+  "title": "公共敌人",
+  "original_title": "Ennemis publics（英译 Public Enemies；与 Bernard-Henri Lévy 合著）",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "对谈录",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "weilebeike",
+  "author_name": "米歇尔·韦勒贝克",
+  "year_display": "2008年",
+  "year_sort": 2008,
+  "background": [
+    "Britannica 条目载：2008 年的《公共敌人》（Ennemis publics，英译 Public Enemies）记录了韦勒贝克与法国公共知识分子贝尔纳-亨利·莱维（Bernard-Henri Lévy）通过电子邮件交换意见的内容，话题多种多样，包括他们认为自己所受的不应得的批评（B641）。"
+  ],
+  "outline": [
+    "此书是二人以电子邮件往还的意见交流（B641）。",
+    "话题多样，其中包括二人自认受到的不应得的批评（B641）。",
+    "具体内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "贝尔纳-亨利·莱维",
+      "identity": "对谈者",
+      "note": "法国公共知识分子（条目语），与韦勒贝克以电子邮件交换意见（B641）"
+    }
+  ],
+  "themes": [
+    "作家所受的批评（B641）。",
+    "条目未载其余话题细节。"
+  ],
+  "influence": [
+    {
+      "text": "《Michel Houellebecq — Encyclopaedia Britannica》（B641）：In 2008 Ennemis publics (Public Enemies) documented an exchange of opinions—via e-mail—between Houellebecq and French public intellectual Bernard-Henri Lévy on a variety of subjects, including what they considered undeserved criticism.",
+      "source": "B641"
+    },
+    {
+      "text": "As his award reveals, Houellebecq’s dark perspective brought him many fans, but the author has remained a figure of controversy for expressing publicly in interviews as well as in his works what some readers considered racist, sexist, and deeply cynical views. His later works include Lanzarote (2000; Lanzarote), an attack on European vacation practices; Plateforme (2001; Platform), a consideration of sex tourism in which he drew a spiteful and savage portrait of his mother; and La Possibilité d’une île (2005; The Possibility of an Island, film 2008, directed by the author), a bleak futuristic tale about the implications and possibilities of reproduction by cloning. In 2008 Ennemis publics (Public Enemies) documented an exchange of opinions—via e-mail—between Houellebecq and French public intellectual Bernard-Henri Lévy on a variety of subjects, including what they considered undeserved criticism.",
+      "source": "B641"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "法文原作 Ennemis publics（2008；英译 Public Enemies，B641）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可在读过其小说之后读，见作者的自我辩护（B641）。"
+  },
+  "pending": [
+    "条目仅载一句，本页多为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B641"
+  ],
+  "year_source": "B641",
+  "author_source": "B641",
+  "related_works": [
+    "ditu_yu_jiangyu",
+    "douzheng_de_yiyi",
+    "douzheng_lingyu_de_kuozhan"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《公共敌人》",
+    "root": {
+      "label": "2008年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "电子邮件对谈录"
+      },
+      {
+        "label": "对话者",
+        "sub": "贝尔纳-亨利·莱维"
+      },
+      {
+        "label": "话题",
+        "sub": "包括所受的批评"
+      },
+      {
+        "label": "细节",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

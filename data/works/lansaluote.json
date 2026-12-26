@@ -1,0 +1,95 @@
+{
+  "id": "lansaluote",
+  "title": "兰萨罗特",
+  "original_title": "Lanzarote",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "weilebeike",
+  "author_name": "米歇尔·韦勒贝克",
+  "year_display": "2000年",
+  "year_sort": 2000,
+  "background": [
+    "Britannica 条目载：韦勒贝克的后期作品包括《兰萨罗特》（Lanzarote，2000），是对欧洲人度假习俗的一次攻击（B641）。"
+  ],
+  "outline": [
+    "此书针对欧洲人的度假习俗（B641）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "米歇尔·韦勒贝克",
+      "identity": "作者",
+      "note": "此书列于其后期作品（B641）"
+    }
+  ],
+  "themes": [
+    "对欧洲度假习俗的攻击（B641）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Michel Houellebecq — Encyclopaedia Britannica》（B641）：His later works include Lanzarote (2000; Lanzarote), an attack on European vacation practices; Plateforme (2001; Platform), a consideration of sex tourism in which he drew a spiteful and savage portrait of his mother; and La Possibilité d’une île (2005; The Possibility of an Island, film 2008, directed by the author), a bleak futuristic tale about the implications and possibilities of reproduction by cloning.",
+      "source": "B641"
+    },
+    {
+      "text": "As his award reveals, Houellebecq’s dark perspective brought him many fans, but the author has remained a figure of controversy for expressing publicly in interviews as well as in his works what some readers considered racist, sexist, and deeply cynical views.",
+      "source": "B641"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "法文原作 Lanzarote（2000，B641）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可接《平台》阅读（B641）。"
+  },
+  "pending": [
+    "条目仅载一句，本页多为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B641"
+  ],
+  "year_source": "B641",
+  "author_source": "B641",
+  "related_works": [
+    "ditu_yu_jiangyu",
+    "douzheng_de_yiyi",
+    "douzheng_lingyu_de_kuozhan"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《兰萨罗特》",
+    "root": {
+      "label": "2000年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "小说"
+      },
+      {
+        "label": "所攻",
+        "sub": "欧洲人的度假习俗"
+      },
+      {
+        "label": "时期",
+        "sub": "后期作品之一"
+      },
+      {
+        "label": "细节",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

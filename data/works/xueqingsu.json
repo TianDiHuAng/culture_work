@@ -1,0 +1,97 @@
+{
+  "id": "xueqingsu",
+  "title": "血清素",
+  "original_title": "Sérotonine（英译 Serotonin）",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "weilebeike",
+  "author_name": "米歇尔·韦勒贝克",
+  "year_display": "2019年",
+  "year_sort": 2019,
+  "background": [
+    "Britannica 条目载：韦勒贝克的下一部小说《血清素》（Sérotonine，2019；英译 Serotonin）以一名抑郁的农业工程师为中心，他在社会动荡加剧之际迁往乡间（B641）。",
+    "此书对欧盟持高度批判态度，因出版于法国由不平等引发的大规模示威之后不久，被视为有先见之明（B641）。"
+  ],
+  "outline": [
+    "主人公是一名抑郁的农业工程师（B641）。",
+    "他在社会动荡加剧之际迁居乡间（B641）。",
+    "作品对欧盟高度批判，出版后被视为有先见之明（B641）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "农业工程师",
+      "identity": "主人公",
+      "note": "患抑郁，迁居乡间，条目未载姓名（B641）"
+    }
+  ],
+  "themes": [
+    "抑郁与乡间生活（B641）。",
+    "对欧盟的批判与社会不平等（B641）。"
+  ],
+  "influence": [
+    {
+      "text": "《Michel Houellebecq — Encyclopaedia Britannica》（B641）：His next novel, Sérotonine (2019: Serotonin), centers on a depressed agricultural engineer who moves to the countryside amid mounting social unrest. The work, which is highly critical of the European Union, was seen as prescient, for it was published shortly after mass demonstrations that were driven by inequality in France.",
+      "source": "B641"
+    },
+    {
+      "text": "Houellebecq’s fifth novel, La Carte et le territoire (2010; The Map and the Territory), which features a character by the name of Houellebecq, won the 2010 Prix Goncourt. Soumission (2015; Submission) is a dystopian work of speculative fiction in which France has become an Islamic state. The novel was published on the day of the attacks on the Paris offices of satirical magazine Charlie Hebdo, which had that week published an issue featuring a caricature of Houellebecq on the cover. His next novel, Sérotonine (2019: Serotonin), centers on a depressed agricultural engineer who moves to the countryside amid mounting social unrest. The work, which is highly critical of the European Union, was seen as prescient, for it was published shortly after mass demonstrations that were driven by inequality in France. The political thriller Anéantir (2022; Annihilation) centers on the 2027 French presidential election, featuring a racist and misogynistic government bureaucrat with a crumbling marriage as its protagonist.",
+      "source": "B641"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "法文原作 Sérotonine（2019；英译 Serotonin，B641）。"
+    ],
+    "order": "可接《湮灭》阅读（B641）。"
+  },
+  "pending": [
+    "条目仅载两句，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B641"
+  ],
+  "year_source": "B641",
+  "author_source": "B641",
+  "related_works": [
+    "ditu_yu_jiangyu",
+    "douzheng_de_yiyi",
+    "douzheng_lingyu_de_kuozhan"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《血清素》",
+    "steps": [
+      {
+        "title": "人物",
+        "text": "抑郁的农业工程师"
+      },
+      {
+        "title": "去处",
+        "text": "迁居乡间"
+      },
+      {
+        "title": "背景",
+        "text": "社会动荡加剧"
+      },
+      {
+        "title": "批评",
+        "text": "对欧盟高度批判"
+      },
+      {
+        "title": "评价",
+        "text": "被视为有先见之明"
+      }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "pingtai",
+  "title": "平台",
+  "original_title": "Plateforme（英译 Platform）",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "weilebeike",
+  "author_name": "米歇尔·韦勒贝克",
+  "year_display": "2001年",
+  "year_sort": 2001,
+  "background": [
+    "Britannica 条目载：后期作品《平台》（Plateforme，2001；英译 Platform）是对性旅游的思考，其中作者描画了他母亲的一幅刻毒而凶狠的肖像（B641）。"
+  ],
+  "outline": [
+    "此书思考性旅游问题（B641）。",
+    "书中有作者对其母亲的刻毒肖像（B641）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "作者之母",
+      "identity": "被写人物",
+      "note": "书中有她刻毒而凶狠的肖像（B641）"
+    }
+  ],
+  "themes": [
+    "性旅游（B641）。",
+    "对母亲的怨恨（B641）。"
+  ],
+  "influence": [
+    {
+      "text": "《Michel Houellebecq — Encyclopaedia Britannica》（B641）：His later works include Lanzarote (2000; Lanzarote), an attack on European vacation practices; Plateforme (2001; Platform), a consideration of sex tourism in which he drew a spiteful and savage portrait of his mother; and La Possibilité d’une île (2005; The Possibility of an Island, film 2008, directed by the author), a bleak futuristic tale about the implications and possibilities of reproduction by cloning.",
+      "source": "B641"
+    },
+    {
+      "text": "As his award reveals, Houellebecq’s dark perspective brought him many fans, but the author has remained a figure of controversy for expressing publicly in interviews as well as in his works what some readers considered racist, sexist, and deeply cynical views.",
+      "source": "B641"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "法文原作 Plateforme（2001；英译 Platform，B641）。"
+    ],
+    "order": "可接《一座岛屿的可能性》阅读（B641）。"
+  },
+  "pending": [
+    "条目仅载一句，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B641"
+  ],
+  "year_source": "B641",
+  "author_source": "B641",
+  "related_works": [
+    "ditu_yu_jiangyu",
+    "douzheng_de_yiyi",
+    "douzheng_lingyu_de_kuozhan"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《平台》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "题材",
+        "text": "性旅游"
+      },
+      {
+        "title": "所写",
+        "text": "对其母亲的刻毒肖像"
+      },
+      {
+        "title": "时期",
+        "text": "后期作品之一"
+      }
+    ]
+  }
+}

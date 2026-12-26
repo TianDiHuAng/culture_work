@@ -1,0 +1,97 @@
+{
+  "id": "douzheng_lingyu_de_kuozhan",
+  "title": "斗争领域的扩展",
+  "original_title": "Extension du domaine de la lutte（字面义 “Extension of the Domain of Struggle”；英译书名作 Whatever；1999 年电影）",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "weilebeike",
+  "author_name": "米歇尔·韦勒贝克",
+  "year_display": "1994年",
+  "year_sort": 1994,
+  "background": [
+    "Britannica 条目载：为维持初起的写作生涯，韦勒贝克当过计算机程序员，这份工作启发了他的第一部小说——题为《斗争领域的扩展》（Extension du domaine de la lutte，1994；字面义为 “Extension of the Domain of Struggle”，英译书名作 Whatever；1999 年拍成电影），主角是一名无名的电脑技术员（B641）。",
+    "此书使他的读者面更广（B641）。"
+  ],
+  "outline": [
+    "主人公是一名无名的电脑技术员（B641）。",
+    "小说的灵感来自作者做程序员的经历（B641）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "无名的电脑技术员",
+      "identity": "主人公",
+      "note": "条目未载姓名（B641）"
+    }
+  ],
+  "themes": [
+    "条目未载主题细节，待核。",
+    "职场中的孤独个体（据人物设定与书名，待核）。"
+  ],
+  "influence": [
+    {
+      "text": "《Michel Houellebecq — Encyclopaedia Britannica》（B641）：In order to support himself in his nascent writing career, he worked as a computer programmer, a job that inspired his first novel; titled Extension du domaine de la lutte (1994; literally, “Extension of the Domain of Struggle” but translated in English as Whatever; film 1999), it features an unnamed computer technician. This book brought him a wider audience.",
+      "source": "B641"
+    },
+    {
+      "text": "Houellebecq submitted some poems for publication in Nouvelle Revue de Paris, and they were accepted. His editor there, Michel Bulteau, encouraged him to write for a series Bulteau had initiated at Éditions le Rocher publishing house. As a result of this connection, Houellebecq wrote H.P. Lovecraft: contre le monde, contre la vie (1991; H.P. Lovecraft: Against the World, Against Life), a biography and an appreciation of that American master of the macabre. The same year, Houellebecq published a collection of short prose meditations, Rester vivant: méthode (To Stay Alive: A Method), and his first book of poetry, La Poursuite du bonheur (The Pursuit of Happiness). In order to support himself in his nascent writing career, he worked as a computer programmer, a job that inspired his first novel; titled Extension du domaine de la lutte (1994; literally, “Extension of the Domain of Struggle” but translated in English as Whatever; film 1999), it features an unnamed computer technician. This book brought him a wider audience. He then published another volume of poetry, the bleak Le Sens du combat (1996; The Art of Struggle).",
+      "source": "B641"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "法文原作 Extension du domaine de la lutte（1994；英译 Whatever；1999 年电影，B641）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可接《基本粒子》阅读（B641）。"
+  },
+  "pending": [
+    "书名直译为“斗争领域的扩展”，英译另题 Whatever，中译名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B641"
+  ],
+  "year_source": "B641",
+  "author_source": "B641",
+  "related_works": [
+    "ditu_yu_jiangyu",
+    "douzheng_de_yiyi",
+    "fucong"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《斗争领域的扩展》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "作者第一部小说"
+      },
+      {
+        "title": "人物",
+        "text": "无名电脑技术员"
+      },
+      {
+        "title": "灵感",
+        "text": "来自程序员职业"
+      },
+      {
+        "title": "反响",
+        "text": "读者面更广"
+      },
+      {
+        "title": "改编",
+        "text": "1999年电影"
+      }
+    ]
+  }
+}
