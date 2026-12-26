@@ -1,0 +1,91 @@
+{
+  "id": "gezi_de_wenyi",
+  "title": "鸽子的瘟疫",
+  "original_title": "The Plague of Doves",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "erdeliqi",
+  "author_name": "路易丝·厄德里奇",
+  "year_display": "2008年",
+  "year_sort": 2008,
+  "background": [
+    "Britannica 条目载：《大师屠夫歌唱俱乐部》之后，厄德里奇很快回到原住民人物，如《鸽子的瘟疫》（The Plague of Doves，2008）——以一位年轻主人公为中心，她试图理解自己的原住民家族与白人邻居之间长期存在的紧张（B650）。"
+  ],
+  "outline": [
+    "此书回到原住民人物（B650）。",
+    "以一位年轻主人公为中心（B650）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "年轻的主人公",
+      "identity": "中心人物",
+      "note": "原住民家族的一员，条目未载姓名（B650）"
+    }
+  ],
+  "themes": [
+    "原住民与白人邻居之间的紧张（B650）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Louise Erdrich — Encyclopaedia Britannica》（B650）：However, she soon returned to Native characters with such novels as The Plague of Doves (2008), which centers on a young protagonist trying to understand the long-standing tension between her Native family and their white neighbors, and Shadow Tag (2010), which chronicles the unraveling of a marriage and the effect it has on the couple’s children.",
+      "source": "B650"
+    },
+    {
+      "text": "Erdrich then shifted away from Native themes to explore the German, Polish, and Scandinavian citizens of a small North Dakota town in The Master Butchers Singing Club (2003). Some aspects of the novel resemble the experience of her father’s side of the family. However, she soon returned to Native characters with such novels as The Plague of Doves (2008), which centers on a young protagonist trying to understand the long-standing tension between her Native family and their white neighbors, and Shadow Tag (2010), which chronicles the unraveling of a marriage and the effect it has on the couple’s children.",
+      "source": "B650"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Plague of Doves（2008，B650）。"
+    ],
+    "order": "可与《圆屋》对读（B650）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B650"
+  ],
+  "year_source": "B650",
+  "author_source": "B650",
+  "related_works": [
+    "aiyao",
+    "bingguo_gong",
+    "dashi_tufu_gechang_julebu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《鸽子的瘟疫》",
+    "steps": [
+      {
+        "title": "回归",
+        "text": "重新写原住民人物"
+      },
+      {
+        "title": "人物",
+        "text": "一位年轻的主人公"
+      },
+      {
+        "title": "所为",
+        "text": "理解原住民家族与白人邻居间的紧张"
+      },
+      {
+        "title": "出版",
+        "text": "2008年"
+      }
+    ]
+  }
+}

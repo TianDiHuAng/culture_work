@@ -1,0 +1,109 @@
+{
+  "id": "xiang_boliheng_bashe",
+  "title": "向伯利恒跋涉",
+  "original_title": "Slouching Towards Bethlehem",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "didion",
+  "author_name": "琼·迪迪安",
+  "year_display": "1968年",
+  "year_sort": 1968,
+  "background": [
+    "Britannica 条目载：四年后以《向伯利恒跋涉》（Slouching Towards Bethlehem，1968）为题结集出版的一组杂志专栏，确立了迪迪安作为随笔作家的声誉，并印证了她对失序之力的关切（B648）。",
+    "它与《白色专辑》同为作者最著名的随笔集，考察反文化在故乡加州兴起所造成的社会动荡（B648）。"
+  ],
+  "outline": [
+    "此书是一组杂志专栏的结集（B648）。",
+    "题名篇取自叶芝《第二次来临》的末行，冷峻而引人入胜地看旧金山海特-阿什伯里的嬉皮场景（B648）。",
+    "文章以作者被带到一户人家、见到一个受 LSD 影响的五岁孩子作结（B648）。",
+    "此书使作者成为文学名人（B648）。"
+  ],
+  "characters": [
+    {
+      "name": "五岁的孩子",
+      "identity": "题名篇中的人物",
+      "note": "受 LSD 影响，条目未载姓名（B648）"
+    }
+  ],
+  "themes": [
+    "失序之力（B648）。",
+    "反文化兴起所造成的社会动荡（B648）。"
+  ],
+  "influence": [
+    {
+      "text": "《Joan Didion — Encyclopaedia Britannica》（B648）：While in New York City, Didion met and married writer Dunne, with whom she returned to California in 1964. It was a collection of magazine columns published four years later as Slouching Towards Bethlehem that established Didion’s reputation as an essayist and confirmed her preoccupation with the forces of disorder. The title essay, which takes its name from the last line in Irish poet W.B. Yeats’s apocalyptic poem “The Second Coming,” is a cool yet compelling look at the Haight-Ashbury hippie scene in San Francisco. The piece culminates with Didion being taken to a home where she meets a five-year-old under the influence of LSD.",
+      "source": "B648"
+    },
+    {
+      "text": "To that end Didion’s most famous essay collections, Slouching Towards Bethlehem (1968) and The White Album (1979; whose title piece opens with the quote above), examine the social upheavals caused by the rise of counterculture in her native California.",
+      "source": "B648"
+    },
+    {
+      "text": "Slouching Towards Bethlehem made Didion a literary celebrity, complete with a profile in Time magazine featuring soon-to-be-iconic photographs of her (taken by photographer Julian Wasser) posing with her Corvette Stingray in Hollywood.",
+      "source": "B648"
+    },
+    {
+      "text": "“Writers are always selling somebody out.”—Joan Didion, Slouching Towards Bethlehem (1968)",
+      "source": "B648"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Slouching Towards Bethlehem（1968，B648）。"
+    ],
+    "order": "可与《白色专辑》对读（B648）。"
+  },
+  "pending": [
+    "条目未载其余各篇内容，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B648"
+  ],
+  "year_source": "B648",
+  "author_source": "B648",
+  "related_works": [
+    "baise_zhuanji",
+    "benliu_de_he",
+    "gongdao_shu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《向伯利恒跋涉》",
+    "cards": [
+      {
+        "title": "由来",
+        "text": "一组杂志专栏结集，1968 年出版"
+      },
+      {
+        "title": "意义",
+        "text": "确立了迪迪安作为随笔作家的声誉，印证了她对失序之力的关切"
+      },
+      {
+        "title": "题名",
+        "text": "取自爱尔兰诗人叶芝启示录式诗作《第二次来临》的末行"
+      },
+      {
+        "title": "题名篇",
+        "text": "冷峻而引人入胜地写旧金山海特-阿什伯里的嬉皮场景"
+      },
+      {
+        "title": "高潮",
+        "text": "作者被带到一户人家，见到一个五岁、受 LSD 影响的孩子"
+      },
+      {
+        "title": "影响",
+        "text": "使作者成为文学名人"
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "xiaomati_qiji_de_zuihou_baogao",
+  "title": "小马蹄奇迹的最后报告",
+  "original_title": "The Last Report on the Miracles at Little No Horse",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "erdeliqi",
+  "author_name": "路易丝·厄德里奇",
+  "year_display": "2001年",
+  "year_sort": 2001,
+  "background": [
+    "Britannica 条目载：《小马蹄奇迹的最后报告》（The Last Report on the Miracles at Little No Horse，2001）回到厄德里奇早先小说的场景，写一个白人修女的磨难——她离开修道院，随后冒用一位神父的身份，接任他在保留地上的职位（B650）。",
+    "2020 年作者在接受《美国天主教》杂志采访时谈到主人公对身份的理解：她称之为“成为她真实的自我”，她的真实自我是一位神父（B650）。"
+  ],
+  "outline": [
+    "此书回到作者早先小说的场景（B650）。",
+    "主人公是一个离开修道院的白人修女，后冒用神父的身份（B650）。",
+    "作者说主人公“成为她真实的自我”，她的天职是做神父而不是修女（B650）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "白人修女",
+      "identity": "主人公",
+      "note": "离开修道院，冒用一位神父的身份，条目未载姓名（B650）"
+    }
+  ],
+  "themes": [
+    "身份与天职（B650）。",
+    "信仰与身份的转变（B650）。"
+  ],
+  "influence": [
+    {
+      "text": "《Louise Erdrich — Encyclopaedia Britannica》（B650）：Erdrich returned to the setting of her earlier novels for The Last Report on the Miracles at Little No Horse (2001), about the tribulations of a white nun who leaves her convent and then assumes the identity of a priest in order to take up his position on a reservation.",
+      "source": "B650"
+    },
+    {
+      "text": "&gt; She finds herself in a position where she can change her identity. I would call it becoming her true self, and her true self was a priest. She refuses to back away from her calling, her vocation. It is not to be a nun. It is to be a priest, and she knows that to the bottom of her existence.",
+      "source": "B650"
+    },
+    {
+      "text": "Erdrich had been a finalist for the National Book Award twice (in 1999 and 2001), but, with The Round House, she finally won the prize.",
+      "source": "B650"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Last Report on the Miracles at Little No Horse（2001，B650）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与《爱药》四部曲对读，同以保留地为背景（B650）。"
+  },
+  "pending": [
+    "条目未载具体情节，本页多为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B650"
+  ],
+  "year_source": "B650",
+  "author_source": "B650",
+  "related_works": [
+    "aiyao",
+    "bingguo_gong",
+    "dashi_tufu_gechang_julebu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《小马蹄奇迹的最后报告》",
+    "cards": [
+      {
+        "title": "背景",
+        "text": "回到作者早先小说的场景"
+      },
+      {
+        "title": "主人公",
+        "text": "一个离开修道院的白人修女"
+      },
+      {
+        "title": "所为",
+        "text": "冒用一位神父的身份，接任其在保留地上的职位"
+      },
+      {
+        "title": "主题",
+        "text": "主人公对身份的理解"
+      },
+      {
+        "title": "年表",
+        "text": "作者于 1999 与 2001 年两度入围美国国家图书奖"
+      }
+    ]
+  }
+}

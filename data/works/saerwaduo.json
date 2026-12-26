@@ -1,0 +1,94 @@
+{
+  "id": "saerwaduo",
+  "title": "萨尔瓦多",
+  "original_title": "Salvador",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "纪实作品",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "didion",
+  "author_name": "琼·迪迪安",
+  "year_display": "1983年",
+  "year_sort": 1983,
+  "background": [
+    "Britannica 条目载：在《萨尔瓦多》（Salvador，1983）中，迪迪安报道了萨尔瓦多的内战（B648）。",
+    "这属于她由加州与反文化题材转向国内与国际政治题材的非虚构作品（B648）。"
+  ],
+  "outline": [
+    "此书报道萨尔瓦多的内战（B648）。",
+    "具体内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "迪迪安",
+      "identity": "作者",
+      "note": "以此书转向国际政治题材（B648）"
+    }
+  ],
+  "themes": [
+    "萨尔瓦多内战（B648）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Joan Didion — Encyclopaedia Britannica》（B648）：In Salvador (1983) she covered the civil war in El Salvador, and in Miami (1987) she examined the city’s cultural and political history, including its ties to Cuba. The inner decay of the Establishment is a major theme of the essays constituting the volume After Henry (1992; also published as Sentimental Journeys). Her essays on U.S. politics, including the presidential election of 2000, were collected in Political Fictions (2001). In 2002 the collection won a George Polk Award, which honors excellence in investigative journalism.",
+      "source": "B648"
+    },
+    {
+      "text": "The White Album secured Didion’s reputation as one of the premier voices in modern American literature. Her next works of nonfiction, however, turned from the subjects of California and counterculture to that of domestic and international politics.",
+      "source": "B648"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Salvador（1983，B648）。"
+    ],
+    "order": "可接《迈阿密》阅读（B648）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B648"
+  ],
+  "year_source": "B648",
+  "author_source": "B648",
+  "related_works": [
+    "baise_zhuanji",
+    "benliu_de_he",
+    "gongdao_shu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《萨尔瓦多》",
+    "root": {
+      "label": "1983年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "非虚构"
+      },
+      {
+        "label": "所写",
+        "sub": "萨尔瓦多内战"
+      },
+      {
+        "label": "转折",
+        "sub": "由加州转向国际政治"
+      },
+      {
+        "label": "细节",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

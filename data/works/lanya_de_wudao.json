@@ -1,0 +1,94 @@
+{
+  "id": "lanya_de_wudao",
+  "title": "蓝鸦之舞",
+  "original_title": "The Blue Jay’s Dance: A Birth Year",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "回忆录",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "erdeliqi",
+  "author_name": "路易丝·厄德里奇",
+  "year_display": "1995年",
+  "year_sort": 1995,
+  "background": [
+    "Britannica 条目载：厄德里奇的回忆录《蓝鸦之舞：出生之年》（The Blue Jay’s Dance: A Birth Year，1995）是对她怀孕、为人母与写作经历的沉思（B650）。"
+  ],
+  "outline": [
+    "此书是一部回忆录（B650）。",
+    "它沉思作者怀孕、为人母与写作的经历（B650）。",
+    "具体内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "厄德里奇",
+      "identity": "作者与叙述者",
+      "note": "回忆自己怀孕与初为人母的一年（B650）"
+    }
+  ],
+  "themes": [
+    "怀孕与为人母（B650）。",
+    "写作与生活（B650）。"
+  ],
+  "influence": [
+    {
+      "text": "《Louise Erdrich — Encyclopaedia Britannica》（B650）：Erdrich has also written poetry, short stories, and children’s books, including The Birchbark House (1999), which launched a series: The Game of Silence (2005), The Porcupine Year (2008), Chickadee (2012), and Makoons (2016). Her memoir The Blue Jay’s Dance: A Birth Year (1995) is a meditation on her experience of pregnancy, motherhood, and writing.",
+      "source": "B650"
+    },
+    {
+      "text": "Erdrich has also written poetry, short stories, and children’s books, including The Birchbark House (1999), which launched a series: The Game of Silence (2005), The Porcupine Year (2008), Chickadee (2012), and Makoons (2016). Her memoir The Blue Jay’s Dance: A Birth Year (1995) is a meditation on her experience of pregnancy, motherhood, and writing.",
+      "source": "B650"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Blue Jay’s Dance: A Birth Year（1995，B650）。"
+    ],
+    "order": "可在读过其小说之后读（B650）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B650"
+  ],
+  "year_source": "B650",
+  "author_source": "B650",
+  "related_works": [
+    "aiyao",
+    "bingguo_gong",
+    "dashi_tufu_gechang_julebu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《蓝鸦之舞》",
+    "root": {
+      "label": "1995年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "回忆录"
+      },
+      {
+        "label": "所写",
+        "sub": "怀孕、为人母与写作"
+      },
+      {
+        "label": "副题",
+        "sub": "出生之年"
+      },
+      {
+        "label": "内容",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "jilie_jiashu",
+  "title": "基列家书",
+  "original_title": "Gilead",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "luobinxun",
+  "author_name": "玛丽莲·罗宾逊",
+  "year_display": "2004年",
+  "year_sort": 2004,
+  "background": [
+    "Britannica 条目载：告别小说数十年之后，罗宾逊以《基列家书》（Gilead，2004）归来；小说以 1950 年代虚构的爱荷华州基列镇为背景（B649）。",
+    "罗宾逊因其审慎的观察与优雅的描写受到赞誉，获 2005 年普利策奖与美国国家书评人协会小说奖（B649）。"
+  ],
+  "outline": [
+    "抱病的牧师约翰·埃姆斯在一系列写给幼子的每日书信中记述家族的历史，供儿子成年后阅读（B649）。",
+    "在这样做时，埃姆斯讲述了美国的宏大故事，同时考察人的处境（B649）。",
+    "获 2005 年普利策奖与美国国家书评人协会小说奖（B649）。"
+  ],
+  "characters": [
+    {
+      "name": "约翰·埃姆斯",
+      "identity": "叙述者",
+      "note": "抱病的牧师，给幼子写信（B649）"
+    }
+  ],
+  "themes": [
+    "家族与美国的故事（B649）。",
+    "人的处境（B649）。"
+  ],
+  "influence": [
+    {
+      "text": "《Marilynne Robinson — Encyclopaedia Britannica》（B649）：After a decades-long absence from fiction, Robinson returned with Gilead (2004), a novel set in the fictional town of Gilead, Iowa, during the 1950s. The ailing Reverend John Ames chronicles his family’s history in a series of daily letters addressed to his young son for him to read as an adult. In doing so, Ames tells the ambitious story of America while examining the human condition. Robinson was praised for her careful observations and graceful descriptions, winning the 2005 Pulitzer Prize and the National Book Critics Circle Award for fiction.",
+      "source": "B649"
+    },
+    {
+      "text": "Marilynne Robinson (born November 26, 1943, Sandpoint, Idaho, U.S.) is an American author known for her graceful language and studied observations on humankind and religion in works of fiction and nonfiction. Her best-known works include her debut novel, Housekeeping (1980), and the Pulitzer Prize-winning Gilead (2004).",
+      "source": "B649"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Gilead（2004，B649）。"
+    ],
+    "order": "可接《家园》《莱拉》《杰克》，同以基列镇人物为伴（B649）。"
+  },
+  "pending": [
+    "条目未载更具体的情节，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B649"
+  ],
+  "year_source": "B649",
+  "author_source": "B649",
+  "related_works": [
+    "dang_wo_haishi",
+    "guanjia",
+    "jiayuan"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《基列家书》",
+    "steps": [
+      {
+        "title": "背景",
+        "text": "1950年代的爱荷华州基列镇"
+      },
+      {
+        "title": "人物",
+        "text": "抱病的牧师约翰·埃姆斯"
+      },
+      {
+        "title": "形式",
+        "text": "写给幼子的每日书信"
+      },
+      {
+        "title": "所写",
+        "text": "家族史，也是美国的故事"
+      },
+      {
+        "title": "奖项",
+        "text": "2005年普利策奖"
+      }
+    ]
+  }
+}

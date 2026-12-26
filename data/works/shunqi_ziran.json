@@ -1,0 +1,102 @@
+{
+  "id": "shunqi_ziran",
+  "title": "顺其自然",
+  "original_title": "Play It as It Lays（1972 年改编为电影）",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "didion",
+  "author_name": "琼·迪迪安",
+  "year_display": "1970年",
+  "year_sort": 1970,
+  "background": [
+    "Britannica 条目载：迪迪安的短篇小说《顺其自然》（Play It as It Lays，1970）以片段讲述一个困扰的年轻女演员的故事，她漫无目的地驾车行驶在加州与内华达的高速公路和沙漠小路上（B648）。",
+    "1972 年她与丈夫把它改编为电影剧本（B648）。"
+  ],
+  "outline": [
+    "此书以片段叙述（B648）。",
+    "主人公是一个困扰的年轻女演员（B648）。",
+    "她漫无目的地驾车穿行于加州与内华达的高速公路与沙漠小路（B648）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "年轻女演员",
+      "identity": "主人公",
+      "note": "困扰不安，漫无目的地开车，条目未载姓名（B648）"
+    }
+  ],
+  "themes": [
+    "漫无目的与疏离（B648）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Joan Didion — Encyclopaedia Britannica》（B648）：Didion also continued to write fiction. Her short novel Play It as It Lays (1970) tells in fragments the story of a troubled young actress as she aimlessly drives the freeways and desert byroads of California and Nevada. A Book of Common Prayer (1977) centers on two American women living in the fictional Central American country of Boca Grande. Set in the 1970s, Democracy (1984) features a protagonist whose father is a murderer and husband is a senator and failed presidential candidate.",
+      "source": "B648"
+    },
+    {
+      "text": "The Last Thing He Wanted (1996; film 2020) follows a reporter for The Washington Post as she becomes embroiled in her father’s arms deal with Nicaraguan contras. Upon the book’s publication, The New York Times said of Didion’s novels, “What remains constant…is the marvelous notation of disaffection and despair, which recalls Ms. Didion’s work as an essayist and reporter, where dark detail, understatement and intelligence work their astonishing magic.”",
+      "source": "B648"
+    },
+    {
+      "text": "Didion also wrote screenplays with her husband, including The Panic in Needle Park (1971); Play It as It Lays (1972; an adaptation of her novel); the Barbra Streisand and Kris Kristofferson remake of A Star Is Born (1976; written with others); True Confessions (1981); and Up Close and Personal (1996), a romantic drama starring Michelle Pfeiffer and Robert Redford set in the world of television news.",
+      "source": "B648"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Play It as It Lays（1970；1972 年电影，B648）。"
+    ],
+    "order": "可与《公祷书》《民主》对读（B648）。"
+  },
+  "pending": [
+    "条目未载具体情节，本页多为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B648"
+  ],
+  "year_source": "B648",
+  "author_source": "B648",
+  "related_works": [
+    "baise_zhuanji",
+    "benliu_de_he",
+    "gongdao_shu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《顺其自然》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "短篇小说（条目语）"
+      },
+      {
+        "title": "写法",
+        "text": "以片段叙述"
+      },
+      {
+        "title": "人物",
+        "text": "困扰的年轻女演员"
+      },
+      {
+        "title": "所为",
+        "text": "漫无目的地开车"
+      },
+      {
+        "title": "改编",
+        "text": "1972年电影"
+      }
+    ]
+  }
+}

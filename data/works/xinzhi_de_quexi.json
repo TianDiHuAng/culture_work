@@ -1,0 +1,94 @@
+{
+  "id": "xinzhi_de_quexi",
+  "title": "心智的缺席",
+  "original_title": "Absence of Mind: The Dispelling of Inwardness from the Modern Myth of the Self",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "论著",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "luobinxun",
+  "author_name": "玛丽莲·罗宾逊",
+  "year_display": "2010年",
+  "year_sort": 2010,
+  "background": [
+    "Britannica 条目载：在写小说之余，罗宾逊也出版随笔集，频繁而雄辩地为自己的基督教信仰辩护；《心智的缺席》（Absence of Mind: The Dispelling of Inwardness from the Modern Myth of the Self，2010）由她 2009 年在耶鲁大学所作的一系列讲座发展而来，处理科学与宗教之争（B649）。"
+  ],
+  "outline": [
+    "此书是一部随笔集（B649）。",
+    "它由 2009 年在耶鲁大学的系列讲座发展而来（B649）。",
+    "所论是科学与宗教之争（B649）。",
+    "各章内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "罗宾逊",
+      "identity": "作者",
+      "note": "为自己的基督教信仰辩护（B649）"
+    }
+  ],
+  "themes": [
+    "科学与宗教（B649）。",
+    "基督教信仰的辩护（B649）。"
+  ],
+  "influence": [
+    {
+      "text": "《Marilynne Robinson — Encyclopaedia Britannica》（B649）：In between writing fiction, Robinson also published collections of essays, frequently and eloquently defending her Christian faith. Absence of Mind: The Dispelling of Inwardness from the Modern Myth of the Self (2010) evolved from a series of lectures she gave at Yale University in 2009 addressing the debate between science and religion.",
+      "source": "B649"
+    },
+    {
+      "text": "In between writing fiction, Robinson also published collections of essays, frequently and eloquently defending her Christian faith. Absence of Mind: The Dispelling of Inwardness from the Modern Myth of the Self (2010) evolved from a series of lectures she gave at Yale University in 2009 addressing the debate between science and religion. She continued the discussion on science, religion, politics, and culture with When I Was a Child I Read Books (2012) and The Givenness of Things (2015).",
+      "source": "B649"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Absence of Mind: The Dispelling of Inwardness from the Modern Myth of the Self（2010，B649）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与《亚当之死》《当我还是个孩子时我读书》对读（B649）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B649"
+  ],
+  "year_source": "B649",
+  "author_source": "B649",
+  "related_works": [
+    "dang_wo_haishi",
+    "guanjia",
+    "jiayuan"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《心智的缺席》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "随笔集"
+      },
+      {
+        "title": "由来",
+        "text": "2009年耶鲁大学系列讲座"
+      },
+      {
+        "title": "所论",
+        "text": "科学与宗教之争"
+      },
+      {
+        "title": "副题",
+        "text": "从自我的现代神话中"
+      }
+    ]
+  }
+}

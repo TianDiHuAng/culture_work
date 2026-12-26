@@ -1,0 +1,95 @@
+{
+  "id": "zhuangli_de_honghe",
+  "title": "壮丽的红河",
+  "original_title": "The Mighty Red",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪20年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "erdeliqi",
+  "author_name": "路易丝·厄德里奇",
+  "year_display": "2024年",
+  "year_sort": 2024,
+  "background": [
+    "Britannica 条目载：2024 年厄德里奇出版《壮丽的红河》（The Mighty Red），写三个少年之间的三角恋情与一对母女的关系，以 2007—08 年的金融危机为背景（B650）。",
+    "评论家称赞她娴熟的叙述把幽默与对人类行为的敏锐观察，同有关社会阶层与生态崩溃的适时问题相平衡（B650）。"
+  ],
+  "outline": [
+    "此书 2024 年出版（B650）。",
+    "写三个少年的三角恋情与一对母女的关系（B650）。",
+    "以 2007—08 年的金融危机为背景（B650）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "三个少年",
+      "identity": "主人公",
+      "note": "陷入三角恋情，条目未载姓名（B650）"
+    }
+  ],
+  "themes": [
+    "爱与家庭（B650）。",
+    "社会阶层与生态崩溃（B650）。"
+  ],
+  "influence": [
+    {
+      "text": "《Louise Erdrich — Encyclopaedia Britannica》（B650）：In 2024 Erdrich published The Mighty Red, the story of a love triangle between three teenagers and of a mother-daughter relationship set amid the financial crisis of 2007–08. Critics praised Erdrich’s skillful narrative for its balance of humor and keen observation of human behavior with timely questions concerning social class and ecological collapse.",
+      "source": "B650"
+    },
+    {
+      "text": "Erdrich’s writing is often compared to that of William Faulkner for its richly imagined fictional worlds and to the magical realism of Gabriel García Márquez.",
+      "source": "B650"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Mighty Red（2024，B650）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与《拉罗斯》对读（B650）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B650"
+  ],
+  "year_source": "B650",
+  "author_source": "B650",
+  "related_works": [
+    "aiyao",
+    "bingguo_gong",
+    "dashi_tufu_gechang_julebu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《壮丽的红河》",
+    "steps": [
+      {
+        "title": "出版",
+        "text": "2024年"
+      },
+      {
+        "title": "情节",
+        "text": "三个少年的三角恋情"
+      },
+      {
+        "title": "兼及",
+        "text": "一对母女的关系"
+      },
+      {
+        "title": "背景",
+        "text": "2007至2008年金融危机"
+      }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "lanye",
+  "title": "蓝夜",
+  "original_title": "Blue Nights",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "回忆录",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "didion",
+  "author_name": "琼·迪迪安",
+  "year_display": "2011年",
+  "year_sort": 2011,
+  "background": [
+    "Britannica 条目载：迪迪安在《蓝夜》（Blue Nights，2011）中再次面对悲剧与丧失，试图接受女儿之死——她的女儿 2005 年死于胰腺炎与脓毒性休克，年仅 39 岁（B648）。"
+  ],
+  "outline": [
+    "此书是一部回忆录（B648）。",
+    "作者在书中试图接受女儿的死亡（B648）。",
+    "具体内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "金塔纳·鲁·邓恩",
+      "identity": "作者的女儿",
+      "note": "1966 年被收养，2005 年去世（B648）"
+    }
+  ],
+  "themes": [
+    "丧女之痛（B648）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Joan Didion — Encyclopaedia Britannica》（B648）：She again visited tragedy and loss in Blue Nights (2011), a memoir in which she attempted to come to terms with the death of her daughter, who had died of pancreatitis and septic shock at age 39 in 2005.",
+      "source": "B648"
+    },
+    {
+      "text": "In later years Didion turned to writing memoirs. Where I Was From (2003) pays homage to the peculiarities and history of her home state. After Dunne’s death in 2003, she wrote The Year of Magical Thinking (2005), in which she recounts their marriage and mourns her loss. The memoir won a National Book Award, and Didion adapted it for the stage in 2007. Alongside Slouching Towards Bethlehem and The White Album, it is one of her best-known works.",
+      "source": "B648"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Blue Nights（2011，B648）。"
+    ],
+    "order": "可与《奇想之年》连读（B648）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B648"
+  ],
+  "year_source": "B648",
+  "author_source": "B648",
+  "related_works": [
+    "baise_zhuanji",
+    "benliu_de_he",
+    "gongdao_shu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《蓝夜》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "回忆录"
+      },
+      {
+        "title": "主题",
+        "text": "试图接受女儿之死"
+      },
+      {
+        "title": "女儿",
+        "text": "2005年去世，年三十九"
+      },
+      {
+        "title": "死因",
+        "text": "胰腺炎与脓毒性休克"
+      }
+    ]
+  }
+}

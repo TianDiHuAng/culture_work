@@ -1,0 +1,94 @@
+{
+  "id": "ta_zui_bu_xiangyao_de",
+  "title": "他最不想要的",
+  "original_title": "The Last Thing He Wanted（2020 年电影）",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "didion",
+  "author_name": "琼·迪迪安",
+  "year_display": "1996年",
+  "year_sort": 1996,
+  "background": [
+    "Britannica 条目载：《他最不想要的》（The Last Thing He Wanted，1996；2020 年电影）写《华盛顿邮报》的一名记者，她被卷入父亲与尼加拉瓜反政府武装的军火交易（B648）。",
+    "书出版时《纽约时报》评迪迪安的小说：“始终不变的是对疏离与绝望的精妙记写……阴暗的细节、克制与才智施展着它们惊人的魔力。”（B648）。"
+  ],
+  "outline": [
+    "主人公是《华盛顿邮报》的一名记者（B648）。",
+    "她被卷入父亲的军火交易（B648）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "记者",
+      "identity": "主人公",
+      "note": "《华盛顿邮报》记者，卷入父亲的军火交易，条目未载姓名（B648）"
+    }
+  ],
+  "themes": [
+    "疏离与绝望（B648）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Joan Didion — Encyclopaedia Britannica》（B648）：The Last Thing He Wanted (1996; film 2020) follows a reporter for The Washington Post as she becomes embroiled in her father’s arms deal with Nicaraguan contras. Upon the book’s publication, The New York Times said of Didion’s novels, “What remains constant…is the marvelous notation of disaffection and despair, which recalls Ms. Didion’s work as an essayist and reporter, where dark detail, understatement and intelligence work their astonishing magic.”",
+      "source": "B648"
+    },
+    {
+      "text": "Didion also wrote screenplays with her husband, including The Panic in Needle Park (1971); Play It as It Lays (1972; an adaptation of her novel); the Barbra Streisand and Kris Kristofferson remake of A Star Is Born (1976; written with others); True Confessions (1981); and Up Close and Personal (1996), a romantic drama starring Michelle Pfeiffer and Robert Redford set in the world of television news.",
+      "source": "B648"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Last Thing He Wanted（1996；2020 年电影，B648）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与《民主》对读（B648）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B648"
+  ],
+  "year_source": "B648",
+  "author_source": "B648",
+  "related_works": [
+    "baise_zhuanji",
+    "benliu_de_he",
+    "gongdao_shu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《他最不想要的》",
+    "steps": [
+      {
+        "title": "人物",
+        "text": "《华盛顿邮报》记者"
+      },
+      {
+        "title": "卷入",
+        "text": "其父与尼加拉瓜反政府军的军火交易"
+      },
+      {
+        "title": "出版",
+        "text": "1996年"
+      },
+      {
+        "title": "改编",
+        "text": "2020年电影"
+      }
+    ]
+  }
+}

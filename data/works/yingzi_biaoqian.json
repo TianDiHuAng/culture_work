@@ -1,0 +1,96 @@
+{
+  "id": "yingzi_biaoqian",
+  "title": "影子标签",
+  "original_title": "Shadow Tag",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "erdeliqi",
+  "author_name": "路易丝·厄德里奇",
+  "year_display": "2010年",
+  "year_sort": 2010,
+  "background": [
+    "Britannica 条目载：厄德里奇回到原住民人物的小说还有《影子标签》（Shadow Tag，2010），它记一桩婚姻的解体及其对夫妻子女的影响（B650）。"
+  ],
+  "outline": [
+    "此书写一桩婚姻的解体（B650）。",
+    "兼及其对子女的影响（B650）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "一对夫妻",
+      "identity": "主人公",
+      "note": "婚姻走向解体，条目未载姓名（B650）"
+    }
+  ],
+  "themes": [
+    "婚姻的解体（B650）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Louise Erdrich — Encyclopaedia Britannica》（B650）：However, she soon returned to Native characters with such novels as The Plague of Doves (2008), which centers on a young protagonist trying to understand the long-standing tension between her Native family and their white neighbors, and Shadow Tag (2010), which chronicles the unraveling of a marriage and the effect it has on the couple’s children.",
+      "source": "B650"
+    },
+    {
+      "text": "Erdrich then shifted away from Native themes to explore the German, Polish, and Scandinavian citizens of a small North Dakota town in The Master Butchers Singing Club (2003). Some aspects of the novel resemble the experience of her father’s side of the family. However, she soon returned to Native characters with such novels as The Plague of Doves (2008), which centers on a young protagonist trying to understand the long-standing tension between her Native family and their white neighbors, and Shadow Tag (2010), which chronicles the unraveling of a marriage and the effect it has on the couple’s children.",
+      "source": "B650"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Shadow Tag（2010，B650）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与《鸽子的瘟疫》对读（B650）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B650"
+  ],
+  "year_source": "B650",
+  "author_source": "B650",
+  "related_works": [
+    "aiyao",
+    "bingguo_gong",
+    "dashi_tufu_gechang_julebu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《影子标签》",
+    "root": {
+      "label": "2010年"
+    },
+    "children": [
+      {
+        "label": "回归",
+        "sub": "重新写原住民人物"
+      },
+      {
+        "label": "所写",
+        "sub": "一桩婚姻的解体"
+      },
+      {
+        "label": "兼及",
+        "sub": "对夫妻子女的影响"
+      },
+      {
+        "label": "情节",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

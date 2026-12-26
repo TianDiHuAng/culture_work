@@ -1,0 +1,96 @@
+{
+  "id": "jiedu_chuangshiji",
+  "title": "解读创世记",
+  "original_title": "Reading Genesis",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪20年代",
+  "genre": "论著",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "luobinxun",
+  "author_name": "玛丽莲·罗宾逊",
+  "year_display": "2024年",
+  "year_sort": 2024,
+  "background": [
+    "Britannica 条目载：2024 年罗宾逊出版《解读创世记》（Reading Genesis），对《圣经》第一卷所作的一部博学而引人入胜的解读（B649）。"
+  ],
+  "outline": [
+    "此书是对《圣经》第一卷《创世记》的解读（B649）。",
+    "条目称它博学而引人入胜（B649）。",
+    "具体内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "罗宾逊",
+      "identity": "作者",
+      "note": "此书为其论基督教经典之作（B649）"
+    }
+  ],
+  "themes": [
+    "《创世记》的解读（B649）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Marilynne Robinson — Encyclopaedia Britannica》（B649）：She continued to write, and in 2018 she published What Are We Doing Here?, a collection of essays based on lectures that address the cost of ceding critical thought to flat ideologies and orthodox principles. In 2024 Robinson published Reading Genesis, a learned, riveting interpretation of the first book of the Bible.",
+      "source": "B649"
+    },
+    {
+      "text": "Robinson began teaching in the M.F.A. program at the University of Iowa in 1989 and became a member of the faculty of the Iowa Writers’ Workshop in 1991. After 25 years, she retired as the F. Wendell Miller Professor in 2016, assuming the title of professor emerita. She continued to write, and in 2018 she published What Are We Doing Here?, a collection of essays based on lectures that address the cost of ceding critical thought to flat ideologies and orthodox principles. In 2024 Robinson published Reading Genesis, a learned, riveting interpretation of the first book of the Bible.",
+      "source": "B649"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Reading Genesis（2024，B649）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与《亚当之死》对读，同见其对基督教传统的思考（B649）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B649"
+  ],
+  "year_source": "B649",
+  "author_source": "B649",
+  "related_works": [
+    "dang_wo_haishi",
+    "guanjia",
+    "jiayuan"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《解读创世记》",
+    "root": {
+      "label": "2024年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "论著"
+      },
+      {
+        "label": "对象",
+        "sub": "《圣经》的第一卷"
+      },
+      {
+        "label": "性质",
+        "sub": "学术性的解读"
+      },
+      {
+        "label": "评价",
+        "sub": "“博学而引人入胜”"
+      }
+    ]
+  }
+}

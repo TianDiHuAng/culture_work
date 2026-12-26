@@ -1,0 +1,105 @@
+{
+  "id": "juzi",
+  "title": "句子",
+  "original_title": "The Sentence",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪20年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "erdeliqi",
+  "author_name": "路易丝·厄德里奇",
+  "year_display": "2021年",
+  "year_sort": 2021,
+  "background": [
+    "Britannica 条目载：2021 年厄德里奇出版《句子》（The Sentence），写一位曾入狱的原住民女性，她在明尼阿波利斯一家闹鬼的书店工作，店里有一个不久前去世的顾客的鬼魂出没（B650）。",
+    "她把现实事件写进了作品，尤其是新冠疫情与非裔美国人乔治·弗洛伊德——他在警方羁押中死去——被杀一事（B650）。",
+    "厄德里奇是明尼阿波利斯桦树皮书店的店主，该店专营原住民艺术家的书籍、艺术品与手工艺品；它正是《句子》中闹鬼书店的背景，作者本人在书中客串（B650）。"
+  ],
+  "outline": [
+    "主人公是一位曾入狱的原住民女性（B650）。",
+    "她在一家闹鬼的书店工作（B650）。",
+    "作品写入新冠疫情与乔治·弗洛伊德之死等现实事件（B650）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "曾入狱的原住民女性",
+      "identity": "主人公",
+      "note": "在明尼阿波利斯一家闹鬼的书店工作，条目未载姓名（B650）"
+    },
+    {
+      "name": "去世的顾客",
+      "identity": "鬼魂",
+      "note": "在书店里出没（B650）"
+    }
+  ],
+  "themes": [
+    "鬼魂与书店（B650）。",
+    "现实事件入书（B650）。"
+  ],
+  "influence": [
+    {
+      "text": "《Louise Erdrich — Encyclopaedia Britannica》（B650）：That same year Erdrich published The Sentence, a novel about a formerly incarcerated Native woman who works in a Minneapolis bookstore that is haunted by the ghost of a recently deceased customer. Erdrich incorporated real-life events into the work, notably the COVID-19 pandemic and the murder of George Floyd, an African American man who died while in police custody.",
+      "source": "B650"
+    },
+    {
+      "text": "Erdrich is the owner of Birchbark Books, a bookstore in Minneapolis that specializes in selling books, art, and crafts by Native artists. Notably, the store was the setting for the haunted bookstore in The Sentence, in which Erdrich herself made a cameo.",
+      "source": "B650"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Sentence（2021，B650）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与《守夜人》对读（B650）。"
+  },
+  "pending": [
+    "条目未载具体情节，本页多为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B650"
+  ],
+  "year_source": "B650",
+  "author_source": "B650",
+  "related_works": [
+    "aiyao",
+    "bingguo_gong",
+    "dashi_tufu_gechang_julebu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《句子》",
+    "cards": [
+      {
+        "title": "人物",
+        "text": "一位曾入狱的原住民女性"
+      },
+      {
+        "title": "地点",
+        "text": "明尼阿波利斯一家闹鬼的书店"
+      },
+      {
+        "title": "情节",
+        "text": "书店里有新近去世的顾客的鬼魂出没"
+      },
+      {
+        "title": "写实",
+        "text": "写入了现实事件：新冠疫情与乔治·弗洛伊德之死"
+      },
+      {
+        "title": "背景",
+        "text": "书店即作者的桦树皮书店，作者本人在书中客串"
+      }
+    ]
+  }
+}

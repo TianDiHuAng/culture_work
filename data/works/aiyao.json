@@ -1,0 +1,101 @@
+{
+  "id": "aiyao",
+  "title": "爱药",
+  "original_title": "Love Medicine（1993 年出增订版）",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "erdeliqi",
+  "author_name": "路易丝·厄德里奇",
+  "year_display": "1984年",
+  "year_sort": 1984,
+  "background": [
+    "Britannica 条目载：厄德里奇与多里斯的短篇《世上最伟大的渔夫》获 1982 年纳尔逊·阿尔格伦短篇小说奖后，成为她第一部小说《爱药》（Love Medicine，1984；1993 年增订版）的基础（B650）。",
+    "此书开启了一个四部曲，另三部为《甜菜女王》（1986）、《痕迹》（1988）与《宾果宫》（1994），写生活在北达科他州虚构小镇阿格斯附近奥吉布瓦保留地内外的原住民家庭，以及他们遇到的白人（B650）。"
+  ],
+  "outline": [
+    "此书是作者的第一部小说（B650）。",
+    "它由获奖短篇扩展而成（B650）。",
+    "它是四部曲的开端（B650）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "厄德里奇与多里斯",
+      "identity": "作者",
+      "note": "短篇《世上最伟大的渔夫》为二人合作，条目称（B650）"
+    }
+  ],
+  "themes": [
+    "原住民家庭与保留地生活（B650）。",
+    "传统、家族与遗产的忠诚（B650）。"
+  ],
+  "influence": [
+    {
+      "text": "《Louise Erdrich — Encyclopaedia Britannica》（B650）：After Erdrich and Dorris’s short story “The World’s Greatest Fisherman” won the 1982 Nelson Algren Award for short fiction, it became the basis of her first novel, Love Medicine (1984; expanded edition, 1993).",
+      "source": "B650"
+    },
+    {
+      "text": "That book began a tetralogy that also includes The Beet Queen (1986), Tracks (1988), and The Bingo Palace (1994), about Native families living on or near an Ojibwe reservation in the fictional town of Argus, North Dakota, and the white people they encounter.",
+      "source": "B650"
+    },
+    {
+      "text": "Erdrich’s novels are noted for their depth of characterization; they are peopled by a variety of characters, some of whom appear in multiple stories within her oeuvre. For many of the Native people about whom she writes, contact with white culture brings such elements as alcoholism, Roman Catholicism, and government policies to tear down the Native community, though tradition and loyalty to family and heritage work to counteract these forces.",
+      "source": "B650"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Love Medicine（1984；1993 年增订版，B650）。"
+    ],
+    "order": "四部曲之首，接读《甜菜女王》《痕迹》《宾果宫》（B650）。"
+  },
+  "pending": [
+    "条目未载具体情节，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B650"
+  ],
+  "year_source": "B650",
+  "author_source": "B650",
+  "related_works": [
+    "bingguo_gong",
+    "dashi_tufu_gechang_julebu",
+    "gelunbu_de_wangguan"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《爱药》",
+    "steps": [
+      {
+        "title": "由来",
+        "text": "短篇《世上最伟大的渔夫》"
+      },
+      {
+        "title": "奖项",
+        "text": "1982年纳尔逊·阿尔格伦奖"
+      },
+      {
+        "title": "地位",
+        "text": "作者第一部小说"
+      },
+      {
+        "title": "系列",
+        "text": "四部曲的开端"
+      },
+      {
+        "title": "版次",
+        "text": "1993年增订版"
+      }
+    ]
+  }
+}

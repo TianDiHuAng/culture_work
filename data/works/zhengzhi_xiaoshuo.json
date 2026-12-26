@@ -1,0 +1,93 @@
+{
+  "id": "zhengzhi_xiaoshuo",
+  "title": "政治小说",
+  "original_title": "Political Fictions",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "didion",
+  "author_name": "琼·迪迪安",
+  "year_display": "2001年",
+  "year_sort": 2001,
+  "background": [
+    "Britannica 条目载：迪迪安论美国政治（包括 2000 年总统选举）的随笔收入《政治小说》（Political Fictions，2001）；2002 年该集获乔治·波尔克奖——表彰卓越的调查性新闻（B648）。"
+  ],
+  "outline": [
+    "此书收入作者论美国政治的随笔，包括 2000 年总统选举（B648）。",
+    "2002 年获乔治·波尔克奖（B648）。",
+    "各篇内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "迪迪安",
+      "identity": "作者",
+      "note": "此书获 2002 年乔治·波尔克奖（B648）"
+    }
+  ],
+  "themes": [
+    "美国政治（B648）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Joan Didion — Encyclopaedia Britannica》（B648）：In Salvador (1983) she covered the civil war in El Salvador, and in Miami (1987) she examined the city’s cultural and political history, including its ties to Cuba. The inner decay of the Establishment is a major theme of the essays constituting the volume After Henry (1992; also published as Sentimental Journeys). Her essays on U.S. politics, including the presidential election of 2000, were collected in Political Fictions (2001). In 2002 the collection won a George Polk Award, which honors excellence in investigative journalism.",
+      "source": "B648"
+    },
+    {
+      "text": "The White Album secured Didion’s reputation as one of the premier voices in modern American literature. Her next works of nonfiction, however, turned from the subjects of California and counterculture to that of domestic and international politics.",
+      "source": "B648"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Political Fictions（2001，B648）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可接《亨利之后》阅读（B648）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B648"
+  ],
+  "year_source": "B648",
+  "author_source": "B648",
+  "related_works": [
+    "baise_zhuanji",
+    "benliu_de_he",
+    "gongdao_shu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《政治小说》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "随笔集"
+      },
+      {
+        "title": "所收",
+        "text": "论美国政治的随笔"
+      },
+      {
+        "title": "包括",
+        "text": "2000年总统选举"
+      },
+      {
+        "title": "奖项",
+        "text": "2002年乔治·波尔克奖"
+      }
+    ]
+  }
+}

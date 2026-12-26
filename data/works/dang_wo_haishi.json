@@ -1,0 +1,98 @@
+{
+  "id": "dang_wo_haishi",
+  "title": "当我还是个孩子时我读书",
+  "original_title": "When I Was a Child I Read Books",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "luobinxun",
+  "author_name": "玛丽莲·罗宾逊",
+  "year_display": "2012年",
+  "year_sort": 2012,
+  "background": [
+    "Britannica 条目载：《当我还是个孩子时我读书》（When I Was a Child I Read Books，2012）是罗宾逊的第三部随笔集，题献给兄长大卫·萨默斯，称他为“我的第一位也是最好的老师”（B649）。",
+    "此书与《事物的所予》继续讨论科学、宗教、政治与文化（B649）。"
+  ],
+  "outline": [
+    "此书是作者的第三部随笔集（B649）。",
+    "题献给她的兄长大卫·萨默斯（B649）。",
+    "继续讨论科学、宗教、政治与文化（B649）。",
+    "各篇内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "大卫·萨默斯",
+      "identity": "题献对象",
+      "note": "作者的兄长，文艺复兴艺术学者，被题献为“我的第一位也是最好的老师”（B649）"
+    }
+  ],
+  "themes": [
+    "科学、宗教、政治与文化（B649）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Marilynne Robinson — Encyclopaedia Britannica》（B649）：She continued the discussion on science, religion, politics, and culture with When I Was a Child I Read Books (2012) and The Givenness of Things (2015).",
+      "source": "B649"
+    },
+    {
+      "text": "Summers grew up in Coeur d’Alene, Idaho, the daughter of a taciturn father who worked his way up in the timber industry and a stay-at-home mother. She had a close relationship with her elder brother, David Summers, who predicted that he would become an artist and she a poet. His prophecy was not far from the truth, as he became a noted scholar on Renaissance art and she a writer. Her third book of essays, When I Was a Child I Read Books (2012), is dedicated to him as the “first and best of my teachers.” In 1966 Summers graduated from Brown University, where she studied American literature. She then pursued a Ph.D. in English at the University of Washington, graduating in 1977. She wrote her dissertation on William Shakespeare’s Henry VI, Part 2, from which she acquired a penchant for primary texts. During this time, she also married (later divorced) and took her husband’s surname, Robinson.",
+      "source": "B649"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 When I Was a Child I Read Books（2012，B649）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与《心智的缺席》《事物的所予》对读（B649）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B649"
+  ],
+  "year_source": "B649",
+  "author_source": "B649",
+  "related_works": [
+    "guanjia",
+    "jiayuan",
+    "jiedu_chuangshiji"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《当我还是个孩子时我读书》",
+    "root": {
+      "label": "2012年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "作者的第三部随笔集"
+      },
+      {
+        "label": "题献",
+        "sub": "兄长大卫·萨默斯"
+      },
+      {
+        "label": "所论",
+        "sub": "科学、宗教、政治与文化"
+      },
+      {
+        "label": "各篇",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

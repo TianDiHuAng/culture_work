@@ -1,0 +1,98 @@
+{
+  "id": "zhi_yuehan_de_biji",
+  "title": "致约翰的笔记",
+  "original_title": "Notes to John",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪20年代",
+  "genre": "日记",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "didion",
+  "author_name": "琼·迪迪安",
+  "year_display": "2025年（身后出版）",
+  "year_sort": 2025,
+  "background": [
+    "Britannica 条目载：2025 年出版了《致约翰的笔记》（Notes to John），一部私密的日记结集，记 1999 至 2002 年间的事，内容是迪迪安与一位精神科医生的谈话——她是在女儿接受酗酒治疗期间开始就诊的；这部遗作广受评论界赞誉，但也有人视之为对隐私的侵犯（B648）。"
+  ],
+  "outline": [
+    "此书是作者 1999—2002 年间的日记（B648）。",
+    "内容是她与一位精神科医生的谈话（B648）。",
+    "2025 年，即作者去世后出版（B648）。",
+    "具体内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "约翰",
+      "identity": "医生",
+      "note": "日记题名中的“约翰”，据条目为作者就诊的精神科医生（B648）"
+    }
+  ],
+  "themes": [
+    "丧失与治疗（B648）。",
+    "日记与隐私（B648）。"
+  ],
+  "influence": [
+    {
+      "text": "《Joan Didion — Encyclopaedia Britannica》（B648）：In 2025, Notes to John, an intimate collection of her journal writings between 1999 and 2002, was published. Containing Didion’s conversations with a psychiatrist whom she had begun seeing as her daughter was being treated for alcoholism, the posthumous book was greeted with much fanfare by critics but was regarded by some as an invasion of privacy.",
+      "source": "B648"
+    },
+    {
+      "text": "Didion’s later works also include South and West (2017), which contains two unpublished excerpts from her notebooks, with the main piece describing a road trip she took through the American South in 1970. Let Me Tell You What I Mean (2021) is a collection of previously published essays. Didion died in 2021 from complications of Parkinson’s disease. In 2025, Notes to John, an intimate collection of her journal writings between 1999 and 2002, was published. Containing Didion’s conversations with a psychiatrist whom she had begun seeing as her daughter was being treated for alcoholism, the posthumous book was greeted with much fanfare by critics but was regarded by some as an invasion of privacy.",
+      "source": "B648"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Notes to John（2025，B648）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可在读完《奇想之年》《蓝夜》之后读（B648）。"
+  },
+  "pending": [
+    "条目未载具体内容，本页多为存目式导读；年表因限于卒年，未列 2025 年。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B648"
+  ],
+  "year_source": "B648",
+  "author_source": "B648",
+  "related_works": [
+    "baise_zhuanji",
+    "benliu_de_he",
+    "gongdao_shu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《致约翰的笔记》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "日记"
+      },
+      {
+        "title": "所记",
+        "text": "1999至2002年"
+      },
+      {
+        "title": "内容",
+        "text": "与精神科医生的谈话"
+      },
+      {
+        "title": "出版",
+        "text": "2025年，遗作"
+      },
+      {
+        "title": "评价",
+        "text": "广受赞誉，亦有隐私之议"
+      }
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "women_zai_zheli_zuo_shenme",
+  "title": "我们在这里做什么？",
+  "original_title": "What Are We Doing Here?",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "luobinxun",
+  "author_name": "玛丽莲·罗宾逊",
+  "year_display": "2018年",
+  "year_sort": 2018,
+  "background": [
+    "Britannica 条目载：罗宾逊继续写作，2018 年出版《我们在这里做什么？》（What Are We Doing Here?），一部据讲稿整理的随笔集，论述把批判性思考让渡给扁平的意识形态与正统原则的代价（B649）。"
+  ],
+  "outline": [
+    "此书是一部据讲稿整理的随笔集（B649）。",
+    "所论是把批判性思考让给扁平意识形态的代价（B649）。",
+    "各篇内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "罗宾逊",
+      "identity": "作者",
+      "note": "2016 年退休后继续写作（B649）"
+    }
+  ],
+  "themes": [
+    "批判性思考（B649）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Marilynne Robinson — Encyclopaedia Britannica》（B649）：She continued to write, and in 2018 she published What Are We Doing Here?, a collection of essays based on lectures that address the cost of ceding critical thought to flat ideologies and orthodox principles. In 2024 Robinson published Reading Genesis, a learned, riveting interpretation of the first book of the Bible.",
+      "source": "B649"
+    },
+    {
+      "text": "Robinson began teaching in the M.F.A. program at the University of Iowa in 1989 and became a member of the faculty of the Iowa Writers’ Workshop in 1991. After 25 years, she retired as the F. Wendell Miller Professor in 2016, assuming the title of professor emerita. She continued to write, and in 2018 she published What Are We Doing Here?, a collection of essays based on lectures that address the cost of ceding critical thought to flat ideologies and orthodox principles. In 2024 Robinson published Reading Genesis, a learned, riveting interpretation of the first book of the Bible.",
+      "source": "B649"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 What Are We Doing Here?（2018，B649）。"
+    ],
+    "order": "可与《事物的所予》对读（B649）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B649"
+  ],
+  "year_source": "B649",
+  "author_source": "B649",
+  "related_works": [
+    "dang_wo_haishi",
+    "guanjia",
+    "jiayuan"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《我们在这里做什么？》",
+    "root": {
+      "label": "2018年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "随笔集"
+      },
+      {
+        "label": "由来",
+        "sub": "据讲稿整理"
+      },
+      {
+        "label": "所论",
+        "sub": "批判性思考让位于教条"
+      },
+      {
+        "label": "各篇",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

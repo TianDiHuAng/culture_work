@@ -1,0 +1,96 @@
+{
+  "id": "hengli_zhihou",
+  "title": "亨利之后",
+  "original_title": "After Henry（另版题 Sentimental Journeys）",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "didion",
+  "author_name": "琼·迪迪安",
+  "year_display": "1992年",
+  "year_sort": 1992,
+  "background": [
+    "Britannica 条目载：构成《亨利之后》（After Henry，1992；另版题 Sentimental Journeys）一书的随笔，以建制派内部的衰败为主题（B648）。"
+  ],
+  "outline": [
+    "此书是一部随笔集（B648）。",
+    "书中随笔以建制内部的衰败为主题（B648）。",
+    "各篇内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "迪迪安",
+      "identity": "作者",
+      "note": "此书属其政治题材的非虚构作品（B648）"
+    }
+  ],
+  "themes": [
+    "建制内部的衰败（B648）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Joan Didion — Encyclopaedia Britannica》（B648）：In Salvador (1983) she covered the civil war in El Salvador, and in Miami (1987) she examined the city’s cultural and political history, including its ties to Cuba. The inner decay of the Establishment is a major theme of the essays constituting the volume After Henry (1992; also published as Sentimental Journeys). Her essays on U.S. politics, including the presidential election of 2000, were collected in Political Fictions (2001). In 2002 the collection won a George Polk Award, which honors excellence in investigative journalism.",
+      "source": "B648"
+    },
+    {
+      "text": "The White Album secured Didion’s reputation as one of the premier voices in modern American literature. Her next works of nonfiction, however, turned from the subjects of California and counterculture to that of domestic and international politics.",
+      "source": "B648"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 After Henry（1992；另版题 Sentimental Journeys，B648）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可接《政治小说》阅读（B648）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B648"
+  ],
+  "year_source": "B648",
+  "author_source": "B648",
+  "related_works": [
+    "baise_zhuanji",
+    "benliu_de_he",
+    "gongdao_shu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《亨利之后》",
+    "root": {
+      "label": "1992年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "随笔集"
+      },
+      {
+        "label": "主题",
+        "sub": "建制内部的衰败"
+      },
+      {
+        "label": "另题",
+        "sub": "《感伤之旅》"
+      },
+      {
+        "label": "各篇",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

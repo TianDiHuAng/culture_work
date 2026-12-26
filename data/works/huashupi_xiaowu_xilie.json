@@ -1,0 +1,101 @@
+{
+  "id": "huashupi_xiaowu_xilie",
+  "title": "桦树皮小屋系列",
+  "original_title": "The Birchbark House 系列（1999—2016）",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "系列小说（儿童）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "erdeliqi",
+  "author_name": "路易丝·厄德里奇",
+  "year_display": "1999—2016年",
+  "year_sort": 1999,
+  "background": [
+    "Britannica 条目载：厄德里奇还写诗、短篇与儿童书，其中包括开启了系列的《桦树皮小屋》（The Birchbark House，1999），系列另有 The Game of Silence（2005）、The Porcupine Year（2008）、Chickadee（2012）与 Makoons（2016）（B650）。"
+  ],
+  "outline": [
+    "这是一个由《桦树皮小屋》开启的儿童书系列（B650）。",
+    "系列另有四种续作，2005 至 2016 年出版（B650）。",
+    "各卷情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "厄德里奇",
+      "identity": "作者",
+      "note": "此系列为其儿童书（B650）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅列各卷书名与年份。"
+  ],
+  "influence": [
+    {
+      "text": "《Louise Erdrich — Encyclopaedia Britannica》（B650）：Erdrich has also written poetry, short stories, and children’s books, including The Birchbark House (1999), which launched a series: The Game of Silence (2005), The Porcupine Year (2008), Chickadee (2012), and Makoons (2016). Her memoir The Blue Jay’s Dance: A Birth Year (1995) is a meditation on her experience of pregnancy, motherhood, and writing.",
+      "source": "B650"
+    },
+    {
+      "text": "Erdrich has also written poetry, short stories, and children’s books, including The Birchbark House (1999), which launched a series: The Game of Silence (2005), The Porcupine Year (2008), Chickadee (2012), and Makoons (2016). Her memoir The Blue Jay’s Dance: A Birth Year (1995) is a meditation on her experience of pregnancy, motherhood, and writing.",
+      "source": "B650"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载各卷内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Birchbark House 及续作四种（1999—2016，B650）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与其成人小说对读（B650）。"
+  },
+  "pending": [
+    "本页为系列页；各卷中译名除通行译名外为直译暂拟。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B650"
+  ],
+  "year_source": "B650",
+  "author_source": "B650",
+  "related_works": [
+    "aiyao",
+    "bingguo_gong",
+    "dashi_tufu_gechang_julebu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "桦树皮小屋系列",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "儿童小说系列"
+      },
+      {
+        "title": "首部",
+        "text": "《桦树皮小屋》（The Birchbark House，1999）"
+      },
+      {
+        "title": "续作",
+        "text": "《沉默的游戏》（The Game of Silence，2005）"
+      },
+      {
+        "title": "续作",
+        "text": "《豪猪之年》（The Porcupine Year，2008）"
+      },
+      {
+        "title": "续作",
+        "text": "《山雀》（Chickadee，2012）、《小熊》（Makoons，2016）"
+      },
+      {
+        "title": "作者",
+        "text": "厄德里奇另写有诗歌与短篇，条目未列书名"
+      }
+    ]
+  }
+}

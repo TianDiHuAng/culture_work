@@ -1,0 +1,101 @@
+{
+  "id": "yadang_zhi_si",
+  "title": "亚当之死",
+  "original_title": "The Death of Adam",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "luobinxun",
+  "author_name": "玛丽莲·罗宾逊",
+  "year_display": "1998年",
+  "year_sort": 1998,
+  "background": [
+    "Britannica 条目载：在《母亲国度》之后近十年，罗宾逊出版了题为《亚当之死》（The Death of Adam，1998）的学术随笔集，挑战对约翰·加尔文、查尔斯·达尔文等历史人物的通行看法，并提出关于人应当如何生活的哲学与伦理问题（B649）。"
+  ],
+  "outline": [
+    "这是一部学术随笔集（B649）。",
+    "书中挑战对加尔文、达尔文等人的通行看法（B649）。",
+    "各篇内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "约翰·加尔文",
+      "identity": "被讨论的人物",
+      "note": "其通行看法受到挑战（B649）"
+    },
+    {
+      "name": "查尔斯·达尔文",
+      "identity": "被讨论的人物",
+      "note": "其通行看法受到挑战（B649）"
+    }
+  ],
+  "themes": [
+    "如何生活的哲学与伦理问题（B649）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Marilynne Robinson — Encyclopaedia Britannica》（B649）：Nearly a decade after Mother Country, Robinson published a book of scholarly essays titled The Death of Adam (1998), which challenged the accepted views of historical figures such as John Calvin and Charles Darwin and raised philosophical and ethical questions on how to live.",
+      "source": "B649"
+    },
+    {
+      "text": "While on sabbatical in England, Robinson came across a newspaper article on the Sellafield complex, a government-run nuclear reprocessing plant in northern England, and the damage it caused to the environment and to the health of its workers and the nearby community. She wrote an angry but reasoned article for Harper’s Magazine in response, and she extended the discussion in her first nonfiction book, Mother Country: Britain, the Welfare State, and Nuclear Pollution (1989). The work was a finalist for the National Book Award. Nearly a decade after Mother Country, Robinson published a book of scholarly essays titled The Death of Adam (1998), which challenged the accepted views of historical figures such as John Calvin and Charles Darwin and raised philosophical and ethical questions on how to live.",
+      "source": "B649"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Death of Adam（1998，B649）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与《心智的缺席》对读（B649）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B649"
+  ],
+  "year_source": "B649",
+  "author_source": "B649",
+  "related_works": [
+    "dang_wo_haishi",
+    "guanjia",
+    "jiayuan"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《亚当之死》",
+    "root": {
+      "label": "1998年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "学术随笔集"
+      },
+      {
+        "label": "所驳",
+        "sub": "驳加尔文、达尔文的旧说"
+      },
+      {
+        "label": "所问",
+        "sub": "人应当如何生活"
+      },
+      {
+        "label": "各篇",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

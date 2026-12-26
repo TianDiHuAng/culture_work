@@ -1,0 +1,92 @@
+{
+  "id": "laluosi",
+  "title": "拉罗斯",
+  "original_title": "LaRose",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "erdeliqi",
+  "author_name": "路易丝·厄德里奇",
+  "year_display": "2016年",
+  "year_sort": 2016,
+  "background": [
+    "Britannica 条目载：《拉罗斯》（LaRose，2016）通过一个男孩的故事探究悲剧、哀恸与奥吉布瓦传统——他的父亲误杀邻居的儿子后，父母把他送给邻家（B650）。"
+  ],
+  "outline": [
+    "此书 2016 年出版（B650）。",
+    "故事的缘起是父亲误杀了邻人之子（B650）。",
+    "男孩被父母送给邻家（B650）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "拉罗斯",
+      "identity": "主人公",
+      "note": "被父母送给邻家的男孩；名字据书名（B650）"
+    }
+  ],
+  "themes": [
+    "悲剧与哀恸（B650）。",
+    "奥吉布瓦传统（B650）。"
+  ],
+  "influence": [
+    {
+      "text": "《Louise Erdrich — Encyclopaedia Britannica》（B650）：Erdrich’s next few novels varied between familiar and new subjects, although she more frequently addressed current events and modern Native history in her works. LaRose (2016) investigates tragedy, grief, and Ojibwe tradition through the story of a boy whose parents give him to their neighbor’s family after his father accidentally shoots the neighbor’s son.",
+      "source": "B650"
+    },
+    {
+      "text": "“In every one of [my] books, there has to be someone telling a story. It’s almost a rule that I didn’t know I made for myself—someone breaks out in story. To me that’s the true essence of the work I’m doing.” —Louise Erdrich, 2017",
+      "source": "B650"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 LaRose（2016，B650）。"
+    ],
+    "order": "可与《圆屋》《守夜人》对读（B650）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B650"
+  ],
+  "year_source": "B650",
+  "author_source": "B650",
+  "related_works": [
+    "aiyao",
+    "bingguo_gong",
+    "dashi_tufu_gechang_julebu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《拉罗斯》",
+    "steps": [
+      {
+        "title": "出版",
+        "text": "2016年"
+      },
+      {
+        "title": "缘起",
+        "text": "父亲误杀邻人之子"
+      },
+      {
+        "title": "所为",
+        "text": "父母把孩子送给邻家"
+      },
+      {
+        "title": "所探",
+        "text": "悲剧、哀恸与奥吉布瓦传统"
+      }
+    ]
+  }
+}

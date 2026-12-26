@@ -1,0 +1,95 @@
+{
+  "id": "muqin_guodu",
+  "title": "母亲国度：英国、福利国家与核污染",
+  "original_title": "Mother Country: Britain, the Welfare State, and Nuclear Pollution",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "论著",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "luobinxun",
+  "author_name": "玛丽莲·罗宾逊",
+  "year_display": "1989年",
+  "year_sort": 1989,
+  "background": [
+    "Britannica 条目载：在英国休假的罗宾逊读到一篇关于塞拉菲尔德综合设施——英格兰北部一家政府经营的核后处理厂——及其对环境、工人健康与附近社区造成损害的报道，愤怒而有条理地为《哈泼斯杂志》写了文章，并在第一部非虚构《母亲国度：英国、福利国家与核污染》（Mother Country: Britain, the Welfare State, and Nuclear Pollution，1989）中展开讨论（B649）。",
+    "该书入围美国国家图书奖（B649）。"
+  ],
+  "outline": [
+    "此书是作者的第一部非虚构（B649）。",
+    "它由一篇关于塞拉菲尔德核处理厂的报道引发（B649）。",
+    "入围美国国家图书奖（B649）。",
+    "具体内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "罗宾逊",
+      "identity": "作者",
+      "note": "因读到核处理厂的报道而写此书（B649）"
+    }
+  ],
+  "themes": [
+    "核污染与其代价（B649）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Marilynne Robinson — Encyclopaedia Britannica》（B649）：She wrote an angry but reasoned article for Harper’s Magazine in response, and she extended the discussion in her first nonfiction book, Mother Country: Britain, the Welfare State, and Nuclear Pollution (1989). The work was a finalist for the National Book Award.",
+      "source": "B649"
+    },
+    {
+      "text": "While on sabbatical in England, Robinson came across a newspaper article on the Sellafield complex, a government-run nuclear reprocessing plant in northern England, and the damage it caused to the environment and to the health of its workers and the nearby community. She wrote an angry but reasoned article for Harper’s Magazine in response, and she extended the discussion in her first nonfiction book, Mother Country: Britain, the Welfare State, and Nuclear Pollution (1989). The work was a finalist for the National Book Award. Nearly a decade after Mother Country, Robinson published a book of scholarly essays titled The Death of Adam (1998), which challenged the accepted views of historical figures such as John Calvin and Charles Darwin and raised philosophical and ethical questions on how to live.",
+      "source": "B649"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Mother Country: Britain, the Welfare State, and Nuclear Pollution（1989，B649）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与《亚当之死》对读，见其早期非虚构（B649）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B649"
+  ],
+  "year_source": "B649",
+  "author_source": "B649",
+  "related_works": [
+    "dang_wo_haishi",
+    "guanjia",
+    "jiayuan"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《母亲国度》",
+    "steps": [
+      {
+        "title": "缘起",
+        "text": "英国塞拉菲尔德核处理厂"
+      },
+      {
+        "title": "所写",
+        "text": "对环境与居民健康的损害"
+      },
+      {
+        "title": "体裁",
+        "text": "作者第一部非虚构"
+      },
+      {
+        "title": "荣誉",
+        "text": "入围美国国家图书奖"
+      }
+    ]
+  }
+}

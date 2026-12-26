@@ -1,0 +1,98 @@
+{
+  "id": "shiwu_de_suoyu",
+  "title": "事物的所予",
+  "original_title": "The Givenness of Things",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "luobinxun",
+  "author_name": "玛丽莲·罗宾逊",
+  "year_display": "2015年",
+  "year_sort": 2015,
+  "background": [
+    "Britannica 条目载：《事物的所予》（The Givenness of Things，2015）与《当我还是个孩子时我读书》一道继续讨论科学、宗教、政治与文化（B649）。",
+    "2012 年的颁奖礼上与罗宾逊相识后数年，奥巴马对她作了一次访谈，刊于《纽约书评》，谈到此书所探讨的题目，尤其是“恐惧”一章与恐惧在 2016 年总统竞选期间分裂的政治氛围中所起的作用（B649）。"
+  ],
+  "outline": [
+    "此书是一部随笔集，2015 年出版（B649）。",
+    "书中有一章题为“恐惧”（B649）。",
+    "各篇内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "贝拉克·奥巴马",
+      "identity": "访谈者",
+      "note": "与罗宾逊对谈，谈及此书（B649）"
+    }
+  ],
+  "themes": [
+    "恐惧与政治（B649）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Marilynne Robinson — Encyclopaedia Britannica》（B649）：During their conversation, he addressed some of the topics Robinson explored in The Givenness of Things, particularly the chapter “Fear” and the role of fear in the divisive political climate during the 2016 presidential campaign.",
+      "source": "B649"
+    },
+    {
+      "text": "She continued the discussion on science, religion, politics, and culture with When I Was a Child I Read Books (2012) and The Givenness of Things (2015).",
+      "source": "B649"
+    },
+    {
+      "text": "In 2012 Robinson was awarded the National Humanities Medal for “her grace and intelligence in writing.” A few years after meeting Robinson at the awards ceremony, U.S. Pres. Barack Obama conducted an interview with Robinson that appeared in The New York Review of Books. During their conversation, he addressed some of the topics Robinson explored in The Givenness of Things, particularly the chapter “Fear” and the role of fear in the divisive political climate during the 2016 presidential campaign.",
+      "source": "B649"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Givenness of Things（2015，B649）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与《当我还是个孩子时我读书》《我们在这里做什么？》对读（B649）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B649"
+  ],
+  "year_source": "B649",
+  "author_source": "B649",
+  "related_works": [
+    "dang_wo_haishi",
+    "guanjia",
+    "jiayuan"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《事物的所予》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "随笔集"
+      },
+      {
+        "title": "出版",
+        "text": "2015年"
+      },
+      {
+        "title": "一章",
+        "text": "题为“恐惧”"
+      },
+      {
+        "title": "所论",
+        "text": "恐惧在分裂的政治氛围中"
+      }
+    ]
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "rang_wo_gaosu_ni",
+  "title": "让我告诉你我的意思",
+  "original_title": "Let Me Tell You What I Mean",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪20年代",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "didion",
+  "author_name": "琼·迪迪安",
+  "year_display": "2021年",
+  "year_sort": 2021,
+  "background": [
+    "Britannica 条目载：《让我告诉你我的意思》（Let Me Tell You What I Mean，2021）是一部此前已发表随笔的结集（B648）。"
+  ],
+  "outline": [
+    "此书是已发表随笔的结集，2021 年出版（B648）。",
+    "各篇内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "迪迪安",
+      "identity": "作者",
+      "note": "此书出版于她去世之年（B648）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅列书名、年份与性质。"
+  ],
+  "influence": [
+    {
+      "text": "《Joan Didion — Encyclopaedia Britannica》（B648）：Didion’s later works also include South and West (2017), which contains two unpublished excerpts from her notebooks, with the main piece describing a road trip she took through the American South in 1970. Let Me Tell You What I Mean (2021) is a collection of previously published essays.",
+      "source": "B648"
+    },
+    {
+      "text": "Didion’s later works also include South and West (2017), which contains two unpublished excerpts from her notebooks, with the main piece describing a road trip she took through the American South in 1970. Let Me Tell You What I Mean (2021) is a collection of previously published essays. Didion died in 2021 from complications of Parkinson’s disease. In 2025, Notes to John, an intimate collection of her journal writings between 1999 and 2002, was published. Containing Didion’s conversations with a psychiatrist whom she had begun seeing as her daughter was being treated for alcoholism, the posthumous book was greeted with much fanfare by critics but was regarded by some as an invasion of privacy.",
+      "source": "B648"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Let Me Tell You What I Mean（2021，B648）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与《白色专辑》《向伯利恒跋涉》对读（B648）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B648"
+  ],
+  "year_source": "B648",
+  "author_source": "B648",
+  "related_works": [
+    "baise_zhuanji",
+    "benliu_de_he",
+    "gongdao_shu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《让我告诉你我的意思》",
+    "root": {
+      "label": "2021年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "随笔集"
+      },
+      {
+        "label": "所收",
+        "sub": "此前已发表的随笔"
+      },
+      {
+        "label": "年份",
+        "sub": "作者去世之年"
+      },
+      {
+        "label": "各篇",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

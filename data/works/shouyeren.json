@@ -1,0 +1,97 @@
+{
+  "id": "shouyeren",
+  "title": "守夜人",
+  "original_title": "The Night Watchman",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪20年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "erdeliqi",
+  "author_name": "路易丝·厄德里奇",
+  "year_display": "2020年",
+  "year_sort": 2020,
+  "background": [
+    "Britannica 条目载：厄德里奇的外祖父帕特里克·古尔诺是 1950 年代的部落主席，他是《守夜人》（The Night Watchman，2020）的灵感来源（B650）。",
+    "此书跟随北达科他州一个孤立的小社区，写它如何努力反抗一项国会决议——该决议要迫使原住民部落同化并放弃土地，从而终止部落建制；2021 年此书获普利策小说奖（B650）。"
+  ],
+  "outline": [
+    "此书的灵感来自作者的外祖父、1950 年代的部落主席（B650）。",
+    "写一个小社区反抗终止部落建制的国会决议（B650）。",
+    "2021 年获普利策小说奖（B650）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "帕特里克·古尔诺",
+      "identity": "灵感来源",
+      "note": "作者的外祖父，1950 年代的部落主席（B650）"
+    }
+  ],
+  "themes": [
+    "部落的存续与土地（B650）。",
+    "同化的压力（B650）。"
+  ],
+  "influence": [
+    {
+      "text": "《Louise Erdrich — Encyclopaedia Britannica》（B650）：Erdrich’s maternal grandfather, Patrick Gourneau, a tribal chairman in the 1950s, was the inspiration for The Night Watchman. The book follows a small isolated community in North Dakota and its efforts to fight a congressional resolution to terminate Native tribes by forcing them to assimilate and give up their land. In 2021 The Night Watchman won the Pulitzer Prize for fiction.",
+      "source": "B650"
+    },
+    {
+      "text": "Louise Erdrich (born June 7, 1954, Little Falls, Minnesota, U.S.) is an American author whose principal subject is the Ojibwe people of the northern Midwest. Among her acclaimed novels are The Round House (2012; winner of the National Book Award) and The Night Watchman (2020; winner of the Pulitzer Prize for fiction).",
+      "source": "B650"
+    },
+    {
+      "text": "（图注）Louise Erdrich in Minneapolis, 2010Since her first novel, Love Medicine (1984), Louise Erdrich has won the National Book Award (2012), the Pulitzer Prize for fiction (2021), and many other literary honors.",
+      "source": "B650"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Night Watchman（2020，B650）。"
+    ],
+    "order": "可与《圆屋》对读，同为其获奖之作（B650）。"
+  },
+  "pending": [
+    "条目未载具体情节，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B650"
+  ],
+  "year_source": "B650",
+  "author_source": "B650",
+  "related_works": [
+    "aiyao",
+    "bingguo_gong",
+    "dashi_tufu_gechang_julebu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《守夜人》",
+    "steps": [
+      {
+        "title": "灵感",
+        "text": "作者的部落主席外祖父"
+      },
+      {
+        "title": "所写",
+        "text": "北达科他一个孤立的小社区"
+      },
+      {
+        "title": "所为",
+        "text": "反抗终止部落建制的国会决议"
+      },
+      {
+        "title": "奖项",
+        "text": "2021年普利策小说奖"
+      }
+    ]
+  }
+}

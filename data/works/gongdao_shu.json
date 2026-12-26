@@ -1,0 +1,96 @@
+{
+  "id": "gongdao_shu",
+  "title": "公祷书",
+  "original_title": "A Book of Common Prayer",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "didion",
+  "author_name": "琼·迪迪安",
+  "year_display": "1977年",
+  "year_sort": 1977,
+  "background": [
+    "Britannica 条目载：《公祷书》（A Book of Common Prayer，1977）以生活在虚构的中美洲国家博卡格兰德的两个美国女人为中心（B648）。"
+  ],
+  "outline": [
+    "此书以两个美国女人为中心（B648）。",
+    "故事发生在虚构的中美洲国家博卡格兰德（Boca Grande）（B648）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "两个美国女人",
+      "identity": "主人公",
+      "note": "生活在博卡格兰德，条目未载姓名（B648）"
+    }
+  ],
+  "themes": [
+    "条目未载主题细节，待核。",
+    "美国人在中美洲（B648）。"
+  ],
+  "influence": [
+    {
+      "text": "《Joan Didion — Encyclopaedia Britannica》（B648）：Didion also continued to write fiction. Her short novel Play It as It Lays (1970) tells in fragments the story of a troubled young actress as she aimlessly drives the freeways and desert byroads of California and Nevada. A Book of Common Prayer (1977) centers on two American women living in the fictional Central American country of Boca Grande. Set in the 1970s, Democracy (1984) features a protagonist whose father is a murderer and husband is a senator and failed presidential candidate.",
+      "source": "B648"
+    },
+    {
+      "text": "The Last Thing He Wanted (1996; film 2020) follows a reporter for The Washington Post as she becomes embroiled in her father’s arms deal with Nicaraguan contras. Upon the book’s publication, The New York Times said of Didion’s novels, “What remains constant…is the marvelous notation of disaffection and despair, which recalls Ms. Didion’s work as an essayist and reporter, where dark detail, understatement and intelligence work their astonishing magic.”",
+      "source": "B648"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 A Book of Common Prayer（1977，B648）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与《民主》《顺其自然》对读（B648）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B648"
+  ],
+  "year_source": "B648",
+  "author_source": "B648",
+  "related_works": [
+    "baise_zhuanji",
+    "benliu_de_he",
+    "hengli_zhihou"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《公祷书》",
+    "root": {
+      "label": "1977年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "长篇小说"
+      },
+      {
+        "label": "人物",
+        "sub": "两个美国女人"
+      },
+      {
+        "label": "地点",
+        "sub": "虚构的中美洲国家"
+      },
+      {
+        "label": "情节",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

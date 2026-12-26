@@ -1,0 +1,110 @@
+{
+  "id": "guanjia",
+  "title": "管家",
+  "original_title": "Housekeeping",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "luobinxun",
+  "author_name": "玛丽莲·罗宾逊",
+  "year_display": "1980年",
+  "year_sort": 1980,
+  "background": [
+    "Britannica 条目载：罗宾逊在写博士论文时开始了一场隐喻的试验，它在她 1980 年的第一部小说《管家》（Housekeeping）中占突出地位（B649）。",
+    "条目把它与《基列家书》并列为作者最著名的作品（B649）。"
+  ],
+  "outline": [
+    "故事跟随两个青春期的姐妹——叙述者露丝与露西尔（B649）。",
+    "母亲自杀后，她们在亲戚之间被辗转托付，最终落到漂泊不定的姨妈西尔维手里（B649）。",
+    "此书获海明威基金会/PEN 最佳第一部小说奖，并入围普利策小说奖（B649）。"
+  ],
+  "characters": [
+    {
+      "name": "露丝",
+      "identity": "叙述者",
+      "note": "青春期的姐妹之一（B649）"
+    },
+    {
+      "name": "露西尔",
+      "identity": "露丝的姐妹",
+      "note": "青春期的姐妹之一（B649）"
+    },
+    {
+      "name": "西尔维",
+      "identity": "姨妈",
+      "note": "漂泊不定，最终照顾姐妹俩（B649）"
+    }
+  ],
+  "themes": [
+    "漂泊与安顿（B649）。",
+    "姐妹、亲属与照管（B649）。"
+  ],
+  "influence": [
+    {
+      "text": "《Marilynne Robinson — Encyclopaedia Britannica》（B649）：While working on her Ph.D. dissertation, Robinson began an experiment with metaphors, which figured prominently in her debut novel, Housekeeping (1980). The story follows two adolescent sisters—Ruth, the narrator, and Lucille—who are passed between relatives after their mother dies by suicide and who eventually come into the care of their transient aunt Sylvie. Anatole Broyard’s enthusiastic review for The New York Times ensured the small, unassuming book had an audience. It received the Hemingway Foundation/PEN Award for best first novel and was nominated for the Pulitzer Prize for fiction.",
+      "source": "B649"
+    },
+    {
+      "text": "Marilynne Robinson (born November 26, 1943, Sandpoint, Idaho, U.S.) is an American author known for her graceful language and studied observations on humankind and religion in works of fiction and nonfiction. Her best-known works include her debut novel, Housekeeping (1980), and the Pulitzer Prize-winning Gilead (2004).",
+      "source": "B649"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Housekeeping（1980，B649）。"
+    ],
+    "order": "可与《基列家书》对读，见其相隔多年的两部小说（B649）。"
+  },
+  "pending": [
+    "条目未载更具体的情节，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B649"
+  ],
+  "year_source": "B649",
+  "author_source": "B649",
+  "related_works": [
+    "dang_wo_haishi",
+    "jiayuan",
+    "jiedu_chuangshiji"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《管家》",
+    "cards": [
+      {
+        "title": "地位",
+        "text": "作者的第一部小说，最著名的作品之一"
+      },
+      {
+        "title": "由来",
+        "text": "写博士论文时开始的隐喻试验，在此书中占突出地位"
+      },
+      {
+        "title": "人物",
+        "text": "青春期的姐妹俩——叙述者露丝与露西尔"
+      },
+      {
+        "title": "情节",
+        "text": "母亲自杀后，姐妹俩在亲戚间辗转，最终交由漂泊不定的姨妈西尔维照顾"
+      },
+      {
+        "title": "反响",
+        "text": "阿纳托尔·布罗亚德在《纽约时报》的热情书评使这本朴素的小书有了读者"
+      },
+      {
+        "title": "荣誉",
+        "text": "获海明威基金会/PEN 最佳第一部小说奖，入围普利策小说奖"
+      }
+    ]
+  }
+}

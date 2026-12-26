@@ -1,0 +1,110 @@
+{
+  "id": "jiayuan",
+  "title": "家园",
+  "original_title": "Home",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "luobinxun",
+  "author_name": "玛丽莲·罗宾逊",
+  "year_display": "2008年",
+  "year_sort": 2008,
+  "background": [
+    "Britannica 条目载：罗宾逊又以三部小说重访《基列家书》的人物：《家园》（Home，2008）、《莱拉》（Lila，2014）与《杰克》（Jack，2020）（B649）。",
+    "在《家园》中，她把注意力转向约翰·埃姆斯的挚友、前长老会牧师罗伯特·布顿（B649）。"
+  ],
+  "outline": [
+    "布顿的小女儿格洛丽叙述与《基列家书》事件并行的家庭戏剧（B649）。",
+    "她与浪子哥哥杰克回到宽厚的父亲身边（B649）。",
+    "此书广受欢迎，2009 年获奥兰治小说奖（B649）。"
+  ],
+  "characters": [
+    {
+      "name": "罗伯特·布顿",
+      "identity": "中心人物",
+      "note": "前长老会牧师，约翰·埃姆斯的挚友（B649）"
+    },
+    {
+      "name": "格洛丽",
+      "identity": "叙述者",
+      "note": "布顿的小女儿（B649）"
+    },
+    {
+      "name": "杰克",
+      "identity": "格洛丽的哥哥",
+      "note": "回到父亲身边的浪子（B649）"
+    }
+  ],
+  "themes": [
+    "回家与宽恕（B649）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Marilynne Robinson — Encyclopaedia Britannica》（B649）：Robinson revisited the characters of Gilead in three additional novels: Home (2008), Lila (2014), and Jack (2020). In Home she turned her attention to John Ames’s best friend, the former Presbyterian minister Robert Boughton. Boughton’s youngest daughter, Glory, narrates the family drama that occurs alongside the events of Gilead when she and her prodigal brother, Jack, return home to their indulgent father. Home was received enthusiastically and won the Orange Prize for Fiction (later the Women’s Prize for Fiction) in 2009.",
+      "source": "B649"
+    },
+    {
+      "text": "Robinson revisited the characters of Gilead in three additional novels: Home (2008), Lila (2014), and Jack (2020). In Home she turned her attention to John Ames’s best friend, the former Presbyterian minister Robert Boughton. Boughton’s youngest daughter, Glory, narrates the family drama that occurs alongside the events of Gilead when she and her prodigal brother, Jack, return home to their indulgent father. Home was received enthusiastically and won the Orange Prize for Fiction (later the Women’s Prize for Fiction) in 2009. Lila is a prequel to Gilead, telling the story of John Ames’s wife, the eponymous Lila, who appears mostly in passing in earlier works. The novel recounts her hellacious upbringing and the redemption that her poignant marriage gives her. Lila was also well received, winning the 2014 National Book Critics Circle Award. The fourth installment in the series, Jack, is told from the titular character’s perspective and centers on his interracial relationship with a Black woman.",
+      "source": "B649"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Home（2008，B649）。"
+    ],
+    "order": "上承《基列家书》，下接《莱拉》《杰克》（B649）。"
+  },
+  "pending": [
+    "条目未载更具体的情节，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B649"
+  ],
+  "year_source": "B649",
+  "author_source": "B649",
+  "related_works": [
+    "dang_wo_haishi",
+    "guanjia",
+    "jiedu_chuangshiji"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《家园》",
+    "cards": [
+      {
+        "title": "关系",
+        "text": "重访《基列家书》的人物"
+      },
+      {
+        "title": "所写",
+        "text": "约翰·埃姆斯的挚友、前长老会牧师罗伯特·布顿一家"
+      },
+      {
+        "title": "叙述",
+        "text": "布顿的小女儿格洛丽叙述家庭戏剧"
+      },
+      {
+        "title": "情节",
+        "text": "与《基列家书》的事件并行：她与浪子哥哥杰克回到宽厚的父亲身边"
+      },
+      {
+        "title": "反响",
+        "text": "广受欢迎"
+      },
+      {
+        "title": "奖项",
+        "text": "2009 年奥兰治小说奖（后称女性小说奖）"
+      }
+    ]
+  }
+}

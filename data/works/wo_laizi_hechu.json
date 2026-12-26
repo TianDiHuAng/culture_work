@@ -1,0 +1,93 @@
+{
+  "id": "wo_laizi_hechu",
+  "title": "我来自何处",
+  "original_title": "Where I Was From",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "回忆录",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "didion",
+  "author_name": "琼·迪迪安",
+  "year_display": "2003年",
+  "year_sort": 2003,
+  "background": [
+    "Britannica 条目载：晚年的迪迪安转向回忆录写作；《我来自何处》（Where I Was From，2003）向故乡的特质与历史致意（B648）。"
+  ],
+  "outline": [
+    "此书向作者故乡（加州）的特质与历史致意（B648）。",
+    "具体内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "迪迪安",
+      "identity": "作者",
+      "note": "晚年转向回忆录写作（B648）"
+    }
+  ],
+  "themes": [
+    "故乡加州（B648）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Joan Didion — Encyclopaedia Britannica》（B648）：In later years Didion turned to writing memoirs. Where I Was From (2003) pays homage to the peculiarities and history of her home state. After Dunne’s death in 2003, she wrote The Year of Magical Thinking (2005), in which she recounts their marriage and mourns her loss. The memoir won a National Book Award, and Didion adapted it for the stage in 2007. Alongside Slouching Towards Bethlehem and The White Album, it is one of her best-known works.",
+      "source": "B648"
+    },
+    {
+      "text": "One of Didion’s ancestors was part of the Donner party, a group of pioneers who were stranded by a blizzard en route to California in late 1846 and reportedly resorted to cannibalism after their food ran out. Didion’s ancestor, however, had left the party before disaster struck and made her way to California through Oregon. Such stories of the West and of California’s settlement influenced Didion’s nonfiction as much as modern events did.",
+      "source": "B648"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Where I Was From（2003，B648）。"
+    ],
+    "order": "可接《奇想之年》阅读（B648）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B648"
+  ],
+  "year_source": "B648",
+  "author_source": "B648",
+  "related_works": [
+    "baise_zhuanji",
+    "benliu_de_he",
+    "gongdao_shu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《我来自何处》",
+    "root": {
+      "label": "2003年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "回忆录"
+      },
+      {
+        "label": "所写",
+        "sub": "故乡加州的特质与历史"
+      },
+      {
+        "label": "时期",
+        "sub": "晚年转向回忆录"
+      },
+      {
+        "label": "细节",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

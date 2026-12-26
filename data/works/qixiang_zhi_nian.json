@@ -1,0 +1,101 @@
+{
+  "id": "qixiang_zhi_nian",
+  "title": "奇想之年",
+  "original_title": "The Year of Magical Thinking（2007 年改编为舞台剧）",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "回忆录",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "didion",
+  "author_name": "琼·迪迪安",
+  "year_display": "2005年",
+  "year_sort": 2005,
+  "background": [
+    "Britannica 条目载：丈夫邓恩 2003 年去世后，迪迪安写了《奇想之年》（The Year of Magical Thinking，2005），追述他们的婚姻并哀悼自己的损失；这部回忆录获美国国家图书奖，2007 年她把它改编为舞台剧（B648）。",
+    "它与《向伯利恒跋涉》《白色专辑》并列为她最著名的作品（B648）。"
+  ],
+  "outline": [
+    "此书是作者的回忆录（B648）。",
+    "书中追述她与邓恩的婚姻，并哀悼他的去世（B648）。",
+    "获美国国家图书奖，2007 年由作者改编为舞台剧（B648）。",
+    "具体内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "约翰·格雷戈里·邓恩",
+      "identity": "作者的丈夫",
+      "note": "2003 年去世，此书即为哀悼他而作（B648）"
+    }
+  ],
+  "themes": [
+    "哀悼与丧失（B648）。",
+    "婚姻的追述（B648）。"
+  ],
+  "influence": [
+    {
+      "text": "《Joan Didion — Encyclopaedia Britannica》（B648）：In later years Didion turned to writing memoirs. Where I Was From (2003) pays homage to the peculiarities and history of her home state. After Dunne’s death in 2003, she wrote The Year of Magical Thinking (2005), in which she recounts their marriage and mourns her loss. The memoir won a National Book Award, and Didion adapted it for the stage in 2007. Alongside Slouching Towards Bethlehem and The White Album, it is one of her best-known works.",
+      "source": "B648"
+    },
+    {
+      "text": "（图注）Opening night of The Year of Magical ThinkingDirector David Hare (left), writer Joan Didion (center), and actress Vanessa Redgrave during a curtain call on opening night of The Year of Magical Thinking, a play adapted from Didion's 2005 memoir, at the Booth Theatre in New York City, March 29, 2007.",
+      "source": "B648"
+    },
+    {
+      "text": "She again visited tragedy and loss in Blue Nights (2011), a memoir in which she attempted to come to terms with the death of her daughter, who had died of pancreatitis and septic shock at age 39 in 2005.",
+      "source": "B648"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Year of Magical Thinking（2005；舞台剧 2007，B648）。"
+    ],
+    "order": "可与《蓝夜》连读，一写丧夫，一写丧女（B648）。"
+  },
+  "pending": [
+    "条目未载具体内容，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B648"
+  ],
+  "year_source": "B648",
+  "author_source": "B648",
+  "related_works": [
+    "baise_zhuanji",
+    "benliu_de_he",
+    "gongdao_shu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《奇想之年》",
+    "steps": [
+      {
+        "title": "缘起",
+        "text": "2003年丈夫去世"
+      },
+      {
+        "title": "所写",
+        "text": "追述婚姻、哀悼亡夫"
+      },
+      {
+        "title": "奖项",
+        "text": "美国国家图书奖"
+      },
+      {
+        "title": "改编",
+        "text": "2007年舞台剧"
+      },
+      {
+        "title": "地位",
+        "text": "最著名的作品之一"
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "nanfang_yu_xifang",
+  "title": "南方与西方",
+  "original_title": "South and West",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "didion",
+  "author_name": "琼·迪迪安",
+  "year_display": "2017年",
+  "year_sort": 2017,
+  "background": [
+    "Britannica 条目载：《南方与西方》（South and West，2017）收有两段此前未刊的笔记本摘录，其中主要的一篇写她 1970 年穿越美国南方的公路旅行（B648）。"
+  ],
+  "outline": [
+    "此书收两段未刊的笔记（B648）。",
+    "主要的一篇写 1970 年的美国南方之行（B648）。",
+    "其余内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "迪迪安",
+      "identity": "作者",
+      "note": "此书为其晚年作品（B648）"
+    }
+  ],
+  "themes": [
+    "美国南方（B648）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Joan Didion — Encyclopaedia Britannica》（B648）：Didion’s later works also include South and West (2017), which contains two unpublished excerpts from her notebooks, with the main piece describing a road trip she took through the American South in 1970. Let Me Tell You What I Mean (2021) is a collection of previously published essays.",
+      "source": "B648"
+    },
+    {
+      "text": "Didion’s later works also include South and West (2017), which contains two unpublished excerpts from her notebooks, with the main piece describing a road trip she took through the American South in 1970. Let Me Tell You What I Mean (2021) is a collection of previously published essays. Didion died in 2021 from complications of Parkinson’s disease. In 2025, Notes to John, an intimate collection of her journal writings between 1999 and 2002, was published. Containing Didion’s conversations with a psychiatrist whom she had begun seeing as her daughter was being treated for alcoholism, the posthumous book was greeted with much fanfare by critics but was regarded by some as an invasion of privacy.",
+      "source": "B648"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 South and West（2017，B648）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与《白色专辑》对读，同见其对美国的观察（B648）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B648"
+  ],
+  "year_source": "B648",
+  "author_source": "B648",
+  "related_works": [
+    "baise_zhuanji",
+    "benliu_de_he",
+    "gongdao_shu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《南方与西方》",
+    "root": {
+      "label": "2017年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "笔记摘录"
+      },
+      {
+        "label": "所收",
+        "sub": "两段未刊笔记"
+      },
+      {
+        "label": "主篇",
+        "sub": "1970年穿越美国南方之行"
+      },
+      {
+        "label": "细节",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

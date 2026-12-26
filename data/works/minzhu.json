@@ -1,0 +1,91 @@
+{
+  "id": "minzhu",
+  "title": "民主",
+  "original_title": "Democracy",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "didion",
+  "author_name": "琼·迪迪安",
+  "year_display": "1984年",
+  "year_sort": 1984,
+  "background": [
+    "Britannica 条目载：以 1970 年代为背景的《民主》（Democracy，1984）的主人公，父亲是杀人犯，丈夫是参议员和竞选失败的总统候选人（B648）。"
+  ],
+  "outline": [
+    "故事设于 1970 年代（B648）。",
+    "主人公的父亲是杀人犯，丈夫是参议员与失败的总统候选人（B648）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "主人公",
+      "identity": "中心人物",
+      "note": "其父是杀人犯，其夫是参议员与竞选失败的总统候选人，条目未载姓名（B648）"
+    }
+  ],
+  "themes": [
+    "条目未载主题细节，待核。",
+    "政治与家庭（B648）。"
+  ],
+  "influence": [
+    {
+      "text": "《Joan Didion — Encyclopaedia Britannica》（B648）：Didion also continued to write fiction. Her short novel Play It as It Lays (1970) tells in fragments the story of a troubled young actress as she aimlessly drives the freeways and desert byroads of California and Nevada. A Book of Common Prayer (1977) centers on two American women living in the fictional Central American country of Boca Grande. Set in the 1970s, Democracy (1984) features a protagonist whose father is a murderer and husband is a senator and failed presidential candidate.",
+      "source": "B648"
+    },
+    {
+      "text": "The Last Thing He Wanted (1996; film 2020) follows a reporter for The Washington Post as she becomes embroiled in her father’s arms deal with Nicaraguan contras. Upon the book’s publication, The New York Times said of Didion’s novels, “What remains constant…is the marvelous notation of disaffection and despair, which recalls Ms. Didion’s work as an essayist and reporter, where dark detail, understatement and intelligence work their astonishing magic.”",
+      "source": "B648"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Democracy（1984，B648）。"
+    ],
+    "order": "可与《公祷书》《他最不想要的》对读（B648）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B648"
+  ],
+  "year_source": "B648",
+  "author_source": "B648",
+  "related_works": [
+    "baise_zhuanji",
+    "benliu_de_he",
+    "gongdao_shu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《民主》",
+    "steps": [
+      {
+        "title": "背景",
+        "text": "20世纪70年代"
+      },
+      {
+        "title": "主人公",
+        "text": "其父是杀人犯"
+      },
+      {
+        "title": "其夫",
+        "text": "参议员、竞选总统未成"
+      },
+      {
+        "title": "情节",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

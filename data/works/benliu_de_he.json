@@ -1,0 +1,98 @@
+{
+  "id": "benliu_de_he",
+  "title": "奔流的河",
+  "original_title": "Run River",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "didion",
+  "author_name": "琼·迪迪安",
+  "year_display": "1963年",
+  "year_sort": 1963,
+  "background": [
+    "Britannica 条目载：在这一时期迪迪安写出了第一部小说《奔流的河》（Run River，1963），写一个加州家庭的解体（B648）。",
+    "1977 年她告诉《巴黎评论》，这部小说还是 150 页的未完成稿时曾有 12 家出版社拒绝；最终由出版商伊万·奥博伦斯基接受，付了 1000 美元预付金，使她得以从《时尚》的工作中抽出两个月完成书稿（B648）。"
+  ],
+  "outline": [
+    "此书是作者的第一部小说（B648）。",
+    "它写一个加州家庭的解体（B648）。",
+    "作者自称对己最严，说“所以后半部比前半部好”（B648）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "伊万·奥博伦斯基",
+      "identity": "出版商",
+      "note": "接受此书并预付 1000 美元（B648）"
+    }
+  ],
+  "themes": [
+    "家庭的解体（B648）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Joan Didion — Encyclopaedia Britannica》（B648）：During this period Didion wrote her first novel, Run River (1963), which examines the disintegration of a California family. In 1977 Didion told The Paris Review that 12 publishers passed on the novel while it was a 150-page work in progress. It was finally picked up by publisher Ivan Obolensky, who gave her a $1,000 advance, allowing Didion to take two months off from her job at Vogue to finish the manuscript.",
+      "source": "B648"
+    },
+    {
+      "text": "During this period Didion wrote her first novel, Run River (1963), which examines the disintegration of a California family. In 1977 Didion told The Paris Review that 12 publishers passed on the novel while it was a 150-page work in progress. It was finally picked up by publisher Ivan Obolensky, who gave her a $1,000 advance, allowing Didion to take two months off from her job at Vogue to finish the manuscript. Always her own toughest critic, Didion told The Paris Review, “That’s why the last half is better than the first half.”",
+      "source": "B648"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Run River（1963，B648）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与《顺其自然》对读，见其加州题材的小说（B648）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B648"
+  ],
+  "year_source": "B648",
+  "author_source": "B648",
+  "related_works": [
+    "baise_zhuanji",
+    "gongdao_shu",
+    "hengli_zhihou"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《奔流的河》",
+    "root": {
+      "label": "1963年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "作者第一部小说"
+      },
+      {
+        "label": "所写",
+        "sub": "一个加州家庭的解体"
+      },
+      {
+        "label": "退稿",
+        "sub": "曾有12家出版社拒稿"
+      },
+      {
+        "label": "预付",
+        "sub": "一千美元"
+      }
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "baise_zhuanji",
+  "title": "白色专辑",
+  "original_title": "The White Album",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "didion",
+  "author_name": "琼·迪迪安",
+  "year_display": "1979年",
+  "year_sort": 1979,
+  "background": [
+    "Britannica 条目载：在第二部文集《白色专辑》（The White Album，1979）中，迪迪安继续她对动荡的 1960 年代的分析（B648）。",
+    "此书奠定了她作为现代美国文学首要声音之一的声誉（B648）。"
+  ],
+  "outline": [
+    "话题包括妇女运动、学生抗议运动、美国购物商场的兴起、胡佛水坝的修建与好莱坞编剧的处境（B648）。",
+    "书名虽取自披头士 1968 年专辑的俗称，集中却没有一篇谈这支乐队，而是写洛杉矶本地的音乐人（B648）。",
+    "她也写个人经历：长期与偏头痛抗争，以及与丈夫的夏威夷之行（B648）。"
+  ],
+  "characters": [
+    {
+      "name": "迪迪安",
+      "identity": "作者",
+      "note": "在书中也写到自己的偏头痛与婚姻（B648）"
+    }
+  ],
+  "themes": [
+    "动荡的 1960 年代（B648）。",
+    "个人经验与社会剖析的交织（B648）。"
+  ],
+  "influence": [
+    {
+      "text": "《Joan Didion — Encyclopaedia Britannica》（B648）：In a second collection, The White Album (1979), Didion continued her analysis of the turbulent 1960s. Topics include the women’s movement, the student protest movement, the rise of the shopping mall in America, the building of Hoover Dam, and the screenwriter’s experience in Hollywood.",
+      "source": "B648"
+    },
+    {
+      "text": "Although the book’s title comes from the informal one given to the Beatles’ 1968 album The Beatles, none of the essays in the collection discuss the fabled British rock band. Rather, Didion focuses on local musicians such as the controversial Los Angeles-based rock band the Doors.",
+      "source": "B648"
+    },
+    {
+      "text": "The White Album secured Didion’s reputation as one of the premier voices in modern American literature. Her next works of nonfiction, however, turned from the subjects of California and counterculture to that of domestic and international politics.",
+      "source": "B648"
+    },
+    {
+      "text": "Didion also wrote about personal experiences, including her long struggle with migraines and a sojourn to Hawaii, where she and Dunne went “in lieu of filing for divorce.” (The couple remained married.)",
+      "source": "B648"
+    },
+    {
+      "text": "&gt; We tell ourselves stories in order to live.…We look for the sermon in the suicide, for the social or moral lesson in the murder of five. We interpret what we see, select the most workable of the multiple choices. We live entirely, especially if we are writers, by the imposition of a narrative line upon disparate images, by the “ideas” with which we have learned to freeze the shifting phantasmagoria which is our actual experience.",
+      "source": "B648"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The White Album（1979，B648）。"
+    ],
+    "order": "可与《向伯利恒跋涉》对读（B648）。"
+  },
+  "pending": [
+    "条目未载其余各篇内容，本页多为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B648"
+  ],
+  "year_source": "B648",
+  "author_source": "B648",
+  "related_works": [
+    "benliu_de_he",
+    "gongdao_shu",
+    "hengli_zhihou"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《白色专辑》",
+    "cards": [
+      {
+        "title": "地位",
+        "text": "第二部随笔集；题名篇以“我们给自己讲故事是为了活下去”开篇"
+      },
+      {
+        "title": "题旨",
+        "text": "继续对动荡的 1960 年代的分析"
+      },
+      {
+        "title": "话题",
+        "text": "妇女运动、学生抗议运动、美国购物商场的兴起、胡佛水坝的修建、好莱坞编剧的处境"
+      },
+      {
+        "title": "题名",
+        "text": "取自披头士 1968 年专辑的俗称，但集中并无一篇谈这支乐队"
+      },
+      {
+        "title": "所写",
+        "text": "反写洛杉矶本地的音乐人，如颇受争议的摇滚乐队“门户”"
+      },
+      {
+        "title": "私事",
+        "text": "长期偏头痛的困扰，与丈夫“以夏威夷之行代替提出离婚”"
+      }
+    ]
+  }
+}

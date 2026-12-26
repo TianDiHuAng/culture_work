@@ -1,0 +1,93 @@
+{
+  "id": "huozhe_de_shangdi_de_weilai_jiayuan",
+  "title": "活着的上帝的未来家园",
+  "original_title": "Future Home of the Living God",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "长篇小说（反乌托邦）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "erdeliqi",
+  "author_name": "路易丝·厄德里奇",
+  "year_display": "2017年",
+  "year_sort": 2017,
+  "background": [
+    "Britannica 条目载：《活着的上帝的未来家园》（Future Home of the Living God，2017）偏离了作者以往的作品；这部反乌托邦小说以一位孕妇在一场灾难性全球事件之后的挣扎为中心（B650）。"
+  ],
+  "outline": [
+    "这是一部反乌托邦小说，2017 年出版（B650）。",
+    "以一位孕妇在大灾变之后的挣扎为中心（B650）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "孕妇",
+      "identity": "主人公",
+      "note": "在全球性大灾变之后挣扎，条目未载姓名（B650）"
+    }
+  ],
+  "themes": [
+    "大灾变之后的生存（B650）。",
+    "条目未载主题细节，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Louise Erdrich — Encyclopaedia Britannica》（B650）：However, Future Home of the Living God (2017) was a departure from her previous works. The dystopian novel centers on the struggles of a pregnant woman following a catastrophic global event.",
+      "source": "B650"
+    },
+    {
+      "text": "Erdrich’s next few novels varied between familiar and new subjects, although she more frequently addressed current events and modern Native history in her works. LaRose (2016) investigates tragedy, grief, and Ojibwe tradition through the story of a boy whose parents give him to their neighbor’s family after his father accidentally shoots the neighbor’s son. However, Future Home of the Living God (2017) was a departure from her previous works. The dystopian novel centers on the struggles of a pregnant woman following a catastrophic global event.",
+      "source": "B650"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Future Home of the Living God（2017，B650）。",
+      "中译名除通行译名外为直译暂拟，待核。"
+    ],
+    "order": "可与《拉罗斯》对读，见其题材的新变（B650）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B650"
+  ],
+  "year_source": "B650",
+  "author_source": "B650",
+  "related_works": [
+    "aiyao",
+    "bingguo_gong",
+    "dashi_tufu_gechang_julebu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《活着的上帝的未来家园》",
+    "steps": [
+      {
+        "title": "性质",
+        "text": "反乌托邦小说"
+      },
+      {
+        "title": "出版",
+        "text": "2017年"
+      },
+      {
+        "title": "人物",
+        "text": "一位孕妇"
+      },
+      {
+        "title": "背景",
+        "text": "一场全球性的大灾变之后"
+      }
+    ]
+  }
+}

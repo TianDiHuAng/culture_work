@@ -1,0 +1,93 @@
+{
+  "id": "tiancai_nvwang",
+  "title": "甜菜女王",
+  "original_title": "The Beet Queen",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "erdeliqi",
+  "author_name": "路易丝·厄德里奇",
+  "year_display": "1986年",
+  "year_sort": 1986,
+  "background": [
+    "Britannica 条目载：《爱药》开启的四部曲还包括《甜菜女王》（The Beet Queen，1986），写生活在北达科他州虚构小镇阿格斯附近奥吉布瓦保留地内外的原住民家庭，以及他们遇到的白人（B650）。"
+  ],
+  "outline": [
+    "此书是四部曲之一，1986 年出版（B650）。",
+    "情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "厄德里奇",
+      "identity": "作者",
+      "note": "此书属其四部曲（B650）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅载其系列归属与背景。"
+  ],
+  "influence": [
+    {
+      "text": "《Louise Erdrich — Encyclopaedia Britannica》（B650）：That book began a tetralogy that also includes The Beet Queen (1986), Tracks (1988), and The Bingo Palace (1994), about Native families living on or near an Ojibwe reservation in the fictional town of Argus, North Dakota, and the white people they encounter.",
+      "source": "B650"
+    },
+    {
+      "text": "Erdrich’s novels are noted for their depth of characterization; they are peopled by a variety of characters, some of whom appear in multiple stories within her oeuvre. For many of the Native people about whom she writes, contact with white culture brings such elements as alcoholism, Roman Catholicism, and government policies to tear down the Native community, though tradition and loyalty to family and heritage work to counteract these forces.",
+      "source": "B650"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 The Beet Queen（1986，B650）。"
+    ],
+    "order": "上承《爱药》，下接《痕迹》（B650）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B650"
+  ],
+  "year_source": "B650",
+  "author_source": "B650",
+  "related_works": [
+    "aiyao",
+    "bingguo_gong",
+    "dashi_tufu_gechang_julebu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "《甜菜女王》",
+    "root": {
+      "label": "1986年"
+    },
+    "children": [
+      {
+        "label": "系列",
+        "sub": "四部曲之二"
+      },
+      {
+        "label": "背景",
+        "sub": "阿格斯镇附近的保留地"
+      },
+      {
+        "label": "人物",
+        "sub": "原住民家庭与白人"
+      },
+      {
+        "label": "情节",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}
