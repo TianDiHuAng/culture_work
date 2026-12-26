@@ -1,0 +1,101 @@
+{
+  "id": "disi_du_kongjian",
+  "title": "第四度空间",
+  "original_title": "Tetartē diastasē（The Fourth Dimension）",
+  "region": "希腊",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "戏剧独白集",
+  "genre_group": "诗歌",
+  "language": "希腊语",
+  "author_id": "lisuosi",
+  "author_name": "扬尼斯·里索斯",
+  "year_display": "1972年",
+  "year_sort": 1972,
+  "background": [
+    "条目载：尽管一生动荡，里索斯写了 100 多本书，包括戏剧与随笔；其中《第四度空间》（Tetartē diastasē，1972；The Fourth Dimension）由 17 篇神话人物的戏剧独白组成（B610）。",
+    "1972 年也正是他被禁止出版（1967 年起）的解禁之年（B610）。",
+    "条目未载各篇篇名，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一部 1972 年的集子，由 17 篇戏剧独白组成（B610）。",
+    "独白的发言者是神话人物（B610）。",
+    "条目未载各篇篇名，待核。"
+  ],
+  "characters": [
+    {
+      "name": "神话人物",
+      "identity": "17 篇独白的发言者",
+      "note": "条目未载具体人物，待核。"
+    }
+  ],
+  "themes": [
+    "神话人物的独白（B610）。",
+    "动荡一生中的多产（B610）。"
+  ],
+  "influence": [
+    {
+      "text": "《Yannis Ritsos — Encyclopaedia Britannica》（B610）：Despite the turbulence of his life, he wrote more than 100 books, including plays and essays. A collection of 17 dramatic soliloquies by mythological figures makes up Tetartē diastasē (1972; The Fourth Dimension).",
+      "source": "B610"
+    },
+    {
+      "text": "In 1967 he was arrested and exiled, and he was prohibited from publishing until 1972.",
+      "source": "B610"
+    },
+    {
+      "text": "（B610）：Yannis Ritsos (born May 1, 1909, Monemvasia, Greece—died Nov. 11, 1990, Athens) was a popular Greek poet whose work was periodically banned for its left-wing content.",
+      "source": "B610"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "希腊文本 Tetartē diastasē（1972；英译 The Fourth Dimension，B610）。",
+      "通行中译《第四度空间》（版本待核）。"
+    ],
+    "order": "可与早期三部诗集对读。"
+  },
+  "pending": [
+    "条目未载各篇篇名与篇幅；体裁据条目“戏剧独白”记作独白集，归入诗歌类系通说，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B610"
+  ],
+  "year_source": "B610",
+  "author_source": "B610",
+  "related_works": [
+    "jinzita",
+    "tuolaji",
+    "zangli_aige"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "第四度空间：十七篇独白",
+    "root": {
+      "label": "1972 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "戏剧独白集"
+      },
+      {
+        "label": "篇数",
+        "sub": "17 篇"
+      },
+      {
+        "label": "发言者",
+        "sub": "神话人物"
+      },
+      {
+        "label": "作者",
+        "sub": "扬尼斯·里索斯"
+      }
+    ]
+  }
+}

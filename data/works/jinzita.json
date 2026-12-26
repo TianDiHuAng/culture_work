@@ -1,0 +1,97 @@
+{
+  "id": "jinzita",
+  "title": "金字塔",
+  "original_title": "Pyramides（“Pyramids”）",
+  "region": "希腊",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "希腊语",
+  "author_id": "lisuosi",
+  "author_name": "扬尼斯·里索斯",
+  "year_display": "1935年",
+  "year_sort": 1935,
+  "background": [
+    "条目载：第一部诗集《拖拉机》（1934）之后，里索斯出版《金字塔》（Pyramides，1935；“Pyramids”）（B610）。",
+    "两部诗集都把社会主义哲学与个人苦难的生动意象混合起来（B610）。",
+    "次年《葬礼哀歌》被焚，此后近十年他不能自由出版（B610）；条目未载集内诗篇，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：第二部诗集，1935 年出版（B610）。",
+    "与《拖拉机》同样混合社会主义哲学与个人苦难的意象（B610）。",
+    "条目未载集内诗篇，待核。"
+  ],
+  "characters": [
+    {
+      "name": "扬尼斯·里索斯",
+      "identity": "作者",
+      "note": "条目载他 1934 年加入希腊共产党（B610）。"
+    }
+  ],
+  "themes": [
+    "社会主义哲学（B610）。",
+    "个人苦难的生动意象（B610）。"
+  ],
+  "influence": [
+    {
+      "text": "《Yannis Ritsos — Encyclopaedia Britannica》（B610）：He joined the Greek Communist Party in 1934, the year his first collection of poems, Trakter (“Tractors”), appeared. Both it and Pyramides (1935; “Pyramids”) mixed socialist philosophy with vivid images of his personal suffering.",
+      "source": "B610"
+    },
+    {
+      "text": "（B610）：Yannis Ritsos (born May 1, 1909, Monemvasia, Greece—died Nov. 11, 1990, Athens) was a popular Greek poet whose work was periodically banned for its left-wing content.",
+      "source": "B610"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "希腊文本 Pyramides（1935；英译 “Pyramids”，B610）。",
+      "通行中译《金字塔》（译名待核，版本待核）。"
+    ],
+    "order": "可与《拖拉机》对读。"
+  },
+  "pending": [
+    "条目未载集内诗篇与篇幅。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B610"
+  ],
+  "year_source": "B610",
+  "author_source": "B610",
+  "related_works": [
+    "disi_du_kongjian",
+    "tuolaji",
+    "zangli_aige"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "金字塔：第二部诗集",
+    "root": {
+      "label": "1935 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "第二部诗集"
+      },
+      {
+        "label": "前此",
+        "sub": "拖拉机（1934）"
+      },
+      {
+        "label": "手法",
+        "sub": "社会主义与苦难"
+      },
+      {
+        "label": "作者",
+        "sub": "扬尼斯·里索斯"
+      }
+    ]
+  }
+}

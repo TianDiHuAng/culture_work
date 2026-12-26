@@ -1,0 +1,102 @@
+{
+  "id": "tuolaji",
+  "title": "拖拉机",
+  "original_title": "Trakter（“Tractors”）",
+  "region": "希腊",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "希腊语",
+  "author_id": "lisuosi",
+  "author_name": "扬尼斯·里索斯",
+  "year_display": "1934年",
+  "year_sort": 1934,
+  "background": [
+    "条目载：1934 年里索斯加入希腊共产党，同年他的第一部诗集《拖拉机》（Trakter；“Tractors”）问世（B610）。",
+    "这部诗集与《金字塔》（1935）一样，把社会主义哲学与个人苦难的生动意象混合起来（B610）。",
+    "此前他生于富有而不幸的家庭，由亲戚抚养，1925 年短暂就读雅典法学院，1927 至 1931 年因肺结核住疗养院，1930 年代当过演员和舞者（B610）。",
+    "条目未载集内诗篇，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：他的第一部诗集，1934 年出版，与加入共产党同年（B610）。",
+    "社会主义哲学与个人苦难的意象相混合（B610）。",
+    "条目未载集内诗篇，待核。"
+  ],
+  "characters": [
+    {
+      "name": "扬尼斯·里索斯",
+      "identity": "作者",
+      "note": "条目载他生于富有而不幸的家庭，幼年接连失去亲人（B610）。"
+    }
+  ],
+  "themes": [
+    "社会主义哲学（B610）。",
+    "个人苦难的生动意象（B610）。"
+  ],
+  "influence": [
+    {
+      "text": "《Yannis Ritsos — Encyclopaedia Britannica》（B610）：He joined the Greek Communist Party in 1934, the year his first collection of poems, Trakter (“Tractors”), appeared. Both it and Pyramides (1935; “Pyramids”) mixed socialist philosophy with vivid images of his personal suffering.",
+      "source": "B610"
+    },
+    {
+      "text": "Ritsos was born into a wealthy but unfortunate family. His father died insane; his mother and a brother died of tuberculosis when he was 12. Reared by relatives, Ritsos attended Athens Law School briefly (1925), was confined to a tuberculosis sanitarium (1927–31), and in the 1930s was an actor and dancer.",
+      "source": "B610"
+    },
+    {
+      "text": "（B610）：Yannis Ritsos (born May 1, 1909, Monemvasia, Greece—died Nov. 11, 1990, Athens) was a popular Greek poet whose work was periodically banned for its left-wing content.",
+      "source": "B610"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "希腊文本 Trakter（1934；英译 “Tractors”，B610）。",
+      "通行中译《拖拉机》（译名待核，版本待核）。"
+    ],
+    "order": "可与《金字塔》对读。"
+  },
+  "pending": [
+    "条目未载集内诗篇与篇幅。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B610"
+  ],
+  "year_source": "B610",
+  "author_source": "B610",
+  "related_works": [
+    "disi_du_kongjian",
+    "jinzita",
+    "zangli_aige"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "拖拉机：第一部诗集",
+    "root": {
+      "label": "1934 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "第一部诗集"
+      },
+      {
+        "label": "同年",
+        "sub": "加入共产党"
+      },
+      {
+        "label": "手法",
+        "sub": "社会主义与苦难"
+      },
+      {
+        "label": "作者",
+        "sub": "扬尼斯·里索斯"
+      }
+    ]
+  }
+}
