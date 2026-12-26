@@ -1,0 +1,109 @@
+{
+  "id": "chun_yu_xiuluo",
+  "title": "春与修罗",
+  "original_title": "Haru to Shura（春と修羅；“Spring and the Demon”）",
+  "region": "日本",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "日语",
+  "author_id": "gongze_xianzhi",
+  "author_name": "宫泽贤治",
+  "year_display": "1924年",
+  "year_sort": 1924,
+  "background": [
+    "维基百科载：宫泽贤治 1922 年起创作后来结集为第一部诗集《春与修罗》的诗；1924 年 4 月靠借债和一位纳豆制造商的大笔资助得以出版（B616）。",
+    "生前只出版了全诗集四部分中的第一部分，印一千册，只卖出一百册；他作为诗人生前几乎无人知晓（B616）。",
+    "集中的诗混有科学词汇、梵语短语、汉语复合词甚至世界语单词（B616）。"
+  ],
+  "outline": [
+    "维基百科给出的全部内容是：第一部诗集，1924 年 4 月自费出版（B616）。",
+    "生前只刊出四部分中的第一部分，销路极低（B616）。",
+    "语言上科学词汇与宗教语汇并陈（B616）。"
+  ],
+  "characters": [
+    {
+      "name": "宫泽贤治",
+      "identity": "作者",
+      "note": "维基百科载他生前作为诗人几乎无人知晓（B616）。"
+    }
+  ],
+  "themes": [
+    "宇宙性的视野（B616）。",
+    "科学词汇与宗教语汇的并置（B616）。"
+  ],
+  "influence": [
+    {
+      "text": "《Kenji Miyazawa — Wikipedia (EN)》（B616）：He managed to put out a collection of poetry, Haru to Shura (春と修羅; \"Spring and the Demon\") in April 1924, thanks to some borrowings and a major grant from a producer of nattō.",
+      "source": "B616"
+    },
+    {
+      "text": "Only the first part in four of Haru to Shura was published during Kenji's lifetime. It appeared in an edition of one thousand copies, but only one hundred sold. For most of his literary career his poems saw publication only in local papers and magazines, but by the time of his death major literary publications had been made aware of him; he died just as his fame was beginning to spread.",
+      "source": "B616"
+    },
+    {
+      "text": "With the exception of a few poems in classical Japanese written near the end of his life, virtually all Myazawa'a modern poetry was in colloquial Japanese, occasionally even in dialect. The poems included in Haru to Shura include a liberal sprinkling of scientific vocabulary, Sanskrit phrases, Sino-Japanese compounds and even some Esperanto words. After starting out with traditional tanka, he developed a preference for long, free verse, but continued to occasionally compose tanka even as late as 1921.",
+      "source": "B616"
+    },
+    {
+      "text": "The \"charms of Kenji's poetry\", critic Makota Ueda writes, include \"his high idealism, his intensely ethical life, his unique cosmic vision, his agrarianism, his religious faith, and his rich and colorful vocabulary.\" Ultimately, Ueda writes, \"they are all based in a dedicated effort to unify the heterogeneous elements of modern life into a single, coherent whole.\"",
+      "source": "B616"
+    },
+    {
+      "text": "He died of pneumonia in 1933. Almost totally unknown as a poet in his lifetime, Miyazawa's work gained its reputation posthumously, and enjoyed a boom by the mid-1990s on his centenary. A museum dedicated to his life and works was opened in 1982 in his hometown. Many of his children's stories have been adapted as anime, most notably Night on the Galactic Railroad. Many of his tanka and free verse poetry, translated into many languages, are still popular today.",
+      "source": "B616"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "日文本 春と修羅（1924；英译题 “Spring and the Demon”，B616）。",
+      "通行中译《春与修罗》（版本待核）。"
+    ],
+    "order": "可先读其中的《永诀的朝》，再通读全篇。"
+  },
+  "pending": [
+    "条目未载集内诗篇与四部分的构成。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B616"
+  ],
+  "year_source": "B616",
+  "author_source": "B616",
+  "related_works": [
+    "bu_pa_fengyu",
+    "yaoqiu_taiduo_de_canting",
+    "yongjue_de_zhao"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "春与修罗：第一部诗集",
+    "root": {
+      "label": "1924 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "第一部诗集"
+      },
+      {
+        "label": "出版",
+        "sub": "1924 年 4 月自费"
+      },
+      {
+        "label": "刊行",
+        "sub": "四部分之一"
+      },
+      {
+        "label": "销路",
+        "sub": "卖出一百册"
+      }
+    ]
+  }
+}

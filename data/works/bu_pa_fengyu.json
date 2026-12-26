@@ -1,0 +1,102 @@
+{
+  "id": "bu_pa_fengyu",
+  "title": "不怕风雨",
+  "original_title": "“Ame ni mo makezu”（雨ニモマケズ）",
+  "region": "日本",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "短诗",
+  "genre_group": "诗歌",
+  "language": "日语",
+  "author_id": "gongze_xianzhi",
+  "author_name": "宫泽贤治",
+  "year_display": "1931年",
+  "year_sort": 1931,
+  "background": [
+    "维基百科载：宫泽贤治 1931 年 11 月 3 日在笔记本上写下他最有名的诗《不怕风雨》（“Ame ni mo makezu”）（B616）。",
+    "唐纳德·金对其诗的价值不以为然，说它“绝非宫泽最好的诗之一”，“具有讽刺意味的是，它竟成了他广为人知的那一首”；但一个病弱将死的贤治写下这样一首坚决自励的诗，这一形象是动人的（B616）。",
+    "中译名《不怕风雨》（一译《不畏风雨》）通行，版本待核；条目未录诗句，本页不作补充。"
+  ],
+  "outline": [
+    "维基百科给出的全部内容是：1931 年 11 月 3 日写于笔记本的一首诗，他最有名的诗（B616）。",
+    "金的评价：并非其最好的诗，却最广为人知（B616）。",
+    "病中的自励之作（B616）。"
+  ],
+  "characters": [
+    {
+      "name": "宫泽贤治",
+      "identity": "作者",
+      "note": "维基百科载写此诗时他已患病多年（B616）。"
+    }
+  ],
+  "themes": [
+    "自励（B616）。",
+    "条目未录诗句，主题据金的评语，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Kenji Miyazawa — Wikipedia (EN)》（B616）：Kenji wrote his most famous poem, \"Ame ni mo makezu\", in his notebook on November 3, 1931. Keene was dismissive of the poetic value of the poem, stating that it is \"by no means one of Miyazawa's best poems\" and that it is \"ironic that [it] should be the one poem for which he is universally known\", but that the image of a sickly and dying Kenji writing such a poem of resolute self-encouragement is striking.",
+      "source": "B616"
+    },
+    {
+      "text": "Kenji fell ill in summer 1928, and by the end of that year this had developed into acute pneumonia. He once wept on learning that he had been tricked into eating carp liver. He struggled with pleurisy for many years and was sometimes incapacitated for months at a time. His health improved nonetheless sufficiently for him to take on consultancy work with a rock-crushing company in 1931. The respite was brief; by September of that year, on a visit to Tokyo, he caught pneumonia and had to return to his hometown. In the autumn of 1933, his health seemed to have improved enough for him to watch a local Shinto procession from his doorway; a group of local farmers approached him and engaged him in conversation about fertilizer for about an hour. He died the following day, having been exhausted by the length of his discussion with the farmers. On his deathbed he asked his father to print 1,000 copies of the Lotus Sutra for distribution. His family initially had him buried in the family Pure Land temple Anjōji, but when they converted to Nichiren Buddhism in 1951, he was moved to the Nichiren temple Shinshōji. After his death, he became known in his district as Kenji-bosatsu (賢治菩薩).",
+      "source": "B616"
+    },
+    {
+      "text": "He died of pneumonia in 1933. Almost totally unknown as a poet in his lifetime, Miyazawa's work gained its reputation posthumously, and enjoyed a boom by the mid-1990s on his centenary. A museum dedicated to his life and works was opened in 1982 in his hometown. Many of his children's stories have been adapted as anime, most notably Night on the Galactic Railroad. Many of his tanka and free verse poetry, translated into many languages, are still popular today.",
+      "source": "B616"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "日文本 雨ニモマケズ（1931 年手稿；身后刊行，B616）。",
+      "通行中译《不怕风雨》（一译《不畏风雨》，版本待核）。"
+    ],
+    "order": "可作为读宫泽贤治的入口。"
+  },
+  "pending": [
+    "条目未录诗句与刊行年份。",
+    "中译名待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B616"
+  ],
+  "year_source": "B616",
+  "author_source": "B616",
+  "related_works": [
+    "chun_yu_xiuluo",
+    "yaoqiu_taiduo_de_canting",
+    "yongjue_de_zhao"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "不怕风雨：最有名的一首诗",
+    "root": {
+      "label": "1931 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "短诗"
+      },
+      {
+        "label": "写于",
+        "sub": "笔记本（1931 年）"
+      },
+      {
+        "label": "地位",
+        "sub": "最有名的诗"
+      },
+      {
+        "label": "作者",
+        "sub": "宫泽贤治"
+      }
+    ]
+  }
+}
