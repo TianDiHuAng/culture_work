@@ -1,0 +1,101 @@
+{
+  "id": "yeban",
+  "title": "夜班",
+  "original_title": "Night Shift",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "短篇小说集",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "sidifen_jin",
+  "author_name": "斯蒂芬·金",
+  "year_display": "1978年",
+  "year_sort": 1978,
+  "background": [
+    "条目载：金的短篇小说收在《夜班》（Night Shift，1978）等集子里，此后还有《噩梦与梦景》（Nightmares and Dreamscapes，1993；电视迷你剧 2006）、《亚特兰蒂斯之心》（Hearts in Atlantis，1999；电影 2001）等（B630）。",
+    "条目未载各篇；中译名为暂拟，待核。"
+  ],
+  "outline": [
+    "这是金的早期短篇集，1978 年出版（B630）。",
+    "各篇内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "斯蒂芬·金",
+      "identity": "作者",
+      "note": "短篇创作贯穿其生涯（B630）。"
+    }
+  ],
+  "themes": [
+    "短篇中的恐怖（B630）。",
+    "日常背后的异样（B630）。"
+  ],
+  "influence": [
+    {
+      "text": "《Stephen King — Encyclopaedia Britannica》（B630）：King’s short fiction has been collected in such volumes as Night Shift (1978), Nightmares and Dreamscapes (1993; TV miniseries 2006), Hearts in Atlantis (1999; film 2001), Just After Sunset (2008), and The Bazaar of Bad Dreams (2015). His collection You Like It Darker was released in 2024. Among its stories is “The Answer Man,” which King began writing in the 1970s but did not finish because he did not think the story was worthwhile. As King told NPR, his nephew found the story while clearing out King’s writing space to archive the author’s unpublished and unfinished works, and he encouraged King to complete and publish the story.",
+      "source": "B630"
+    },
+    {
+      "text": "While writing short stories, King earned a meager income by teaching and working in an industrial laundry, among other jobs. He had sold his first story in 1967 to a mystery fiction magazine, after which many of his stories were published in men’s magazines.",
+      "source": "B630"
+    },
+    {
+      "text": "（B630）：Stephen King (born September 21, 1947, Portland, Maine, U.S.) is an American novelist and short-story writer whose books are credited with reviving the genre of horror fiction in the late 20th century. King began publishing novels in the 1970s, starting with his harrowing teen angst classic Carrie. By the next decade, his works had virtually dominated the horror genre.",
+      "source": "B630"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 Night Shift（1978，B630）。",
+      "中译名《夜班》为暂拟，版本待核。"
+    ],
+    "order": "可与《四季奇谭》对读（B630）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B630"
+  ],
+  "year_source": "B630",
+  "author_source": "B630",
+  "related_works": [
+    "bachman_zhishu",
+    "bixupin",
+    "duoluoleisi_kelaiben"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "夜班",
+    "cards": [
+      {
+        "title": "年份",
+        "text": "1978"
+      },
+      {
+        "title": "体裁",
+        "text": "短篇小说集"
+      },
+      {
+        "title": "地位",
+        "text": "早期短篇集"
+      },
+      {
+        "title": "其后",
+        "text": "噩梦与梦景等"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "id": "kelisiting",
+  "title": "克丽斯汀",
+  "original_title": "Christine",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "sidifen_jin",
+  "author_name": "斯蒂芬·金",
+  "year_display": "1983年",
+  "year_sort": 1983,
+  "background": [
+    "条目载：《克丽斯汀》（Christine，1983）出版于 1980 年代，同年改编为电影；金的书中探讨了几乎一切能产生恐怖的主题，甚至包括一辆恶意的汽车，而执念这一反复出现的主题推动着《克丽斯汀》的叙事（B630）。",
+    "条目未载情节；中译名为通行译名，另有《克莉丝汀》等，待核。"
+  ],
+  "outline": [
+    "小说出版于 1983 年，同年改编为电影（B630）。",
+    "它的叙事由“执念”这一主题推动（B630）。",
+    "情节待核。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载",
+      "identity": "待核",
+      "note": "条目未录人物（B630）。"
+    }
+  ],
+  "themes": [
+    "执念（B630）。",
+    "恶意之物（B630）。"
+  ],
+  "influence": [
+    {
+      "text": "《Stephen King — Encyclopaedia Britannica》（B630）：Obsession—the forms it can assume and its power to wreck individuals, families, and whole communities—is a recurring theme in King’s fiction, driving the narratives of Christine, Misery, and Needful Things.",
+      "source": "B630"
+    },
+    {
+      "text": "King’s books were so popular by the 1980s that they were virtually guaranteed to be adapted into feature films, TV movies, or miniseries. That decade he published Firestarter (1980; films 1984 and 2022); Cujo (1981; film 1983); The Running Man (1982; film 1987); Christine (1983; film 1983); Thinner (1984; film 1996); It (1986; TV miniseries 1990; films 2017 and 2019); Misery (1987; film 1990); The Tommyknockers (1987; TV miniseries 1993); and The Dark Half (1989; film 1993).",
+      "source": "B630"
+    },
+    {
+      "text": "In his books, King explores almost every terror-producing theme imaginable, from vampires, rabid dogs, deranged killers, and a pyromaniac to ghosts, extrasensory perception and telekinesis, biological warfare, and even a malevolent automobile. In his later fiction, exemplified by Dolores Claiborne, King has departed from the horror genre to provide sharply detailed psychological portraits of his protagonists, many of them women, who confront difficult and challenging circumstances.",
+      "source": "B630"
+    },
+    {
+      "text": "（B630）：Stephen King (born September 21, 1947, Portland, Maine, U.S.) is an American novelist and short-story writer whose books are credited with reviving the genre of horror fiction in the late 20th century. King began publishing novels in the 1970s, starting with his harrowing teen angst classic Carrie. By the next decade, his works had virtually dominated the horror genre.",
+      "source": "B630"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 Christine（1983；电影 1983，B630）。",
+      "通行中译《克丽斯汀》（版本待核）。"
+    ],
+    "order": "可与《头号书迷》《必需品》对读（B630）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B630"
+  ],
+  "year_source": "B630",
+  "author_source": "B630",
+  "related_works": [
+    "bachman_zhishu",
+    "bixupin",
+    "duoluoleisi_kelaiben"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "克丽斯汀",
+    "root": {
+      "label": "1983 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "长篇小说"
+      },
+      {
+        "label": "电影",
+        "sub": "1983 年"
+      },
+      {
+        "label": "主题",
+        "sub": "执念"
+      },
+      {
+        "label": "意象",
+        "sub": "恶意的汽车"
+      },
+      {
+        "label": "内容",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

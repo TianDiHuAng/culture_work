@@ -1,0 +1,107 @@
+{
+  "id": "duoluoleisi_kelaiben",
+  "title": "朵洛丽丝·克莱本",
+  "original_title": "Dolores Claiborne",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "sidifen_jin",
+  "author_name": "斯蒂芬·金",
+  "year_display": "1993年",
+  "year_sort": 1993,
+  "background": [
+    "条目载：在以《朵洛丽丝·克莱本》（Dolores Claiborne，1993）为代表的后期小说中，金离开了恐怖类型，为主人公提供刻画尖锐细致的心理肖像，其中许多是面对艰难境遇的女性；小说 1995 年改编为电影（B630）。",
+    "中译名为暂拟，通行译名待核。"
+  ],
+  "outline": [
+    "小说出版于 1993 年，1995 年改编为电影（B630）。",
+    "它代表金离开恐怖类型、转向心理肖像的后期作品（B630）。",
+    "主人公是面对艰难境遇的女性（B630）。",
+    "情节待核。"
+  ],
+  "characters": [
+    {
+      "name": "朵洛丽丝·克莱本",
+      "identity": "主人公",
+      "note": "面对艰难而严峻的境遇（B630）。"
+    }
+  ],
+  "themes": [
+    "女性的境遇（B630）。",
+    "心理肖像（B630）。"
+  ],
+  "influence": [
+    {
+      "text": "《Stephen King — Encyclopaedia Britannica》（B630）：In his later fiction, exemplified by Dolores Claiborne, King has departed from the horror genre to provide sharply detailed psychological portraits of his protagonists, many of them women, who confront difficult and challenging circumstances.",
+      "source": "B630"
+    },
+    {
+      "text": "By the early 1990s King’s books had sold more than 100 million copies worldwide, and his name had become synonymous with the genre of horror fiction. In the 1990s and first decades of the 21st century, he published Needful Things (1991; film 1993); Dolores Claiborne (1993; film 1995); The Girl Who Loved Tom Gordon (1999); Dreamcatcher (2001; film 2003); Cell (2006; film 2016); Lisey’s Story (2006; TV miniseries 2021); Duma Key (2008); Under the Dome (2009; TV series 2013–15); 11/22/63 (2011; TV miniseries 2016); Joyland (2013); Doctor Sleep (2013; film 2019), a sequel to The Shining; Revival (2014); The Outsider (2018; TV miniseries 2020); The Institute (2019); Later (2021); and Fairy Tale (2022).",
+      "source": "B630"
+    },
+    {
+      "text": "（B630）：Stephen King (born September 21, 1947, Portland, Maine, U.S.) is an American novelist and short-story writer whose books are credited with reviving the genre of horror fiction in the late 20th century. King began publishing novels in the 1970s, starting with his harrowing teen angst classic Carrie. By the next decade, his works had virtually dominated the horror genre.",
+      "source": "B630"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "方言色彩浓，条目未论及译难点；人名中译待核。"
+    ],
+    "editions": [
+      "美国文本 Dolores Claiborne（1993；电影 1995，B630）。",
+      "中译名《朵洛丽丝·克莱本》为暂拟，版本待核。"
+    ],
+    "order": "可与《丽塔·海华丝与肖申克的救赎》对读，看金在恐怖之外的写作（B630）。"
+  },
+  "pending": [
+    "条目未载情节。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B630"
+  ],
+  "year_source": "B630",
+  "author_source": "B630",
+  "related_works": [
+    "bachman_zhishu",
+    "bixupin",
+    "hei_an_ta"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "朵洛丽丝·克莱本",
+    "cards": [
+      {
+        "title": "年份",
+        "text": "1993"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "电影",
+        "text": "1995 年"
+      },
+      {
+        "title": "转向",
+        "text": "离开恐怖类型"
+      },
+      {
+        "title": "写法",
+        "text": "细腻的心理肖像"
+      },
+      {
+        "title": "主角",
+        "text": "多为女性"
+      }
+    ]
+  }
+}

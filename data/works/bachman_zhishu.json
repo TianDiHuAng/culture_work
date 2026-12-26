@@ -1,0 +1,103 @@
+{
+  "id": "bachman_zhishu",
+  "title": "巴赫曼之书",
+  "original_title": "The Bachman Books",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "小说集",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "sidifen_jin",
+  "author_name": "斯蒂芬·金",
+  "year_display": "1985年",
+  "year_sort": 1985,
+  "background": [
+    "条目载：金以笔名理查德·巴赫曼（Richard Bachman）出版过几部早期小说，如《奔跑的人》与《瘦身》；承认自己就是巴赫曼之后，他以本名出版了前四部巴赫曼小说的合集《巴赫曼之书》（The Bachman Books，1985）（B630）。",
+    "合集收有他的随笔《我为何是巴赫曼》，其中写道“我认为所有小说家都是积习难改的角色扮演者，暂时做一会儿别人很有趣”；随笔还解释说，巴赫曼之书是与出版商的妥协，他们认为这位多产的作家正在让市场饱和；金后来又以巴赫曼之名出版了《调节者》（The Regulators，1996）与《布拉泽》（Blaze，2007）（B630）。",
+    "书名与篇名中译为暂拟，待核。"
+  ],
+  "outline": [
+    "合集收前四部巴赫曼小说，1985 年以本名出版（B630）。",
+    "附随笔《我为何是巴赫曼》，说明笔名的来由（B630）。",
+    "条目未载各部内容，待核。"
+  ],
+  "characters": [
+    {
+      "name": "理查德·巴赫曼",
+      "identity": "作者的笔名",
+      "note": "《瘦身》用了假的作者照，并有献给巴赫曼“妻子”的题辞（B630）。"
+    }
+  ],
+  "themes": [
+    "笔名与角色扮演（B630）。",
+    "出版与市场（B630）。"
+  ],
+  "influence": [
+    {
+      "text": "《Stephen King — Encyclopaedia Britannica》（B630）：After admitting to being Richard Bachman, King released a collection of the first four Bachman novels, The Bachman Books (1985), under his own name. The collection also includes his essay “Why I Was Bachman,” in which he wrote, “I think that all novelists are inveterate role-players and it was fun to be someone else for a while.” In the essay, King also explained that the Bachman books were a compromise with his publishers, who thought that the prolific writer was saturating the market.",
+      "source": "B630"
+    },
+    {
+      "text": "King published several early novels, among them the The Running Man and Thinner, under the pseudonym Richard Bachman. Thinner included a bogus author’s photo (of Richard Manuel, a friend of King’s literary agent) and a dedication to Bachman’s “wife,” Claudia Inez Bachman. After admitting to being Richard Bachman, King released a collection of the first four Bachman novels, The Bachman Books (1985), under his own name. The collection also includes his essay “Why I Was Bachman,” in which he wrote, “I think that all novelists are inveterate role-players and it was fun to be someone else for a while.” In the essay, King also explained that the Bachman books were a compromise with his publishers, who thought that the prolific writer was saturating the market. King later published The Regulators (1996) and Blaze (2007) under Bachman’s name.",
+      "source": "B630"
+    },
+    {
+      "text": "（B630）：Stephen King (born September 21, 1947, Portland, Maine, U.S.) is an American novelist and short-story writer whose books are credited with reviving the genre of horror fiction in the late 20th century. King began publishing novels in the 1970s, starting with his harrowing teen angst classic Carrie. By the next decade, his works had virtually dominated the horror genre.",
+      "source": "B630"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 The Bachman Books（1985，B630）。",
+      "中译名《巴赫曼之书》为暂拟，版本待核。"
+    ],
+    "order": "可与《写作这回事》参看，两书都谈作者的写作生涯（B630）。"
+  },
+  "pending": [
+    "条目未载各部内容，本页仅为存目式导读。",
+    "书名与篇名中译为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B630"
+  ],
+  "year_source": "B630",
+  "author_source": "B630",
+  "related_works": [
+    "bixupin",
+    "duoluoleisi_kelaiben",
+    "hei_an_ta"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "巴赫曼之书",
+    "steps": [
+      {
+        "title": "1985",
+        "text": "出版"
+      },
+      {
+        "title": "构成",
+        "text": "前四部巴赫曼小说"
+      },
+      {
+        "title": "附",
+        "text": "随笔《我为何是巴赫曼》"
+      },
+      {
+        "title": "缘由",
+        "text": "与出版商的妥协"
+      },
+      {
+        "title": "笔名",
+        "text": "理查德·巴赫曼"
+      }
+    ]
+  }
+}

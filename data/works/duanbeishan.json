@@ -1,0 +1,117 @@
+{
+  "id": "duanbeishan",
+  "title": "断背山",
+  "original_title": "“Brokeback Mountain”",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "短篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "pulu",
+  "author_name": "安妮·普鲁",
+  "year_display": "1997年",
+  "year_sort": 1997,
+  "background": [
+    "条目载：《断背山》（“Brokeback Mountain”）写两个牧场帮工杰克·特威斯特与恩尼斯·德尔·马尔，他们的友谊在 1960 年代一个放羊的夏天变成了性关系；此后两人各自过起人们期待的传统异性恋生活，却终生彼此思念（B629）。",
+    "故事最初于 1997 年发表在《纽约客》杂志上，1999 年收入《近距离：怀俄明故事》；后被改编为广受好评的电影《断背山》（2005），由李安执导，拉里·麦克默特里与戴安娜·奥萨纳编剧，获奥斯卡奖（B629）。",
+    "中译名为通行译名，人名中译为暂拟，待核。"
+  ],
+  "outline": [
+    "故事写两个牧场帮工在一个夏天放羊时相恋（B629）。",
+    "此后他们各自过起传统的异性恋生活（B629）。",
+    "两人终生彼此思念（B629）。",
+    "2005 年由李安改编为同名电影（B629）。"
+  ],
+  "characters": [
+    {
+      "name": "杰克·特威斯特",
+      "identity": "牧场帮工",
+      "note": "与恩尼斯在放羊的夏天相恋（B629）。"
+    },
+    {
+      "name": "恩尼斯·德尔·马尔",
+      "identity": "牧场帮工",
+      "note": "与杰克在放羊的夏天相恋（B629）。"
+    }
+  ],
+  "themes": [
+    "禁忌之爱（B629）。",
+    "终身的思念（B629）。"
+  ],
+  "influence": [
+    {
+      "text": "《Annie Proulx — Encyclopaedia Britannica》（B629）：It includes “Brokeback Mountain,” the story of two ranch hands, Jack Twist and Ennis del Mar, whose friendship becomes a sexual relationship during a summer spent tending sheep in the 1960s. Afterward they pursue the traditional heterosexual lives expected of them but experience a lifetime of longing for each other.",
+      "source": "B629"
+    },
+    {
+      "text": "Originally published in The New Yorker magazine in 1997, Proulx’s story was adapted as the critically acclaimed film Brokeback Mountain (2005), directed by Ang Lee with a screenplay by Larry McMurtry and Diana Ossana.",
+      "source": "B629"
+    },
+    {
+      "text": "Proulx has won the Pulitzer Prize and the National Book Award, and one of her short stories was turned into the Academy Award–winning film Brokeback Mountain.",
+      "source": "B629"
+    },
+    {
+      "text": "（B629）：Annie Proulx (born August 22, 1935, Norwich, Connecticut, U.S.) is an American writer whose darkly comic yet sad fiction is peopled with quirky, memorable individuals and unconventional families. Her novels and short stories, which are often about disintegrating families who maintain attachments to the land, feature regional speech patterns, surprising and scathing language, and unusual plot twists. Her work is informed by her wide travels and extensive research.",
+      "source": "B629"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "牧场用语与方言，条目未论及译难点；人名中译待核。"
+    ],
+    "editions": [
+      "首发于 The New Yorker（1997）；收入 Close Range: Wyoming Stories（1999，B629）。",
+      "通行中译《断背山》（版本待核）。"
+    ],
+    "order": "可与所出的集子《近距离：怀俄明故事》对读（B629）。"
+  },
+  "pending": [
+    "条目未录原文。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B629"
+  ],
+  "year_source": "B629",
+  "author_source": "B629",
+  "related_works": [
+    "baoshupi_de_ren",
+    "chuanxun",
+    "etu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "断背山",
+    "cards": [
+      {
+        "title": "首发",
+        "text": "1997 年《纽约客》"
+      },
+      {
+        "title": "所收",
+        "text": "近距离：怀俄明故事"
+      },
+      {
+        "title": "人物",
+        "text": "杰克与恩尼斯"
+      },
+      {
+        "title": "时间",
+        "text": "1960 年代"
+      },
+      {
+        "title": "电影",
+        "text": "2005 年"
+      },
+      {
+        "title": "导演",
+        "text": "李安"
+      }
+    ]
+  }
+}

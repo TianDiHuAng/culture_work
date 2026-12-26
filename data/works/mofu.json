@@ -1,0 +1,108 @@
+{
+  "id": "mofu",
+  "title": "魔符",
+  "original_title": "The Talisman",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "sidifen_jin",
+  "author_name": "斯蒂芬·金",
+  "year_display": "1984年",
+  "year_sort": 1984,
+  "background": [
+    "条目载：金还与恐怖小说家彼得·斯特劳布合写了一个系列，始于 1984 年的《魔符》（The Talisman），续作《黑屋》（Black House）于 2002 年问世；与《黑暗塔》诸书一样，这个系列设定在一个平行的中世纪宇宙，这里称作“领地”（the Territories），许多读者注意到两个异世界之间的其他相似之处（B630）。",
+    "斯特劳布于 2022 年去世，但金以《别样的世界》（Other Worlds Than These，2026；署名金与斯特劳布两人）延续了该系列，确认“领地”与“中世界”是同一个世界（B630）。",
+    "书名与专名中译为通行译名或暂拟，待核。"
+  ],
+  "outline": [
+    "小说与彼得·斯特劳布合著，1984 年出版（B630）。",
+    "故事设定在平行的中世纪宇宙“领地”（B630）。",
+    "续作《黑屋》2002 年问世，2026 年又有《别样的世界》（B630）。",
+    "条目未载情节，待核。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载",
+      "identity": "待核",
+      "note": "条目未录人物（B630）。"
+    }
+  ],
+  "themes": [
+    "两个世界（B630）。",
+    "追寻（B630）。"
+  ],
+  "influence": [
+    {
+      "text": "《Stephen King — Encyclopaedia Britannica》（B630）：King also wrote a series with horror novelist Peter Straub, beginning with The Talisman in 1984; its sequel, Black House, appeared in 2002. Like The Dark Tower books, the series is set in a parallel medieval universe, this time called the Territories, and many readers noticed other similarities between the two alternate worlds. Straub died in 2022, but King continued the series with Other Worlds Than These (2026; credited to both King and Straub), which confirmed that the Territories and Mid-World are one and the same.",
+      "source": "B630"
+    },
+    {
+      "text": "King wrote a serial novel, The Dark Tower, whose first installment, The Gunslinger, appeared in 1982. The eighth—and final—volume, The Wind Through the Keyhole, was published in 2012. The series centers on a post-apocalyptic parallel universe called Mid-World. Many fans consider it to be King’s best work. He has cited his influences for the series as Robert Browning’s poem “Childe Roland to the Dark Tower Came,” J.R.R. Tolkien’s fantasy novels The Lord of the Rings, film director Sergio Leone’s spaghetti westerns, and Arthurian legend. A film adaptation of the series was released in 2017.",
+      "source": "B630"
+    },
+    {
+      "text": "（B630）：Stephen King (born September 21, 1947, Portland, Maine, U.S.) is an American novelist and short-story writer whose books are credited with reviving the genre of horror fiction in the late 20th century. King began publishing novels in the 1970s, starting with his harrowing teen angst classic Carrie. By the next decade, his works had virtually dominated the horror genre.",
+      "source": "B630"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 The Talisman（1984）；续作 Black House（2002）；Other Worlds Than These（2026，B630）。",
+      "通行中译《魔符》（版本待核）。"
+    ],
+    "order": "与《黑暗塔》系列参看（B630）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "书名与专名中译除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B630"
+  ],
+  "year_source": "B630",
+  "author_source": "B630",
+  "related_works": [
+    "bachman_zhishu",
+    "bixupin",
+    "duoluoleisi_kelaiben"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "魔符",
+    "cards": [
+      {
+        "title": "年份",
+        "text": "1984"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "合作者",
+        "text": "彼得·斯特劳布"
+      },
+      {
+        "title": "续作",
+        "text": "《黑屋》2002 年"
+      },
+      {
+        "title": "世界",
+        "text": "平行中世纪宇宙“领地”"
+      },
+      {
+        "title": "新篇",
+        "text": "2026 年"
+      }
+    ]
+  }
+}

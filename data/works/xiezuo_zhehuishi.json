@@ -1,0 +1,107 @@
+{
+  "id": "xiezuo_zhehuishi",
+  "title": "写作这回事",
+  "original_title": "On Writing",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "sidifen_jin",
+  "author_name": "斯蒂芬·金",
+  "year_display": "2000年",
+  "year_sort": 2000,
+  "background": [
+    "条目载：金在《写作这回事》（On Writing，2000）中探讨了自己的生涯与写作的技艺，这本书是他在被汽车撞成重伤后的康复期间完成的（B630）。",
+    "他还尝试过不同的图书发行方式：《植物：天顶升起》（The Plant: Zenith Rising，2000）只以电子书形式通过网络发行，请读者付费但不作要求；中篇《UR》（2009）只向 Kindle 用户开放；短篇《醉烟花》（“Drunken Fireworks”，2015）先出有声书后出印刷版（B630）。",
+    "中译名为通行译名，待核。"
+  ],
+  "outline": [
+    "这是一部谈写作的书，2000 年出版（B630）。",
+    "它在作者车祸重伤后的康复期间写成（B630）。",
+    "条目未载篇章结构，待核。"
+  ],
+  "characters": [
+    {
+      "name": "斯蒂芬·金",
+      "identity": "作者",
+      "note": "在康复期间回顾自己的生涯与写作技艺（B630）。"
+    }
+  ],
+  "themes": [
+    "写作技艺（B630）。",
+    "康复与坚持（B630）。"
+  ],
+  "influence": [
+    {
+      "text": "《Stephen King — Encyclopaedia Britannica》（B630）：King explored both his own career and the craft of writing in On Writing (2000), a book he completed while recovering from severe injuries he had received after being struck by a car.",
+      "source": "B630"
+    },
+    {
+      "text": "King explored both his own career and the craft of writing in On Writing (2000), a book he completed while recovering from severe injuries he had received after being struck by a car. He has also experimented with different forms of book distribution. The Plant: Zenith Rising was released in 2000 solely as an e-book, distributed via the Internet, with readers asked but not required to pay for it. The novella UR was made available in 2009 only to users of the Kindle electronic reading device. The short story “Drunken Fireworks” was released in 2015 as an audiobook prior to its print publication.",
+      "source": "B630"
+    },
+    {
+      "text": "Though sometimes disparaged as undisciplined and inelegant, King’s books show him to be a talented storyteller who deploys realistic detail, forceful plotting, and an undoubted ability to involve and scare the reader. His work consistently addresses such themes as the potential for politics and technology to disrupt or even destroy an individual human life.",
+      "source": "B630"
+    },
+    {
+      "text": "（B630）：Stephen King (born September 21, 1947, Portland, Maine, U.S.) is an American novelist and short-story writer whose books are credited with reviving the genre of horror fiction in the late 20th century. King began publishing novels in the 1970s, starting with his harrowing teen angst classic Carrie. By the next decade, his works had virtually dominated the horror genre.",
+      "source": "B630"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 On Writing（2000，B630）。",
+      "通行中译《写作这回事》（版本待核）。"
+    ],
+    "order": "可与金的任何一部小说参看（B630）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B630"
+  ],
+  "year_source": "B630",
+  "author_source": "B630",
+  "related_works": [
+    "bachman_zhishu",
+    "bixupin",
+    "duoluoleisi_kelaiben"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "写作这回事",
+    "steps": [
+      {
+        "title": "2000",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "谈写作的随笔"
+      },
+      {
+        "title": "内容",
+        "text": "回顾生涯与写作技艺"
+      },
+      {
+        "title": "背景",
+        "text": "车祸重伤康复期间"
+      },
+      {
+        "title": "实验",
+        "text": "电子书等新形式"
+      }
+    ]
+  }
+}

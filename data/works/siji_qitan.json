@@ -1,0 +1,105 @@
+{
+  "id": "siji_qitan",
+  "title": "四季奇谭",
+  "original_title": "Different Seasons",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "中篇小说集",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "sidifen_jin",
+  "author_name": "斯蒂芬·金",
+  "year_display": "1982年",
+  "year_sort": 1982,
+  "background": [
+    "条目载：中篇《丽塔·海华丝与肖申克的救赎》（Rita Hayworth and Shawshank Redemption）发表于《四季奇谭》（Different Seasons，1982），它启发了获奥斯卡奖提名的电影《肖申克的救赎》（The Shawshank Redemption，1994），由摩根·弗里曼与蒂姆·罗宾斯主演（B630）。",
+    "集中其余各篇条目未载；中译名为通行译名，待核。"
+  ],
+  "outline": [
+    "这是一部中篇小说集，1982 年出版（B630）。",
+    "其中的《丽塔·海华丝与肖申克的救赎》启发电影《肖申克的救赎》（1994）（B630）。",
+    "其余各篇待核。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载",
+      "identity": "待核",
+      "note": "条目未录人物（B630）。"
+    }
+  ],
+  "themes": [
+    "希望与友谊（B630）。",
+    "囚禁与自由（B630）。"
+  ],
+  "influence": [
+    {
+      "text": "《Stephen King — Encyclopaedia Britannica》（B630）：The novella Rita Hayworth and Shawshank Redemption, which was published in Different Seasons (1982), inspired the Academy Award-nominated film The Shawshank Redemption (1994), starring Morgan Freeman and Tim Robbins.",
+      "source": "B630"
+    },
+    {
+      "text": "King’s short fiction has been collected in such volumes as Night Shift (1978), Nightmares and Dreamscapes (1993; TV miniseries 2006), Hearts in Atlantis (1999; film 2001), Just After Sunset (2008), and The Bazaar of Bad Dreams (2015). His collection You Like It Darker was released in 2024. Among its stories is “The Answer Man,” which King began writing in the 1970s but did not finish because he did not think the story was worthwhile. As King told NPR, his nephew found the story while clearing out King’s writing space to archive the author’s unpublished and unfinished works, and he encouraged King to complete and publish the story.",
+      "source": "B630"
+    },
+    {
+      "text": "（B630）：Stephen King (born September 21, 1947, Portland, Maine, U.S.) is an American novelist and short-story writer whose books are credited with reviving the genre of horror fiction in the late 20th century. King began publishing novels in the 1970s, starting with his harrowing teen angst classic Carrie. By the next decade, his works had virtually dominated the horror genre.",
+      "source": "B630"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 Different Seasons（1982；电影 1994，B630）。",
+      "通行中译《四季奇谭》（版本待核）。"
+    ],
+    "order": "可与《夜班》对读（B630）。"
+  },
+  "pending": [
+    "条目未载其余各篇，本页仅为存目式导读。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B630"
+  ],
+  "year_source": "B630",
+  "author_source": "B630",
+  "related_works": [
+    "bachman_zhishu",
+    "bixupin",
+    "duoluoleisi_kelaiben"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "四季奇谭",
+    "root": {
+      "label": "1982 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "中篇小说集"
+      },
+      {
+        "label": "名篇",
+        "sub": "肖申克的救赎"
+      },
+      {
+        "label": "电影",
+        "sub": "1994 年"
+      },
+      {
+        "label": "主演",
+        "sub": "弗里曼与罗宾斯"
+      },
+      {
+        "label": "内容",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

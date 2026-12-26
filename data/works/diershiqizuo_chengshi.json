@@ -1,0 +1,107 @@
+{
+  "id": "diershiqizuo_chengshi",
+  "title": "第二十七座城市",
+  "original_title": "The Twenty-seventh City",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "fulancen",
+  "author_name": "乔纳森·弗兰岑",
+  "year_display": "1988年",
+  "year_sort": 1988,
+  "background": [
+    "条目载：弗兰岑的处女作长篇小说《第二十七座城市》（The Twenty-seventh City，1988）以一座虚构的圣路易斯为背景（B628）。",
+    "它设想了一座反乌托邦的城市，居民主要是亚洲移民，警察用暴力威慑权欲熏心的警察局长的政敌（B628）。",
+    "此前他以富布赖特学者身份赴柏林自由大学，回国后每天写作八小时写第一部小说，周末在哈佛大学做研究助理追踪全球的地震活动以谋生（B628）。",
+    "中译名为通行译名，待核。"
+  ],
+  "outline": [
+    "小说以虚构的圣路易斯为背景，是作者的出道之作（B628）。",
+    "它设想了一座反乌托邦城市，警察以暴力威慑警察局长的政敌（B628）。",
+    "条目未载情节与人物，待核。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载",
+      "identity": "待核",
+      "note": "条目未录人物（B628）。"
+    }
+  ],
+  "themes": [
+    "权力与恐惧（B628）。",
+    "反乌托邦的城市（B628）。"
+  ],
+  "influence": [
+    {
+      "text": "《Jonathan Franzen — Encyclopaedia Britannica》（B628）：Franzen based his debut novel, The Twenty-seventh City (1988), in a fictional St. Louis. It envisions a dystopic city, primarily populated by Asian immigrants, where police use violence to intimidate political opponents of the power-hungry police chief.",
+      "source": "B628"
+    },
+    {
+      "text": "Franzen grew up in Webster Groves, Missouri, a suburb of St. Louis, and later attended Swarthmore College in Swarthmore, Pennsylvania. After earning a B.A. in 1981, he attended Berlin’s Freie Universität as a Fulbright fellow. Upon his return to the United States he began his first novel, writing for eight hours each day. To earn money he worked weekends as a research assistant at Harvard University tracking earthquake activity around the world.",
+      "source": "B628"
+    },
+    {
+      "text": "（B628）：Jonathan Franzen (born August 17, 1959, Western Springs, Illinois, U.S.) is an American novelist and essayist whose sprawling multilayered novels about contemporary America elicited critical acclaim.",
+      "source": "B628"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 The Twenty-seventh City（1988，B628）。",
+      "通行中译《第二十七座城市》（版本待核）。"
+    ],
+    "order": "可与《强震》对读，同属早期两部小说（B628）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B628"
+  ],
+  "year_source": "B628",
+  "author_source": "B628",
+  "related_works": [
+    "bushiqu",
+    "chunjie",
+    "diqiu_jintou_de_jintou"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "第二十七座城市",
+    "root": {
+      "label": "1988 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "长篇处女作"
+      },
+      {
+        "label": "背景",
+        "sub": "虚构的圣路易斯"
+      },
+      {
+        "label": "性质",
+        "sub": "反乌托邦"
+      },
+      {
+        "label": "居民",
+        "sub": "多为亚洲移民"
+      },
+      {
+        "label": "冲突",
+        "sub": "警察与局长政敌"
+      }
+    ]
+  }
+}

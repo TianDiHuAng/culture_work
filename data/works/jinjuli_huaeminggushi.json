@@ -1,0 +1,108 @@
+{
+  "id": "jinjuli_huaeminggushi",
+  "title": "近距离：怀俄明故事",
+  "original_title": "Close Range: Wyoming Stories",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "短篇小说集",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "pulu",
+  "author_name": "安妮·普鲁",
+  "year_display": "1999年",
+  "year_sort": 1999,
+  "background": [
+    "条目载：《近距离：怀俄明故事》（Close Range: Wyoming Stories，1999）是一部以怀俄明乡野严酷风貌为背景的故事集，其中有《断背山》（“Brokeback Mountain”）——两个牧场帮工杰克·特威斯特与恩尼斯·德尔·马尔的故事（B629）。",
+    "这篇故事最初于 1997 年发表在《纽约客》杂志上，后被改编为广受好评的电影《断背山》（2005），由李安执导，拉里·麦克默特里与戴安娜·奥萨纳编剧（B629）。",
+    "中译名为通行译名，人名中译为暂拟，待核。"
+  ],
+  "outline": [
+    "故事集以怀俄明乡村严酷的地貌为背景（B629）。",
+    "其中有《断背山》，写两个牧场帮工在一个夏天放羊时由友谊而生的性关系，以及此后的终身思念（B629）。",
+    "其余各篇条目未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "杰克·特威斯特",
+      "identity": "《断背山》中的牧场帮工",
+      "note": "与恩尼斯在放羊的夏天相恋（B629）。"
+    },
+    {
+      "name": "恩尼斯·德尔·马尔",
+      "identity": "《断背山》中的牧场帮工",
+      "note": "与杰克在放羊的夏天相恋（B629）。"
+    }
+  ],
+  "themes": [
+    "怀俄明的严酷土地（B629）。",
+    "禁忌之爱与思念（B629）。"
+  ],
+  "influence": [
+    {
+      "text": "《Annie Proulx — Encyclopaedia Britannica》（B629）：Close Range: Wyoming Stories (1999) is a collection of stories set in the harsh landscapes of rural Wyoming. It includes “Brokeback Mountain,” the story of two ranch hands, Jack Twist and Ennis del Mar, whose friendship becomes a sexual relationship during a summer spent tending sheep in the 1960s. Afterward they pursue the traditional heterosexual lives expected of them but experience a lifetime of longing for each other. Originally published in The New Yorker magazine in 1997, Proulx’s story was adapted as the critically acclaimed film Brokeback Mountain (2005), directed by Ang Lee with a screenplay by Larry McMurtry and Diana Ossana.",
+      "source": "B629"
+    },
+    {
+      "text": "Proulx has won the Pulitzer Prize and the National Book Award, and one of her short stories was turned into the Academy Award–winning film Brokeback Mountain.",
+      "source": "B629"
+    },
+    {
+      "text": "（B629）：Annie Proulx (born August 22, 1935, Norwich, Connecticut, U.S.) is an American writer whose darkly comic yet sad fiction is peopled with quirky, memorable individuals and unconventional families. Her novels and short stories, which are often about disintegrating families who maintain attachments to the land, feature regional speech patterns, surprising and scathing language, and unusual plot twists. Her work is informed by her wide travels and extensive research.",
+      "source": "B629"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "地方语言特色突出，条目未论及译难点；人名中译待核。"
+    ],
+    "editions": [
+      "美国文本 Close Range: Wyoming Stories（1999，B629）。",
+      "通行中译《近距离：怀俄明故事》（版本待核）。"
+    ],
+    "order": "可与《恶土》及《这样就好：怀俄明故事 III》连读（B629）。"
+  },
+  "pending": [
+    "条目未载《断背山》以外各篇。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B629"
+  ],
+  "year_source": "B629",
+  "author_source": "B629",
+  "related_works": [
+    "baoshupi_de_ren",
+    "chuanxun",
+    "duanbeishan"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "近距离：怀俄明故事",
+    "steps": [
+      {
+        "title": "1999",
+        "text": "出版"
+      },
+      {
+        "title": "背景",
+        "text": "怀俄明乡野"
+      },
+      {
+        "title": "名篇",
+        "text": "断背山"
+      },
+      {
+        "title": "改编",
+        "text": "2005 年电影"
+      },
+      {
+        "title": "导演",
+        "text": "李安"
+      }
+    ]
+  }
+}

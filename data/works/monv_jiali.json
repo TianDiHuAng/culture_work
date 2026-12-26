@@ -1,0 +1,112 @@
+{
+  "id": "monv_jiali",
+  "title": "魔女嘉莉",
+  "original_title": "Carrie",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "sidifen_jin",
+  "author_name": "斯蒂芬·金",
+  "year_display": "1974年",
+  "year_sort": 1974,
+  "background": [
+    "条目载：斯蒂芬·金首部出版的小说《魔女嘉莉》（Carrie，1974）写一个饱受折磨、具有意念移物能力的少女；灵感来自他短期在一所中学做清洁工的回忆，以及他在《生活》杂志上读到的一篇文章——该文提出女孩在初潮时可能易于具有意念移物的能力（B630）。",
+    "小说的主人公、不合群的嘉莉·怀特是按金成长时所认识的两个女孩合成的（B630）。",
+    "写了三页后金对想法产生动摇，把手稿扔掉，妻子从垃圾里救回这几页，读后鼓励他继续；《魔女嘉莉》一炮而红，1976 年首次改编为电影（布莱恩·德·帕尔马执导，西茜·斯帕塞克主演），此后又有电视电影、故事片和音乐剧等多种版本；2026 年金担任把故事移到 21 世纪的电视剧改编的执行制片人（B630）。",
+    "中译名为通行译名，另有《嘉莉》等，待核。"
+  ],
+  "outline": [
+    "小说写一个受尽折磨、具有意念移物能力的少女（B630）。",
+    "主人公嘉莉·怀特是两个真实女孩的合成（B630）。",
+    "手稿前三页被妻子从垃圾中救回（B630）。",
+    "1976 年首次改编为电影，此后有多种版本（B630）。"
+  ],
+  "characters": [
+    {
+      "name": "嘉莉·怀特",
+      "identity": "主人公，不合群的少女",
+      "note": "具有意念移物的能力（B630）。"
+    }
+  ],
+  "themes": [
+    "受欺凌与复仇（B630）。",
+    "青春期与超能力（B630）。"
+  ],
+  "influence": [
+    {
+      "text": "《Stephen King — Encyclopaedia Britannica》（B630）：His first published novel, Carrie (1974), is about a tormented teenage girl gifted with telekinetic powers. Its inspiration was sparked by King’s memories of his brief stint working as a janitor in a high school and from an article he had read in Life magazine that proposed that girls might be susceptible to having powers of telekinesis at the time of their first menstruation. The novel’s protagonist, a misfit named Carrie White, was created as a composite of two girls whom King knew when he was growing up.",
+      "source": "B630"
+    },
+    {
+      "text": "After drafting three pages of the novel, King had second thoughts about his idea and threw the pages away. His wife, however, rescued the pages from the trash, read them, and encouraged him to keep going. Carrie was an immediate popular success and was adapted into a film for the first time in 1976 (directed by Brian De Palma and starring Sissy Spacek as Carrie). Many other versions have appeared as television movies, feature films, and a musical play. In 2026 King served as executive producer of a TV series adaptation (created by Mike Flanagan) that updates the story to the 21st century.",
+      "source": "B630"
+    },
+    {
+      "text": "In 1976 Stephen King's breakthrough novel Carrie (1974) was adapted into a film directed by Brian De Palma and starring Sissy Spacek in the title role.",
+      "source": "B630"
+    },
+    {
+      "text": "（B630）：Stephen King (born September 21, 1947, Portland, Maine, U.S.) is an American novelist and short-story writer whose books are credited with reviving the genre of horror fiction in the late 20th century. King began publishing novels in the 1970s, starting with his harrowing teen angst classic Carrie. By the next decade, his works had virtually dominated the horror genre.",
+      "source": "B630"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未论及译难点；人名中译待核。"
+    ],
+    "editions": [
+      "美国文本 Carrie（1974；电影 1976，B630）。",
+      "通行中译《魔女嘉莉》（版本待核）。"
+    ],
+    "order": "可与《闪灵》《它》对读，同为其成名期的作品（B630）。"
+  },
+  "pending": [
+    "条目未载情节细节。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B630"
+  ],
+  "year_source": "B630",
+  "author_source": "B630",
+  "related_works": [
+    "bachman_zhishu",
+    "bixupin",
+    "duoluoleisi_kelaiben"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "魔女嘉莉",
+    "root": {
+      "label": "1974 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "首部出版的小说"
+      },
+      {
+        "label": "主人公",
+        "sub": "嘉莉·怀特"
+      },
+      {
+        "label": "能力",
+        "sub": "意念移物"
+      },
+      {
+        "label": "灵感",
+        "sub": "清洁工与杂志文章"
+      },
+      {
+        "label": "电影",
+        "sub": "1976 年"
+      }
+    ]
+  }
+}

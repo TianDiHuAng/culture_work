@@ -1,0 +1,102 @@
+{
+  "id": "shuimeiren_king",
+  "title": "睡美人",
+  "original_title": "Sleeping Beauties",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "sidifen_jin",
+  "author_name": "斯蒂芬·金",
+  "year_display": "2017年",
+  "year_sort": 2017,
+  "background": [
+    "条目载：金与儿子欧文·金（Owen King）合写了《睡美人》（Sleeping Beauties，2017），书中女人一入睡就被裹进茧里（B630）。",
+    "金的两个儿子乔·希尔与欧文·金都是小说家（B630）。",
+    "条目未载情节；中译名为直译暂拟，待核。"
+  ],
+  "outline": [
+    "小说与欧文·金合著，2017 年出版（B630）。",
+    "书中女人入睡时会被茧包裹（B630）。",
+    "情节待核。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载",
+      "identity": "待核",
+      "note": "条目未录人物（B630）。"
+    }
+  ],
+  "themes": [
+    "睡眠（B630）。",
+    "家庭与合著（B630）。"
+  ],
+  "influence": [
+    {
+      "text": "《Stephen King — Encyclopaedia Britannica》（B630）：With Owen King he wrote Sleeping Beauties (2017), in which women become wrapped in cocoons when they fall asleep.",
+      "source": "B630"
+    },
+    {
+      "text": "King and his wife, Tabitha King, have a daughter, Naomi King, who is a Unitarian Universalist minister, and two sons, Joe Hill and Owen King, who are novelists. With Owen King he wrote Sleeping Beauties (2017), in which women become wrapped in cocoons when they fall asleep.",
+      "source": "B630"
+    },
+    {
+      "text": "（B630）：Stephen King (born September 21, 1947, Portland, Maine, U.S.) is an American novelist and short-story writer whose books are credited with reviving the genre of horror fiction in the late 20th century. King began publishing novels in the 1970s, starting with his harrowing teen angst classic Carrie. By the next decade, his works had virtually dominated the horror genre.",
+      "source": "B630"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 Sleeping Beauties（2017，B630）。",
+      "中译名《睡美人》为直译暂拟，版本待核。"
+    ],
+    "order": "可与金的《它》对读（B630）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B630"
+  ],
+  "year_source": "B630",
+  "author_source": "B630",
+  "related_works": [
+    "bachman_zhishu",
+    "bixupin",
+    "duoluoleisi_kelaiben"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "睡美人",
+    "root": {
+      "label": "2017 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "长篇小说"
+      },
+      {
+        "label": "合著",
+        "sub": "与儿子欧文·金"
+      },
+      {
+        "label": "设定",
+        "sub": "女人入睡即被茧包裹"
+      },
+      {
+        "label": "内容",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

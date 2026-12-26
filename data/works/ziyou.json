@@ -1,0 +1,108 @@
+{
+  "id": "ziyou",
+  "title": "自由",
+  "original_title": "Freedom",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "fulancen",
+  "author_name": "乔纳森·弗兰岑",
+  "year_display": "2010年",
+  "year_sort": 2010,
+  "background": [
+    "条目载：弗兰岑以小说《自由》（Freedom，2010）回到小说创作，它以美国中西部一个当代家庭为焦点，探究家庭成员彼此之间以及与周围人的关系（B628）。",
+    "小说的现实主义风格与人物的心理深度与《纠正》相呼应（B628）。",
+    "中译名为通行译名，待核。"
+  ],
+  "outline": [
+    "小说以美国中西部的一个当代家庭为焦点（B628）。",
+    "它探究家庭成员彼此之间以及与周围人的关系（B628）。",
+    "现实主义风格与人物的心理深度承续《纠正》（B628）。",
+    "条目未载情节细节与人物姓名，待核。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载",
+      "identity": "中西部的一个家庭",
+      "note": "成员之间的关系是小说探究的对象（B628）。"
+    }
+  ],
+  "themes": [
+    "家庭关系（B628）。",
+    "自由与约束（B628）。"
+  ],
+  "influence": [
+    {
+      "text": "《Jonathan Franzen — Encyclopaedia Britannica》（B628）：Franzen returned to fiction with the novel Freedom (2010), which takes a contemporary family of the American Midwest as its focus and probes its members’ relationships with each other and with those around them. The novel’s realist style and the psychological depth of its characters echoes The Corrections.",
+      "source": "B628"
+    },
+    {
+      "text": "Franzen worked for eight years on his next novel, The Corrections (2001), which focuses on a family of five whose members endure unsuccessful marriages, strained familial relationships, and failed careers. The novel received extensive critical praise, winning a National Book Award in 2001.",
+      "source": "B628"
+    },
+    {
+      "text": "（B628）：Jonathan Franzen (born August 17, 1959, Western Springs, Illinois, U.S.) is an American novelist and essayist whose sprawling multilayered novels about contemporary America elicited critical acclaim.",
+      "source": "B628"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未论及译难点；人物姓名中译待核。"
+    ],
+    "editions": [
+      "美国文本 Freedom（2010，B628）。",
+      "通行中译《自由》（版本待核）。"
+    ],
+    "order": "可与《纠正》对读，两书风格与人物塑造相呼应（B628）。"
+  },
+  "pending": [
+    "条目未载情节细节与人物姓名。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B628"
+  ],
+  "year_source": "B628",
+  "author_source": "B628",
+  "related_works": [
+    "bushiqu",
+    "chunjie",
+    "diershiqizuo_chengshi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "自由",
+    "cards": [
+      {
+        "title": "年份",
+        "text": "2010"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "对象",
+        "text": "中西部当代家庭"
+      },
+      {
+        "title": "风格",
+        "text": "现实主义"
+      },
+      {
+        "title": "人物",
+        "text": "心理深度"
+      },
+      {
+        "title": "承续",
+        "text": "呼应《纠正》"
+      }
+    ]
+  }
+}

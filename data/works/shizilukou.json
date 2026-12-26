@@ -1,0 +1,102 @@
+{
+  "id": "shizilukou",
+  "title": "十字路口",
+  "original_title": "Crossroads",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪20年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "fulancen",
+  "author_name": "乔纳森·弗兰岑",
+  "year_display": "2021年",
+  "year_sort": 2021,
+  "background": [
+    "条目载：弗兰岑以《十字路口》（Crossroads，2021）回到小说创作，它写 1970 年代芝加哥郊区的一个家庭；这部小说是预定的“理解一切神话的钥匙”（A Key to All Mythologies）系列的第一部（B628）。",
+    "系列名中译为暂拟，书名中译为通行译名，待核。"
+  ],
+  "outline": [
+    "小说跟随 1970 年代芝加哥郊区的一个家庭（B628）。",
+    "它是预定系列的第一部（B628）。",
+    "条目未载人物姓名与情节，待核。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载",
+      "identity": "芝加哥郊区的一个家庭",
+      "note": "故事发生在 1970 年代（B628）。"
+    }
+  ],
+  "themes": [
+    "家庭与信仰（B628）。",
+    "1970 年代的美国（B628）。"
+  ],
+  "influence": [
+    {
+      "text": "《Jonathan Franzen — Encyclopaedia Britannica》（B628）：Franzen returned to fiction with Crossroads (2021), which follows a family in 1970s suburban Chicago. The novel was the first in the projected A Key to All Mythologies series.",
+      "source": "B628"
+    },
+    {
+      "text": "Franzen returned to fiction with the novel Freedom (2010), which takes a contemporary family of the American Midwest as its focus and probes its members’ relationships with each other and with those around them. The novel’s realist style and the psychological depth of its characters echoes The Corrections.",
+      "source": "B628"
+    },
+    {
+      "text": "（B628）：Jonathan Franzen (born August 17, 1959, Western Springs, Illinois, U.S.) is an American novelist and essayist whose sprawling multilayered novels about contemporary America elicited critical acclaim.",
+      "source": "B628"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未论及译难点；人物姓名中译待核。"
+    ],
+    "editions": [
+      "美国文本 Crossroads（2021，B628）。",
+      "通行中译《十字路口》（版本待核）。"
+    ],
+    "order": "可与《纠正》《自由》对读，三部都以家庭为焦点（B628）。"
+  },
+  "pending": [
+    "条目未载人物姓名与情节。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B628"
+  ],
+  "year_source": "B628",
+  "author_source": "B628",
+  "related_works": [
+    "bushiqu",
+    "chunjie",
+    "diershiqizuo_chengshi"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "十字路口",
+    "steps": [
+      {
+        "title": "2021",
+        "text": "出版"
+      },
+      {
+        "title": "对象",
+        "text": "一个家庭"
+      },
+      {
+        "title": "时间",
+        "text": "1970 年代"
+      },
+      {
+        "title": "地点",
+        "text": "芝加哥郊区"
+      },
+      {
+        "title": "系列",
+        "text": "预定系列第一部"
+      }
+    ]
+  }
+}

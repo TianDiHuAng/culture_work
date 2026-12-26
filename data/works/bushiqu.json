@@ -1,0 +1,100 @@
+{
+  "id": "bushiqu",
+  "title": "不适区",
+  "original_title": "The Discomfort Zone",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "回忆录",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "fulancen",
+  "author_name": "乔纳森·弗兰岑",
+  "year_display": "2006年",
+  "year_sort": 2006,
+  "background": [
+    "条目载：弗兰岑 2006 年出版回忆录《不适区》（The Discomfort Zone）（B628）。",
+    "条目未载此书内容；中译名为通行译名，另有《不舒适地带》等译法，待核。"
+  ],
+  "outline": [
+    "这是一部回忆录，2006 年出版（B628）。",
+    "内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "乔纳森·弗兰岑",
+      "identity": "回忆录主人公",
+      "note": "在密苏里州韦伯斯特格罗夫斯长大（B628）。"
+    }
+  ],
+  "themes": [
+    "回忆与成长（B628）。",
+    "不适与自我认识（B628）。"
+  ],
+  "influence": [
+    {
+      "text": "《Jonathan Franzen — Encyclopaedia Britannica》（B628）：Franzen published a memoir, The Discomfort Zone, in 2006 and a translation of German dramatist Frank Wedekind’s play Spring Awakening in 2007.",
+      "source": "B628"
+    },
+    {
+      "text": "Franzen grew up in Webster Groves, Missouri, a suburb of St. Louis, and later attended Swarthmore College in Swarthmore, Pennsylvania. After earning a B.A. in 1981, he attended Berlin’s Freie Universität as a Fulbright fellow. Upon his return to the United States he began his first novel, writing for eight hours each day. To earn money he worked weekends as a research assistant at Harvard University tracking earthquake activity around the world.",
+      "source": "B628"
+    },
+    {
+      "text": "（B628）：Jonathan Franzen (born August 17, 1959, Western Springs, Illinois, U.S.) is an American novelist and essayist whose sprawling multilayered novels about contemporary America elicited critical acclaim.",
+      "source": "B628"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 The Discomfort Zone（2006，B628）。",
+      "通行中译《不适区》（版本待核）。"
+    ],
+    "order": "可与《如何独处》对读（B628）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B628"
+  ],
+  "year_source": "B628",
+  "author_source": "B628",
+  "related_works": [
+    "chunjie",
+    "diershiqizuo_chengshi",
+    "diqiu_jintou_de_jintou"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "不适区",
+    "root": {
+      "label": "2006 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "回忆录"
+      },
+      {
+        "label": "作者",
+        "sub": "小说家兼散文家"
+      },
+      {
+        "label": "同年",
+        "sub": "2007 年出译作"
+      },
+      {
+        "label": "内容",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

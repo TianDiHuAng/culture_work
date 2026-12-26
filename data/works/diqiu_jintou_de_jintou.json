@@ -1,0 +1,96 @@
+{
+  "id": "diqiu_jintou_de_jintou",
+  "title": "地球尽头的尽头",
+  "original_title": "The End of the End of the Earth",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "fulancen",
+  "author_name": "乔纳森·弗兰岑",
+  "year_display": "2018年",
+  "year_sort": 2018,
+  "background": [
+    "条目载：《地球尽头的尽头》（The End of the End of the Earth，2018）是一部随笔集（B628）。",
+    "条目未载此书内容；中译名为直译暂拟，待核。"
+  ],
+  "outline": [
+    "这是一部随笔集，2018 年出版（B628）。",
+    "内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "乔纳森·弗兰岑",
+      "identity": "随笔作者",
+      "note": "此前已出版《如何独处》（2002）（B628）。"
+    }
+  ],
+  "themes": [
+    "随笔与时议（B628）。",
+    "地球与未来（B628）。"
+  ],
+  "influence": [
+    {
+      "text": "《Jonathan Franzen — Encyclopaedia Britannica》（B628）：The End of the End of the Earth (2018) is an essay collection.",
+      "source": "B628"
+    },
+    {
+      "text": "Following the deaths of his parents and the dissolution of his marriage, Franzen contributed a series of essays to The New Yorker magazine that were later compiled into his fourth book, How to Be Alone (2002). The volume’s 13 essays cover topics as varied as dealing with his father’s Alzheimer disease and his thoughts on conformity and privacy.",
+      "source": "B628"
+    },
+    {
+      "text": "（B628）：Jonathan Franzen (born August 17, 1959, Western Springs, Illinois, U.S.) is an American novelist and essayist whose sprawling multilayered novels about contemporary America elicited critical acclaim.",
+      "source": "B628"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 The End of the End of the Earth（2018，B628）。",
+      "中译名《地球尽头的尽头》为直译暂拟，版本待核。"
+    ],
+    "order": "可与《如何独处》对读，同为随笔集（B628）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B628"
+  ],
+  "year_source": "B628",
+  "author_source": "B628",
+  "related_works": [
+    "bushiqu",
+    "chunjie",
+    "diershiqizuo_chengshi"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "地球尽头的尽头",
+    "root": {
+      "label": "2018 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "随笔集"
+      },
+      {
+        "label": "作者",
+        "sub": "小说家兼散文家"
+      },
+      {
+        "label": "内容",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

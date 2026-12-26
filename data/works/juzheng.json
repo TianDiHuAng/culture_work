@@ -1,0 +1,116 @@
+{
+  "id": "juzheng",
+  "title": "纠正",
+  "original_title": "The Corrections",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "fulancen",
+  "author_name": "乔纳森·弗兰岑",
+  "year_display": "2001年",
+  "year_sort": 2001,
+  "background": [
+    "条目载：弗兰岑用了八年写下一部小说《纠正》（The Corrections，2001），它聚焦一个五口之家，家中各人经历着失败的婚姻、紧张的家庭关系和受挫的事业（B628）。",
+    "小说得到广泛的批评界赞誉，2001 年获美国国家图书奖；同年它处于一场争执的中心——电视脱口秀主持人奥普拉·温弗里把它选入广受欢迎的读书俱乐部，而弗兰岑贬低她此前所选的书不够精致（B628）。",
+    "中译名为通行译名，待核。"
+  ],
+  "outline": [
+    "小说写一个五口之家，成员各自经历失败的婚姻、紧张的家庭关系与失败的事业（B628）。",
+    "它广受赞誉，2001 年获美国国家图书奖（B628）。",
+    "同年因奥普拉读书俱乐部人选与作者的评论引发争议（B628）。",
+    "《自由》的现实主义风格与人物的心理深度与本书相呼应（B628）。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载",
+      "identity": "五口之家的成员",
+      "note": "各自承受失败的婚姻、紧张的家庭关系与受挫的事业（B628）。"
+    }
+  ],
+  "themes": [
+    "家庭与失败（B628）。",
+    "纠正与期待（B628）。"
+  ],
+  "influence": [
+    {
+      "text": "《Jonathan Franzen — Encyclopaedia Britannica》（B628）：Franzen worked for eight years on his next novel, The Corrections (2001), which focuses on a family of five whose members endure unsuccessful marriages, strained familial relationships, and failed careers. The novel received extensive critical praise, winning a National Book Award in 2001.",
+      "source": "B628"
+    },
+    {
+      "text": "That same year the novel was at the centre of a dispute between American television talk-show host Oprah Winfrey, who selected it for her widely popular book club, and Franzen, who dismissed her previous selections as unsophisticated.",
+      "source": "B628"
+    },
+    {
+      "text": "Franzen returned to fiction with the novel Freedom (2010), which takes a contemporary family of the American Midwest as its focus and probes its members’ relationships with each other and with those around them. The novel’s realist style and the psychological depth of its characters echoes The Corrections.",
+      "source": "B628"
+    },
+    {
+      "text": "Following the deaths of his parents and the dissolution of his marriage, Franzen contributed a series of essays to The New Yorker magazine that were later compiled into his fourth book, How to Be Alone (2002). The volume’s 13 essays cover topics as varied as dealing with his father’s Alzheimer disease and his thoughts on conformity and privacy.",
+      "source": "B628"
+    },
+    {
+      "text": "（B628）：Jonathan Franzen (born August 17, 1959, Western Springs, Illinois, U.S.) is an American novelist and essayist whose sprawling multilayered novels about contemporary America elicited critical acclaim.",
+      "source": "B628"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未论及译难点；人物姓名中译待核。"
+    ],
+    "editions": [
+      "美国文本 The Corrections（2001，B628）。",
+      "通行中译《纠正》（版本待核）。"
+    ],
+    "order": "可与《自由》对读，两书风格与人物塑造相呼应（B628）。"
+  },
+  "pending": [
+    "条目未载情节细节与人物姓名。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B628"
+  ],
+  "year_source": "B628",
+  "author_source": "B628",
+  "related_works": [
+    "bushiqu",
+    "chunjie",
+    "diershiqizuo_chengshi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "纠正",
+    "cards": [
+      {
+        "title": "年份",
+        "text": "2001"
+      },
+      {
+        "title": "写作",
+        "text": "历时八年"
+      },
+      {
+        "title": "对象",
+        "text": "五口之家"
+      },
+      {
+        "title": "荣誉",
+        "text": "美国国家图书奖"
+      },
+      {
+        "title": "争议",
+        "text": "奥普拉读书俱乐部"
+      },
+      {
+        "title": "风格",
+        "text": "现实主义"
+      }
+    ]
+  }
+}

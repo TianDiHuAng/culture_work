@@ -1,0 +1,101 @@
+{
+  "id": "ta_sidifen_jin",
+  "title": "它",
+  "original_title": "It",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "sidifen_jin",
+  "author_name": "斯蒂芬·金",
+  "year_display": "1986年",
+  "year_sort": 1986,
+  "background": [
+    "条目载：《它》（It，1986）出版于 1980 年代，1990 年改编为电视迷你剧，2017 年与 2019 年改编为两部电影（B630）；Quick Facts 把它列在代表作之内（B630）。",
+    "条目未载此书内容；中译名为通行译名，待核。"
+  ],
+  "outline": [
+    "小说出版于 1986 年（B630）。",
+    "1990 年改编为电视迷你剧，2017 与 2019 年改编为电影（B630）。",
+    "内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载",
+      "identity": "待核",
+      "note": "条目未录人物（B630）。"
+    }
+  ],
+  "themes": [
+    "童年与恐惧（B630）。",
+    "小镇的黑暗（B630）。"
+  ],
+  "influence": [
+    {
+      "text": "《Stephen King — Encyclopaedia Britannica》（B630）：King’s books were so popular by the 1980s that they were virtually guaranteed to be adapted into feature films, TV movies, or miniseries. That decade he published Firestarter (1980; films 1984 and 2022); Cujo (1981; film 1983); The Running Man (1982; film 1987); Christine (1983; film 1983); Thinner (1984; film 1996); It (1986; TV miniseries 1990; films 2017 and 2019); Misery (1987; film 1990); The Tommyknockers (1987; TV miniseries 1993); and The Dark Half (1989; film 1993).",
+      "source": "B630"
+    },
+    {
+      "text": "Stephen King (born September 21, 1947, Portland, Maine, U.S.) is an American novelist and short-story writer whose books are credited with reviving the genre of horror fiction in the late 20th century. King began publishing novels in the 1970s, starting with his harrowing teen angst classic Carrie. By the next decade, his works had virtually dominated the horror genre. Blending the macabre with the realistic, he became an internationally best-selling author, and many of his novels and short stories were adapted into iconic films. For all his success, King has been modest about his status as “the King of Horror,” once writing, “I have times when I feel as if I planted a modest packet of words and grew some kind of magic beanstalk…or a runaway garden of books.”",
+      "source": "B630"
+    },
+    {
+      "text": "（B630）：Stephen King (born September 21, 1947, Portland, Maine, U.S.) is an American novelist and short-story writer whose books are credited with reviving the genre of horror fiction in the late 20th century. King began publishing novels in the 1970s, starting with his harrowing teen angst classic Carrie. By the next decade, his works had virtually dominated the horror genre.",
+      "source": "B630"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 It（1986；电视迷你剧 1990；电影 2017、2019，B630）。",
+      "通行中译《它》（版本待核）。"
+    ],
+    "order": "可与《魔女嘉莉》对读（B630）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B630"
+  ],
+  "year_source": "B630",
+  "author_source": "B630",
+  "related_works": [
+    "bachman_zhishu",
+    "bixupin",
+    "duoluoleisi_kelaiben"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "它",
+    "root": {
+      "label": "1986 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "长篇小说"
+      },
+      {
+        "label": "电视迷你剧",
+        "sub": "1990 年"
+      },
+      {
+        "label": "电影",
+        "sub": "2017 与 2019"
+      },
+      {
+        "label": "内容",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

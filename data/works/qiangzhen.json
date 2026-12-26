@@ -1,0 +1,104 @@
+{
+  "id": "qiangzhen",
+  "title": "强震",
+  "original_title": "Strong Motion",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "fulancen",
+  "author_name": "乔纳森·弗兰岑",
+  "year_display": "1992年",
+  "year_sort": 1992,
+  "background": [
+    "条目载：弗兰岑的第二部小说《强震》（Strong Motion，1992）取材于作者在地震学领域的工作经历；故事以波士顿为背景，讲一位哈佛地震学家发现原因不明的地震与化学废料的处置之间的联系（B628）。",
+    "作者曾为写第一部小说而在哈佛大学做研究助理，周末追踪全球的地震活动（B628）。",
+    "中译名为通行译名，另有《强力运动》等译法，待核。"
+  ],
+  "outline": [
+    "小说取材于作者的地震学工作经历（B628）。",
+    "它以波士顿为背景，主人公是一位哈佛地震学家（B628）。",
+    "他发现原因不明的地震与化学废料处置之间有联系（B628）。",
+    "条目未载情节细节，待核。"
+  ],
+  "characters": [
+    {
+      "name": "哈佛地震学家",
+      "identity": "主人公",
+      "note": "发现地震与化学废料处置之间的联系（B628）。"
+    }
+  ],
+  "themes": [
+    "科学与罪责（B628）。",
+    "地震学（B628）。"
+  ],
+  "influence": [
+    {
+      "text": "《Jonathan Franzen — Encyclopaedia Britannica》（B628）：Franzen’s second novel, Strong Motion (1992), draws on the author’s experience working in the field of seismology. Set in Boston, it tells of a Harvard seismologist who discovers a link between unexplained earthquakes and the disposal of chemical waste.",
+      "source": "B628"
+    },
+    {
+      "text": "Franzen grew up in Webster Groves, Missouri, a suburb of St. Louis, and later attended Swarthmore College in Swarthmore, Pennsylvania. After earning a B.A. in 1981, he attended Berlin’s Freie Universität as a Fulbright fellow. Upon his return to the United States he began his first novel, writing for eight hours each day. To earn money he worked weekends as a research assistant at Harvard University tracking earthquake activity around the world.",
+      "source": "B628"
+    },
+    {
+      "text": "（B628）：Jonathan Franzen (born August 17, 1959, Western Springs, Illinois, U.S.) is an American novelist and essayist whose sprawling multilayered novels about contemporary America elicited critical acclaim.",
+      "source": "B628"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "地震学术语较多，条目未论及译难点；中译待核。"
+    ],
+    "editions": [
+      "美国文本 Strong Motion（1992，B628）。",
+      "通行中译《强震》（版本待核）。"
+    ],
+    "order": "可与《第二十七座城市》对读，同属早期两部小说（B628）。"
+  },
+  "pending": [
+    "条目未载情节细节。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B628"
+  ],
+  "year_source": "B628",
+  "author_source": "B628",
+  "related_works": [
+    "bushiqu",
+    "chunjie",
+    "diershiqizuo_chengshi"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "强震",
+    "steps": [
+      {
+        "title": "1992",
+        "text": "出版"
+      },
+      {
+        "title": "地位",
+        "text": "第二部小说"
+      },
+      {
+        "title": "取材",
+        "text": "地震学工作经历"
+      },
+      {
+        "title": "地点",
+        "text": "波士顿"
+      },
+      {
+        "title": "发现",
+        "text": "地震与废料处置"
+      }
+    ]
+  }
+}

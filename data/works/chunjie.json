@@ -1,0 +1,104 @@
+{
+  "id": "chunjie",
+  "title": "纯洁",
+  "original_title": "Purity",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "fulancen",
+  "author_name": "乔纳森·弗兰岑",
+  "year_display": "2015年",
+  "year_sort": 2015,
+  "background": [
+    "条目载：弗兰岑对家庭动力的关注再次见于下一部小说《纯洁》（Purity，2015），它以一位年轻女子为中心，她的母亲拒绝透露她的身世（B628）。",
+    "她最终加入了一个类似维基解密的组织，并与该组织那位挥之不去的领袖发生牵扯；弗兰岑借她的遭遇，以及一群不出所料地铺展开来的配角，对消费主义、数字文化和人的唯我论发起尖刻的批判（B628）。",
+    "中译名为暂拟，通行译名待核。"
+  ],
+  "outline": [
+    "小说的中心人物是一位母亲不肯透露其身世的年轻女子（B628）。",
+    "她加入了一个类似维基解密的组织，与其领袖发生牵扯（B628）。",
+    "作者借她与配角的遭遇批判消费主义、数字文化与唯我论（B628）。",
+    "条目未载人物姓名与情节细节，待核。"
+  ],
+  "characters": [
+    {
+      "name": "年轻女子",
+      "identity": "主人公",
+      "note": "母亲拒绝透露她的身世，后来加入类似维基解密的组织（B628）。"
+    }
+  ],
+  "themes": [
+    "身世与家庭（B628）。",
+    "数字文化与唯我论（B628）。"
+  ],
+  "influence": [
+    {
+      "text": "《Jonathan Franzen — Encyclopaedia Britannica》（B628）：Franzen’s preoccupation with family dynamics was again evident in his next novel, Purity (2015), which centres on a young woman whose mother refuses to reveal her origins. She eventually joins an organization resembling Wikileaks and becomes involved with its haunted leader. Franzen used her travails, and those of a predictably sprawling cast of supporting characters, to muster a biting critique of consumerism, digital culture, and human solipsism.",
+      "source": "B628"
+    },
+    {
+      "text": "The Kraus Project (2013) collected English translations of several commentaries and a poem by Austrian critic Karl Kraus, with annotations from Franzen and two other scholars.",
+      "source": "B628"
+    },
+    {
+      "text": "（B628）：Jonathan Franzen (born August 17, 1959, Western Springs, Illinois, U.S.) is an American novelist and essayist whose sprawling multilayered novels about contemporary America elicited critical acclaim.",
+      "source": "B628"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未论及译难点；人物姓名与书名中译待核。"
+    ],
+    "editions": [
+      "美国文本 Purity（2015，B628）。",
+      "中译名《纯洁》为暂拟，版本待核。"
+    ],
+    "order": "可与《自由》《纠正》对读，三部都以家庭动力为核心（B628）。"
+  },
+  "pending": [
+    "条目未载人物姓名与情节细节。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B628"
+  ],
+  "year_source": "B628",
+  "author_source": "B628",
+  "related_works": [
+    "bushiqu",
+    "diershiqizuo_chengshi",
+    "diqiu_jintou_de_jintou"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "纯洁",
+    "steps": [
+      {
+        "title": "2015",
+        "text": "出版"
+      },
+      {
+        "title": "主人公",
+        "text": "身世不明的年轻女子"
+      },
+      {
+        "title": "转折",
+        "text": "加入类维基解密组织"
+      },
+      {
+        "title": "笔法",
+        "text": "铺展的配角群像"
+      },
+      {
+        "title": "批判",
+        "text": "消费主义与数字文化"
+      }
+    ]
+  }
+}

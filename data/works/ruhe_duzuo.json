@@ -1,0 +1,103 @@
+{
+  "id": "ruhe_duzuo",
+  "title": "如何独处",
+  "original_title": "How to Be Alone",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "fulancen",
+  "author_name": "乔纳森·弗兰岑",
+  "year_display": "2002年",
+  "year_sort": 2002,
+  "background": [
+    "条目载：父母去世、婚姻破裂之后，弗兰岑给《纽约客》杂志撰写了一系列随笔，后结集为他的第四本书《如何独处》（How to Be Alone，2002）（B628）。",
+    "书中 13 篇随笔的话题多种多样，从照顾患阿尔茨海默病的父亲，到他对从众与隐私的想法（B628）。",
+    "中译名为通行译名，待核。"
+  ],
+  "outline": [
+    "这是一部 13 篇的随笔集，先刊于《纽约客》（B628）。",
+    "话题包括父亲的阿尔茨海默病、从众与隐私等（B628）。",
+    "各篇篇名条目未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "乔纳森·弗兰岑",
+      "identity": "随笔作者",
+      "note": "在父母去世、婚姻破裂之后写下这些文章（B628）。"
+    }
+  ],
+  "themes": [
+    "独处与隐私（B628）。",
+    "家庭与照护（B628）。"
+  ],
+  "influence": [
+    {
+      "text": "《Jonathan Franzen — Encyclopaedia Britannica》（B628）：Following the deaths of his parents and the dissolution of his marriage, Franzen contributed a series of essays to The New Yorker magazine that were later compiled into his fourth book, How to Be Alone (2002). The volume’s 13 essays cover topics as varied as dealing with his father’s Alzheimer disease and his thoughts on conformity and privacy.",
+      "source": "B628"
+    },
+    {
+      "text": "Franzen worked for eight years on his next novel, The Corrections (2001), which focuses on a family of five whose members endure unsuccessful marriages, strained familial relationships, and failed careers. The novel received extensive critical praise, winning a National Book Award in 2001.",
+      "source": "B628"
+    },
+    {
+      "text": "（B628）：Jonathan Franzen (born August 17, 1959, Western Springs, Illinois, U.S.) is an American novelist and essayist whose sprawling multilayered novels about contemporary America elicited critical acclaim.",
+      "source": "B628"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载各篇内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 How to Be Alone（2002，B628）。",
+      "通行中译《如何独处》（版本待核）。"
+    ],
+    "order": "可与《地球尽头的尽头》对读，同为随笔集（B628）。"
+  },
+  "pending": [
+    "条目未载各篇篇名与内容，本页仅为存目式导读。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B628"
+  ],
+  "year_source": "B628",
+  "author_source": "B628",
+  "related_works": [
+    "bushiqu",
+    "chunjie",
+    "diershiqizuo_chengshi"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "如何独处",
+    "steps": [
+      {
+        "title": "2002",
+        "text": "出版"
+      },
+      {
+        "title": "构成",
+        "text": "随笔 13 篇"
+      },
+      {
+        "title": "来源",
+        "text": "《纽约客》连载"
+      },
+      {
+        "title": "缘起",
+        "text": "父母去世与离异"
+      },
+      {
+        "title": "话题",
+        "text": "从众与隐私"
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": "siwang_quyu",
+  "title": "死亡区域",
+  "original_title": "The Dead Zone",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "sidifen_jin",
+  "author_name": "斯蒂芬·金",
+  "year_display": "1979年",
+  "year_sort": 1979,
+  "background": [
+    "条目载：《死亡区域》（The Dead Zone，1979）是金把恐怖、怪诞、奇幻与科幻熔于一炉的小说之一，1983 年改编为电影，2002 至 2007 年改编为电视剧（B630）。",
+    "条目未载此书内容；中译名为通行译名，待核。"
+  ],
+  "outline": [
+    "小说出版于 1979 年（B630）。",
+    "1983 年改编为电影，2002 至 2007 年改编为电视剧（B630）。",
+    "内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载",
+      "identity": "待核",
+      "note": "条目未录人物（B630）。"
+    }
+  ],
+  "themes": [
+    "预知（B630）。",
+    "命运（B630）。"
+  ],
+  "influence": [
+    {
+      "text": "《Stephen King — Encyclopaedia Britannica》（B630）：Carrie was the first of many novels in which King blended horror, the macabre, fantasy, and science fiction. Among such works are ’Salem’s Lot (1975; TV miniseries 1979 and 2004); The Shining (1977; film 1980; TV miniseries 1997); The Stand (1978; TV miniseries 1994 and 2020–21); and The Dead Zone (1979; film 1983; TV series 2002–07). The Shining, a horror novel set in a haunted Colorado hotel in the winter offseason, was inspired by King’s one-night stay in a similar hotel in Estes Park, Colorado, during a time when the Kings were living in nearby Boulder. The Stand also mostly features a Colorado setting, though many of King’s novels, including Carrie, are set in Maine, his home state.",
+      "source": "B630"
+    },
+    {
+      "text": "（B630）：Stephen King (born September 21, 1947, Portland, Maine, U.S.) is an American novelist and short-story writer whose books are credited with reviving the genre of horror fiction in the late 20th century. King began publishing novels in the 1970s, starting with his harrowing teen angst classic Carrie. By the next decade, his works had virtually dominated the horror genre.",
+      "source": "B630"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 The Dead Zone（1979；电影 1983；电视剧 2002—07，B630）。",
+      "通行中译《死亡区域》（版本待核）。"
+    ],
+    "order": "可与《魔女嘉莉》《闪灵》对读（B630）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B630"
+  ],
+  "year_source": "B630",
+  "author_source": "B630",
+  "related_works": [
+    "bachman_zhishu",
+    "bixupin",
+    "duoluoleisi_kelaiben"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "死亡区域",
+    "steps": [
+      {
+        "title": "1979",
+        "text": "出版"
+      },
+      {
+        "title": "性质",
+        "text": "恐怖·奇幻·科幻"
+      },
+      {
+        "title": "电影",
+        "text": "1983 年"
+      },
+      {
+        "title": "电视剧",
+        "text": "2002 至 2007"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

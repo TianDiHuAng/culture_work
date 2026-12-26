@@ -1,0 +1,100 @@
+{
+  "id": "mosaidesi_xiansheng_sanbuqu",
+  "title": "“梅赛德斯先生”三部曲",
+  "original_title": "Mr. Mercedes / Finders Keepers / End of Watch",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "长篇小说（三部曲）",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "sidifen_jin",
+  "author_name": "斯蒂芬·金",
+  "year_display": "2014—2016年",
+  "year_sort": 2014,
+  "background": [
+    "条目载：金的《梅赛德斯先生》（Mr. Mercedes，2014）、《失物招领》（Finders Keepers，2015）与《警戒结束》（End of Watch，2016）构成一个硬汉派犯罪小说三部曲，以退休警探比尔·霍奇斯为中心（B630）。",
+    "三部曲于 2017 至 2019 年改编为电视剧，布伦丹·格里森饰演霍奇斯（B630）。",
+    "各部书名与人物中译多为暂拟，通行译名待核。"
+  ],
+  "outline": [
+    "三部曲由 2014 至 2016 年的三部小说构成（B630）。",
+    "它们是硬汉派犯罪小说，中心人物是退休警探比尔·霍奇斯（B630）。",
+    "2017 至 2019 年改编为电视剧（B630）。",
+    "各部情节条目未载，待核。"
+  ],
+  "characters": [
+    {
+      "name": "比尔·霍奇斯",
+      "identity": "三部曲中心人物",
+      "note": "退休警探，剧集版由布伦丹·格里森饰演（B630）。"
+    }
+  ],
+  "themes": [
+    "罪与追查（B630）。",
+    "退休之后（B630）。"
+  ],
+  "influence": [
+    {
+      "text": "《Stephen King — Encyclopaedia Britannica》（B630）：King’s Mr. Mercedes (2014), Finders Keepers (2015), and End of Watch (2016) form a trilogy of hard-boiled crime novels centering on retired detective Bill Hodges. The trilogy was adapted into a TV series in 2017–19, starring Brendan Gleeson as Hodges.",
+      "source": "B630"
+    },
+    {
+      "text": "（B630）：Stephen King (born September 21, 1947, Portland, Maine, U.S.) is an American novelist and short-story writer whose books are credited with reviving the genre of horror fiction in the late 20th century. King began publishing novels in the 1970s, starting with his harrowing teen angst classic Carrie. By the next decade, his works had virtually dominated the horror genre.",
+      "source": "B630"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 Mr. Mercedes（2014）、Finders Keepers（2015）、End of Watch（2016）；电视剧 2017—19（B630）。",
+      "各部通行中译待核。"
+    ],
+    "order": "三卷依次阅读（B630）。"
+  },
+  "pending": [
+    "条目未载各部情节，本页仅为存目式导读。",
+    "书名与人物中译为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B630"
+  ],
+  "year_source": "B630",
+  "author_source": "B630",
+  "related_works": [
+    "bachman_zhishu",
+    "bixupin",
+    "duoluoleisi_kelaiben"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "“梅赛德斯先生”三部曲",
+    "cards": [
+      {
+        "title": "首部",
+        "text": "梅赛德斯先生 2014"
+      },
+      {
+        "title": "二部",
+        "text": "失物招领 2015"
+      },
+      {
+        "title": "三部",
+        "text": "警戒结束 2016"
+      },
+      {
+        "title": "人物",
+        "text": "退休警探霍奇斯"
+      },
+      {
+        "title": "改编",
+        "text": "2017 至 2019 剧集"
+      }
+    ]
+  }
+}
