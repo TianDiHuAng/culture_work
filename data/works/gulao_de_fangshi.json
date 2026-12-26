@@ -1,0 +1,94 @@
+{
+  "id": "gulao_de_fangshi",
+  "title": "古老的方式",
+  "original_title": "The Old Ways",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "sinayde",
+  "author_name": "加里·斯奈德",
+  "year_display": "1977年",
+  "year_sort": 1977,
+  "background": [
+    "条目载：斯奈德后来的出版物包括《古老的方式》（The Old Ways，1977），一部关于部落生活诸方面的随笔选（B634）。",
+    "中译名为直译暂拟，待核。"
+  ],
+  "outline": [
+    "这是一部随笔选，1977 年出版（B634）。",
+    "它讨论部落生活的诸方面（B634）。",
+    "各篇内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "加里·斯奈德",
+      "identity": "随笔作者",
+      "note": "关注部落生活与自然（B634）。"
+    }
+  ],
+  "themes": [
+    "部落生活（B634）。",
+    "古老的方式（B634）。"
+  ],
+  "influence": [
+    {
+      "text": "《Gary Snyder — Encyclopaedia Britannica》（B634）：Snyder’s later publications include The Old Ways (1977), a selection of essays on aspects of tribal life; He Who Hunted Birds in His Father’s Village, an examination of Haida Indian myth, published in 1979 but written as an academic paper more than 25 years earlier; and Passage Through India (1984), an account of an Asian pilgrimage.",
+      "source": "B634"
+    },
+    {
+      "text": "（B634）：Gary Snyder (born May 8, 1930, San Francisco, California, U.S.) is an American poet who was early identified with the Beat movement and, from the late 1960s, became an important spokesman for the concerns of communal living and ecological activism. Snyder received the Pulitzer Prize for poetry in 1975.",
+      "source": "B634"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 The Old Ways（1977，B634）。",
+      "中译名《古老的方式》为直译暂拟，版本待核。"
+    ],
+    "order": "可与《大地家宅》对读（B634）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B634"
+  ],
+  "year_source": "B634",
+  "author_source": "B634",
+  "related_works": [
+    "biandi",
+    "chuanyue_yindu",
+    "dadi_jiazhai"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "古老的方式",
+    "cards": [
+      {
+        "title": "年份",
+        "text": "1977"
+      },
+      {
+        "title": "体裁",
+        "text": "随笔选"
+      },
+      {
+        "title": "对象",
+        "text": "部落生活的诸方面"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

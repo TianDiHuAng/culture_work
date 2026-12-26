@@ -1,0 +1,101 @@
+{
+  "id": "dadi_jiazhai",
+  "title": "大地家宅",
+  "original_title": "Earth House Hold",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "sinayde",
+  "author_name": "加里·斯奈德",
+  "year_display": "1969年",
+  "year_sort": 1969,
+  "background": [
+    "条目载：斯奈德对例行城市生活的替代方案见于《大地家宅》（Earth House Hold，1969）——一本日记片段与随笔——以及《真正的工作：访谈与谈话 1964—1979》（The Real Work: Interviews and Talks 1964–1979，1980）（B634）。",
+    "中译名为直译暂拟，待核。"
+  ],
+  "outline": [
+    "这是一本由日记片段与随笔组成的书，1969 年出版（B634）。",
+    "它提出对例行城市生活的替代方案（B634）。",
+    "各篇内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "加里·斯奈德",
+      "identity": "作者",
+      "note": "1960 年代末起为公社生活与生态行动发声（B634）。"
+    }
+  ],
+  "themes": [
+    "替代性的生活（B634）。",
+    "土地（B634）。"
+  ],
+  "influence": [
+    {
+      "text": "《Gary Snyder — Encyclopaedia Britannica》（B634）：His alternatives to routinized city life are presented in Earth House Hold (1969), a book of journal fragments and essays, and The Real Work: Interviews and Talks 1964–1979 (1980).",
+      "source": "B634"
+    },
+    {
+      "text": "（B634）：Gary Snyder (born May 8, 1930, San Francisco, California, U.S.) is an American poet who was early identified with the Beat movement and, from the late 1960s, became an important spokesman for the concerns of communal living and ecological activism. Snyder received the Pulitzer Prize for poetry in 1975.",
+      "source": "B634"
+    },
+    {
+      "text": "In The Back Country (1967) and Regarding Wave (1969), the fusion of religion into everyday life reflects Snyder’s increasing interest in Eastern philosophies.",
+      "source": "B634"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 Earth House Hold（1969，B634）。",
+      "中译名《大地家宅》为直译暂拟，版本待核。"
+    ],
+    "order": "可与《真正的工作》对读（B634）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B634"
+  ],
+  "year_source": "B634",
+  "author_source": "B634",
+  "related_works": [
+    "biandi",
+    "chuanyue_yindu",
+    "dangxia_cike"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "大地家宅",
+    "root": {
+      "label": "1969 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "日记片段与随笔"
+      },
+      {
+        "label": "主张",
+        "sub": "例行城市生活的替代"
+      },
+      {
+        "label": "相关",
+        "sub": "真正的工作"
+      },
+      {
+        "label": "内容",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

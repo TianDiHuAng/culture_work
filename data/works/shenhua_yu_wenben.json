@@ -1,0 +1,97 @@
+{
+  "id": "shenhua_yu_wenben",
+  "title": "神话与文本",
+  "original_title": "Myths and Texts",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "sinayde",
+  "author_name": "加里·斯奈德",
+  "year_display": "1960年",
+  "year_sort": 1960,
+  "background": [
+    "条目载：《神话与文本》（Myths and Texts，1960）是斯奈德最初的两部诗集之一，与《砌石》一样多写他在太平洋西北做伐木工和护林员的经历（B634）。",
+    "中译名为直译暂拟，待核。"
+  ],
+  "outline": [
+    "诗集出版于 1960 年，属诗人最早的文集（B634）。",
+    "各篇内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "加里·斯奈德",
+      "identity": "诗人",
+      "note": "诗中融入神话与日常经验（B634）。"
+    }
+  ],
+  "themes": [
+    "神话（B634）。",
+    "劳动与山野（B634）。"
+  ],
+  "influence": [
+    {
+      "text": "《Gary Snyder — Encyclopaedia Britannica》（B634）：Snyder’s poetry draws on the mythic and religious experience of his own daily life in his verse. His free verse style exhibits a variety of influences from Walt Whitman to Ezra Pound to Japanese haiku. Prominent in his first two books of poems, Riprap (1959) and Myths and Texts (1960), are images and experiences drawn from his work as a logger and ranger in the U.S. Pacific Northwest.",
+      "source": "B634"
+    },
+    {
+      "text": "（B634）：Gary Snyder (born May 8, 1930, San Francisco, California, U.S.) is an American poet who was early identified with the Beat movement and, from the late 1960s, became an important spokesman for the concerns of communal living and ecological activism. Snyder received the Pulitzer Prize for poetry in 1975.",
+      "source": "B634"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 Myths and Texts（1960，B634）。",
+      "中译名《神话与文本》为直译暂拟，版本待核。"
+    ],
+    "order": "可与《砌石》对读（B634）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B634"
+  ],
+  "year_source": "B634",
+  "author_source": "B634",
+  "related_works": [
+    "biandi",
+    "chuanyue_yindu",
+    "dadi_jiazhai"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "神话与文本",
+    "steps": [
+      {
+        "title": "1960",
+        "text": "出版"
+      },
+      {
+        "title": "地位",
+        "text": "最初两部诗集之一"
+      },
+      {
+        "title": "素材",
+        "text": "伐木工与护林员"
+      },
+      {
+        "title": "风格",
+        "text": "自由诗"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

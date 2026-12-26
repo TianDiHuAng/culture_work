@@ -1,0 +1,101 @@
+{
+  "id": "datukuai",
+  "title": "大土块",
+  "original_title": "The Great Clod: Notes and Memoirs on Nature and History in East Asia",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "文化论著",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "sinayde",
+  "author_name": "加里·斯奈德",
+  "year_display": "2016年",
+  "year_sort": 2016,
+  "background": [
+    "条目载：斯奈德此后的非虚构作品包括《大土块：东亚自然与历史的笔记与回忆》（The Great Clod: Notes and Memoirs on Nature and History in East Asia，2016）（B634）。",
+    "中译名为直译暂拟，待核。"
+  ],
+  "outline": [
+    "这是一部关于东亚自然与历史的笔记与回忆，2016 年出版（B634）。",
+    "内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "加里·斯奈德",
+      "identity": "作者",
+      "note": "曾赴日本习禅并游历亚洲（B634）。"
+    }
+  ],
+  "themes": [
+    "东亚（B634）。",
+    "自然与历史（B634）。"
+  ],
+  "influence": [
+    {
+      "text": "《Gary Snyder — Encyclopaedia Britannica》（B634）：A longtime advocate of environmental issues, Snyder argued in Back on the Fire: Essays (2007) that forest fires can be beneficial and that government actions to fight them often work against natural processes. His subsequent works of nonfiction include The Great Clod: Notes and Memoirs on Nature and History in East Asia (2016).",
+      "source": "B634"
+    },
+    {
+      "text": "Snyder was educated at Reed College (B.A., 1951) in Portland, Oregon, where he became friends with Philip Whalen, a classmate and future Beat poet. Snyder studied anthropology at Indiana University (1951–52) before moving to San Francisco, where he lived with Whalen and became friends with Allen Ginsberg and Jack Kerouac. In 1955 Snyder was among the poets who participated in the historic reading at the Six Gallery at which Ginsberg introduced his poem Howl. The following year Snyder traveled to Japan to study Zen Buddhism. In 1986 he began teaching at the University of California, Davis; he retired as professor emeritus in 2002.",
+      "source": "B634"
+    },
+    {
+      "text": "（B634）：Gary Snyder (born May 8, 1930, San Francisco, California, U.S.) is an American poet who was early identified with the Beat movement and, from the late 1960s, became an important spokesman for the concerns of communal living and ecological activism. Snyder received the Pulitzer Prize for poetry in 1975.",
+      "source": "B634"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 The Great Clod: Notes and Memoirs on Nature and History in East Asia（2016，B634）。",
+      "中译名《大土块》为直译暂拟，版本待核。"
+    ],
+    "order": "可与《穿越印度》对读，看亚洲经验在其写作中的位置（B634）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B634"
+  ],
+  "year_source": "B634",
+  "author_source": "B634",
+  "related_works": [
+    "biandi",
+    "chuanyue_yindu",
+    "dadi_jiazhai"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "大土块",
+    "cards": [
+      {
+        "title": "年份",
+        "text": "2016"
+      },
+      {
+        "title": "体裁",
+        "text": "非虚构"
+      },
+      {
+        "title": "对象",
+        "text": "东亚的自然与历史"
+      },
+      {
+        "title": "形式",
+        "text": "笔记与回忆"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

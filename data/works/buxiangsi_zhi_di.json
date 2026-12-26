@@ -1,0 +1,107 @@
+{
+  "id": "buxiangsi_zhi_di",
+  "title": "不相似之地",
+  "original_title": "Land of Unlikeness",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "luoweier",
+  "author_name": "罗伯特·洛威尔",
+  "year_display": "1944年",
+  "year_sort": 1944,
+  "background": [
+    "条目载：洛威尔的第一部诗集《不相似之地》（Land of Unlikeness，1944）写一个危机中的世界和对精神安全的渴求（B633）。",
+    "他早期的诗意象彼此冲突、音声不谐，所传达的世界观的阴郁由一种怀疑与信仰参半的宗教神秘主义所缓解（B633）。",
+    "中译名为直译暂拟，待核。"
+  ],
+  "outline": [
+    "这是诗人的第一部诗集，1944 年出版（B633）。",
+    "它写危机中的世界与对精神安全的渴求（B633）。",
+    "各篇内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "罗伯特·洛威尔",
+      "identity": "诗人",
+      "note": "此时刚从肯庸学院毕业数年（B633）。"
+    }
+  ],
+  "themes": [
+    "危机中的世界（B633）。",
+    "精神安全（B633）。"
+  ],
+  "influence": [
+    {
+      "text": "《Robert Lowell — Encyclopaedia Britannica》（B633）：His first volume of poems, Land of Unlikeness (1944), deals with a world in crisis and the hunger for spiritual security.",
+      "source": "B633"
+    },
+    {
+      "text": "In his poetry Lowell expressed the major tensions—both public and private—of his time with technical mastery and haunting authenticity. His earlier poems, dense with clashing images and discordant sounds, convey a view of the world whose bleakness is relieved by a religious mysticism compounded as much of doubt as of faith. Lowell’s later poetry is composed in a more relaxed and conversational manner.",
+      "source": "B633"
+    },
+    {
+      "text": "Lowell attended Harvard University, but, after falling under the influence of the Southern formalist school of poetry, he transferred to Kenyon College in Gambier, Ohio, where he studied with John Crowe Ransom, a leading exponent of the Fugitives, and began a lifelong friendship with Randall Jarrell. Lowell graduated in 1940 and that year married the novelist Jean Stafford and converted temporarily to Roman Catholicism.",
+      "source": "B633"
+    },
+    {
+      "text": "（B633）：Robert Lowell (born March 1, 1917, Boston, Massachusetts, U.S.—died September 12, 1977, New York, New York) was an American poet noted for his complex, autobiographical poetry. The publication of his collection Life Studies (1959) is regarded as a watershed moment in American literature. It is one of the foundational works of confessional poetry.",
+      "source": "B633"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 Land of Unlikeness（1944，B633）。",
+      "中译名《不相似之地》为直译暂拟，版本待核。"
+    ],
+    "order": "可与《疲惫勋爵的城堡》对读，见其早期诗风（B633）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B633"
+  ],
+  "year_source": "B633",
+  "author_source": "B633",
+  "related_works": [
+    "biji_1967_1968",
+    "fangzuo",
+    "gulao_de_rongyao"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "不相似之地",
+    "steps": [
+      {
+        "title": "1944",
+        "text": "第一部诗集"
+      },
+      {
+        "title": "主题",
+        "text": "危机中的世界"
+      },
+      {
+        "title": "渴求",
+        "text": "精神的安全"
+      },
+      {
+        "title": "其后",
+        "text": "城堡获普利策奖"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

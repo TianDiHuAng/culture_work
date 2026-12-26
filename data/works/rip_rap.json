@@ -1,0 +1,106 @@
+{
+  "id": "rip_rap",
+  "title": "砌石",
+  "original_title": "Riprap",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "sinayde",
+  "author_name": "加里·斯奈德",
+  "year_display": "1959年",
+  "year_sort": 1959,
+  "background": [
+    "条目载：斯奈德最初的两部诗集《砌石》（Riprap，1959）与《神话与文本》（Myths and Texts，1960）中突出的，是他在美国太平洋西北地区做伐木工和护林员的经历与意象（B634）。",
+    "他的诗取材于自身日常生活中的神话与宗教体验，自由诗风格的影响来源从惠特曼、庞德到日本俳句（B634）。",
+    "中译名为通行译名，待核。"
+  ],
+  "outline": [
+    "这是诗人最初两部诗集之一，1959 年出版（B634）。",
+    "集中多写他在太平洋西北做伐木工与护林员的经历（B634）。",
+    "各篇内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "加里·斯奈德",
+      "identity": "诗人",
+      "note": "曾在太平洋西北做伐木工与护林员（B634）。"
+    }
+  ],
+  "themes": [
+    "劳动与山野（B634）。",
+    "自然（B634）。"
+  ],
+  "influence": [
+    {
+      "text": "《Gary Snyder — Encyclopaedia Britannica》（B634）：Snyder’s poetry draws on the mythic and religious experience of his own daily life in his verse. His free verse style exhibits a variety of influences from Walt Whitman to Ezra Pound to Japanese haiku. Prominent in his first two books of poems, Riprap (1959) and Myths and Texts (1960), are images and experiences drawn from his work as a logger and ranger in the U.S. Pacific Northwest.",
+      "source": "B634"
+    },
+    {
+      "text": "Snyder was educated at Reed College (B.A., 1951) in Portland, Oregon, where he became friends with Philip Whalen, a classmate and future Beat poet. Snyder studied anthropology at Indiana University (1951–52) before moving to San Francisco, where he lived with Whalen and became friends with Allen Ginsberg and Jack Kerouac. In 1955 Snyder was among the poets who participated in the historic reading at the Six Gallery at which Ginsberg introduced his poem Howl. The following year Snyder traveled to Japan to study Zen Buddhism. In 1986 he began teaching at the University of California, Davis; he retired as professor emeritus in 2002.",
+      "source": "B634"
+    },
+    {
+      "text": "（B634）：Gary Snyder (born May 8, 1930, San Francisco, California, U.S.) is an American poet who was early identified with the Beat movement and, from the late 1960s, became an important spokesman for the concerns of communal living and ecological activism. Snyder received the Pulitzer Prize for poetry in 1975.",
+      "source": "B634"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 Riprap（1959，B634）。",
+      "通行中译《砌石》（版本待核）。"
+    ],
+    "order": "可与《神话与文本》对读，两部同为其最早的诗集（B634）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B634"
+  ],
+  "year_source": "B634",
+  "author_source": "B634",
+  "related_works": [
+    "biandi",
+    "chuanyue_yindu",
+    "dadi_jiazhai"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "砌石",
+    "root": {
+      "label": "1959 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "诗集"
+      },
+      {
+        "label": "地位",
+        "sub": "最初两部诗集之一"
+      },
+      {
+        "label": "素材",
+        "sub": "伐木工与护林员"
+      },
+      {
+        "label": "地点",
+        "sub": "太平洋西北"
+      },
+      {
+        "label": "内容",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

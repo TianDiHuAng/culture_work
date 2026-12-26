@@ -1,0 +1,97 @@
+{
+  "id": "fubing",
+  "title": "斧柄",
+  "original_title": "Axe Handles",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "sinayde",
+  "author_name": "加里·斯奈德",
+  "year_display": "1983年",
+  "year_sort": 1983,
+  "background": [
+    "条目载：《斧柄》（Axe Handles，1983）是斯奈德后期诗集之一，与《龟岛》并提（B634）。",
+    "中译名为通行译名，待核。"
+  ],
+  "outline": [
+    "诗集出版于 1983 年（B634）。",
+    "各篇内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "加里·斯奈德",
+      "identity": "诗人",
+      "note": "次年开始在加州大学戴维斯分校任教（B634）。"
+    }
+  ],
+  "themes": [
+    "劳动与工具（B634）。",
+    "后期诗风（B634）。"
+  ],
+  "influence": [
+    {
+      "text": "《Gary Snyder — Encyclopaedia Britannica》（B634）：Later volumes included Turtle Island (1974), for which he won the Pulitzer Prize, and Axe Handles (1983).",
+      "source": "B634"
+    },
+    {
+      "text": "Snyder was educated at Reed College (B.A., 1951) in Portland, Oregon, where he became friends with Philip Whalen, a classmate and future Beat poet. Snyder studied anthropology at Indiana University (1951–52) before moving to San Francisco, where he lived with Whalen and became friends with Allen Ginsberg and Jack Kerouac. In 1955 Snyder was among the poets who participated in the historic reading at the Six Gallery at which Ginsberg introduced his poem Howl. The following year Snyder traveled to Japan to study Zen Buddhism. In 1986 he began teaching at the University of California, Davis; he retired as professor emeritus in 2002.",
+      "source": "B634"
+    },
+    {
+      "text": "（B634）：Gary Snyder (born May 8, 1930, San Francisco, California, U.S.) is an American poet who was early identified with the Beat movement and, from the late 1960s, became an important spokesman for the concerns of communal living and ecological activism. Snyder received the Pulitzer Prize for poetry in 1975.",
+      "source": "B634"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 Axe Handles（1983，B634）。",
+      "通行中译《斧柄》（版本待核）。"
+    ],
+    "order": "可与《龟岛》对读（B634）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B634"
+  ],
+  "year_source": "B634",
+  "author_source": "B634",
+  "related_works": [
+    "biandi",
+    "chuanyue_yindu",
+    "dadi_jiazhai"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "斧柄",
+    "cards": [
+      {
+        "title": "年份",
+        "text": "1983"
+      },
+      {
+        "title": "体裁",
+        "text": "诗集"
+      },
+      {
+        "title": "时期",
+        "text": "后期诗集"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

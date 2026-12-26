@@ -1,0 +1,103 @@
+{
+  "id": "taba_wode_xin_wo_zai_shouli",
+  "title": "它把我的心握在手里",
+  "original_title": "It Catches My Heart in Its Hands",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "bukaosiji",
+  "author_name": "查尔斯·布考斯基",
+  "year_display": "1963年",
+  "year_sort": 1963,
+  "background": [
+    "条目载：到 1963 年——这一年他出版了《它把我的心握在手里》（It Catches My Heart in Its Hands），一部写酒鬼、妓女、输钱的赌徒和落魄者的诗集——布考斯基已有了一批忠实的追随者（B632）。",
+    "中译名为直译暂拟，待核。"
+  ],
+  "outline": [
+    "诗集出版于 1963 年（B632）。",
+    "它写酒鬼、妓女、输钱的赌徒与落魄的人（B632）。",
+    "到这一年作者已有忠实的读者（B632）。",
+    "各篇内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "查尔斯·布考斯基",
+      "identity": "诗人",
+      "note": "以底层人物入诗（B632）。"
+    }
+  ],
+  "themes": [
+    "底层人物（B632）。",
+    "忠实的读者（B632）。"
+  ],
+  "influence": [
+    {
+      "text": "《Charles Bukowski — Encyclopaedia Britannica》（B632）：By 1963, the year he published It Catches My Heart in Its Hands—a collection of poetry about alcoholics, prostitutes, losing gamblers, and down-and-out people—Bukowski had a loyal following.",
+      "source": "B632"
+    },
+    {
+      "text": "Beginning with Flower, Fist and Bestial Wail (1959), volumes of his poetry appeared almost annually via small underground publishing houses.",
+      "source": "B632"
+    },
+    {
+      "text": "（B632）：Charles Bukowski (born August 16, 1920, Andernach, Germany—died March 9, 1994, San Pedro, California, U.S.) was an American author noted for his use of violent images and graphic language in poetry and fiction that depict survival in a corrupt, blighted society.",
+      "source": "B632"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 It Catches My Heart in Its Hands（1963，B632）。",
+      "中译名为直译暂拟，版本待核。"
+    ],
+    "order": "可与《花、拳头与兽性的哀号》对读（B632）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B632"
+  ],
+  "year_source": "B632",
+  "author_source": "B632",
+  "related_works": [
+    "ai_shi_lai_zi_diyu_de_gou",
+    "fanshenniao_zhu_wo_haoyun",
+    "haolaiwu"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "它把我的心握在手里",
+    "cards": [
+      {
+        "title": "年份",
+        "text": "1963"
+      },
+      {
+        "title": "体裁",
+        "text": "诗集"
+      },
+      {
+        "title": "所写",
+        "text": "酒鬼·妓女·输家"
+      },
+      {
+        "title": "效果",
+        "text": "赢得忠实读者"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": "pibei_xunjue_de_chengbao",
+  "title": "疲惫勋爵的城堡",
+  "original_title": "Lord Weary’s Castle",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "luoweier",
+  "author_name": "罗伯特·洛威尔",
+  "year_display": "1946年",
+  "year_sort": 1946,
+  "background": [
+    "条目载：洛威尔的第二部诗集《疲惫勋爵的城堡》（Lord Weary’s Castle，1946）获 1947 年普利策奖，比起第一部显示出更多的多样性与驾驭力（B633）。",
+    "集中有两首他最受赞誉的诗：《楠塔基特的教友墓园》（“The Quaker Graveyard in Nantucket”）哀悼他在第二次世界大战中葬身海表的堂兄沃伦·温斯洛，《黑岩的交谈》（“Colloquy in Black Rock”）赞美圣体节；集中的《在笼中》（“In the Cage”）则写到他二战期间因良心拒服兵役而在康涅狄格州丹伯里联邦监狱服刑五个月的经历（B633）。",
+    "中译名与篇名为通行译名或暂拟，待核。"
+  ],
+  "outline": [
+    "诗集出版于 1946 年，1947 年获普利策奖（B633）。",
+    "《楠塔基特的教友墓园》哀悼阵亡的堂兄，《黑岩的交谈》赞美圣体节（B633）。",
+    "《在笼中》写作者因拒服兵役入狱的经历（B633）。",
+    "条目未录诗文，待核。"
+  ],
+  "characters": [
+    {
+      "name": "沃伦·温斯洛",
+      "identity": "诗人的堂兄",
+      "note": "二战期间在海上去世，被《楠塔基特的教友墓园》所哀悼（B633）。"
+    },
+    {
+      "name": "罗伯特·洛威尔",
+      "identity": "诗人",
+      "note": "因良心拒服兵役入狱五个月（B633）。"
+    }
+  ],
+  "themes": [
+    "宗教与哀悼（B633）。",
+    "战争与良心（B633）。"
+  ],
+  "influence": [
+    {
+      "text": "《Robert Lowell — Encyclopaedia Britannica》（B633）：Lord Weary’s Castle, which won the Pulitzer Prize in 1947, exhibits greater variety and command. It contains two of his most praised poems: “The Quaker Graveyard in Nantucket,” elegizing Lowell’s cousin Warren Winslow, lost at sea during World War II, and “Colloquy in Black Rock,” celebrating the Feast of Corpus Christi. In 1947 Lowell was named poetry consultant to the U.S. Library of Congress (now poet laureate consultant in poetry), a position he held for one year.",
+      "source": "B633"
+    },
+    {
+      "text": "During World War II, Lowell was sentenced, for conscientious objection, to a year and a day in the federal penitentiary at Danbury, Connecticut, and he served five months of his sentence. His poem “In the Cage” from Lord Weary’s Castle (1946) comments on this experience, as does in greater detail “Memories of West Street and Lepke” in Life Studies.",
+      "source": "B633"
+    },
+    {
+      "text": "In his poetry Lowell expressed the major tensions—both public and private—of his time with technical mastery and haunting authenticity. His earlier poems, dense with clashing images and discordant sounds, convey a view of the world whose bleakness is relieved by a religious mysticism compounded as much of doubt as of faith. Lowell’s later poetry is composed in a more relaxed and conversational manner.",
+      "source": "B633"
+    },
+    {
+      "text": "（B633）：Robert Lowell (born March 1, 1917, Boston, Massachusetts, U.S.—died September 12, 1977, New York, New York) was an American poet noted for his complex, autobiographical poetry. The publication of his collection Life Studies (1959) is regarded as a watershed moment in American literature. It is one of the foundational works of confessional poetry.",
+      "source": "B633"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "早期诗意象密集、音声不谐，条目未论及译难点；篇名中译为暂拟。"
+    ],
+    "editions": [
+      "美国文本 Lord Weary’s Castle（1946，B633）。",
+      "通行中译《疲惫勋爵的城堡》（版本待核）。"
+    ],
+    "order": "可与第一部《不相似之地》对读（B633）。"
+  },
+  "pending": [
+    "条目未录诗文。",
+    "中译名与篇名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B633"
+  ],
+  "year_source": "B633",
+  "author_source": "B633",
+  "related_works": [
+    "biji_1967_1968",
+    "buxiangsi_zhi_di",
+    "fangzuo"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "疲惫勋爵的城堡",
+    "cards": [
+      {
+        "title": "年份",
+        "text": "1946"
+      },
+      {
+        "title": "体裁",
+        "text": "诗集"
+      },
+      {
+        "title": "荣誉",
+        "text": "1947 年普利策奖"
+      },
+      {
+        "title": "名篇",
+        "text": "楠塔基特的教友墓园"
+      },
+      {
+        "title": "名篇",
+        "text": "黑岩的交谈"
+      },
+      {
+        "title": "相关",
+        "text": "狱中之笼"
+      }
+    ]
+  }
+}

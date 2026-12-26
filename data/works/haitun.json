@@ -1,0 +1,100 @@
+{
+  "id": "haitun",
+  "title": "海豚",
+  "original_title": "The Dolphin",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "luoweier",
+  "author_name": "罗伯特·洛威尔",
+  "year_display": "1973年",
+  "year_sort": 1973,
+  "background": [
+    "条目载：洛威尔的晚期诗集有《海豚》（The Dolphin，1973），它为他赢得第二个普利策奖（B633）。",
+    "中译名为通行译名，待核。"
+  ],
+  "outline": [
+    "诗集出版于 1973 年，获普利策奖（B633）。",
+    "各篇内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "罗伯特·洛威尔",
+      "identity": "诗人",
+      "note": "1972 年再婚，次年出版此集（B633）。"
+    }
+  ],
+  "themes": [
+    "爱与人（B633）。",
+    "晚期诗风（B633）。"
+  ],
+  "influence": [
+    {
+      "text": "《Robert Lowell — Encyclopaedia Britannica》（B633）：His later poetry volumes include The Dolphin (1973), which won him a second Pulitzer Prize, and Day by Day (1977). His translations include Phaedra (1963) and Prometheus Bound (1969); Imitations (1961), free renderings of various European poets; and The Voyage and Other Versions of Poems by Baudelaire (1968).",
+      "source": "B633"
+    },
+    {
+      "text": "After being divorced in 1948, Lowell married the writer and critic Elizabeth Hardwick the next year (divorced 1972); his third wife was the Irish journalist and novelist Lady Caroline Blackwood (married 1972). In 1951 he published a book of dramatic monologues, Mills of the Kavanaughs. After a few years abroad, Lowell settled in Boston in 1954.",
+      "source": "B633"
+    },
+    {
+      "text": "（B633）：Robert Lowell (born March 1, 1917, Boston, Massachusetts, U.S.—died September 12, 1977, New York, New York) was an American poet noted for his complex, autobiographical poetry. The publication of his collection Life Studies (1959) is regarded as a watershed moment in American literature. It is one of the foundational works of confessional poetry.",
+      "source": "B633"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 The Dolphin（1973，B633）。",
+      "通行中译《海豚》（版本待核）。"
+    ],
+    "order": "可与《日复一日》对读，同属晚期诗集（B633）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B633"
+  ],
+  "year_source": "B633",
+  "author_source": "B633",
+  "related_works": [
+    "biji_1967_1968",
+    "buxiangsi_zhi_di",
+    "fangzuo"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "海豚",
+    "root": {
+      "label": "1973 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "诗集"
+      },
+      {
+        "label": "荣誉",
+        "sub": "第二次普利策奖"
+      },
+      {
+        "label": "时期",
+        "sub": "晚期"
+      },
+      {
+        "label": "内容",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

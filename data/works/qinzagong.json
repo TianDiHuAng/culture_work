@@ -1,0 +1,101 @@
+{
+  "id": "qinzagong",
+  "title": "勤杂工",
+  "original_title": "Factotum",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "bukaosiji",
+  "author_name": "查尔斯·布考斯基",
+  "year_display": "1975年",
+  "year_sort": 1975,
+  "background": [
+    "条目载：《勤杂工》（Factotum，1975）是布考斯基后期小说之一（B632）。",
+    "条目未载本书情节；中译名为暂拟，通行译名待核。"
+  ],
+  "outline": [
+    "这是作者的后期小说之一，1975 年出版（B632）。",
+    "情节待核。"
+  ],
+  "characters": [
+    {
+      "name": "亨利·钦纳斯基",
+      "identity": "作者的化身",
+      "note": "酗酒的无技能工人，常在小说中出场（B632）。"
+    }
+  ],
+  "themes": [
+    "打零工的生活（B632）。",
+    "底层生存（B632）。"
+  ],
+  "influence": [
+    {
+      "text": "《Charles Bukowski — Encyclopaedia Britannica》（B632）：His later novels include Post Office (1971), Factotum (1975), and Ham on Rye (1982).",
+      "source": "B632"
+    },
+    {
+      "text": "Bukowski’s short stories and novels are unsparingly realistic and usually comic. They often observe the thoughts and actions of Bukowski’s alter ego Henry Chinaski, a hard-drinking unskilled worker, a lover of classical music, and a gambler on the horses.",
+      "source": "B632"
+    },
+    {
+      "text": "（B632）：Charles Bukowski (born August 16, 1920, Andernach, Germany—died March 9, 1994, San Pedro, California, U.S.) was an American author noted for his use of violent images and graphic language in poetry and fiction that depict survival in a corrupt, blighted society.",
+      "source": "B632"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 Factotum（1975，B632）。",
+      "中译名《勤杂工》为暂拟，版本待核。"
+    ],
+    "order": "可与《邮局》《黑麦上的火腿》连读（B632）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B632"
+  ],
+  "year_source": "B632",
+  "author_source": "B632",
+  "related_works": [
+    "ai_shi_lai_zi_diyu_de_gou",
+    "fanshenniao_zhu_wo_haoyun",
+    "haolaiwu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "勤杂工",
+    "steps": [
+      {
+        "title": "1975",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "风格",
+        "text": "写实而滑稽"
+      },
+      {
+        "title": "化身",
+        "text": "亨利·钦纳斯基"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

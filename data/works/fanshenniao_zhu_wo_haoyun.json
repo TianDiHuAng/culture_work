@@ -1,0 +1,96 @@
+{
+  "id": "fanshenniao_zhu_wo_haoyun",
+  "title": "反舌鸟祝我好运",
+  "original_title": "Mockingbird Wish Me Luck",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "bukaosiji",
+  "author_name": "查尔斯·布考斯基",
+  "year_display": "1972年",
+  "year_sort": 1972,
+  "background": [
+    "条目载：后期著名诗集包括《反舌鸟祝我好运》（Mockingbird Wish Me Luck，1972）、《爱是来自地狱的狗》（1977）、《战争无时无刻》（1984）与《你有时孤独得这本身就说得通》（1986）（B632）。",
+    "中译名为直译暂拟，待核。"
+  ],
+  "outline": [
+    "诗集出版于 1972 年，属后期著名诗集（B632）。",
+    "各篇内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "查尔斯·布考斯基",
+      "identity": "诗人",
+      "note": "此时已有忠实读者（B632）。"
+    }
+  ],
+  "themes": [
+    "运气（B632）。",
+    "后期诗风（B632）。"
+  ],
+  "influence": [
+    {
+      "text": "《Charles Bukowski — Encyclopaedia Britannica》（B632）：Notable later poetry collections include Mockingbird Wish Me Luck (1972), Love Is a Dog from Hell (1977), War All the Time (1984), and You Get So Alone at Times That It Just Makes Sense (1986).",
+      "source": "B632"
+    },
+    {
+      "text": "Though he had begun his career as one of the ultimate “cult authors,” his work was so popular and influential that by the time of his death he was one of the best-known American authors and an established part of the 20th-century literary canon.",
+      "source": "B632"
+    },
+    {
+      "text": "（B632）：Charles Bukowski (born August 16, 1920, Andernach, Germany—died March 9, 1994, San Pedro, California, U.S.) was an American author noted for his use of violent images and graphic language in poetry and fiction that depict survival in a corrupt, blighted society.",
+      "source": "B632"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 Mockingbird Wish Me Luck（1972，B632）。",
+      "中译名为直译暂拟，版本待核。"
+    ],
+    "order": "可与《爱是来自地狱的狗》对读（B632）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B632"
+  ],
+  "year_source": "B632",
+  "author_source": "B632",
+  "related_works": [
+    "ai_shi_lai_zi_diyu_de_gou",
+    "haolaiwu",
+    "heimai_shang_de_huotui"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "反舌鸟祝我好运",
+    "root": {
+      "label": "1972 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "诗集"
+      },
+      {
+        "label": "地位",
+        "sub": "后期著名诗集"
+      },
+      {
+        "label": "内容",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

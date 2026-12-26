@@ -1,0 +1,102 @@
+{
+  "id": "poshang_de_shu",
+  "title": "坡上的树",
+  "original_title": "Trees on a Slope",
+  "region": "韩国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "韩语",
+  "author_id": "huangshunyuan",
+  "author_name": "黄顺元",
+  "year_display": "1960年",
+  "year_sort": 1960,
+  "background": [
+    "维基条目载：黄顺元从 1950 年代开始写长篇，其中最成功的是《坡上的树》（Trees on a Slope，1960），它描绘朝鲜战争期间三名士兵的生活（B635）。",
+    "中译名为直译暂拟，待核。"
+  ],
+  "outline": [
+    "长篇小说出版于 1960 年（B635）。",
+    "它写朝鲜战争期间三名士兵的生活（B635）。",
+    "情节待核。"
+  ],
+  "characters": [
+    {
+      "name": "三名士兵",
+      "identity": "主人公",
+      "note": "朝鲜战争期间生活于战事之中（B635）。"
+    }
+  ],
+  "themes": [
+    "战争中的个人（B635）。",
+    "韧性（B635）。"
+  ],
+  "influence": [
+    {
+      "text": "《Hwang Sun-won — Wikipedia (EN)》（B635）：Hwang began writing novels in the 1950s, his most successful being Trees on a Slope (1960), which depicts the lives of three soldiers during the Korean War. Sunlight, Moonlight (1962–65) depicts the lives of members of the former untouchable class in urban Seoul. The Moving Castle (1968–72) depicts the complex and problematic synthesis of Western and indigenous cultures in rapidly modernizing Korea. It is also one of the few depictions in fiction of gender roles in Korean shamanism.",
+      "source": "B635"
+    },
+    {
+      "text": "Hwang published his first story in 1937 and continued writing through the 1980s; during his long literary career, Hwang Sunwon observed firsthand the suffering of ordinary Koreans under many different forms of oppression: colonialism, ideological strife, Korean War, industrialization, military dictatorships. What he sought to capture was the resilience of the Korean spirit even in times of adversity, rather than the adversity itself, and the discovery of love and goodwill in the most unlikely of circumstances.",
+      "source": "B635"
+    },
+    {
+      "text": "（B635）：Hwang Sun-wŏn (Korean: 황순원; March 26, 1915 – September 14, 2000) was a Korean short story writer, novelist, and poet.",
+      "source": "B635"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "韩文原作；英译 Trees on a Slope（B635）。",
+      "中译名《坡上的树》为直译暂拟，版本待核。"
+    ],
+    "order": "可与《日月》《移动的城堡》连读，三部长篇各有所写（B635）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B635"
+  ],
+  "year_source": "B635",
+  "author_source": "B635",
+  "related_works": [
+    "fanglangge",
+    "he_huangshunyuan",
+    "riyue_huangshunyuan"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "坡上的树",
+    "steps": [
+      {
+        "title": "1960",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "人物",
+        "text": "三名士兵"
+      },
+      {
+        "title": "背景",
+        "text": "朝鲜战争"
+      },
+      {
+        "title": "地位",
+        "text": "最成功的长篇"
+      }
+    ]
+  }
+}

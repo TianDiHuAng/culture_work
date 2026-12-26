@@ -1,0 +1,101 @@
+{
+  "id": "fangzuo",
+  "title": "仿作",
+  "original_title": "Imitations",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "诗翻译集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "luoweier",
+  "author_name": "罗伯特·洛威尔",
+  "year_display": "1961年",
+  "year_sort": 1961,
+  "background": [
+    "条目载：洛威尔的翻译包括《仿作》（Imitations，1961）——对多位欧洲诗人的自由改写（free renderings），以及《费德尔》（Phaedra，1963）、《被缚的普罗米修斯》（Prometheus Bound，1969）与《航行及波德莱尔诗歌的其他版本》（The Voyage and Other Versions of Poems by Baudelaire，1968）（B633）。",
+    "中译名为直译暂拟，待核。"
+  ],
+  "outline": [
+    "这是对多位欧洲诗人的自由改写，1961 年出版（B633）。",
+    "所译诗人与各篇内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "罗伯特·洛威尔",
+      "identity": "译者与改写者",
+      "note": "以自由改写的方式翻译欧洲诗人（B633）。"
+    }
+  ],
+  "themes": [
+    "翻译与改写（B633）。",
+    "欧洲诗传统（B633）。"
+  ],
+  "influence": [
+    {
+      "text": "《Robert Lowell — Encyclopaedia Britannica》（B633）：His later poetry volumes include The Dolphin (1973), which won him a second Pulitzer Prize, and Day by Day (1977). His translations include Phaedra (1963) and Prometheus Bound (1969); Imitations (1961), free renderings of various European poets; and The Voyage and Other Versions of Poems by Baudelaire (1968).",
+      "source": "B633"
+    },
+    {
+      "text": "Lowell was influenced by Allen Tate (who had been editor of the Fugitives’ bimonthly magazine), William Carlos Williams, and Elizabeth Bishop, the last of whom he kept up a lengthy correspondence that was published as Words in Air in 2008. Lowell also interacted with the Beat poets, and he had a profound impact on other major confessional poets, including W.D. Snodgrass, Sylvia Plath, and Anne Sexton, all of whom were his students at one point.",
+      "source": "B633"
+    },
+    {
+      "text": "（B633）：Robert Lowell (born March 1, 1917, Boston, Massachusetts, U.S.—died September 12, 1977, New York, New York) was an American poet noted for his complex, autobiographical poetry. The publication of his collection Life Studies (1959) is regarded as a watershed moment in American literature. It is one of the foundational works of confessional poetry.",
+      "source": "B633"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "自由改写与翻译的界限，条目未论及；中译待核。"
+    ],
+    "editions": [
+      "美国文本 Imitations（1961，B633）。",
+      "中译名《仿作》为直译暂拟，版本待核。"
+    ],
+    "order": "可与《疲惫勋爵的城堡》对读，看欧洲诗传统对其诗风的影响（B633）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B633"
+  ],
+  "year_source": "B633",
+  "author_source": "B633",
+  "related_works": [
+    "biji_1967_1968",
+    "buxiangsi_zhi_di",
+    "gulao_de_rongyao"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "仿作",
+    "cards": [
+      {
+        "title": "年份",
+        "text": "1961"
+      },
+      {
+        "title": "体裁",
+        "text": "翻译·自由改写"
+      },
+      {
+        "title": "对象",
+        "text": "多位欧洲诗人"
+      },
+      {
+        "title": "性质",
+        "text": "free renderings"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

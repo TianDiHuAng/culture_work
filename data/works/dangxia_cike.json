@@ -1,0 +1,92 @@
+{
+  "id": "dangxia_cike",
+  "title": "当下此刻",
+  "original_title": "This Present Moment",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "sinayde",
+  "author_name": "加里·斯奈德",
+  "year_display": "2015年",
+  "year_sort": 2015,
+  "background": [
+    "条目载：晚期诗集《当下此刻》（This Present Moment）出版于 2015 年（B634）。",
+    "中译名为直译暂拟，待核。"
+  ],
+  "outline": [
+    "诗集出版于 2015 年，属晚期作品（B634）。",
+    "各篇内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "加里·斯奈德",
+      "identity": "诗人",
+      "note": "晚年仍出版新诗集（B634）。"
+    }
+  ],
+  "themes": [
+    "当下（B634）。",
+    "晚期诗风（B634）。"
+  ],
+  "influence": [
+    {
+      "text": "《Gary Snyder — Encyclopaedia Britannica》（B634）：In 2004 Snyder published his first volume of all-new poetry in 20 years, Danger on Peaks, a collection that stays true to his earlier work by bringing nature into the reader’s inner vision. A later collection, This Present Moment, appeared in 2015.",
+      "source": "B634"
+    },
+    {
+      "text": "（B634）：Gary Snyder (born May 8, 1930, San Francisco, California, U.S.) is an American poet who was early identified with the Beat movement and, from the late 1960s, became an important spokesman for the concerns of communal living and ecological activism. Snyder received the Pulitzer Prize for poetry in 1975.",
+      "source": "B634"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 This Present Moment（2015，B634）。",
+      "中译名《当下此刻》为直译暂拟，版本待核。"
+    ],
+    "order": "可与《峰上之危》对读（B634）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B634"
+  ],
+  "year_source": "B634",
+  "author_source": "B634",
+  "related_works": [
+    "biandi",
+    "chuanyue_yindu",
+    "dadi_jiazhai"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "当下此刻",
+    "root": {
+      "label": "2015 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "诗集"
+      },
+      {
+        "label": "时期",
+        "sub": "晚期"
+      },
+      {
+        "label": "内容",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

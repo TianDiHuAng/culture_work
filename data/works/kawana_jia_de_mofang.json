@@ -1,0 +1,100 @@
+{
+  "id": "kawana_jia_de_mofang",
+  "title": "卡瓦纳家的磨坊",
+  "original_title": "Mills of the Kavanaughs",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "luoweier",
+  "author_name": "罗伯特·洛威尔",
+  "year_display": "1951年",
+  "year_sort": 1951,
+  "background": [
+    "条目载：1951 年洛威尔出版了一部戏剧独白诗集《卡瓦纳家的磨坊》（Mills of the Kavanaughs）；在国外数年之后，他于 1954 年定居波士顿（B633）。",
+    "中译名为直译暂拟，待核。"
+  ],
+  "outline": [
+    "这是一部戏剧独白诗集，1951 年出版（B633）。",
+    "各篇内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载",
+      "identity": "待核",
+      "note": "条目未录人物（B633）。"
+    }
+  ],
+  "themes": [
+    "新英格兰家族（B633）。",
+    "戏剧独白（B633）。"
+  ],
+  "influence": [
+    {
+      "text": "《Robert Lowell — Encyclopaedia Britannica》（B633）：After being divorced in 1948, Lowell married the writer and critic Elizabeth Hardwick the next year (divorced 1972); his third wife was the Irish journalist and novelist Lady Caroline Blackwood (married 1972). In 1951 he published a book of dramatic monologues, Mills of the Kavanaughs. After a few years abroad, Lowell settled in Boston in 1954.",
+      "source": "B633"
+    },
+    {
+      "text": "In his poetry Lowell expressed the major tensions—both public and private—of his time with technical mastery and haunting authenticity. His earlier poems, dense with clashing images and discordant sounds, convey a view of the world whose bleakness is relieved by a religious mysticism compounded as much of doubt as of faith. Lowell’s later poetry is composed in a more relaxed and conversational manner.",
+      "source": "B633"
+    },
+    {
+      "text": "（B633）：Robert Lowell (born March 1, 1917, Boston, Massachusetts, U.S.—died September 12, 1977, New York, New York) was an American poet noted for his complex, autobiographical poetry. The publication of his collection Life Studies (1959) is regarded as a watershed moment in American literature. It is one of the foundational works of confessional poetry.",
+      "source": "B633"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 Mills of the Kavanaughs（1951，B633）。",
+      "中译名《卡瓦纳家的磨坊》为直译暂拟，版本待核。"
+    ],
+    "order": "可与《生活研究》对读（B633）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B633"
+  ],
+  "year_source": "B633",
+  "author_source": "B633",
+  "related_works": [
+    "biji_1967_1968",
+    "buxiangsi_zhi_di",
+    "fangzuo"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "卡瓦纳家的磨坊",
+    "root": {
+      "label": "1951 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "戏剧独白诗集"
+      },
+      {
+        "label": "时期",
+        "sub": "第一部与生活研究之间"
+      },
+      {
+        "label": "所居",
+        "sub": "国外数年之间"
+      },
+      {
+        "label": "内容",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

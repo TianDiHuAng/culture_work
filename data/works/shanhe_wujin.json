@@ -1,0 +1,104 @@
+{
+  "id": "shanhe_wujin",
+  "title": "山河无尽",
+  "original_title": "Mountains and Rivers Without End",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "sinayde",
+  "author_name": "加里·斯奈德",
+  "year_display": "1996年",
+  "year_sort": 1996,
+  "background": [
+    "条目载：《山河无尽》（Mountains and Rivers Without End，1996）使斯奈德广受好评，它完成了一个他从 1956 年就开始写作的系列；这部诗集 1997 年获博林根诗歌奖（B634）。",
+    "《山河无尽六节》（Six Sections of Mountains and Rivers Without End，1965）与《山河无尽六节又一节》（Six Sections from Mountains and Rivers Without End, Plus One，1970）是这部作品的早期版本（B634）。",
+    "中译名为通行译名，待核。"
+  ],
+  "outline": [
+    "这是从 1956 年开始写作、1996 年完成的系列诗作（B634）。",
+    "1965 年与 1970 年各有早期版本问世（B634）。",
+    "完成后的诗集 1997 年获博林根诗歌奖（B634）。",
+    "各篇内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "加里·斯奈德",
+      "identity": "诗人",
+      "note": "以四十年完成这一系列（B634）。"
+    }
+  ],
+  "themes": [
+    "山与河（B634）。",
+    "无尽（B634）。"
+  ],
+  "influence": [
+    {
+      "text": "《Gary Snyder — Encyclopaedia Britannica》（B634）：He also received critical acclaim for Mountains and Rivers Without End (1996), which completed a series that Snyder had begun writing in 1956. The collection won the Bollingen Prize in Poetry in 1997. Six Sections of Mountains and Rivers Without End (1965) and Six Sections from Mountains and Rivers Without End, Plus One (1970) were earlier versions of this work.",
+      "source": "B634"
+    },
+    {
+      "text": "Snyder’s poetry draws on the mythic and religious experience of his own daily life in his verse. His free verse style exhibits a variety of influences from Walt Whitman to Ezra Pound to Japanese haiku. Prominent in his first two books of poems, Riprap (1959) and Myths and Texts (1960), are images and experiences drawn from his work as a logger and ranger in the U.S. Pacific Northwest.",
+      "source": "B634"
+    },
+    {
+      "text": "（B634）：Gary Snyder (born May 8, 1930, San Francisco, California, U.S.) is an American poet who was early identified with the Beat movement and, from the late 1960s, became an important spokesman for the concerns of communal living and ecological activism. Snyder received the Pulitzer Prize for poetry in 1975.",
+      "source": "B634"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "篇幅长、涉及东亚与北美山川，条目未论及译难点；中译待核。"
+    ],
+    "editions": [
+      "美国文本 Mountains and Rivers Without End（1996；早期版本 1965、1970，B634）。",
+      "通行中译《山河无尽》（版本待核）。"
+    ],
+    "order": "可与《龟岛》对读（B634）。"
+  },
+  "pending": [
+    "条目未载各篇内容。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B634"
+  ],
+  "year_source": "B634",
+  "author_source": "B634",
+  "related_works": [
+    "biandi",
+    "chuanyue_yindu",
+    "dadi_jiazhai"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "山河无尽",
+    "steps": [
+      {
+        "title": "1956",
+        "text": "开始写作"
+      },
+      {
+        "title": "1965",
+        "text": "早期版本"
+      },
+      {
+        "title": "1970",
+        "text": "又一早期版本"
+      },
+      {
+        "title": "1996",
+        "text": "完成出版"
+      },
+      {
+        "title": "1997",
+        "text": "博林根奖"
+      }
+    ]
+  }
+}

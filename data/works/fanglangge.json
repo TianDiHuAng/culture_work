@@ -1,0 +1,101 @@
+{
+  "id": "fanglangge",
+  "title": "放浪歌",
+  "original_title": "Wayward Songs（Bangga）",
+  "region": "韩国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "韩语",
+  "author_id": "huangshunyuan",
+  "author_name": "黄顺元",
+  "year_display": "1934年",
+  "year_sort": 1934,
+  "background": [
+    "维基条目载：1934 年 11 月黄顺元出版了第一部诗集《放浪歌》（Wayward Songs，Bangga）（B635）。",
+    "此前他已以中学生身份于 1931 年在《东光》上发表诗作《我的梦》与《孩子，不要怕》而登上文坛；在日本早稻田大学读英文期间，他与同学李海浪、金东院创办剧团“东京学生艺术座”（B635）。",
+    "中译名为直译暂拟，待核。"
+  ],
+  "outline": [
+    "这是作者的第一部诗集，1934 年 11 月出版（B635）。",
+    "各篇内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "黄顺元",
+      "identity": "诗人",
+      "note": "早年以诗作登上文坛（B635）。"
+    }
+  ],
+  "themes": [
+    "放浪（B635）。",
+    "早期诗作（B635）。"
+  ],
+  "influence": [
+    {
+      "text": "《Hwang Sun-won — Wikipedia (EN)》（B635）：In November 1934, Hwang Sunwon published his first poetry collection, Wayward Songs (Bangga). Following the division of Korea he lived in the South, becoming a professor at Kyunghee University.",
+      "source": "B635"
+    },
+    {
+      "text": "Hwang Sunwon made his literary debut as a middle school student with the publication in 1931 of his poems “My Dream” (Naui kkum) and “Fear Not, My Son” (Adeura museowo malla) in Eastern Light (Donggwang). Hwang graduated from Waseda University in Japan with a degree in English.",
+      "source": "B635"
+    },
+    {
+      "text": "（B635）：Hwang Sun-wŏn (Korean: 황순원; March 26, 1915 – September 14, 2000) was a Korean short story writer, novelist, and poet.",
+      "source": "B635"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "韩文原作 Bangga（英译 Wayward Songs，1934，B635）。",
+      "中译名《放浪歌》为直译暂拟，版本待核。"
+    ],
+    "order": "可与黄顺元的短篇对读，见其由诗转向短篇的轨迹（B635）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B635"
+  ],
+  "year_source": "B635",
+  "author_source": "B635",
+  "related_works": [
+    "he_huangshunyuan",
+    "poshang_de_shu",
+    "riyue_huangshunyuan"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "放浪歌",
+    "root": {
+      "label": "1934 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "诗集"
+      },
+      {
+        "label": "地位",
+        "sub": "第一部诗集"
+      },
+      {
+        "label": "时间",
+        "sub": "1934 年 11 月"
+      },
+      {
+        "label": "内容",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

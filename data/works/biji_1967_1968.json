@@ -1,0 +1,102 @@
+{
+  "id": "biji_1967_1968",
+  "title": "笔记 1967—1968",
+  "original_title": "Notebook 1967–68",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "luoweier",
+  "author_name": "罗伯特·洛威尔",
+  "year_display": "1969年",
+  "year_sort": 1969,
+  "background": [
+    "条目载：《笔记 1967—1968》（Notebook 1967–68，1969）是诗人生活中动荡一年的诗性记录，显示政治、个人与其文化之间的相互关系；它和前两部诗集一样，因作者在民权与反战运动中的活动而更具公共性（B633）。",
+    "中译名为通行译名，待核。"
+  ],
+  "outline": [
+    "诗集出版于 1969 年（B633）。",
+    "它是动荡一年的诗性记录（B633）。",
+    "各篇内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "罗伯特·洛威尔",
+      "identity": "诗人，记录者",
+      "note": "以诗记录 1967 至 1968 年的生活（B633）。"
+    }
+  ],
+  "themes": [
+    "政治与个人（B633）。",
+    "日记体诗（B633）。"
+  ],
+  "influence": [
+    {
+      "text": "《Robert Lowell — Encyclopaedia Britannica》（B633）：Lowell’s activities in the civil-rights and antiwar campaigns of the 1960s lent a more public note to his next three books of poetry: For the Union Dead (1964), Near the Ocean (1967), and Notebook 1967–68 (1969). The last-named work is a poetic record of a tumultuous year in the poet’s life and exhibits the interrelation between politics, the individual, and his culture.",
+      "source": "B633"
+    },
+    {
+      "text": "His later poetry volumes include The Dolphin (1973), which won him a second Pulitzer Prize, and Day by Day (1977). His translations include Phaedra (1963) and Prometheus Bound (1969); Imitations (1961), free renderings of various European poets; and The Voyage and Other Versions of Poems by Baudelaire (1968).",
+      "source": "B633"
+    },
+    {
+      "text": "（B633）：Robert Lowell (born March 1, 1917, Boston, Massachusetts, U.S.—died September 12, 1977, New York, New York) was an American poet noted for his complex, autobiographical poetry. The publication of his collection Life Studies (1959) is regarded as a watershed moment in American literature. It is one of the foundational works of confessional poetry.",
+      "source": "B633"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 Notebook 1967–68（1969，B633）。",
+      "通行中译《笔记 1967—1968》（版本待核）。"
+    ],
+    "order": "可与《为了联邦的死难者》《近海》连读（B633）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B633"
+  ],
+  "year_source": "B633",
+  "author_source": "B633",
+  "related_works": [
+    "buxiangsi_zhi_di",
+    "fangzuo",
+    "gulao_de_rongyao"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "笔记 1967—1968",
+    "steps": [
+      {
+        "title": "1969",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "诗集"
+      },
+      {
+        "title": "性质",
+        "text": "动荡之年的诗记录"
+      },
+      {
+        "title": "主题",
+        "text": "政治·个人·文化"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

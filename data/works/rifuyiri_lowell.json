@@ -1,0 +1,105 @@
+{
+  "id": "rifuyiri_lowell",
+  "title": "日复一日（洛威尔）",
+  "original_title": "Day by Day",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "luoweier",
+  "author_name": "罗伯特·洛威尔",
+  "year_display": "1977年",
+  "year_sort": 1977,
+  "background": [
+    "条目载：《日复一日》（Day by Day，1977）是洛威尔的晚期诗集之一；他于 1977 年 9 月去世（B633）。",
+    "因库内已有同名作品，本页书名加作者后缀以示区别；中译名为通行译名，待核。"
+  ],
+  "outline": [
+    "诗集出版于 1977 年，是作者的晚期诗集（B633）。",
+    "各篇内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "罗伯特·洛威尔",
+      "identity": "诗人",
+      "note": "晚年诗风松弛、口语化（B633）。"
+    }
+  ],
+  "themes": [
+    "日常（B633）。",
+    "晚期诗风（B633）。"
+  ],
+  "influence": [
+    {
+      "text": "《Robert Lowell — Encyclopaedia Britannica》（B633）：His later poetry volumes include The Dolphin (1973), which won him a second Pulitzer Prize, and Day by Day (1977). His translations include Phaedra (1963) and Prometheus Bound (1969); Imitations (1961), free renderings of various European poets; and The Voyage and Other Versions of Poems by Baudelaire (1968).",
+      "source": "B633"
+    },
+    {
+      "text": "In his poetry Lowell expressed the major tensions—both public and private—of his time with technical mastery and haunting authenticity. His earlier poems, dense with clashing images and discordant sounds, convey a view of the world whose bleakness is relieved by a religious mysticism compounded as much of doubt as of faith. Lowell’s later poetry is composed in a more relaxed and conversational manner.",
+      "source": "B633"
+    },
+    {
+      "text": "Although Lowell’s work fell somewhat out of favor after his death (scholars suggest this was a reaction to his privileged background), numerous poets of the late 20th and early 21st centuries have cited him as a central influence, including Yusef Komunyakaa, Seamus Heaney, Kevin Young, and Claudia Rankine. Indeed, many poets and scholars have studied Lowell’s work precisely for its construction and deconstruction of the themes of race and social class.",
+      "source": "B633"
+    },
+    {
+      "text": "（B633）：Robert Lowell (born March 1, 1917, Boston, Massachusetts, U.S.—died September 12, 1977, New York, New York) was an American poet noted for his complex, autobiographical poetry. The publication of his collection Life Studies (1959) is regarded as a watershed moment in American literature. It is one of the foundational works of confessional poetry.",
+      "source": "B633"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 Day by Day（1977，B633）。",
+      "通行中译《日复一日》（版本待核）。"
+    ],
+    "order": "可与《海豚》对读（B633）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B633"
+  ],
+  "year_source": "B633",
+  "author_source": "B633",
+  "related_works": [
+    "biji_1967_1968",
+    "buxiangsi_zhi_di",
+    "fangzuo"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "日复一日（洛威尔）",
+    "steps": [
+      {
+        "title": "1977",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "诗集"
+      },
+      {
+        "title": "时期",
+        "text": "晚期"
+      },
+      {
+        "title": "同年",
+        "text": "作者去世"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

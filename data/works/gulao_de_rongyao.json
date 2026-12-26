@@ -1,0 +1,102 @@
+{
+  "id": "gulao_de_rongyao",
+  "title": "古老的荣耀",
+  "original_title": "The Old Glory",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "戏剧（三部曲）",
+  "genre_group": "戏剧",
+  "language": "英语",
+  "author_id": "luoweier",
+  "author_name": "罗伯特·洛威尔",
+  "year_display": "1965年",
+  "year_sort": 1965,
+  "background": [
+    "条目载：洛威尔的戏剧三部曲《古老的荣耀》（The Old Glory）在历史的跨度中审视美国文化，1965 年出版（修订版 1968）（B633）。",
+    "中译名为直译暂拟，待核。"
+  ],
+  "outline": [
+    "这是一部戏剧三部曲，1965 年出版（B633）。",
+    "它在历史跨度中审视美国文化（B633）。",
+    "各剧内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载",
+      "identity": "待核",
+      "note": "条目未录人物（B633）。"
+    }
+  ],
+  "themes": [
+    "美国文化（B633）。",
+    "历史剧（B633）。"
+  ],
+  "influence": [
+    {
+      "text": "《Robert Lowell — Encyclopaedia Britannica》（B633）：Lowell’s trilogy of plays, The Old Glory, which views American culture over the span of history, was published in 1965 (rev. ed. 1968).",
+      "source": "B633"
+    },
+    {
+      "text": "Lowell’s activities in the civil-rights and antiwar campaigns of the 1960s lent a more public note to his next three books of poetry: For the Union Dead (1964), Near the Ocean (1967), and Notebook 1967–68 (1969). The last-named work is a poetic record of a tumultuous year in the poet’s life and exhibits the interrelation between politics, the individual, and his culture.",
+      "source": "B633"
+    },
+    {
+      "text": "（B633）：Robert Lowell (born March 1, 1917, Boston, Massachusetts, U.S.—died September 12, 1977, New York, New York) was an American poet noted for his complex, autobiographical poetry. The publication of his collection Life Studies (1959) is regarded as a watershed moment in American literature. It is one of the foundational works of confessional poetry.",
+      "source": "B633"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 The Old Glory（1965；修订版 1968，B633）。",
+      "中译名《古老的荣耀》为直译暂拟，版本待核。"
+    ],
+    "order": "可与《为了联邦的死难者》对读，同写美国的历史与文化（B633）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B633"
+  ],
+  "year_source": "B633",
+  "author_source": "B633",
+  "related_works": [
+    "biji_1967_1968",
+    "buxiangsi_zhi_di",
+    "fangzuo"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "古老的荣耀",
+    "cards": [
+      {
+        "title": "年份",
+        "text": "1965"
+      },
+      {
+        "title": "体裁",
+        "text": "戏剧三部曲"
+      },
+      {
+        "title": "修订版",
+        "text": "1968 年"
+      },
+      {
+        "title": "视野",
+        "text": "历史跨度中的美国文化"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "id": "kongzhong_de_yanci",
+  "title": "空中的言辞",
+  "original_title": "Words in Air",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "书信",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "luoweier",
+  "author_name": "罗伯特·洛威尔",
+  "year_display": "2008年",
+  "year_sort": 2008,
+  "background": [
+    "条目载：洛威尔受艾伦·泰特、威廉·卡洛斯·威廉斯与伊丽莎白·毕晓普的影响；他与毕晓普保持长期通信，这些书信于 2008 年以《空中的言辞》（Words in Air）出版（B633）。",
+    "中译名为直译暂拟，待核。"
+  ],
+  "outline": [
+    "这是洛威尔与伊丽莎白·毕晓普的通信集，2008 年出版（B633）。",
+    "各封信件内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "罗伯特·洛威尔",
+      "identity": "通信者之一",
+      "note": "受毕晓普影响深久的诗人（B633）。"
+    },
+    {
+      "name": "伊丽莎白·毕晓普",
+      "identity": "通信者之一",
+      "note": "与洛威尔长期通信（B633）。"
+    }
+  ],
+  "themes": [
+    "诗人之间的友谊（B633）。",
+    "影响与交流（B633）。"
+  ],
+  "influence": [
+    {
+      "text": "《Robert Lowell — Encyclopaedia Britannica》（B633）：Lowell was influenced by Allen Tate (who had been editor of the Fugitives’ bimonthly magazine), William Carlos Williams, and Elizabeth Bishop, the last of whom he kept up a lengthy correspondence that was published as Words in Air in 2008. Lowell also interacted with the Beat poets, and he had a profound impact on other major confessional poets, including W.D. Snodgrass, Sylvia Plath, and Anne Sexton, all of whom were his students at one point.",
+      "source": "B633"
+    },
+    {
+      "text": "Although Lowell’s work fell somewhat out of favor after his death (scholars suggest this was a reaction to his privileged background), numerous poets of the late 20th and early 21st centuries have cited him as a central influence, including Yusef Komunyakaa, Seamus Heaney, Kevin Young, and Claudia Rankine. Indeed, many poets and scholars have studied Lowell’s work precisely for its construction and deconstruction of the themes of race and social class.",
+      "source": "B633"
+    },
+    {
+      "text": "（B633）：Robert Lowell (born March 1, 1917, Boston, Massachusetts, U.S.—died September 12, 1977, New York, New York) was an American poet noted for his complex, autobiographical poetry. The publication of his collection Life Studies (1959) is regarded as a watershed moment in American literature. It is one of the foundational works of confessional poetry.",
+      "source": "B633"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 Words in Air（2008，B633）。",
+      "中译名《空中的言辞》为直译暂拟，版本待核。"
+    ],
+    "order": "可与《生活研究》参看（B633）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B633"
+  ],
+  "year_source": "B633",
+  "author_source": "B633",
+  "related_works": [
+    "biji_1967_1968",
+    "buxiangsi_zhi_di",
+    "fangzuo"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "空中的言辞",
+    "root": {
+      "label": "2008 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "书信集"
+      },
+      {
+        "label": "对话者",
+        "sub": "伊丽莎白·毕晓普"
+      },
+      {
+        "label": "性质",
+        "sub": "长期通信"
+      },
+      {
+        "label": "出版",
+        "sub": "作者身后"
+      },
+      {
+        "label": "内容",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

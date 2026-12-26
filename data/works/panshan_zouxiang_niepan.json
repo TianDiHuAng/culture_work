@@ -1,0 +1,97 @@
+{
+  "id": "panshan_zouxiang_niepan",
+  "title": "蹒跚走向涅槃",
+  "original_title": "Slouching Toward Nirvana",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "bukaosiji",
+  "author_name": "查尔斯·布考斯基",
+  "year_display": "2005年",
+  "year_sort": 2005,
+  "background": [
+    "条目载：布考斯基多产得作品超过了他的寿命，许多此前未发表的诗集在他身后出版，如《蹒跚走向涅槃》（Slouching Toward Nirvana，2005）与《人们终于看起来像花》（The People Look Like Flowers At Last，2007）（B632）。",
+    "中译名为直译暂拟，待核。"
+  ],
+  "outline": [
+    "诗集于 2005 年在作者身后出版，收此前未发表的诗（B632）。",
+    "各篇内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "查尔斯·布考斯基",
+      "identity": "诗人",
+      "note": "身后仍有大量诗集问世（B632）。"
+    }
+  ],
+  "themes": [
+    "身后遗诗（B632）。",
+    "多产（B632）。"
+  ],
+  "influence": [
+    {
+      "text": "《Charles Bukowski — Encyclopaedia Britannica》（B632）：Bukowski was such a prolific writer that his production outstripped his own life span; numerous collections of his previously unpublished poetry appeared posthumously, such as Slouching Toward Nirvana (2005) and The People Look Like Flowers At Last (2007).",
+      "source": "B632"
+    },
+    {
+      "text": "Though he had begun his career as one of the ultimate “cult authors,” his work was so popular and influential that by the time of his death he was one of the best-known American authors and an established part of the 20th-century literary canon.",
+      "source": "B632"
+    },
+    {
+      "text": "（B632）：Charles Bukowski (born August 16, 1920, Andernach, Germany—died March 9, 1994, San Pedro, California, U.S.) was an American author noted for his use of violent images and graphic language in poetry and fiction that depict survival in a corrupt, blighted society.",
+      "source": "B632"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 Slouching Toward Nirvana（2005，B632）。",
+      "中译名《蹒跚走向涅槃》为直译暂拟，版本待核。"
+    ],
+    "order": "可与《人们终于看起来像花》对读，同属身后诗集（B632）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B632"
+  ],
+  "year_source": "B632",
+  "author_source": "B632",
+  "related_works": [
+    "ai_shi_lai_zi_diyu_de_gou",
+    "fanshenniao_zhu_wo_haoyun",
+    "haolaiwu"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "蹒跚走向涅槃",
+    "steps": [
+      {
+        "title": "2005",
+        "text": "身后出版"
+      },
+      {
+        "title": "性质",
+        "text": "此前未发表的诗"
+      },
+      {
+        "title": "缘由",
+        "text": "多产而寿命不逮"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

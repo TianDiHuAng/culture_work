@@ -1,0 +1,102 @@
+{
+  "id": "huidao_huoshang",
+  "title": "回到火上",
+  "original_title": "Back on the Fire: Essays",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "sinayde",
+  "author_name": "加里·斯奈德",
+  "year_display": "2007年",
+  "year_sort": 2007,
+  "background": [
+    "条目载：作为长期倡导环境议题的人，斯奈德在《回到火上：随笔》（Back on the Fire: Essays，2007）中主张森林火灾可以是有益的，而政府的灭火行动常常违背自然过程（B634）。",
+    "中译名为直译暂拟，待核。"
+  ],
+  "outline": [
+    "这是一部随笔集，2007 年出版（B634）。",
+    "它主张林火可以有益，政府灭火常违背自然过程（B634）。",
+    "各篇内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "加里·斯奈德",
+      "identity": "随笔作者",
+      "note": "长期倡导环境议题（B634）。"
+    }
+  ],
+  "themes": [
+    "生态（B634）。",
+    "林火（B634）。"
+  ],
+  "influence": [
+    {
+      "text": "《Gary Snyder — Encyclopaedia Britannica》（B634）：A longtime advocate of environmental issues, Snyder argued in Back on the Fire: Essays (2007) that forest fires can be beneficial and that government actions to fight them often work against natural processes. His subsequent works of nonfiction include The Great Clod: Notes and Memoirs on Nature and History in East Asia (2016).",
+      "source": "B634"
+    },
+    {
+      "text": "（B634）：Gary Snyder (born May 8, 1930, San Francisco, California, U.S.) is an American poet who was early identified with the Beat movement and, from the late 1960s, became an important spokesman for the concerns of communal living and ecological activism. Snyder received the Pulitzer Prize for poetry in 1975.",
+      "source": "B634"
+    },
+    {
+      "text": "In 2008 Snyder was awarded the Ruth Lilly Poetry Prize.",
+      "source": "B634"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 Back on the Fire: Essays（2007，B634）。",
+      "中译名《回到火上》为直译暂拟，版本待核。"
+    ],
+    "order": "可与《大地家宅》对读，两书都谈人与土地（B634）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B634"
+  ],
+  "year_source": "B634",
+  "author_source": "B634",
+  "related_works": [
+    "biandi",
+    "chuanyue_yindu",
+    "dadi_jiazhai"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "回到火上",
+    "steps": [
+      {
+        "title": "2007",
+        "text": "出版"
+      },
+      {
+        "title": "体裁",
+        "text": "随笔"
+      },
+      {
+        "title": "立场",
+        "text": "长期倡导环保"
+      },
+      {
+        "title": "主张",
+        "text": "林火可以有益"
+      },
+      {
+        "title": "批评",
+        "text": "灭火常违背自然"
+      }
+    ]
+  }
+}

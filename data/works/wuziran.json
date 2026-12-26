@@ -1,0 +1,101 @@
+{
+  "id": "wuziran",
+  "title": "无自然",
+  "original_title": "No Nature",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "sinayde",
+  "author_name": "加里·斯奈德",
+  "year_display": "1992年",
+  "year_sort": 1992,
+  "background": [
+    "条目载：《无自然》（No Nature）大部分由此前已在其他诗集中发表过的诗组成，是 1992 年美国国家图书奖的决选作品（B634）。",
+    "中译名为直译暂拟，待核。"
+  ],
+  "outline": [
+    "诗集所收多为已刊之作（B634）。",
+    "它是 1992 年美国国家图书奖决选作品（B634）。",
+    "各篇内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "加里·斯奈德",
+      "identity": "诗人",
+      "note": "此时诗作已跨越数十年（B634）。"
+    }
+  ],
+  "themes": [
+    "自然（B634）。",
+    "回顾（B634）。"
+  ],
+  "influence": [
+    {
+      "text": "《Gary Snyder — Encyclopaedia Britannica》（B634）：In 1986 Snyder published Left Out in the Rain, a compilation of poems that spanned 40 years. No Nature, consisting mostly of poems previously published in other volumes, was a finalist for the 1992 National Book Award.",
+      "source": "B634"
+    },
+    {
+      "text": "He also received critical acclaim for Mountains and Rivers Without End (1996), which completed a series that Snyder had begun writing in 1956. The collection won the Bollingen Prize in Poetry in 1997. Six Sections of Mountains and Rivers Without End (1965) and Six Sections from Mountains and Rivers Without End, Plus One (1970) were earlier versions of this work.",
+      "source": "B634"
+    },
+    {
+      "text": "（B634）：Gary Snyder (born May 8, 1930, San Francisco, California, U.S.) is an American poet who was early identified with the Beat movement and, from the late 1960s, became an important spokesman for the concerns of communal living and ecological activism. Snyder received the Pulitzer Prize for poetry in 1975.",
+      "source": "B634"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 No Nature（1992，B634）。",
+      "中译名《无自然》为直译暂拟，版本待核。"
+    ],
+    "order": "可与《留在雨外》对读，两部都回顾旧作（B634）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B634"
+  ],
+  "year_source": "B634",
+  "author_source": "B634",
+  "related_works": [
+    "biandi",
+    "chuanyue_yindu",
+    "dadi_jiazhai"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "无自然",
+    "root": {
+      "label": "1992 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "诗集"
+      },
+      {
+        "label": "构成",
+        "sub": "多为已刊诗"
+      },
+      {
+        "label": "荣誉",
+        "sub": "国家图书奖决选"
+      },
+      {
+        "label": "内容",
+        "sub": "条目未载"
+      }
+    ]
+  }
+}

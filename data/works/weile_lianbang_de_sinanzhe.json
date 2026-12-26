@@ -1,0 +1,106 @@
+{
+  "id": "weile_lianbang_de_sinanzhe",
+  "title": "为了联邦的死难者",
+  "original_title": "For the Union Dead",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "luoweier",
+  "author_name": "罗伯特·洛威尔",
+  "year_display": "1964年",
+  "year_sort": 1964,
+  "background": [
+    "条目载：洛威尔在 1960 年代民权与反战运动中的活动，给他随后的三部诗集——《为了联邦的死难者》（For the Union Dead，1964）、《近海》（Near the Ocean，1967）与《笔记 1967—1968》（Notebook 1967–68，1969）——染上了更具公共性的色彩（B633）。",
+    "中译名为通行译名，待核。"
+  ],
+  "outline": [
+    "诗集出版于 1964 年（B633）。",
+    "它比《生活研究》更具公共性，与作者的民权与反战活动相关（B633）。",
+    "各篇内容待核。"
+  ],
+  "characters": [
+    {
+      "name": "罗伯特·洛威尔",
+      "identity": "诗人",
+      "note": "1960 年代参与民权与反战运动（B633）。"
+    }
+  ],
+  "themes": [
+    "公共与私人（B633）。",
+    "战争与纪念（B633）。"
+  ],
+  "influence": [
+    {
+      "text": "《Robert Lowell — Encyclopaedia Britannica》（B633）：Lowell’s activities in the civil-rights and antiwar campaigns of the 1960s lent a more public note to his next three books of poetry: For the Union Dead (1964), Near the Ocean (1967), and Notebook 1967–68 (1969). The last-named work is a poetic record of a tumultuous year in the poet’s life and exhibits the interrelation between politics, the individual, and his culture.",
+      "source": "B633"
+    },
+    {
+      "text": "In his poetry Lowell expressed the major tensions—both public and private—of his time with technical mastery and haunting authenticity. His earlier poems, dense with clashing images and discordant sounds, convey a view of the world whose bleakness is relieved by a religious mysticism compounded as much of doubt as of faith. Lowell’s later poetry is composed in a more relaxed and conversational manner.",
+      "source": "B633"
+    },
+    {
+      "text": "With Life Studies, Lowell helped usher in a new style of poetry that was deeply personal in nature. It won the National Book Award for poetry and contains an autobiographical essay on Lowell’s childhood, “91 Revere Street,” as well as a series of 15 confessional poems. Chief among these are “Waking in Blue,” which tells of Lowell’s confinement in a mental hospital, and “Skunk Hour,” which conveys his mental turmoil with dramatic intensity.",
+      "source": "B633"
+    },
+    {
+      "text": "（B633）：Robert Lowell (born March 1, 1917, Boston, Massachusetts, U.S.—died September 12, 1977, New York, New York) was an American poet noted for his complex, autobiographical poetry. The publication of his collection Life Studies (1959) is regarded as a watershed moment in American literature. It is one of the foundational works of confessional poetry.",
+      "source": "B633"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容，译难点无从判断。"
+    ],
+    "editions": [
+      "美国文本 For the Union Dead（1964，B633）。",
+      "通行中译《为了联邦的死难者》（版本待核）。"
+    ],
+    "order": "可与《近海》《笔记 1967—1968》连读，三部同属 1960 年代（B633）。"
+  },
+  "pending": [
+    "条目未载内容，本页仅为存目式导读。",
+    "中译名除通行译名外为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B633"
+  ],
+  "year_source": "B633",
+  "author_source": "B633",
+  "related_works": [
+    "biji_1967_1968",
+    "buxiangsi_zhi_di",
+    "fangzuo"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "为了联邦的死难者",
+    "cards": [
+      {
+        "title": "年份",
+        "text": "1964"
+      },
+      {
+        "title": "体裁",
+        "text": "诗集"
+      },
+      {
+        "title": "色调",
+        "text": "更具公共性"
+      },
+      {
+        "title": "背景",
+        "text": "民权与反战运动"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}
