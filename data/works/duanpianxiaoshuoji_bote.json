@@ -1,0 +1,97 @@
+{
+  "id": "duanpianxiaoshuoji_bote",
+  "title": "短篇小说集",
+  "original_title": "Collected Short Stories",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "英语",
+  "author_id": "kaiselin_an_bote",
+  "author_name": "凯瑟琳·安·波特",
+  "year_display": "1965年",
+  "year_sort": 1965,
+  "background": [
+    "条目载：波特的《短篇小说集》（Collected Short Stories，1965）获美国国家图书奖与普利策小说奖（B604）。",
+    "她的长篇《愚人船》三年前刚为她赢得广大读者（B604）。",
+    "条目未载选目，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：1965 年出版的短篇集，获两项大奖（B604）。",
+    "它汇集成名后的短篇创作（B604）。",
+    "条目未载选目，待核。"
+  ],
+  "characters": [
+    {
+      "name": "凯瑟琳·安·波特",
+      "identity": "作者",
+      "note": "条目称她是文体大师（B604）。"
+    }
+  ],
+  "themes": [
+    "长篇短篇的质感与人物刻画（B604）。",
+    "奖项：国家图书奖、普利策小说奖（B604）。"
+  ],
+  "influence": [
+    {
+      "text": "《Katherine Anne Porter — Encyclopaedia Britannica》（B604）：Porter’s Collected Short Stories (1965) won the National Book Award and the Pulitzer Prize for fiction.",
+      "source": "B604"
+    },
+    {
+      "text": "（B604）：Katherine Anne Porter (born May 15, 1890, Indian Creek, Texas, U.S.—died Sept. 18, 1980, Silver Spring, Md.) was an American novelist and short-story writer, a master stylist whose long short stories have a richness of texture and complexity of character delineation usually achieved only in the novel.",
+      "source": "B604"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "英文本 Collected Short Stories（1965，B604）。",
+      "通行中译待核。"
+    ],
+    "order": "可作为通读她短篇的选本。"
+  },
+  "pending": [
+    "条目未载选目与篇幅。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B604"
+  ],
+  "year_source": "B604",
+  "author_source": "B604",
+  "related_works": [
+    "cangbai_de_ma",
+    "guoqu_derizi",
+    "shengkaide_youdahua"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "短篇小说集：获奖之作",
+    "root": {
+      "label": "1965 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "短篇小说集"
+      },
+      {
+        "label": "奖项",
+        "sub": "国家图书奖"
+      },
+      {
+        "label": "亦获",
+        "sub": "普利策小说奖"
+      },
+      {
+        "label": "作者",
+        "sub": "凯瑟琳·安·波特"
+      }
+    ]
+  }
+}

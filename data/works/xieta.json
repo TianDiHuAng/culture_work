@@ -1,0 +1,101 @@
+{
+  "id": "xieta",
+  "title": "斜塔",
+  "original_title": "The Leaning Tower",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "英语",
+  "author_id": "kaiselin_an_bote",
+  "author_name": "凯瑟琳·安·波特",
+  "year_display": "1944年",
+  "year_sort": 1944,
+  "background": [
+    "条目载：波特出版了短篇集《斜塔》（The Leaning Tower，1944）（B604）。",
+    "此时她的声誉已经确立，但没有一本书畅销，她主要靠研究基金、偶尔在好莱坞做不署名编剧、以及到各大学任驻校作家为生（B604）。",
+    "条目未载集内篇目，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一部短篇集，1944 年出版（B604）。",
+    "它出版于声誉已立而销路不广的时期（B604）。",
+    "条目未载集内篇目，待核。"
+  ],
+  "characters": [
+    {
+      "name": "凯瑟琳·安·波特",
+      "identity": "作者",
+      "note": "条目载此时她靠研究基金、编剧与驻校作家为生（B604）。"
+    }
+  ],
+  "themes": [
+    "条目未载集内主题，待核。",
+    "声誉与销路的落差（B604）。"
+  ],
+  "influence": [
+    {
+      "text": "《Katherine Anne Porter — Encyclopaedia Britannica》（B604）：She published The Leaning Tower (1944), a collection of stories, and won an O. Henry Award for her 1962 story, “Holiday.”",
+      "source": "B604"
+    },
+    {
+      "text": "Porter’s reputation was firmly established, but none of her books sold widely, and she supported herself primarily through fellowships, by working occasionally as an uncredited screenwriter in Hollywood, and by serving as writer-in-residence at a succession of colleges and universities.",
+      "source": "B604"
+    },
+    {
+      "text": "（B604）：Katherine Anne Porter (born May 15, 1890, Indian Creek, Texas, U.S.—died Sept. 18, 1980, Silver Spring, Md.) was an American novelist and short-story writer, a master stylist whose long short stories have a richness of texture and complexity of character delineation usually achieved only in the novel.",
+      "source": "B604"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "英文本 The Leaning Tower（1944，B604）。",
+      "通行中译《斜塔》（版本待核）。"
+    ],
+    "order": "接在《苍白的手，苍白的骑手》之后阅读。"
+  },
+  "pending": [
+    "条目未载集内篇目与篇幅。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B604"
+  ],
+  "year_source": "B604",
+  "author_source": "B604",
+  "related_works": [
+    "cangbai_de_ma",
+    "duanpianxiaoshuoji_bote",
+    "guoqu_derizi"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "斜塔：短篇集",
+    "root": {
+      "label": "1944 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "短篇小说集"
+      },
+      {
+        "label": "年份",
+        "sub": "1944 年"
+      },
+      {
+        "label": "处境",
+        "sub": "声誉已立"
+      },
+      {
+        "label": "作者",
+        "sub": "凯瑟琳·安·波特"
+      }
+    ]
+  }
+}

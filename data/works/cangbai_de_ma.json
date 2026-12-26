@@ -1,0 +1,103 @@
+{
+  "id": "cangbai_de_ma",
+  "title": "苍白的手，苍白的骑手",
+  "original_title": "Pale Horse, Pale Rider",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "英语",
+  "author_id": "kaiselin_an_bote",
+  "author_name": "凯瑟琳·安·波特",
+  "year_display": "1939年",
+  "year_sort": 1939,
+  "background": [
+    "条目载：她的下一部短篇集《苍白的手，苍白的骑手》（Pale Horse, Pale Rider，1939）的同名篇是一个凄婉的故事：一段青春恋情因青年男子死于 1919 年的流感大流行而被残酷地断送（B604）。",
+    "这篇与集中另两篇《正午的酒》（“Noon Wine”）、《旧日的亡故者》（“Old Mortality”，中译名暂拟）里，首次出现她半自传的女主人公米兰达——一个有朝气、独立的女性（B604）。",
+    "条目未载另两篇的情节，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：1939 年出版的短篇集，共三篇（B604）。",
+    "同名篇写 1919 年大流感中夭折的青春恋情（B604）。",
+    "三篇中首次出现半自传的女主人公米兰达（B604）。"
+  ],
+  "characters": [
+    {
+      "name": "米兰达",
+      "identity": "半自传的女主人公",
+      "note": "条目载：一个有朝气、独立的女性，首次出现于本集三篇（B604）。"
+    },
+    {
+      "name": "年轻的恋人",
+      "identity": "同名篇中的青年男子",
+      "note": "条目载他死于 1919 年的流感大流行（B604）；姓名未载，待核。"
+    }
+  ],
+  "themes": [
+    "青春恋情与死亡（B604）。",
+    "独立女性的自我（B604）。"
+  ],
+  "influence": [
+    {
+      "text": "《Katherine Anne Porter — Encyclopaedia Britannica》（B604）：The title story of her next collection, Pale Horse, Pale Rider (1939), is a poignant tale of youthful romance brutally thwarted by the young man’s death in the influenza epidemic of 1919. In it and the two other stories of the volume, “Noon Wine” and “Old Mortality,” appears for the first time her semiautobiographical heroine, Miranda, a spirited and independent woman.",
+      "source": "B604"
+    },
+    {
+      "text": "（B604）：Katherine Anne Porter (born May 15, 1890, Indian Creek, Texas, U.S.—died Sept. 18, 1980, Silver Spring, Md.) was an American novelist and short-story writer, a master stylist whose long short stories have a richness of texture and complexity of character delineation usually achieved only in the novel.",
+      "source": "B604"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "英文本 Pale Horse, Pale Rider（1939，B604）。",
+      "通行中译《苍白的手，苍白的骑手》（一译《苍白的马，苍白的骑手》，版本待核）。"
+    ],
+    "order": "先读同名篇，再读《正午的酒》与另一篇。"
+  },
+  "pending": [
+    "另两篇的中译名为暂拟，待核。",
+    "条目未载另两篇的情节。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B604"
+  ],
+  "year_source": "B604",
+  "author_source": "B604",
+  "related_works": [
+    "duanpianxiaoshuoji_bote",
+    "guoqu_derizi",
+    "shengkaide_youdahua"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "苍白的手，苍白的骑手：三部短篇",
+    "root": {
+      "label": "1939 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "短篇小说集"
+      },
+      {
+        "label": "篇数",
+        "sub": "三篇"
+      },
+      {
+        "label": "女主人公",
+        "sub": "米兰达"
+      },
+      {
+        "label": "作者",
+        "sub": "凯瑟琳·安·波特"
+      }
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "yongwuzhijingde_cuoan",
+  "title": "永无止境的错案",
+  "original_title": "The Never-Ending Wrong",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "随笔",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "kaiselin_an_bote",
+  "author_name": "凯瑟琳·安·波特",
+  "year_display": "1977年",
+  "year_sort": 1977,
+  "background": [
+    "条目载：波特 1977 年中风致残，同年出版最后一部作品《永无止境的错案》（The Never-Ending Wrong），写 20 世纪 20 年代的萨柯—万泽蒂案（B604）。",
+    "中译名为暂拟，待核；条目未载内容细节，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：1977 年出版的最后一部作品（B604）。",
+    "题材是 20 世纪 20 年代的萨柯—万泽蒂案（B604）。",
+    "条目未载内容细节，待核。"
+  ],
+  "characters": [
+    {
+      "name": "萨柯与万泽蒂",
+      "identity": "书中所写的案件当事人",
+      "note": "条目只提到萨柯—万泽蒂案，细节未载，待核。"
+    }
+  ],
+  "themes": [
+    "一桩历史冤案（B604）。",
+    "条目未载作者论点，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Katherine Anne Porter — Encyclopaedia Britannica》（B604）：Her last work, published in 1977, when she suffered a disabling stroke, was The Never-Ending Wrong, dealing with the Sacco-Vanzetti case of the 1920s.",
+      "source": "B604"
+    },
+    {
+      "text": "（B604）：Katherine Anne Porter (born May 15, 1890, Indian Creek, Texas, U.S.—died Sept. 18, 1980, Silver Spring, Md.) was an American novelist and short-story writer, a master stylist whose long short stories have a richness of texture and complexity of character delineation usually achieved only in the novel.",
+      "source": "B604"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "英文本 The Never-Ending Wrong（1977，B604）。",
+      "通行中译《永无止境的错案》（译名暂拟，版本待核）。"
+    ],
+    "order": "可作为她晚年看法的参考。"
+  },
+  "pending": [
+    "条目未载内容细节；体裁“随笔”为暂拟，待核。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B604"
+  ],
+  "year_source": "B604",
+  "author_source": "B604",
+  "related_works": [
+    "cangbai_de_ma",
+    "duanpianxiaoshuoji_bote",
+    "guoqu_derizi"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "永无止境的错案：最后一部作品",
+    "root": {
+      "label": "1977 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "最后一部"
+      },
+      {
+        "label": "题材",
+        "sub": "萨柯—万泽蒂案"
+      },
+      {
+        "label": "同年",
+        "sub": "作者中风"
+      },
+      {
+        "label": "作者",
+        "sub": "凯瑟琳·安·波特"
+      }
+    ]
+  }
+}
