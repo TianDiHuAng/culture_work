@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 220" width="100%" role="img" font-family="'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif">
+<rect x="0" y="0" width="680" height="220" fill="#fdf9f1" rx="10"/>
+<rect x="176.5" y="16" width="108.0" height="36" rx="8" fill="#8c3b3b"/>
+<text x="230.5" y="40.0" font-size="16" fill="#fff" text-anchor="middle">维也纳方言</text>
+<line x1="230.5" y1="52" x2="68.5" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="97.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="68.5" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">背景</text>
+<text x="68.5" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">当代奥地利社会</text>
+<line x1="230.5" y1="52" x2="68.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="96.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="68.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">问题</text>
+<text x="68.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">道德问题</text>
+<line x1="230.5" y1="52" x2="68.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="96.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="68.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">手法</text>
+<text x="68.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">现实主义</text>
+<line x1="230.5" y1="52" x2="68.0" y2="94" stroke="#b9b0a3" stroke-width="1.5"/>
+<rect x="20.0" y="94" width="96.0" height="48" rx="7" fill="#fff" stroke="#c9bfae"/>
+<text x="68.0" y="112.0" font-size="13" fill="#3a3a3a" text-anchor="middle">象征</text>
+<text x="68.0" y="132.0" font-size="11" fill="#8a8378" text-anchor="middle">隐含的象征</text>
+<text x="340.0" y="210" font-size="12" fill="#8a8378" text-anchor="middle">不受贿的人：维也纳喜剧</text>
+</svg>

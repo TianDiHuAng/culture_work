@@ -1,0 +1,93 @@
+{
+  "id": "ta_huofumansituoer",
+  "title": "塔（霍夫曼斯塔尔）",
+  "original_title": "Der Turm（英译 The Tower）",
+  "region": "奥地利",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "huofumansituoer",
+  "author_name": "胡戈·冯·霍夫曼斯塔尔",
+  "year_display": "1925年",
+  "year_sort": 1925,
+  "background": [
+    "条目称他对第一次世界大战后欧洲文明危机与瓦解的思考，表现在政治剧《塔》（1925）和几篇预言西方文化未来的随笔里（B595）。",
+    "与叶芝的诗集《塔》同书名，以作者后缀区分。"
+  ],
+  "outline": [
+    "条目未载剧情，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载人物",
+      "identity": "剧中人物",
+      "note": "条目未载具体人物，待核。"
+    }
+  ],
+  "themes": [
+    "欧洲文明的危机与瓦解（B595）。",
+    "政治剧：对西方文化未来的预言（B595）。"
+  ],
+  "influence": [
+    {
+      "text": "《Hugo von Hofmannsthal — Encyclopaedia Britannica》（B595）：Hofmannsthal’s reflections on the crisis and disintegration of European civilization after World War I found expression in his political drama Der Turm (1925; The Tower, 1963) and in several essays that were prophetic of the future of Western culture.",
+      "source": "B595"
+    },
+    {
+      "text": "（B595）：He responded to the collapse of the Habsburg empire by an increased awareness of his Austrian heritage, at the same time committing himself to the European tradition.",
+      "source": "B595"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载剧情。"
+    ],
+    "editions": [
+      "德文本 Der Turm（1925，B595）。",
+      "英译 The Tower（B595）。",
+      "中译本情况待核。"
+    ],
+    "order": "其晚期的政治剧。"
+  },
+  "pending": [
+    "与叶芝《塔》同书名，书名以作者后缀区分。",
+    "条目未载剧情。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B595"
+  ],
+  "year_source": "B595",
+  "author_source": "B595",
+  "related_works": [
+    "aijidehailun",
+    "alabeila",
+    "aladene"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "塔：对欧洲文明危机的思考",
+    "steps": [
+      {
+        "title": "1925",
+        "text": "出版年份"
+      },
+      {
+        "title": "政治剧",
+        "text": "条目所称的体裁"
+      },
+      {
+        "title": "危机",
+        "text": "一战后的欧洲文明"
+      },
+      {
+        "title": "预言",
+        "text": "论西方文化未来的随笔"
+      }
+    ]
+  }
+}

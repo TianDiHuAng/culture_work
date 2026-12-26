@@ -1,0 +1,96 @@
+{
+  "id": "zaoqi_shiju",
+  "title": "早期诗剧八种",
+  "original_title": "Gestern／Der Tod des Tizian／Der Tor und der Tod／Das kleine Welttheater／Der Weisse Fächer／Die Frau im Fenster／Der Abenteurer und die Sängerin／Die Hochzeit der Sobeide",
+  "region": "奥地利",
+  "era": "近代",
+  "era_detail": "19世纪90年代",
+  "genre": "诗剧",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "huofumansituoer",
+  "author_name": "胡戈·冯·霍夫曼斯塔尔",
+  "year_display": "1891—1899年（八种）",
+  "year_sort": 1891,
+  "background": [
+    "1891—1899 年间霍夫曼斯塔尔写下了一批短诗剧，条目举出八部：《昨日》（Gestern，1891）、《提香之死》（Der Tod des Tizian，1892）、《愚人与死》（Der Tor und der Tod，1893）、《小世界剧院》（Das kleine Welttheater，1897）、《白扇》（Der Weisse Fächer，1898）、《窗中的女人》（Die Frau im Fenster，1898）、《冒险家与歌女》（Der Abenteurer und die Sängerin，1899）与《索贝德的婚礼》（Die Hochzeit der Sobeide，1899）（B595；中译名为暂拟）。",
+    "这些剧作受比利时作家莫里斯·梅特林克的静态剧、英国浪漫主义诗人罗伯特·勃朗宁的戏剧独白、法国诗人阿尔弗雷德·德·缪塞的格言剧的影响（B595）。"
+  ],
+  "outline": [
+    "条目对这批小剧的总评是：它们与诗同样精美绝伦，是关于现象与真实、无常与永恒、以及人格中的延续与变化的抒情沉思——这些主题在他日后的作品中反复出现（B595）。",
+    "条目未载各剧剧情，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载人物",
+      "identity": "各剧人物",
+      "note": "八部剧的人物条目均未载，待核。"
+    }
+  ],
+  "themes": [
+    "现象与真实（B595）。",
+    "无常与永恒、人格中的延续与变化（B595）。"
+  ],
+  "influence": [
+    {
+      "text": "《Hugo von Hofmannsthal — Encyclopaedia Britannica》（B595）：Of the same exquisite beauty as the poems, these playlets are lyric reflections on appearance and reality, transience and timelessness, and continuity and change within the human personality—themes constantly recurring in his later works.",
+      "source": "B595"
+    },
+    {
+      "text": "（B595）：The only child of a bank director, Hofmannsthal studied law at Vienna. At 16 he published his first poems, under the pseudonym Loris. They created a stir in Vienna and in Germany with their lyrical beauty, magic evocativeness of language, and dreamlike quality. Their anticipation of mature experience and formal virtuosity seem incredible in one so young. After his year of compulsory military service, he studied Romance philology with a view to an academic career but in 1901 married and became a free-lance writer.",
+      "source": "B595"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "静态的抒情诗剧，情节成分很弱。"
+    ],
+    "editions": [
+      "德文本八种（1891—1899；条目括号内英译名后的年份含义未说明，B595）。",
+      "各剧中译名为暂拟，中译本情况待核。"
+    ],
+    "order": "了解其早期诗风的入口。"
+  },
+  "pending": [
+    "各剧中译名为暂拟，待核；本页把八部合为一页（条目对其一并描述）。",
+    "排序年取最早的 1891。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B595"
+  ],
+  "year_source": "B595",
+  "author_source": "B595",
+  "related_works": [
+    "aijidehailun",
+    "alabeila",
+    "aladene"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "早期诗剧：八种",
+    "root": {
+      "label": "1891—1899"
+    },
+    "children": [
+      {
+        "label": "影响",
+        "sub": "梅特林克、勃朗宁、缪塞"
+      },
+      {
+        "label": "性质",
+        "sub": "抒情的沉思"
+      },
+      {
+        "label": "主题",
+        "sub": "现象与真实、无常与永恒"
+      },
+      {
+        "label": "余响",
+        "sub": "日后作品中反复出现"
+      }
+    ]
+  }
+}

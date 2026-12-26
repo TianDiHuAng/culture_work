@@ -1,0 +1,92 @@
+{
+  "id": "yifengxin",
+  "title": "一封信",
+  "original_title": "Ein Brief（又称 Chandos Brief）",
+  "region": "奥地利",
+  "era": "现当代",
+  "era_detail": "20世纪头十年",
+  "genre": "随笔",
+  "genre_group": "散文",
+  "language": "德语",
+  "author_id": "huofumansituoer",
+  "author_name": "胡戈·冯·霍夫曼斯塔尔",
+  "year_display": "1902年",
+  "year_sort": 1902,
+  "background": [
+    "世纪之交之后，霍夫曼斯塔尔在随笔《一封信》（1902，又称《钱多斯信札》）里告别了纯抒情的形式（B595）。"
+  ],
+  "outline": [
+    "条目称这篇随笔不止是个人困境的表白；它已被视为动摇了世纪末审美象征主义运动的那场危机的症候（B595）。",
+    "条目未载文章内容，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "写信人",
+      "identity": "随笔的叙述者",
+      "note": "条目未载具体人物，待核。"
+    }
+  ],
+  "themes": [
+    "语言危机：告别纯抒情的形式（B595）。",
+    "世纪末象征主义的危机（B595）。"
+  ],
+  "influence": [
+    {
+      "text": "《Hugo von Hofmannsthal — Encyclopaedia Britannica》（B595）：After the turn of the century, however, Hofmannsthal renounced purely lyrical forms in his essay “Ein Brief” (also called “Chandos Brief,” 1902). This essay was more than the revelation of a personal predicament; it has come to be recognized as symptomatic of the crisis that undermined the esthetic Symbolist movement of the end of the century.",
+      "source": "B595"
+    },
+    {
+      "text": "（B595）：Of the same exquisite beauty as the poems, these playlets are lyric reflections on appearance and reality, transience and timelessness, and continuity and change within the human personality—themes constantly recurring in his later works.",
+      "source": "B595"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "需了解世纪末象征主义的语境。"
+    ],
+    "editions": [
+      "德文本 Ein Brief（1902，B595）。",
+      "通行中译《一封信》（又称《钱多斯信札》，版本待核）。"
+    ],
+    "order": "理解其创作转向的关键文献。"
+  },
+  "pending": [
+    "中译本版本待核。",
+    "条目未载内容。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B595"
+  ],
+  "year_source": "B595",
+  "author_source": "B595",
+  "related_works": [
+    "aijidehailun",
+    "alabeila",
+    "aladene"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "一封信：告别纯抒情",
+    "steps": [
+      {
+        "title": "1902",
+        "text": "发表年份"
+      },
+      {
+        "title": "告别",
+        "text": "放弃纯抒情的形式"
+      },
+      {
+        "title": "困境",
+        "text": "不止是个人困境的表白"
+      },
+      {
+        "title": "症候",
+        "text": "世纪末象征主义的危机"
+      }
+    ]
+  }
+}

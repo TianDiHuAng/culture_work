@@ -1,0 +1,94 @@
+{
+  "id": "meiyouyingzinvren",
+  "title": "没有影子的女人",
+  "original_title": "Die Frau ohne Schatten（英译 The Woman Without a Shadow）",
+  "region": "奥地利",
+  "era": "现当代",
+  "era_detail": "20世纪10年代",
+  "genre": "歌剧脚本",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "huofumansituoer",
+  "author_name": "胡戈·冯·霍夫曼斯塔尔",
+  "year_display": "1919年",
+  "year_sort": 1919,
+  "background": [
+    "条目把《没有影子的女人》列在他为施特劳斯所写的歌剧脚本之中（1919）（B595）。"
+  ],
+  "outline": [
+    "条目称戏剧日益成为他的媒介：他直到生命尽头都与施特劳斯合作，为歌剧写作脚本（B595）。",
+    "条目未载剧情，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "理查·施特劳斯",
+      "identity": "作曲者",
+      "note": "条目所载：与霍夫曼斯塔尔终身合作的德国歌剧作曲家（B595）。"
+    }
+  ],
+  "themes": [
+    "与理查·施特劳斯的合作：脚本与音乐（B595）。",
+    "因这一合作而国际闻名（B595）。"
+  ],
+  "influence": [
+    {
+      "text": "《Hugo von Hofmannsthal — Encyclopaedia Britannica》（B595）：The theatre increasingly became his medium. To the end of his life he collaborated with Strauss, writing the librettos for the operas Der Rosenkavalier (performed 1911; “The Cavalier of the Rose”), Ariadne auf Naxos (1912), Die Frau ohne Schatten (1919; “The Woman Without a Shadow”), Die ägyptische Helena (1928; Helen in Egypt, 1963), and Arabella (performed 1933).",
+      "source": "B595"
+    },
+    {
+      "text": "（B595）：He made his reputation with his lyrical poems and plays and became internationally famous for his collaboration with the German operatic composer Richard Strauss.",
+      "source": "B595"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载剧情。"
+    ],
+    "editions": [
+      "歌剧（Richard Strauss 谱曲，B595）。",
+      "中译本情况待核。"
+    ],
+    "order": "其歌剧脚本之一。"
+  },
+  "pending": [
+    "条目未载剧情。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B595"
+  ],
+  "year_source": "B595",
+  "author_source": "B595",
+  "related_works": [
+    "aijidehailun",
+    "alabeila",
+    "aladene"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "没有影子的女人：与施特劳斯的合作",
+    "root": {
+      "label": "1919 年"
+    },
+    "children": [
+      {
+        "label": "脚本",
+        "sub": "霍夫曼斯塔尔"
+      },
+      {
+        "label": "音乐",
+        "sub": "理查·施特劳斯"
+      },
+      {
+        "label": "终身",
+        "sub": "合作至生命尽头"
+      },
+      {
+        "label": "声誉",
+        "sub": "因此国际闻名"
+      }
+    ]
+  }
+}

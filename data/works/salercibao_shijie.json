@@ -1,0 +1,90 @@
+{
+  "id": "salercibao_shijie",
+  "title": "萨尔茨堡大世界剧院",
+  "original_title": "Das Salzburger grosse Welttheater（英译 The Great Salzburg Theatre of the World）",
+  "region": "奥地利",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "huofumansituoer",
+  "author_name": "胡戈·冯·霍夫曼斯塔尔",
+  "year_display": "1922年",
+  "year_sort": 1922,
+  "background": [
+    "条目称第一次世界大战后，霍夫曼斯塔尔与戏剧制作人兼设计师马克斯·莱因哈特创办了萨尔茨堡音乐节，《每个人》（1911）与《萨尔茨堡大世界剧院》（1922）在那里定期上演（B595）。"
+  ],
+  "outline": [
+    "条目未载剧情，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载人物",
+      "identity": "剧中人物",
+      "note": "条目未载具体人物，待核。"
+    }
+  ],
+  "themes": [
+    "萨尔茨堡音乐节的常演剧目（B595）。",
+    "与莱因哈特共同创办的音乐节（B595）。"
+  ],
+  "influence": [
+    {
+      "text": "《Hugo von Hofmannsthal — Encyclopaedia Britannica》（B595）：After World War I, with the theatrical producer and designer Max Reinhardt, he founded the Salzburg Festival, at which performances have regularly been given of his Jedermann (1911; “Everyman”) and Das Salzburger grosse Welttheater (1922; The Great Salzburg Theatre of the World, 1963).",
+      "source": "B595"
+    },
+    {
+      "text": "（B595）：Hugo von Hofmannsthal (born Feb. 1, 1874, Vienna, Austria—died July 15, 1929, Rodaun, a suburb of Vienna) was an Austrian poet, dramatist, and essayist. He made his reputation with his lyrical poems and plays and became internationally famous for his collaboration with the German operatic composer Richard Strauss.",
+      "source": "B595"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载剧情。"
+    ],
+    "editions": [
+      "德文本 Das Salzburger grosse Welttheater（1922，B595）。",
+      "中译本情况待核。"
+    ],
+    "order": "与《每个人》同为萨尔茨堡音乐节的剧目。"
+  },
+  "pending": [
+    "条目未载剧情。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B595"
+  ],
+  "year_source": "B595",
+  "author_source": "B595",
+  "related_works": [
+    "aijidehailun",
+    "alabeila",
+    "aladene"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "萨尔茨堡大世界剧院：常演剧目",
+    "steps": [
+      {
+        "title": "1922",
+        "text": "作品年份"
+      },
+      {
+        "title": "音乐节",
+        "text": "与莱因哈特共同创办"
+      },
+      {
+        "title": "常演",
+        "text": "在那里定期上演"
+      },
+      {
+        "title": "英译",
+        "text": "英译题意为“萨尔茨堡的大世界剧场”"
+      }
+    ]
+  }
+}

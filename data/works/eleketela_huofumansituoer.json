@@ -1,0 +1,93 @@
+{
+  "id": "eleketela_huofumansituoer",
+  "title": "厄勒克特拉（霍夫曼斯塔尔）",
+  "original_title": "Elektra",
+  "region": "奥地利",
+  "era": "现当代",
+  "era_detail": "20世纪头十年",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "huofumansituoer",
+  "author_name": "胡戈·冯·霍夫曼斯塔尔",
+  "year_display": "1903年",
+  "year_sort": 1903,
+  "background": [
+    "条目称在实验伊丽莎白时代与古典悲剧形式的时期，他写了《厄勒克特拉》（1903），后来由施特劳斯谱成歌剧（B595）。",
+    "与索福克勒斯的同名古典剧以作者后缀区分。"
+  ],
+  "outline": [
+    "条目未载剧情，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "厄勒克特拉",
+      "identity": "主人公（据题名）",
+      "note": "条目未载人物，待核。"
+    }
+  ],
+  "themes": [
+    "古典悲剧形式的再创造（B595）。",
+    "与施特劳斯合作的起点之一（B595）。"
+  ],
+  "influence": [
+    {
+      "text": "《Hugo von Hofmannsthal — Encyclopaedia Britannica》（B595）：During a period of reorientation and transition Hofmannsthal experimented with Elizabethan and classical tragic forms, adapting Thomas Otway’s Venice Preserv’d (1682) as Das gerettete Venedig (1904) and writing Elektra (1903), later set to music by Strauss.",
+      "source": "B595"
+    },
+    {
+      "text": "（B595）：He made his reputation with his lyrical poems and plays and became internationally famous for his collaboration with the German operatic composer Richard Strauss.",
+      "source": "B595"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载剧情。"
+    ],
+    "editions": [
+      "德文本 Elektra（1903，B595）。",
+      "歌剧：Richard Strauss 谱曲（B595）。",
+      "中译本情况待核。"
+    ],
+    "order": "与索福克勒斯的原剧对读。"
+  },
+  "pending": [
+    "条目未载剧情。",
+    "与索福克勒斯《厄勒克特拉》同名，书名以作者后缀区分。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B595"
+  ],
+  "year_source": "B595",
+  "author_source": "B595",
+  "related_works": [
+    "aijidehailun",
+    "alabeila",
+    "aladene"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "厄勒克特拉：从诗剧到歌剧",
+    "steps": [
+      {
+        "title": "1903",
+        "text": "剧本"
+      },
+      {
+        "title": "古典",
+        "text": "古典悲剧形式的实验"
+      },
+      {
+        "title": "施特劳斯",
+        "text": "后为之谱曲"
+      },
+      {
+        "title": "同名",
+        "text": "与索福克勒斯的原剧区分"
+      }
+    ]
+  }
+}

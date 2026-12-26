@@ -1,0 +1,95 @@
+{
+  "id": "kelisidina",
+  "title": "克里斯蒂娜的归乡",
+  "original_title": "Cristinas Heimreise（英译 Christina’s Journey Home）",
+  "region": "奥地利",
+  "era": "现当代",
+  "era_detail": "20世纪10年代",
+  "genre": "喜剧",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "huofumansituoer",
+  "author_name": "胡戈·冯·霍夫曼斯塔尔",
+  "year_display": "1910年",
+  "year_sort": 1910,
+  "background": [
+    "条目把《克里斯蒂娜的归乡》（1910）与《困难的人》《不受贿的人》并称为他的喜剧（B595）。"
+  ],
+  "outline": [
+    "条目对他的喜剧的总评是：用维也纳方言写成，以当代奥地利社会为背景；它们关涉道德问题，把现实主义与隐含的象征糅合在一起（B595）。",
+    "条目未载剧情，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "克里斯蒂娜",
+      "identity": "主人公（据题名）",
+      "note": "条目未载人物，待核。"
+    }
+  ],
+  "themes": [
+    "维也纳方言与当代奥地利社会（B595）。",
+    "道德问题：现实主义与隐含的象征（B595）。"
+  ],
+  "influence": [
+    {
+      "text": "《Hugo von Hofmannsthal — Encyclopaedia Britannica》（B595）：His comedies, Cristinas Heimreise (1910; Christina’s Journey Home, 1916), Der Schwierige (1921; The Difficult Man, 1963), and Der Unbestechliche (performed 1923, published 1956; “The Incorruptible”), are written in Viennese dialect and set in contemporary Austrian society; concerned with moral issues, they blend realism with concealed symbolism.",
+      "source": "B595"
+    },
+    {
+      "text": "（B595）：Hugo von Hofmannsthal (born Feb. 1, 1874, Vienna, Austria—died July 15, 1929, Rodaun, a suburb of Vienna) was an Austrian poet, dramatist, and essayist. He made his reputation with his lyrical poems and plays and became internationally famous for his collaboration with the German operatic composer Richard Strauss.",
+      "source": "B595"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "维也纳方言写成的喜剧。"
+    ],
+    "editions": [
+      "德文本 Cristinas Heimreise（1910，B595）。",
+      "英译 Christina’s Journey Home（B595）。",
+      "中译本情况待核。"
+    ],
+    "order": "其喜剧中的第一部。"
+  },
+  "pending": [
+    "条目未载剧情。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B595"
+  ],
+  "year_source": "B595",
+  "author_source": "B595",
+  "related_works": [
+    "aijidehailun",
+    "alabeila",
+    "aladene"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "克里斯蒂娜的归乡：维也纳喜剧",
+    "root": {
+      "label": "维也纳方言"
+    },
+    "children": [
+      {
+        "label": "背景",
+        "sub": "当代奥地利社会"
+      },
+      {
+        "label": "问题",
+        "sub": "道德问题"
+      },
+      {
+        "label": "手法",
+        "sub": "现实主义"
+      },
+      {
+        "label": "象征",
+        "sub": "隐含的象征"
+      }
+    ]
+  }
+}

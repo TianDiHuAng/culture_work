@@ -1,0 +1,91 @@
+{
+  "id": "dejiuoweinisi",
+  "title": "得救的威尼斯",
+  "original_title": "Das gerettete Venedig（据 Thomas Otway 的 Venice Preserv’d 改编）",
+  "region": "奥地利",
+  "era": "现当代",
+  "era_detail": "20世纪头十年",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "德语",
+  "author_id": "huofumansituoer",
+  "author_name": "胡戈·冯·霍夫曼斯塔尔",
+  "year_display": "1904年",
+  "year_sort": 1904,
+  "background": [
+    "条目称在一个重新定向与过渡的时期，霍夫曼斯塔尔实验伊丽莎白时代与古典悲剧的形式，把托马斯·奥特韦的《威尼斯得救》（1682）改编为《得救的威尼斯》（1904）（B595）。"
+  ],
+  "outline": [
+    "条目未载剧情与改编细节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载人物",
+      "identity": "剧中人物",
+      "note": "条目未载具体人物，待核。"
+    }
+  ],
+  "themes": [
+    "伊丽莎白时代悲剧形式的实验（B595）。",
+    "改编：从奥特韦到霍夫曼斯塔尔（B595）。"
+  ],
+  "influence": [
+    {
+      "text": "《Hugo von Hofmannsthal — Encyclopaedia Britannica》（B595）：During a period of reorientation and transition Hofmannsthal experimented with Elizabethan and classical tragic forms, adapting Thomas Otway’s Venice Preserv’d (1682) as Das gerettete Venedig (1904) and writing Elektra (1903), later set to music by Strauss.",
+      "source": "B595"
+    },
+    {
+      "text": "（B595）：Hofmannsthal’s reflections on the crisis and disintegration of European civilization after World War I found expression in his political drama Der Turm (1925; The Tower, 1963) and in several essays that were prophetic of the future of Western culture.",
+      "source": "B595"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载剧情。"
+    ],
+    "editions": [
+      "德文本 Das gerettete Venedig（1904，B595）。",
+      "中译名暂拟，中译本情况待核。"
+    ],
+    "order": "其过渡时期的改编之作。"
+  },
+  "pending": [
+    "中译名为暂拟，待核。",
+    "薄页：条目只记改编一事。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B595"
+  ],
+  "year_source": "B595",
+  "author_source": "B595",
+  "related_works": [
+    "aijidehailun",
+    "alabeila",
+    "aladene"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "得救的威尼斯：一次改编",
+    "steps": [
+      {
+        "title": "1682",
+        "text": "奥特韦的 Venice Preserv’d"
+      },
+      {
+        "title": "1904",
+        "text": "霍夫曼斯塔尔的改编"
+      },
+      {
+        "title": "实验",
+        "text": "伊丽莎白时代与古典悲剧形式"
+      },
+      {
+        "title": "过渡",
+        "text": "重新定向的时期"
+      }
+    ]
+  }
+}
