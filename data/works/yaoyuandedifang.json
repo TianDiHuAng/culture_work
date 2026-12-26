@@ -1,0 +1,98 @@
+{
+  "id": "yaoyuandedifang",
+  "title": "遥远的地方",
+  "original_title": "Les pays lointains（英译 The Distant Lands）",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "zhulian_gelin",
+  "author_name": "朱利安·格林",
+  "year_display": "1987年",
+  "year_sort": 1987,
+  "background": [
+    "条目称格林此后的小说包括一部以战前美国南方为背景的三部曲，其中最著名的是《遥远的地方》（Les pays lointains，1987）（B592）。",
+    "三部曲其余各部的书名条目未载。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：以战前美国南方为背景的三部曲中最著名的一部（B592）。",
+    "条目未载人物与情节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载人物",
+      "identity": "小说人物",
+      "note": "条目未载具体人物，待核。"
+    }
+  ],
+  "themes": [
+    "战前（内战前）的美国南方：条目称三部曲以此为背景（B592）。",
+    "三部曲中“最著名的一部”（B592）。"
+  ],
+  "influence": [
+    {
+      "text": "《Julien Green — Encyclopaedia Britannica》（B592）：Green’s subsequent novels include Si j’étais vous (1947; If I Were You), Moira (1950), Chaque homme dans sa nuit (1960; Each in His Darkness), L’Autre (1971; The Other One), and a trilogy of novels set in the antebellum South, the best known of which is Les pays lointains (1987; The Distant Lands).",
+      "source": "B592"
+    },
+    {
+      "text": "（B592）：Green’s novels are written in French and are usually set in French provincial towns or in the American South. In the intense, claustrophobic atmosphere of these novels, neurotic characters engage in obsessive relationships marked by secrecy, guilt, betrayal, sexual passion, and violence.",
+      "source": "B592"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "法文本 Les pays lointains（1987，B592）。",
+      "英译 The Distant Lands（B592）。",
+      "中译名暂拟，中译本情况待核。"
+    ],
+    "order": "作者晚年的南方三部曲之一。"
+  },
+  "pending": [
+    "中译名为暂拟，待核。",
+    "三部曲其余各部条目未载。",
+    "条目未载人物与情节。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B592"
+  ],
+  "year_source": "B592",
+  "author_source": "B592",
+  "related_works": [
+    "adelianna_mosula",
+    "kuaileshiguang",
+    "liweitan"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "遥远的地方：南方三部曲之一",
+    "root": {
+      "label": "战前美国南方"
+    },
+    "children": [
+      {
+        "label": "三部曲",
+        "sub": "以南方为背景"
+      },
+      {
+        "label": "最著名",
+        "sub": "其中最著名的一部"
+      },
+      {
+        "label": "1987",
+        "sub": "出版年份"
+      },
+      {
+        "label": "英译",
+        "sub": "The Distant Lands"
+      }
+    ]
+  }
+}

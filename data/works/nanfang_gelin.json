@@ -1,0 +1,92 @@
+{
+  "id": "nanfang_gelin",
+  "title": "南方",
+  "original_title": "Sud（英译 South）",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "法语",
+  "author_id": "zhulian_gelin",
+  "author_name": "朱利安·格林",
+  "year_display": "1953年",
+  "year_sort": 1953,
+  "background": [
+    "条目称格林也写剧本，其中 1953 年的《南方》（Sud，英译 South）于 1973 年被改编为歌剧，由 Kenton Coe 作曲（B592）。"
+  ],
+  "outline": [
+    "条目未载剧情，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "条目未载人物",
+      "identity": "剧中人物",
+      "note": "条目未载具体人物，待核。"
+    }
+  ],
+  "themes": [
+    "南方：条目称其小说通常以法国外省小城或美国南方为背景，剧本题材待核（B592）。",
+    "歌剧改编：1973 年由 Kenton Coe 作曲（B592）。"
+  ],
+  "influence": [
+    {
+      "text": "《Julien Green — Encyclopaedia Britannica》（B592）：Green also wrote plays, one of which, Sud (1953; South), became in 1973 the basis of an opera with music by Kenton Coe.",
+      "source": "B592"
+    },
+    {
+      "text": "（B592）：Green’s novels are written in French and are usually set in French provincial towns or in the American South. In the intense, claustrophobic atmosphere of these novels, neurotic characters engage in obsessive relationships marked by secrecy, guilt, betrayal, sexual passion, and violence.",
+      "source": "B592"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载剧情。"
+    ],
+    "editions": [
+      "法文本 Sud（1953，B592）。",
+      "英译 South（B592）。",
+      "中译名暂拟，中译本情况待核。"
+    ],
+    "order": "了解其剧作的一面。"
+  },
+  "pending": [
+    "中译名为暂拟，待核。",
+    "条目未载剧情与人物。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B592"
+  ],
+  "year_source": "B592",
+  "author_source": "B592",
+  "related_works": [
+    "adelianna_mosula",
+    "kuaileshiguang",
+    "liweitan"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "南方：从剧本到歌剧",
+    "steps": [
+      {
+        "title": "1953",
+        "text": "剧本"
+      },
+      {
+        "title": "美国南方",
+        "text": "条目所称小说的常见背景"
+      },
+      {
+        "title": "1973",
+        "text": "改编为歌剧"
+      },
+      {
+        "title": "作曲",
+        "text": "Kenton Coe"
+      }
+    ]
+  }
+}

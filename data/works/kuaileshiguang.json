@@ -1,0 +1,92 @@
+{
+  "id": "kuaileshiguang",
+  "title": "快乐时光",
+  "original_title": "Memories of Happy Days",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "回忆录",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "zhulian_gelin",
+  "author_name": "朱利安·格林",
+  "year_display": "1942年",
+  "year_sort": 1942,
+  "background": [
+    "条目称这部自传性的《快乐时光》（1942）是格林唯一一本用英文写成的书（B592）。",
+    "他的小说用法语写成（B592）。"
+  ],
+  "outline": [
+    "条目未载内容，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "作者本人",
+      "identity": "自传的叙述者",
+      "note": "自传性作品（B592）。"
+    }
+  ],
+  "themes": [
+    "自传与记忆（B592）。",
+    "语言的选择：唯一的英文著作（B592）。"
+  ],
+  "influence": [
+    {
+      "text": "《Julien Green — Encyclopaedia Britannica》（B592）：The autobiographical Memories of Happy Days (1942) was Green’s only book written in English.",
+      "source": "B592"
+    },
+    {
+      "text": "（B592）：His Journals, covering the years from 1926 and published in several separate volumes, contain his reflections on God, mortality, and the artist’s obligations.",
+      "source": "B592"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "英文本 Memories of Happy Days（1942，B592）。",
+      "中译名暂拟，中译本情况待核。"
+    ],
+    "order": "了解其生平与英文写作的入口。"
+  },
+  "pending": [
+    "中译名为暂拟，待核。",
+    "条目未载内容。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B592"
+  ],
+  "year_source": "B592",
+  "author_source": "B592",
+  "related_works": [
+    "adelianna_mosula",
+    "liweitan",
+    "nanfang_gelin"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "快乐时光：唯一的英文书",
+    "steps": [
+      {
+        "title": "1942",
+        "text": "出版年份"
+      },
+      {
+        "title": "英文",
+        "text": "他唯一一本用英文写成的书"
+      },
+      {
+        "title": "自传",
+        "text": "自传性作品"
+      },
+      {
+        "title": "对照",
+        "text": "其余作品用法语写成"
+      }
+    ]
+  }
+}

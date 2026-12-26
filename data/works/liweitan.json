@@ -1,0 +1,94 @@
+{
+  "id": "liweitan",
+  "title": "利维坦",
+  "original_title": "Léviathan（英译 The Dark Journey）",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "zhulian_gelin",
+  "author_name": "朱利安·格林",
+  "year_display": "1929年",
+  "year_sort": 1929,
+  "background": [
+    "条目称《利维坦》（1929）与《阿德里安娜·默絮拉》（1927）写年轻女子成为自己或他人放纵的情欲的牺牲品（B592）。",
+    "条目对他小说的总评是：在紧张、幽闭的氛围中，神经质的人物陷入以隐秘、负罪、背叛、情欲与暴力为标记的偏执关系（B592）。"
+  ],
+  "outline": [
+    "条目给出的全部情节是：一个年轻女子成为自己或他人放纵的情欲的牺牲品（B592）。",
+    "条目未载细节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "年轻女子",
+      "identity": "主人公（据条目概括）",
+      "note": "条目未载姓名：成为放纵情欲的牺牲品（B592）。"
+    }
+  ],
+  "themes": [
+    "放纵的情欲与年轻女子的毁灭（B592）。",
+    "幽闭的氛围与神经质的人物（B592）。"
+  ],
+  "influence": [
+    {
+      "text": "《Julien Green — Encyclopaedia Britannica》（B592）：The novels Adrienne Mesurat (1927; The Closed Garden) and Léviathan (1929; The Dark Journey) depict young women who fall victim to their own or others’ unbridled sexuality.",
+      "source": "B592"
+    },
+    {
+      "text": "（B592）：Green’s novels are written in French and are usually set in French provincial towns or in the American South. In the intense, claustrophobic atmosphere of these novels, neurotic characters engage in obsessive relationships marked by secrecy, guilt, betrayal, sexual passion, and violence.",
+      "source": "B592"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目称其氛围紧张幽闭，人物神经质。"
+    ],
+    "editions": [
+      "法文本 Léviathan（1929，B592）。",
+      "英译 The Dark Journey（B592）。",
+      "通行中译《利维坦》（版本待核）。"
+    ],
+    "order": "与《阿德里安娜·默絮拉》对读。"
+  },
+  "pending": [
+    "中译本版本待核。",
+    "条目未载人物与细节。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B592"
+  ],
+  "year_source": "B592",
+  "author_source": "B592",
+  "related_works": [
+    "adelianna_mosula",
+    "kuaileshiguang",
+    "nanfang_gelin"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "利维坦：与默絮拉并提",
+    "steps": [
+      {
+        "title": "1929",
+        "text": "出版年份"
+      },
+      {
+        "title": "年轻女子",
+        "text": "自己或他人的放纵情欲"
+      },
+      {
+        "title": "幽闭",
+        "text": "神经质人物的偏执关系"
+      },
+      {
+        "title": "英译",
+        "text": "The Dark Journey"
+      }
+    ]
+  }
+}

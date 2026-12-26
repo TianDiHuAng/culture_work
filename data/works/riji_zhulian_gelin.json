@@ -1,0 +1,101 @@
+{
+  "id": "riji_zhulian_gelin",
+  "title": "日记（朱利安·格林）",
+  "original_title": "Journals（分数卷出版，各卷题名条目未载）",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "日记",
+  "genre_group": "散文",
+  "language": "法语",
+  "author_id": "zhulian_gelin",
+  "author_name": "朱利安·格林",
+  "year_display": "1926年起（分数卷出版）",
+  "year_sort": 1926,
+  "background": [
+    "条目称他的《日记》所记年份自 1926 年起，分数卷出版，内容是他关于上帝、必死性以及艺术家之责任的思考（B592）。",
+    "库内另有贡布罗维奇的《日记》，本页书名以作者后缀区分。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：关于上帝、必死性以及艺术家之责任的思考（B592）。",
+    "条目未载各卷起讫，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "作者本人",
+      "identity": "日记的作者",
+      "note": "条目未载其他人物。"
+    }
+  ],
+  "themes": [
+    "上帝与信仰（B592）。",
+    "必死性与艺术家的责任（B592）。"
+  ],
+  "influence": [
+    {
+      "text": "《Julien Green — Encyclopaedia Britannica》（B592）：His Journals, covering the years from 1926 and published in several separate volumes, contain his reflections on God, mortality, and the artist’s obligations.",
+      "source": "B592"
+    },
+    {
+      "text": "（B592）：The autobiographical Memories of Happy Days (1942) was Green’s only book written in English.",
+      "source": "B592"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "篇幅跨数十年，需按卷阅读。"
+    ],
+    "editions": [
+      "法文本（多卷；条目未载卷名与出版情况，B592）。",
+      "中译本情况待核。"
+    ],
+    "order": "了解其内心生活的第一手材料。"
+  },
+  "pending": [
+    "各卷题名、起讫与出版情况条目未载，待核。",
+    "排序年取所记年份的起点 1926。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B592"
+  ],
+  "year_source": "B592",
+  "author_source": "B592",
+  "related_works": [
+    "adelianna_mosula",
+    "kuaileshiguang",
+    "liweitan"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "日记：条目给出的坐标",
+    "cards": [
+      {
+        "title": "1926 年起",
+        "text": "所记年份的起点"
+      },
+      {
+        "title": "多卷",
+        "text": "分数卷分别出版"
+      },
+      {
+        "title": "上帝",
+        "text": "思考的对象之一"
+      },
+      {
+        "title": "必死性",
+        "text": "思考的对象之一"
+      },
+      {
+        "title": "艺术家",
+        "text": "其责任是思考的对象"
+      },
+      {
+        "title": "同名",
+        "text": "库内另有贡布罗维奇的《日记》"
+      }
+    ]
+  }
+}

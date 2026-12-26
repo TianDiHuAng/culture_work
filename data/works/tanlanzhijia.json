@@ -1,0 +1,102 @@
+{
+  "id": "tanlanzhijia",
+  "title": "贪婪之家",
+  "original_title": "Mont-Cinere（英译 Avarice House）",
+  "region": "法国",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "法语",
+  "author_id": "zhulian_gelin",
+  "author_name": "朱利安·格林",
+  "year_display": "1926年",
+  "year_sort": 1926,
+  "background": [
+    "条目称这是格林的第一部长篇，1926 年出版，写弗吉尼亚一个年轻女子被母亲的贪欲所毁，在法国和美国都受到好评（B592）。",
+    "他的小说用法语写成，通常以法国外省小城或美国南方为背景（B592）。"
+  ],
+  "outline": [
+    "条目给出的全部情节是：一个弗吉尼亚年轻女子被母亲的贪欲所毁（B592）。",
+    "条目未载人物姓名与细节，本页不作补充。"
+  ],
+  "characters": [
+    {
+      "name": "年轻的弗吉尼亚女子",
+      "identity": "主人公",
+      "note": "条目未载姓名：被母亲的贪欲所毁（B592）。"
+    },
+    {
+      "name": "母亲",
+      "identity": "主人公的母亲",
+      "note": "条目所载：她的贪欲毁了女儿（B592）。"
+    }
+  ],
+  "themes": [
+    "母亲的贪欲与女儿的毁灭（B592）。",
+    "阴郁的心理小说：条目称其作品专注于暴力与死亡（B592）。"
+  ],
+  "influence": [
+    {
+      "text": "《Julien Green — Encyclopaedia Britannica》（B592）：Green’s first novel, Mont-Cinere (1926; Avarice House), about a young Virginia woman destroyed by her mother’s greed, was favourably received in both France and the United States.",
+      "source": "B592"
+    },
+    {
+      "text": "（B592）：Green’s novels are written in French and are usually set in French provincial towns or in the American South. In the intense, claustrophobic atmosphere of these novels, neurotic characters engage in obsessive relationships marked by secrecy, guilt, betrayal, sexual passion, and violence.",
+      "source": "B592"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载细节；通说其气氛紧张幽闭，待核。"
+    ],
+    "editions": [
+      "法文本 Mont-Cinere（1926，B592）。",
+      "英译 Avarice House（B592）。",
+      "中译名据英译名暂拟（法文原题直译为“灰山”），中译本情况待核。"
+    ],
+    "order": "作者的第一部长篇。"
+  },
+  "pending": [
+    "中译名为暂拟，待核；Mont-Cinere 通常写作 Mont-Cinère，条目未带重音符号，照录。",
+    "条目未载人物姓名与细节。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B592"
+  ],
+  "year_source": "B592",
+  "author_source": "B592",
+  "related_works": [
+    "adelianna_mosula",
+    "kuaileshiguang",
+    "liweitan"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "贪婪之家：第一部小说的坐标",
+    "root": {
+      "label": "弗吉尼亚"
+    },
+    "children": [
+      {
+        "label": "第一部长篇",
+        "sub": "1926 年出版"
+      },
+      {
+        "label": "母亲的贪欲",
+        "sub": "毁了年轻的女主人公"
+      },
+      {
+        "label": "好评",
+        "sub": "法国与美国都受到好评"
+      },
+      {
+        "label": "南方",
+        "sub": "母亲回忆中的美国南方"
+      }
+    ]
+  }
+}
