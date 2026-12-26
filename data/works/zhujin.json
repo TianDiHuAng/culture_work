@@ -1,0 +1,105 @@
+{
+  "id": "zhujin",
+  "title": "烛烬",
+  "original_title": "A gyertyák csonkig égnek（英译 Embers；直译 “The Candles Burn Down to the Stump”）",
+  "region": "匈牙利",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "匈牙利语",
+  "author_id": "malayi_shandoer",
+  "author_name": "马劳伊·山多尔",
+  "year_display": "1942年",
+  "year_sort": 1942,
+  "background": [
+    "维基百科载：马劳伊著有 46 本书；他 1942 年的书《烛烬》（Embers；匈牙利语原题 A gyentyák csonkig égnek，意为“蜡烛燃到根部”）表达了对奥匈帝国逝去的多元族群、多元文化社会的怀恋，令人想起约瑟夫·罗特的作品（B614）。",
+    "信息框把 Embers（1942）列为其代表作；2006 年克里斯托弗·汉普顿改编的同名舞台剧在伦敦上演（B614）。",
+    "英译本 2001 年出版；中译名《烛烬》通行，版本待核；条目未载情节与人物，本页不作补充。"
+  ],
+  "outline": [
+    "维基百科给出的全部内容是：1942 年的长篇，怀恋奥匈帝国逝去的多元社会（B614）。",
+    "2006 年改编为舞台剧，在伦敦上演（B614）。",
+    "英译本 2001 年出版（B614）。"
+  ],
+  "characters": [
+    {
+      "name": "马劳伊·山多尔",
+      "identity": "作者",
+      "note": "维基百科称他为匈牙利作家、诗人与记者（B614）。"
+    }
+  ],
+  "themes": [
+    "对奥匈帝国多元社会的怀恋（B614）。",
+    "逝去的世界（B614）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sándor Márai — Wikipedia (EN)》（B614）：His 1942 book Embers (Hungarian title: A gyentyák csonkig égnek, meaning \"The Candles Burn Down to the Stump\") expresses a nostalgia for the bygone multi-ethnic, multicultural society of the Austro-Hungarian Empire, reminiscent of the works of Joseph Roth.",
+      "source": "B614"
+    },
+    {
+      "text": "In 2006 an adaptation of this novel for the stage, written by Christopher Hampton, was performed in London.",
+      "source": "B614"
+    },
+    {
+      "text": "\"Hungarian Sándor Márai was the insightful chronicler of a collapsing world.\" – Le Monde",
+      "source": "B614"
+    },
+    {
+      "text": "Largely forgotten outside of Hungary, his work (consisting of poems, novels, and diaries) has only been recently \"rediscovered\" and republished in French (starting in 1992), Polish, Catalan, Italian, English, German, Spanish, Portuguese, Bulgarian, Czech, Slovak, Danish, Icelandic, Korean, Lithuanian, Dutch, Urdu and other languages too, and is now considered to be part of the 20th-century European literary canon.",
+      "source": "B614"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "匈牙利文本 A gyentyák csonkig égnek（1942；英译 Embers，2001，B614）。",
+      "通行中译《烛烬》（版本待核）。"
+    ],
+    "order": "马劳伊的代表作，可先读。"
+  },
+  "pending": [
+    "条目未载情节、人物与篇幅。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B614"
+  ],
+  "year_source": "B614",
+  "author_source": "B614",
+  "related_works": [
+    "aisite_de_yichan",
+    "fannpanzhe",
+    "hunyin_xiaoxiang"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "烛烬：1942",
+    "root": {
+      "label": "1942 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "代表作"
+      },
+      {
+        "label": "情绪",
+        "sub": "怀恋"
+      },
+      {
+        "label": "所指",
+        "sub": "奥匈帝国的多元社会"
+      },
+      {
+        "label": "改编",
+        "sub": "舞台剧（2006）"
+      }
+    ]
+  }
+}

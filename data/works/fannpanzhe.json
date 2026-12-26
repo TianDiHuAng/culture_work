@@ -1,0 +1,98 @@
+{
+  "id": "fannpanzhe",
+  "title": "反叛者",
+  "original_title": "A zendülők（英译 The Rebels）",
+  "region": "匈牙利",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "匈牙利语",
+  "author_id": "malayi_shandoer",
+  "author_name": "马劳伊·山多尔",
+  "year_display": "1930年",
+  "year_sort": 1930,
+  "background": [
+    "维基百科“Translated into English”清单载：《反叛者》（The Rebels，1930；匈牙利语原题 A zendülők）的英译本 2007 年出版，乔治·西尔泰什（George Szirtes）译（B614）。",
+    "1930 年代马劳伊以精确清晰的现实主义文风崭露头角（B614）。",
+    "中译名为暂拟，待核；条目未载情节与人物，本页不作补充。"
+  ],
+  "outline": [
+    "维基百科给出的全部内容是：1930 年的长篇，英译本 2007 年出版（B614）。",
+    "它出版于作者以现实主义文风崭露头角的年代（B614）。",
+    "条目未载情节与人物，待核。"
+  ],
+  "characters": [
+    {
+      "name": "马劳伊·山多尔",
+      "identity": "作者",
+      "note": "维基百科称他在 1930 年代崭露头角（B614）。"
+    }
+  ],
+  "themes": [
+    "反叛（据书名，B614）。",
+    "条目未载主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Sándor Márai — Wikipedia (EN)》（B614）：The Rebels (1930, published in English in 2007, translation by George Szirtes), Hungarian title: A zendülők.",
+      "source": "B614"
+    },
+    {
+      "text": "In the 1930s, he gained prominence with a precise and clear realist style. He was the first person to write reviews of the work of Franz Kafka.",
+      "source": "B614"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "匈牙利文本 A zendülők（1930；英译 The Rebels，George Szirtes 译，2007，B614）。",
+      "通行中译《反叛者》（译名暂拟，版本待核）。"
+    ],
+    "order": "可在《烛烬》之外对照其早期小说。"
+  },
+  "pending": [
+    "条目未载情节、人物与篇幅。",
+    "中译名为暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B614"
+  ],
+  "year_source": "B614",
+  "author_source": "B614",
+  "related_works": [
+    "aisite_de_yichan",
+    "hunyin_xiaoxiang",
+    "kasannuowa_zai_boerzhano"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "反叛者：1930",
+    "root": {
+      "label": "1930 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "长篇小说"
+      },
+      {
+        "label": "年份",
+        "sub": "1930 年"
+      },
+      {
+        "label": "英译",
+        "sub": "2007 年"
+      },
+      {
+        "label": "译者",
+        "sub": "乔治·西尔泰什"
+      }
+    ]
+  }
+}

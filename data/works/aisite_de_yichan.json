@@ -1,0 +1,97 @@
+{
+  "id": "aisite_de_yichan",
+  "title": "艾斯特的遗产",
+  "original_title": "Eszter hagyatéka（英译 Esther’s Inheritance）",
+  "region": "匈牙利",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "匈牙利语",
+  "author_id": "malayi_shandoer",
+  "author_name": "马劳伊·山多尔",
+  "year_display": "1939年",
+  "year_sort": 1939,
+  "background": [
+    "维基百科“Translated into English”清单载：《艾斯特的遗产》（Esther’s Inheritance，1939；匈牙利语原题 Eszter hagyatéka）的英译本 2008 年出版（B614）。",
+    "中译名为暂拟，待核；条目未载情节与人物，本页不作补充。"
+  ],
+  "outline": [
+    "维基百科给出的全部内容是：1939 年的长篇，英译本 2008 年出版（B614）。",
+    "它与《卡萨诺瓦在波尔扎诺》《婚姻肖像》同属 1930 年代末至 40 年代初的作品（B614）。",
+    "条目未载情节与人物，待核。"
+  ],
+  "characters": [
+    {
+      "name": "艾斯特",
+      "identity": "书名所示的人物",
+      "note": "条目未载其身份与情节，待核。"
+    }
+  ],
+  "themes": [
+    "遗产（据书名，B614）。",
+    "条目未载主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Sándor Márai — Wikipedia (EN)》（B614）：Esther's Inheritance (1939, published in English in 2008), Hungarian title: Eszter hagyatéka.",
+      "source": "B614"
+    },
+    {
+      "text": "He continued to write in his native language, but was not published in English until the mid-1990s.",
+      "source": "B614"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "匈牙利文本 Eszter hagyatéka（1939；英译 Esther’s Inheritance，2008，B614）。",
+      "通行中译《艾斯特的遗产》（译名暂拟，版本待核）。"
+    ],
+    "order": "可与《烛烬》对读。"
+  },
+  "pending": [
+    "条目未载情节、人物与篇幅。",
+    "中译名为暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B614"
+  ],
+  "year_source": "B614",
+  "author_source": "B614",
+  "related_works": [
+    "fannpanzhe",
+    "hunyin_xiaoxiang",
+    "kasannuowa_zai_boerzhano"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "艾斯特的遗产：1939",
+    "root": {
+      "label": "1939 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "长篇小说"
+      },
+      {
+        "label": "年份",
+        "sub": "1939 年"
+      },
+      {
+        "label": "英译",
+        "sub": "2008 年"
+      },
+      {
+        "label": "作者",
+        "sub": "马劳伊·山多尔"
+      }
+    ]
+  }
+}

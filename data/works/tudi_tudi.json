@@ -1,0 +1,102 @@
+{
+  "id": "tudi_tudi",
+  "title": "土地，土地……！",
+  "original_title": "Föld, föld…!（英译 Memoir of Hungary）",
+  "region": "匈牙利",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "回忆录",
+  "genre_group": "散文",
+  "language": "匈牙利语",
+  "author_id": "malayi_shandoer",
+  "author_name": "马劳伊·山多尔",
+  "year_display": "1971年",
+  "year_sort": 1971,
+  "background": [
+    "维基百科载：与匈牙利作家和政治家的其他回忆录一样，马劳伊的《土地，土地……！》（Föld! Föld!）1971 年首先在西方出版，因为它在 1956 年之后的卡达尔时代的匈牙利无法出版（B614）。",
+    "英译本 Memoir of Hungary 在他身后于 2001 年出版（B614）。",
+    "中译名为暂拟，待核；条目未载内容细节，本页不作补充。"
+  ],
+  "outline": [
+    "维基百科给出的全部内容是：一部回忆录，1971 年首先在西方出版（B614）。",
+    "它在当时的匈牙利无法出版（B614）。",
+    "英译本 2001 年身后出版（B614）。"
+  ],
+  "characters": [
+    {
+      "name": "马劳伊·山多尔",
+      "identity": "回忆录的叙述者",
+      "note": "维基百科载他 1948 年离开匈牙利，此后继续用匈牙利语写作（B614）。"
+    }
+  ],
+  "themes": [
+    "流亡与故土（B614）。",
+    "匈牙利的 20 世纪（B614）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sándor Márai — Wikipedia (EN)》（B614）：Like other memoirs by Hungarian writers and statesmen, his Föld! Föld! was first published in the West in 1971, because it could not be published in the Hungary of the post-1956 Kádár era. The English version of this memoir was published posthumously in 2001.",
+      "source": "B614"
+    },
+    {
+      "text": "He also disliked the communist regime that seized power after World War II, and left – or was driven away – in 1948. After living for some time in Italy, Márai settled in the city of San Diego, in the United States. Márai joined Radio Free Europe between 1951 and 1968. Márai was extremely disappointed in the Western powers for not helping the Hungarian Revolution of 1956.",
+      "source": "B614"
+    },
+    {
+      "text": "He continued to write in his native language, but was not published in English until the mid-1990s.",
+      "source": "B614"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "匈牙利文本 Föld, föld…!（1971；英译 Memoir of Hungary，2001，B614）。",
+      "通行中译《土地，土地……！》（一译《故土》，译名待核，版本待核）。"
+    ],
+    "order": "可与《一个市民的自白》对读。"
+  },
+  "pending": [
+    "条目未载内容细节与篇幅。",
+    "中译名为暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B614"
+  ],
+  "year_source": "B614",
+  "author_source": "B614",
+  "related_works": [
+    "aisite_de_yichan",
+    "fannpanzhe",
+    "hunyin_xiaoxiang"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "土地，土地……！",
+    "root": {
+      "label": "1971 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "回忆录"
+      },
+      {
+        "label": "初版",
+        "sub": "西方（1971）"
+      },
+      {
+        "label": "英译",
+        "sub": "2001 年"
+      },
+      {
+        "label": "作者",
+        "sub": "马劳伊·山多尔"
+      }
+    ]
+  }
+}

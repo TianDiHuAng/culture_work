@@ -1,0 +1,98 @@
+{
+  "id": "yige_shimin_de_ziba",
+  "title": "一个市民的自白",
+  "original_title": "Egy polgár vallomásai（“Confessions of a citizen”）",
+  "region": "匈牙利",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "回忆录",
+  "genre_group": "散文",
+  "language": "匈牙利语",
+  "author_id": "malayi_shandoer",
+  "author_name": "马劳伊·山多尔",
+  "year_display": "1935年（版本年份）",
+  "year_sort": 1935,
+  "background": [
+    "维基百科载：在《一个市民的自白》（Egy polgár vallomásai；英译 “Confessions of a citizen”）中，马劳伊把母语与民族的概念本身等同起来（B614）。",
+    "条目的参考文献记此书 1935 年由布达佩斯 Akadémiai Kiadó 出版；本页以该年份系年，待核。",
+    "体裁据书名记作回忆录，待核；条目未载篇目，本页不作补充。"
+  ],
+  "outline": [
+    "维基百科给出的全部内容是：一部把母语与民族等同起来的自白（B614）。",
+    "作者在德语与匈牙利语之间选择了后者（B614）。",
+    "条目未载篇目，待核。"
+  ],
+  "characters": [
+    {
+      "name": "马劳伊·山多尔",
+      "identity": "自白者",
+      "note": "维基百科载他把母语与民族的概念等同（B614）。"
+    }
+  ],
+  "themes": [
+    "母语与民族（B614）。",
+    "市民的身份（据书名，B614）。"
+  ],
+  "influence": [
+    {
+      "text": "《Sándor Márai — Wikipedia (EN)》（B614）：In Egy polgár vallomásai (English: \"Confessions of a citizen\"), Márai identifies the mother tongue language with the concept of the nation itself.",
+      "source": "B614"
+    },
+    {
+      "text": "Márai was born on 11 April 1900 in the city of Kassa, Hungary (now Košice, Slovakia). Through his father, he was a relative of the Hungarian noble Országh family. In 1919, he was an enthusiastic supporter of the Hungarian Soviet Republic and worked as a journalist. He joined the Communists, becoming the founder of the \"Activist and Anti-National Group of Communist Writers\". After the fall of the Hungarian Soviet Republic, his family found it safer to leave the country, thus he continued his studies in Leipzig. Márai traveled to and lived in Frankfurt, Berlin, and Paris and briefly considered writing in German, but eventually chose his mother language, Hungarian, for his writings. In Egy polgár vallomásai (English: \"Confessions of a citizen\"), Márai identifies the mother tongue language with the concept of the nation itself. He settled in Krisztinaváros, Budapest, in 1928. In the 1930s, he gained prominence with a precise and clear realist style. He was the first person to write reviews of the work of Franz Kafka.",
+      "source": "B614"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "匈牙利文本 Egy polgár vallomásai（Akadémiai Kiadó，Budapest，1935，B614）。",
+      "通行中译《一个市民的自白》（译名待核，版本待核）。"
+    ],
+    "order": "可与其回忆录《土地，土地……！》对读。"
+  },
+  "pending": [
+    "条目未载篇目与篇幅；年份取条目参考文献的版本年份。",
+    "体裁与中译名待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B614"
+  ],
+  "year_source": "B614",
+  "author_source": "B614",
+  "related_works": [
+    "aisite_de_yichan",
+    "fannpanzhe",
+    "hunyin_xiaoxiang"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "一个市民的自白",
+    "root": {
+      "label": "1935 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "自白"
+      },
+      {
+        "label": "论旨",
+        "sub": "母语即民族"
+      },
+      {
+        "label": "年份",
+        "sub": "1935 年"
+      },
+      {
+        "label": "作者",
+        "sub": "马劳伊·山多尔"
+      }
+    ]
+  }
+}
