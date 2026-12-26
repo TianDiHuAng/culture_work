@@ -1,0 +1,99 @@
+{
+  "id": "weiwancheng_de_shi",
+  "title": "未完成的诗",
+  "original_title": "The Unfinished Poems（Daniel Mendelsohn 英译）",
+  "region": "希腊",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "希腊语",
+  "author_id": "kawafeisi",
+  "author_name": "卡瓦菲斯",
+  "year_display": "2009年",
+  "year_sort": 2009,
+  "background": [
+    "条目载：《诗全集》（Collected Poems，2009）与《未完成的诗》（The Unfinished Poems，2009）均由丹尼尔·门德尔松（Daniel Mendelsohn）翻译，二者合起来是卡瓦菲斯已发表与未发表作品的一部权威英文集（B609）。",
+    "中译名为暂拟，待核；条目未载所收篇目，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：2009 年出版的英译本，收未发表之作（B609）。",
+    "它与同年门德尔松所译《诗全集》合成一部权威英文集（B609）。",
+    "条目未载所收篇目，待核。"
+  ],
+  "characters": [
+    {
+      "name": "丹尼尔·门德尔松",
+      "identity": "英译者",
+      "note": "条目载他翻译了 2009 年的《诗全集》与《未完成的诗》（B609）。"
+    }
+  ],
+  "themes": [
+    "未发表之作（B609）。",
+    "翻译：希腊诗的英文定本（B609）。"
+  ],
+  "influence": [
+    {
+      "text": "《Constantine P. Cavafy — Encyclopaedia Britannica》（B609）：Collected Poems (2009) and The Unfinished Poems (2009), both translated by Daniel Mendelsohn, are together a definitive collection in English of Cavafy’s published and unpublished works.",
+      "source": "B609"
+    },
+    {
+      "text": "English translations of his work are numerous and include The Poems of C.P. Cavafy (1951), The Complete Poems of Cavafy (1961, expanded ed. 1976), and The Collected Poems of C.P. Cavafy (2006).",
+      "source": "B609"
+    },
+    {
+      "text": "（B609）：Constantine P. Cavafy (born April 29, 1863, Alexandria, Egypt—died April 29, 1933, Alexandria) was a Greek poet who developed his own consciously individual style and thus became one of the most important figures not only in Greek poetry but in Western poetry as well. He lived most of his life in Alexandria, Egypt, loved English and French literature, and generally spoke English; even his Greek had a British accent.",
+      "source": "B609"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "英文本 The Unfinished Poems（Daniel Mendelsohn 译，2009，B609）。",
+      "通行中译待核。"
+    ],
+    "order": "与门德尔松所译《诗全集》对读。"
+  },
+  "pending": [
+    "条目未载所收篇目与篇幅。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B609"
+  ],
+  "year_source": "B609",
+  "author_source": "B609",
+  "related_works": [
+    "kawafeisi_shiji"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "未完成的诗：2009 年英译",
+    "root": {
+      "label": "2009 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "诗集"
+      },
+      {
+        "label": "译者",
+        "sub": "门德尔松"
+      },
+      {
+        "label": "性质",
+        "sub": "未发表之作"
+      },
+      {
+        "label": "作者",
+        "sub": "卡瓦菲斯"
+      }
+    ]
+  }
+}

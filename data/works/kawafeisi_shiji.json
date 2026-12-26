@@ -1,0 +1,108 @@
+{
+  "id": "kawafeisi_shiji",
+  "title": "卡瓦菲斯诗集",
+  "original_title": "Cavafy’s poems（初版未署日期；1949 年重印）",
+  "region": "希腊",
+  "era": "现当代",
+  "era_detail": "20世纪40年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "希腊语",
+  "author_id": "kawafeisi",
+  "author_name": "卡瓦菲斯",
+  "year_display": "1949年（重印本）",
+  "year_sort": 1949,
+  "background": [
+    "条目载：卡瓦菲斯的诗最初在二战前出版，未署日期，1949 年重印（B609）。",
+    "他写得多但对自己最苛严，只发表约 200 首诗；最重要的诗写于 40 岁以后，他自称“老年诗人”（B609）。",
+    "本页以 1949 年的重印本系年；条目未载集内诗篇，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：他生前发表的诗，约 200 首，二战前初版、1949 年重印（B609）。",
+    "最重要的诗写于 40 岁以后（B609）。",
+    "条目未载集内诗篇，待核。"
+  ],
+  "characters": [
+    {
+      "name": "卡瓦菲斯",
+      "identity": "诗人",
+      "note": "条目说他自称“老年诗人”（B609）。"
+    }
+  ],
+  "themes": [
+    "熟悉的历史主题的抒情处理（B609）。",
+    "怀疑论：对传统价值的否认或嘲弄（B609）。"
+  ],
+  "influence": [
+    {
+      "text": "《Constantine P. Cavafy — Encyclopaedia Britannica》（B609）：Cavafy’s poems were first published without date before World War II and reprinted in 1949.",
+      "source": "B609"
+    },
+    {
+      "text": "His language is a mixture of the refined and stilted Greek called Katharevusa, inherited from the Byzantines, and the Demotic, or spoken, tongue. His style and tone are intimate and realistic. The lyric treatment he gave to familiar historical themes made him popular and influential after his death.",
+      "source": "B609"
+    },
+    {
+      "text": "The years Cavafy spent in England during his youth were instrumental in the formation of his cosmopolitan character. He wrote much but was his own harshest critic, publishing only about 200 poems. His most important poetry was written after his 40th year, and with some justification he called himself a “poet of old age.”",
+      "source": "B609"
+    },
+    {
+      "text": "He became known to English readers from the many references to his work in Lawrence Durrell’s The Alexandria Quartet.",
+      "source": "B609"
+    },
+    {
+      "text": "（B609）：Constantine P. Cavafy (born April 29, 1863, Alexandria, Egypt—died April 29, 1933, Alexandria) was a Greek poet who developed his own consciously individual style and thus became one of the most important figures not only in Greek poetry but in Western poetry as well. He lived most of his life in Alexandria, Egypt, loved English and French literature, and generally spoke English; even his Greek had a British accent.",
+      "source": "B609"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "希腊文本：初版未署日期，1949 年重印（B609）。",
+      "英译 The Poems of C.P. Cavafy（1951）、The Complete Poems of Cavafy（1961；1976 年扩充版）、The Collected Poems of C.P. Cavafy（2006）（B609）。"
+    ],
+    "order": "可据英译本通读其约 200 首诗。"
+  },
+  "pending": [
+    "条目未载集内诗篇与初版的出版情况。",
+    "书名《卡瓦菲斯诗集》为汇编之称，非原书题，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B609"
+  ],
+  "year_source": "B609",
+  "author_source": "B609",
+  "related_works": [
+    "weiwancheng_de_shi"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "卡瓦菲斯诗集：约二百首",
+    "root": {
+      "label": "1949 年"
+    },
+    "children": [
+      {
+        "label": "性质",
+        "sub": "身后重印"
+      },
+      {
+        "label": "数量",
+        "sub": "约 200 首"
+      },
+      {
+        "label": "盛年",
+        "sub": "40 岁以后"
+      },
+      {
+        "label": "作者",
+        "sub": "卡瓦菲斯"
+      }
+    ]
+  }
+}
