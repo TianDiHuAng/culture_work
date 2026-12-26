@@ -1,0 +1,100 @@
+{
+  "id": "shenying_stifute",
+  "title": "神鹰",
+  "original_title": "Der Condor",
+  "region": "奥地利",
+  "era": "近代",
+  "era_detail": "19世纪40年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "德语",
+  "author_id": "stifute",
+  "author_name": "阿达尔贝特·施蒂弗特",
+  "year_display": "1840年",
+  "year_sort": 1840,
+  "background": [
+    "Britannica 条目载：施蒂弗特多年以家庭教师、画家、作家的身份过着不安定的生活，从 1840 年起开始发表故事，其中有《神鹰》（Der Condor，1840）（B663）。"
+  ],
+  "outline": [
+    "1840 年发表，为作者最早发表的作品之一（B663）。",
+    "与《野花》《我曾祖父的文件夹》同属其最早的一批作品（B663）。",
+    "内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "阿达尔贝特·施蒂弗特",
+      "identity": "作者",
+      "note": "其时开始发表作品（B663）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅记其发表年份。"
+  ],
+  "influence": [
+    {
+      "text": "《Adalbert Stifter | Novelist, Naturalist, Poet》（B663）：After many years of precarious living as a tutor, artist, and writer, in 1840 he began to publish stories, including Der Condor (1840), Feldblumen (1841; “Wildflowers”), and Die Mappe meines Urgrossvaters (1841–42; “My Greatgrandfather’s Portfolio”).",
+      "source": "B663"
+    },
+    {
+      "text": "Stifter was educated at the Kremsmünster abbey school. He enrolled as a law student in Vienna, but for the most part he attended scientific lectures and took no degree. After many years of precarious living as a tutor, artist, and writer, in 1840 he began to publish stories, including Der Condor (1840), Feldblumen (1841; “Wildflowers”), and Die Mappe meines Urgrossvaters (1841–42; “My Greatgrandfather’s Portfolio”). In Brigitta (1844) the basic structure of his major work began to emerge: he saw that an inner unity of the landscape and people—a crucial part of life for him—must also determine the shape of his story. Collections of revised stories, Studien, 6 vol. (1844–50; “Studies”) and Bunte Steine (1853; “Colourful Stones”), brought him fame. In the important preface to the latter book, he expounded his doctrine of the “law of gentleness” as the enduring principle.",
+      "source": "B663"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Der Condor（1840，B663）。"
+    ],
+    "order": "可与其后成熟的《布里吉塔》《晚夏》对照来读（B663）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "体裁与中译名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B663"
+  ],
+  "year_source": "B663",
+  "author_source": "B663",
+  "related_works": [
+    "bulijita",
+    "caishiji",
+    "cengzufu_de_wenjianjia"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《神鹰》",
+    "cards": [
+      {
+        "title": "年份",
+        "text": "1840 年"
+      },
+      {
+        "title": "地位",
+        "text": "作者开始发表的作品之一"
+      },
+      {
+        "title": "同批",
+        "text": "《野花》（1841）"
+      },
+      {
+        "title": "同批",
+        "text": "《我曾祖父的文件夹》（1841—1842）"
+      },
+      {
+        "title": "其后",
+        "text": "《布里吉塔》（1844）"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

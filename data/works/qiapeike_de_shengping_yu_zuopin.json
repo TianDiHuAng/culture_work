@@ -1,0 +1,105 @@
+{
+  "id": "qiapeike_de_shengping_yu_zuopin",
+  "title": "卡雷尔·恰佩克的生平与作品",
+  "original_title": "The Life and Work of Karel Čapek",
+  "region": "捷克",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "传记",
+  "genre_group": "散文",
+  "language": "捷克语",
+  "author_id": "kelima",
+  "author_name": "伊万·克里玛",
+  "year_display": "2002年",
+  "year_sort": 2002,
+  "background": [
+    "Britannica 条目载：克里玛为卡雷尔·恰佩克所作的传记《卡雷尔·恰佩克的生平与作品》（The Life and Work of Karel Čapek）于 2002 年出版（B664）。"
+  ],
+  "outline": [
+    "传记，2002 年出版（B664）。",
+    "传主为卡雷尔·恰佩克（B664）。",
+    "内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "卡雷尔·恰佩克",
+      "identity": "传主",
+      "note": "捷克作家（B664）"
+    },
+    {
+      "name": "伊万·克里玛",
+      "identity": "作者",
+      "note": "60 年代曾编过一本恰佩克随笔集（B664）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅列书名与年份。"
+  ],
+  "influence": [
+    {
+      "text": "《Ivan Klíma — Encyclopaedia Britannica》（B664）：His biography of Čapek, The Life and Work of Karel Čapek, was published in 2002.",
+      "source": "B664"
+    },
+    {
+      "text": "In the 1960s he wrote stories for animated films, served as the editor of Literární noviny (“Literary News”), edited a book of essays by Karel Čapek, and wrote fiction, including the short stories of Milenci na jednu noc (1964; “Lovers for One Night,” partially translated in Lovers for a Day) and the novel Lod’ jménem Naděje (1969; A Ship Named Hope).",
+      "source": "B664"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "原作 The Life and Work of Karel Čapek（2002，B664）。"
+    ],
+    "order": "可与恰佩克本人的作品对读（B664）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "条目以英文书名记之，中译名暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B664"
+  ],
+  "year_source": "B664",
+  "author_source": "B664",
+  "related_works": [
+    "aide_xiatian",
+    "aiqing_yu_laji",
+    "chengbao_kelima"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《卡雷尔·恰佩克的生平与作品》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "传记"
+      },
+      {
+        "title": "年份",
+        "text": "2002 年"
+      },
+      {
+        "title": "所写",
+        "text": "卡雷尔·恰佩克"
+      },
+      {
+        "title": "关联",
+        "text": "作者曾编过恰佩克随笔集"
+      },
+      {
+        "title": "其前",
+        "text": "《没有圣徒，也没有天使》（2001）"
+      },
+      {
+        "title": "其后",
+        "text": "回忆录（2009）"
+      }
+    ]
+  }
+}

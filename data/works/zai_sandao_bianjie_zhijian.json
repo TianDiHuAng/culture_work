@@ -1,0 +1,99 @@
+{
+  "id": "zai_sandao_bianjie_zhijian",
+  "title": "在三道边界之间",
+  "original_title": "Mezi třemi hranicemi (Between Three Borders)",
+  "region": "捷克",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "非虚构作品",
+  "genre_group": "散文",
+  "language": "捷克语",
+  "author_id": "kelima",
+  "author_name": "伊万·克里玛",
+  "year_display": "1960年",
+  "year_sort": 1960,
+  "background": [
+    "Britannica 条目载：克里玛的第一本书《在三道边界之间》（Mezi třemi hranicemi，1960；英译 “Between Three Borders”）是一部关于斯洛伐克的非虚构作品（B664）。"
+  ],
+  "outline": [
+    "作者的第一本书，1960 年出版（B664）。",
+    "一部关于斯洛伐克的非虚构作品（B664）。",
+    "内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "伊万·克里玛",
+      "identity": "作者",
+      "note": "捷克作家（B664）"
+    }
+  ],
+  "themes": [
+    "斯洛伐克（B664）。",
+    "条目未载更具体的主题。"
+  ],
+  "influence": [
+    {
+      "text": "《Ivan Klíma — Encyclopaedia Britannica》（B664）：His first book, Mezi třemi hranicemi (1960; “Between Three Borders”), was a nonfiction work on Slovakia.",
+      "source": "B664"
+    },
+    {
+      "text": "Klíma spent three boyhood years in a Nazi concentration camp during World War II, an experience he recorded in his first published writing in 1945. His first book, Mezi třemi hranicemi (1960; “Between Three Borders”), was a nonfiction work on Slovakia. In the 1960s he wrote stories for animated films, served as the editor of Literární noviny (“Literary News”), edited a book of essays by Karel Čapek, and wrote fiction, including the short stories of Milenci na jednu noc (1964; “Lovers for One Night,” partially translated in Lovers for a Day) and the novel Lod’ jménem Naděje (1969; A Ship Named Hope). During this time Klima was also a member of the communist party. However, after the harsh suppression of the Prague Spring (1968) and its liberal policies, he became disillusioned with communism.",
+      "source": "B664"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "捷克文原作 Mezi třemi hranicemi（1960，B664）。"
+    ],
+    "order": "可与其小说创作对照来读（B664）。"
+  },
+  "pending": [
+    "条目仅列书名与一句描述，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B664"
+  ],
+  "year_source": "B664",
+  "author_source": "B664",
+  "related_works": [
+    "aide_xiatian",
+    "aiqing_yu_laji",
+    "chengbao_kelima"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《在三道边界之间》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "非虚构作品"
+      },
+      {
+        "title": "年份",
+        "text": "1960 年"
+      },
+      {
+        "title": "地位",
+        "text": "作者的第一本书"
+      },
+      {
+        "title": "所写",
+        "text": "斯洛伐克"
+      },
+      {
+        "title": "其后",
+        "text": "短篇集《一夜情人》（1964）"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

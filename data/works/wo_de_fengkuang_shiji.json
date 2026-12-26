@@ -1,0 +1,99 @@
+{
+  "id": "wo_de_fengkuang_shiji",
+  "title": "我的疯狂世纪",
+  "original_title": "Moje šílené století (My Crazy Century)",
+  "region": "捷克",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "回忆录",
+  "genre_group": "散文",
+  "language": "捷克语",
+  "author_id": "kelima",
+  "author_name": "伊万·克里玛",
+  "year_display": "2009年",
+  "year_sort": 2009,
+  "background": [
+    "Britannica 条目载：克里玛的回忆录《我的疯狂世纪》（Moje šílené století；英译 My Crazy Century）于 2009 年出版（B664）。"
+  ],
+  "outline": [
+    "回忆录，2009 年出版（B664）。",
+    "条目未载其内容（B664）。"
+  ],
+  "characters": [
+    {
+      "name": "伊万·克里玛",
+      "identity": "作者与回忆者",
+      "note": "捷克作家（B664）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅列书名与年份。"
+  ],
+  "influence": [
+    {
+      "text": "《Ivan Klíma — Encyclopaedia Britannica》（B664）：Klima’s memoir, Moje šílené století (My Crazy Century), was published in 2009.",
+      "source": "B664"
+    },
+    {
+      "text": "Klíma also wrote a series of plays. Zámek (1964; The Castle) depicts elitist intellectuals in a castle who murder their visitors; it was considered a parable on communist morality. Porota (1969; The Jury) portrays a dilemma of responsibility versus despotism; it was the last of his plays to be freely performed in Czechoslovakia. Klíma’s one-act plays, such as Klára a dva páni (1968; “Klara”), Cukrárna Myriam (1971; “Sweetshop Myriam”), and Hry (1975; “Games”), are distinguished by tense plots and absurd situations. Klima’s memoir, Moje šílené století (My Crazy Century), was published in 2009.",
+      "source": "B664"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "捷克文原作 Moje šílené století（2009，B664）；英译 My Crazy Century。"
+    ],
+    "order": "可在读过其小说与剧作之后读（B664）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B664"
+  ],
+  "year_source": "B664",
+  "author_source": "B664",
+  "related_works": [
+    "aide_xiatian",
+    "aiqing_yu_laji",
+    "chengbao_kelima"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《我的疯狂世纪》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "回忆录"
+      },
+      {
+        "title": "年份",
+        "text": "2009 年"
+      },
+      {
+        "title": "地位",
+        "text": "条目所列的最后作品"
+      },
+      {
+        "title": "其前",
+        "text": "恰佩克传记（2002）"
+      },
+      {
+        "title": "英译",
+        "text": "My Crazy Century"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

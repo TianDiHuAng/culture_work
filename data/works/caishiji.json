@@ -1,0 +1,100 @@
+{
+  "id": "caishiji",
+  "title": "彩石集",
+  "original_title": "Bunte Steine (Colourful Stones)",
+  "region": "奥地利",
+  "era": "近代",
+  "era_detail": "19世纪50年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "德语",
+  "author_id": "stifute",
+  "author_name": "阿达尔贝特·施蒂弗特",
+  "year_display": "1853年",
+  "year_sort": 1853,
+  "background": [
+    "Britannica 条目载：修订过的故事集《研究》（六卷，1844—1850）与《彩石集》（Bunte Steine，1853；英译 “Colourful Stones”）给施蒂弗特带来了名声；在后一本书一篇重要的前言里，他阐明了“温和法则”的学说，把它奉为持久的原则（B663）。"
+  ],
+  "outline": [
+    "修订过的故事集，1853 年出版（B663）。",
+    "与《研究》一道给作者带来名声（B663）。",
+    "其重要前言阐明“温和法则”的学说（B663）。",
+    "各篇内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "阿达尔贝特·施蒂弗特",
+      "identity": "作者",
+      "note": "叙事作家（B663）"
+    }
+  ],
+  "themes": [
+    "温和法则（B663）。",
+    "条目未载各篇主题。"
+  ],
+  "influence": [
+    {
+      "text": "《Adalbert Stifter | Novelist, Naturalist, Poet》（B663）：Collections of revised stories, Studien, 6 vol. (1844–50; “Studies”) and Bunte Steine (1853; “Colourful Stones”), brought him fame. In the important preface to the latter book, he expounded his doctrine of the “law of gentleness” as the enduring principle.",
+      "source": "B663"
+    },
+    {
+      "text": "Adalbert Stifter (born Oct. 23, 1805, Oberplan, Austria—died Jan. 28, 1868, Linz) was an Austrian narrative writer whose novels of almost classical purity exalt the humble virtues of a simple life. He was the son of a linen weaver and flax merchant, and his childhood experiences in the country, surrounded by peasant craftsmen, provided the setting for his work.",
+      "source": "B663"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Bunte Steine（1853，B663）。"
+    ],
+    "order": "可与《研究》对读（B663）。"
+  },
+  "pending": [
+    "条目未载各篇篇目，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B663"
+  ],
+  "year_source": "B663",
+  "author_source": "B663",
+  "related_works": [
+    "bulijita",
+    "cengzufu_de_wenjianjia",
+    "shenying_stifute"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《彩石集》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "修订过的故事集"
+      },
+      {
+        "title": "年份",
+        "text": "1853 年"
+      },
+      {
+        "title": "所获",
+        "text": "给作者带来名声"
+      },
+      {
+        "title": "前言",
+        "text": "阐明“温和法则”的学说"
+      },
+      {
+        "title": "其前",
+        "text": "《研究》（1844—1850）"
+      },
+      {
+        "title": "其后",
+        "text": "《晚夏》（1857）"
+      }
+    ]
+  }
+}

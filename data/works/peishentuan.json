@@ -1,0 +1,100 @@
+{
+  "id": "peishentuan",
+  "title": "陪审团",
+  "original_title": "Porota (The Jury)",
+  "region": "捷克",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "捷克语",
+  "author_id": "kelima",
+  "author_name": "伊万·克里玛",
+  "year_display": "1969年",
+  "year_sort": 1969,
+  "background": [
+    "Britannica 条目载：克里玛的剧作《陪审团》（Porota，1969；英译 The Jury）表现责任与专制之间的两难；这是他最后一部还能在捷克斯洛伐克自由上演的剧作（B664）。"
+  ],
+  "outline": [
+    "戏剧，1969 年问世（B664）。",
+    "表现责任与专制之间的两难（B664）。",
+    "是作者最后一部可在捷克斯洛伐克自由上演的剧作（B664）。",
+    "具体内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "伊万·克里玛",
+      "identity": "作者",
+      "note": "捷克剧作家（B664）"
+    }
+  ],
+  "themes": [
+    "责任与专制（B664）。",
+    "条目未载更具体的主题。"
+  ],
+  "influence": [
+    {
+      "text": "《Ivan Klíma — Encyclopaedia Britannica》（B664）：Porota (1969; The Jury) portrays a dilemma of responsibility versus despotism; it was the last of his plays to be freely performed in Czechoslovakia.",
+      "source": "B664"
+    },
+    {
+      "text": "Klíma also wrote a series of plays. Zámek (1964; The Castle) depicts elitist intellectuals in a castle who murder their visitors; it was considered a parable on communist morality. Porota (1969; The Jury) portrays a dilemma of responsibility versus despotism; it was the last of his plays to be freely performed in Czechoslovakia. Klíma’s one-act plays, such as Klára a dva páni (1968; “Klara”), Cukrárna Myriam (1971; “Sweetshop Myriam”), and Hry (1975; “Games”), are distinguished by tense plots and absurd situations. Klima’s memoir, Moje šílené století (My Crazy Century), was published in 2009.",
+      "source": "B664"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "捷克文原作 Porota（1969，B664）；英译 The Jury。"
+    ],
+    "order": "可与《城堡》并读（B664）。"
+  },
+  "pending": [
+    "条目仅列书名与一句描述，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B664"
+  ],
+  "year_source": "B664",
+  "author_source": "B664",
+  "related_works": [
+    "aide_xiatian",
+    "aiqing_yu_laji",
+    "chengbao_kelima"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《陪审团》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "戏剧"
+      },
+      {
+        "title": "年份",
+        "text": "1969 年"
+      },
+      {
+        "title": "所写",
+        "text": "责任与专制的两难"
+      },
+      {
+        "title": "地位",
+        "text": "最后的一部可在捷克斯洛伐克自由上演的剧作"
+      },
+      {
+        "title": "其前",
+        "text": "《城堡》（1964）"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

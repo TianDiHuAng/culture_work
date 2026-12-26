@@ -1,0 +1,100 @@
+{
+  "id": "bulijita",
+  "title": "布里吉塔",
+  "original_title": "Brigitta",
+  "region": "奥地利",
+  "era": "近代",
+  "era_detail": "19世纪40年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "stifute",
+  "author_name": "阿达尔贝特·施蒂弗特",
+  "year_display": "1844年",
+  "year_sort": 1844,
+  "background": [
+    "Britannica 条目载：在《布里吉塔》（Brigitta，1844）中，施蒂弗特重要作品的基本结构开始显现：他认识到风景与人的内在统一——这对他而言是人生至关重要的一部分——也必须决定其故事的形态（B663）。"
+  ],
+  "outline": [
+    "1844 年出版（B663）。",
+    "作者重要作品的基本结构由此开始显现（B663）。",
+    "风景与人的内在统一决定故事的形态（B663）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "布里吉塔",
+      "identity": "书题中的人物",
+      "note": "条目未载其情形（B663）"
+    }
+  ],
+  "themes": [
+    "风景与人的统一（B663）。",
+    "条目未载更具体的主题。"
+  ],
+  "influence": [
+    {
+      "text": "《Adalbert Stifter | Novelist, Naturalist, Poet》（B663）：In Brigitta (1844) the basic structure of his major work began to emerge: he saw that an inner unity of the landscape and people—a crucial part of life for him—must also determine the shape of his story.",
+      "source": "B663"
+    },
+    {
+      "text": "Stifter was educated at the Kremsmünster abbey school. He enrolled as a law student in Vienna, but for the most part he attended scientific lectures and took no degree. After many years of precarious living as a tutor, artist, and writer, in 1840 he began to publish stories, including Der Condor (1840), Feldblumen (1841; “Wildflowers”), and Die Mappe meines Urgrossvaters (1841–42; “My Greatgrandfather’s Portfolio”). In Brigitta (1844) the basic structure of his major work began to emerge: he saw that an inner unity of the landscape and people—a crucial part of life for him—must also determine the shape of his story. Collections of revised stories, Studien, 6 vol. (1844–50; “Studies”) and Bunte Steine (1853; “Colourful Stones”), brought him fame. In the important preface to the latter book, he expounded his doctrine of the “law of gentleness” as the enduring principle.",
+      "source": "B663"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Brigitta（1844，B663）。"
+    ],
+    "order": "可先读此篇，再读《晚夏》（B663）。"
+  },
+  "pending": [
+    "条目未载具体情节与体裁，体裁姑作中篇小说，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B663"
+  ],
+  "year_source": "B663",
+  "author_source": "B663",
+  "related_works": [
+    "caishiji",
+    "cengzufu_de_wenjianjia",
+    "shenying_stifute"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《布里吉塔》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "叙事作品"
+      },
+      {
+        "title": "年份",
+        "text": "1844 年"
+      },
+      {
+        "title": "意义",
+        "text": "其重要作品的基本结构由此显现"
+      },
+      {
+        "title": "所见",
+        "text": "风景与人的内在统一须决定故事形态"
+      },
+      {
+        "title": "其后",
+        "text": "故事集《研究》《彩石集》"
+      },
+      {
+        "title": "情节",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

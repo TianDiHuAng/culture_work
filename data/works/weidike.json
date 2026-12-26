@@ -1,0 +1,100 @@
+{
+  "id": "weidike",
+  "title": "维蒂科",
+  "original_title": "Witiko",
+  "region": "奥地利",
+  "era": "近代",
+  "era_detail": "19世纪60年代",
+  "genre": "史诗",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "stifute",
+  "author_name": "阿达尔贝特·施蒂弗特",
+  "year_display": "1865—1867年",
+  "year_sort": 1865,
+  "background": [
+    "Britannica 条目载：施蒂弗特的史诗作品《维蒂科》（Witiko，1865—1867）以中世纪的波希米亚历史为象征，写人类争取正义与和平的秩序的斗争（B663）。"
+  ],
+  "outline": [
+    "1865 至 1867 年问世，条目称之为史诗（B663）。",
+    "取材于中世纪的波希米亚历史（B663）。",
+    "以此象征人类争取正义与和平秩序的斗争（B663）。",
+    "具体情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "维蒂科",
+      "identity": "主人公",
+      "note": "书题中的人物，条目未载其情形（B663）"
+    }
+  ],
+  "themes": [
+    "正义与和平的秩序（B663）。",
+    "历史作为象征（B663）。"
+  ],
+  "influence": [
+    {
+      "text": "《Adalbert Stifter | Novelist, Naturalist, Poet》（B663）：His epic Witiko (1865–67) uses medieval Bohemian history as a symbol for the human struggle for a just and peaceful order.",
+      "source": "B663"
+    },
+    {
+      "text": "During the political turmoil of 1848–50, Stifter was deeply involved in the debate over the role of education; in 1850 he moved from Vienna to Linz, becoming an inspector of schools. The novel Der Nachsommer (1857; “Indian Summer”), his greatest work, depicts a young man learning and growing; the work radiates a still and sun-soaked beauty and a restrained idealism, set against the landscape Stifter loved. His epic Witiko (1865–67) uses medieval Bohemian history as a symbol for the human struggle for a just and peaceful order. Other stories followed, but he was too ill to finish his project of expanding Die Mappe meines Urgrossvaters into a novel: only the first volume was completed.",
+      "source": "B663"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Witiko（1865—1867，B663）。"
+    ],
+    "order": "可接在《晚夏》之后读（B663）。"
+  },
+  "pending": [
+    "条目未载具体情节，体裁据条目“史诗”一语，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B663"
+  ],
+  "year_source": "B663",
+  "author_source": "B663",
+  "related_works": [
+    "bulijita",
+    "caishiji",
+    "cengzufu_de_wenjianjia"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《维蒂科》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "条目称之为史诗"
+      },
+      {
+        "title": "年份",
+        "text": "1865 至 1867 年"
+      },
+      {
+        "title": "所本",
+        "text": "中世纪波希米亚历史"
+      },
+      {
+        "title": "所为",
+        "text": "以此为人类斗争的象征"
+      },
+      {
+        "title": "象征",
+        "text": "争取正义与和平的秩序"
+      },
+      {
+        "title": "其前",
+        "text": "《晚夏》（1857）"
+      }
+    ]
+  }
+}

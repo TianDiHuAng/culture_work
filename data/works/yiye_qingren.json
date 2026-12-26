@@ -1,0 +1,100 @@
+{
+  "id": "yiye_qingren",
+  "title": "一夜情人",
+  "original_title": "Milenci na jednu noc (Lovers for One Night)",
+  "region": "捷克",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "捷克语",
+  "author_id": "kelima",
+  "author_name": "伊万·克里玛",
+  "year_display": "1964年",
+  "year_sort": 1964,
+  "background": [
+    "Britannica 条目载：克里玛在 1960 年代写小说，其中有短篇集《一夜情人》（Milenci na jednu noc，1964；英译 “Lovers for One Night”，部分译入 Lovers for a Day）（B664）。"
+  ],
+  "outline": [
+    "短篇小说集，1964 年出版（B664）。",
+    "英译有一部分收入 Lovers for a Day（B664）。",
+    "各篇内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "伊万·克里玛",
+      "identity": "作者",
+      "note": "捷克作家（B664）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅列书名与年份。"
+  ],
+  "influence": [
+    {
+      "text": "《Ivan Klíma — Encyclopaedia Britannica》（B664）：In the 1960s he wrote stories for animated films, served as the editor of Literární noviny (“Literary News”), edited a book of essays by Karel Čapek, and wrote fiction, including the short stories of Milenci na jednu noc (1964; “Lovers for One Night,” partially translated in Lovers for a Day) and the novel Lod’ jménem Naděje (1969; A Ship Named Hope).",
+      "source": "B664"
+    },
+    {
+      "text": "Klíma spent three boyhood years in a Nazi concentration camp during World War II, an experience he recorded in his first published writing in 1945. His first book, Mezi třemi hranicemi (1960; “Between Three Borders”), was a nonfiction work on Slovakia. In the 1960s he wrote stories for animated films, served as the editor of Literární noviny (“Literary News”), edited a book of essays by Karel Čapek, and wrote fiction, including the short stories of Milenci na jednu noc (1964; “Lovers for One Night,” partially translated in Lovers for a Day) and the novel Lod’ jménem Naděje (1969; A Ship Named Hope). During this time Klima was also a member of the communist party. However, after the harsh suppression of the Prague Spring (1968) and its liberal policies, he became disillusioned with communism.",
+      "source": "B664"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "捷克文原作 Milenci na jednu noc（1964，B664）；英译部分见 Lovers for a Day。"
+    ],
+    "order": "可作为其短篇的起点（B664）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B664"
+  ],
+  "year_source": "B664",
+  "author_source": "B664",
+  "related_works": [
+    "aide_xiatian",
+    "aiqing_yu_laji",
+    "chengbao_kelima"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《一夜情人》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "短篇小说集"
+      },
+      {
+        "title": "年份",
+        "text": "1964 年"
+      },
+      {
+        "title": "英译",
+        "text": "部分译入 Lovers for a Day"
+      },
+      {
+        "title": "同年",
+        "text": "剧作《城堡》"
+      },
+      {
+        "title": "其后",
+        "text": "《名为希望的船》（1969）"
+      },
+      {
+        "title": "篇目",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

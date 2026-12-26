@@ -1,0 +1,91 @@
+{
+  "id": "chengbao_kelima",
+  "title": "城堡（克里玛）",
+  "original_title": "Zámek (The Castle)",
+  "region": "捷克",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "戏剧",
+  "genre_group": "戏剧",
+  "language": "捷克语",
+  "author_id": "kelima",
+  "author_name": "伊万·克里玛",
+  "year_display": "1964年",
+  "year_sort": 1964,
+  "background": [
+    "Britannica 条目载：克里玛的剧作《城堡》（Zámek，1964；英译 The Castle）写城堡中的一群精英知识分子谋杀来访的客人，被视为一则关于共产主义道德的寓言（B664）。"
+  ],
+  "outline": [
+    "戏剧，1964 年问世（B664）。",
+    "写城堡中的精英知识分子谋杀来访的客人（B664）。",
+    "被认为是一则关于共产主义道德的寓言（B664）。"
+  ],
+  "characters": [
+    {
+      "name": "精英知识分子们",
+      "identity": "人物",
+      "note": "住在城堡里，谋杀来访的客人（B664）"
+    }
+  ],
+  "themes": [
+    "精英与暴力（B664）。",
+    "道德寓言（B664）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ivan Klíma — Encyclopaedia Britannica》（B664）：Zámek (1964; The Castle) depicts elitist intellectuals in a castle who murder their visitors; it was considered a parable on communist morality.",
+      "source": "B664"
+    },
+    {
+      "text": "Klíma also wrote a series of plays. Zámek (1964; The Castle) depicts elitist intellectuals in a castle who murder their visitors; it was considered a parable on communist morality. Porota (1969; The Jury) portrays a dilemma of responsibility versus despotism; it was the last of his plays to be freely performed in Czechoslovakia. Klíma’s one-act plays, such as Klára a dva páni (1968; “Klara”), Cukrárna Myriam (1971; “Sweetshop Myriam”), and Hry (1975; “Games”), are distinguished by tense plots and absurd situations. Klima’s memoir, Moje šílené století (My Crazy Century), was published in 2009.",
+      "source": "B664"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "捷克文原作 Zámek（1964，B664）；英译 The Castle。"
+    ],
+    "order": "可与《陪审团》并读（B664）。"
+  },
+  "pending": [
+    "条目未载具体情节，本书为克里玛的剧作，与卡夫卡的小说《城堡》无关。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B664"
+  ],
+  "year_source": "B664",
+  "author_source": "B664",
+  "related_works": [
+    "aide_xiatian",
+    "aiqing_yu_laji",
+    "dengdai_heian_dengdai_guangming"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《城堡》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "戏剧"
+      },
+      {
+        "title": "人物",
+        "text": "城堡中的精英知识分子"
+      },
+      {
+        "title": "所为",
+        "text": "谋杀来访的客人"
+      },
+      {
+        "title": "评解",
+        "text": "被视为共产主义道德的寓言"
+      }
+    ]
+  }
+}

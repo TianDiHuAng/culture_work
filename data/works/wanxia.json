@@ -1,0 +1,92 @@
+{
+  "id": "wanxia",
+  "title": "晚夏",
+  "original_title": "Der Nachsommer (Indian Summer)",
+  "region": "奥地利",
+  "era": "近代",
+  "era_detail": "19世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "德语",
+  "author_id": "stifute",
+  "author_name": "阿达尔贝特·施蒂弗特",
+  "year_display": "1857年",
+  "year_sort": 1857,
+  "background": [
+    "Britannica 条目载：长篇小说《晚夏》（Der Nachsommer，1857；英译 “Indian Summer”）是施蒂弗特最伟大的作品，写一个年轻人学习与成长；作品散发着宁静的、沐浴阳光的美与一种克制的理想主义，背景是施蒂弗特所爱的风景（B663）。"
+  ],
+  "outline": [
+    "长篇小说，1857 年出版（B663）。",
+    "条目称之为作者最伟大的作品（B663）。",
+    "写一个年轻人学习与成长（B663）。",
+    "散发着宁静的美与克制的理想主义，背景是作者所爱的风景（B663）。"
+  ],
+  "characters": [
+    {
+      "name": "年轻人",
+      "identity": "主人公",
+      "note": "在书中学习、成长，条目未具名（B663）"
+    }
+  ],
+  "themes": [
+    "学习与成长（B663）。",
+    "风景与人的内在统一（B663）。"
+  ],
+  "influence": [
+    {
+      "text": "《Adalbert Stifter | Novelist, Naturalist, Poet》（B663）：The novel Der Nachsommer (1857; “Indian Summer”), his greatest work, depicts a young man learning and growing; the work radiates a still and sun-soaked beauty and a restrained idealism, set against the landscape Stifter loved.",
+      "source": "B663"
+    },
+    {
+      "text": "Adalbert Stifter (born Oct. 23, 1805, Oberplan, Austria—died Jan. 28, 1868, Linz) was an Austrian narrative writer whose novels of almost classical purity exalt the humble virtues of a simple life. He was the son of a linen weaver and flax merchant, and his childhood experiences in the country, surrounded by peasant craftsmen, provided the setting for his work.",
+      "source": "B663"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Der Nachsommer（1857，B663）。"
+    ],
+    "order": "可先读此书，再读其早期故事集《彩石集》（B663）。"
+  },
+  "pending": [
+    "条目未载具体情节，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B663"
+  ],
+  "year_source": "B663",
+  "author_source": "B663",
+  "related_works": [
+    "bulijita",
+    "caishiji",
+    "cengzufu_de_wenjianjia"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《晚夏》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "地位",
+        "text": "作者最伟大的作品"
+      },
+      {
+        "title": "所写",
+        "text": "一个年轻人学习、成长"
+      },
+      {
+        "title": "气象",
+        "text": "宁静、阳光下的美与克制的理想"
+      }
+    ]
+  }
+}

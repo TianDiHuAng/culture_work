@@ -1,0 +1,97 @@
+{
+  "id": "dumuju_sanzhong",
+  "title": "独幕剧三种",
+  "original_title": "Klára a dva páni / Cukrárna Myriam / Hry",
+  "region": "捷克",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "独幕剧集",
+  "genre_group": "戏剧",
+  "language": "捷克语",
+  "author_id": "kelima",
+  "author_name": "伊万·克里玛",
+  "year_display": "1968—1975年",
+  "year_sort": 1968,
+  "background": [
+    "Britannica 条目载：克里玛的独幕剧，如《克拉拉与两位先生》（Klára a dva páni，1968；英译 “Klara”）、《糖果店米丽亚姆》（Cukrárna Myriam，1971；英译 “Sweetshop Myriam”）与《游戏》（Hry，1975；英译 “Games”），以情节紧张、情境荒诞著称（B664）。"
+  ],
+  "outline": [
+    "独幕剧《克拉拉与两位先生》，1968 年（B664）。",
+    "独幕剧《糖果店米丽亚姆》，1971 年（B664）。",
+    "独幕剧《游戏》，1975 年（B664）。",
+    "三者以情节紧张、情境荒诞著称（B664）。"
+  ],
+  "characters": [
+    {
+      "name": "克拉拉",
+      "identity": "《克拉拉与两位先生》的书题人物",
+      "note": "条目未载其情形（B664）"
+    },
+    {
+      "name": "米丽亚姆",
+      "identity": "《糖果店米丽亚姆》的书题人物",
+      "note": "条目未载其情形（B664）"
+    }
+  ],
+  "themes": [
+    "紧张的情节（B664）。",
+    "荒诞的情境（B664）。"
+  ],
+  "influence": [
+    {
+      "text": "《Ivan Klíma — Encyclopaedia Britannica》（B664）：Klíma’s one-act plays, such as Klára a dva páni (1968; “Klara”), Cukrárna Myriam (1971; “Sweetshop Myriam”), and Hry (1975; “Games”), are distinguished by tense plots and absurd situations.",
+      "source": "B664"
+    },
+    {
+      "text": "Klíma also wrote a series of plays. Zámek (1964; The Castle) depicts elitist intellectuals in a castle who murder their visitors; it was considered a parable on communist morality. Porota (1969; The Jury) portrays a dilemma of responsibility versus despotism; it was the last of his plays to be freely performed in Czechoslovakia. Klíma’s one-act plays, such as Klára a dva páni (1968; “Klara”), Cukrárna Myriam (1971; “Sweetshop Myriam”), and Hry (1975; “Games”), are distinguished by tense plots and absurd situations. Klima’s memoir, Moje šílené století (My Crazy Century), was published in 2009.",
+      "source": "B664"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "捷克文原作三部独幕剧（1968、1971、1975，B664）。"
+    ],
+    "order": "可与其多幕剧《城堡》《陪审团》并读（B664）。"
+  },
+  "pending": [
+    "本页为三部独幕剧的合页，条目未载各剧内容，多为存目式导读。",
+    "各剧中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B664"
+  ],
+  "year_source": "B664",
+  "author_source": "B664",
+  "related_works": [
+    "aide_xiatian",
+    "aiqing_yu_laji",
+    "chengbao_kelima"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "克里玛的独幕剧",
+    "root": {
+      "label": "情节紧张、情境荒诞"
+    },
+    "children": [
+      {
+        "label": "1968 年",
+        "sub": "《克拉拉与两位先生》"
+      },
+      {
+        "label": "1971 年",
+        "sub": "《糖果店米丽亚姆》"
+      },
+      {
+        "label": "1975 年",
+        "sub": "《游戏》"
+      }
+    ]
+  }
+}

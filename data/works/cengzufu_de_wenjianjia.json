@@ -1,0 +1,100 @@
+{
+  "id": "cengzufu_de_wenjianjia",
+  "title": "我曾祖父的文件夹",
+  "original_title": "Die Mappe meines Urgrossvaters (My Greatgrandfather’s Portfolio)",
+  "region": "奥地利",
+  "era": "近代",
+  "era_detail": "19世纪40年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "德语",
+  "author_id": "stifute",
+  "author_name": "阿达尔贝特·施蒂弗特",
+  "year_display": "1841—1842年",
+  "year_sort": 1841,
+  "background": [
+    "Britannica 条目载：施蒂弗特从 1840 年起开始发表故事，其中有《我曾祖父的文件夹》（Die Mappe meines Urgrossvaters，1841—1842；英译 “My Greatgrandfather’s Portfolio”）（B663）。",
+    "条目又称：他病重，未能完成把此书扩写为一部长篇小说的计划，只完成了第一卷（B663）。"
+  ],
+  "outline": [
+    "1841 至 1842 年发表，为作者最早发表的作品之一（B663）。",
+    "作者后来计划把它扩写成长篇小说（B663）。",
+    "因病只完成了第一卷（B663）。"
+  ],
+  "characters": [
+    {
+      "name": "曾祖父",
+      "identity": "书中人物",
+      "note": "书题所称“我曾祖父的文件夹”的主人（B663）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅记其发表与扩写未成。"
+  ],
+  "influence": [
+    {
+      "text": "《Adalbert Stifter | Novelist, Naturalist, Poet》（B663）：Other stories followed, but he was too ill to finish his project of expanding Die Mappe meines Urgrossvaters into a novel: only the first volume was completed.",
+      "source": "B663"
+    },
+    {
+      "text": "After many years of precarious living as a tutor, artist, and writer, in 1840 he began to publish stories, including Der Condor (1840), Feldblumen (1841; “Wildflowers”), and Die Mappe meines Urgrossvaters (1841–42; “My Greatgrandfather’s Portfolio”).",
+      "source": "B663"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "德文原作 Die Mappe meines Urgrossvaters（1841—1842，B663）。"
+    ],
+    "order": "可与《神鹰》《野花》并读，为其最早的一批作品（B663）。"
+  },
+  "pending": [
+    "条目未载内容与体裁，体裁姑作故事集，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B663"
+  ],
+  "year_source": "B663",
+  "author_source": "B663",
+  "related_works": [
+    "bulijita",
+    "caishiji",
+    "shenying_stifute"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《我曾祖父的文件夹》",
+    "cards": [
+      {
+        "title": "年份",
+        "text": "1841 至 1842 年"
+      },
+      {
+        "title": "地位",
+        "text": "作者最早发表的作品之一"
+      },
+      {
+        "title": "后续",
+        "text": "作者曾计划扩写成长篇"
+      },
+      {
+        "title": "结局",
+        "text": "因病只完成第一卷"
+      },
+      {
+        "title": "同批",
+        "text": "《神鹰》《野花》"
+      },
+      {
+        "title": "篇目",
+        "text": "条目未载"
+      }
+    ]
+  }
+}
