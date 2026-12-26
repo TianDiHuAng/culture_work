@@ -1,0 +1,102 @@
+{
+  "id": "liming_pulamudiya",
+  "title": "黎明",
+  "original_title": "Subuh（“Dawn”）",
+  "region": "印度尼西亚",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "印度尼西亚语",
+  "author_id": "pulamudiya",
+  "author_name": "普拉姆迪亚·阿南达·托尔",
+  "year_display": "1950年",
+  "year_sort": 1950,
+  "background": [
+    "条目载：收在《黎明》（Subuh，1950；“Dawn”）与《革命的火花》（Pertjikan revolusi，1950）中的短篇以印尼革命为背景（B617）。",
+    "这些作品属于他 1949 年后确立声誉的一批小说与短篇（B617）。",
+    "中译名据英译 Dawn 暂拟，待核；条目未载篇目，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：1950 年的短篇集，以印尼革命为背景（B617）。",
+    "它与《革命的火花》题材相同、同年出版（B617）。",
+    "条目未载篇目，待核。"
+  ],
+  "characters": [
+    {
+      "name": "普拉姆迪亚",
+      "identity": "作者",
+      "note": "条目载他 1945 年加入民族主义者阵营（B617）。"
+    }
+  ],
+  "themes": [
+    "印尼革命（B617）。",
+    "条目未载集内主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Pramoedya Ananta Toer — Encyclopaedia Britannica》（B617）：The short stories collected in Subuh (1950; “Dawn”) and Pertjikan revolusi (1950; “Sparks of Revolution”) are set during the Indonesian Revolution, while those in Tjerita dari Blora (1952; “Tales of Bora”) depict Javanese provincial life in the period of Dutch rule.",
+      "source": "B617"
+    },
+    {
+      "text": "After Indonesian independence was recognized by the Netherlands in 1949, Pramoedya produced a stream of novels and short stories that established his reputation.",
+      "source": "B617"
+    },
+    {
+      "text": "（B617）：Pramoedya Ananta Toer (born February 20, 1925, Blora, Java, Dutch East Indies [now in Indonesia]—died April 30, 2006, Jakarta, Indonesia) was a Javanese novelist and short-story writer, the preeminent prose writer of post-independence Indonesia.",
+      "source": "B617"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "印度尼西亚文本 Subuh（1950；英译 “Dawn”，B617）。",
+      "通行中译《黎明》（译名暂拟，版本待核）。"
+    ],
+    "order": "可与《革命的火花》对读。"
+  },
+  "pending": [
+    "条目未载篇目与篇幅。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B617"
+  ],
+  "year_source": "B617",
+  "author_source": "B617",
+  "related_works": [
+    "bei_cuilin_de_renmen",
+    "boliwu",
+    "bulaol_gushiji"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "黎明：革命题材短篇集",
+    "root": {
+      "label": "1950 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "短篇小说集"
+      },
+      {
+        "label": "背景",
+        "sub": "印尼革命"
+      },
+      {
+        "label": "同年",
+        "sub": "革命的火花"
+      },
+      {
+        "label": "作者",
+        "sub": "普拉姆迪亚"
+      }
+    ]
+  }
+}

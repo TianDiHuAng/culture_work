@@ -1,0 +1,102 @@
+{
+  "id": "taowangzhe",
+  "title": "逃亡者",
+  "original_title": "Perburuan（The Fugitive）",
+  "region": "印度尼西亚",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "印度尼西亚语",
+  "author_id": "pulamudiya",
+  "author_name": "普拉姆迪亚·阿南达·托尔",
+  "year_display": "1950年",
+  "year_sort": 1950,
+  "background": [
+    "条目载：普拉姆迪亚 1947 年被荷兰当局逮捕，在荷兰监狱营关押两年（1947—1949），其间写成第一部出版的小说《逃亡者》（Perburuan，1950；The Fugitive）（B617）。",
+    "作品写一名反日抵抗者返回爪哇家中的逃亡（B617）。",
+    "中译名据英译 The Fugitive 暂拟，待核；条目未载人物姓名，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：第一部出版的小说，1950 年出版，写于狱中（B617）。",
+    "情节是一名反日抵抗者的归途（B617）。",
+    "条目未载人物姓名，待核。"
+  ],
+  "characters": [
+    {
+      "name": "反日抵抗者",
+      "identity": "小说的主人公",
+      "note": "条目载他逃亡回到爪哇的家中（B617）；姓名未载，待核。"
+    }
+  ],
+  "themes": [
+    "逃亡与归乡（B617）。",
+    "条目未载主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Pramoedya Ananta Toer — Encyclopaedia Britannica》（B617）：He wrote his first published novel, Perburuan (1950; The Fugitive), during a two-year term in a Dutch prison camp (1947–49). That work describes the flight of an anti-Japanese rebel back to his home in Java.",
+      "source": "B617"
+    },
+    {
+      "text": "Pramoedya, the son of a schoolteacher, went to Jakarta while a teenager and worked as a typist there under the Japanese occupation during World War II. In 1945, at the end of the war, when Indonesia declared its independence and revolted against renewed Dutch colonial rule, he joined the nationalists, working in radio and producing an Indonesian-language magazine before he was arrested by the Dutch authorities in 1947.",
+      "source": "B617"
+    },
+    {
+      "text": "（B617）：Pramoedya Ananta Toer (born February 20, 1925, Blora, Java, Dutch East Indies [now in Indonesia]—died April 30, 2006, Jakarta, Indonesia) was a Javanese novelist and short-story writer, the preeminent prose writer of post-independence Indonesia.",
+      "source": "B617"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "印度尼西亚文本 Perburuan（1950；英译 The Fugitive，B617）。",
+      "通行中译《逃亡者》（译名暂拟，版本待核）。"
+    ],
+    "order": "可作他小说的起点。"
+  },
+  "pending": [
+    "条目未载人物姓名与情节细节。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B617"
+  ],
+  "year_source": "B617",
+  "author_source": "B617",
+  "related_works": [
+    "bei_cuilin_de_renmen",
+    "boliwu",
+    "bulaol_gushiji"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "逃亡者：第一部出版的小说",
+    "root": {
+      "label": "1950 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "第一部出版的小说"
+      },
+      {
+        "label": "写成",
+        "sub": "荷兰监狱营"
+      },
+      {
+        "label": "情节",
+        "sub": "抗日者的归途"
+      },
+      {
+        "label": "作者",
+        "sub": "普拉姆迪亚"
+      }
+    ]
+  }
+}

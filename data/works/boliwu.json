@@ -1,0 +1,98 @@
+{
+  "id": "boliwu",
+  "title": "玻璃屋",
+  "original_title": "Rumah kaca（House of Glass）",
+  "region": "印度尼西亚",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "印度尼西亚语",
+  "author_id": "pulamudiya",
+  "author_name": "普拉姆迪亚·阿南达·托尔",
+  "year_display": "1988年",
+  "year_sort": 1988,
+  "background": [
+    "条目载：四部曲的后两部《足迹》（1985）与《玻璃屋》（Rumah kaca，1988；House of Glass）不得不在国外出版（B617）。",
+    "四部曲全面描绘 20 世纪初荷兰殖民统治下的爪哇社会（B617）。",
+    "中译名《玻璃屋》（一译《玻璃之家》）通行，待核；条目未载人物姓名，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：四部曲的第四部，1988 年在国外出版（B617）。",
+    "它是四部曲的最后一卷（B617）。",
+    "条目未载情节，待核。"
+  ],
+  "characters": [
+    {
+      "name": "普拉姆迪亚",
+      "identity": "作者",
+      "note": "条目载这四部小说写于监禁期间（B617）。"
+    }
+  ],
+  "themes": [
+    "殖民统治下的爪哇社会（B617）。",
+    "条目未载本书主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Pramoedya Ananta Toer — Encyclopaedia Britannica》（B617）：Two of these, Bumi manusia (1980; This Earth of Mankind) and Anak semua bangsa (1980; Child of All Nations), met with great critical and popular acclaim in Indonesia after their publication, but the government subsequently banned them from circulation, and the last two volumes of the tetralogy, Jejak langkah (1985; Footsteps) and Rumah kaca (1988; House of Glass), had to be published abroad. These late works comprehensively depict Javanese society under Dutch colonial rule in the early 20th century. In contrast to Pramoedya’s earlier works, they were written in a plain, fast-paced narrative style.",
+      "source": "B617"
+    },
+    {
+      "text": "（B617）：Pramoedya Ananta Toer (born February 20, 1925, Blora, Java, Dutch East Indies [now in Indonesia]—died April 30, 2006, Jakarta, Indonesia) was a Javanese novelist and short-story writer, the preeminent prose writer of post-independence Indonesia.",
+      "source": "B617"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "印度尼西亚文本 Rumah kaca（1988；英译 House of Glass，B617）。",
+      "通行中译《玻璃屋》（一译《玻璃之家》，版本待核）。"
+    ],
+    "order": "四部曲的终卷，接在《足迹》之后。"
+  },
+  "pending": [
+    "条目未载人物与情节细节。",
+    "中译名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B617"
+  ],
+  "year_source": "B617",
+  "author_source": "B617",
+  "related_works": [
+    "bei_cuilin_de_renmen",
+    "bulaol_gushiji",
+    "geming_de_huohua"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "玻璃屋：四部曲之四",
+    "root": {
+      "label": "1988 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "四部曲之四"
+      },
+      {
+        "label": "出版",
+        "sub": "在国外出版"
+      },
+      {
+        "label": "年份",
+        "sub": "1988 年"
+      },
+      {
+        "label": "作者",
+        "sub": "普拉姆迪亚"
+      }
+    ]
+  }
+}

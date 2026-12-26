@@ -1,0 +1,97 @@
+{
+  "id": "yazhe_de_duchang",
+  "title": "哑者的独唱",
+  "original_title": "Nyanyi sunyi seorang bisu（The Mute’s Soliloquy）",
+  "region": "印度尼西亚",
+  "era": "现当代",
+  "era_detail": "20世纪90年代",
+  "genre": "自传",
+  "genre_group": "散文",
+  "language": "印度尼西亚语",
+  "author_id": "pulamudiya",
+  "author_name": "普拉姆迪亚·阿南达·托尔",
+  "year_display": "1995年",
+  "year_sort": 1995,
+  "background": [
+    "条目载：普拉姆迪亚 1979 年出狱后在雅加达被软禁至 1992 年；自传《哑者的独唱》（Nyanyi sunyi seorang bisu；The Mute’s Soliloquy）于 1995 年出版（B617）。",
+    "中译名为暂拟，待核；条目未载内容细节，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一部 1995 年出版的自传（B617）。",
+    "它出版于长期监禁与软禁之后（B617）。",
+    "条目未载内容细节，待核。"
+  ],
+  "characters": [
+    {
+      "name": "普拉姆迪亚",
+      "identity": "自传的叙述者",
+      "note": "条目载他 1965 年入狱、1979 年出狱后被软禁至 1992 年（B617）。"
+    }
+  ],
+  "themes": [
+    "监禁与软禁的岁月（B617）。",
+    "沉默者的言说（据书名，B617）。"
+  ],
+  "influence": [
+    {
+      "text": "《Pramoedya Ananta Toer — Encyclopaedia Britannica》（B617）：Following his release from prison in 1979, Pramoedya was kept under house arrest in Jakarta until 1992. The autobiography Nyanyi sunyi seorang bisu (The Mute’s Soliloquy) was published in 1995.",
+      "source": "B617"
+    },
+    {
+      "text": "By the late 1950s Pramoedya had become sympathetic toward the Indonesian Communist Party, and after 1958 he abandoned fiction for essays and cultural criticism that reflect a left-wing viewpoint.",
+      "source": "B617"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "印度尼西亚文本 Nyanyi sunyi seorang bisu（1995；英译 The Mute’s Soliloquy，B617）。",
+      "通行中译《哑者的独唱》（译名暂拟，版本待核）。"
+    ],
+    "order": "可作为了解其生平的第一手材料。"
+  },
+  "pending": [
+    "条目未载内容细节与篇幅。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B617"
+  ],
+  "year_source": "B617",
+  "author_source": "B617",
+  "related_works": [
+    "bei_cuilin_de_renmen",
+    "boliwu",
+    "bulaol_gushiji"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "哑者的独唱：自传",
+    "root": {
+      "label": "1995 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "自传"
+      },
+      {
+        "label": "出版",
+        "sub": "1995 年"
+      },
+      {
+        "label": "背景",
+        "sub": "软禁之后"
+      },
+      {
+        "label": "作者",
+        "sub": "普拉姆迪亚"
+      }
+    ]
+  }
+}

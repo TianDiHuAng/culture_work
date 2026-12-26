@@ -1,0 +1,98 @@
+{
+  "id": "wanguo_zhizi",
+  "title": "万国之子",
+  "original_title": "Anak semua bangsa（Child of All Nations）",
+  "region": "印度尼西亚",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "印度尼西亚语",
+  "author_id": "pulamudiya",
+  "author_name": "普拉姆迪亚·阿南达·托尔",
+  "year_display": "1980年",
+  "year_sort": 1980,
+  "background": [
+    "条目载：《万国之子》（Anak semua bangsa，1980；Child of All Nations）是普拉姆迪亚狱中所写四部历史小说之一，与《人世间》同于 1980 年出版，广受赞誉，随后被政府禁止发行（B617）。",
+    "四部曲全面描绘 20 世纪初荷兰殖民统治下的爪哇社会（B617）。",
+    "中译名《万国之子》通行，待核；条目未载人物姓名，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：四部曲的第二部，1980 年出版（B617）。",
+    "出版后先受赞誉、后被禁（B617）。",
+    "条目未载情节，待核。"
+  ],
+  "characters": [
+    {
+      "name": "普拉姆迪亚",
+      "identity": "作者",
+      "note": "条目载这四部小说写于 1965 年后的监禁期间（B617）。"
+    }
+  ],
+  "themes": [
+    "殖民统治下的爪哇社会（B617）。",
+    "条目未载本书主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Pramoedya Ananta Toer — Encyclopaedia Britannica》（B617）：Two of these, Bumi manusia (1980; This Earth of Mankind) and Anak semua bangsa (1980; Child of All Nations), met with great critical and popular acclaim in Indonesia after their publication, but the government subsequently banned them from circulation, and the last two volumes of the tetralogy, Jejak langkah (1985; Footsteps) and Rumah kaca (1988; House of Glass), had to be published abroad. These late works comprehensively depict Javanese society under Dutch colonial rule in the early 20th century. In contrast to Pramoedya’s earlier works, they were written in a plain, fast-paced narrative style.",
+      "source": "B617"
+    },
+    {
+      "text": "By 1962 he had become closely aligned with communist-sponsored cultural groups. As a result, he was jailed by the army in the course of its bloody suppression of a communist coup in 1965. During his imprisonment he wrote a series of four historical novels that further enhanced his reputation.",
+      "source": "B617"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "印度尼西亚文本 Anak semua bangsa（1980；英译 Child of All Nations，B617）。",
+      "通行中译《万国之子》（版本待核）。"
+    ],
+    "order": "接在《人世间》之后阅读。"
+  },
+  "pending": [
+    "条目未载人物与情节细节。",
+    "中译名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B617"
+  ],
+  "year_source": "B617",
+  "author_source": "B617",
+  "related_works": [
+    "bei_cuilin_de_renmen",
+    "boliwu",
+    "bulaol_gushiji"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "万国之子：四部曲之二",
+    "root": {
+      "label": "1980 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "四部曲之二"
+      },
+      {
+        "label": "反响",
+        "sub": "广受赞誉"
+      },
+      {
+        "label": "遭遇",
+        "sub": "政府禁售"
+      },
+      {
+        "label": "作者",
+        "sub": "普拉姆迪亚"
+      }
+    ]
+  }
+}

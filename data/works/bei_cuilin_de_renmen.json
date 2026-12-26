@@ -1,0 +1,101 @@
+{
+  "id": "bei_cuilin_de_renmen",
+  "title": "被摧残的人们",
+  "original_title": "Mereka jang dilumpuhkan（“The Paralyzed”）",
+  "region": "印度尼西亚",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "印度尼西亚语",
+  "author_id": "pulamudiya",
+  "author_name": "普拉姆迪亚·阿南达·托尔",
+  "year_display": "1951年",
+  "year_sort": 1951,
+  "background": [
+    "条目载：《被摧残的人们》（Mereka jang dilumpuhkan，1951；“The Paralyzed”）描写普拉姆迪亚在荷兰监狱营里结识的那一群形形色色的囚犯（B617）。",
+    "中译名为暂拟，待核；条目未载人物姓名，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：1951 年的长篇（B617）。",
+    "人物是作者在监狱营中结识的一群囚犯（B617）。",
+    "条目未载情节，待核。"
+  ],
+  "characters": [
+    {
+      "name": "同押的囚犯们",
+      "identity": "小说所写的群体",
+      "note": "条目称他们形形色色（B617）；具体人物未载，待核。"
+    }
+  ],
+  "themes": [
+    "囚犯群像（B617）。",
+    "条目未载主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Pramoedya Ananta Toer — Encyclopaedia Britannica》（B617）：The novel Keluarga gerilja (1950; “Guerrilla Family”) chronicles the tragic consequences of divided political sympathies in a Javanese family during the Indonesian Revolution against Dutch rule, while Mereka jang dilumpuhkan (1951; “The Paralyzed”) depicts the odd assortment of inmates Pramoedya became acquainted with in the Dutch prison camp.",
+      "source": "B617"
+    },
+    {
+      "text": "He wrote his first published novel, Perburuan (1950; The Fugitive), during a two-year term in a Dutch prison camp (1947–49). That work describes the flight of an anti-Japanese rebel back to his home in Java.",
+      "source": "B617"
+    },
+    {
+      "text": "（B617）：Pramoedya Ananta Toer (born February 20, 1925, Blora, Java, Dutch East Indies [now in Indonesia]—died April 30, 2006, Jakarta, Indonesia) was a Javanese novelist and short-story writer, the preeminent prose writer of post-independence Indonesia.",
+      "source": "B617"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "印度尼西亚文本 Mereka jang dilumpuhkan（1951；英译 “The Paralyzed”，B617）。",
+      "通行中译《被摧残的人们》（译名暂拟，版本待核）。"
+    ],
+    "order": "可与《游击队之家》对读。"
+  },
+  "pending": [
+    "条目未载人物与情节细节。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B617"
+  ],
+  "year_source": "B617",
+  "author_source": "B617",
+  "related_works": [
+    "boliwu",
+    "bulaol_gushiji",
+    "geming_de_huohua"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "被摧残的人们：狱中所见",
+    "root": {
+      "label": "1951 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "长篇小说"
+      },
+      {
+        "label": "素材",
+        "sub": "监狱营的同押者"
+      },
+      {
+        "label": "年份",
+        "sub": "1951 年"
+      },
+      {
+        "label": "作者",
+        "sub": "普拉姆迪亚"
+      }
+    ]
+  }
+}

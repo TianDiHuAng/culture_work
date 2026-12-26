@@ -1,0 +1,98 @@
+{
+  "id": "zuji",
+  "title": "足迹",
+  "original_title": "Jejak langkah（Footsteps）",
+  "region": "印度尼西亚",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "印度尼西亚语",
+  "author_id": "pulamudiya",
+  "author_name": "普拉姆迪亚·阿南达·托尔",
+  "year_display": "1985年",
+  "year_sort": 1985,
+  "background": [
+    "条目载：四部曲的后两部《足迹》（Jejak langkah，1985；Footsteps）与《玻璃屋》（1988）不得不在国外出版（B617）。",
+    "四部曲全面描绘 20 世纪初荷兰殖民统治下的爪哇社会，用平实、节奏明快的叙事写成（B617）。",
+    "中译名《足迹》通行，待核；条目未载人物姓名，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：四部曲的第三部，1985 年在国外出版（B617）。",
+    "前两部在印尼遭禁后，本书未能在国内出版（B617）。",
+    "条目未载情节，待核。"
+  ],
+  "characters": [
+    {
+      "name": "普拉姆迪亚",
+      "identity": "作者",
+      "note": "条目载这四部小说写于监禁期间（B617）。"
+    }
+  ],
+  "themes": [
+    "殖民统治下的爪哇社会（B617）。",
+    "条目未载本书主题，待核。"
+  ],
+  "influence": [
+    {
+      "text": "《Pramoedya Ananta Toer — Encyclopaedia Britannica》（B617）：Two of these, Bumi manusia (1980; This Earth of Mankind) and Anak semua bangsa (1980; Child of All Nations), met with great critical and popular acclaim in Indonesia after their publication, but the government subsequently banned them from circulation, and the last two volumes of the tetralogy, Jejak langkah (1985; Footsteps) and Rumah kaca (1988; House of Glass), had to be published abroad. These late works comprehensively depict Javanese society under Dutch colonial rule in the early 20th century. In contrast to Pramoedya’s earlier works, they were written in a plain, fast-paced narrative style.",
+      "source": "B617"
+    },
+    {
+      "text": "Following his release from prison in 1979, Pramoedya was kept under house arrest in Jakarta until 1992. The autobiography Nyanyi sunyi seorang bisu (The Mute’s Soliloquy) was published in 1995.",
+      "source": "B617"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "印度尼西亚文本 Jejak langkah（1985；英译 Footsteps，B617）。",
+      "通行中译《足迹》（版本待核）。"
+    ],
+    "order": "接在《万国之子》之后阅读。"
+  },
+  "pending": [
+    "条目未载人物与情节细节。",
+    "中译名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B617"
+  ],
+  "year_source": "B617",
+  "author_source": "B617",
+  "related_works": [
+    "bei_cuilin_de_renmen",
+    "boliwu",
+    "bulaol_gushiji"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "足迹：四部曲之三",
+    "root": {
+      "label": "1985 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "四部曲之三"
+      },
+      {
+        "label": "出版",
+        "sub": "在国外出版"
+      },
+      {
+        "label": "背景",
+        "sub": "20 世纪初的爪哇"
+      },
+      {
+        "label": "作者",
+        "sub": "普拉姆迪亚"
+      }
+    ]
+  }
+}

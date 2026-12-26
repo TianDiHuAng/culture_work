@@ -1,0 +1,98 @@
+{
+  "id": "yajiada_gushiji",
+  "title": "雅加达故事集",
+  "original_title": "Tjerita dari Djakarta（“Tales of Jakarta”）",
+  "region": "印度尼西亚",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "印度尼西亚语",
+  "author_id": "pulamudiya",
+  "author_name": "普拉姆迪亚·阿南达·托尔",
+  "year_display": "1957年",
+  "year_sort": 1957,
+  "background": [
+    "条目载：《雅加达故事集》（Tjerita dari Djakarta，1957；“Tales of Jakarta”）中的速写考察普拉姆迪亚在独立实现后所察觉的印尼社会内部的紧张与不义（B617）。",
+    "这些早期作品形成了融有爪哇日常口语与古典爪哇文化意象的丰富文风（B617）。",
+    "中译名为暂拟，待核；条目未载篇目，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：1957 年的速写与短篇集（B617）。",
+    "它写独立后印尼社会的紧张与不义（B617）。",
+    "条目未载篇目，待核。"
+  ],
+  "characters": [
+    {
+      "name": "普拉姆迪亚",
+      "identity": "作者，社会的观察者",
+      "note": "条目载他察觉独立后社会内部的紧张与不义（B617）。"
+    }
+  ],
+  "themes": [
+    "独立后的社会矛盾（B617）。",
+    "社会正义（B617）。"
+  ],
+  "influence": [
+    {
+      "text": "《Pramoedya Ananta Toer — Encyclopaedia Britannica》（B617）：The sketches in Tjerita dari Djakarta (1957; “Tales of Jakarta”) examine the strains and injustices Pramoedya perceived within Indonesian society after independence had been achieved. In these early works Pramoedya evolved a rich prose style that incorporated Javanese everyday speech and images from classical Javanese culture.",
+      "source": "B617"
+    },
+    {
+      "text": "（B617）：Pramoedya Ananta Toer (born February 20, 1925, Blora, Java, Dutch East Indies [now in Indonesia]—died April 30, 2006, Jakarta, Indonesia) was a Javanese novelist and short-story writer, the preeminent prose writer of post-independence Indonesia.",
+      "source": "B617"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "印度尼西亚文本 Tjerita dari Djakarta（1957；英译 “Tales of Jakarta”，B617）。",
+      "通行中译《雅加达故事集》（译名暂拟，版本待核）。"
+    ],
+    "order": "可与《布洛拉故事集》对读。"
+  },
+  "pending": [
+    "条目未载篇目与篇幅。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B617"
+  ],
+  "year_source": "B617",
+  "author_source": "B617",
+  "related_works": [
+    "bei_cuilin_de_renmen",
+    "boliwu",
+    "bulaol_gushiji"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "雅加达故事集：独立之后",
+    "root": {
+      "label": "1957 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "速写与短篇"
+      },
+      {
+        "label": "题材",
+        "sub": "独立后的社会"
+      },
+      {
+        "label": "所见",
+        "sub": "紧张与不义"
+      },
+      {
+        "label": "作者",
+        "sub": "普拉姆迪亚"
+      }
+    ]
+  }
+}
