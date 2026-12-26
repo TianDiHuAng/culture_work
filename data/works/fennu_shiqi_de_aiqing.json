@@ -1,0 +1,91 @@
+{
+  "id": "fennu_shiqi_de_aiqing",
+  "title": "愤怒时期的爱情",
+  "original_title": "Love in the Days of Rage",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "短篇小说",
+  "genre_group": "小说",
+  "language": "英语",
+  "author_id": "feilinggaiti",
+  "author_name": "劳伦斯·费林盖蒂",
+  "year_display": "1988年",
+  "year_sort": 1988,
+  "background": [
+    "Britannica 条目载：1988 年费林盖蒂出版短篇小说《愤怒时期的爱情》（Love in the Days of Rage），写 1968 年法国学生革命期间的一段恋情（B654）。"
+  ],
+  "outline": [
+    "短篇小说，1988 年出版（B654）。",
+    "写 1968 年法国学生革命期间的一段恋情（B654）。",
+    "人物与情节条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "恋人",
+      "identity": "主人公",
+      "note": "条目未具名，恋情发生在 1968 年法国学生革命期间（B654）"
+    }
+  ],
+  "themes": [
+    "革命时期的爱情（B654）。",
+    "1968 年的法国（B654）。"
+  ],
+  "influence": [
+    {
+      "text": "《Lawrence Ferlinghetti — Encyclopaedia Britannica》（B654）：In 1988 Ferlinghetti published a short novel, Love in the Days of Rage, about a romance during the student revolution in France in 1968.",
+      "source": "B654"
+    },
+    {
+      "text": "Ferlinghetti’s own lucid, good-natured, witty verse was written in a conversational style and was designed to be read aloud; it was popular in coffeehouses and campus auditoriums and struck a responsive chord in disaffected youth. His collection A Coney Island of the Mind (1958), with its notable verse “Autobiography,” became the largest-selling book by any living American poet in the second half of the 20th century. The long poem Tentative Description of a Dinner Given to Promote the Impeachment of President Eisenhower (1958) was also popular. Ferlinghetti’s later poems continued to be politically oriented, as such titles as One Thousand Fearful Words for Fidel Castro (1961), Where Is Vietnam (1965), Tyrannus Nix? (1969), and Who Are We Now? (1976) suggest. Retrospective collections of his poems were published as Endless Life (1981) and These Are My Rivers (1995). In 1988 Ferlinghetti published a short novel, Love in the Days of Rage, about a romance during the student revolution in France in 1968.",
+      "source": "B654"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Love in the Days of Rage（1988，B654）。"
+    ],
+    "order": "可与其政治取向的诗作并读（B654）。"
+  },
+  "pending": [
+    "条目仅列书名与一句描述，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B654"
+  ],
+  "year_source": "B654",
+  "author_source": "B654",
+  "related_works": [
+    "baonun_nikesong",
+    "gei_kasiteluo_de_yiqian_gezi",
+    "hengyue_dadi_xiezuo"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《愤怒时期的爱情》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "短篇小说"
+      },
+      {
+        "title": "背景",
+        "text": "1968 年法国学生革命"
+      },
+      {
+        "title": "所写",
+        "text": "其间的一段恋情"
+      },
+      {
+        "title": "年份",
+        "text": "1988 年出版"
+      }
+    ]
+  }
+}

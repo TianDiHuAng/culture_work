@@ -1,0 +1,99 @@
+{
+  "id": "yameilijia_di_yi_bu",
+  "title": "亚美利加：第一部",
+  "original_title": "Americus: Part I",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪初",
+  "genre": "诗体历史",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "feilinggaiti",
+  "author_name": "劳伦斯·费林盖蒂",
+  "year_display": "2004年",
+  "year_sort": 2004,
+  "background": [
+    "Britannica 条目载：《亚美利加：第一部》（Americus: Part I，2004）是一部以诗写成的美国史（B654）。"
+  ],
+  "outline": [
+    "诗体历史，2004 年出版（B654）。",
+    "以诗写成的美国史（B654）。",
+    "具体篇章条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "美国",
+      "identity": "所写对象",
+      "note": "一部以诗写成的美国史（B654）"
+    }
+  ],
+  "themes": [
+    "美国历史（B654）。",
+    "以诗写史（B654）。"
+  ],
+  "influence": [
+    {
+      "text": "《Lawrence Ferlinghetti — Encyclopaedia Britannica》（B654）：Two years later he published What Is Poetry?, a book of prose poetry, which was followed by the collection How to Paint Sunlight (2001) and Americus: Part I (2004), a history of the United States in verse.",
+      "source": "B654"
+    },
+    {
+      "text": "A Far Rockaway of the Heart, a sequel to A Coney Island of the Mind, appeared in 1997. Two years later he published What Is Poetry?, a book of prose poetry, which was followed by the collection How to Paint Sunlight (2001) and Americus: Part I (2004), a history of the United States in verse. In Poetry as Insurgent Art (2007), a volume of prose poems, he exhorted a return to the firebrand political poetics of the Beat generation. Time of Useful Consciousness (2012) contains poems analyzing the state of contemporary culture. Some of his meditations on travel were collected as Writing Across the Landscape: Travel Journals 1960–2010 (2015), and a number of his exchanges with Ginsberg were published as I Greet You at the Beginning of a Great Career: The Selected Correspondence of Lawrence Ferlinghetti and Allen Ginsberg, 1955–1997 (2015). Shortly before his 100th birthday, Ferlinghetti published the autobiographical novel Little Boy (2019).",
+      "source": "B654"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Americus: Part I（2004，B654）。"
+    ],
+    "order": "可与其政治取向的诗作并读（B654）。"
+  },
+  "pending": [
+    "条目仅列书名与一句描述，书题中的 Americus 为拉丁化的“亚美利加”，中译名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B654"
+  ],
+  "year_source": "B654",
+  "author_source": "B654",
+  "related_works": [
+    "baonun_nikesong",
+    "fennu_shiqi_de_aiqing",
+    "gei_kasiteluo_de_yiqian_gezi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《亚美利加：第一部》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "以诗写成的历史"
+      },
+      {
+        "title": "年份",
+        "text": "2004 年"
+      },
+      {
+        "title": "所写",
+        "text": "美国历史"
+      },
+      {
+        "title": "其前",
+        "text": "《如何画阳光》（2001）"
+      },
+      {
+        "title": "其后",
+        "text": "《作为反抗艺术的诗》（2007）"
+      },
+      {
+        "title": "篇章",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "xinling_de_kenidao",
+  "title": "心灵的科尼岛",
+  "original_title": "A Coney Island of the Mind",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "feilinggaiti",
+  "author_name": "劳伦斯·费林盖蒂",
+  "year_display": "1958年",
+  "year_sort": 1958,
+  "background": [
+    "Britannica 条目载：费林盖蒂自己的诗明晰、温厚、机智，以口语化的风格写成，为朗读而设计，在咖啡馆和校园礼堂里广受欢迎，在不满的青年中引起共鸣；他的诗集《心灵的科尼岛》（A Coney Island of the Mind，1958）收有名篇“自传”，成为 20 世纪下半叶任何在世美国诗人中销量最大的书（B654）。"
+  ],
+  "outline": [
+    "1958 年出版的诗集（B654）。",
+    "收有名篇“自传”（B654）。",
+    "成为 20 世纪下半叶在世美国诗人中销量最大的书（B654）。",
+    "1997 年出续篇《心灵的法洛克威》（B654）。",
+    "具体诗篇条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "劳伦斯·费林盖蒂",
+      "identity": "作者",
+      "note": "诗人，诗为朗读而写（B654）"
+    }
+  ],
+  "themes": [
+    "口语化的朗读诗（B654）。",
+    "与不满青年的共鸣（B654）。"
+  ],
+  "influence": [
+    {
+      "text": "《Lawrence Ferlinghetti — Encyclopaedia Britannica》（B654）：His collection A Coney Island of the Mind (1958), with its notable verse “Autobiography,” became the largest-selling book by any living American poet in the second half of the 20th century.",
+      "source": "B654"
+    },
+    {
+      "text": "Ferlinghetti’s own lucid, good-natured, witty verse was written in a conversational style and was designed to be read aloud; it was popular in coffeehouses and campus auditoriums and struck a responsive chord in disaffected youth. His collection A Coney Island of the Mind (1958), with its notable verse “Autobiography,” became the largest-selling book by any living American poet in the second half of the 20th century. The long poem Tentative Description of a Dinner Given to Promote the Impeachment of President Eisenhower (1958) was also popular. Ferlinghetti’s later poems continued to be politically oriented, as such titles as One Thousand Fearful Words for Fidel Castro (1961), Where Is Vietnam (1965), Tyrannus Nix? (1969), and Who Are We Now? (1976) suggest. Retrospective collections of his poems were published as Endless Life (1981) and These Are My Rivers (1995). In 1988 Ferlinghetti published a short novel, Love in the Days of Rage, about a romance during the student revolution in France in 1968.",
+      "source": "B654"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 A Coney Island of the Mind（1958，B654）。"
+    ],
+    "order": "可先读此书，四十年后的续篇是《心灵的法洛克威》（B654）。"
+  },
+  "pending": [
+    "条目未载具体诗篇，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B654"
+  ],
+  "year_source": "B654",
+  "author_source": "B654",
+  "related_works": [
+    "baonun_nikesong",
+    "fennu_shiqi_de_aiqing",
+    "gei_kasiteluo_de_yiqian_gezi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《心灵的科尼岛》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "诗集"
+      },
+      {
+        "title": "年份",
+        "text": "1958 年"
+      },
+      {
+        "title": "名篇",
+        "text": "“自传”（Autobiography）"
+      },
+      {
+        "title": "销量",
+        "text": "20 世纪下半叶在世美国诗人之最"
+      },
+      {
+        "title": "诗风",
+        "text": "口语化，为朗读而写"
+      },
+      {
+        "title": "续篇",
+        "text": "《心灵的法洛克威》（1997）"
+      }
+    ]
+  }
+}

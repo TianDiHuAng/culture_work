@@ -1,0 +1,104 @@
+{
+  "id": "zai_weida_shiye_de_kaiduan",
+  "title": "在伟大事业的开端向你致意：费林盖蒂与金斯堡书信选，1955—1997",
+  "original_title": "I Greet You at the Beginning of a Great Career: The Selected Correspondence of Lawrence Ferlinghetti and Allen Ginsberg, 1955–1997",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "书信集",
+  "genre_group": "散文",
+  "language": "英语",
+  "author_id": "feilinggaiti",
+  "author_name": "劳伦斯·费林盖蒂",
+  "year_display": "2015年",
+  "year_sort": 2015,
+  "background": [
+    "Britannica 条目载：费林盖蒂与艾伦·金斯堡的一部分往来书信结集为《在伟大事业的开端向你致意：费林盖蒂与金斯堡书信选，1955—1997》（I Greet You at the Beginning of a Great Career: The Selected Correspondence of Lawrence Ferlinghetti and Allen Ginsberg, 1955–1997，2015）出版（B654）。"
+  ],
+  "outline": [
+    "书信选，2015 年出版（B654）。",
+    "收 1955 至 1997 年间费林盖蒂与金斯堡的往来书信（B654）。",
+    "具体书信条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "劳伦斯·费林盖蒂",
+      "identity": "写信人之一",
+      "note": "城市之光出版人（B654）"
+    },
+    {
+      "name": "艾伦·金斯堡",
+      "identity": "写信人之一",
+      "note": "《嚎叫及其他诗》的作者（B654）"
+    }
+  ],
+  "themes": [
+    "诗人之间的交往（B654）。",
+    "垮掉派的出版与写作（B654）。"
+  ],
+  "influence": [
+    {
+      "text": "《Lawrence Ferlinghetti — Encyclopaedia Britannica》（B654）：Some of his meditations on travel were collected as Writing Across the Landscape: Travel Journals 1960–2010 (2015), and a number of his exchanges with Ginsberg were published as I Greet You at the Beginning of a Great Career: The Selected Correspondence of Lawrence Ferlinghetti and Allen Ginsberg, 1955–1997 (2015).",
+      "source": "B654"
+    },
+    {
+      "text": "In 1951 Ferlinghetti settled in San Francisco, and in 1953 he opened the City Lights Pocket Book Shop, which quickly became a gathering place for the city’s literary avant-garde. In 1955 Ferlinghetti’s new City Lights press published his verse collection Pictures of the Gone World (1955), which was the first paperback volume of the Pocket Poets series. Allen Ginsberg’s Howl and Other Poems (1956) was originally published as the fourth volume in the series. City Lights Books printed other works by Ginsberg as well as books by Jack Kerouac, Gregory Corso, Denise Levertov, William Burroughs, William Carlos Williams, and foreign authors.",
+      "source": "B654"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 I Greet You at the Beginning of a Great Career: The Selected Correspondence of Lawrence Ferlinghetti and Allen Ginsberg, 1955–1997（2015，B654）。"
+    ],
+    "order": "可与《横越大地写作》并读，同为 2015 年问世（B654）。"
+  },
+  "pending": [
+    "条目仅列书名与一句描述，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B654"
+  ],
+  "year_source": "B654",
+  "author_source": "B654",
+  "related_works": [
+    "baonun_nikesong",
+    "fennu_shiqi_de_aiqing",
+    "gei_kasiteluo_de_yiqian_gezi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《在伟大事业的开端向你致意》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "书信选"
+      },
+      {
+        "title": "年份",
+        "text": "2015 年"
+      },
+      {
+        "title": "范围",
+        "text": "1955 至 1997 年"
+      },
+      {
+        "title": "双方",
+        "text": "费林盖蒂与金斯堡"
+      },
+      {
+        "title": "同年",
+        "text": "《横越大地写作》"
+      },
+      {
+        "title": "书信",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

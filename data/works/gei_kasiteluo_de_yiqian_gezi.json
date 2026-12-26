@@ -1,0 +1,105 @@
+{
+  "id": "gei_kasiteluo_de_yiqian_gezi",
+  "title": "给菲德尔·卡斯特罗的一千个可怕的字",
+  "original_title": "One Thousand Fearful Words for Fidel Castro",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "诗作",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "feilinggaiti",
+  "author_name": "劳伦斯·费林盖蒂",
+  "year_display": "1961年",
+  "year_sort": 1961,
+  "background": [
+    "Britannica 条目载：费林盖蒂此后的诗作持续带有政治取向，《给菲德尔·卡斯特罗的一千个可怕的字》（One Thousand Fearful Words for Fidel Castro，1961）等书题即显示出这一点（B654）。"
+  ],
+  "outline": [
+    "1961 年问世的诗作（B654）。",
+    "条目以它为例说明作者后期诗作的政治取向（B654）。",
+    "具体内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "劳伦斯·费林盖蒂",
+      "identity": "作者",
+      "note": "诗人（B654）"
+    },
+    {
+      "name": "菲德尔·卡斯特罗",
+      "identity": "书题中的人物",
+      "note": "条目未作说明（B654）"
+    }
+  ],
+  "themes": [
+    "政治取向（B654）。",
+    "条目未载具体主题。"
+  ],
+  "influence": [
+    {
+      "text": "《Lawrence Ferlinghetti — Encyclopaedia Britannica》（B654）：Ferlinghetti’s later poems continued to be politically oriented, as such titles as One Thousand Fearful Words for Fidel Castro (1961), Where Is Vietnam (1965), Tyrannus Nix? (1969), and Who Are We Now? (1976) suggest.",
+      "source": "B654"
+    },
+    {
+      "text": "Ferlinghetti’s own lucid, good-natured, witty verse was written in a conversational style and was designed to be read aloud; it was popular in coffeehouses and campus auditoriums and struck a responsive chord in disaffected youth. His collection A Coney Island of the Mind (1958), with its notable verse “Autobiography,” became the largest-selling book by any living American poet in the second half of the 20th century. The long poem Tentative Description of a Dinner Given to Promote the Impeachment of President Eisenhower (1958) was also popular. Ferlinghetti’s later poems continued to be politically oriented, as such titles as One Thousand Fearful Words for Fidel Castro (1961), Where Is Vietnam (1965), Tyrannus Nix? (1969), and Who Are We Now? (1976) suggest. Retrospective collections of his poems were published as Endless Life (1981) and These Are My Rivers (1995). In 1988 Ferlinghetti published a short novel, Love in the Days of Rage, about a romance during the student revolution in France in 1968.",
+      "source": "B654"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 One Thousand Fearful Words for Fidel Castro（1961，B654）。"
+    ],
+    "order": "可与《越南在哪里》《暴君尼克松？》并观（B654）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "体裁据书题推定，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B654"
+  ],
+  "year_source": "B654",
+  "author_source": "B654",
+  "related_works": [
+    "baonun_nikesong",
+    "fennu_shiqi_de_aiqing",
+    "hengyue_dadi_xiezuo"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《给菲德尔·卡斯特罗的一千个可怕的字》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "诗作"
+      },
+      {
+        "title": "年份",
+        "text": "1961 年"
+      },
+      {
+        "title": "倾向",
+        "text": "政治取向"
+      },
+      {
+        "title": "同列",
+        "text": "《越南在哪里》（1965）"
+      },
+      {
+        "title": "同列",
+        "text": "《暴君尼克松？》（1969）"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "youxiao_yishi_de_shijian",
+  "title": "有效意识的时间",
+  "original_title": "Time of Useful Consciousness",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "21世纪10年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "feilinggaiti",
+  "author_name": "劳伦斯·费林盖蒂",
+  "year_display": "2012年",
+  "year_sort": 2012,
+  "background": [
+    "Britannica 条目载：《有效意识的时间》（Time of Useful Consciousness，2012）收录分析当代文化状况的诗（B654）。"
+  ],
+  "outline": [
+    "诗集，2012 年出版（B654）。",
+    "收有分析当代文化状况的诗（B654）。",
+    "具体诗篇条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "劳伦斯·费林盖蒂",
+      "identity": "作者",
+      "note": "诗人（B654）"
+    }
+  ],
+  "themes": [
+    "当代文化状况（B654）。",
+    "条目未载更具体的主题。"
+  ],
+  "influence": [
+    {
+      "text": "《Lawrence Ferlinghetti — Encyclopaedia Britannica》（B654）：Time of Useful Consciousness (2012) contains poems analyzing the state of contemporary culture.",
+      "source": "B654"
+    },
+    {
+      "text": "A Far Rockaway of the Heart, a sequel to A Coney Island of the Mind, appeared in 1997. Two years later he published What Is Poetry?, a book of prose poetry, which was followed by the collection How to Paint Sunlight (2001) and Americus: Part I (2004), a history of the United States in verse. In Poetry as Insurgent Art (2007), a volume of prose poems, he exhorted a return to the firebrand political poetics of the Beat generation. Time of Useful Consciousness (2012) contains poems analyzing the state of contemporary culture. Some of his meditations on travel were collected as Writing Across the Landscape: Travel Journals 1960–2010 (2015), and a number of his exchanges with Ginsberg were published as I Greet You at the Beginning of a Great Career: The Selected Correspondence of Lawrence Ferlinghetti and Allen Ginsberg, 1955–1997 (2015). Shortly before his 100th birthday, Ferlinghetti published the autobiographical novel Little Boy (2019).",
+      "source": "B654"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Time of Useful Consciousness（2012，B654）。"
+    ],
+    "order": "可接在《作为反抗艺术的诗》之后读（B654）。"
+  },
+  "pending": [
+    "条目仅列书名与一句描述，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B654"
+  ],
+  "year_source": "B654",
+  "author_source": "B654",
+  "related_works": [
+    "baonun_nikesong",
+    "fennu_shiqi_de_aiqing",
+    "gei_kasiteluo_de_yiqian_gezi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《有效意识的时间》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "诗集"
+      },
+      {
+        "title": "年份",
+        "text": "2012 年"
+      },
+      {
+        "title": "所写",
+        "text": "分析当代文化状况"
+      },
+      {
+        "title": "其前",
+        "text": "《作为反抗艺术的诗》（2007）"
+      },
+      {
+        "title": "其后",
+        "text": "《横越大地写作》（2015）"
+      },
+      {
+        "title": "诗篇",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

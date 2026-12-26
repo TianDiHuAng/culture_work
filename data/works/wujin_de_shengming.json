@@ -1,0 +1,100 @@
+{
+  "id": "wujin_de_shengming",
+  "title": "无尽的生命",
+  "original_title": "Endless Life",
+  "region": "美国",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "英语",
+  "author_id": "feilinggaiti",
+  "author_name": "劳伦斯·费林盖蒂",
+  "year_display": "1981年",
+  "year_sort": 1981,
+  "background": [
+    "Britannica 条目载：费林盖蒂的诗作有回顾性结集《无尽的生命》（Endless Life，1981）与《这些是我的河流》（1995）（B654）。"
+  ],
+  "outline": [
+    "1981 年出版的回顾性诗集（B654）。",
+    "十四年后又有《这些是我的河流》（1995）（B654）。",
+    "具体诗篇条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "劳伦斯·费林盖蒂",
+      "identity": "作者",
+      "note": "诗人（B654）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅列书名与年份。"
+  ],
+  "influence": [
+    {
+      "text": "《Lawrence Ferlinghetti — Encyclopaedia Britannica》（B654）：Retrospective collections of his poems were published as Endless Life (1981) and These Are My Rivers (1995).",
+      "source": "B654"
+    },
+    {
+      "text": "Ferlinghetti’s own lucid, good-natured, witty verse was written in a conversational style and was designed to be read aloud; it was popular in coffeehouses and campus auditoriums and struck a responsive chord in disaffected youth. His collection A Coney Island of the Mind (1958), with its notable verse “Autobiography,” became the largest-selling book by any living American poet in the second half of the 20th century. The long poem Tentative Description of a Dinner Given to Promote the Impeachment of President Eisenhower (1958) was also popular. Ferlinghetti’s later poems continued to be politically oriented, as such titles as One Thousand Fearful Words for Fidel Castro (1961), Where Is Vietnam (1965), Tyrannus Nix? (1969), and Who Are We Now? (1976) suggest. Retrospective collections of his poems were published as Endless Life (1981) and These Are My Rivers (1995). In 1988 Ferlinghetti published a short novel, Love in the Days of Rage, about a romance during the student revolution in France in 1968.",
+      "source": "B654"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英文原作 Endless Life（1981，B654）。"
+    ],
+    "order": "可与《这些是我的河流》对读（B654）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B654"
+  ],
+  "year_source": "B654",
+  "author_source": "B654",
+  "related_works": [
+    "baonun_nikesong",
+    "fennu_shiqi_de_aiqing",
+    "gei_kasiteluo_de_yiqian_gezi"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《无尽的生命》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "回顾性诗集"
+      },
+      {
+        "title": "年份",
+        "text": "1981 年"
+      },
+      {
+        "title": "性质",
+        "text": "旧作的回顾性结集"
+      },
+      {
+        "title": "其后",
+        "text": "《这些是我的河流》（1995）"
+      },
+      {
+        "title": "其间",
+        "text": "短篇《愤怒时期的爱情》（1988）"
+      },
+      {
+        "title": "诗篇",
+        "text": "条目未载"
+      }
+    ]
+  }
+}
