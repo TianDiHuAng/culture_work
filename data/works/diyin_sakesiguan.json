@@ -1,0 +1,92 @@
+{
+  "id": "diyin_sakesiguan",
+  "title": "低音萨克斯管",
+  "original_title": "Bassaxofon (The Bass Saxophone)",
+  "region": "捷克",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "捷克语",
+  "author_id": "shikewoleiciji",
+  "author_name": "约瑟夫·什克沃雷茨基",
+  "year_display": "1967年",
+  "year_sort": 1967,
+  "background": [
+    "维基百科英文版载：什克沃雷茨基青年时代热爱爵士乐，二战前夕是一名业余的次中音萨克斯手，这段经历被他写进中篇小说《低音萨克斯管》（Bassaxofon，英译 The Bass Saxophone，1967）（B665）。",
+    "条目把它列为他的两部篇幅较短的长篇小说之一，与《埃默凯》并举，并说他的小说多已有英译（B665）。"
+  ],
+  "outline": [
+    "中篇小说，1967 年出版（B665）。",
+    "取材于作者青年时代对爵士乐的热爱（B665）。",
+    "作者战前曾是业余的次中音萨克斯手（B665）。"
+  ],
+  "characters": [
+    {
+      "name": "约瑟夫·什克沃雷茨基",
+      "identity": "作者",
+      "note": "青年时代为业余次中音萨克斯手，取材于自身经历（B665）"
+    }
+  ],
+  "themes": [
+    "爵士乐（B665）。",
+    "青年时代（B665）。"
+  ],
+  "influence": [
+    {
+      "text": "《Josef Škvorecký — Wikipedia (EN)》（B665）：He had a youthful love-affair with jazz and was an amateur tenor saxophone player in the period just prior to the Second World War, an experience he drew upon for his novella The Bass Saxophone (1967).",
+      "source": "B665"
+    },
+    {
+      "text": "Most of Škvorecký's novels are available in English: the novels The Cowards, Miss Silver's Past, The Republic of Whores, The Miracle Game, The Swell Season, The Engineer of Human Souls which won a Canadian Governor General's Award, The Bride of Texas, Dvořák in Love, The Tenor Saxophonist's Story, Two Murders in My Double Life, An Inexplicable Story or The Narrative of Questus Firmus Siculus, his selected short stories When Eve Was Naked and the two short novels The Bass Saxophone and Emöke. A recurring character in several of his novels is Danny Smiricky, who is a partial self-portrait of the author.",
+      "source": "B665"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "捷克文原作 Bassaxofon（1967，B665）；英译 The Bass Saxophone。"
+    ],
+    "order": "可与《埃默凯》并读，同为短小的长篇之作（B665）。"
+  },
+  "pending": [
+    "条目未载具体情节，中译名除通行译名外为直译暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B665"
+  ],
+  "year_source": "B665",
+  "author_source": "B665",
+  "related_works": [
+    "aimokai",
+    "biaoziwomen_de_gongheguo",
+    "boluofuka_xilie"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《低音萨克斯管》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "中篇小说"
+      },
+      {
+        "title": "所本",
+        "text": "作者青年时代对爵士乐的热爱"
+      },
+      {
+        "title": "作者",
+        "text": "业余次中音萨克斯手"
+      },
+      {
+        "title": "时候",
+        "text": "二战爆发前夕"
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "id": "boluofuka_xilie",
+  "title": "博鲁夫卡中尉系列",
+  "original_title": "Smutek poručíka Borůvky / Hříchy pro pátera Knoxe / Konec poručíka Borůvky / Návrat poručíka Borůvky",
+  "region": "捷克",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "侦探小说系列",
+  "genre_group": "小说",
+  "language": "捷克语",
+  "author_id": "shikewoleiciji",
+  "author_name": "约瑟夫·什克沃雷茨基",
+  "year_display": "1966—1980年",
+  "year_sort": 1966,
+  "background": [
+    "维基百科英文版载：什克沃雷茨基写了四部以布拉格凶案局博鲁夫卡中尉为主人公的侦探故事书：《博鲁夫卡中尉的忧伤》（Smutek poručíka Borůvky，1966）、《献给诺克斯神父的罪》（Hříchy pro pátera Knoxe，1973）、《博鲁夫卡中尉的末日》（Konec poručíka Borůvky，1975）与《博鲁夫卡中尉归来》（Návrat poručíka Borůvky，1980）；各书年份据书目（B665）。",
+    "条目又称：根据他的故事摄制的三部极成功的电视连续剧中有《献给诺克斯神父的罪》（B665）。"
+  ],
+  "outline": [
+    "《博鲁夫卡中尉的忧伤》，1966 年（B665）。",
+    "《献给诺克斯神父的罪》，1973 年（B665）。",
+    "《博鲁夫卡中尉的末日》，1975 年（B665）。",
+    "《博鲁夫卡中尉归来》，1980 年（B665）。"
+  ],
+  "characters": [
+    {
+      "name": "博鲁夫卡中尉",
+      "identity": "主人公",
+      "note": "布拉格凶案局的中尉（B665）"
+    },
+    {
+      "name": "诺克斯神父",
+      "identity": "书题中的人物",
+      "note": "见于《献给诺克斯神父的罪》，条目未载其情形（B665）"
+    }
+  ],
+  "themes": [
+    "侦探故事（B665）。",
+    "条目未载各书主题。"
+  ],
+  "influence": [
+    {
+      "text": "《Josef Škvorecký — Wikipedia (EN)》（B665）：He wrote four books of detective stories featuring Lieutenant Boruvka of the Prague Homicide Bureau: The Mournful Demeanor of Lieutenant Boruvka, Sins for Father Knox, The End of Lieutenant Boruvka and The Return of Lieutenant Boruvka.",
+      "source": "B665"
+    },
+    {
+      "text": "Škvorecký wrote for films and television. The feature film The Tank Battalion was adapted from his novel The Republic of Whores. Other features, written for Prague TV, include Eine kleine Jazzmusik, adapted from his story of the same name, The Emöke Legend from a novella of the same name, and a two-hour TV drama Poe and the Murder of a Beautiful Girl, based on Edgar Allan Poe's story The Mystery of Marie Roget. Three very successful TV serials were made from his stories: Sins for Father Knox, The Swell Season and Murders for Luck.",
+      "source": "B665"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "捷克文原作四部（1966、1973、1975、1980，B665）。"
+    ],
+    "order": "可依年代顺序读四部（B665）。"
+  },
+  "pending": [
+    "本页为四部侦探故事书的合页，条目未载各书内容，多为存目式导读。",
+    "各书中译名除通行译名外为直译暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B665"
+  ],
+  "year_source": "B665",
+  "author_source": "B665",
+  "related_works": [
+    "aimokai",
+    "biaoziwomen_de_gongheguo",
+    "diyin_sakesiguan"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "博鲁夫卡中尉系列",
+    "root": {
+      "label": "布拉格凶案局的中尉"
+    },
+    "children": [
+      {
+        "label": "1966 年",
+        "sub": "《博鲁夫卡中尉的忧伤》"
+      },
+      {
+        "label": "1973 年",
+        "sub": "《献给诺克斯神父的罪》"
+      },
+      {
+        "label": "1975 年",
+        "sub": "《博鲁夫卡中尉的末日》"
+      },
+      {
+        "label": "1980 年",
+        "sub": "《博鲁夫卡中尉归来》"
+      }
+    ]
+  }
+}

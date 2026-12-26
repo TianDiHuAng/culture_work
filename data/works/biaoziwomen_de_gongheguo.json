@@ -1,0 +1,92 @@
+{
+  "id": "biaoziwomen_de_gongheguo",
+  "title": "婊子们的共和国",
+  "original_title": "Tankový prapor (The Republic of Whores)",
+  "region": "捷克",
+  "era": "现当代",
+  "era_detail": "20世纪60年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "捷克语",
+  "author_id": "shikewoleiciji",
+  "author_name": "约瑟夫·什克沃雷茨基",
+  "year_display": "1969年",
+  "year_sort": 1969,
+  "background": [
+    "维基百科英文版载：什克沃雷茨基为电影与电视写作，故事片《坦克营》（The Tank Battalion）改编自他的长篇小说《婊子们的共和国》（Tankový prapor，字面意为“坦克营”，英译题 The Republic of Whores，1969）（B665）。",
+    "信息框把此书与《懦夫们》同列为代表作品（B665）。"
+  ],
+  "outline": [
+    "长篇小说，1969 年出版（B665）。",
+    "捷文书题字面意为“坦克营”，英译另题 The Republic of Whores（B665）。",
+    "被改编为故事片《坦克营》（B665）。"
+  ],
+  "characters": [
+    {
+      "name": "约瑟夫·什克沃雷茨基",
+      "identity": "作者",
+      "note": "捷克裔加拿大作家（B665）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅记其出版与电影改编。"
+  ],
+  "influence": [
+    {
+      "text": "《Josef Škvorecký — Wikipedia (EN)》（B665）：Škvorecký wrote for films and television. The feature film The Tank Battalion was adapted from his novel The Republic of Whores. Other features, written for Prague TV, include Eine kleine Jazzmusik, adapted from his story of the same name, The Emöke Legend from a novella of the same name, and a two-hour TV drama Poe and the Murder of a Beautiful Girl, based on Edgar Allan Poe's story The Mystery of Marie Roget. Three very successful TV serials were made from his stories: Sins for Father Knox, The Swell Season and Murders for Luck.",
+      "source": "B665"
+    },
+    {
+      "text": "Most of Škvorecký's novels are available in English: the novels The Cowards, Miss Silver's Past, The Republic of Whores, The Miracle Game, The Swell Season, The Engineer of Human Souls which won a Canadian Governor General's Award, The Bride of Texas, Dvořák in Love, The Tenor Saxophonist's Story, Two Murders in My Double Life, An Inexplicable Story or The Narrative of Questus Firmus Siculus, his selected short stories When Eve Was Naked and the two short novels The Bass Saxophone and Emöke. A recurring character in several of his novels is Danny Smiricky, who is a partial self-portrait of the author.",
+      "source": "B665"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "捷克文原作 Tankový prapor（1969，B665）；英译 The Republic of Whores。"
+    ],
+    "order": "可与其第一部小说《懦夫们》对照来读（B665）。"
+  },
+  "pending": [
+    "条目未载具体情节，中译名据英译名暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B665"
+  ],
+  "year_source": "B665",
+  "author_source": "B665",
+  "related_works": [
+    "aimokai",
+    "boluofuka_xilie",
+    "diyin_sakesiguan"
+  ],
+  "svg": {
+    "type": "flow",
+    "width": 680,
+    "height": 200,
+    "caption": "《婊子们的共和国》",
+    "steps": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "年份",
+        "text": "1969 年"
+      },
+      {
+        "title": "捷文书题",
+        "text": "意为“坦克营”"
+      },
+      {
+        "title": "改编",
+        "text": "故事片《坦克营》"
+      }
+    ]
+  }
+}

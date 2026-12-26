@@ -1,0 +1,100 @@
+{
+  "id": "tan_mosike_lanediao",
+  "title": "谈莫斯科蓝调",
+  "original_title": "Talkin' Moscow Blues",
+  "region": "捷克",
+  "era": "现当代",
+  "era_detail": "20世纪80年代",
+  "genre": "随笔集",
+  "genre_group": "散文",
+  "language": "捷克语",
+  "author_id": "shikewoleiciji",
+  "author_name": "约瑟夫·什克沃雷茨基",
+  "year_display": "1988年",
+  "year_sort": 1988,
+  "background": [
+    "维基百科英文版载：什克沃雷茨基的非虚构作品中有《谈莫斯科蓝调》（Talkin' Moscow Blues），这是一部论爵士乐、文学与政治的随笔集；书目记其出版于 1988 年（B665）。"
+  ],
+  "outline": [
+    "随笔集，1988 年出版（B665）。",
+    "论爵士乐、文学与政治（B665）。",
+    "各篇内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "约瑟夫·什克沃雷茨基",
+      "identity": "作者",
+      "note": "热爱爵士乐的作家（B665）"
+    }
+  ],
+  "themes": [
+    "爵士乐（B665）。",
+    "文学与政治（B665）。"
+  ],
+  "influence": [
+    {
+      "text": "《Josef Škvorecký — Wikipedia (EN)》（B665）：His non-fiction works include Talkin' Moscow Blues, a book of essays on jazz, literature and politics, an autobiography Headed for the Blues, and two books on the Czech cinema including All the Bright Young Men and Women.",
+      "source": "B665"
+    },
+    {
+      "text": "Nápady čtenáře detektivek (Reading Detective Stories), 1965 / O nich – o nás (They – That Is: Us), 1968 / Samožerbuch (The Book of Self-Praise), 1977 / All the Bright Young Men and Women (English translation of Všichni ti bystří mladí muži a ženy), 1972 / Na brigádě (Working Overtime), 1979 / Jirí Menzel and the History of the Closely Watched Trains, 1982 / Talkin' Moscow Blues, 1988 / Franz Kafka, jazz a jiné marginálie (Franz Kafka, Jazz and other Marginal Matters), 1988 / … In the lonesome October, 1994 / Le Camarade Joueur de jazz, 1996",
+      "source": "B665"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "Talkin' Moscow Blues（1988，B665）。"
+    ],
+    "order": "可与其自传《迈向蓝调》并读（B665）。"
+  },
+  "pending": [
+    "条目仅列书名与所论范围，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B665"
+  ],
+  "year_source": "B665",
+  "author_source": "B665",
+  "related_works": [
+    "aimokai",
+    "biaoziwomen_de_gongheguo",
+    "boluofuka_xilie"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《谈莫斯科蓝调》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "随笔集"
+      },
+      {
+        "title": "年份",
+        "text": "1988 年"
+      },
+      {
+        "title": "所论",
+        "text": "爵士乐、文学与政治"
+      },
+      {
+        "title": "同列",
+        "text": "自传《迈向蓝调》"
+      },
+      {
+        "title": "其后",
+        "text": "《……在孤独的十月》（1994）"
+      },
+      {
+        "title": "篇目",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "nilong_shidai_de_zhongjie",
+  "title": "尼龙时代的终结",
+  "original_title": "Konec nylonového věku (The End of the Nylon Age)",
+  "region": "捷克",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "捷克语",
+  "author_id": "shikewoleiciji",
+  "author_name": "约瑟夫·什克沃雷茨基",
+  "year_display": "1956年",
+  "year_sort": 1956,
+  "background": [
+    "维基百科英文版载：什克沃雷茨基在 1950 年代完成了几部长篇小说，其中有《尼龙时代的终结》（Konec nylonového věku，英译 The End of the Nylon Age，1956）；这些书出版后遭共产党当局谴责并查禁，书目并注明此书被书报检查机关查禁（B665）。"
+  ],
+  "outline": [
+    "长篇小说，1956 年出版（B665）。",
+    "遭共产党当局谴责并查禁（B665）。",
+    "内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "约瑟夫·什克沃雷茨基",
+      "identity": "作者",
+      "note": "其时先后做过教师、编辑与译者（B665）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅记其出版与查禁。"
+  ],
+  "influence": [
+    {
+      "text": "《Josef Škvorecký — Wikipedia (EN)》（B665）：In this period he completed several novels including his first novel The Cowards (written 1948–49, published 1958) and The End of the Nylon Age (1956). They were condemned and banned by the Communist authorities after their publication. His prose style, open-ended and improvisational, was an innovation, but this and his democratic ideals were a challenge to the Communist regime. As a result, he lost his job as editor of the magazine Světová literatura (\"World Literature\").",
+      "source": "B665"
+    },
+    {
+      "text": "He worked briefly as a teacher, editor and translator in the 1950s. In this period he completed several novels including his first novel The Cowards (written 1948–49, published 1958) and The End of the Nylon Age (1956). They were condemned and banned by the Communist authorities after their publication. His prose style, open-ended and improvisational, was an innovation, but this and his democratic ideals were a challenge to the Communist regime. As a result, he lost his job as editor of the magazine Světová literatura (\"World Literature\"). Škvorecký kept writing, and helped nurture the democratic movement that culminated in the Prague Spring in 1968.",
+      "source": "B665"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "捷克文原作 Konec nylonového věku（1956，B665）；英译 The End of the Nylon Age。"
+    ],
+    "order": "可与《懦夫们》并读（B665）。"
+  },
+  "pending": [
+    "条目仅列书名、年份与查禁情况，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B665"
+  ],
+  "year_source": "B665",
+  "author_source": "B665",
+  "related_works": [
+    "aimokai",
+    "biaoziwomen_de_gongheguo",
+    "boluofuka_xilie"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《尼龙时代的终结》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "年份",
+        "text": "1956 年"
+      },
+      {
+        "title": "遭遇",
+        "text": "遭书报检查机关查禁"
+      },
+      {
+        "title": "并提",
+        "text": "《懦夫们》（1958）"
+      },
+      {
+        "title": "时期",
+        "text": "作者任教师、编辑、译者的 50 年代"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

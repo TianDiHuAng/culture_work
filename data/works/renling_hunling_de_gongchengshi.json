@@ -1,0 +1,100 @@
+{
+  "id": "renling_hunling_de_gongchengshi",
+  "title": "人类灵魂的工程师",
+  "original_title": "Příběh inženýra lidských duší (The Engineer of Human Souls)",
+  "region": "捷克",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "捷克语",
+  "author_id": "shikewoleiciji",
+  "author_name": "约瑟夫·什克沃雷茨基",
+  "year_display": "1977年",
+  "year_sort": 1977,
+  "background": [
+    "维基百科英文版载：什克沃雷茨基的长篇小说《人类灵魂的工程师》（Příběh inženýra lidských duší，英译 The Engineer of Human Souls，1977）获加拿大总督文学奖；条目后文记他于 1984 年获总督文学奖英语小说奖（B665）。"
+  ],
+  "outline": [
+    "长篇小说，1977 年出版（B665）。",
+    "获加拿大总督文学奖（B665）。",
+    "内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "约瑟夫·什克沃雷茨基",
+      "identity": "作者",
+      "note": "其时已在加拿大多伦多大学任教（B665）"
+    }
+  ],
+  "themes": [
+    "条目未载主题，待核。",
+    "条目仅记其获奖与英译。"
+  ],
+  "influence": [
+    {
+      "text": "《Josef Škvorecký — Wikipedia (EN)》（B665）：Most of Škvorecký's novels are available in English: the novels The Cowards, Miss Silver's Past, The Republic of Whores, The Miracle Game, The Swell Season, The Engineer of Human Souls which won a Canadian Governor General's Award, The Bride of Texas, Dvořák in Love, The Tenor Saxophonist's Story, Two Murders in My Double Life, An Inexplicable Story or The Narrative of Questus Firmus Siculus, his selected short stories When Eve Was Naked and the two short novels The Bass Saxophone and Emöke.",
+      "source": "B665"
+    },
+    {
+      "text": "Among his numerous literary awards are the Neustadt International Prize for Literature (1980), the Canadian Governor General's Award for English-language fiction (1984), the Czech Republic State Prize for Literature (1999), the Prize of the Comenius Pangea Foundation \"For Improvement of Human Affairs\" (2001) which he received with the Polish film director Andrzej Wajda as well as the Angelus Award (2009).",
+      "source": "B665"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "捷克文原作 Příběh inženýra lidských duší（1977，B665）；英译 The Engineer of Human Souls。"
+    ],
+    "order": "可与其流亡前后的小说并读（B665）。"
+  },
+  "pending": [
+    "条目仅列书名与获奖情况，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B665"
+  ],
+  "year_source": "B665",
+  "author_source": "B665",
+  "related_works": [
+    "aimokai",
+    "biaoziwomen_de_gongheguo",
+    "boluofuka_xilie"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《人类灵魂的工程师》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "年份",
+        "text": "1977 年"
+      },
+      {
+        "title": "所获",
+        "text": "加拿大总督文学奖"
+      },
+      {
+        "title": "英译",
+        "text": "The Engineer of Human Souls"
+      },
+      {
+        "title": "其前",
+        "text": "《博鲁夫卡中尉的末日》（1975）"
+      },
+      {
+        "title": "其后",
+        "text": "《博鲁夫卡中尉归来》（1980）"
+      }
+    ]
+  }
+}

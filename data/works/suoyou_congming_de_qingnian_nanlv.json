@@ -1,0 +1,100 @@
+{
+  "id": "suoyou_congming_de_qingnian_nanlv",
+  "title": "所有聪明的青年男女",
+  "original_title": "All the Bright Young Men and Women (Všichni ti bystří mladí muži a ženy)",
+  "region": "捷克",
+  "era": "现当代",
+  "era_detail": "20世纪70年代",
+  "genre": "电影论著",
+  "genre_group": "散文",
+  "language": "捷克语",
+  "author_id": "shikewoleiciji",
+  "author_name": "约瑟夫·什克沃雷茨基",
+  "year_display": "1972年",
+  "year_sort": 1972,
+  "background": [
+    "维基百科英文版载：什克沃雷茨基的非虚构作品中有两部关于捷克电影的书，《所有聪明的青年男女》（Všichni ti bystří mladí muži a ženy 的英译本，题 All the Bright Young Men and Women，1972）是其中之一；另一部是《伊日·门泽尔与〈严密监视的列车〉的历史》（1982）（B665）。"
+  ],
+  "outline": [
+    "关于捷克电影的著作，英译本 1972 年出版（B665）。",
+    "同类的另一部写导演伊日·门泽尔与《严密监视的列车》（B665）。",
+    "内容条目未载。"
+  ],
+  "characters": [
+    {
+      "name": "约瑟夫·什克沃雷茨基",
+      "identity": "作者",
+      "note": "曾任多伦多大学英文与电影荣休教授（B665）"
+    }
+  ],
+  "themes": [
+    "捷克电影（B665）。",
+    "条目未载更具体的主题。"
+  ],
+  "influence": [
+    {
+      "text": "《Josef Škvorecký — Wikipedia (EN)》（B665）：His non-fiction works include Talkin' Moscow Blues, a book of essays on jazz, literature and politics, an autobiography Headed for the Blues, and two books on the Czech cinema including All the Bright Young Men and Women.",
+      "source": "B665"
+    },
+    {
+      "text": "He taught at the Department of English at the University of Toronto where he was eventually appointed Professor Emeritus of English and Film. He retired in 1990. In Canada, he is considered to be a Canadian author despite the fact that he is mostly published in Czech.",
+      "source": "B665"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "英译本 All the Bright Young Men and Women（1972，B665）。"
+    ],
+    "order": "可与其论爵士乐的《谈莫斯科蓝调》并读（B665）。"
+  },
+  "pending": [
+    "条目仅列书名与年份，本页为存目式导读。",
+    "中译名除通行译名外为直译暂拟，待核。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B665"
+  ],
+  "year_source": "B665",
+  "author_source": "B665",
+  "related_works": [
+    "aimokai",
+    "biaoziwomen_de_gongheguo",
+    "boluofuka_xilie"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《所有聪明的青年男女》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "关于捷克电影的著作"
+      },
+      {
+        "title": "年份",
+        "text": "1972 年"
+      },
+      {
+        "title": "英译",
+        "text": "All the Bright Young Men and Women"
+      },
+      {
+        "title": "其后",
+        "text": "关于伊日·门泽尔的著作（1982）"
+      },
+      {
+        "title": "同列",
+        "text": "随笔集《谈莫斯科蓝调》"
+      },
+      {
+        "title": "内容",
+        "text": "条目未载"
+      }
+    ]
+  }
+}

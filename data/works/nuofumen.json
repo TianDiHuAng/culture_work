@@ -1,0 +1,105 @@
+{
+  "id": "nuofumen",
+  "title": "懦夫们",
+  "original_title": "Zbabělci (The Cowards)",
+  "region": "捷克",
+  "era": "现当代",
+  "era_detail": "20世纪50年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "捷克语",
+  "author_id": "shikewoleiciji",
+  "author_name": "约瑟夫·什克沃雷茨基",
+  "year_display": "1958年（1948—1949年写成）",
+  "year_sort": 1958,
+  "background": [
+    "维基百科英文版载：什克沃雷茨基在 1950 年代完成了几部长篇小说，其中有他的第一部长篇《懦夫们》（Zbabělci，英译 The Cowards，1948 至 1949 年写成，1958 年出版）与《尼龙时代的终结》（1956）；这些书出版后遭共产党当局谴责并查禁（B665）。",
+    "条目又称：他的散文风格开放而不收束、带即兴色彩，是一种创新，但这一点连同他的民主理想对共产党政权构成挑战，他因此失去了《世界文学》杂志编辑的工作（B665）。1968 年春夏他与导演米洛什·福尔曼合写了把《懦夫们》拍成电影的故事梗概，逃亡后梗概译成英文，电影未拍成；21 世纪该英译又被回译成捷克文出版（B665）。"
+  ],
+  "outline": [
+    "作者的第一部长篇小说，1948 至 1949 年写成，1958 年出版（B665）。",
+    "出版后遭共产党当局谴责并查禁（B665）。",
+    "作者开放、即兴的风格与民主理想被视为对政权的挑战（B665）。",
+    "1968 年曾与福尔曼合写电影故事梗概，电影未拍成（B665）。"
+  ],
+  "characters": [
+    {
+      "name": "约瑟夫·什克沃雷茨基",
+      "identity": "作者",
+      "note": "这是他的第一部长篇小说（B665）"
+    }
+  ],
+  "themes": [
+    "极权与压制（B665）。",
+    "民主理想（B665）。"
+  ],
+  "influence": [
+    {
+      "text": "《Josef Škvorecký — Wikipedia (EN)》（B665）：In this period he completed several novels including his first novel The Cowards (written 1948–49, published 1958) and The End of the Nylon Age (1956). They were condemned and banned by the Communist authorities after their publication. His prose style, open-ended and improvisational, was an innovation, but this and his democratic ideals were a challenge to the Communist regime. As a result, he lost his job as editor of the magazine Světová literatura (\"World Literature\").",
+      "source": "B665"
+    },
+    {
+      "text": "A film version of the novel Pastor's End was produced in 1968, but was never shown and went straight into locked Communist archives due to the fact that its author \"illegally\" fled the country. In the spring and summer of 1968 Škvorecký and the Czech film director Miloš Forman jointly wrote a script synopsis to make a film version of The Cowards. After Škvorecký fled the Warsaw Pact invasion the synopsis was translated into English, but no film was made. In the 21st century the English translation was translated back into Czech and has been published.",
+      "source": "B665"
+    },
+    {
+      "text": "Josef Škvorecký CM (Czech pronunciation: [ˈjozɛf ˈʃkvorɛtskiː]; September 27, 1924 – January 3, 2012) was a Czech-Canadian writer and publisher. He spent half of his life in Canada, publishing and supporting banned Czech literature during the communist era. Škvorecký was awarded the Neustadt International Prize for Literature in 1980. He and his wife were long-time supporters of Czech dissident writers before the fall of communism in that country. Škvorecký's fiction deals with several themes: the horrors of totalitarianism and repression, the expatriate experience, and the miracle of jazz.",
+      "source": "B665"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载文字与版本细节，难点无从判断。"
+    ],
+    "editions": [
+      "捷克文原作 Zbabělci（1958，B665）；英译 The Cowards。"
+    ],
+    "order": "可先读此书，再读《尼龙时代的终结》与《婊子们的共和国》（B665）。"
+  },
+  "pending": [
+    "条目未载具体情节，中译名从通行译名。",
+    "本页为据维基百科英文版条目直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B665"
+  ],
+  "year_source": "B665",
+  "author_source": "B665",
+  "related_works": [
+    "aimokai",
+    "biaoziwomen_de_gongheguo",
+    "boluofuka_xilie"
+  ],
+  "svg": {
+    "type": "grid",
+    "width": 680,
+    "height": 400,
+    "caption": "《懦夫们》",
+    "cards": [
+      {
+        "title": "体裁",
+        "text": "长篇小说"
+      },
+      {
+        "title": "写成",
+        "text": "1948 至 1949 年"
+      },
+      {
+        "title": "出版",
+        "text": "1958 年"
+      },
+      {
+        "title": "地位",
+        "text": "作者的第一部长篇"
+      },
+      {
+        "title": "遭遇",
+        "text": "出版后遭谴责与查禁"
+      },
+      {
+        "title": "信息框",
+        "text": "列为代表作品"
+      }
+    ]
+  }
+}
