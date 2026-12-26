@@ -1,0 +1,101 @@
+{
+  "id": "wu",
+  "title": "钨",
+  "original_title": "El tungsteno（Tungsten）",
+  "region": "秘鲁",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "长篇小说",
+  "genre_group": "小说",
+  "language": "西班牙语",
+  "author_id": "baliehuo",
+  "author_name": "塞萨尔·巴列霍",
+  "year_display": "1931年",
+  "year_sort": 1931,
+  "background": [
+    "条目载：1930 年巴列霍作为政治活跃分子被逐出巴黎，前往马德里；在那里他写了无产阶级小说《钨》（El tungsteno，1931；Tungsten），写秘鲁一座钨矿的印第安工人所受的残酷剥削与屈辱（B613）。",
+    "同年他加入共产党（B613）。",
+    "条目未载人物与情节细节，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一部 1931 年在马德里写成的无产阶级小说（B613）。",
+    "它写秘鲁钨矿印第安工人的残酷剥削与屈辱（B613）。",
+    "条目未载人物与情节细节，待核。"
+  ],
+  "characters": [
+    {
+      "name": "印第安工人",
+      "identity": "秘鲁钨矿的工人",
+      "note": "条目载他们受到残酷的剥削与屈辱（B613）；具体人物未载，待核。"
+    }
+  ],
+  "themes": [
+    "钨矿工人的剥削（B613）。",
+    "无产阶级文学（B613）。"
+  ],
+  "influence": [
+    {
+      "text": "《César Vallejo — Encyclopaedia Britannica》（B613）：There he wrote the proletarian novel El tungsteno (1931; Tungsten), showing the brutal exploitation and degradation of Indian workers at a Peruvian tungsten mine.",
+      "source": "B613"
+    },
+    {
+      "text": "Vallejo came to believe that the language of poetry should be devoid of all traditional devices in its description of the human condition, and that literature should also serve the cause of the masses. Marxism seemed to him to be the only way of rectifying the abuses and injustices he saw in society, and two visits to Russia in 1928 and 1929 served to reinforce his political commitment. He joined the Communist Party in 1931.",
+      "source": "B613"
+    },
+    {
+      "text": "（B613）：César Vallejo (born March 16, 1892, Santiago de Chuco, Peru—died April 15, 1938, Paris, France) was a Peruvian poet who in exile became a major voice of social change in Spanish American literature.",
+      "source": "B613"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "西班牙文本 El tungsteno（1931；英译 Tungsten，B613）。",
+      "通行中译《钨》（版本待核）。"
+    ],
+    "order": "可与《野性的故事》对读。"
+  },
+  "pending": [
+    "条目未载人物与情节细节。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B613"
+  ],
+  "year_source": "B613",
+  "author_source": "B613",
+  "related_works": [
+    "heise_de_shizhe",
+    "renlei_de_shi",
+    "terese"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "钨：无产阶级小说",
+    "root": {
+      "label": "1931 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "长篇小说"
+      },
+      {
+        "label": "地点",
+        "sub": "秘鲁的钨矿"
+      },
+      {
+        "label": "人物",
+        "sub": "印第安工人"
+      },
+      {
+        "label": "作者",
+        "sub": "塞萨尔·巴列霍"
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": "yinjie",
+  "title": "音阶",
+  "original_title": "Escalas melografiadas（“Musical Scales”）",
+  "region": "秘鲁",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "短篇小说集",
+  "genre_group": "故事集",
+  "language": "西班牙语",
+  "author_id": "baliehuo",
+  "author_name": "塞萨尔·巴列霍",
+  "year_display": "1922年",
+  "year_sort": 1922,
+  "background": [
+    "条目载：1920 年巴列霍因参与涉及印第安人的政治事务入狱近三个月；这段经历加深了丧母之痛，造成折磨他余生的抑郁（B613）。",
+    "短篇集《音阶》（Escalas melografiadas，1922；“Musical Scales”）与《特尔塞》中许多较复杂的诗都是在狱中构思的（B613）。",
+    "中译名据英译 Musical Scales 暂拟，待核；条目未载篇目，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一部短篇集，1922 年出版（B613）。",
+    "它在 1920 年的监禁期间构思（B613）。",
+    "条目未载篇目，待核。"
+  ],
+  "characters": [
+    {
+      "name": "塞萨尔·巴列霍",
+      "identity": "作者",
+      "note": "条目载本书在狱中构思（B613）。"
+    }
+  ],
+  "themes": [
+    "狱中经验（B613）。",
+    "印第安人所受的不公（B613）。"
+  ],
+  "influence": [
+    {
+      "text": "《César Vallejo — Encyclopaedia Britannica》（B613）：In 1920 Vallejo’s involvement in political matters concerning Indians led to his imprisonment for nearly three months. This experience heightened his feeling of loss at the death of his mother and contributed to a state of depression that was to torment him the rest of his life. Escalas melografiadas (1922; “Musical Scales”), a collection of short stories, and many of the more complex poems of Trilce (1922; Eng. trans. Trilce) were conceived during his imprisonment.",
+      "source": "B613"
+    },
+    {
+      "text": "（B613）：César Vallejo (born March 16, 1892, Santiago de Chuco, Peru—died April 15, 1938, Paris, France) was a Peruvian poet who in exile became a major voice of social change in Spanish American literature.",
+      "source": "B613"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "西班牙文本 Escalas melografiadas（1922；英译 “Musical Scales”，B613）。",
+      "通行中译《音阶》（译名暂拟，版本待核）。"
+    ],
+    "order": "可与同年出版的《特尔塞》对读。"
+  },
+  "pending": [
+    "条目未载篇目与篇幅。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B613"
+  ],
+  "year_source": "B613",
+  "author_source": "B613",
+  "related_works": [
+    "heise_de_shizhe",
+    "renlei_de_shi",
+    "terese"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "音阶：狱中构思的短篇集",
+    "root": {
+      "label": "1922 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "短篇小说集"
+      },
+      {
+        "label": "构思",
+        "sub": "狱中"
+      },
+      {
+        "label": "同期",
+        "sub": "特尔塞"
+      },
+      {
+        "label": "作者",
+        "sub": "塞萨尔·巴列霍"
+      }
+    ]
+  }
+}

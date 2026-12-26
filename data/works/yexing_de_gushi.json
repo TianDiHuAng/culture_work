@@ -1,0 +1,102 @@
+{
+  "id": "yexing_de_gushi",
+  "title": "野性的故事",
+  "original_title": "Fabula salvaje（“Savage Story”）",
+  "region": "秘鲁",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "中篇小说",
+  "genre_group": "小说",
+  "language": "西班牙语",
+  "author_id": "baliehuo",
+  "author_name": "塞萨尔·巴列霍",
+  "year_display": "1923年",
+  "year_sort": 1923,
+  "background": [
+    "条目载：出版短篇心理小说《野性的故事》（Fabula salvaje，1923；“Savage Story”）——写一个精神失常的印第安人的衰败——之后，巴列霍前往巴黎，终生未回故土（B613）。",
+    "在巴黎他靠翻译、教语言和政治写作勉强维生，并与前卫艺术家建立联系（B613）。",
+    "中译名据英译 Savage Story 暂拟，待核；条目未载情节细节，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：一部短篇心理小说，1923 年出版（B613）。",
+    "它写一个精神失常的印第安人的衰败（B613）。",
+    "条目未载情节细节，待核。"
+  ],
+  "characters": [
+    {
+      "name": "精神失常的印第安人",
+      "identity": "小说的主人公",
+      "note": "条目载小说写他的衰败（B613）；姓名未载，待核。"
+    }
+  ],
+  "themes": [
+    "一个精神失常者的衰败（B613）。",
+    "印第安人的命运（B613）。"
+  ],
+  "influence": [
+    {
+      "text": "《César Vallejo — Encyclopaedia Britannica》（B613）：After publishing Fabula salvaje (1923; “Savage Story”), a short psychological novel about the decline of a mentally disturbed Indian, Vallejo left for Paris and never returned to his native land.",
+      "source": "B613"
+    },
+    {
+      "text": "Life in Paris was difficult for him; he barely made a living from translations, language tutoring, and political writing. But while he felt like an outsider because of his Indian heritage, he succeeded in establishing contacts with leading avant-garde artists.",
+      "source": "B613"
+    },
+    {
+      "text": "（B613）：César Vallejo (born March 16, 1892, Santiago de Chuco, Peru—died April 15, 1938, Paris, France) was a Peruvian poet who in exile became a major voice of social change in Spanish American literature.",
+      "source": "B613"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "西班牙文本 Fabula salvaje（1923；英译 “Savage Story”，B613）。",
+      "通行中译《野性的故事》（译名暂拟，版本待核）。"
+    ],
+    "order": "可在读其诗之余对照其小说。"
+  },
+  "pending": [
+    "条目未载情节与人物姓名。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B613"
+  ],
+  "year_source": "B613",
+  "author_source": "B613",
+  "related_works": [
+    "heise_de_shizhe",
+    "renlei_de_shi",
+    "terese"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "野性的故事：赴巴黎之前",
+    "root": {
+      "label": "1923 年"
+    },
+    "children": [
+      {
+        "label": "体裁",
+        "sub": "心理小说"
+      },
+      {
+        "label": "主人公",
+        "sub": "精神失常的印第安人"
+      },
+      {
+        "label": "其后",
+        "sub": "赴巴黎"
+      },
+      {
+        "label": "作者",
+        "sub": "塞萨尔·巴列霍"
+      }
+    ]
+  }
+}

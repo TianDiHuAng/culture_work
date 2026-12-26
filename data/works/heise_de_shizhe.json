@@ -1,0 +1,103 @@
+{
+  "id": "heise_de_shizhe",
+  "title": "黑色的使者",
+  "original_title": "Los heraldos negros（“The Black Heralds [or Messengers]”）",
+  "region": "秘鲁",
+  "era": "现当代",
+  "era_detail": "20世纪10年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "西班牙语",
+  "author_id": "baliehuo",
+  "author_name": "塞萨尔·巴列霍",
+  "year_display": "1918年",
+  "year_sort": 1918,
+  "background": [
+    "条目载：巴列霍的第一部诗集《黑色的使者》（Los heraldos negros，1918；“The Black Heralds [or Messengers]”）出版，风格上仍受帕尔纳斯派与现代主义的影响，所探讨的却是他后来的主要主题（B613）。",
+    "这些主题是：母亲与一个兄长去世后他失去安全感；由此产生的对生命徒劳与固有限制的感受；以及人因社会压迫与不义而无法实现自己的潜能（B613）。",
+    "他是家中第 11 个孩子，父母均为西班牙与克丘亚印第安混血，童年亲眼目睹饥饿、贫困和当地印第安人所受的不公（B613）。",
+    "中译名为暂拟，待核；条目未载集内诗篇，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：第一部诗集，1918 年出版，风格上仍受帕尔纳斯派与现代主义影响（B613）。",
+    "主题：失去安全感、生命的徒劳与局限、社会压迫下的不可能（B613）。",
+    "条目未载集内诗篇，待核。"
+  ],
+  "characters": [
+    {
+      "name": "塞萨尔·巴列霍",
+      "identity": "作者",
+      "note": "条目载他童年目睹饥饿、贫困与不公（B613）。"
+    }
+  ],
+  "themes": [
+    "丧亲与安全感的丧失（B613）。",
+    "社会压迫与不义（B613）。"
+  ],
+  "influence": [
+    {
+      "text": "《César Vallejo — Encyclopaedia Britannica》（B613）：Vallejo’s first book of poems, Los heraldos negros (1918; “The Black Heralds [or Messengers]”), showed him still under the stylistic influence of Parnassianism and Modernism in his exploration of what were to be his major themes: his loss of security when his mother and an older brother died; his resulting sense of the futility and inherent limitations of life; and the inability of human beings to achieve their potential because of social oppression and injustice.",
+      "source": "B613"
+    },
+    {
+      "text": "Born the 11th child to parents who were both of mixed Spanish and Quechua Indian origins, Vallejo as a child witnessed at first hand hunger and poverty and the injustices done to the Indians of the region.",
+      "source": "B613"
+    },
+    {
+      "text": "（B613）：César Vallejo (born March 16, 1892, Santiago de Chuco, Peru—died April 15, 1938, Paris, France) was a Peruvian poet who in exile became a major voice of social change in Spanish American literature.",
+      "source": "B613"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "西班牙文本 Los heraldos negros（1918；英译 “The Black Heralds”，B613）。",
+      "通行中译《黑色的使者》（译名暂拟，版本待核）。"
+    ],
+    "order": "可先读本集，再读《特尔塞》。"
+  },
+  "pending": [
+    "条目未载集内诗篇与篇幅。",
+    "中译名为暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B613"
+  ],
+  "year_source": "B613",
+  "author_source": "B613",
+  "related_works": [
+    "renlei_de_shi",
+    "terese",
+    "wu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "黑色的使者：第一部诗集",
+    "root": {
+      "label": "1918 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "第一部诗集"
+      },
+      {
+        "label": "影响",
+        "sub": "帕尔纳斯派"
+      },
+      {
+        "label": "主题",
+        "sub": "生命的徒劳"
+      },
+      {
+        "label": "作者",
+        "sub": "塞萨尔·巴列霍"
+      }
+    ]
+  }
+}

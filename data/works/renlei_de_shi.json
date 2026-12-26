@@ -1,0 +1,102 @@
+{
+  "id": "renlei_de_shi",
+  "title": "人类的诗",
+  "original_title": "Poemas humanos（Human Poems）",
+  "region": "秘鲁",
+  "era": "现当代",
+  "era_detail": "20世纪30年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "西班牙语",
+  "author_id": "baliehuo",
+  "author_name": "塞萨尔·巴列霍",
+  "year_display": "1939年",
+  "year_sort": 1939,
+  "background": [
+    "条目载：西班牙内战促成他最后一部重要诗集《人类的诗》（Poemas humanos，1939；Human Poems）中的大部分诗；诗集呈现一种启示录式的幻象——一个陷入危机、无法越出大规模的邪恶、异化与绝望状态的工业社会（B613）。",
+    "这是他 1938 年去世后出版的集子；条目说 1930 年代的大部分诗都是身后才发表的（B613）。",
+    "1936 至 1939 年西班牙内战期间，他在西班牙度过了两年（B613）。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：最后一部重要诗集，1939 年身后出版（B613）。",
+    "大部分诗由西班牙内战触发（B613）。",
+    "诗集呈现工业社会危机的启示录式图景（B613）。"
+  ],
+  "characters": [
+    {
+      "name": "塞萨尔·巴列霍",
+      "identity": "作者",
+      "note": "条目载 1930 年代的大部分诗在他身后才发表（B613）。"
+    }
+  ],
+  "themes": [
+    "工业社会的危机（B613）。",
+    "邪恶、异化与绝望（B613）。"
+  ],
+  "influence": [
+    {
+      "text": "《César Vallejo — Encyclopaedia Britannica》（B613）：The Spanish Civil War inspired most of his last important volume of poetry, Poemas humanos (1939; Human Poems), which presents an apocalyptic vision of an industrial society in crisis and unable to advance beyond a state of mass evil, alienation, and despair.",
+      "source": "B613"
+    },
+    {
+      "text": "Most of the poems of the 1930s were published only after Vallejo’s death.",
+      "source": "B613"
+    },
+    {
+      "text": "（B613）：César Vallejo (born March 16, 1892, Santiago de Chuco, Peru—died April 15, 1938, Paris, France) was a Peruvian poet who in exile became a major voice of social change in Spanish American literature.",
+      "source": "B613"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "西班牙文本 Poemas humanos（1939；英译 Human Poems，B613）。",
+      "通行中译《人类的诗》（一译《人间的诗》，译名待核，版本待核）。"
+    ],
+    "order": "可与《特尔塞》对读，看其晚期诗风。"
+  },
+  "pending": [
+    "条目未载集内诗篇与篇幅。",
+    "中译名待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B613"
+  ],
+  "year_source": "B613",
+  "author_source": "B613",
+  "related_works": [
+    "heise_de_shizhe",
+    "terese",
+    "wu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "人类的诗：身后出版",
+    "root": {
+      "label": "1939 年"
+    },
+    "children": [
+      {
+        "label": "性质",
+        "sub": "身后出版"
+      },
+      {
+        "label": "触发",
+        "sub": "西班牙内战"
+      },
+      {
+        "label": "图景",
+        "sub": "工业社会的危机"
+      },
+      {
+        "label": "作者",
+        "sub": "塞萨尔·巴列霍"
+      }
+    ]
+  }
+}

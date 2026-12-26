@@ -1,0 +1,102 @@
+{
+  "id": "terese",
+  "title": "特尔塞",
+  "original_title": "Trilce（英译 Trilce）",
+  "region": "秘鲁",
+  "era": "现当代",
+  "era_detail": "20世纪20年代",
+  "genre": "诗集",
+  "genre_group": "诗歌",
+  "language": "西班牙语",
+  "author_id": "baliehuo",
+  "author_name": "塞萨尔·巴列霍",
+  "year_display": "1922年",
+  "year_sort": 1922,
+  "background": [
+    "条目载：在其主要作品《特尔塞》（Trilce，1922）中，巴列霍以新词、口语、排版创新与惊人的意象宣告与传统彻底决裂，借此表达他感到存在于人的抱负与生物存在和社会组织强加于人的限制之间的落差（B613）。",
+    "其中许多较复杂的诗是 1920 年入狱期间构思的（B613）。",
+    "中译名为音译，暂拟，待核；条目未录诗句，本页不作补充。"
+  ],
+  "outline": [
+    "条目给出的全部内容是：他的主要作品，1922 年出版（B613）。",
+    "以新词、口语、排版创新与惊人意象彻底脱离传统（B613）。",
+    "主题是人的抱负与存在、社会所加限制之间的落差（B613）。"
+  ],
+  "characters": [
+    {
+      "name": "塞萨尔·巴列霍",
+      "identity": "作者",
+      "note": "条目称本书为他的主要作品（B613）。"
+    }
+  ],
+  "themes": [
+    "与传统的彻底决裂（B613）。",
+    "人的抱负与其限制之间的落差（B613）。"
+  ],
+  "influence": [
+    {
+      "text": "《César Vallejo — Encyclopaedia Britannica》（B613）：In his major work Trilce, Vallejo signaled his complete break with tradition by incorporating neologisms, colloquialisms, typographic innovations, and startling imagery, with which he sought to express the disparity that he felt existed between human aspirations and the limitations imposed on people by biological existence and social organization.",
+      "source": "B613"
+    },
+    {
+      "text": "Vallejo came to believe that the language of poetry should be devoid of all traditional devices in its description of the human condition, and that literature should also serve the cause of the masses. Marxism seemed to him to be the only way of rectifying the abuses and injustices he saw in society, and two visits to Russia in 1928 and 1929 served to reinforce his political commitment. He joined the Communist Party in 1931.",
+      "source": "B613"
+    },
+    {
+      "text": "（B613）：César Vallejo (born March 16, 1892, Santiago de Chuco, Peru—died April 15, 1938, Paris, France) was a Peruvian poet who in exile became a major voice of social change in Spanish American literature.",
+      "source": "B613"
+    }
+  ],
+  "reading": {
+    "difficulties": [
+      "条目未载内容。"
+    ],
+    "editions": [
+      "西班牙文本 Trilce（1922；英译 Trilce，B613）。",
+      "通行中译《特尔塞》（音译，译名待核，版本待核）。"
+    ],
+    "order": "他的代表作，可在《黑色的使者》之后读。"
+  },
+  "pending": [
+    "条目未录诗句与篇幅。",
+    "中译名为音译，暂拟，待核。",
+    "本页为据 Britannica 作者页载记直写的导读，细节以权威版本核实为准。"
+  ],
+  "sources": [
+    "B613"
+  ],
+  "year_source": "B613",
+  "author_source": "B613",
+  "related_works": [
+    "heise_de_shizhe",
+    "renlei_de_shi",
+    "wu"
+  ],
+  "svg": {
+    "type": "tree",
+    "width": 680,
+    "height": 220,
+    "caption": "特尔塞：主要作品",
+    "root": {
+      "label": "1922 年"
+    },
+    "children": [
+      {
+        "label": "地位",
+        "sub": "主要作品"
+      },
+      {
+        "label": "手法",
+        "sub": "新词与口语"
+      },
+      {
+        "label": "创新",
+        "sub": "排版与意象"
+      },
+      {
+        "label": "作者",
+        "sub": "塞萨尔·巴列霍"
+      }
+    ]
+  }
+}
